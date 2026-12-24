@@ -61,7 +61,13 @@
 			<p><i>Source: Astarion’s Book of Hungers, PDF p. 15</i></p>
 			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_GASEOUS_FORM" /></div>
 		</description>
-		<sheet display="false" usage="1/Long Rest" />
+		<sheet usage="1/Long Rest">
+			<description>When you drop to 0 HP but aren’t killed outright, drop to 1 HP instead and cast Gaseous Form on yourself (no slot or action). Your Fly Speed is 20 ft. and you regain 10 HP at the start of each of your turns while it lasts. [ABH]</description>
+		</sheet>
+		<app>
+			<survive cast="Gaseous Form" />
+			<switch name="Gaseous Form" spell="Gaseous Form" minutes="60" fly="20" turn-heal="10" resist="Bludgeoning, Piercing, Slashing" immune="Prone" ignores="Prone" advantage="Strength saves, Dexterity saves, Constitution saves">You only move by flying, and can’t talk, attack, cast spells or handle objects. 10 HP back at the start of each of your turns</switch>
+		</app>
 		<rules>
 			<select type="Feat Feature" name="Ability Score Increase and Spellcasting Ability (Boon of Misty Escape)" supports="ID_ABH_FEAT_FEATURE_BOON_OF_MISTY_ESCAPE_INTELLIGENCE|ID_ABH_FEAT_FEATURE_BOON_OF_MISTY_ESCAPE_WISDOM|ID_ABH_FEAT_FEATURE_BOON_OF_MISTY_ESCAPE_CHARISMA" />
 			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_GASEOUS_FORM" />
@@ -74,9 +80,7 @@
 			<p>Your Intelligence increases by 1, and it is your spellcasting ability for this feat’s magic.</p>
 			<p><i>Source: Astarion’s Book of Hungers, PDF p. 15</i></p>
 		</description>
-		<sheet alt="Boon of Misty Escape">
-			<description>When you drop to 0 HP but aren’t killed outright, drop to 1 HP instead and cast Gaseous Form on yourself (no slot or action, Intelligence). Your Fly Speed is 20 ft. and you regain 10 HP at the start of each of your turns while it lasts. [ABH]</description>
-		</sheet>
+		<sheet display="false" />
 		<rules>
 			<stat name="intelligence" value="1" alt="Boon of Misty Escape" />
 			<stat name="intelligence:max:extra" value="10" bonus="base" />
@@ -89,9 +93,7 @@
 			<p>Your Wisdom increases by 1, and it is your spellcasting ability for this feat’s magic.</p>
 			<p><i>Source: Astarion’s Book of Hungers, PDF p. 15</i></p>
 		</description>
-		<sheet alt="Boon of Misty Escape">
-			<description>When you drop to 0 HP but aren’t killed outright, drop to 1 HP instead and cast Gaseous Form on yourself (no slot or action, Wisdom). Your Fly Speed is 20 ft. and you regain 10 HP at the start of each of your turns while it lasts. [ABH]</description>
-		</sheet>
+		<sheet display="false" />
 		<rules>
 			<stat name="wisdom" value="1" alt="Boon of Misty Escape" />
 			<stat name="wisdom:max:extra" value="10" bonus="base" />
@@ -104,9 +106,7 @@
 			<p>Your Charisma increases by 1, and it is your spellcasting ability for this feat’s magic.</p>
 			<p><i>Source: Astarion’s Book of Hungers, PDF p. 15</i></p>
 		</description>
-		<sheet alt="Boon of Misty Escape">
-			<description>When you drop to 0 HP but aren’t killed outright, drop to 1 HP instead and cast Gaseous Form on yourself (no slot or action, Charisma). Your Fly Speed is 20 ft. and you regain 10 HP at the start of each of your turns while it lasts. [ABH]</description>
-		</sheet>
+		<sheet display="false" />
 		<rules>
 			<stat name="charisma" value="1" alt="Boon of Misty Escape" />
 			<stat name="charisma:max:extra" value="10" bonus="base" />
