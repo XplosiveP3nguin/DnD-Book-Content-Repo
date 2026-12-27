@@ -210,6 +210,15 @@ def validate_urls(
     return errors
 
 
+def validate_obsolete(repo_root: Path, path: str, url_prefix: str) -> list[str]:
+    """What an index calls obsolete is gone, but its address must still be one of ours."""
+    return [
+        f'obsolete: URL must start with {url_prefix!r} ({url})'
+        for url in (entry.get("url") for entry in load_root(repo_root, path).iter("obsolete"))
+        if url and extract_url_path(url, url_prefix) is None
+    ]
+
+
 def get_newly_referenced_files(
     changed_indexes: list[str],
     base_ref: str,
@@ -272,6 +281,8 @@ def validate_versions(
             errors.append((path, str(exc)))
             continue
 
+        if head_version is None and base_version is None:
+            continue  # Our own books have no version: the app goes by GitHub's.
         if head_version is None:
             errors.append((path, "missing <info><update version=\"...\"> block"))
             continue
@@ -499,6 +510,7 @@ def main() -> int:
         try:
             entries = extract_file_entries(repo_root, path)
             errors = validate_urls(path, entries, repo_root, url_prefix)
+            errors += validate_obsolete(repo_root, path, url_prefix)
             if errors:
                 url_errors[path] = errors
         except (ValueError, FileNotFoundError) as exc:

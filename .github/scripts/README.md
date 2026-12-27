@@ -30,7 +30,7 @@ Only `<file name="..." url="...">` entries inside:
 | `<files>` (top-level, sibling of `<info>`) | `.index` | `files` |
 | `<info><files>` | `.index` | `info/files` |
 
-Other attributes (for example `<author url="...">`) and tags like `<obsolete>` are ignored.
+An index's `<obsolete url="...">` lines are only checked for the prefix, as those files are gone. Other attributes (for example `<author url="...">`) are ignored.
 
 ### URL and filename checks
 
@@ -53,7 +53,7 @@ Applies only to **modified** `.index` / `.xml` files (not git status **Added**).
 
 | Rule | Description |
 |------|-------------|
-| Present | PR version must have `<info><update version="...">`. |
+| Present | PR version must have `<info><update version="...">`, unless the base version had none either, as our own books don't. |
 | Increased | `version` on the PR branch must be **strictly greater** than on the base branch (numeric tuple comparison; any bump is allowed, not only +1 on the last segment). |
 
 New files in the PR, or existing `.xml` files only newly linked from an index, do not require a version bump by this script.
