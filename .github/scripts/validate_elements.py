@@ -12,7 +12,7 @@ from dataclasses import dataclass
 from pathlib import Path, PurePosixPath
 
 
-DEFAULT_URL_PREFIX = "https://raw.githubusercontent.com/AuroraLegacy/elements/master/"
+DEFAULT_URL_PREFIX = "https://raw.githubusercontent.com/XplosiveP3nguin/DnD-Build-Content-Repo/master/"
 ELEMENTS_SUFFIXES = (".index", ".xml")
 
 
