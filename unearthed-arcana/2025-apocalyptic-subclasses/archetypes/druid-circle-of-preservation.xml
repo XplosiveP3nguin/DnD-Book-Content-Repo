@@ -88,6 +88,14 @@
 		<sheet alt="Improved Preservation">
 			<description>In your Preserved Land, you and allies add {{wisdom:modifier}} (minimum +1) to Constitution saves. An enemy the Cube moves onto, or that enters or ends its turn in it, makes a DC {{druid:spellcasting:dc}} Wisdom save (once per turn): 2d10 Radiant and Speed halved until the end of its next turn, or half damage only. [UA25APO]</description>
 		</sheet>
+		<rules>
+			<stat name="improved preservation:bonus" value="1" bonus="base" />
+			<stat name="improved preservation:bonus" value="wisdom:modifier" bonus="base" />
+		</rules>
+		<app>
+			<switch name="Fortify Protectors" minutes="1" roll="{{improved preservation:bonus}}" on="Constitution saves">While you are in your Preserved Land’s Cube.</switch>
+			<also name="Reject Desecrators" dice="2d10" type="radiant" gives="damage">An enemy’s Wisdom save, once per turn. Half on a success; on a failure its Speed is halved too.</also>
+		</app>
 	</element>
 
 	<element name="Level 10: Facilitated Restoration" type="Archetype Feature" source="Unearthed Arcana 2025: Apocalyptic Subclasses" id="ID_UA25APO_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_PRESERVATION_FACILITATED_RESTORATION">

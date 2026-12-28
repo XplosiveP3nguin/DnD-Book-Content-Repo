@@ -35,6 +35,9 @@
 		<sheet>
 			<description>While raging without heavy armor: unarmed strikes deal 1d8, count as magical and have 10 ft. reach; after an Attack action with an unarmed strike and no shield, make another as a bonus action; you count as one size larger for grappling. Those who haven’t seen you change don’t recognise you. [GHPG]</description>
 		</sheet>
+		<app>
+			<weapon name="Unarmed Strike (Face of Rage)" dice="1d8" type="bludgeoning" properties="Reach" unarmed="true">Only while raging without heavy armor. It counts as magical, and without a shield you can make one more as a bonus action after attacking with one.</weapon>
+		</app>
 	</element>
 
 	<element name="Mask of Civility" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_FRACTURED_MASK_OF_CIVILITY">
@@ -57,6 +60,10 @@
 		<sheet>
 			<description>Not raging: resistance to psychic damage. Raging: resistance to all damage except psychic. [GHPG]</description>
 		</sheet>
+		<app>
+			<defence name="Brains and Brawn" resist="Psychic (while not raging)" />
+			<defence name="Brains and Brawn (raging)" resist="All damage except psychic" raging="true" />
+		</app>
 	</element>
 
 	<element name="Cunning and Brutal" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_FRACTURED_CUNNING_AND_BRUTAL">

@@ -229,6 +229,9 @@
 		<sheet>
 			<description>You don’t need to sleep, breathe or eat. You have resistance to bludgeoning, piercing and slashing damage from nonmagical attacks. [GHPG]</description>
 		</sheet>
+		<app>
+			<defence resist="Bludgeoning (nonmagical), Piercing (nonmagical), Slashing (nonmagical)" />
+		</app>
 	</element>
 
 	<element name="Light as Air" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_TRANSFORMATION_PRIMORDIAL_AURA_LIGHT_AS_AIR">
@@ -240,6 +243,9 @@
 		<sheet alt="Aura: Light as Air">
 			<description>You and friendly creatures within 10 ft. add {{constitution:modifier}} to Dexterity saves while you are conscious. [GHPG]</description>
 		</sheet>
+		<rules>
+			<stat name="dexterity:save:misc" value="constitution:modifier" />
+		</rules>
 	</element>
 
 	<element name="Forged in Fire" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_TRANSFORMATION_PRIMORDIAL_AURA_FORGED_IN_FIRE">
@@ -251,6 +257,9 @@
 		<sheet alt="Aura: Forged in Fire">
 			<description>Melee weapon attacks by you and friendly creatures within 10 ft. deal an extra {{constitution:modifier}} fire damage while you are conscious. [GHPG]</description>
 		</sheet>
+		<app>
+			<hit name="Forged in Fire" dice="{{constitution:modifier}}" type="fire" with="melee" always="true">While you are conscious.</hit>
+		</app>
 	</element>
 
 	<element name="Heart of Stone" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_TRANSFORMATION_PRIMORDIAL_AURA_HEART_OF_STONE">
@@ -262,6 +271,9 @@
 		<sheet alt="Aura: Heart of Stone">
 			<description>At the start of your turn, you and creatures of your choice within 10 ft. gain {{constitution:modifier}} temporary HP while you are conscious. While a creature has them and isn’t incapacitated, it can’t be moved or knocked prone against its will. [GHPG]</description>
 		</sheet>
+		<app>
+			<also dice="{{constitution:modifier}}" gives="temp-hp" to="self">At the start of each of your turns. Creatures of your choice within 10 feet gain them too.</also>
+		</app>
 	</element>
 
 	<element name="Spring of Life" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_TRANSFORMATION_PRIMORDIAL_AURA_SPRING_OF_LIFE">
@@ -326,6 +338,10 @@
 		<sheet>
 			<description>Creatures of your choice within 10 ft. have resistance to cold, fire, lightning and poison damage. [GHPG]</description>
 		</sheet>
+		<app>
+			<defence resist="Cold, Fire, Lightning, Poison" />
+			<also>Creatures of your choice within 10 feet of you have these resistances too.</also>
+		</app>
 	</element>
 
 	<element name="Energy Flow" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_TRANSFORMATION_PRIMORDIAL_ENERGY_FLOW">
@@ -374,6 +390,9 @@
 		<sheet alt="Flaw: Pull of Chaos">
 			<description>When you roll a natural 1 on a save against a spell or magical ability, you also take {{level:half}}d6 force damage, ignoring resistance and immunity. [GHPG]</description>
 		</sheet>
+		<app>
+			<also name="Pull of Chaos" dice="{{level:half}}d6" type="force">Damage to you, on a natural 1 on a save against a spell or magical ability. It ignores resistance and immunity.</also>
+		</app>
 	</element>
 
 	<element name="Transformation Level 2" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_TRANSFORMATION_PRIMORDIAL_LEVEL_2">

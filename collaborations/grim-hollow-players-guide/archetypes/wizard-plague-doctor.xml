@@ -52,6 +52,9 @@
 			<description>Craft with a slot and no spell: the drinker regains 1d8 HP per slot level, and a slot of 3rd level or higher also ends all diseases. [GHPG]</description>
 			<description level="14">Craft with a slot and no spell: the drinker regains 1d8 HP per slot level + 2d8, and a slot of 3rd level or higher also ends all diseases. [GHPG]</description>
 		</sheet>
+		<app>
+			<also name="Good Medicine, for each slot level" dice="1d8" gives="healing">For whoever drinks it. Roll it once for each level of the slot.</also>
+		</app>
 	</element>
 
 	<element name="Bad Medicine" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_WIZARD_PLAGUE_DOCTOR_BAD_MEDICINE">
@@ -64,6 +67,10 @@
 		<sheet action="Action">
 			<description>Throw a dose at a point within 30 ft. Creatures within 10 ft. of it make a DC {{wizard:spellcasting:dc}} Constitution save or suffer its effects for 1 minute (action to repeat). One effect per slot level: poisoned; half speed; +1d4 necrotic on first damage each turn; 1d6 poison per action, bonus action or reaction; acid damage equal to slot level at the start of turns. [GHPG]</description>
 		</sheet>
+		<app>
+			<also name="Bad Medicine: first damage each turn" dice="1d4" type="necrotic" gives="damage" />
+			<also name="Bad Medicine: each action, bonus action or reaction" dice="1d6" type="poison" gives="damage" />
+		</app>
 	</element>
 
 	<element name="Breathe It In" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_WIZARD_PLAGUE_DOCTOR_BREATHE_IT_IN">
@@ -74,6 +81,11 @@
 		<sheet>
 			<description>After you take necrotic or poison damage, gain that many temporary HP. Immune to disease. Advantage on saves against being poisoned. [GHPG]</description>
 		</sheet>
+		<app>
+			<advantage on="saves" when="against being poisoned" />
+			<defence immune="Disease" />
+			<also>After you take necrotic or poison damage, gain temporary hit points equal to the damage.</also>
+		</app>
 	</element>
 
 	<element name="Medicinal Master" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_WIZARD_PLAGUE_DOCTOR_MEDICINAL_MASTER">
@@ -84,5 +96,9 @@
 		<sheet>
 			<description>Roll an extra 2d8 for Good Medicine’s healing or Bad Medicine’s necrotic damage. [GHPG]</description>
 		</sheet>
+		<app>
+			<also beside="Good Medicine" dice="2d8" gives="healing" />
+			<also beside="Bad Medicine" dice="2d8" type="necrotic" gives="damage" />
+		</app>
 	</element>
 </elements>

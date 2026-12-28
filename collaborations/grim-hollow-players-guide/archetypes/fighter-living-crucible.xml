@@ -116,6 +116,9 @@
 		<sheet>
 			<description>For 1 minute, your speed increases by 10 feet and your jump distances triple. [GHPG]</description>
 		</sheet>
+		<app>
+			<switch minutes="1" speed="10">Your jump distances triple.</switch>
+		</app>
 	</element>
 
 	<element name="Allsense Injection" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_FIGHTER_LIVING_CRUCIBLE_COMPOUND_ALLSENSE_INJECTION">
@@ -152,6 +155,9 @@
 		<sheet>
 			<description>For 10 minutes, you have advantage on Strength checks and Strength saves. [GHPG]</description>
 		</sheet>
+		<app>
+			<switch minutes="10" advantage="Strength checks, Strength saves" />
+		</app>
 	</element>
 
 	<element name="Draught of Cat’s Grace" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_FIGHTER_LIVING_CRUCIBLE_COMPOUND_DRAUGHT_OF_CATS_GRACE">
@@ -164,6 +170,9 @@
 		<sheet>
 			<description>For 10 minutes, you have advantage on Dexterity checks and Dexterity saves. [GHPG]</description>
 		</sheet>
+		<app>
+			<switch minutes="10" advantage="Dexterity checks, Dexterity saves" />
+		</app>
 	</element>
 
 	<element name="Draught of Bear’s Endurance" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_FIGHTER_LIVING_CRUCIBLE_COMPOUND_DRAUGHT_OF_BEARS_ENDURANCE">
@@ -176,6 +185,9 @@
 		<sheet>
 			<description>For 10 minutes, you have advantage on Constitution checks and Constitution saves. [GHPG]</description>
 		</sheet>
+		<app>
+			<switch minutes="10" advantage="Constitution checks, Constitution saves" />
+		</app>
 	</element>
 
 	<element name="Draught of Fox’s Cunning" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_FIGHTER_LIVING_CRUCIBLE_COMPOUND_DRAUGHT_OF_FOXS_CUNNING">
@@ -188,6 +200,9 @@
 		<sheet>
 			<description>For 10 minutes, you have advantage on Intelligence checks and Intelligence saves. [GHPG]</description>
 		</sheet>
+		<app>
+			<switch minutes="10" advantage="Intelligence checks, Intelligence saves" />
+		</app>
 	</element>
 
 	<element name="Draught of Owl’s Wisdom" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_FIGHTER_LIVING_CRUCIBLE_COMPOUND_DRAUGHT_OF_OWLS_WISDOM">
@@ -200,6 +215,9 @@
 		<sheet>
 			<description>For 10 minutes, you have advantage on Wisdom checks and Wisdom saves. [GHPG]</description>
 		</sheet>
+		<app>
+			<switch minutes="10" advantage="Wisdom checks, Wisdom saves" />
+		</app>
 	</element>
 
 	<element name="Draught of Eagle’s Splendor" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_FIGHTER_LIVING_CRUCIBLE_COMPOUND_DRAUGHT_OF_EAGLES_SPLENDOR">
@@ -212,6 +230,9 @@
 		<sheet>
 			<description>For 10 minutes, you have advantage on Charisma checks and Charisma saves. [GHPG]</description>
 		</sheet>
+		<app>
+			<switch minutes="10" advantage="Charisma checks, Charisma saves" />
+		</app>
 	</element>
 
 	<element name="Elfsight Oil" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_FIGHTER_LIVING_CRUCIBLE_COMPOUND_ELFSIGHT_OIL">
@@ -224,6 +245,9 @@
 		<sheet>
 			<description>For 8 hours, you have darkvision out to 120 feet. [GHPG]</description>
 		</sheet>
+		<app>
+			<switch minutes="480" darkvision="120" />
+		</app>
 	</element>
 
 	<element name="Fleshknit Phosphate" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_FIGHTER_LIVING_CRUCIBLE_COMPOUND_FLESHKNIT_PHOSPHATE">
@@ -236,6 +260,9 @@
 		<sheet>
 			<description>For 1 minute, regain {{proficiency}} HP at the start of each of your turns if you have at least 1 HP. [GHPG]</description>
 		</sheet>
+		<app>
+			<switch minutes="1" turn-heal="proficiency">Only while you have at least 1 hit point.</switch>
+		</app>
 	</element>
 
 	<element name="Ironmind Injection" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_FIGHTER_LIVING_CRUCIBLE_COMPOUND_IRONMIND_INJECTION">
@@ -248,6 +275,9 @@
 		<sheet>
 			<description>For 1 hour, you have advantage on saves against being charmed or frightened. [GHPG]</description>
 		</sheet>
+		<app>
+			<switch minutes="60">You have advantage on saves against being charmed or frightened.</switch>
+		</app>
 	</element>
 
 	<element name="Liquid Courage" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_FIGHTER_LIVING_CRUCIBLE_COMPOUND_LIQUID_COURAGE">
@@ -265,6 +295,9 @@
 			<stat name="liquid courage:thp" value="level:fighter" />
 			<stat name="liquid courage:thp" value="level:fighter" />
 		</rules>
+		<app>
+			<switch minutes="1" temp-hp="liquid courage:thp">Any temporary hit points left after 1 minute are lost.</switch>
+		</app>
 	</element>
 
 	<element name="Liquid Rage" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_FIGHTER_LIVING_CRUCIBLE_COMPOUND_LIQUID_RAGE">
@@ -277,6 +310,9 @@
 		<sheet>
 			<description>For 1 minute, your weapon attacks deal an extra 1d4 damage. [GHPG]</description>
 		</sheet>
+		<app>
+			<switch minutes="1" damage="1d4" damage-with="weapons" />
+		</app>
 	</element>
 
 	<element name="Presto Powder" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_FIGHTER_LIVING_CRUCIBLE_COMPOUND_PRESTO_POWDER">
@@ -289,6 +325,9 @@
 		<sheet>
 			<description>For 10 minutes, you have advantage on initiative rolls, and you can Dash or Disengage as a bonus action on each of your turns. [GHPG]</description>
 		</sheet>
+		<app>
+			<switch minutes="10" advantage="initiative">You can Dash or Disengage as a bonus action on each of your turns.</switch>
+		</app>
 	</element>
 
 	<element name="Spellshine Ointment" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_FIGHTER_LIVING_CRUCIBLE_COMPOUND_SPELLSHINE_OINTMENT">
@@ -301,6 +340,9 @@
 		<sheet>
 			<description>For 1 minute, you have resistance to damage from spells. [GHPG]</description>
 		</sheet>
+		<app>
+			<switch minutes="1" resist="Damage from spells" />
+		</app>
 	</element>
 
 	<element name="Steelskin Ointment" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_FIGHTER_LIVING_CRUCIBLE_COMPOUND_STEELSKIN_OINTMENT">
@@ -313,6 +355,9 @@
 		<sheet>
 			<description>For 1 minute, you have resistance to bludgeoning, piercing and slashing damage. [GHPG]</description>
 		</sheet>
+		<app>
+			<switch minutes="1" resist="Bludgeoning, Piercing, Slashing" />
+		</app>
 	</element>
 
 	<element name="Tenmen Tincture" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_FIGHTER_LIVING_CRUCIBLE_COMPOUND_TENMEN_TINCTURE">

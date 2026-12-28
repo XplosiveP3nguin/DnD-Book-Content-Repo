@@ -79,6 +79,11 @@
 		<sheet alt="Organic Weapons" action="Magic Action">
 			<description>Reshape your free hand (also possible as part of the Attack action). You can use Intelligence for attack and damage. Bone Blade: Finesse, 1d8+{{intelligence:modifier}} Piercing, Advantage if an ally that isn’t Incapacitated is within 5 ft. of the target. Flesh Maul: 1d10+{{intelligence:modifier}} Bludgeoning, target has Disadvantage on its next Str or Con save before the start of its next turn. Viscera Launcher: range 30/90 ft., 1d6+{{intelligence:modifier}} Acid, +1d6 Acid once on each of your turns. [UA25PSI]</description>
 		</sheet>
+		<app>
+			<weapon name="Bone Blade" dice="1d8" type="piercing" ability="intelligence" properties="Finesse">You have Advantage if an ally who isn’t Incapacitated is within 5 feet of the target.</weapon>
+			<weapon name="Flesh Maul" dice="1d10" type="bludgeoning" ability="intelligence">The target has Disadvantage on its next Strength or Constitution save before its next turn starts.</weapon>
+			<weapon name="Viscera Launcher" dice="1d6" type="acid" ability="intelligence" range="30/90" extra="1d6" extra-type="acid" extra-when="Once on each of your turns." />
+		</app>
 	</element>
 
 	<element name="Level 6: Extra Attack" type="Archetype Feature" source="Unearthed Arcana 2025: Psion" id="ID_UA25PSI_ARCHETYPE_FEATURE_PSION_METAMORPH_EXTRA_ATTACK">
@@ -108,7 +113,7 @@
 
 	<element name="Level 10: Improved Mutable Form" type="Archetype Feature" source="Unearthed Arcana 2025: Psion" id="ID_UA25PSI_ARCHETYPE_FEATURE_PSION_METAMORPH_IMPROVED_MUTABLE_FORM">
 		<description>
-			<p>Your Mutable Form now lasts 10 minutes. Each time you use it, choose one of these benefits, which lasts as long as it does.</p>
+			<p>Your Mutable Form now lasts 10 minutes. Each time you use it, choose one of these benefits, for the duration.</p>
 			<p class="indent"><b><i>Stony Epidermis.</i></b> You have Advantage on Constitution saves to keep Concentration. Choose Acid, Bludgeoning, Cold, Fire, Lightning, Piercing, Poison, Slashing, or Thunder damage. You have Resistance to it.</p>
 			<p class="indent"><b><i>Superior Stride.</i></b> If you aren’t wearing armor, you can Dash as a Bonus Action, and you have a Climb Speed and a Swim Speed equal to your Speed.</p>
 			<p class="indent"><b><i>Unnatural Flexibility.</i></b> You gain a +1 bonus to AC. You and the gear you wear or carry can fit through a gap 1 inch wide, and 5 feet of movement gets you out of nonmagical restraints or the Grappled condition.</p>
@@ -117,6 +122,11 @@
 		<sheet alt="Improved Mutable Form">
 			<description>When you use Mutable Form, pick one for its duration. Stony Epidermis: Advantage on Con saves for Concentration, and Resistance to Acid, Bludgeoning, Cold, Fire, Lightning, Piercing, Poison, Slashing, or Thunder. Superior Stride: while unarmored, Dash as a Bonus Action, and Climb and Swim Speeds equal your Speed. Unnatural Flexibility: +1 AC, move through 1-inch gaps, and spend 5 ft. of movement to escape nonmagical restraints or Grappled. [UA25PSI]</description>
 		</sheet>
+		<app>
+			<switch name="Stony Epidermis" minutes="10" advantage="concentration saves" resist="The damage type you chose">Choose Acid, Bludgeoning, Cold, Fire, Lightning, Piercing, Poison, Slashing or Thunder when you use Mutable Form.</switch>
+			<switch name="Superior Stride" minutes="10" swim="true">Only without armor. You also have a Climb Speed equal to your Speed, and can Dash as a Bonus Action.</switch>
+			<switch name="Unnatural Flexibility" minutes="10" ac="1">You fit through a gap 1 inch wide, and 5 feet of movement gets you out of nonmagical restraints or a grapple.</switch>
+		</app>
 	</element>
 
 	<element name="Level 14: Life-Bending Weapons" type="Archetype Feature" source="Unearthed Arcana 2025: Psion" id="ID_UA25PSI_ARCHETYPE_FEATURE_PSION_METAMORPH_LIFE_BENDING_WEAPONS">

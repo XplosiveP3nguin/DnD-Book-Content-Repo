@@ -59,6 +59,9 @@
 		<sheet alt="Vermin Companions">
 			<description>Wild Companion can summon a Swarm of Bats, Piranhas, or Rats. A creature whose space it ends its turn in takes 1d10 Piercing damage (you can exempt creatures). A 5-ft. Emanation around it is Difficult Terrain for enemies. [DROPS]</description>
 		</sheet>
+		<app>
+			<also name="Biting Menace" dice="1d10" type="piercing" gives="damage">When the swarm ends its turn in another creature’s space. You can exempt creatures.</also>
+		</app>
 	</element>
 
 	<element name="Level 6: Strengthened Swarm" type="Archetype Feature" source="D&amp;D Beyond Drops" id="ID_DROPS_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_VERMIN_STRENGTHENED_SWARM">
@@ -101,5 +104,8 @@
 		<sheet alt="Vermin Dominion">
 			<description>A target damaged by Biting Menace makes a Strength save (your spell save DC) or falls Prone. While Vermin Protectors is active, you have Resistance to Bludgeoning, Piercing, and Slashing damage. [DROPS]</description>
 		</sheet>
+		<app>
+			<switch name="Swarm Defense" minutes="10" resist="Bludgeoning, Piercing, Slashing">While Vermin Protectors is active and your familiar has a swarm form.</switch>
+		</app>
 	</element>
 </elements>

@@ -1,0 +1,395 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Vampire Transformation</name>
+		<description>Personal-use content for Grim Hollow: The Campaign Guide. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Blood Fury" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_VAMPIRE_BLOOD_FURY">
+		<description>
+			<p>When you deal damage in combat with an unarmed strike or weapon to a creature that can bleed and isn’t undead or a construct, you gain 1 Fury Point (FP). You can hold up to 4, and lose them all when you finish a short or long rest. You can spend them on these abilities.</p>
+			<p class="indent"><b><i>Fanged Bite (1 FP).</i></b> Right after you take the Attack action on your turn, you can bite as a bonus action, using Strength or Dexterity. A hit deals 1d4 + that modifier piercing damage, and the target must succeed on a Constitution save or take 2d6 necrotic damage, which heals you by the same amount. The bite earns 1 FP as usual, or 3 FP if it reduces a Medium or smaller humanoid to 0 hit points.</p>
+			<p class="indent"><b><i>Calculated Strike (1 FP).</i></b> When you hit with a melee weapon attack, before damage is dealt, you can add 1d6 damage of the weapon’s type. That attack earns no FP.</p>
+			<p class="indent"><b><i>Vampiric Mist (2 FP).</i></b> As a bonus action, you teleport up to 30 feet to a free space you can see.</p>
+			<p class="indent"><b><i>Unearthly Reflexes (1 FP).</i></b> After you roll a Dexterity save but before you know the result, you can use your reaction to take half damage on a failure and none on a success.</p>
+			<p class="indent"><b><i>Deathly Horror (3 FP).</i></b> As a bonus action, you show a ghastly glimpse of your true form. A creature of your choice within 30 feet must succeed on a Wisdom save or be frightened of you for 1 minute, repeating the save at the end of each of its turns. A creature that succeeds is immune for 24 hours.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 70</i></p>
+		</description>
+		<sheet>
+			<description>Gain 1 FP (maximum 4) when you deal weapon or unarmed damage to a creature that bleeds. DC {{vampire transformation:dc}}. Fanged Bite (1): bonus action after Attack, 1d4 piercing, Con save or 2d6 necrotic and you heal that much. Calculated Strike (1): +1d6 on a melee hit. Vampiric Mist (2): bonus action, teleport 30 ft. Unearthly Reflexes (1): reaction, evasion on a Dexterity save. Deathly Horror (3): bonus action, Wisdom save or frightened for 1 minute. [GHCG]</description>
+		</sheet>
+		<app>
+			<also>Keep count of your Fury Points yourself, up to 4. They are gone after a short or long rest.</also>
+			<weapon name="Fanged Bite" dice="1d4" type="piercing" properties="Finesse" extra="2d6" extra-type="necrotic" extra-when="If the target fails a Constitution save. You regain as many hit points.">1 Fury Point, as a bonus action right after you take the Attack action.</weapon>
+			<hit name="Calculated Strike" dice="1d6" with="melee">1 Fury Point, of the weapon’s damage type. This attack earns no Fury Point.</hit>
+		</app>
+	</element>
+
+	<element name="Dexterity +2" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_VAMPIRE_DEXTERITY_PLUS_2">
+		<compendium display="false" />
+		<description>
+			<p>Your Dexterity score increases by 2.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 71</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="dexterity" value="2" alt="Undead Form" />
+		</rules>
+	</element>
+
+	<element name="Dexterity +1" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_VAMPIRE_DEXTERITY_PLUS_1">
+		<compendium display="false" />
+		<description>
+			<p>Your Dexterity score increases by 1.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 71</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="dexterity" value="1" alt="Undead Form" />
+		</rules>
+	</element>
+
+	<element name="No Dexterity Increase" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_VAMPIRE_DEXTERITY_PLUS_0">
+		<compendium display="false" />
+		<description>
+			<p>Your Dexterity is already 16 or higher, so Undead Form doesn’t raise it.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 71</i></p>
+		</description>
+		<sheet display="false" />
+	</element>
+
+	<element name="Charisma +1" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_VAMPIRE_CHARISMA_PLUS_1">
+		<compendium display="false" />
+		<description>
+			<p>Your Charisma score increases by 1.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 71</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="charisma" value="1" alt="Undead Form" />
+		</rules>
+	</element>
+
+	<element name="No Charisma Increase" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_VAMPIRE_CHARISMA_PLUS_0">
+		<compendium display="false" />
+		<description>
+			<p>Your Charisma is already 16 or higher, so Undead Form doesn’t raise it.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 71</i></p>
+		</description>
+		<sheet display="false" />
+	</element>
+
+	<element name="Undead Form" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_VAMPIRE_UNDEAD_FORM">
+		<description>
+			<p>Your Dexterity increases by 2 and your Charisma by 1, but neither can go above 16 this way. Your creature type becomes undead. Effects that work only on undead of a certain CR don’t affect you.</p>
+			<p class="indent">When a spell or ability other than your own would heal you, you gain that many temporary hit points instead. If you fall unconscious at 0 hit points, healing only stabilizes you, leaving you unconscious at 1 hit point.</p>
+			<p class="indent">You can’t die of old age and don’t need air, food or drink, but you must feed on blood.</p>
+			<p class="indent"><b><i>Feeding.</i></b> As an action, you can make an unarmed bite attack against an unconscious, restrained or charmed humanoid, draining 1 pint of blood. This doesn’t wake it or end any spell. It leaves a bite mark and a level of exhaustion that only <i>Greater Restoration</i> removes. If you don’t feed in time, then the next time you sleep or enter a trance you attack all nearby living creatures in a frenzy, under the GM’s control. The frenzy lasts until you have drained one to death, after which you fall unconscious for 4 hours.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 71</i></p>
+			<div class="reference"><div element="ID_PHB_SPELL_GREATER_RESTORATION" /></div>
+		</description>
+		<sheet>
+			<description>You are undead. Healing from others gives you temporary HP instead. If you are unconscious at 0 HP, healing only stabilizes you at 1 HP. You don’t need air, food or drink. Action: bite an unconscious, restrained or charmed humanoid to feed. [GHCG]</description>
+		</sheet>
+		<rules>
+			<select type="Racial Trait" name="Dexterity Increase, to a maximum of 16 (Vampire)" supports="ID_GHCG_TRANSFORMATION_VAMPIRE_DEXTERITY_PLUS_2|ID_GHCG_TRANSFORMATION_VAMPIRE_DEXTERITY_PLUS_1|ID_GHCG_TRANSFORMATION_VAMPIRE_DEXTERITY_PLUS_0" default="ID_GHCG_TRANSFORMATION_VAMPIRE_DEXTERITY_PLUS_2" />
+			<select type="Racial Trait" name="Charisma Increase, to a maximum of 16 (Vampire)" supports="ID_GHCG_TRANSFORMATION_VAMPIRE_CHARISMA_PLUS_1|ID_GHCG_TRANSFORMATION_VAMPIRE_CHARISMA_PLUS_0" default="ID_GHCG_TRANSFORMATION_VAMPIRE_CHARISMA_PLUS_1" />
+		</rules>
+	</element>
+
+	<element name="The Sanguine Curse (Flaw)" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_VAMPIRE_THE_SANGUINE_CURSE_FLAW">
+		<description>
+			<ul><li>You can’t enter a residence you don’t own unless an occupant invites you. If you are forced into one, you take 1d10 psychic damage at the start of each of your turns there.</li><li>You gain darkvision out to 60 feet if you don’t have it.</li><li>In sunlight, you have disadvantage on attack rolls and ability checks.</li><li>You must feed every 7 days.</li></ul>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 71</i></p>
+		</description>
+		<sheet alt="Flaw: The Sanguine Curse">
+			<description>You can’t enter a residence uninvited (1d10 psychic damage each turn if forced in). In sunlight, you have disadvantage on attack rolls and ability checks. Feed every 7 days (every 3 from transformation level 3). [GHCG]</description>
+		</sheet>
+		<rules>
+			<grant type="Vision" id="ID_VISION_DARKVISION" />
+		</rules>
+		<app>
+			<also name="Uninvited" dice="1d10" type="psychic">Damage to you at the start of each of your turns in a residence you were forced into without an invitation.</also>
+			<switch name="In sunlight" harmful="true" disadvantage="attacks, checks">While you are in sunlight.</switch>
+		</app>
+	</element>
+
+	<element name="Dread Knight Combat Training" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_VAMPIRE_DREAD_KNIGHT_COMBAT_TRAINING">
+		<supports>GHPG Vampire Boon 2</supports>
+		<description>
+			<p>As a bonus action, you can enter, leave or change a combat stance.</p>
+			<p class="indent"><b><i>Offensive.</i></b> Your melee weapon deals extra damage equal to your current Fury Points (minimum of 1).</p>
+			<p class="indent"><b><i>Defensive.</i></b> You gain a bonus to AC equal to half your current Fury Points (minimum of 1).</p>
+			<p class="indent"><b><i>Accuracy.</i></b> You gain a bonus to weapon attack rolls equal to half your current Fury Points (minimum of 1).</p>
+			<p class="indent">You can also use Dexterity instead of Strength for attack and damage rolls with any melee weapon that deals slashing damage.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 71</i></p>
+		</description>
+		<sheet action="Bonus Action">
+			<description>Enter, change or leave a stance. Offensive: + your FP to melee weapon damage. Defensive: + half your FP to AC. Accuracy: + half your FP to weapon attack rolls (minimum of 1 each). You can use Dexterity with slashing melee weapons. [GHCG]</description>
+		</sheet>
+		<app>
+			<switch name="Offensive stance (1 Fury)" weapon-damage="1">With melee weapons only. With 0 or 1 Fury Point.</switch>
+			<switch name="Offensive stance (2 Fury)" weapon-damage="2">With melee weapons only. With 2 Fury Points.</switch>
+			<switch name="Offensive stance (3 Fury)" weapon-damage="3">With melee weapons only. With 3 Fury Points.</switch>
+			<switch name="Offensive stance (4 Fury)" weapon-damage="4">With melee weapons only. With 4 Fury Points.</switch>
+			<switch name="Defensive stance (up to 3 Fury)" ac="1" />
+			<switch name="Defensive stance (4 Fury)" ac="2" />
+			<switch name="Accuracy stance (up to 3 Fury)" weapon-attack="1" />
+			<switch name="Accuracy stance (4 Fury)" weapon-attack="2" />
+			<attack ability="dexterity" with="Battleaxe, Glaive, Greataxe, Greatsword, Halberd, Handaxe, Longsword, Scimitar, Sickle, Whip" />
+		</app>
+	</element>
+
+	<element name="Sanguine Magic" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_VAMPIRE_SANGUINE_MAGIC">
+		<supports>GHPG Vampire Boon 2</supports>
+		<description>
+			<p><b><i>Prerequisite.</i></b> The ability to cast spells</p>
+			<p class="indent">When you deal damage with a spell or cantrip, you gain 1 Fury Point, no more than once per turn, and you can change its damage to necrotic. You also gain these Blood Fury abilities.</p>
+			<p class="indent"><b><i>Cast in Blood (1 FP).</i></b> The next time you cast a damaging cantrip, you can add your Charisma modifier to the damage.</p>
+			<p class="indent"><b><i>Sanguine Spellbinding (3 FP).</i></b> The next creature to make a Charisma, Intelligence or Wisdom save against a spell of yours has disadvantage. If the spell affects several creatures, you choose which one.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 72</i></p>
+		</description>
+		<sheet>
+			<description>Your spells and cantrips can deal necrotic damage instead, and dealing damage with one earns 1 FP (once per turn). Cast in Blood (1 FP): +{{charisma:modifier}} to a cantrip’s damage. Sanguine Spellbinding (3 FP): one creature has disadvantage on its next Intelligence, Wisdom or Charisma save against your spell. [GHCG]</description>
+		</sheet>
+		<app>
+			<also name="Cast in Blood" beside="cantrip spells" dice="{{charisma:modifier}}" gives="damage">1 Fury Point, for a cantrip that deals damage.</also>
+			<also name="Sanguine Spellbinding">3 Fury Points: the next creature to make a Charisma, Intelligence or Wisdom save against a spell of yours has disadvantage.</also>
+		</app>
+	</element>
+
+	<element name="Shapechanger" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_VAMPIRE_SHAPECHANGER">
+		<supports>GHPG Vampire Boon 2</supports>
+		<description>
+			<p>As an action, you can become a Tiny bat, turn to mist, or return to your normal form. Armor you wear and objects you hold merge into the form or fall to the ground (the GM decides). If you fall unconscious, you return to your vampire form.</p>
+			<p class="indent"><b><i>Bat.</i></b> Your walking speed is 5 feet and your fly speed 30 feet, and you can’t speak. Sunlight gives you disadvantage on attack rolls and ability checks but doesn’t damage you.</p>
+			<p class="indent"><b><i>Mist.</i></b> You have a fly speed of 20 feet, can hover, and can enter and stop in a hostile creature’s space. You can pass through any gap air can, but not through liquid, and this doesn’t let you cross running water. You can’t take actions, speak or handle objects. You have advantage on Strength, Dexterity and Constitution saves and are immune to all nonmagical damage except from sunlight.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 72</i></p>
+		</description>
+		<sheet action="Action">
+			<description>Become a Tiny bat (walk 5 ft., fly 30 ft., no sunlight damage), mist (fly 20 ft., hover, pass through gaps, no actions, immune to nonmagical damage except sunlight, advantage on Strength, Dexterity and Constitution saves) or your normal form. [GHCG]</description>
+		</sheet>
+	</element>
+
+	<element name="Hideous Appearance (Flaw)" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_VAMPIRE_HIDEOUS_APPEARANCE_FLAW">
+		<description>
+			<p>You have fangs and dry, pale skin marked by sunburn, and you cast no reflection. You can hide this by concentrating on how you looked in life. Your true form shows itself when you concentrate on a spell, fall unconscious, enter hallowed ground, take damage from sunlight or free-flowing water, or choose to reveal it. In moments of great stress, the GM can call for a Constitution save, at a DC of their choice, to keep up the disguise.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 72</i></p>
+		</description>
+		<sheet alt="Flaw: Hideous Appearance">
+			<description>Hiding your true form takes concentration. It shows if you concentrate on a spell, fall unconscious, enter hallowed ground, take damage from sunlight or running water, or choose to reveal it. You have no reflection. [GHCG]</description>
+		</sheet>
+	</element>
+
+	<element name="Cruel Riposte" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_VAMPIRE_CRUEL_RIPOSTE">
+		<supports>GHPG Vampire Boon 3</supports>
+		<description>
+			<p>When a creature within 5 feet attacks you, you can use your reaction to make a melee weapon attack against it. You can do this a number of times equal to your Dexterity modifier (minimum of 1) per long rest.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 73</i></p>
+		</description>
+		<sheet action="Reaction" usage="{{cruel riposte:uses}}/Long Rest">
+			<description>When a creature within 5 ft. attacks you, make a melee weapon attack against it. [GHCG]</description>
+		</sheet>
+		<rules>
+			<stat name="cruel riposte:uses" value="dexterity:modifier" bonus="base" />
+			<stat name="cruel riposte:uses" value="1" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Creatures of the Night" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_VAMPIRE_CREATURES_OF_THE_NIGHT">
+		<supports>GHPG Vampire Boon 3</supports>
+		<description>
+			<p>Once per long rest, while you aren’t in direct sunlight, you can call 2d4 <i>swarms of bats</i> or <i>swarms of rats</i>, or outdoors 2d4 <i>wolves</i> in place of the rats. They arrive at the end of your next turn within 30 feet, where the GM chooses. You control them, and they act right after you. They stay for 1 hour, until you die, or until you dismiss them as a bonus action.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 73</i></p>
+		</description>
+		<sheet usage="1/Long Rest">
+			<description>Not in direct sunlight: call 2d4 swarms of bats or rats (or wolves, outdoors). They arrive within 30 ft. at the end of your next turn, act right after you and stay for 1 hour. [GHCG]</description>
+		</sheet>
+	</element>
+
+	<element name="Captivating Glance" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_VAMPIRE_CAPTIVATING_GLANCE">
+		<supports>GHPG Vampire Boon 3</supports>
+		<description>
+			<p>You gain proficiency in Deception and Persuasion, or double your proficiency bonus for either one you already have. If you have or later gain double proficiency from another source, you have +2 to that skill instead.</p>
+			<p class="indent">Nothing can read your thoughts.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 73</i></p>
+		</description>
+		<sheet>
+			<description>Your thoughts can’t be read by any means. If you have double proficiency in Deception or Persuasion from another source, add +2 to it. [GHCG]</description>
+		</sheet>
+		<rules>
+			<grant type="Grants" id="ID_INTERNAL_GRANTS_PROFICIENCY_SKILL_OR_DOUBLE_DECEPTION" />
+			<grant type="Grants" id="ID_INTERNAL_GRANTS_PROFICIENCY_SKILL_OR_DOUBLE_PERSUASION" />
+		</rules>
+	</element>
+
+	<element name="Greater Sanguine Curse (Flaw)" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_VAMPIRE_GREATER_SANGUINE_CURSE_FLAW">
+		<description>
+			<ul><li>Ending your turn in running water deals you 1d10 acid damage.</li><li>Your darkvision now reaches 120 feet.</li><li>Starting your turn in sunlight deals you 1d10 radiant damage.</li><li>You must feed every 3 days.</li></ul>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 73</i></p>
+		</description>
+		<sheet alt="Flaw: Greater Sanguine Curse">
+			<description>You take 1d10 acid damage if you end your turn in running water, and 1d10 radiant damage if you start it in sunlight. Feed every 3 days. [GHCG]</description>
+		</sheet>
+		<rules>
+			<grant type="Vision" id="ID_VISION_SUPERIORDARKVISION" />
+		</rules>
+		<app>
+			<also name="Running water" dice="1d10" type="acid">Damage to you if you end your turn in it.</also>
+			<also name="Sunlight" dice="1d10" type="radiant">Damage to you if you start your turn in it.</also>
+		</app>
+	</element>
+
+	<element name="Grim Executioner" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_VAMPIRE_GRIM_EXECUTIONER">
+		<supports>GHPG Vampire Boon 4</supports>
+		<requirements>ID_GHCG_TRANSFORMATION_VAMPIRE_DREAD_KNIGHT_COMBAT_TRAINING</requirements>
+		<description>
+			<p><b><i>Prerequisite.</i></b> Dread Knight Combat Training</p>
+			<p class="indent">When you score a critical hit with a melee or ranged weapon, a target with 50 hit points or fewer is killed outright. Any other target takes an extra 6d6 damage of the weapon’s type.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 73</i></p>
+		</description>
+		<sheet>
+			<description>Your weapon critical hits kill a target with 50 HP or fewer outright and deal +6d6 damage to any other. [GHCG]</description>
+		</sheet>
+		<app>
+			<also beside="critical hits" dice="6d6" gives="damage">Damage of the weapon’s type. A target with 50 hit points or fewer dies outright.</also>
+		</app>
+	</element>
+
+	<element name="Beguiler’s Entrancement" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_VAMPIRE_BEGUILERS_ENTRANCEMENT">
+		<supports>GHPG Vampire Boon 4</supports>
+		<requirements>ID_GHCG_TRANSFORMATION_VAMPIRE_CAPTIVATING_GLANCE</requirements>
+		<description>
+			<p><b><i>Prerequisite.</i></b> Captivating Glance</p>
+			<p class="indent">Once per long rest, you can use an action to charm an incapacitated humanoid for 24 hours, or until you use this on someone else. If you do this to the same humanoid for 30 days in a row, it is charmed permanently, and you can then use this on another.</p>
+			<p class="indent">You can hold up to your Charisma modifier (minimum of 1) in thrall this way. If you ever exceed that, you lose them all. <i>Remove Curse</i> or similar magic ends the charm.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 74</i></p>
+			<div class="reference"><div element="ID_PHB_SPELL_REMOVE_CURSE" /></div>
+		</description>
+		<sheet action="Action" usage="1/Long Rest">
+			<description>Charm an incapacitated humanoid for 24 hours. After 30 days in a row, it is permanent. You can keep up to {{charisma:modifier}} permanently charmed (minimum of 1). [GHCG]</description>
+		</sheet>
+	</element>
+
+	<element name="Regenerate" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_VAMPIRE_REGENERATE">
+		<supports>GHPG Vampire Boon 4</supports>
+		<description>
+			<p>You regain 10 hit points at the start of your turn if you have at least 1 hit point and aren’t in sunlight or over running water. This doesn’t work on the turn after you take radiant damage or damage from holy water.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 74</i></p>
+		</description>
+		<sheet>
+			<description>Regain 10 HP at the start of your turn if you have at least 1 HP and aren’t in sunlight or over running water (not the turn after radiant or holy water damage). [GHCG]</description>
+		</sheet>
+	</element>
+
+	<element name="Stake to Heart (Flaw)" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_VAMPIRE_STAKE_TO_HEART_FLAW">
+		<description>
+			<p>If a creature attacks you with a wooden or silvered weapon and rolls a natural 20 while you have 50 hit points or fewer, the weapon lodges in your heart. You are paralyzed for 1 hour or until it is removed, whichever is longer.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 74</i></p>
+		</description>
+		<sheet alt="Flaw: Stake to Heart">
+			<description>A natural 20 with a wooden or silvered weapon while you have 50 HP or fewer paralyzes you for 1 hour or until it is removed, whichever is longer. [GHCG]</description>
+		</sheet>
+	</element>
+
+	<element name="Dexterity Save DC" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_VAMPIRE_SAVE_DC_DEXTERITY_SAVE_DC">
+		<compendium display="false" />
+		<description>
+			<p>Your Transformation Save DC uses your Dexterity modifier.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 70</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="vampire transformation:dc" value="dexterity:modifier" />
+		</rules>
+	</element>
+
+	<element name="Charisma Save DC" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_VAMPIRE_SAVE_DC_CHARISMA_SAVE_DC">
+		<compendium display="false" />
+		<description>
+			<p>Your Transformation Save DC uses your Charisma modifier.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 70</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="vampire transformation:dc" value="charisma:modifier" />
+		</rules>
+	</element>
+
+	<element name="Transformation Level 2" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_VAMPIRE_LEVEL_2">
+		<compendium display="false" />
+		<description>
+			<p>You reach transformation level 2 as a Vampire. Choose one new boon of this level, provided you meet its prerequisite. You also gain this level’s flaw.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 71</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="vampire transformation:level" value="1" />
+			<grant type="Racial Trait" id="ID_GHCG_TRANSFORMATION_VAMPIRE_HIDEOUS_APPEARANCE_FLAW" />
+			<select type="Racial Trait" name="Transformation Boon, Level 2 (Vampire)" supports="GHPG Vampire Boon 2" />
+		</rules>
+	</element>
+
+	<element name="Transformation Level 3" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_VAMPIRE_LEVEL_3">
+		<compendium display="false" />
+		<description>
+			<p>You reach transformation level 3 as a Vampire. Choose one new boon of this level or a lower one, provided you meet its prerequisite. You also gain this level’s flaw.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 73</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="vampire transformation:level" value="1" />
+			<grant type="Racial Trait" id="ID_GHCG_TRANSFORMATION_VAMPIRE_GREATER_SANGUINE_CURSE_FLAW" />
+			<select type="Racial Trait" name="Transformation Boon, Level 3 (Vampire)" supports="GHPG Vampire Boon 2||GHPG Vampire Boon 3" />
+		</rules>
+	</element>
+
+	<element name="Transformation Level 4" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_VAMPIRE_LEVEL_4">
+		<compendium display="false" />
+		<description>
+			<p>You reach transformation level 4 as a Vampire. Choose one new boon of this level or a lower one, provided you meet its prerequisite. You also gain this level’s flaw.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 73</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="vampire transformation:level" value="1" />
+			<grant type="Racial Trait" id="ID_GHCG_TRANSFORMATION_VAMPIRE_STAKE_TO_HEART_FLAW" />
+			<select type="Racial Trait" name="Transformation Boon, Level 4 (Vampire)" supports="GHPG Vampire Boon 2||GHPG Vampire Boon 3||GHPG Vampire Boon 4" />
+		</rules>
+	</element>
+
+	<element name="Vampire Transformation" type="Item" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_ITEM_VAMPIRE_TRANSFORMATION">
+		<description>
+			<p><i>Equip this item to begin the transformation, then make its choices. Pick “Transformation Level 2”, and later 3 and 4, as you reach them. It stays hidden from the inventory on the character sheet.</i></p>
+			<p class="indent">You caught the Sanguine Curse, died and rose again. The pleasures of life are gone, and only blood is left.</p>
+			<p class="indent"><b><i>Prerequisites.</i></b> Dexterity 13 or higher. You must have contracted the Sanguine Curse, from a vampire’s bite, an offer of its blood, the Sanguine Ritual, or another way your GM accepts.</p>
+			<p class="indent"><b><i>Transformation Save DC.</i></b> 8 + your proficiency bonus + your Dexterity or Charisma modifier.</p>
+			<p class="indent"><b><i>Leveling up.</i></b> You start with every level 1 boon and the level 1 flaw. Each further level needs a milestone agreed with your GM, such as founding a coven of vampire spawn, drinking a legendary monster’s blood, learning a Vampire Lord’s secrets, embracing your true form and losing the ability to hide it, or consuming an ancient vampire’s essence. Suggested character levels are 1–4 for transformation level 1, 5–10 for level 2, 11–16 for level 3, and 17–20 for level 4.</p>
+			<p class="indent"><b><i>Removal.</i></b> Treat it as a curse whose stage equals your transformation level, but cast <i>Regenerate</i> in place of <i>Remove Curse</i> along with the cure components. At level 4, or after more than a year, only <i>Wish</i> can cure it. If you die and are resurrected, the GM decides whether the transformation remains.</p>
+			<div element="ID_GHCG_TRANSFORMATION_VAMPIRE_BLOOD_FURY" />
+			<div element="ID_GHCG_TRANSFORMATION_VAMPIRE_UNDEAD_FORM" />
+			<div element="ID_GHCG_TRANSFORMATION_VAMPIRE_THE_SANGUINE_CURSE_FLAW" />
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 70</i></p>
+		</description>
+		<setters>
+			<set name="keywords">Grim Hollow, transformation, vampire</set>
+			<set name="category">Additional Feature</set>
+			<set name="slot">misc</set>
+			<set name="inventory-hidden">true</set>
+		</setters>
+		<rules>
+			<stat name="vampire transformation:level" value="1" />
+			<stat name="vampire transformation:dc" value="8" />
+			<stat name="vampire transformation:dc" value="proficiency" />
+			<select type="Racial Trait" name="Transformation Save DC Ability (Vampire)" supports="ID_GHCG_TRANSFORMATION_VAMPIRE_SAVE_DC_DEXTERITY_SAVE_DC|ID_GHCG_TRANSFORMATION_VAMPIRE_SAVE_DC_CHARISMA_SAVE_DC" />
+			<grant type="Racial Trait" id="ID_GHCG_TRANSFORMATION_VAMPIRE_BLOOD_FURY" />
+			<grant type="Racial Trait" id="ID_GHCG_TRANSFORMATION_VAMPIRE_UNDEAD_FORM" />
+			<grant type="Racial Trait" id="ID_GHCG_TRANSFORMATION_VAMPIRE_THE_SANGUINE_CURSE_FLAW" />
+			<grant type="Vision" id="ID_VISION_DARKVISION" />
+			<grant type="Vision" id="ID_VISION_SUPERIORDARKVISION" requirements="ID_GHCG_TRANSFORMATION_VAMPIRE_LEVEL_3" />
+			<select type="Racial Trait" name="Transformation Level 2 (Vampire)" supports="ID_GHCG_TRANSFORMATION_VAMPIRE_LEVEL_2" optional="true" />
+			<select type="Racial Trait" name="Transformation Level 3 (Vampire)" supports="ID_GHCG_TRANSFORMATION_VAMPIRE_LEVEL_3" optional="true" requirements="ID_GHCG_TRANSFORMATION_VAMPIRE_LEVEL_2" />
+			<select type="Racial Trait" name="Transformation Level 4 (Vampire)" supports="ID_GHCG_TRANSFORMATION_VAMPIRE_LEVEL_4" optional="true" requirements="ID_GHCG_TRANSFORMATION_VAMPIRE_LEVEL_3" />
+		</rules>
+	</element>
+</elements>

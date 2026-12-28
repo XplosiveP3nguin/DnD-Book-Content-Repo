@@ -102,6 +102,11 @@
 		<sheet alt="Infernal Equipment">
 			<description>After a Short or Long Rest, choose Cold, Fire, or Necrotic: you resist it while wearing Heavy armor or wielding a Shield. Treat a 1 on your Infernal Wound Die as a 6. [UA26VOR]</description>
 		</sheet>
+		<app>
+			<switch name="Infernal Resilience: Cold" until="rest" resist="Cold">Until you choose again after a rest, while you wear Heavy armor or wield a Shield.</switch>
+			<switch name="Infernal Resilience: Fire" until="rest" resist="Fire">Until you choose again after a rest, while you wear Heavy armor or wield a Shield.</switch>
+			<switch name="Infernal Resilience: Necrotic" until="rest" resist="Necrotic">Until you choose again after a rest, while you wear Heavy armor or wield a Shield.</switch>
+		</app>
 	</element>
 
 	<element name="Level 10: Hellfire Surge" type="Archetype Feature" source="Unearthed Arcana 2026: Villainous Options Revisited" id="ID_UA26VOR_ARCHETYPE_FEATURE_FIGHTER_HELL_KNIGHT_HELLFIRE_SURGE">
@@ -134,5 +139,8 @@
 		<sheet alt="Infernal Bargain">
 			<description>Rolling three or more 6s on your Infernal Wound Die before the start of your next turn gives you Heroic Inspiration. Expend Heroic Inspiration to make a creature you can see within 120 ft. reroll the d20 of a D20 Test: if it then succeeds, regain a use of Indomitable or Second Wind; if it then fails, lose 3d6+{{level:fighter}} HP. [UA26VOR]</description>
 		</sheet>
+		<app>
+			<also name="Infernal Inspiration" dice="3d6+{{level:fighter}}">Hit Points you lose if the reroll makes the creature fail. If it makes it succeed, you regain a use of Indomitable or Second Wind.</also>
+		</app>
 	</element>
 </elements>

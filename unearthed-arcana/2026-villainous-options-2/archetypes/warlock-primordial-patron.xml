@@ -87,8 +87,11 @@
 			<p><i>Source: Unearthed Arcana 2026: Villainous Options 2, PDF p. 5</i></p>
 		</description>
 		<sheet alt="Primeval Protection">
-			<description>While in your Elemental Node, you have Immunity to {{primordial patron:damage}} damage. [UA26VO2]</description>
+			<description>You have Resistance to {{primordial patron:damage}} damage, or Immunity while in your Elemental Node. [UA26VO2]</description>
 		</sheet>
+		<app>
+			<defence resist="{{primordial patron:damage}}" immune="{{primordial patron:damage}} (in your Elemental Node)" />
+		</app>
 	</element>
 
 	<element name="Level 14: Elemental Harbinger" type="Archetype Feature" source="Unearthed Arcana 2026: Villainous Options 2" id="ID_UA26VO2_ARCHETYPE_FEATURE_WARLOCK_PRIMORDIAL_PATRON_ELEMENTAL_HARBINGER">

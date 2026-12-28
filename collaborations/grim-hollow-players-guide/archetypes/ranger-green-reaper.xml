@@ -94,6 +94,12 @@
 			<description level="13">Choose one effect per tier up to the slot’s level. Slot 1+: Attenuate (disadv. Str/Dex saves), Befuddled (no language, disadv. concentration) or Uncoordinated (no reactions, Dodge or Disengage). Slot 2+: Debilitate (no healing 1 min.), Potent (loses poison resistance 1 min.) or Suffer (+1d6 on first poison damage each turn, 1 min.). Slot 3+: Lingering (poisoned 10 min.; three DC {{ranger:spellcasting:dc}} Con saves end it) or Supernatural (beats poisoned immunity; 1 min., one save ends). Slot 4+: Flesh Eating (2d6 acid at start of turns), Insensate (blinded, deafened) or Paraplegia (speed 0, disadv. Dex saves). [GHPG]</description>
 			<description level="17">Choose one effect per tier up to the slot’s level. Slot 1+: Attenuate (disadv. Str/Dex saves), Befuddled (no language, disadv. concentration) or Uncoordinated (no reactions, Dodge or Disengage). Slot 2+: Debilitate (no healing 1 min.), Potent (loses poison resistance 1 min.) or Suffer (+1d6 on first poison damage each turn, 1 min.). Slot 3+: Lingering (poisoned 10 min.; three DC {{ranger:spellcasting:dc}} Con saves end it) or Supernatural (beats poisoned immunity; 1 min., one save ends). Slot 4+: Flesh Eating (2d6 acid at start of turns), Insensate (blinded, deafened) or Paraplegia (speed 0, disadv. Dex saves). Slot 5: Enhanced (one more level 4 effect and one more level 1 or 2 effect) or Stinging Application (+5d6 acid, necrotic or poison). [GHPG]</description>
 		</sheet>
+		<app>
+			<also name="Toxin Effects">Choose one effect from each list up to the level of the slot.</also>
+			<also name="Suffer" level="5" dice="1d6" type="poison" gives="damage">The first time it takes poison damage each turn.</also>
+			<also name="Flesh Eating" level="13" dice="2d6" type="acid" gives="damage">At the start of each of its turns while poisoned.</also>
+			<also name="Stinging Application" level="17" dice="5d6" type="acid, necrotic or poison" gives="damage">On the weapon attack that carried the toxin.</also>
+		</app>
 	</element>
 
 	<element name="Poison Control" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_RANGER_GREEN_REAPER_POISON_CONTROL">

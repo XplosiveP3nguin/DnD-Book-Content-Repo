@@ -17,6 +17,10 @@
 		<sheet>
 			<description>When you take the Disengage or Influence action, chosen creatures within 5 ft. have Advantage on their next ability check or save before the start of your next turn. A creature being Hostile doesn’t give you Disadvantage on Charisma (Persuasion) checks to influence it. [UA26VOR]</description>
 		</sheet>
+		<app>
+			<also name="Disarming Mien">Hostile creatures don’t give you Disadvantage on Persuasion checks to influence them.</also>
+			<also name="Parley">When you Disengage or Influence, creatures of your choice within 5 feet have Advantage on their next ability check or save before your next turn starts.</also>
+		</app>
 	</element>
 
 	<element name="Raised by Cultists" type="Feat" source="Unearthed Arcana 2026: Villainous Options Revisited" id="ID_UA26VOR_FEAT_RAISED_BY_CULTISTS">
@@ -46,6 +50,10 @@
 		<sheet action="Bonus Action">
 			<description>Set a Hunting Trap, adding {{proficiency}} to its save and escape DCs. You have Advantage on Investigation checks made with the Study action. Wisdom (Perception or Survival) checks while traveling: no Disadvantage at a Fast pace, Advantage at a Normal pace. [UA26VOR]</description>
 		</sheet>
+		<app>
+			<advantage on="Investigation" when="made as part of the Study action" />
+			<advantage on="Perception, Survival" when="while traveling at a Normal pace" />
+		</app>
 	</element>
 
 	<element name="Underhanded" type="Feat" source="Unearthed Arcana 2026: Villainous Options Revisited" id="ID_UA26VOR_FEAT_UNDERHANDED">

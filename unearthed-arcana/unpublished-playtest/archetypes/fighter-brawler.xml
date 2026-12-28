@@ -38,6 +38,10 @@
 			<description>Your Unarmed Strike deals 1d6 + {{strength:modifier}} damage, or 1d8 + {{strength:modifier}} if you hold no weapon or Shield. [UAPT]</description>
 			<description level="18">Your Unarmed Strike deals 1d8 + {{strength:modifier}} damage, or 1d10 + {{strength:modifier}} if you hold no weapon or Shield. [UAPT]</description>
 		</sheet>
+		<app>
+			<attack name="Unarmed Expert" ability="Strength" with="unarmed" dice="1d6" />
+			<attack name="Unarmed Expert" ability="Strength" with="unarmed" dice="1d8" level="18" />
+		</app>
 	</element>
 
 	<element name="Level 3: Improvised Expert" type="Archetype Feature" source="Unearthed Arcana: Unpublished Playtest Options" id="ID_UAPT_ARCHETYPE_FEATURE_FIGHTER_BRAWLER_IMPROVISED_EXPERT">
@@ -61,6 +65,9 @@
 		<sheet alt="Grappling Expert" action="Bonus Action">
 			<description>Make one Unarmed Strike using Grapple or Shove. At the start of each of your turns, deal 1d6 Bludgeoning damage to one creature Grappled by you. [UAPT]</description>
 		</sheet>
+		<app>
+			<also dice="1d6" type="bludgeoning" gives="damage">At the start of each of your turns, to one creature Grappled by you.</also>
+		</app>
 	</element>
 
 	<element name="Level 10: Dirty Fighting" type="Archetype Feature" source="Unearthed Arcana: Unpublished Playtest Options" id="ID_UAPT_ARCHETYPE_FEATURE_FIGHTER_BRAWLER_DIRTY_FIGHTING">
@@ -79,6 +86,10 @@
 			<p><i>Source: Unearthed Arcana: Unpublished Playtest Options, Player’s Handbook Playtest 7, PDF p. 14</i></p>
 		</description>
 		<sheet display="false" />
+		<app>
+			<weapon name="Improvised Weapon" dice="1d4" type="bludgeoning" extra="{{proficiency}}">Or another damage type that suits the object. Two mastery properties from Improvised Expert.</weapon>
+			<weapon name="Improvised Weapon (two-handed)" dice="1d12" type="bludgeoning" extra="{{proficiency}}">Or another damage type that suits the object. Two mastery properties from Improvised Expert.</weapon>
+		</app>
 	</element>
 
 	<element name="Level 18: Unarmed Specialist" type="Archetype Feature" source="Unearthed Arcana: Unpublished Playtest Options" id="ID_UAPT_ARCHETYPE_FEATURE_FIGHTER_BRAWLER_UNARMED_SPECIALIST">

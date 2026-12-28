@@ -70,6 +70,10 @@
 		<sheet action="Bonus Action">
 			<description>After an Attack action or casting a spell: melee spell attack within 5 ft., 1d6 + {{charisma:modifier}} necrotic damage. Spend a warlock slot on a hit for +1d8, plus 1d8 per slot level, and regain HP equal to the total damage. [GHPG]</description>
 		</sheet>
+		<app>
+			<weapon name="Drain Life" dice="1d6" type="necrotic" ability="charisma" always="true" spell="true">Within 5 feet, as a bonus action after you attack or cast a spell.</weapon>
+			<also name="Drain Life with a slot" dice="1d8" type="necrotic" gives="damage">Roll it once, and once more for each level of the slot. You regain hit points equal to all the damage dealt.</also>
+		</app>
 	</element>
 
 	<element name="Creature of the Night" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_WARLOCK_THE_FIRST_VAMPIRE_CREATURE_OF_THE_NIGHT">

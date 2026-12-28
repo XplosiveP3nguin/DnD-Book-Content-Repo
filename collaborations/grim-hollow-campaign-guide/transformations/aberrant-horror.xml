@@ -1,0 +1,351 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Aberrant Horror Transformation</name>
+		<description>Personal-use content for Grim Hollow: The Campaign Guide. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Aberrant Adaptations" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_ABERRANT_HORROR_ABERRANT_ADAPTATIONS">
+		<description>
+			<p>Your flesh reshapes itself on command. You have these adaptations.</p>
+			<p class="indent"><b><i>Chitinous Shell.</i></b> As a bonus action, you grow a hard shell. While you aren’t wearing heavy armor, it gives you +2 AC but takes 10 feet off your speed. It lasts 1 minute, until you are knocked unconscious, or until you end it as a bonus action on your turn.</p>
+			<p class="indent"><b><i>Eldritch Limbs.</i></b> When you make an attack, you can turn one or both arms into weapons of claw, tusk or bone. Your unarmed strikes then deal piercing, bludgeoning or slashing damage (your choice), and you can roll a d6 for them in place of their normal damage. A changed arm can’t hold anything; what it held drops or, if the GM agrees it is small enough, merges with it. This lasts until you are knocked unconscious or end it as a bonus action on your turn.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 39</i></p>
+		</description>
+		<sheet>
+			<description>Chitinous Shell (bonus action, 1 minute): +2 AC without heavy armor, −10 ft. speed. Eldritch Limbs (when you attack): unarmed strikes deal 1d6 + {{strength:modifier}} piercing, bludgeoning or slashing; that arm can’t hold anything. [GHCG]</description>
+		</sheet>
+	</element>
+
+	<element name="Constitution +2" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_ABERRANT_HORROR_CONSTITUTION_PLUS_2">
+		<compendium display="false" />
+		<description>
+			<p>Your Constitution score increases by 2.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 39</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="constitution" value="2" alt="Aberrant Form" />
+		</rules>
+	</element>
+
+	<element name="Constitution +1" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_ABERRANT_HORROR_CONSTITUTION_PLUS_1">
+		<compendium display="false" />
+		<description>
+			<p>Your Constitution score increases by 1.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 39</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="constitution" value="1" alt="Aberrant Form" />
+		</rules>
+	</element>
+
+	<element name="No Constitution Increase" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_ABERRANT_HORROR_CONSTITUTION_PLUS_0">
+		<compendium display="false" />
+		<description>
+			<p>Your Constitution is already 16 or higher, so Aberrant Form doesn’t raise it.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 39</i></p>
+		</description>
+		<sheet display="false" />
+	</element>
+
+	<element name="Strength +1" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_ABERRANT_HORROR_STRENGTH_PLUS_1">
+		<compendium display="false" />
+		<description>
+			<p>Your Strength score increases by 1.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 39</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="strength" value="1" alt="Aberrant Form" />
+		</rules>
+	</element>
+
+	<element name="No Strength Increase" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_ABERRANT_HORROR_STRENGTH_PLUS_0">
+		<compendium display="false" />
+		<description>
+			<p>Your Strength is already 16 or higher, so Aberrant Form doesn’t raise it.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 39</i></p>
+		</description>
+		<sheet display="false" />
+	</element>
+
+	<element name="Aberrant Form" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_ABERRANT_HORROR_ABERRANT_FORM">
+		<description>
+			<p>Your Constitution increases by 2 and your Strength by 1, but neither can go above 16 this way. You are an aberration as well as your other creature types. Effects that work only on aberrations of a certain CR don’t affect you.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 39</i></p>
+		</description>
+		<sheet>
+			<description>You are an aberration as well as your other creature types. Effects that work only on aberrations of a certain CR don’t affect you. [GHCG]</description>
+		</sheet>
+		<rules>
+			<select type="Racial Trait" name="Constitution Increase, to a maximum of 16 (Aberrant Horror)" supports="ID_GHCG_TRANSFORMATION_ABERRANT_HORROR_CONSTITUTION_PLUS_2|ID_GHCG_TRANSFORMATION_ABERRANT_HORROR_CONSTITUTION_PLUS_1|ID_GHCG_TRANSFORMATION_ABERRANT_HORROR_CONSTITUTION_PLUS_0" default="ID_GHCG_TRANSFORMATION_ABERRANT_HORROR_CONSTITUTION_PLUS_2" />
+			<select type="Racial Trait" name="Strength Increase, to a maximum of 16 (Aberrant Horror)" supports="ID_GHCG_TRANSFORMATION_ABERRANT_HORROR_STRENGTH_PLUS_1|ID_GHCG_TRANSFORMATION_ABERRANT_HORROR_STRENGTH_PLUS_0" default="ID_GHCG_TRANSFORMATION_ABERRANT_HORROR_STRENGTH_PLUS_1" />
+		</rules>
+	</element>
+
+	<element name="Unstable Mutations (Flaw)" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_ABERRANT_HORROR_UNSTABLE_MUTATIONS_FLAW">
+		<description>
+			<p>Your body can’t hold one shape for long. After each long rest, roll 1d100 on this table in the column for your transformation level. The result lasts until your next long rest. If you roll the same result twice running, reroll.</p>
+			<table><thead><tr><td>Level 1</td><td>Level 2</td><td>Level 3</td><td>Level 4</td><td>Effect</td></tr></thead><tr><td>01–05</td><td>01–08</td><td>01–09</td><td>01–11</td><td>Disadvantage on Dexterity saves.</td></tr><tr><td>06–10</td><td>09–16</td><td>10–18</td><td>12–22</td><td>You don’t add your Constitution modifier to Hit Dice you spend.</td></tr><tr><td>11–15</td><td>17–24</td><td>19–27</td><td>23–33</td><td>Hardening ooze: you can’t doff armor or change clothes, and dropping, stowing or using an object takes an action.</td></tr><tr><td>16–24</td><td>25–32</td><td>28–36</td><td>34–43</td><td>Nausea: food, drink and potions have no effect on you.</td></tr><tr><td>25–32</td><td>33–40</td><td>37–45</td><td>44–52</td><td>You can speak only in single guttural words. You can still cast spells with verbal components.</td></tr><tr><td>33–40</td><td>41–48</td><td>46–54</td><td>53–61</td><td>Your speed is 10 feet lower.</td></tr><tr><td>41–48</td><td>49–56</td><td>55–63</td><td>62–70</td><td>You can’t take reactions.</td></tr><tr><td>49–56</td><td>57–64</td><td>64–72</td><td>71–77</td><td>Disadvantage on initiative rolls.</td></tr><tr><td>57–64</td><td>65–72</td><td>73–80</td><td>78–84</td><td>Your features shift every 30 seconds.</td></tr><tr><td>65–81</td><td>73–83</td><td>81–89</td><td>85–91</td><td>Nothing happens.</td></tr><tr><td>82–91</td><td>84–92</td><td>90–95</td><td>92–96</td><td>You are immune to the grappled and restrained conditions.</td></tr><tr><td>92–100</td><td>93–100</td><td>96–100</td><td>97–100</td><td>When a spell or ability other than your own heals you, you regain extra hit points equal to your Constitution modifier.</td></tr></table>
+			<p class="indent">The printed table has two misprints, corrected here: “43–40” in the first column and “35–48” and “42–56” in the second overlap other rows.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 40</i></p>
+		</description>
+		<sheet alt="Flaw: Unstable Mutations">
+			<description>After each long rest, roll 1d100 on the Unstable Mutation table. The result lasts until your next long rest. [GHCG]</description>
+		</sheet>
+		<app>
+			<also name="Unstable Mutations" dice="1d100">Look up the roll on the table for your transformation level, then switch on what it gives. Reroll the same result twice running.</also>
+			<switch name="Mutation: clumsy" harmful="true" minutes="1440" disadvantage="Dexterity saves">Until your next long rest.</switch>
+			<switch name="Mutation: slow" harmful="true" minutes="1440" speed="-10">Until your next long rest.</switch>
+			<switch name="Mutation: sluggish" harmful="true" minutes="1440" disadvantage="initiative">Until your next long rest.</switch>
+			<switch name="Mutation: slippery" minutes="1440" immune="Grappled, Restrained">Until your next long rest.</switch>
+		</app>
+	</element>
+
+	<element name="Efficient Killer" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_ABERRANT_HORROR_EFFICIENT_KILLER">
+		<supports>GHPG Aberrant Horror Boon 2</supports>
+		<description>
+			<p>Your unarmed attacks with Eldritch Limbs gain an effect that depends on their damage type.</p>
+			<p class="indent"><b><i>Piercing.</i></b> You can fire a barb instead: a ranged attack against a target within 30 feet that deals 2d6 + your Strength modifier piercing damage.</p>
+			<p class="indent"><b><i>Bludgeoning.</i></b> The attack deals an extra 1d6 bludgeoning damage. When it hits, you can also strike another creature within 5 feet of the target. If the same roll would hit it, it takes 1d6 + your Strength modifier bludgeoning damage.</p>
+			<p class="indent"><b><i>Slashing.</i></b> The attack deals an extra 1d6 slashing damage, and the target must succeed on a Constitution save or bleed for 1 minute, repeating the save at the end of each of its turns. A bleeding creature can regain hit points only by spending Hit Dice or finishing a long rest.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 40</i></p>
+		</description>
+		<sheet>
+			<description>Eldritch Limbs attacks. Piercing: or a 30-ft. ranged barb for 2d6 + {{strength:modifier}}. Bludgeoning: +1d6, and the same roll can hit a second creature within 5 ft. for 1d6 + {{strength:modifier}}. Slashing: +1d6, and a DC {{aberrant horror transformation:dc}} Constitution save or bleed for 1 minute (heals only from Hit Dice or a long rest). [GHCG]</description>
+		</sheet>
+		<app>
+			<weapon name="Eldritch Limbs barb" dice="2d6" type="piercing" ability="strength" always="true" range="30" requirements="!ID_GHCG_TRANSFORMATION_ABERRANT_HORROR_ENHANCED_HYPERTROPHY">In place of an unarmed attack, with piercing limbs.</weapon>
+			<hit name="Efficient Killer: bludgeoning" dice="1d6" type="bludgeoning" with="unarmed" choice="limbs" requirements="!ID_GHCG_TRANSFORMATION_ABERRANT_HORROR_ENHANCED_HYPERTROPHY">With bludgeoning limbs. The same roll can also hit a second creature within 5 feet of the target.</hit>
+			<hit name="Efficient Killer: slashing" dice="1d6" type="slashing" with="unarmed" choice="limbs" requirements="!ID_GHCG_TRANSFORMATION_ABERRANT_HORROR_ENHANCED_HYPERTROPHY">With slashing limbs. The target makes a DC {{aberrant horror transformation:dc}} Constitution save or bleeds for 1 minute.</hit>
+			<also name="Efficient Killer: second creature" dice="1d6+{{strength:modifier}}" type="bludgeoning" gives="damage" requirements="!ID_GHCG_TRANSFORMATION_ABERRANT_HORROR_ENHANCED_HYPERTROPHY">With bludgeoning limbs, if the same attack roll would hit it.</also>
+			<weapon name="Eldritch Limbs barb" dice="2d8" type="piercing" ability="strength" always="true" range="30" requirements="ID_GHCG_TRANSFORMATION_ABERRANT_HORROR_ENHANCED_HYPERTROPHY">In place of an unarmed attack, with piercing limbs.</weapon>
+			<hit name="Efficient Killer: bludgeoning" dice="1d8" type="bludgeoning" with="unarmed" choice="limbs" requirements="ID_GHCG_TRANSFORMATION_ABERRANT_HORROR_ENHANCED_HYPERTROPHY">With bludgeoning limbs. The same roll can also hit a second creature within 5 feet of the target.</hit>
+			<hit name="Efficient Killer: slashing" dice="1d8" type="slashing" with="unarmed" choice="limbs" requirements="ID_GHCG_TRANSFORMATION_ABERRANT_HORROR_ENHANCED_HYPERTROPHY">With slashing limbs. The target makes a DC {{aberrant horror transformation:dc}} Constitution save or bleeds for 1 minute.</hit>
+			<also name="Efficient Killer: second creature" dice="1d8+{{strength:modifier}}" type="bludgeoning" gives="damage" requirements="ID_GHCG_TRANSFORMATION_ABERRANT_HORROR_ENHANCED_HYPERTROPHY">With bludgeoning limbs, if the same attack roll would hit it.</also>
+		</app>
+	</element>
+
+	<element name="Otherworldly Tendrils" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_ABERRANT_HORROR_OTHERWORLDLY_TENDRILS">
+		<supports>GHPG Aberrant Horror Boon 2</supports>
+		<description>
+			<p>As a bonus action, you grow a tendril, which you are proficient with. On later turns, right after you take the Attack action, you can use a bonus action to attack an enemy within 10 feet with it, dealing 1d4 + your Strength modifier bludgeoning damage. The tendril lasts until you fall unconscious or retract it as a bonus action.</p>
+			<p class="indent">You can use one of these adaptations with a tendril attack.</p>
+			<p class="indent"><b><i>Toxic Spray.</i></b> Deal no damage and make no attack roll. The target makes a Constitution save or is poisoned, repeating the save at the end of each of its turns.</p>
+			<p class="indent"><b><i>Constrict.</i></b> If the attack hits a Large or smaller target, you can grapple it instead of dealing damage. The tendril can’t be used on anyone else until the grapple ends.</p>
+			<p class="indent"><b><i>Hypnotic Trance.</i></b> Deal no damage and make no attack roll. The target makes a Wisdom save. On a failure, attack rolls against it have advantage until the start of its next turn. It repeats the save at the end of each of its turns.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 40</i></p>
+		</description>
+		<sheet action="Bonus Action">
+			<description>Grow a tendril; on later turns, after the Attack action, attack a creature within 10 ft. for 1d4 + {{strength:modifier}} bludgeoning. Or instead of damage (save DC {{aberrant horror transformation:dc}}): Constitution save or poisoned; on a hit, grapple a Large or smaller target; or Wisdom save or attacks against it have advantage. [GHCG]</description>
+		</sheet>
+		<app>
+			<weapon name="Otherworldly Tendril" dice="1d4" type="bludgeoning" properties="Reach" requirements="!ID_GHCG_TRANSFORMATION_ABERRANT_HORROR_ENHANCED_HYPERTROPHY">As a bonus action after you take the Attack action, on turns after you grow it. Toxic Spray, Constrict or Hypnotic Trance can replace the damage.</weapon>
+			<weapon name="Otherworldly Tendril" dice="1d6" type="bludgeoning" properties="Reach" requirements="ID_GHCG_TRANSFORMATION_ABERRANT_HORROR_ENHANCED_HYPERTROPHY">As a bonus action after you take the Attack action, on turns after you grow it. Toxic Spray, Constrict or Hypnotic Trance can replace the damage.</weapon>
+		</app>
+	</element>
+
+	<element name="Situational Evolution" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_ABERRANT_HORROR_SITUATIONAL_EVOLUTION">
+		<supports>GHPG Aberrant Horror Boon 2</supports>
+		<description>
+			<p>As an action, you gain one of these adaptations. It lasts until you fall unconscious, switch to another, or end it as a bonus action.</p>
+			<p class="indent"><b><i>Scopulae.</i></b> You have a climb speed equal to your walking speed and can climb with one hand free.</p>
+			<p class="indent"><b><i>Gills and Flippers.</i></b> You have a swim speed equal to your walking speed and can breathe underwater.</p>
+			<p class="indent"><b><i>Regenerative Tissue.</i></b> At the start of your turn, if you have half your hit points or fewer, you regain hit points equal to your Constitution modifier. This doesn’t work on the turn after you take fire or acid damage.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 41</i></p>
+		</description>
+		<sheet action="Action">
+			<description>Gain one: climb speed equal to your walking speed (one hand free); swim speed equal to your walking speed and water breathing; or regain {{constitution:modifier}} HP at the start of your turn while at half HP or fewer (not the turn after fire or acid damage). [GHCG]</description>
+		</sheet>
+	</element>
+
+	<element name="Hideous Appearance (Flaw)" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_ABERRANT_HORROR_HIDEOUS_APPEARANCE_FLAW">
+		<description>
+			<p>You are a horror of eyes, bone, tusks or raw flesh. You can hide this behind the look you had before, but doing so is taxing and takes concentration. Your true form shows itself when you concentrate on a spell, fall unconscious, enter hallowed ground or choose to reveal it. In moments of great stress, the GM can call for a Constitution save, at a DC of their choice, to keep up the disguise.</p>
+			<p class="indent">Creatures that aren’t evil turn hostile at once when they see your true form, unless the GM decides otherwise.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 41</i></p>
+		</description>
+		<sheet alt="Flaw: Hideous Appearance">
+			<description>Hiding your true form takes concentration. It shows if you concentrate on a spell, fall unconscious, enter hallowed ground or choose to reveal it. Non-evil creatures that see it become hostile, unless the GM decides otherwise. [GHCG]</description>
+		</sheet>
+	</element>
+
+	<element name="Wings" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_ABERRANT_HORROR_WINGS">
+		<supports>GHPG Aberrant Horror Boon 3</supports>
+		<description>
+			<p>As a bonus action, you grow fleshy wings and gain a fly speed equal to your current speed. They last 10 minutes, or until you are knocked unconscious or reabsorb them as a bonus action. You can’t grow them in heavy armor, and light or medium armor must be made to fit them. You can’t use this again until you finish a short rest.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 41</i></p>
+		</description>
+		<sheet action="Bonus Action" usage="1/Short Rest">
+			<description>Grow wings for 10 minutes: fly speed equal to your current speed. Not in heavy armor; other armor must be made to fit. [GHCG]</description>
+		</sheet>
+	</element>
+
+	<element name="Additional Tendrils" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_ABERRANT_HORROR_ADDITIONAL_TENDRILS">
+		<supports>GHPG Aberrant Horror Boon 3</supports>
+		<requirements>ID_GHCG_TRANSFORMATION_ABERRANT_HORROR_OTHERWORLDLY_TENDRILS</requirements>
+		<description>
+			<p><b><i>Prerequisite.</i></b> Otherworldly Tendrils</p>
+			<p class="indent">You can grow a second tendril, or up to three at transformation level 4. On later turns, one bonus action lets you attack with every tendril, at the same target or different ones, with a separate roll for each.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 41</i></p>
+		</description>
+		<sheet>
+			<description>You can have two tendrils (three at transformation level 4). One bonus action attacks with all of them. [GHCG]</description>
+		</sheet>
+	</element>
+
+	<element name="Enhanced Hypertrophy" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_ABERRANT_HORROR_ENHANCED_HYPERTROPHY">
+		<supports>GHPG Aberrant Horror Boon 3</supports>
+		<description>
+			<p>Your unarmed strikes can deal a d8 in place of their normal damage. The base damage dice of your adaptations, such as Efficient Killer and Otherworldly Tendrils, go up one size, so 2d6 becomes 2d8.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 42</i></p>
+		</description>
+		<sheet>
+			<description>Your unarmed strikes deal 1d8, and the damage dice of your adaptations are one size larger (d4 to d6, d6 to d8). [GHCG]</description>
+		</sheet>
+		<app>
+			<attack name="Enhanced Hypertrophy" ability="strength" with="unarmed" dice="1d8" />
+		</app>
+	</element>
+
+	<element name="Unstable Existence (Flaw)" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_ABERRANT_HORROR_UNSTABLE_EXISTENCE_FLAW">
+		<description>
+			<p>Magic is starting to unpick your body. When you roll a natural 1, 2 or 3 on a save against a spell or magical ability, your Hideous Appearance is revealed.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 42</i></p>
+		</description>
+		<sheet alt="Flaw: Unstable Existence">
+			<description>A natural 1–3 on a save against a spell or magical ability reveals your Hideous Appearance. [GHCG]</description>
+		</sheet>
+	</element>
+
+	<element name="Savage Predator" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_ABERRANT_HORROR_SAVAGE_PREDATOR">
+		<supports>GHPG Aberrant Horror Boon 4</supports>
+		<description>
+			<p>When your attack roll is a natural 20, you can deal an extra 6d6 damage of your weapon’s type. Each creature of your choice within 30 feet must also succeed on a Wisdom save or be frightened of you for 1 minute, repeating the save at the end of each of its turns.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 42</i></p>
+		</description>
+		<sheet>
+			<description>On a natural 20 to hit, deal +6d6 damage of the weapon’s type, and creatures of your choice within 30 ft. make a DC {{aberrant horror transformation:dc}} Wisdom save or are frightened for 1 minute (save again each turn). [GHCG]</description>
+		</sheet>
+		<app>
+			<also beside="critical hits" dice="6d6" gives="damage">Damage of your weapon’s type. Creatures of your choice within 30 feet also make a DC {{aberrant horror transformation:dc}} Wisdom save or are frightened of you for 1 minute.</also>
+		</app>
+	</element>
+
+	<element name="Master of the Deep" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_ABERRANT_HORROR_MASTER_OF_THE_DEEP">
+		<supports>GHPG Aberrant Horror Boon 4</supports>
+		<requirements>ID_GHCG_TRANSFORMATION_ABERRANT_HORROR_ADDITIONAL_TENDRILS</requirements>
+		<description>
+			<p><b><i>Prerequisite.</i></b> Additional Tendrils</p>
+			<p class="indent">As an action, you launch hundreds of tiny tendrils. Each creature of your choice within 15 feet must succeed on a Dexterity save or suffer one effect for 1 minute: it is poisoned, its speed is 0, or attacks against it have advantage. You can choose a different effect for each creature. This recharges when you finish a short or long rest.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 42</i></p>
+		</description>
+		<sheet action="Action" usage="1/Short Rest">
+			<description>Creatures of your choice within 15 ft. make a DC {{aberrant horror transformation:dc}} Dexterity save or for 1 minute are poisoned, have speed 0, or are attacked with advantage (your choice for each). [GHCG]</description>
+		</sheet>
+	</element>
+
+	<element name="Extremophilic Conditioning" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_ABERRANT_HORROR_EXTREMOPHILIC_CONDITIONING">
+		<supports>GHPG Aberrant Horror Boon 4</supports>
+		<description>
+			<p>As an action, you adapt your body in one of these ways, until you use this again.</p>
+			<ul><li>Resistance to bludgeoning, piercing and slashing damage. Falls deal only 1 bludgeoning damage per 10 feet (maximum 20).</li><li>Resistance to fire, lightning and acid damage, and immunity to the effects of extreme heat.</li><li>Resistance to cold, thunder and poison damage, and immunity to the effects of extreme cold.</li></ul>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 42</i></p>
+		</description>
+		<sheet action="Action">
+			<description>Until you use this again, gain resistance to: bludgeoning, piercing and slashing (falls deal 1 per 10 ft.); fire, lightning and acid (immune to extreme heat); or cold, thunder and poison (immune to extreme cold). [GHCG]</description>
+		</sheet>
+		<app>
+			<switch name="Conditioned against blows" resist="Bludgeoning, Piercing, Slashing">Until you use this again. Falls deal only 1 bludgeoning damage per 10 feet.</switch>
+			<switch name="Conditioned against heat" resist="Fire, Lightning, Acid">Until you use this again. Extreme heat has no effect on you.</switch>
+			<switch name="Conditioned against cold" resist="Cold, Thunder, Poison">Until you use this again. Extreme cold has no effect on you.</switch>
+		</app>
+	</element>
+
+	<element name="Entropic Abomination (Flaw)" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_ABERRANT_HORROR_ENTROPIC_ABOMINATION_FLAW">
+		<description>
+			<p>When you fail a save against a spell or magical ability, roll on the Unstable Mutation table. If the result is lower than your current one, it replaces it.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 42</i></p>
+		</description>
+		<sheet alt="Flaw: Entropic Abomination">
+			<description>When you fail a save against a spell or magical ability, roll on the Unstable Mutation table and take the result if it is lower than your current one. [GHCG]</description>
+		</sheet>
+	</element>
+
+	<element name="Transformation Level 2" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_ABERRANT_HORROR_LEVEL_2">
+		<compendium display="false" />
+		<description>
+			<p>You reach transformation level 2 as a Aberrant Horror. Choose one new boon of this level, provided you meet its prerequisite. You also gain this level’s flaw.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 40</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="aberrant horror transformation:level" value="1" />
+			<grant type="Racial Trait" id="ID_GHCG_TRANSFORMATION_ABERRANT_HORROR_HIDEOUS_APPEARANCE_FLAW" />
+			<select type="Racial Trait" name="Transformation Boon, Level 2 (Aberrant Horror)" supports="GHPG Aberrant Horror Boon 2" />
+		</rules>
+	</element>
+
+	<element name="Transformation Level 3" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_ABERRANT_HORROR_LEVEL_3">
+		<compendium display="false" />
+		<description>
+			<p>You reach transformation level 3 as a Aberrant Horror. Choose one new boon of this level or a lower one, provided you meet its prerequisite. You also gain this level’s flaw.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 41</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="aberrant horror transformation:level" value="1" />
+			<grant type="Racial Trait" id="ID_GHCG_TRANSFORMATION_ABERRANT_HORROR_UNSTABLE_EXISTENCE_FLAW" />
+			<select type="Racial Trait" name="Transformation Boon, Level 3 (Aberrant Horror)" supports="GHPG Aberrant Horror Boon 2||GHPG Aberrant Horror Boon 3" />
+		</rules>
+	</element>
+
+	<element name="Transformation Level 4" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_ABERRANT_HORROR_LEVEL_4">
+		<compendium display="false" />
+		<description>
+			<p>You reach transformation level 4 as a Aberrant Horror. Choose one new boon of this level or a lower one, provided you meet its prerequisite. You also gain this level’s flaw.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 42</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="aberrant horror transformation:level" value="1" />
+			<grant type="Racial Trait" id="ID_GHCG_TRANSFORMATION_ABERRANT_HORROR_ENTROPIC_ABOMINATION_FLAW" />
+			<select type="Racial Trait" name="Transformation Boon, Level 4 (Aberrant Horror)" supports="GHPG Aberrant Horror Boon 2||GHPG Aberrant Horror Boon 3||GHPG Aberrant Horror Boon 4" />
+		</rules>
+	</element>
+
+	<element name="Aberrant Horror Transformation" type="Item" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_ITEM_ABERRANT_HORROR_TRANSFORMATION">
+		<description>
+			<p><i>Equip this item to begin the transformation, then make its choices. Pick “Transformation Level 2”, and later 3 and 4, as you reach them. It stays hidden from the inventory on the character sheet.</i></p>
+			<p class="indent">A brush with the unnatural, whether an experiment, a pact or a monster, left something growing inside you. Your body now changes as you will it, and sometimes when you don’t.</p>
+			<p class="indent"><b><i>Prerequisites.</i></b> Constitution 13 or higher. You must have met an aberration or magical anomaly, or have another reason your GM accepts.</p>
+			<p class="indent"><b><i>Transformation Save DC.</i></b> 8 + your proficiency bonus + your Constitution modifier.</p>
+			<p class="indent"><b><i>Leveling up.</i></b> You start with every level 1 boon and the level 1 flaw. Each further level needs a milestone agreed with your GM, such as defeating a powerful aberration and absorbing its power, surviving a dangerous experiment or magical mishap, giving birth to a stronger self that consumes you, or fulfilling an eldritch prophecy. Suggested character levels are 1–4 for transformation level 1, 5–10 for level 2, 11–16 for level 3, and 17–20 for level 4.</p>
+			<p class="indent"><b><i>Removal.</i></b> Treat it as a curse whose stage equals your transformation level, but cast <i>Regenerate</i> in place of <i>Remove Curse</i> along with the cure components. At level 4, or after more than a year, only <i>Wish</i> can cure it. If you die and are resurrected, the GM decides whether the transformation remains.</p>
+			<div element="ID_GHCG_TRANSFORMATION_ABERRANT_HORROR_ABERRANT_ADAPTATIONS" />
+			<div element="ID_GHCG_TRANSFORMATION_ABERRANT_HORROR_ABERRANT_FORM" />
+			<div element="ID_GHCG_TRANSFORMATION_ABERRANT_HORROR_UNSTABLE_MUTATIONS_FLAW" />
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 39</i></p>
+		</description>
+		<setters>
+			<set name="keywords">Grim Hollow, transformation, aberrant horror</set>
+			<set name="category">Additional Feature</set>
+			<set name="slot">misc</set>
+			<set name="inventory-hidden">true</set>
+		</setters>
+		<rules>
+			<stat name="aberrant horror transformation:level" value="1" />
+			<stat name="aberrant horror transformation:dc" value="8" />
+			<stat name="aberrant horror transformation:dc" value="proficiency" />
+			<stat name="aberrant horror transformation:dc" value="constitution:modifier" />
+			<grant type="Racial Trait" id="ID_GHCG_TRANSFORMATION_ABERRANT_HORROR_ABERRANT_ADAPTATIONS" />
+			<grant type="Racial Trait" id="ID_GHCG_TRANSFORMATION_ABERRANT_HORROR_ABERRANT_FORM" />
+			<grant type="Racial Trait" id="ID_GHCG_TRANSFORMATION_ABERRANT_HORROR_UNSTABLE_MUTATIONS_FLAW" />
+			<select type="Racial Trait" name="Transformation Level 2 (Aberrant Horror)" supports="ID_GHCG_TRANSFORMATION_ABERRANT_HORROR_LEVEL_2" optional="true" />
+			<select type="Racial Trait" name="Transformation Level 3 (Aberrant Horror)" supports="ID_GHCG_TRANSFORMATION_ABERRANT_HORROR_LEVEL_3" optional="true" requirements="ID_GHCG_TRANSFORMATION_ABERRANT_HORROR_LEVEL_2" />
+			<select type="Racial Trait" name="Transformation Level 4 (Aberrant Horror)" supports="ID_GHCG_TRANSFORMATION_ABERRANT_HORROR_LEVEL_4" optional="true" requirements="ID_GHCG_TRANSFORMATION_ABERRANT_HORROR_LEVEL_3" />
+		</rules>
+	</element>
+</elements>

@@ -77,6 +77,10 @@
 			<description>The first creature you hit with an unarmed strike on your turn takes +1d6 damage of the type you chose at your last long rest (bludgeoning, piercing, slashing, cold, lightning, necrotic, psychic or thunder). [EXE]</description>
 			<description level="11">The first creature you hit with an unarmed strike on your turn takes +2d6 damage of the type you chose at your last long rest (bludgeoning, piercing, slashing, cold, lightning, necrotic, psychic or thunder). [EXE]</description>
 		</sheet>
+		<app>
+			<hit name="Manifest Blow" dice="1d6" with="unarmed">Your first hit on each of your turns, of the damage type you chose after your last long rest.</hit>
+			<hit name="Manifest Blow" dice="2d6" with="unarmed" level="11">Your first hit on each of your turns, of the damage type you chose after your last long rest.</hit>
+		</app>
 	</element>
 
 	<element name="Reflexive Adaptation" type="Archetype Feature" source="Exploring Eberron" id="ID_EXE_ARCHETYPE_FEATURE_MONK_WAY_OF_THE_LIVING_WEAPON_REFLEXIVE_ADAPTATION">
@@ -193,6 +197,9 @@
 		<sheet alt="Traveler’s Blade (Perfect Form)">
 			<description>When an unarmed strike of yours deals piercing or slashing damage, the target takes +1d8 poison damage and must succeed on a DC {{ki:dc}} Constitution save or be poisoned until the end of its next turn. [EXE]</description>
 		</sheet>
+		<app>
+			<hit name="Traveler’s Blade" dice="1d8" type="poison" with="unarmed">When the strike deals piercing or slashing damage. The target makes a DC {{ki:dc}} Constitution save or is poisoned until its next turn ends.</hit>
+		</app>
 	</element>
 
 	<element name="Weretouched" type="Archetype Feature" source="Exploring Eberron" id="ID_EXE_ARCHETYPE_FEATURE_MONK_LIVING_WEAPON_PERFECT_FORM_WERETOUCHED">
@@ -205,5 +212,8 @@
 		<sheet alt="Weretouched (Perfect Form)" action="Bonus Action">
 			<description>Flurry of Blows lets you make three unarmed strikes instead of two, with advantage. [EXE]</description>
 		</sheet>
+		<app>
+			<advantage on="melee attacks" when="with the three unarmed strikes of Flurry of Blows" />
+		</app>
 	</element>
 </elements>

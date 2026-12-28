@@ -1,0 +1,461 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Fiend Transformation</name>
+		<description>Personal-use content for Grim Hollow: The Campaign Guide. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Gift of Unbridled Power" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_FIEND_GIFT_OF_UNBRIDLED_POWER">
+		<supports>GHPG Fiend Gift</supports>
+		<requirements>ID_GHCG_TRANSFORMATION_FIEND_LEVEL_4</requirements>
+		<description>
+			<p><b><i>Prerequisite.</i></b> Transformation level 4 as a Fiend</p>
+			<p class="indent">After a short rest, you can spend 1 Hit Die and regain spell slots with combined levels up to the number rolled. You take psychic damage equal to the levels regained. This recharges on a long rest.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 50</i></p>
+		</description>
+		<sheet usage="1/Long Rest">
+			<description>After a short rest, spend 1 Hit Die to regain spell slots with total levels up to the roll, taking that much psychic damage. Once per long rest. [GHCG]</description>
+		</sheet>
+	</element>
+
+	<element name="Gift of Unfettered Glory" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_FIEND_GIFT_OF_UNFETTERED_GLORY">
+		<supports>GHPG Fiend Gift</supports>
+		<description>
+			<p>When you hit with a melee attack or melee spell attack, you can add your Charisma modifier to the damage.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 50</i></p>
+		</description>
+		<sheet>
+			<description>Add {{charisma:modifier}} to the damage of your melee attacks and melee spell attacks. [GHCG]</description>
+		</sheet>
+		<app>
+			<hit name="Gift of Unfettered Glory" dice="{{charisma:modifier}}" with="melee, unarmed" always="true">On melee spell attacks too: add those yourself.</hit>
+		</app>
+	</element>
+
+	<element name="Gift of Joyous Youth" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_FIEND_GIFT_OF_JOYOUS_YOUTH">
+		<supports>GHPG Fiend Gift</supports>
+		<description>
+			<p>At the start of your turn, if you have no Hit Dice left, you can make a DC 10 Charisma save. On a success you regain 1 Hit Die. On a failure you take 1d6 psychic damage.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 50</i></p>
+		</description>
+		<sheet>
+			<description>At the start of your turn with no Hit Dice left, you can make a DC 10 Charisma save: regain 1 Hit Die, or take 1d6 psychic damage. [GHCG]</description>
+		</sheet>
+		<app>
+			<also dice="1d6" type="psychic">Damage to you when you fail the DC 10 Charisma save. On a success, put 1 Hit Die back yourself.</also>
+		</app>
+	</element>
+
+	<element name="Gift of Liberating Freedom" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_FIEND_GIFT_OF_LIBERATING_FREEDOM">
+		<supports>GHPG Fiend Gift</supports>
+		<requirements>ID_GHCG_TRANSFORMATION_FIEND_LEVEL_2</requirements>
+		<description>
+			<p><b><i>Prerequisite.</i></b> Transformation level 2 as a Fiend</p>
+			<p class="indent">As a bonus action, you grow leathery wings and gain a fly speed equal to your current speed. They go when you dismiss them as a bonus action or are knocked unconscious. You can’t grow them in heavy armor, and light or medium armor must be made to fit them.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 50</i></p>
+		</description>
+		<sheet>
+			<description>Bonus action: grow wings with a fly speed equal to your current speed. Not in heavy armor; other armor must be made to fit. [GHCG]</description>
+		</sheet>
+	</element>
+
+	<element name="Gift of Unsurpassed Fortune" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_FIEND_GIFT_OF_UNSURPASSED_FORTUNE">
+		<supports>GHPG Fiend Gift</supports>
+		<description>
+			<p>When a creature within 20 feet makes an attack roll, skill check or save, you can use your reaction after the roll but before the result is known. Roll a d20: on 10 or higher, that roll fails. This recharges on a long rest.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 50</i></p>
+		</description>
+		<sheet action="Reaction" usage="1/Long Rest">
+			<description>After a creature within 20 ft. makes an attack roll, skill check or save, roll a d20. On 10+, it fails. [GHCG]</description>
+		</sheet>
+	</element>
+
+	<element name="Gift of Unconditional Love" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_FIEND_GIFT_OF_UNCONDITIONAL_LOVE">
+		<supports>GHPG Fiend Gift</supports>
+		<requirements>ID_GHCG_TRANSFORMATION_FIEND_LEVEL_3</requirements>
+		<description>
+			<p><b><i>Prerequisite.</i></b> Transformation level 3 as a Fiend</p>
+			<p class="indent">You feed on surrender: if someone fails a Charisma save against your magic, your reaction can grant you 1d10 + your character level temporary hit points. This recharges on a short rest.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 50</i></p>
+		</description>
+		<sheet action="Reaction" usage="1/Short Rest">
+			<description>When a creature fails a Charisma save against your magic, gain 1d10 + {{level}} temporary HP. [GHCG]</description>
+		</sheet>
+		<app>
+			<also dice="1d10+{{level}}" gives="temp-hp" to="self" />
+		</app>
+	</element>
+
+	<element name="Gift of Expansive Knowledge" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_FIEND_GIFT_OF_EXPANSIVE_KNOWLEDGE">
+		<supports>GHPG Fiend Gift</supports>
+		<requirements>ID_GHCG_TRANSFORMATION_FIEND_LEVEL_4</requirements>
+		<description>
+			<p><b><i>Prerequisite.</i></b> Transformation level 4 as a Fiend</p>
+			<p class="indent">The first time you complete this contract, you learn a number of cleric, warlock or wizard spells equal to your Charisma modifier, each of a level you have slots for. You know them, on top of your usual number, only while this is your active contract.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 50</i></p>
+		</description>
+		<sheet>
+			<description>You know {{charisma:modifier}} extra cleric, warlock or wizard spells of levels you have slots for. [GHCG]</description>
+		</sheet>
+	</element>
+
+	<element name="Gift of Propitious Talent" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_FIEND_GIFT_OF_PROPITIOUS_TALENT">
+		<supports>GHPG Fiend Gift</supports>
+		<requirements>ID_GHCG_TRANSFORMATION_FIEND_LEVEL_2</requirements>
+		<description>
+			<p><b><i>Prerequisite.</i></b> Transformation level 2 as a Fiend</p>
+			<p class="indent">Choose two of your skill proficiencies. Your proficiency bonus is doubled for checks with them. This has no effect on a skill whose bonus is already doubled.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 50</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Class Feature" name="Expertise (Gift of Propitious Talent)" supports="Expertise,Skill" number="2" />
+		</rules>
+	</element>
+
+	<element name="Gift of Second Chances" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_FIEND_GIFT_OF_SECOND_CHANCES">
+		<supports>GHPG Fiend Gift</supports>
+		<requirements>ID_GHCG_TRANSFORMATION_FIEND_LEVEL_3</requirements>
+		<description>
+			<p><b><i>Prerequisite.</i></b> Transformation level 3 as a Fiend</p>
+			<p class="indent">When you are reduced to 0 hit points, you can use your reaction to roll a Hit Die and have that many hit points instead. This recharges on a long rest.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 50</i></p>
+		</description>
+		<sheet action="Reaction" usage="1/Long Rest">
+			<description>When reduced to 0 HP, roll a Hit Die and have that many HP instead. [GHCG]</description>
+		</sheet>
+	</element>
+
+	<element name="Gifts of Damnation" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_FIEND_GIFTS_OF_DAMNATION">
+		<description>
+			<p>You bind mortal souls with contracts and feed on their power. A contract takes magical ink and paper worth 50 gp per transformation level you have, and you must meet the gift’s prerequisite. You and the mortal both sign willingly, fully aware of the price. The powers of the Netherworld then grant you the gift, and within 7 days they grant the mortal what the gift’s name promises, with no rules benefit. You gain nothing from a contract until a mortal has signed it.</p>
+			<p class="indent">You can hold any number of contracts but benefit from only one at a time, and can switch when you finish a long rest. A contract lasts 7 years or until the mortal dies, then burns away.</p>
+			<p class="indent">As an action, you can learn the exact location of anyone who has signed one of your contracts, while they are on your plane.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 46</i></p>
+		</description>
+		<sheet action="Action">
+			<description>Learn the exact location of a mortal on your plane who signed one of your contracts. You benefit from one signed contract at a time and can switch after a long rest. [GHCG]</description>
+		</sheet>
+		<rules>
+			<select type="Racial Trait" name="Gift of Damnation, active contract" supports="GHPG Fiend Gift" optional="true" />
+			<select type="Racial Trait" name="Gift of Damnation, second contract (Infernal Sub-Contractor)" supports="GHPG Fiend Gift" optional="true" requirements="ID_GHPG_TRANSFORMATION_FIEND_INFERNAL_SUB_CONTRACTOR" />
+		</rules>
+	</element>
+
+	<element name="Charisma +2" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_FIEND_CHARISMA_PLUS_2">
+		<compendium display="false" />
+		<description>
+			<p>Your Charisma score increases by 2.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 47</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="charisma" value="2" alt="Fiendish Form" />
+		</rules>
+	</element>
+
+	<element name="Charisma +1" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_FIEND_CHARISMA_PLUS_1">
+		<compendium display="false" />
+		<description>
+			<p>Your Charisma score increases by 1.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 47</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="charisma" value="1" alt="Fiendish Form" />
+		</rules>
+	</element>
+
+	<element name="No Charisma Increase" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_FIEND_CHARISMA_PLUS_0">
+		<compendium display="false" />
+		<description>
+			<p>Your Charisma is already 16 or higher, so Fiendish Form doesn’t raise it.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 47</i></p>
+		</description>
+		<sheet display="false" />
+	</element>
+
+	<element name="Intelligence +1" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_FIEND_INTELLIGENCE_PLUS_1">
+		<compendium display="false" />
+		<description>
+			<p>Your Intelligence score increases by 1.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 47</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="intelligence" value="1" alt="Fiendish Form" />
+		</rules>
+	</element>
+
+	<element name="No Intelligence Increase" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_FIEND_INTELLIGENCE_PLUS_0">
+		<compendium display="false" />
+		<description>
+			<p>Your Intelligence is already 16 or higher, so Fiendish Form doesn’t raise it.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 47</i></p>
+		</description>
+		<sheet display="false" />
+	</element>
+
+	<element name="Fiendish Form" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_FIEND_FIENDISH_FORM">
+		<description>
+			<p>Your Charisma increases by 2 and your Intelligence by 1, but neither can go above 16 this way. You are a fiend as well as your other creature types. Effects that work only on fiends of a certain CR don’t affect you.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 47</i></p>
+		</description>
+		<sheet>
+			<description>You are a fiend as well as your other creature types. Effects that work only on fiends of a certain CR don’t affect you. [GHCG]</description>
+		</sheet>
+		<rules>
+			<select type="Racial Trait" name="Charisma Increase, to a maximum of 16 (Fiend)" supports="ID_GHCG_TRANSFORMATION_FIEND_CHARISMA_PLUS_2|ID_GHCG_TRANSFORMATION_FIEND_CHARISMA_PLUS_1|ID_GHCG_TRANSFORMATION_FIEND_CHARISMA_PLUS_0" default="ID_GHCG_TRANSFORMATION_FIEND_CHARISMA_PLUS_2" />
+			<select type="Racial Trait" name="Intelligence Increase, to a maximum of 16 (Fiend)" supports="ID_GHCG_TRANSFORMATION_FIEND_INTELLIGENCE_PLUS_1|ID_GHCG_TRANSFORMATION_FIEND_INTELLIGENCE_PLUS_0" default="ID_GHCG_TRANSFORMATION_FIEND_INTELLIGENCE_PLUS_1" />
+		</rules>
+	</element>
+
+	<element name="Planar Binding (Flaw)" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_FIEND_PLANAR_BINDING_FLAW">
+		<description>
+			<p>Your body and soul belong to a fiendish plane. You have disadvantage on death saving throws. If you would be killed, your soul is instead dragged to a plane of the GM’s choice, which becomes your home, and you become an NPC the GM controls.</p>
+			<p class="indent">This flaw has no effect while you are on the fiendish plane responsible for your transformation.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 47</i></p>
+		</description>
+		<sheet alt="Flaw: Planar Binding">
+			<description>You have disadvantage on death saves. If you would be killed, your soul is taken to a plane of the GM’s choice and you become an NPC. No effect while you are on the fiendish plane responsible. [GHCG]</description>
+		</sheet>
+	</element>
+
+	<element name="Brand of the Chainer’s Gaze" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_FIEND_BRAND_OF_THE_CHAINERS_GAZE">
+		<supports>GHPG Fiend Boon 2</supports>
+		<description>
+			<p>As a bonus action, you put a fiery mark on a creature within 60 feet, which must succeed on a Wisdom save or be branded. A branded creature subtracts 1d6 from each save it makes. The brand lasts 1 minute and ends early if the creature is knocked unconscious, enters hallowed ground or is targeted by <i>Remove Curse</i>.</p>
+			<p class="indent">You can do this a number of times equal to your Charisma modifier (minimum of 2) per long rest.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 47</i></p>
+			<div class="reference"><div element="ID_PHB_SPELL_REMOVE_CURSE" /></div>
+		</description>
+		<sheet action="Bonus Action" usage="{{brand of the chainers gaze:uses}}/Long Rest">
+			<description>A creature within 60 ft. makes a DC {{fiend transformation:dc}} Wisdom save or is branded for 1 minute: it subtracts 1d6 from its saves. [GHCG]</description>
+		</sheet>
+		<rules>
+			<stat name="brand of the chainers gaze:uses" value="charisma:modifier" bonus="base" />
+			<stat name="brand of the chainers gaze:uses" value="2" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Brand of the Tyrant’s Hellfire" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_FIEND_BRAND_OF_THE_TYRANTS_HELLFIRE">
+		<supports>GHPG Fiend Boon 2</supports>
+		<description>
+			<p>As a bonus action, you put a fiery mark on a creature within 60 feet, which must succeed on a Charisma save or be branded. Your attacks deal an extra 1d6 fire damage to a branded creature. The brand lasts 1 minute and ends early if the creature is knocked unconscious, enters hallowed ground or is targeted by <i>Remove Curse</i>.</p>
+			<p class="indent">You can do this a number of times equal to your Charisma modifier (minimum of 1) per long rest.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 47</i></p>
+			<div class="reference"><div element="ID_PHB_SPELL_REMOVE_CURSE" /></div>
+		</description>
+		<sheet action="Bonus Action" usage="{{brand of the tyrants hellfire:uses}}/Long Rest">
+			<description>A creature within 60 ft. makes a DC {{fiend transformation:dc}} Charisma save or is branded for 1 minute: your attacks deal +1d6 fire damage to it. [GHCG]</description>
+		</sheet>
+		<rules>
+			<stat name="brand of the tyrants hellfire:uses" value="charisma:modifier" bonus="base" />
+			<stat name="brand of the tyrants hellfire:uses" value="1" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Brand of the Deceiver’s Guile" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_FIEND_BRAND_OF_THE_DECEIVERS_GUILE">
+		<supports>GHPG Fiend Boon 2</supports>
+		<description>
+			<p>As a bonus action, you put a fiery mark on a creature within 60 feet, which must succeed on an Intelligence save or be branded. A branded creature subtracts 1d6 from its attack rolls against you. The brand lasts 1 minute and ends early if the creature is knocked unconscious, enters hallowed ground or is targeted by <i>Remove Curse</i>.</p>
+			<p class="indent">You can do this a number of times equal to your Charisma modifier (minimum of 1) per long rest.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 47</i></p>
+			<div class="reference"><div element="ID_PHB_SPELL_REMOVE_CURSE" /></div>
+		</description>
+		<sheet action="Bonus Action" usage="{{brand of the deceivers guile:uses}}/Long Rest">
+			<description>A creature within 60 ft. makes a DC {{fiend transformation:dc}} Intelligence save or is branded for 1 minute: it subtracts 1d6 from attack rolls against you. [GHCG]</description>
+		</sheet>
+		<rules>
+			<stat name="brand of the deceivers guile:uses" value="charisma:modifier" bonus="base" />
+			<stat name="brand of the deceivers guile:uses" value="1" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Hideous Appearance (Flaw)" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_FIEND_HIDEOUS_APPEARANCE_FLAW">
+		<description>
+			<p>Your skin is red and leathery, with vicious horns, teeth and nails. You can hide this behind the look you had before, but doing so is taxing and takes concentration. Your true form shows itself when you concentrate on a spell, fall unconscious, enter hallowed ground or choose to reveal it. In moments of great stress, the GM can call for a Constitution save, at a DC of their choice, to keep up the disguise.</p>
+			<p class="indent">Creatures that aren’t evil turn hostile at once when they see your true form, unless the GM decides otherwise.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 47</i></p>
+		</description>
+		<sheet alt="Flaw: Hideous Appearance">
+			<description>Hiding your true form takes concentration. It shows if you concentrate on a spell, fall unconscious, enter hallowed ground or choose to reveal it. Non-evil creatures that see it become hostile, unless the GM decides otherwise. [GHCG]</description>
+		</sheet>
+	</element>
+
+	<element name="Alluring Deceit" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_FIEND_ALLURING_DECEIT">
+		<supports>GHPG Fiend Boon 3</supports>
+		<description>
+			<p>You gain proficiency in Deception and Persuasion, or double your proficiency bonus for either one you already have. This has no effect on a skill that is already doubled.</p>
+			<p class="indent">Magic that checks whether you are telling the truth always says you are, and no magic can force you to tell it.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 48</i></p>
+		</description>
+		<sheet>
+			<description>Magic always shows you as truthful and can’t compel you to tell the truth. [GHCG]</description>
+		</sheet>
+		<rules>
+			<grant type="Grants" id="ID_INTERNAL_GRANTS_PROFICIENCY_SKILL_OR_DOUBLE_DECEPTION" />
+			<grant type="Grants" id="ID_INTERNAL_GRANTS_PROFICIENCY_SKILL_OR_DOUBLE_PERSUASION" />
+		</rules>
+	</element>
+
+	<element name="Infernal Resistance" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_FIEND_INFERNAL_RESISTANCE">
+		<supports>GHPG Fiend Boon 3</supports>
+		<description>
+			<p>When you would take magical damage from a spell, ability or weapon, you can use your reaction to halve it. This doesn’t work against silvered weapons.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 48</i></p>
+		</description>
+		<sheet action="Reaction">
+			<description>Halve magical damage you would take from a spell, ability or weapon (not a silvered weapon). [GHCG]</description>
+		</sheet>
+	</element>
+
+	<element name="Nether Blade" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_FIEND_NETHER_BLADE">
+		<supports>GHPG Fiend Boon 3</supports>
+		<description>
+			<p>As a bonus action, you summon a blade in the form of a simple or martial weapon of your choice that deals slashing damage. Its attacks deal fire damage and an extra 2d6 fire damage. It sheds bright light for 5 feet and dim light for 5 feet more, and you can’t be disarmed of it. It vanishes if you stop wielding it or dismiss it as an action.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 48</i></p>
+		</description>
+		<sheet action="Bonus Action">
+			<description>Summon a simple or martial slashing weapon that deals fire damage, +2d6 fire. You can’t be disarmed of it. It vanishes when you let go or dismiss it (action). [GHCG]</description>
+		</sheet>
+		<app>
+			<hit name="Nether Blade" dice="2d6" type="fire" with="melee">Only with the blade you summoned. The weapon’s own damage is fire too. Add the weapon it takes the form of to your equipment.</hit>
+		</app>
+	</element>
+
+	<element name="True Name (Flaw)" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_FIEND_TRUE_NAME_FLAW">
+		<description>
+			<p>Reborn, you choose a new name, which becomes your true name and is written in Infernal on a talisman of brimstone and brass that you receive. A creature within 10 feet that knows it can use an action to speak it. You must then succeed on a DC 20 Wisdom save or be charmed for 8 hours, carrying out its commands as well as you can. This ends if that creature dies.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 48</i></p>
+		</description>
+		<sheet alt="Flaw: True Name">
+			<description>A creature within 10 ft. that knows your true name can speak it as an action: make a DC 20 Wisdom save or be charmed and obey it for 8 hours. [GHCG]</description>
+		</sheet>
+	</element>
+
+	<element name="Commanding Obedience" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_FIEND_COMMANDING_OBEDIENCE">
+		<supports>GHPG Fiend Boon 4</supports>
+		<description>
+			<p>When a hostile creature you can see within 30 feet fails a save against a spell of 1st level or higher that you control, you can order it to kneel. On its turn, it must face you, kneel (it counts as prone) and end its turn. A creature immune to being prone just ends its turn.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 49</i></p>
+		</description>
+		<sheet>
+			<description>When a hostile creature you can see within 30 ft. fails a save against your spell of 1st level or higher, you can make it kneel (prone) and end its turn. [GHCG]</description>
+		</sheet>
+	</element>
+
+	<element name="Brimstone Pyrolysis" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_FIEND_BRIMSTONE_PYROLYSIS">
+		<supports>GHPG Fiend Boon 4</supports>
+		<description>
+			<p>When fire damage from you reduces a hostile creature to 0 hit points, you can turn it into a Brimstone Statue of the same size: AC 10, 10 hit points, speed 0, and poison and psychic damage don’t affect it. At 0 hit points it crumbles harmlessly.</p>
+			<p class="indent">As an action, you can detonate any number of your statues. Each creature other than you within 10 feet of one makes a Dexterity save, taking 3d6 fire damage on a failure or half as much on a success.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 49</i></p>
+		</description>
+		<sheet action="Action">
+			<description>Detonate your Brimstone Statues (made when your fire damage drops a hostile creature to 0 HP): creatures within 10 ft. of one make a DC {{fiend transformation:dc}} Dexterity save, taking 3d6 fire damage or half. [GHCG]</description>
+		</sheet>
+		<app>
+			<also dice="3d6" type="fire" gives="damage">Dexterity save, half on a success. Each creature within 10 feet of a statue you detonate, except you.</also>
+		</app>
+	</element>
+
+	<element name="Infernal Summoning" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_FIEND_INFERNAL_SUMMONING">
+		<supports>GHPG Fiend Boon 4</supports>
+		<description>
+			<p>As an action, you open a portal to the Netherworld and summon up to four <i>imps</i> in free spaces within 30 feet. They are friendly to you and your companions, act right after you in initiative and obey your spoken commands at no action cost. Without orders, they only defend themselves. They vanish after 1 hour or at 0 hit points. This recharges on a long rest.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 49</i></p>
+		</description>
+		<sheet action="Action" usage="1/Long Rest">
+			<description>Summon up to 4 imps within 30 ft. for 1 hour. They act right after you and obey your spoken commands. [GHCG]</description>
+		</sheet>
+	</element>
+
+	<element name="Pull of the Netherworld (Flaw)" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_FIEND_PULL_OF_THE_NETHERWORLD_FLAW">
+		<description>
+			<p>Your new home plane tugs at you. When you roll a natural 1 on a save against a spell or magical ability, you also take 1d6 force damage for every two character levels you have. This ignores resistance and immunity.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 49</i></p>
+		</description>
+		<sheet alt="Flaw: Pull of the Netherworld">
+			<description>On a natural 1 on a save against a spell or magical ability, you also take {{level:half}}d6 force damage, ignoring resistance and immunity. [GHCG]</description>
+		</sheet>
+		<app>
+			<also name="Pull of the Netherworld" dice="{{level:half}}d6" type="force">Damage to you, on a natural 1 on a save against a spell or magical ability. It ignores resistance and immunity.</also>
+		</app>
+	</element>
+
+	<element name="Transformation Level 2" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_FIEND_LEVEL_2">
+		<compendium display="false" />
+		<description>
+			<p>You reach transformation level 2 as a Fiend. Choose one new boon of this level, provided you meet its prerequisite. You also gain this level’s flaw.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 47</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="fiend transformation:level" value="1" />
+			<grant type="Racial Trait" id="ID_GHCG_TRANSFORMATION_FIEND_HIDEOUS_APPEARANCE_FLAW" />
+			<select type="Racial Trait" name="Transformation Boon, Level 2 (Fiend)" supports="GHPG Fiend Boon 2" />
+		</rules>
+	</element>
+
+	<element name="Transformation Level 3" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_FIEND_LEVEL_3">
+		<compendium display="false" />
+		<description>
+			<p>You reach transformation level 3 as a Fiend. Choose one new boon of this level or a lower one, provided you meet its prerequisite. You also gain this level’s flaw.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 48</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="fiend transformation:level" value="1" />
+			<grant type="Racial Trait" id="ID_GHCG_TRANSFORMATION_FIEND_TRUE_NAME_FLAW" />
+			<select type="Racial Trait" name="Transformation Boon, Level 3 (Fiend)" supports="GHPG Fiend Boon 2||GHPG Fiend Boon 3" />
+		</rules>
+	</element>
+
+	<element name="Transformation Level 4" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_FIEND_LEVEL_4">
+		<compendium display="false" />
+		<description>
+			<p>You reach transformation level 4 as a Fiend. Choose one new boon of this level or a lower one, provided you meet its prerequisite. You also gain this level’s flaw.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 48</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="fiend transformation:level" value="1" />
+			<grant type="Racial Trait" id="ID_GHCG_TRANSFORMATION_FIEND_PULL_OF_THE_NETHERWORLD_FLAW" />
+			<select type="Racial Trait" name="Transformation Boon, Level 4 (Fiend)" supports="GHPG Fiend Boon 2||GHPG Fiend Boon 3||GHPG Fiend Boon 4" />
+		</rules>
+	</element>
+
+	<element name="Fiend Transformation" type="Item" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_ITEM_FIEND_TRANSFORMATION">
+		<description>
+			<p><i>Equip this item to begin the transformation, then make its choices. Pick “Transformation Level 2”, and later 3 and 4, as you reach them. It stays hidden from the inventory on the character sheet.</i></p>
+			<p class="indent">You sold your soul, survived an infernal rite or died owing a debt, and rose as a fiend. Contracts and the souls behind them now fuel you.</p>
+			<p class="indent"><b><i>Prerequisites.</i></b> Charisma 13 or higher. You must have made a pact with a fiend, undergone an infernal ritual, or have another reason your GM accepts.</p>
+			<p class="indent"><b><i>Transformation Save DC.</i></b> 8 + your proficiency bonus + your Charisma modifier.</p>
+			<p class="indent"><b><i>Leveling up.</i></b> You start with every level 1 boon and the level 1 flaw. Each further level needs a milestone agreed with your GM, such as overthrowing a greater fiend, winning a powerful soul by contract, founding a cult of worshipers, opening a portal to the Netherworld, or killing or corrupting a Seraph. Suggested character levels are 1–4 for transformation level 1, 5–10 for level 2, 11–16 for level 3, and 17–20 for level 4.</p>
+			<p class="indent"><b><i>Removal.</i></b> Treat it as a curse whose stage equals your transformation level, but cast <i>Regenerate</i> in place of <i>Remove Curse</i> along with the cure components. At level 4, or after more than a year, only <i>Wish</i> can cure it. If you die and are resurrected, the GM decides whether the transformation remains.</p>
+			<div element="ID_GHCG_TRANSFORMATION_FIEND_GIFTS_OF_DAMNATION" />
+			<div element="ID_GHCG_TRANSFORMATION_FIEND_FIENDISH_FORM" />
+			<div element="ID_GHCG_TRANSFORMATION_FIEND_PLANAR_BINDING_FLAW" />
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 46</i></p>
+		</description>
+		<setters>
+			<set name="keywords">Grim Hollow, transformation, fiend</set>
+			<set name="category">Additional Feature</set>
+			<set name="slot">misc</set>
+			<set name="inventory-hidden">true</set>
+		</setters>
+		<rules>
+			<stat name="fiend transformation:level" value="1" />
+			<stat name="fiend transformation:dc" value="8" />
+			<stat name="fiend transformation:dc" value="proficiency" />
+			<stat name="fiend transformation:dc" value="charisma:modifier" />
+			<grant type="Racial Trait" id="ID_GHCG_TRANSFORMATION_FIEND_GIFTS_OF_DAMNATION" />
+			<grant type="Racial Trait" id="ID_GHCG_TRANSFORMATION_FIEND_FIENDISH_FORM" />
+			<grant type="Racial Trait" id="ID_GHCG_TRANSFORMATION_FIEND_PLANAR_BINDING_FLAW" />
+			<select type="Racial Trait" name="Transformation Level 2 (Fiend)" supports="ID_GHCG_TRANSFORMATION_FIEND_LEVEL_2" optional="true" />
+			<select type="Racial Trait" name="Transformation Level 3 (Fiend)" supports="ID_GHCG_TRANSFORMATION_FIEND_LEVEL_3" optional="true" requirements="ID_GHCG_TRANSFORMATION_FIEND_LEVEL_2" />
+			<select type="Racial Trait" name="Transformation Level 4 (Fiend)" supports="ID_GHCG_TRANSFORMATION_FIEND_LEVEL_4" optional="true" requirements="ID_GHCG_TRANSFORMATION_FIEND_LEVEL_3" />
+		</rules>
+	</element>
+</elements>

@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Magic Items</name>
+		<description>Personal-use content for Grim Hollow: The Campaign Guide. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Arc Rifle" type="Magic Item" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_MAGIC_ITEM_ARC_RIFLE">
+		<description>
+			<p>A gnomish rifle of glass tubes and crackling electricity, outlawed almost everywhere and rumored to destroy the souls of those it kills. It has 4 charges and regains 1d4 at dawn.</p>
+			<p class="indent"><b><i>Lightning Torrent.</i></b> As an action, you spend 1 charge to fire lightning in a line 60 feet long and 5 feet wide. Each creature in it makes a Dexterity save against your Scatter save DC, taking 6d6 lightning damage on a failure or half as much on a success.</p>
+			<p class="indent">When you spend the last charge, roll a d20. On a 1, the rifle burns out and becomes useless.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 222</i></p>
+		</description>
+		<sheet action="Action">
+			<description>Creatures in a 60-ft. line, 5 ft. wide, make a Dexterity save against your Scatter DC, taking 6d6 lightning damage or half. Regains 1d4 charges at dawn. When you spend the last charge, it burns out on a d20 roll of 1. [GHCG]</description>
+		</sheet>
+		<setters>
+			<set name="keywords">contraband, lightning</set>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">misc</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Very Rare</set>
+			<set name="charges">4</set>
+		</setters>
+	</element>
+
+	<element name="Shadow Steel Blade" type="Magic Item" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_MAGIC_ITEM_SHADOW_STEEL_BLADE">
+		<description>
+			<p>Pitch-black metal said to be forged from torn souls. You have advantage on attack rolls with this weapon against a target wearing medium or heavy armor.</p>
+			<p class="indent">A creature you hit with it must succeed on a DC 14 Constitution save or be stunned until the end of its next turn.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 222</i></p>
+		</description>
+		<sheet>
+			<description>Advantage on attacks with this weapon against targets in medium or heavy armor. A creature you hit makes a DC 14 Constitution save or is stunned until the end of its next turn. [GHCG]</description>
+		</sheet>
+		<setters>
+			<set name="keywords">contraband</set>
+			<set name="category">Magic Weapons</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="weapon">Dagger||Scimitar||Longsword||Greatsword||Rapier||Shortsword</set>
+			<set name="type" addition="any weapon with a blade">Weapon</set>
+			<set name="attunement">true</set>
+			<set name="rarity">Very Rare</set>
+		</setters>
+	</element>
+
+	<element name="Collar of Undead" type="Magic Item" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_MAGIC_ITEM_COLLAR_OF_UNDEAD">
+		<description>
+			<p>Put this around the neck of a Large or smaller humanoid that died within the last 10 days, and it returns with 1 hit point as an undead that can repeat words you give it. It doesn’t need food, sleep or air.</p>
+			<p class="indent">It follows your orders as well as it can. You can give one as a bonus action. Without new orders, it follows the old ones and defends itself.</p>
+			<p class="indent">Its hit point maximum drops by 1d4 each dawn. At 0 hit points it falls to dust, and if the collar is removed, it drops to 0 at once.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 223</i></p>
+		</description>
+		<sheet action="Bonus Action">
+			<description>Command the undead wearing this collar. [GHCG]</description>
+		</sheet>
+		<setters>
+			<set name="keywords">contraband</set>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">misc</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Very Rare</set>
+		</setters>
+	</element>
+
+	<element name="Thought Talker Orbs" type="Magic Item" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_MAGIC_ITEM_THOUGHT_TALKER_ORBS">
+		<description>
+			<p>A pair of orbs: a tiny emitter, small enough to slip into a pocket, and a receiver. Holding both, you activate them by touching them together as an action.</p>
+			<p class="indent">A creature that moves within 5 feet of the emitter or starts its turn there must succeed on a DC 13 Wisdom save, or an attuned creature holding the receiver learns its current surface thoughts.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 223</i></p>
+		</description>
+		<sheet action="Action">
+			<description>Touch the orbs together to activate them. Creatures that move or start their turn within 5 ft. of the emitter make a DC 13 Wisdom save, or you learn their surface thoughts through the receiver. [GHCG]</description>
+		</sheet>
+		<setters>
+			<set name="keywords">contraband</set>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">misc</set>
+			<set name="type">Wondrous Item</set>
+			<set name="attunement">true</set>
+			<set name="rarity">Uncommon</set>
+		</setters>
+	</element>
+
+	<element name="Breath of Beleth" type="Magic Item" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_MAGIC_ITEM_BREATH_OF_BELETH">
+		<description>
+			<p>An airborne, hallucinogenic poison that brings its victims’ worst fears to life. A creature that inhales it must succeed on a DC 15 Constitution save or be poisoned for 1 minute.</p>
+			<p class="indent">While poisoned this way, it is frightened of every hostile creature it can see. On each of its turns, it must Dash away from them by the safest route, unless it has nowhere to go.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 224</i></p>
+		</description>
+		<setters>
+			<set name="keywords">contraband, poison</set>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">misc</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Rare</set>
+			<set name="stackable">true</set>
+		</setters>
+	</element>
+
+	<element name="Full Moon Extract" type="Magic Item" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_MAGIC_ITEM_FULL_MOON_EXTRACT">
+		<description>
+			<p>A powder said to be made from dried werewolf organs. For 1 hour, your Strength score is 19 (unless it is already higher) and you have advantage on Strength checks and saves.</p>
+			<p class="indent"><b><i>Addiction.</i></b> You become addicted once you have taken it more times than your Constitution modifier (at least once). While addicted, you have disadvantage on Dexterity checks and saves unless you take Full Moon Extract every 24 hours. Addiction ends with <i>Greater Restoration</i> or after 30 days without Full Moon Extract.</p>
+			<p class="indent">If you take it while addicted, you must succeed on a DC 6 Charisma save or attack the nearest living creature you can see until the effect ends.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 224</i></p>
+			<div class="reference"><div element="ID_PHB_SPELL_GREATER_RESTORATION" /></div>
+		</description>
+		<sheet>
+			<description>For 1 hour, your Strength is 19 and you have advantage on Strength checks and saves. [GHCG]</description>
+		</sheet>
+		<setters>
+			<set name="keywords">contraband</set>
+			<set name="category">Potions</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="type">Potion</set>
+			<set name="rarity">Uncommon</set>
+			<set name="stackable">true</set>
+		</setters>
+	</element>
+
+	<element name="Aether Blood" type="Magic Item" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_MAGIC_ITEM_AETHER_BLOOD">
+		<description>
+			<p>A purple liquid that glows in the dark. For 1 hour, each spell slot you use counts as one level higher for the spell you cast with it. This does nothing for spells that gain no benefit from a higher slot.</p>
+			<p class="indent"><b><i>Addiction.</i></b> You become addicted once you have taken it a number of times equal to your Constitution modifier (at least once). While addicted, you have disadvantage on Constitution checks and saves unless you take Aether Blood every 24 hours. Addiction ends with <i>Greater Restoration</i> or after 30 days without Aether Blood.</p>
+			<p class="indent">The book says 30 days without Full Moon Extract ends this addiction, which looks like a copying error.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 224</i></p>
+			<div class="reference"><div element="ID_PHB_SPELL_GREATER_RESTORATION" /></div>
+		</description>
+		<sheet>
+			<description>For 1 hour, each spell slot you use counts as one level higher. [GHCG]</description>
+		</sheet>
+		<setters>
+			<set name="keywords">contraband</set>
+			<set name="category">Potions</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="type">Potion</set>
+			<set name="rarity">Rare</set>
+			<set name="stackable">true</set>
+		</setters>
+	</element>
+
+	<element name="Dreams Leaves" type="Magic Item" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_MAGIC_ITEM_DREAMS_LEAVES">
+		<description>
+			<p>Leaves of a strange magical plant. You fall into a trance and are unconscious for 1 hour, then wake with fond memories, glimpses of your future and 1 dream point. If someone attacks or shakes you first, you wake early without the point.</p>
+			<p class="indent">You can spend a dream point as a reaction to have advantage on one attack roll, ability check or save.</p>
+			<p class="indent"><b><i>Addiction.</i></b> You become addicted the first time you take it. While addicted, you have disadvantage on Intelligence, Wisdom and Charisma checks and saves unless you take Dreams Leaves every 24 hours. Addiction ends with <i>Greater Restoration</i> or after 30 days without Dreams Leaves.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 225</i></p>
+			<div class="reference"><div element="ID_PHB_SPELL_GREATER_RESTORATION" /></div>
+		</description>
+		<sheet action="Reaction">
+			<description>Spend a dream point for advantage on one attack roll, ability check or save. You gain 1 point from an undisturbed 1-hour trance. [GHCG]</description>
+		</sheet>
+		<setters>
+			<set name="keywords">contraband</set>
+			<set name="category">Potions</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="type">Potion</set>
+			<set name="rarity">Uncommon</set>
+			<set name="stackable">true</set>
+		</setters>
+	</element>
+</elements>

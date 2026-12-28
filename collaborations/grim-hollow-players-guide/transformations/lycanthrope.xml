@@ -30,6 +30,9 @@
 		<sheet>
 			<description>Your Hunter’s Howl also benefits up to three allies within 60 ft. of the target. They have advantage on attacks against it while another affected, non-incapacitated ally is within 5 ft. of it. When a hostile creature affected by it dies, you regain HP equal to twice your Strength modifier ({{strength:modifier}}). [GHPG]</description>
 		</sheet>
+		<app>
+			<also dice="{{strength:modifier}}+{{strength:modifier}}" gives="healing" to="self">When a hostile creature affected by your Hunter’s Howl dies.</also>
+		</app>
 	</element>
 
 	<element name="Blood Frenzy" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_TRANSFORMATION_LYCANTHROPE_BLOOD_FRENZY">
@@ -42,12 +45,16 @@
 		<sheet>
 			<description>Your bite deals 2d8. A creature you hit with it makes a Strength save (your Transformation Save DC) or is grappled. While it is, you have advantage on attacks against it and your natural weapons deal +{{strength:modifier}} damage to it. [GHPG]</description>
 		</sheet>
+		<app>
+			<also name="Blood Frenzy, against the grappled creature" dice="{{strength:modifier}}" gives="damage">More damage with your natural weapons.</also>
+			<advantage on="attacks" when="against a creature grappled by your bite" />
+		</app>
 	</element>
 
-	<element name="Lycanthrope Transformation" type="Item" source="Grim Hollow: The Players Guide" id="ID_GHPG_ITEM_LYCANTHROPE_TRANSFORMATION">
+	<element name="Lycanthrope Transformation (Players Guide boons only)" type="Item" source="Grim Hollow: The Players Guide" id="ID_GHPG_ITEM_LYCANTHROPE_TRANSFORMATION">
 		<description>
 			<p><i>Equip this item to pick these boons. It stays hidden from the inventory on the character sheet.</i></p>
-			<p class="indent">New boons for the Lycanthrope transformation. The rest of it (its prerequisites, save DC, level 1 boons, flaws and other boons) is in <i>Grim Hollow: The Campaign Guide</i>, so track those by hand.</p>
+			<p class="indent">New boons for the Lycanthrope transformation. The rest of it (its prerequisites, save DC, level 1 boons, flaws and other boons) is in <i>Grim Hollow: The Campaign Guide</i>, whose Lycanthrope Transformation item offers these boons as well. With that book, use its item instead of this one.</p>
 			<p class="indent">When you reach a transformation level, you can take the new boon of that level or a lower one in place of a Campaign Guide boon, if you meet its prerequisite. Leave the choice empty if you took a different boon.</p>
 			<div element="ID_GHPG_TRANSFORMATION_LYCANTHROPE_HEART_OF_THE_WILD" />
 			<div element="ID_GHPG_TRANSFORMATION_LYCANTHROPE_CALL_THE_PACK" />

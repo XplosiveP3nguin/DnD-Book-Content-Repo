@@ -18,6 +18,12 @@
 		<sheet action="Bonus Action">
 			<description>Gain one adaptation (two at transformation level 4) until you fall unconscious, switch or end it: advantage on Perception checks using sight, hearing or smell; darkvision 60 ft. (120 ft. if you already have it); or see invisible creatures and objects. [GHPG]</description>
 		</sheet>
+		<app>
+			<switch name="Keen Senses" advantage="Perception">On checks that rely on sight, hearing or smell.</switch>
+			<switch name="Unearthly Darkvision" darkvision="60">If you already have darkvision, use the 120-foot one.</switch>
+			<switch name="Unearthly Darkvision (120 ft.)" darkvision="120">Only if you already have darkvision from another source.</switch>
+			<switch name="Third Eye">You can see invisible creatures and objects as if they were visible.</switch>
+		</app>
 	</element>
 
 	<element name="Shifting Form" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_TRANSFORMATION_ABERRANT_HORROR_SHIFTING_FORM">
@@ -50,10 +56,10 @@
 		</sheet>
 	</element>
 
-	<element name="Aberrant Horror Transformation" type="Item" source="Grim Hollow: The Players Guide" id="ID_GHPG_ITEM_ABERRANT_HORROR_TRANSFORMATION">
+	<element name="Aberrant Horror Transformation (Players Guide boons only)" type="Item" source="Grim Hollow: The Players Guide" id="ID_GHPG_ITEM_ABERRANT_HORROR_TRANSFORMATION">
 		<description>
 			<p><i>Equip this item to pick these boons. It stays hidden from the inventory on the character sheet.</i></p>
-			<p class="indent">New boons for the Aberrant Horror transformation. The rest of it (its prerequisites, save DC, level 1 boons, flaws and other boons) is in <i>Grim Hollow: The Campaign Guide</i>, so track those by hand.</p>
+			<p class="indent">New boons for the Aberrant Horror transformation. The rest of it (its prerequisites, save DC, level 1 boons, flaws and other boons) is in <i>Grim Hollow: The Campaign Guide</i>, whose Aberrant Horror Transformation item offers these boons as well. With that book, use its item instead of this one.</p>
 			<p class="indent">When you reach a transformation level, you can take the new boon of that level or a lower one in place of a Campaign Guide boon, if you meet its prerequisite. Leave the choice empty if you took a different boon.</p>
 			<div element="ID_GHPG_TRANSFORMATION_ABERRANT_HORROR_UNEARTHLY_SENSES" />
 			<div element="ID_GHPG_TRANSFORMATION_ABERRANT_HORROR_SHIFTING_FORM" />

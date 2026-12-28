@@ -18,6 +18,9 @@
 		<sheet action="Action">
 			<description>A creature you can see within 10 ft. makes a Dexterity save (your Transformation Save DC) or takes 2d4 fire damage and is branded for 1 minute: it can’t move more than 10 ft. from you. Bonus action: drag it up to 10 ft. Reaction: stop an effect that would take it out of range. [GHPG]</description>
 		</sheet>
+		<app>
+			<also dice="2d4" type="fire" gives="damage">On a failed Dexterity save, and the creature is branded for 1 minute.</also>
+		</app>
 	</element>
 
 	<element name="Infernal Sub-Contractor" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_TRANSFORMATION_FIEND_INFERNAL_SUB_CONTRACTOR">
@@ -47,10 +50,10 @@
 		</rules>
 	</element>
 
-	<element name="Fiend Transformation" type="Item" source="Grim Hollow: The Players Guide" id="ID_GHPG_ITEM_FIEND_TRANSFORMATION">
+	<element name="Fiend Transformation (Players Guide boons only)" type="Item" source="Grim Hollow: The Players Guide" id="ID_GHPG_ITEM_FIEND_TRANSFORMATION">
 		<description>
 			<p><i>Equip this item to pick these boons. It stays hidden from the inventory on the character sheet.</i></p>
-			<p class="indent">New boons for the Fiend transformation. The rest of it (its prerequisites, save DC, level 1 boons, flaws and other boons) is in <i>Grim Hollow: The Campaign Guide</i>, so track those by hand.</p>
+			<p class="indent">New boons for the Fiend transformation. The rest of it (its prerequisites, save DC, level 1 boons, flaws and other boons) is in <i>Grim Hollow: The Campaign Guide</i>, whose Fiend Transformation item offers these boons as well. With that book, use its item instead of this one.</p>
 			<p class="indent">When you reach a transformation level, you can take the new boon of that level or a lower one in place of a Campaign Guide boon, if you meet its prerequisite. Leave the choice empty if you took a different boon.</p>
 			<div element="ID_GHPG_TRANSFORMATION_FIEND_BRAND_OF_THE_SLAVERS_LEASH" />
 			<div element="ID_GHPG_TRANSFORMATION_FIEND_INFERNAL_SUB_CONTRACTOR" />

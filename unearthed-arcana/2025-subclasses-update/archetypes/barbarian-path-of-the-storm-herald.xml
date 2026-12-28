@@ -55,6 +55,11 @@
 		<sheet alt="Storm Soul">
 			<description>Based on your last Storm Aura choice. Desert: Fire Resistance; Magic action, ignite a flammable object you touch. Sea: Lightning Resistance, breathe underwater, Swim Speed {{speed}} ft. Tundra: Cold Resistance; Magic action, touch water to freeze a 5-ft. Cube for 1 minute. [UA25SUB]</description>
 		</sheet>
+		<app>
+			<switch name="Storm Soul: Desert" resist="Fire">If you chose Desert the last time you entered your Rage.</switch>
+			<switch name="Storm Soul: Sea" resist="Lightning" swim="true">If you chose Sea the last time you entered your Rage. You can also breathe underwater.</switch>
+			<switch name="Storm Soul: Tundra" resist="Cold">If you chose Tundra the last time you entered your Rage.</switch>
+		</app>
 	</element>
 
 	<element name="Level 10: Shielding Storm" type="Archetype Feature" source="Unearthed Arcana 2025: Subclasses Update" id="ID_UA25SUB_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_STORM_HERALD_SHIELDING_STORM">
@@ -78,5 +83,10 @@
 		<sheet alt="Raging Storm">
 			<description>Adds to your Storm Aura. Desert (1/turn): a creature you can see that fails burns for 1 minute or until your Rage ends, taking 2d4 Fire at the start of each of its turns. Sea: save or not, the bolt leaps to a second target within 30 ft. of the first (same save). Tundra (1/turn): a creature you can see that fails takes 2d4 Cold and its Speed is halved until the end of its next turn. [UA25SUB]</description>
 		</sheet>
+		<app>
+			<also name="Raging Storm: Desert" beside="Storm Aura" dice="2d4" type="fire" gives="damage">One creature that failed its save burns: at the start of each of its turns, for 1 minute or until your Rage ends.</also>
+			<also name="Raging Storm: Sea" beside="Storm Aura">The lightning leaps to another target within 30 feet of the first, which makes the same save.</also>
+			<also name="Raging Storm: Tundra" beside="Storm Aura" dice="2d4" type="cold" gives="damage">Once per turn, one creature that failed its save. Its Speed is halved until its next turn ends.</also>
+		</app>
 	</element>
 </elements>

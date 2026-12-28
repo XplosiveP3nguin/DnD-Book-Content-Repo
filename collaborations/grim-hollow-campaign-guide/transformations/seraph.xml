@@ -1,0 +1,330 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Seraph Transformation</name>
+		<description>Personal-use content for Grim Hollow: The Campaign Guide. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Wisdom +2" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_SERAPH_WISDOM_PLUS_2">
+		<compendium display="false" />
+		<description>
+			<p>Your Wisdom score increases by 2.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 65</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="wisdom" value="2" alt="Celestial Form" />
+		</rules>
+	</element>
+
+	<element name="Wisdom +1" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_SERAPH_WISDOM_PLUS_1">
+		<compendium display="false" />
+		<description>
+			<p>Your Wisdom score increases by 1.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 65</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="wisdom" value="1" alt="Celestial Form" />
+		</rules>
+	</element>
+
+	<element name="No Wisdom Increase" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_SERAPH_WISDOM_PLUS_0">
+		<compendium display="false" />
+		<description>
+			<p>Your Wisdom is already 16 or higher, so Celestial Form doesn’t raise it.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 65</i></p>
+		</description>
+		<sheet display="false" />
+	</element>
+
+	<element name="Constitution +1" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_SERAPH_CONSTITUTION_PLUS_1">
+		<compendium display="false" />
+		<description>
+			<p>Your Constitution score increases by 1.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 65</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="constitution" value="1" alt="Celestial Form" />
+		</rules>
+	</element>
+
+	<element name="No Constitution Increase" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_SERAPH_CONSTITUTION_PLUS_0">
+		<compendium display="false" />
+		<description>
+			<p>Your Constitution is already 16 or higher, so Celestial Form doesn’t raise it.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 65</i></p>
+		</description>
+		<sheet display="false" />
+	</element>
+
+	<element name="Celestial Form" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_SERAPH_CELESTIAL_FORM">
+		<description>
+			<p>Your Wisdom increases by 2 and your Constitution by 1, but neither can go above 16 this way. You are a celestial as well as your other creature types. Effects that work only on celestials of a certain CR don’t affect you.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 65</i></p>
+		</description>
+		<sheet>
+			<description>You are a celestial as well as your other creature types. Effects that work only on celestials of a certain CR don’t affect you. [GHCG]</description>
+		</sheet>
+		<rules>
+			<select type="Racial Trait" name="Wisdom Increase, to a maximum of 16 (Seraph)" supports="ID_GHCG_TRANSFORMATION_SERAPH_WISDOM_PLUS_2|ID_GHCG_TRANSFORMATION_SERAPH_WISDOM_PLUS_1|ID_GHCG_TRANSFORMATION_SERAPH_WISDOM_PLUS_0" default="ID_GHCG_TRANSFORMATION_SERAPH_WISDOM_PLUS_2" />
+			<select type="Racial Trait" name="Constitution Increase, to a maximum of 16 (Seraph)" supports="ID_GHCG_TRANSFORMATION_SERAPH_CONSTITUTION_PLUS_1|ID_GHCG_TRANSFORMATION_SERAPH_CONSTITUTION_PLUS_0" default="ID_GHCG_TRANSFORMATION_SERAPH_CONSTITUTION_PLUS_1" />
+		</rules>
+	</element>
+
+	<element name="Angelic Wings" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_SERAPH_ANGELIC_WINGS">
+		<description>
+			<p>You have feathered wings and a fly speed equal to your normal speed. Armor and clothing must be altered to fit them before you can wear it.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 65</i></p>
+		</description>
+		<sheet>
+			<description>You have a fly speed equal to your speed. Your armor and clothing must be altered to fit your wings. [GHCG]</description>
+		</sheet>
+		<rules>
+			<stat name="innate speed:fly" value="innate speed" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Planar Binding (Flaw)" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_SERAPH_PLANAR_BINDING_FLAW">
+		<description>
+			<p>Your body and soul belong to a divine plane. You have disadvantage on death saving throws. If you would be killed, your soul is instead dragged to a plane of the GM’s choice, which becomes your home, and you become an NPC the GM controls.</p>
+			<p class="indent">This flaw has no effect while you are on the divine plane responsible for your transformation.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 65</i></p>
+		</description>
+		<sheet alt="Flaw: Planar Binding">
+			<description>You have disadvantage on death saves. If you would be killed, your soul is taken to a plane of the GM’s choice and you become an NPC. No effect while you are on the divine plane responsible. [GHCG]</description>
+		</sheet>
+	</element>
+
+	<element name="Divine Retribution" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_SERAPH_DIVINE_RETRIBUTION">
+		<supports>GHPG Seraph Boon 2</supports>
+		<description>
+			<p>When you or an ally you can see within 30 feet takes the Attack action, you can use your reaction to fill that creature with holy zeal. Right after the action, it can make one more attack as a bonus action, which deals an extra 1d8 radiant damage on a hit.</p>
+			<p class="indent">You can do this a number of times equal to your Wisdom modifier (minimum of 1) per long rest.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 65</i></p>
+		</description>
+		<sheet action="Reaction" usage="{{divine retribution:uses}}/Long Rest">
+			<description>When you or an ally you can see within 30 ft. takes the Attack action, it can then make another attack as a bonus action, dealing +1d8 radiant damage. [GHCG]</description>
+		</sheet>
+		<rules>
+			<stat name="divine retribution:uses" value="wisdom:modifier" bonus="base" />
+			<stat name="divine retribution:uses" value="1" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Divine Clemency" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_SERAPH_DIVINE_CLEMENCY">
+		<supports>GHPG Seraph Boon 2</supports>
+		<description>
+			<p>As a reaction to damage dealt to you, or to a creature you can see up to 60 feet away, you can cast a healing spell of 1st level or higher on whoever was hurt.</p>
+			<p class="indent">You can do this a number of times equal to your Wisdom modifier (minimum of 1) per long rest.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 65</i></p>
+		</description>
+		<sheet action="Reaction" usage="{{divine clemency:uses}}/Long Rest">
+			<description>When you or a creature you can see within 60 ft. takes damage, cast a healing spell of 1st level or higher on it. [GHCG]</description>
+		</sheet>
+		<rules>
+			<stat name="divine clemency:uses" value="wisdom:modifier" bonus="base" />
+			<stat name="divine clemency:uses" value="1" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Divine Expedition" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_SERAPH_DIVINE_EXPEDITION">
+		<supports>GHPG Seraph Boon 2</supports>
+		<description>
+			<p>At the start of another creature’s turn, you can use your reaction to move up to your speed, or to let an ally you can see within 60 feet move up to its speed. This movement doesn’t provoke opportunity attacks.</p>
+			<p class="indent">You can do this a number of times equal to your Wisdom modifier (minimum of 1) per long rest.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 66</i></p>
+		</description>
+		<sheet action="Reaction" usage="{{divine expedition:uses}}/Long Rest">
+			<description>At the start of another creature’s turn, you or an ally you can see within 60 ft. moves up to its speed without provoking opportunity attacks. [GHCG]</description>
+		</sheet>
+		<rules>
+			<stat name="divine expedition:uses" value="wisdom:modifier" bonus="base" />
+			<stat name="divine expedition:uses" value="1" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Divine Appearance (Flaw)" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_SERAPH_DIVINE_APPEARANCE_FLAW">
+		<description>
+			<p>Your body glows with divine light, and your wings are large and powerful. You can hide this behind the look you had before, but doing so is taxing and takes concentration. Your true form shows itself when you concentrate on a spell, fall unconscious, enter desecrated ground or choose to reveal it. In moments of great stress, the GM can call for a Constitution save, at a DC of their choice, to keep up the disguise.</p>
+			<p class="indent">Evil humanoids that see or hear about your true form turn hostile at once and feel driven to destroy you, unless the GM decides otherwise. If one fears you or thinks you too strong, it looks for another way to harm you but never gives up.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 66</i></p>
+		</description>
+		<sheet alt="Flaw: Divine Appearance">
+			<description>Hiding your true form takes concentration. It shows if you concentrate on a spell, fall unconscious, enter desecrated ground or choose to reveal it. Evil humanoids that see or hear of it want to destroy you, unless the GM decides otherwise. [GHCG]</description>
+		</sheet>
+	</element>
+
+	<element name="Radiant Strike" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_SERAPH_RADIANT_STRIKE">
+		<supports>GHPG Seraph Boon 3</supports>
+		<description>
+			<p>Your melee attacks deal an extra 1d6 radiant damage, or 2d6 against fiends, fey and undead.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 66</i></p>
+		</description>
+		<sheet>
+			<description>Your melee attacks deal +1d6 radiant damage (+2d6 to fiends, fey and undead). [GHCG]</description>
+		</sheet>
+		<app>
+			<hit name="Radiant Strike" dice="1d6" type="radiant" with="melee, unarmed" choice="strike">On every melee hit.</hit>
+			<hit name="Radiant Strike (fiend, fey or undead)" dice="2d6" type="radiant" with="melee, unarmed" choice="strike">In place of the 1d6.</hit>
+		</app>
+	</element>
+
+	<element name="Cleanse Affliction" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_SERAPH_CLEANSE_AFFLICTION">
+		<supports>GHPG Seraph Boon 3</supports>
+		<description>
+			<p>When you cast a spell that restores hit points to an ally, you can also end one condition a spell or ability has put on them.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 66</i></p>
+		</description>
+		<sheet>
+			<description>When you heal an ally with a spell, also end one condition on them caused by a spell or ability. [GHCG]</description>
+		</sheet>
+	</element>
+
+	<element name="Bow of Celestial Judgement" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_SERAPH_BOW_OF_CELESTIAL_JUDGEMENT">
+		<supports>GHPG Seraph Boon 3</supports>
+		<description>
+			<p>As a bonus action, you summon a bow of light. It works as a longbow that needs no ammunition and deals radiant damage, plus an extra 1d8 radiant damage (2d8 against fiends, fey and undead). It sheds bright light for 5 feet and dim light for 5 feet more. It vanishes if you stop wielding it or dismiss it as an action.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 67</i></p>
+		</description>
+		<sheet action="Bonus Action">
+			<description>Summon a longbow of light: 1d8 + 1d8 radiant damage plus your modifier (2d8 extra to fiends, fey and undead). No ammunition needed. It vanishes when you let go or dismiss it (action). [GHCG]</description>
+		</sheet>
+		<app>
+			<weapon name="Bow of Celestial Judgement" dice="1d8" type="radiant" range="150/600" properties="Heavy, Two-Handed" extra="1d8" extra-type="radiant">It works as a longbow, so take your proficiency bonus off if you aren’t proficient with longbows.</weapon>
+			<hit name="Celestial Judgement (fiend, fey or undead)" dice="1d8" type="radiant" with="Bow of Celestial Judgement">On top of the usual extra 1d8.</hit>
+		</app>
+	</element>
+
+	<element name="Beacon to Darkness (Flaw)" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_SERAPH_BEACON_TO_DARKNESS_FLAW">
+		<description>
+			<p>When you or an ally within 30 feet commits a truly evil act (the GM decides), you gain 1 corruption point, to a maximum of 5. You subtract your corruption points from attack rolls against evil creatures and from saves against their spells and abilities. Each short or long rest that includes at least 1 hour of prayer removes 1 point.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 67</i></p>
+		</description>
+		<sheet alt="Flaw: Beacon to Darkness">
+			<description>Gain 1 corruption point (maximum 5) when you or an ally within 30 ft. commits a truly evil act. Subtract them from attack rolls against evil creatures and saves against their magic. A rest with 1 hour of prayer removes 1. [GHCG]</description>
+		</sheet>
+	</element>
+
+	<element name="Aura of Holy Purge" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_SERAPH_AURA_OF_HOLY_PURGE">
+		<supports>GHPG Seraph Boon 4</supports>
+		<description>
+			<p>You give off an aura that reaches 20 feet while you are conscious. When you or an ally in it hits a hostile creature, that hit can be made a critical hit. A creature that has benefited can’t do so again until it finishes a long rest.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 67</i></p>
+		</description>
+		<sheet>
+			<description>While you are conscious, you and allies within 20 ft. can each turn one hit on a hostile creature into a critical hit per long rest. [GHCG]</description>
+		</sheet>
+	</element>
+
+	<element name="Aura of Merciful Blessing" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_SERAPH_AURA_OF_MERCIFUL_BLESSING">
+		<supports>GHPG Seraph Boon 4</supports>
+		<description>
+			<p>You give off an aura that reaches 20 feet while you are conscious. When you or an ally in it would be reduced to 0 hit points, that creature drops to 1 instead. A creature that has benefited can’t do so again until it finishes a long rest.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 67</i></p>
+		</description>
+		<sheet>
+			<description>While you are conscious, you and allies within 20 ft. drop to 1 HP instead of 0 (once per creature per long rest). [GHCG]</description>
+		</sheet>
+	</element>
+
+	<element name="Aura of Empyreal Valor" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_SERAPH_AURA_OF_EMPYREAL_VALOR">
+		<supports>GHPG Seraph Boon 4</supports>
+		<description>
+			<p>You give off an aura that reaches 20 feet while you are conscious. When you or an ally in it rolls initiative, that creature can add 5 to the roll. On its turn, it also has advantage on attack rolls against any creature that hasn’t yet taken a turn in the combat. A creature that has benefited can’t do so again until it finishes a long rest.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 67</i></p>
+		</description>
+		<sheet>
+			<description>While you are conscious, you and allies within 20 ft. can add +5 to an initiative roll and have advantage on attacks against creatures that haven’t acted yet (once per creature per long rest). [GHCG]</description>
+		</sheet>
+	</element>
+
+	<element name="Pull of the Empyrean (Flaw)" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_SERAPH_PULL_OF_THE_EMPYREAN_FLAW">
+		<description>
+			<p>Your new home plane tugs at you. When you roll a natural 1 on a save against a spell or magical ability, you also take 1d6 force damage for every two character levels you have. This ignores resistance and immunity.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 67</i></p>
+		</description>
+		<sheet alt="Flaw: Pull of the Empyrean">
+			<description>On a natural 1 on a save against a spell or magical ability, you also take {{level:half}}d6 force damage, ignoring resistance and immunity. [GHCG]</description>
+		</sheet>
+		<app>
+			<also name="Pull of the Empyrean" dice="{{level:half}}d6" type="force">Damage to you, on a natural 1 on a save against a spell or magical ability. It ignores resistance and immunity.</also>
+		</app>
+	</element>
+
+	<element name="Transformation Level 2" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_SERAPH_LEVEL_2">
+		<compendium display="false" />
+		<description>
+			<p>You reach transformation level 2 as a Seraph. Choose one new boon of this level, provided you meet its prerequisite. You also gain this level’s flaw.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 65</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="seraph transformation:level" value="1" />
+			<grant type="Racial Trait" id="ID_GHCG_TRANSFORMATION_SERAPH_DIVINE_APPEARANCE_FLAW" />
+			<select type="Racial Trait" name="Transformation Boon, Level 2 (Seraph)" supports="GHPG Seraph Boon 2" />
+		</rules>
+	</element>
+
+	<element name="Transformation Level 3" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_SERAPH_LEVEL_3">
+		<compendium display="false" />
+		<description>
+			<p>You reach transformation level 3 as a Seraph. Choose one new boon of this level or a lower one, provided you meet its prerequisite. You also gain this level’s flaw.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 66</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="seraph transformation:level" value="1" />
+			<grant type="Racial Trait" id="ID_GHCG_TRANSFORMATION_SERAPH_BEACON_TO_DARKNESS_FLAW" />
+			<select type="Racial Trait" name="Transformation Boon, Level 3 (Seraph)" supports="GHPG Seraph Boon 2||GHPG Seraph Boon 3" />
+		</rules>
+	</element>
+
+	<element name="Transformation Level 4" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_SERAPH_LEVEL_4">
+		<compendium display="false" />
+		<description>
+			<p>You reach transformation level 4 as a Seraph. Choose one new boon of this level or a lower one, provided you meet its prerequisite. You also gain this level’s flaw.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 67</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="seraph transformation:level" value="1" />
+			<grant type="Racial Trait" id="ID_GHCG_TRANSFORMATION_SERAPH_PULL_OF_THE_EMPYREAN_FLAW" />
+			<select type="Racial Trait" name="Transformation Boon, Level 4 (Seraph)" supports="GHPG Seraph Boon 2||GHPG Seraph Boon 3||GHPG Seraph Boon 4" />
+		</rules>
+	</element>
+
+	<element name="Seraph Transformation" type="Item" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_ITEM_SERAPH_TRANSFORMATION">
+		<description>
+			<p><i>Equip this item to begin the transformation, then make its choices. Pick “Transformation Level 2”, and later 3 and 4, as you reach them. It stays hidden from the inventory on the character sheet.</i></p>
+			<p class="indent">An Arch Seraph or another divine power raised you up to embody a virtue. It is a heavy charge, and the dark takes notice of you.</p>
+			<p class="indent"><b><i>Prerequisites.</i></b> Wisdom 13 or higher. You must have been exalted by an Arch Seraph or divine cosmic energies, or have another reason your GM accepts.</p>
+			<p class="indent"><b><i>Transformation Save DC.</i></b> 8 + your proficiency bonus + your Wisdom modifier.</p>
+			<p class="indent"><b><i>Leveling up.</i></b> You start with every level 1 boon and the level 1 flaw. Each further level needs a milestone agreed with your GM, such as defeating a powerful force of darkness, creating a place of pilgrimage, founding a parish devoted to your virtue, opening a portal to the Empyrium, or redeeming a soul thought lost. Suggested character levels are 1–4 for transformation level 1, 5–10 for level 2, 11–16 for level 3, and 17–20 for level 4.</p>
+			<p class="indent"><b><i>Removal.</i></b> Treat it as a curse whose stage equals your transformation level, but cast <i>Regenerate</i> in place of <i>Remove Curse</i> along with the cure components. At level 4, or after more than a year, only <i>Wish</i> can cure it. If you die and are resurrected, the GM decides whether the transformation remains.</p>
+			<div element="ID_GHCG_TRANSFORMATION_SERAPH_CELESTIAL_FORM" />
+			<div element="ID_GHCG_TRANSFORMATION_SERAPH_ANGELIC_WINGS" />
+			<div element="ID_GHCG_TRANSFORMATION_SERAPH_PLANAR_BINDING_FLAW" />
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 65</i></p>
+		</description>
+		<setters>
+			<set name="keywords">Grim Hollow, transformation, seraph</set>
+			<set name="category">Additional Feature</set>
+			<set name="slot">misc</set>
+			<set name="inventory-hidden">true</set>
+		</setters>
+		<rules>
+			<stat name="seraph transformation:level" value="1" />
+			<stat name="seraph transformation:dc" value="8" />
+			<stat name="seraph transformation:dc" value="proficiency" />
+			<stat name="seraph transformation:dc" value="wisdom:modifier" />
+			<grant type="Racial Trait" id="ID_GHCG_TRANSFORMATION_SERAPH_CELESTIAL_FORM" />
+			<grant type="Racial Trait" id="ID_GHCG_TRANSFORMATION_SERAPH_ANGELIC_WINGS" />
+			<grant type="Racial Trait" id="ID_GHCG_TRANSFORMATION_SERAPH_PLANAR_BINDING_FLAW" />
+			<select type="Racial Trait" name="Transformation Level 2 (Seraph)" supports="ID_GHCG_TRANSFORMATION_SERAPH_LEVEL_2" optional="true" />
+			<select type="Racial Trait" name="Transformation Level 3 (Seraph)" supports="ID_GHCG_TRANSFORMATION_SERAPH_LEVEL_3" optional="true" requirements="ID_GHCG_TRANSFORMATION_SERAPH_LEVEL_2" />
+			<select type="Racial Trait" name="Transformation Level 4 (Seraph)" supports="ID_GHCG_TRANSFORMATION_SERAPH_LEVEL_4" optional="true" requirements="ID_GHCG_TRANSFORMATION_SERAPH_LEVEL_3" />
+		</rules>
+	</element>
+</elements>

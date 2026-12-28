@@ -1,0 +1,361 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Lich Transformation</name>
+		<description>Personal-use content for Grim Hollow: The Campaign Guide. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Harvester of Souls" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_LICH_HARVESTER_OF_SOULS">
+		<description>
+			<p>When you reduce a creature to 0 hit points while on the same plane as your phylactery, the phylactery captures its soul and becomes charged.</p>
+			<p class="indent">As an action, you can consume any number of charge levels to regain one spell slot. Its level is one third of the charge consumed, rounded down.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 53</i></p>
+		</description>
+		<sheet action="Action">
+			<description>Consume phylactery charge to regain one spell slot of a level equal to one third of the charge spent (round down). Creatures you reduce to 0 HP charge it by their CR (maximum 27; CR 1/4 or higher). [GHCG]</description>
+		</sheet>
+	</element>
+
+	<element name="Intelligence +4" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_LICH_INTELLIGENCE_PLUS_4">
+		<compendium display="false" />
+		<description>
+			<p>Your Intelligence score increases by 4.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 53</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="intelligence" value="4" alt="Undead Form" />
+			<stat name="intelligence:max:extra" value="2" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Intelligence +3" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_LICH_INTELLIGENCE_PLUS_3">
+		<compendium display="false" />
+		<description>
+			<p>Your Intelligence score increases by 3.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 53</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="intelligence" value="3" alt="Undead Form" />
+			<stat name="intelligence:max:extra" value="2" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Intelligence +2" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_LICH_INTELLIGENCE_PLUS_2">
+		<compendium display="false" />
+		<description>
+			<p>Your Intelligence score increases by 2.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 53</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="intelligence" value="2" alt="Undead Form" />
+			<stat name="intelligence:max:extra" value="2" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Intelligence +1" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_LICH_INTELLIGENCE_PLUS_1">
+		<compendium display="false" />
+		<description>
+			<p>Your Intelligence score increases by 1.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 53</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="intelligence" value="1" alt="Undead Form" />
+			<stat name="intelligence:max:extra" value="2" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="No Intelligence Increase" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_LICH_INTELLIGENCE_PLUS_0">
+		<compendium display="false" />
+		<description>
+			<p>Your Intelligence is already 22 or higher, so Undead Form doesn’t raise it.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 53</i></p>
+		</description>
+		<sheet display="false" />
+	</element>
+
+	<element name="Wisdom +2" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_LICH_WISDOM_PLUS_2">
+		<compendium display="false" />
+		<description>
+			<p>Your Wisdom score increases by 2.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 53</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="wisdom" value="2" alt="Undead Form" />
+			<stat name="wisdom:max:extra" value="2" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Wisdom +1" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_LICH_WISDOM_PLUS_1">
+		<compendium display="false" />
+		<description>
+			<p>Your Wisdom score increases by 1.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 53</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="wisdom" value="1" alt="Undead Form" />
+			<stat name="wisdom:max:extra" value="2" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="No Wisdom Increase" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_LICH_WISDOM_PLUS_0">
+		<compendium display="false" />
+		<description>
+			<p>Your Wisdom is already 22 or higher, so Undead Form doesn’t raise it.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 53</i></p>
+		</description>
+		<sheet display="false" />
+	</element>
+
+	<element name="Undead Form" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_LICH_UNDEAD_FORM">
+		<description>
+			<p>Your Intelligence increases by 4 and your Wisdom by 2, but neither can go above 22 this way. You are an undead as well as your other creature types. Effects that work only on undead of a certain CR don’t affect you.</p>
+			<p class="indent">When a spell or ability other than your own would heal you, you gain that many temporary hit points instead. If you fall unconscious at 0 hit points, healing only stabilizes you, leaving you unconscious at 1 hit point.</p>
+			<p class="indent">You don’t age, can’t be aged or die of old age, and don’t need air, food, drink or sleep.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 53</i></p>
+		</description>
+		<sheet>
+			<description>You are undead as well as your other creature types. Healing from others gives you temporary HP instead. If you are unconscious at 0 HP, healing only stabilizes you at 1 HP. You don’t age or need air, food, drink or sleep. [GHCG]</description>
+		</sheet>
+		<rules>
+			<select type="Racial Trait" name="Intelligence Increase, to a maximum of 22 (Lich)" supports="ID_GHCG_TRANSFORMATION_LICH_INTELLIGENCE_PLUS_4|ID_GHCG_TRANSFORMATION_LICH_INTELLIGENCE_PLUS_3|ID_GHCG_TRANSFORMATION_LICH_INTELLIGENCE_PLUS_2|ID_GHCG_TRANSFORMATION_LICH_INTELLIGENCE_PLUS_1|ID_GHCG_TRANSFORMATION_LICH_INTELLIGENCE_PLUS_0" default="ID_GHCG_TRANSFORMATION_LICH_INTELLIGENCE_PLUS_4" />
+			<select type="Racial Trait" name="Wisdom Increase, to a maximum of 22 (Lich)" supports="ID_GHCG_TRANSFORMATION_LICH_WISDOM_PLUS_2|ID_GHCG_TRANSFORMATION_LICH_WISDOM_PLUS_1|ID_GHCG_TRANSFORMATION_LICH_WISDOM_PLUS_0" default="ID_GHCG_TRANSFORMATION_LICH_WISDOM_PLUS_2" />
+		</rules>
+	</element>
+
+	<element name="Phylactery (Flaw)" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_LICH_PHYLACTERY_FLAW">
+		<description>
+			<p>Your soul now lives in an object no larger than 1 foot square. The phylactery has AC 18, 90 hit points and speed 0. It is immune to poison, psychic, and nonmagical bludgeoning, piercing and slashing damage, and resistant to necrotic, cold, thunder, lightning, force and fire damage.</p>
+			<p class="indent">It is charged while it holds a soul. Each soul adds the creature’s CR to its charge, to a maximum of 27; creatures with a CR below 1/4 add nothing.</p>
+			<p class="indent">If it is reduced to 0 hit points, you crumble to dust and are killed outright. If you are killed while it is charged and on your plane, the charge is used up and your body re-forms within 5 feet of it 7 days later. If it has no charge, you return 7 days later as a demilich under the GM’s control.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 53</i></p>
+		</description>
+		<sheet alt="Flaw: Phylactery">
+			<description>Phylactery: AC 18, 90 HP; holds up to 27 CR of souls. If it is destroyed, you die. If you are killed while it is charged, you re-form beside it in 7 days; if not, you return as a demilich under the GM’s control. [GHCG]</description>
+		</sheet>
+	</element>
+
+	<element name="Puppet Master" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_LICH_PUPPET_MASTER">
+		<supports>GHPG Lich Boon 2</supports>
+		<description>
+			<p>Undead of CR 1 or lower that you animate with spells or abilities stay under your control permanently. No other creature can take control of undead you raised.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 54</i></p>
+		</description>
+		<sheet>
+			<description>Undead of CR 1 or lower that you animate are permanently yours, and nobody else can take control of undead you raised. [GHCG]</description>
+		</sheet>
+	</element>
+
+	<element name="Lichdom of the Arcane" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_LICH_LICHDOM_OF_THE_ARCANE">
+		<supports>GHPG Lich Boon 2</supports>
+		<description>
+			<p>When you kill a creature with a spell, you can add an effect based on the damage type, centered on the dead creature. This doesn’t work on constructs, undead or anything without a soul.</p>
+			<p class="indent"><b><i>Fire.</i></b> The target becomes a cloud of ash. Its space and every space within 5 feet are heavily obscured for 1 minute, or until a wind of at least 10 miles per hour disperses it.</p>
+			<p class="indent"><b><i>Necrotic.</i></b> You regain hit points equal to your Intelligence modifier (minimum of 1) + your character level.</p>
+			<p class="indent"><b><i>Poison.</i></b> A creature within 10 feet of the target must succeed on a Constitution save or be poisoned for 1 minute.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 54</i></p>
+		</description>
+		<sheet>
+			<description>When you kill a creature that has a soul with a spell. Fire: heavily obscured cloud, 5 ft. around, for 1 minute. Necrotic: regain {{intelligence:modifier}} + {{level}} HP. Poison: a creature within 10 ft. of it makes a DC {{lich transformation:dc}} Constitution save or is poisoned for 1 minute. [GHCG]</description>
+		</sheet>
+		<rules>
+			<stat name="lichdom:hp" value="1" bonus="base" />
+			<stat name="lichdom:hp" value="intelligence:modifier" bonus="base" />
+			<stat name="lichdom:hp" value="level" />
+		</rules>
+		<app>
+			<also name="Lichdom of the Arcane: necrotic" dice="{{lichdom:hp}}" gives="healing" to="self">When you kill a creature with a soul with a spell’s necrotic damage.</also>
+		</app>
+	</element>
+
+	<element name="Rift to the Dreadscapes" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_LICH_RIFT_TO_THE_DREADSCAPES">
+		<supports>GHPG Lich Boon 2</supports>
+		<description>
+			<p>As an action, you open a rift at a point within 5 feet of you. It fills a 20-foot-radius sphere for 1 minute, closing early if you fall unconscious. A creature other than you that enters it for the first time on its turn or starts its turn there makes a Constitution save, taking 10d10 necrotic damage on a failure or half as much on a success. Undead are immune. This recharges on a long rest.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 54</i></p>
+		</description>
+		<sheet action="Action" usage="1/Long Rest">
+			<description>Open a 20-ft.-radius rift for 1 minute. Creatures other than you that enter it or start their turn there make a DC {{lich transformation:dc}} Constitution save, taking 10d10 necrotic damage or half. Undead are immune. [GHCG]</description>
+		</sheet>
+	</element>
+
+	<element name="Hideous Appearance (Flaw)" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_LICH_HIDEOUS_APPEARANCE_FLAW">
+		<description>
+			<p>You are gaunt, pale and hunched, your skin is rotting, and a ghastly aura hangs about you. You can hide this behind the look you had before, but doing so is taxing and takes concentration. Your true form shows itself when you concentrate on a spell, fall unconscious, enter hallowed ground or choose to reveal it. In moments of great stress, the GM can call for a Constitution save, at a DC of their choice, to keep up the disguise.</p>
+			<p class="indent">Creatures that aren’t evil turn hostile at once when they see your true form, unless the GM decides otherwise.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 54</i></p>
+		</description>
+		<sheet alt="Flaw: Hideous Appearance">
+			<description>Hiding your true form takes concentration. It shows if you concentrate on a spell, fall unconscious, enter hallowed ground or choose to reveal it. Non-evil creatures that see it become hostile, unless the GM decides otherwise. [GHCG]</description>
+		</sheet>
+	</element>
+
+	<element name="Relentless Undead" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_LICH_RELENTLESS_UNDEAD">
+		<supports>GHPG Lich Boon 3</supports>
+		<description>
+			<p>When an undead you control is reduced to 0 hit points by anything but radiant damage, it can move up to its speed and take the Attack action before it falls.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 55</i></p>
+		</description>
+		<sheet>
+			<description>When an undead you control drops to 0 HP (not from radiant damage), it can move up to its speed and take the Attack action first. [GHCG]</description>
+		</sheet>
+	</element>
+
+	<element name="Arcane Supremacy" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_LICH_ARCANE_SUPREMACY">
+		<supports>GHPG Lich Boon 3</supports>
+		<description>
+			<p>When you cast a concentration spell while concentrating on just one other, you keep both and gain one level of exhaustion instead. Casting a third ends one of the two. This recharges on a long rest.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 55</i></p>
+		</description>
+		<sheet usage="1/Long Rest">
+			<description>Cast a second concentration spell without losing the first, gaining one level of exhaustion. [GHCG]</description>
+		</sheet>
+	</element>
+
+	<element name="Staff of the Dreadscapes" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_LICH_STAFF_OF_THE_DREADSCAPES">
+		<supports>GHPG Lich Boon 3</supports>
+		<description>
+			<p>As an action, you summon a staff of blackened bone and rotwood, which works as a quarterstaff. While you wield it, your necrotic damage ignores resistance, and your spell save DC and Transformation Save DC are both 2 higher. Food and plants that aren’t creatures wither at its touch. It vanishes if you stop wielding it or dismiss it as an action.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 55</i></p>
+		</description>
+		<sheet action="Action">
+			<description>Summon a quarterstaff. While you wield it, your necrotic damage ignores resistance, and your spell save DC and Transformation Save DC are 2 higher. [GHCG]</description>
+		</sheet>
+	</element>
+
+	<element name="Necromantic Dystrophy (Flaw)" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_LICH_NECROMANTIC_DYSTROPHY_FLAW">
+		<description>
+			<p>If you go more than 24 hours without turning 4 CR worth of souls from your phylactery into spell slots, you can’t Dash, Dodge or Disengage (even as a bonus action), can’t make opportunity attacks and can’t hide your Hideous Appearance. Converting the required souls ends this.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 55</i></p>
+		</description>
+		<sheet alt="Flaw: Necromantic Dystrophy">
+			<description>Every 24 hours, convert 4 CR of souls into spell slots, or you can’t Dash, Dodge, Disengage, make opportunity attacks or hide your Hideous Appearance until you do. [GHCG]</description>
+		</sheet>
+	</element>
+
+	<element name="Lord of Undeath" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_LICH_LORD_OF_UNDEATH">
+		<supports>GHPG Lich Boon 4</supports>
+		<description>
+			<p>When you reduce a humanoid to 0 hit points, you can make it rise at the start of its next turn as a <i>zombie</i> permanently under your control. It follows your spoken commands as well as it can.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 55</i></p>
+		</description>
+		<sheet>
+			<description>A humanoid you reduce to 0 HP can rise at the start of its next turn as a zombie permanently under your control. [GHCG]</description>
+		</sheet>
+	</element>
+
+	<element name="Arcane Omniscience" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_LICH_ARCANE_OMNISCIENCE">
+		<supports>GHPG Lich Boon 4</supports>
+		<description>
+			<p>You know every wizard spell and can prepare a number of them equal to your Intelligence modifier, on top of your normal limit. You can change these whenever you finish a short rest.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 55</i></p>
+		</description>
+		<sheet>
+			<description>You know every wizard spell and can prepare {{intelligence:modifier}} of them beyond your normal limit, changing them after a short rest. [GHCG]</description>
+		</sheet>
+	</element>
+
+	<element name="Deathly Being" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_LICH_DEATHLY_BEING">
+		<supports>GHPG Lich Boon 4</supports>
+		<description>
+			<p>You are immune to poison damage, to nonmagical bludgeoning, piercing and slashing damage, and to being charmed, poisoned, paralyzed or frightened.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 56</i></p>
+		</description>
+		<sheet>
+			<description>You are immune to nonmagical bludgeoning, piercing and slashing damage, and to being charmed, frightened, paralyzed or poisoned. [GHCG]</description>
+		</sheet>
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_IMMUNITY_POISON" />
+		</rules>
+	</element>
+
+	<element name="Weight of Ages (Flaw)" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_LICH_WEIGHT_OF_AGES_FLAW">
+		<description>
+			<p>If you go more than 24 hours without turning 8 CR worth of souls from your phylactery into spell slots, you can’t take the Attack action. If you move on your turn, you can’t use a bonus action or reaction until your next turn, and if you use a bonus action, your speed is 0 until your next turn. Converting the required souls ends this.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 56</i></p>
+		</description>
+		<sheet alt="Flaw: Weight of Ages">
+			<description>Every 24 hours, convert 8 CR of souls into spell slots, or you can’t take the Attack action, and on each turn you can either move or use a bonus action (moving also costs your reaction). [GHCG]</description>
+		</sheet>
+	</element>
+
+	<element name="Transformation Level 2" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_LICH_LEVEL_2">
+		<compendium display="false" />
+		<description>
+			<p>You reach transformation level 2 as a Lich. Choose one new boon of this level, provided you meet its prerequisite. You also gain this level’s flaw.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 54</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="lich transformation:level" value="1" />
+			<grant type="Racial Trait" id="ID_GHCG_TRANSFORMATION_LICH_HIDEOUS_APPEARANCE_FLAW" />
+			<select type="Racial Trait" name="Transformation Boon, Level 2 (Lich)" supports="GHPG Lich Boon 2" />
+		</rules>
+	</element>
+
+	<element name="Transformation Level 3" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_LICH_LEVEL_3">
+		<compendium display="false" />
+		<description>
+			<p>You reach transformation level 3 as a Lich. Choose one new boon of this level or a lower one, provided you meet its prerequisite. You also gain this level’s flaw.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 55</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="lich transformation:level" value="1" />
+			<grant type="Racial Trait" id="ID_GHCG_TRANSFORMATION_LICH_NECROMANTIC_DYSTROPHY_FLAW" />
+			<select type="Racial Trait" name="Transformation Boon, Level 3 (Lich)" supports="GHPG Lich Boon 2||GHPG Lich Boon 3" />
+		</rules>
+	</element>
+
+	<element name="Transformation Level 4" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_LICH_LEVEL_4">
+		<compendium display="false" />
+		<description>
+			<p>You reach transformation level 4 as a Lich. Choose one new boon of this level or a lower one, provided you meet its prerequisite. You also gain this level’s flaw.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 55</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="lich transformation:level" value="1" />
+			<grant type="Racial Trait" id="ID_GHCG_TRANSFORMATION_LICH_WEIGHT_OF_AGES_FLAW" />
+			<select type="Racial Trait" name="Transformation Boon, Level 4 (Lich)" supports="GHPG Lich Boon 2||GHPG Lich Boon 3||GHPG Lich Boon 4" />
+		</rules>
+	</element>
+
+	<element name="Lich Transformation" type="Item" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_ITEM_LICH_TRANSFORMATION">
+		<description>
+			<p><i>Equip this item to begin the transformation, then make its choices. Pick “Transformation Level 2”, and later 3 and 4, as you reach them. It stays hidden from the inventory on the character sheet.</i></p>
+			<p class="indent">Through the Ritual of Dread you tore out your own soul, sacrificed what you held dearest and rose beyond death, sustained by the souls of others.</p>
+			<p class="indent"><b><i>Prerequisites.</i></b> Intelligence 16 or higher. You must be able to cast 7th-level spells and must complete the Ritual of Dread, which your GM defines.</p>
+			<p class="indent"><b><i>Transformation Save DC.</i></b> 8 + your proficiency bonus + your Intelligence modifier.</p>
+			<p class="indent"><b><i>Leveling up.</i></b> You start with every level 1 boon and the level 1 flaw. Each further level needs a milestone agreed with your GM, such as uncovering ancient dark lore, consuming the soul of a powerful spellcaster, building a monument that serves as a giant arcane focus, raising an undead army, or killing a god. Suggested character levels are 1–4 for transformation level 1, 5–10 for level 2, 11–16 for level 3, and 17–20 for level 4.</p>
+			<p class="indent"><b><i>Removal.</i></b> Treat it as a curse whose stage equals your transformation level, but cast <i>Regenerate</i> in place of <i>Remove Curse</i> along with the cure components. At level 4, or after more than a year, only <i>Wish</i> can cure it. If you die and are resurrected, the GM decides whether the transformation remains.</p>
+			<div element="ID_GHCG_TRANSFORMATION_LICH_HARVESTER_OF_SOULS" />
+			<div element="ID_GHCG_TRANSFORMATION_LICH_UNDEAD_FORM" />
+			<div element="ID_GHCG_TRANSFORMATION_LICH_PHYLACTERY_FLAW" />
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 53</i></p>
+		</description>
+		<setters>
+			<set name="keywords">Grim Hollow, transformation, lich</set>
+			<set name="category">Additional Feature</set>
+			<set name="slot">misc</set>
+			<set name="inventory-hidden">true</set>
+		</setters>
+		<rules>
+			<stat name="lich transformation:level" value="1" />
+			<stat name="lich transformation:dc" value="8" />
+			<stat name="lich transformation:dc" value="proficiency" />
+			<stat name="lich transformation:dc" value="intelligence:modifier" />
+			<grant type="Racial Trait" id="ID_GHCG_TRANSFORMATION_LICH_HARVESTER_OF_SOULS" />
+			<grant type="Racial Trait" id="ID_GHCG_TRANSFORMATION_LICH_UNDEAD_FORM" />
+			<grant type="Racial Trait" id="ID_GHCG_TRANSFORMATION_LICH_PHYLACTERY_FLAW" />
+			<select type="Racial Trait" name="Transformation Level 2 (Lich)" supports="ID_GHCG_TRANSFORMATION_LICH_LEVEL_2" optional="true" />
+			<select type="Racial Trait" name="Transformation Level 3 (Lich)" supports="ID_GHCG_TRANSFORMATION_LICH_LEVEL_3" optional="true" requirements="ID_GHCG_TRANSFORMATION_LICH_LEVEL_2" />
+			<select type="Racial Trait" name="Transformation Level 4 (Lich)" supports="ID_GHCG_TRANSFORMATION_LICH_LEVEL_4" optional="true" requirements="ID_GHCG_TRANSFORMATION_LICH_LEVEL_3" />
+		</rules>
+	</element>
+</elements>

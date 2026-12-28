@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Variant Rules</name>
+		<description>Personal-use content for Grim Hollow: The Campaign Guide. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Dwarven Blackpowder Training" type="Item" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_ITEM_DWARVEN_BLACKPOWDER_TRAINING">
+		<description>
+			<p><i>Equip this item if your GM uses this optional rule. It stays hidden from the inventory on the character sheet.</i></p>
+			<p class="indent">If you are a dwarf, you are proficient with Blackpowder weapons once you reach 3rd level. The weapons themselves are in the Grim Hollow: The Players Guide files.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 34</i></p>
+		</description>
+		<sheet display="false" />
+		<setters>
+			<set name="keywords">Grim Hollow, advanced weapon</set>
+			<set name="category">Additional Feature</set>
+			<set name="slot">misc</set>
+			<set name="inventory-hidden">true</set>
+		</setters>
+		<rules>
+			<grant type="Proficiency" id="ID_GHPG_PROFICIENCY_WEAPON_BLACKPOWDER_PISTOL" requirements="[level:3]" />
+			<grant type="Proficiency" id="ID_GHPG_PROFICIENCY_WEAPON_BLACKPOWDER_RIFLE" requirements="[level:3]" />
+			<grant type="Proficiency" id="ID_GHPG_PROFICIENCY_WEAPON_BLUNDERBUSS" requirements="[level:3]" />
+			<grant type="Proficiency" id="ID_GHPG_PROFICIENCY_WEAPON_BLUNDERBUSS_HAND" requirements="[level:3]" />
+			<grant type="Proficiency" id="ID_GHPG_PROFICIENCY_WEAPON_DRAGON_PISTOL" requirements="[level:3]" />
+			<grant type="Proficiency" id="ID_GHPG_PROFICIENCY_WEAPON_DRAGON_RIFLE" requirements="[level:3]" />
+		</rules>
+	</element>
+
+	<element name="Gnome Specialist Training" type="Item" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_ITEM_GNOME_SPECIALIST_TRAINING">
+		<description>
+			<p><i>Equip this item if your GM uses this optional rule. It stays hidden from the inventory on the character sheet.</i></p>
+			<p class="indent">If you are a gnome, you are proficient with Scatter weapons once you reach 3rd level. The weapons themselves are in the Grim Hollow: The Players Guide files.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 34</i></p>
+		</description>
+		<sheet display="false" />
+		<setters>
+			<set name="keywords">Grim Hollow, advanced weapon</set>
+			<set name="category">Additional Feature</set>
+			<set name="slot">misc</set>
+			<set name="inventory-hidden">true</set>
+		</setters>
+		<rules>
+			<grant type="Proficiency" id="ID_GHPG_PROFICIENCY_WEAPON_BLUNDERBUSS" requirements="[level:3]" />
+			<grant type="Proficiency" id="ID_GHPG_PROFICIENCY_WEAPON_BLUNDERBUSS_HAND" requirements="[level:3]" />
+			<grant type="Proficiency" id="ID_GHPG_PROFICIENCY_WEAPON_DRAGON_PISTOL" requirements="[level:3]" />
+			<grant type="Proficiency" id="ID_GHPG_PROFICIENCY_WEAPON_DRAGON_RIFLE" requirements="[level:3]" />
+			<grant type="Proficiency" id="ID_GHPG_PROFICIENCY_WEAPON_FLAME_BELLOWS" requirements="[level:3]" />
+		</rules>
+	</element>
+</elements>

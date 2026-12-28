@@ -130,6 +130,14 @@
 			<description level="12">Speed 40 ft., Climb 40 ft. Two Rend attacks: your spell attack modifier to hit, reach 10 ft., 3d8+{{wisdom:modifier}} Slashing damage each. Incandescent Breath (action, level 1+ slot): 60-ft. Line, 5 ft. wide, DC {{druid:spellcasting:dc}} Dexterity save, 2d10 Radiant damage per slot level, half on a success. Rampager (Bonus Action, level 1+ slot): move half your Speed without Opportunity Attacks; enemies at least two sizes smaller whose space you enter make a DC {{druid:spellcasting:dc}} Strength save or fall Prone, or take 1d10 Bludgeoning damage per slot level if already Prone. Double damage to objects and structures. [UA26VOR]</description>
 			<description level="14">Speed 40 ft., Climb 40 ft. Two Rend attacks: your spell attack modifier to hit, reach 10 ft., 3d8+{{wisdom:modifier}} Slashing damage each. Incandescent Breath (action, level 1+ slot): 60-ft. Line, 5 ft. wide, DC {{druid:spellcasting:dc}} Dexterity save, 2d10 Radiant damage per slot level, half on a success. Rampager (Bonus Action, level 1+ slot): move half your Speed without Opportunity Attacks; enemies at least two sizes smaller whose space you enter make a DC {{druid:spellcasting:dc}} Strength save or fall Prone, or take 1d10 Bludgeoning damage per slot level if already Prone. Double damage to objects and structures. [UA26VOR]</description>
 		</sheet>
+		<app>
+			<weapon name="Behemoth Rend" dice="1d8" type="slashing" ability="wisdom" always="true" properties="Reach" spell="true">Reach 10 feet, only in this Titan Form.</weapon>
+			<weapon name="Behemoth Rend" dice="2d8" type="slashing" ability="wisdom" always="true" properties="Reach" spell="true" level="6">Reach 10 feet, only in this Titan Form.</weapon>
+			<weapon name="Behemoth Rend" dice="3d8" type="slashing" ability="wisdom" always="true" properties="Reach" spell="true" level="12">Reach 10 feet, only in this Titan Form.</weapon>
+			<also name="Incandescent Breath, for each slot level" dice="2d10" type="radiant" gives="damage">Half on a successful save. Roll it once for each level of the slot.</also>
+			<also name="Rampager, for each slot level" level="10" dice="1d10" type="bludgeoning" gives="damage">Only for a creature that was already Prone. Roll it once for each level of the slot.</also>
+			<switch name="Titan Form: Behemoth" minutes="10" temp-hp="titan form:thp" darkvision="60">Your AC is {{titan form:ac}}, and your Strength and Dexterity equal your Wisdom score. Speed 40 feet, Climb 40 feet.</switch>
+		</app>
 	</element>
 
 	<element name="Leviathan" type="Archetype Feature" source="Unearthed Arcana 2026: Villainous Options Revisited" id="ID_UA26VOR_ARCHETYPE_FEATURE_DRUID_TITAN_FORM_LEVIATHAN">
@@ -150,6 +158,13 @@
 			<description level="12">Speed 40 ft., Swim 40 ft., breathe air and water. Two Rend attacks: your spell attack modifier to hit, reach 10 ft., 3d8+{{wisdom:modifier}} Bludgeoning damage each. Toxic Deluge (Bonus Action, level 1+ slot): chosen creatures in a 10-ft. Emanation make a DC {{druid:spellcasting:dc}} Constitution save or take 2d4 Poison damage per slot level and are Poisoned until the start of your next turn. Double damage to objects and structures. [UA26VOR]</description>
 			<description level="14">Speed 40 ft., Swim 40 ft., breathe air and water. Two Rend attacks: your spell attack modifier to hit, reach 10 ft., 3d8+{{wisdom:modifier}} Bludgeoning damage each. Toxic Deluge (Bonus Action, level 1+ slot): chosen creatures in a 10-ft. Emanation make a DC {{druid:spellcasting:dc}} Constitution save or take 2d4 Poison damage per slot level and are Poisoned until the start of your next turn. Double damage to objects and structures. [UA26VOR]</description>
 		</sheet>
+		<app>
+			<weapon name="Leviathan Rend" dice="1d8" type="bludgeoning" ability="wisdom" always="true" properties="Reach" spell="true">Reach 10 feet, only in this Titan Form.</weapon>
+			<weapon name="Leviathan Rend" dice="2d8" type="bludgeoning" ability="wisdom" always="true" properties="Reach" spell="true" level="6">Reach 10 feet, only in this Titan Form.</weapon>
+			<weapon name="Leviathan Rend" dice="3d8" type="bludgeoning" ability="wisdom" always="true" properties="Reach" spell="true" level="12">Reach 10 feet, only in this Titan Form.</weapon>
+			<also name="Toxic Deluge, for each slot level" level="10" dice="2d4" type="poison" gives="damage">On a failed Constitution save, and it is Poisoned until your next turn starts. Roll it once for each level of the slot.</also>
+			<switch name="Titan Form: Leviathan" minutes="10" temp-hp="titan form:thp" darkvision="60" swim="true">Your AC is {{titan form:ac}}, and your Strength and Dexterity equal your Wisdom score. Speed 40 feet, Swim 40 feet. You breathe air and water.</switch>
+		</app>
 	</element>
 
 	<element name="Insectoid" type="Archetype Feature" source="Unearthed Arcana 2026: Villainous Options Revisited" id="ID_UA26VOR_ARCHETYPE_FEATURE_DRUID_TITAN_FORM_INSECTOID">
@@ -170,5 +185,13 @@
 			<description level="12">Speed 40 ft., Fly 40 ft., no Opportunity Attacks when you fly out of reach. Two Rend attacks: your spell attack modifier to hit, reach 10 ft., 3d8+{{wisdom:modifier}} Piercing damage each. Energizing Pollen (action, level 1+ slot): move half your Speed without Opportunity Attacks; each other creature you come within 5 ft. of can regain 2d6 HP per slot level (once per turn each). Double damage to objects and structures. [UA26VOR]</description>
 			<description level="14">Speed 40 ft., Fly 40 ft., no Opportunity Attacks when you fly out of reach. Two Rend attacks: your spell attack modifier to hit, reach 10 ft., 3d8+{{wisdom:modifier}} Piercing damage each. Energizing Pollen (action, level 1+ slot): move half your Speed without Opportunity Attacks; each other creature you come within 5 ft. of can regain 2d6 HP per slot level (once per turn each). Double damage to objects and structures. [UA26VOR]</description>
 		</sheet>
+		<app>
+			<weapon name="Insectoid Rend" dice="1d8" type="piercing" ability="wisdom" always="true" properties="Reach" spell="true">Reach 10 feet, only in this Titan Form.</weapon>
+			<weapon name="Insectoid Rend" dice="2d8" type="piercing" ability="wisdom" always="true" properties="Reach" spell="true" level="6">Reach 10 feet, only in this Titan Form.</weapon>
+			<weapon name="Insectoid Rend" dice="3d8" type="piercing" ability="wisdom" always="true" properties="Reach" spell="true" level="12">Reach 10 feet, only in this Titan Form.</weapon>
+			<also name="Energizing Pollen, for each slot level" dice="2d6" gives="healing">For another creature within 5 feet of your path, once per turn each. Roll it once for each level of the slot.</also>
+			<switch name="Titan Form: Insectoid" minutes="10" temp-hp="titan form:thp" darkvision="60">Your AC is {{titan form:ac}}, and your Strength and Dexterity equal your Wisdom score. Speed 40 feet.</switch>
+			<switch name="Titan Form: Insectoid" minutes="10" temp-hp="titan form:thp" darkvision="60" fly="40" level="10">Your AC is {{titan form:ac}}, and your Strength and Dexterity equal your Wisdom score. Speed 40 feet, Fly 40 feet.</switch>
+		</app>
 	</element>
 </elements>

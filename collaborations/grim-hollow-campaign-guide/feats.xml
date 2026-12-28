@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Feats</name>
+		<description>Personal-use content for Grim Hollow: The Campaign Guide. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Blackpowder Expert" type="Feat" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_FEAT_BLACKPOWDER_EXPERT">
+		<requirements>(ID_PROFICIENCY_WEAPON_PROFICIENCY_MARTIAL_WEAPONS,[level:3])||([level:monk:5])||ID_GHPG_ITEM_ADVANCED_WEAPON_PROFICIENCY</requirements>
+		<prerequisite>Proficiency with advanced weapons</prerequisite>
+		<description>
+			<p><i>Prerequisite: Proficiency with advanced weapons</i></p>
+			<ul><li>You ignore the loading property of Blackpowder weapons you are proficient with.</li><li>If you didn’t move on your last turn and a hostile creature moves within 10 feet of you, you can use your reaction to make a ranged weapon attack against it.</li></ul>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 21</i></p>
+		</description>
+		<sheet action="Reaction">
+			<description>When a hostile creature moves within 10 ft. of you and you didn’t move on your last turn, make a ranged weapon attack against it. You ignore the loading property of Blackpowder weapons you are proficient with. [GHCG]</description>
+		</sheet>
+	</element>
+
+	<element name="Blood Hound" type="Feat" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_FEAT_BLOOD_HOUND">
+		<requirements>[wis:13]</requirements>
+		<prerequisite>Wisdom 13 or higher</prerequisite>
+		<description>
+			<p><i>Prerequisite: Wisdom 13 or higher</i></p>
+			<ul><li>While conscious, you at once become aware of any Small or larger creature that moves within 10 feet of you.</li><li>Being invisible doesn’t give a creature you are aware of any protection: your attack rolls against it don’t have disadvantage.</li><li>You have advantage on Wisdom (Perception) and Wisdom (Survival) checks that rely on hearing or smell.</li></ul>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 22</i></p>
+		</description>
+		<sheet>
+			<description>You notice any Small or larger creature that moves within 10 ft. No disadvantage on attacks against invisible creatures you are aware of. Advantage on Perception and Survival checks that rely on hearing or smell. [GHCG]</description>
+		</sheet>
+		<app>
+			<advantage on="Perception, Survival" when="that rely on hearing or smell" />
+		</app>
+	</element>
+
+	<element name="Hulking Figure" type="Feat" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_FEAT_HULKING_FIGURE">
+		<requirements>[str:13]</requirements>
+		<prerequisite>Strength 13 or higher</prerequisite>
+		<description>
+			<p><i>Prerequisite: Strength 13 or higher</i></p>
+			<ul><li>You count as one size larger, up to Large, for carrying capacity and for what you can push, drag or lift.</li><li>When you hit with a melee attack that used your Strength modifier, you deal an extra 1d4 damage of the attack’s type.</li><li>You can add your Strength modifier to Charisma (Intimidation) checks against creatures of your size or smaller.</li></ul>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 22</i></p>
+		</description>
+		<sheet>
+			<description>Melee hits using Strength deal +1d4 damage. Add {{strength:modifier}} to Intimidation checks against creatures your size or smaller. You count as one size larger (maximum Large) for carrying, pushing, dragging and lifting. [GHCG]</description>
+		</sheet>
+		<app>
+			<hit name="Hulking Figure" dice="1d4" with="melee, unarmed">When the attack used your Strength modifier. Damage of the attack’s type.</hit>
+			<also>Add {{strength:modifier}} to Intimidation checks against creatures of your size or smaller.</also>
+		</app>
+	</element>
+
+	<element name="Iron Gut" type="Feat" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_FEAT_IRON_GUT">
+		<requirements>[con:13]</requirements>
+		<prerequisite>Constitution 13 or higher</prerequisite>
+		<description>
+			<p><i>Prerequisite: Constitution 13 or higher</i></p>
+			<ul><li>You have advantage on saves against being poisoned.</li><li>When you finish a long rest, you regain one more spent Hit Die than usual.</li><li>As an action, you can spend Hit Dice to heal as you would on a short rest. You can do this a number of times equal to your Constitution modifier (minimum of 1) per long rest.</li></ul>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 22</i></p>
+		</description>
+		<sheet action="Action" usage="{{iron gut:uses}}/Long Rest">
+			<description>Spend Hit Dice to heal as if on a short rest. You have advantage on saves against being poisoned and regain one more Hit Die on a long rest. [GHCG]</description>
+		</sheet>
+		<rules>
+			<stat name="iron gut:uses" value="constitution:modifier" bonus="base" />
+			<stat name="iron gut:uses" value="1" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Lightning Caster" type="Feat" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_FEAT_LIGHTNING_CASTER">
+		<requirements>[level:1]</requirements>
+		<prerequisite>The ability to cast at least one cantrip</prerequisite>
+		<description>
+			<p><i>Prerequisite: The ability to cast at least one cantrip</i></p>
+			<ul><li>When you cast a cantrip that can target only one enemy, you can use your bonus action to target two enemies within 5 feet of each other instead.</li></ul>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 22</i></p>
+		</description>
+		<sheet action="Bonus Action">
+			<description>When you cast a cantrip that can target only one enemy, target two enemies within 5 ft. of each other instead. [GHCG]</description>
+		</sheet>
+	</element>
+
+	<element name="Nimble Physique" type="Feat" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_FEAT_NIMBLE_PHYSIQUE">
+		<requirements>[dex:13]</requirements>
+		<prerequisite>Dexterity 13 or higher</prerequisite>
+		<description>
+			<p><i>Prerequisite: Dexterity 13 or higher</i></p>
+			<ul><li>While you aren’t wearing armor, you can Dodge as a bonus action. You can do this a number of times equal to your Dexterity modifier (minimum of 1) per long rest.</li><li>You can fit and squeeze through spaces as if you were one size smaller.</li><li>Moving through an ally’s space doesn’t cost you extra movement.</li></ul>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 22</i></p>
+		</description>
+		<sheet action="Bonus Action" usage="{{nimble physique:uses}}/Long Rest">
+			<description>Dodge while unarmored. You squeeze through spaces as if one size smaller, and allies’ spaces don’t slow you. [GHCG]</description>
+		</sheet>
+		<rules>
+			<stat name="nimble physique:uses" value="dexterity:modifier" bonus="base" />
+			<stat name="nimble physique:uses" value="1" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Nocturnal" type="Feat" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_FEAT_NOCTURNAL">
+		<description>
+			<ul><li>You have darkvision out to 60 feet. If you already have darkvision, its range grows by 30 feet instead, up to 120 feet.</li><li>You have advantage on Dexterity (Stealth) checks in dim light or nonmagical darkness.</li></ul>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 22</i></p>
+		</description>
+		<sheet>
+			<description>Advantage on Dexterity (Stealth) checks in dim light or nonmagical darkness. If you already had darkvision, its range is 30 ft. longer (maximum 120). [GHCG]</description>
+		</sheet>
+		<rules>
+			<grant type="Vision" id="ID_VISION_DARKVISION" />
+		</rules>
+	</element>
+
+	<element name="Scatter Weapon Master" type="Feat" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_FEAT_SCATTER_WEAPON_MASTER">
+		<requirements>(ID_PROFICIENCY_WEAPON_PROFICIENCY_MARTIAL_WEAPONS,[level:3])||([level:monk:5])||ID_GHPG_ITEM_ADVANCED_WEAPON_PROFICIENCY</requirements>
+		<prerequisite>Proficiency with advanced weapons</prerequisite>
+		<description>
+			<p><i>Prerequisite: Proficiency with advanced weapons</i></p>
+			<ul><li>When you score a critical hit, creatures that fail their save against the weapon’s Scatter property take double Scatter damage.</li><li>When you attack with a Scatter weapon, you can give any number of targets advantage on the saves it causes.</li><li>You ignore the loading property of Scatter weapons you are proficient with.</li></ul>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 23</i></p>
+		</description>
+		<sheet>
+			<description>Critical hits double Scatter damage on a failed save. You can give any targets advantage on Scatter saves. You ignore the loading property of Scatter weapons you are proficient with. [GHCG]</description>
+		</sheet>
+		<app>
+			<also beside="critical hits">With a Scatter weapon: creatures that fail the save take double Scatter damage.</also>
+		</app>
+	</element>
+
+	<element name="Thrown Weapon Master" type="Feat" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_FEAT_THROWN_WEAPON_MASTER">
+		<description>
+			<ul><li>Right after you take the Attack action to throw a weapon with the thrown property, you can use a bonus action to make two more attacks, both of them throws with a thrown weapon. You can do this a number of times equal to your Strength or Dexterity modifier per short rest.</li><li>As part of an attack in which you throw a weapon, you can draw another one-handed weapon.</li></ul>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 23</i></p>
+		</description>
+		<sheet action="Bonus Action" usage="{{thrown weapon master:uses}}/Short Rest">
+			<description>After you take the Attack action to throw a weapon, make two more thrown weapon attacks. Drawing another one-handed weapon is part of a throwing attack. [GHCG]</description>
+		</sheet>
+		<rules>
+			<stat name="thrown weapon master:uses" value="dexterity:modifier" bonus="base" />
+			<stat name="thrown weapon master:uses" value="strength:modifier" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Weaver of Maledictions" type="Feat" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_FEAT_WEAVER_OF_MALEDICTIONS">
+		<requirements>[level:1]</requirements>
+		<prerequisite>The ability to cast at least one spell</prerequisite>
+		<description>
+			<p><i>Prerequisite: The ability to cast at least one spell</i></p>
+			<ul><li>You can make effigy dolls. Each takes 8 hours, resembles one target, and works only for you and only on that target.</li><li>A target you curse using its effigy has disadvantage on the first save against the curse.</li><li>If the target succeeds on that save, it doesn’t learn that you tried to curse it.</li></ul>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 23</i></p>
+			<div class="reference"><div element="ID_GHCG_RULE_CURSES" /></div>
+		</description>
+		<sheet>
+			<description>Spend 8 hours making an effigy of a target. When you use it to curse them, they have disadvantage on the initial save and don’t notice the attempt if they succeed. [GHCG]</description>
+		</sheet>
+	</element>
+
+	<element name="Witch Hunter" type="Feat" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_FEAT_WITCH_HUNTER">
+		<description>
+			<ul><li>When a hostile creature targets you with a spell, make a Wisdom save against its spell save DC. On a success, it must pick a new target or lose the spell. Area effects aren’t affected.</li><li>When you hit a spellcaster with a melee attack, its speed drops by 10 feet until the start of your next turn.</li><li>You have advantage on saves against being cursed.</li></ul>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 23</i></p>
+		</description>
+		<sheet>
+			<description>When a hostile creature targets you with a spell (not an area effect), make a Wisdom save against its spell DC; on a success, it picks a new target or loses the spell. Melee hits on spellcasters reduce their speed by 10 ft. until your next turn. Advantage on saves against being cursed. [GHCG]</description>
+		</sheet>
+		<app>
+			<advantage on="saves" when="against being cursed" />
+			<also beside="melee attacks">A spellcaster you hit has 10 feet less speed until your next turn starts.</also>
+		</app>
+	</element>
+</elements>

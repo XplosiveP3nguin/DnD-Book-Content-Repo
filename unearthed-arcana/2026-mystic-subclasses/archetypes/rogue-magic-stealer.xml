@@ -67,6 +67,12 @@
 		<sheet alt="Magical Sabotage">
 			<description>Cunning Strike options, until the start of your next turn. Spell Susceptibility (2d6): Disadvantage on the target’s next save against a spell. Disrupt Spell (3d6): each spell the target casts needs a DC {{cunning strike:dc}} Intelligence save or it fails and the action is wasted (slot kept). Steal Resistance (2d6): choose a damage type; if the target has Resistance to it, you gain it and the target loses it. [UA26MYS]</description>
 		</sheet>
+		<app>
+			<also name="Spell Susceptibility (2d6)" beside="Sneak Attack">The target has Disadvantage on its next save against a spell before your next turn starts.</also>
+			<also name="Disrupt Spell (3d6)" beside="Sneak Attack">Until your next turn starts, the target must succeed on an Intelligence save for each spell it casts, or the spell fizzles.</also>
+			<also name="Steal Resistance (2d6)" beside="Sneak Attack">Choose a damage type: the target loses its Resistance to it, and you gain it, until your next turn starts.</also>
+			<switch name="Steal Resistance" turn="next" resist="The damage type you stole">Until your next turn starts.</switch>
+		</app>
 	</element>
 
 	<element name="Level 13: Occult Shroud" type="Archetype Feature" source="Unearthed Arcana 2026: Mystic Subclasses" id="ID_UA26MYS_ARCHETYPE_FEATURE_ROGUE_MAGIC_STEALER_OCCULT_SHROUD">

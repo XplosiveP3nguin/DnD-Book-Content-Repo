@@ -56,6 +56,10 @@
 		<sheet>
 			<description>In Wild Shape: +2 AC; advantage on saves against being poisoned; resistance to poison damage; immunity to disease; no need to eat, drink, breathe or sleep; and magic can’t put you to sleep. You are obviously not a normal animal. [EXE]</description>
 		</sheet>
+		<app>
+			<switch ac="2" resist="Poison">While you are transformed by Wild Shape. You are also immune to disease.</switch>
+			<advantage on="saves" when="against being poisoned, while transformed by Wild Shape" />
+		</app>
 	</element>
 
 	<element name="Elemental Fury" type="Archetype Feature" source="Exploring Eberron" id="ID_EXE_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_THE_FORGED_ELEMENTAL_FURY">
@@ -71,6 +75,10 @@
 		<sheet>
 			<description>Choose acid, cold, fire or lightning when you use Wild Shape. The first time you hit with a melee attack on your turn in beast form, you can expend a spell slot for +1d6 damage of that type per slot level (maximum 5d6). For 1 minute, the target makes Constitution saves (your druid spell save DC); a success ends the effect. Acid (save on the hit, then at the start of each of its turns): AC reduced by half your Wisdom modifier (minimum 1). The rest save at the start of each of its turns. Cold: speed 0, disadvantage on Strength and Dexterity checks. Fire: {{wisdom:modifier}} fire damage. Lightning: no reaction, disadvantage on its first attack. [EXE]</description>
 		</sheet>
+		<app>
+			<also name="Elemental Fury, for each slot level (up to 5)" dice="1d6" type="acid, cold, fire or lightning" gives="damage">The first time you hit with a melee attack on your turn in beast form, and it takes a spell slot. Roll it once for each level of the slot.</also>
+			<also name="Elemental Fury’s flames" dice="{{wisdom:modifier}}" type="fire" gives="damage" />
+		</app>
 	</element>
 
 	<element name="Adamantine Hide" type="Archetype Feature" source="Exploring Eberron" id="ID_EXE_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_THE_FORGED_ADAMANTINE_HIDE">
@@ -82,6 +90,9 @@
 		<sheet action="Reaction">
 			<description>When you take damage, use Wild Shape; the damage applies to your beast form’s hit points. In Wild Shape, you have resistance to nonmagical bludgeoning, piercing and slashing damage. [EXE]</description>
 		</sheet>
+		<app>
+			<switch resist="Bludgeoning (nonmagical), Piercing (nonmagical), Slashing (nonmagical)">While you are transformed by Wild Shape.</switch>
+		</app>
 	</element>
 
 	<element name="Constructed Perfection" type="Archetype Feature" source="Exploring Eberron" id="ID_EXE_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_THE_FORGED_CONSTRUCTED_PERFECTION">

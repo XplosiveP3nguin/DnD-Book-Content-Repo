@@ -73,6 +73,13 @@
 		<sheet alt="Flourish Parry" action="Reaction">
 			<description>When an enemy hits you with a melee attack roll, add {{charisma:modifier}} (minimum +1) to your AC against it. If it misses, counterattack with a Melee weapon; on a hit, add a Brutality effect for free. After a counterattack hits, you can’t counter again until a Long Rest or until you spend a use of Second Wind. [UA25APO]</description>
 		</sheet>
+		<rules>
+			<stat name="flourish parry:ac" value="1" bonus="base" />
+			<stat name="flourish parry:ac" value="charisma:modifier" bonus="base" />
+		</rules>
+		<app>
+			<switch turn="true" ac="flourish parry:ac">Only against the melee attack that hit you.</switch>
+		</app>
 	</element>
 
 	<element name="Level 10: Bolder Brutalities" type="Archetype Feature" source="Unearthed Arcana 2025: Apocalyptic Subclasses" id="ID_UA25APO_ARCHETYPE_FEATURE_FIGHTER_GLADIATOR_BOLDER_BRUTALITIES">
@@ -84,6 +91,11 @@
 			<p><i>Source: Unearthed Arcana 2025: Apocalyptic Subclasses, PDF p. 3</i></p>
 		</description>
 		<sheet display="false" />
+		<app>
+			<also name="Rive" beside="Brutality">Use Cleave, and add your ability modifier to the extra attack’s damage.</also>
+			<also name="Rush" beside="Brutality">Use Push, then move up to your Speed without provoking Opportunity Attacks.</also>
+			<also name="Stagger" beside="Brutality">Use Slow, and the target has Disadvantage on its next save before your next turn ends.</also>
+		</app>
 	</element>
 
 	<element name="Level 15: Brutal Resurgence" type="Archetype Feature" source="Unearthed Arcana 2025: Apocalyptic Subclasses" id="ID_UA25APO_ARCHETYPE_FEATURE_FIGHTER_GLADIATOR_BRUTAL_RESURGENCE">

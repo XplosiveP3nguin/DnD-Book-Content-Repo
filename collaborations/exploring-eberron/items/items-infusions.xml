@@ -74,6 +74,9 @@
 			<set name="charges">4</set>
 			<set name="name-format">Bane {{parent}} +{{enhancement}}</set>
 		</setters>
+		<app>
+			<hit name="Bane Weapon" dice="2d6" with="magic">With the Bane Weapon, against the kind of creature it was made for. It takes 1 charge, and the damage is of the weapon’s type.</hit>
+		</app>
 	</element>
 
 	<element name="Fortify Defense" type="Magic Item" source="Exploring Eberron" id="ID_EXE_MAGIC_ITEM_INFUSION_FORTIFY_DEFENSE">
@@ -113,6 +116,12 @@
 			<set name="slot">misc</set>
 			<set name="charges">4</set>
 		</setters>
+		<sheet action="Action">
+			<description>Expend 1 charge and touch a creature to restore 1d6+{{intelligence:modifier}} HP to it. [EXE]</description>
+		</sheet>
+		<app>
+			<also dice="1d6+{{intelligence:modifier}}" gives="healing">For the creature you touch, with an action. It takes 1 charge.</also>
+		</app>
 	</element>
 
 	<element name="Quiver of Energy" type="Magic Item" source="Exploring Eberron" id="ID_EXE_MAGIC_ITEM_INFUSION_QUIVER_OF_ENERGY">
@@ -129,6 +138,9 @@
 			<set name="attunement">true</set>
 			<set name="slot">misc</set>
 		</setters>
+		<app>
+			<hit name="Quiver of Energy" dice="1d6" type="cold, fire, lightning or poison" with="ranged">The first hit each turn with ammunition from the quiver, of the type chosen when it was infused.</hit>
+		</app>
 	</element>
 
 	<element name="Resistance Breaker" type="Magic Item" source="Exploring Eberron" id="ID_EXE_MAGIC_ITEM_INFUSION_RESISTANCE_BREAKER">
@@ -146,6 +158,9 @@
 			<set name="charges">5</set>
 			<set name="name-format">Resistance Breaker {{parent}}</set>
 		</setters>
+		<app>
+			<also name="Resistance Breaker" beside="melee attacks">On a hit with this weapon, 1 charge takes away all the target’s damage resistances until your next turn ends.</also>
+		</app>
 	</element>
 
 	<element name="Silent Weapon" type="Magic Item" source="Exploring Eberron" id="ID_EXE_MAGIC_ITEM_INFUSION_SILENT_WEAPON">
@@ -163,5 +178,8 @@
 			<set name="enhancement">1</set>
 			<set name="name-format">Silent {{parent}} +{{enhancement}}</set>
 		</setters>
+		<app>
+			<also name="Silent Weapon" beside="attacks">A miss with this weapon doesn’t give away where you are hiding.</also>
+		</app>
 	</element>
 </elements>

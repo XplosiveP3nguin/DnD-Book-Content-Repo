@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Rules</name>
+		<description>Personal-use content for Grim Hollow: The Campaign Guide. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Curses of Etharis" type="Rule" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_RULE_CURSES">
+		<description>
+			<p>Curses are dark spells, and casting one is an evil act. They are on the bard, cleric, druid, sorcerer, warlock and wizard spell lists. The caster must have every listed component, even with a focus or component pouch.</p>
+			<p class="indent"><b><i>Save DC.</i></b> Use your spell save DC, changed by how well you know the target and by the worst thing they have done to you. The GM can adjust or add to these.</p>
+			<table><thead><tr><td>Knowledge of the target</td><td>DC</td></tr></thead><tr><td>Secondhand</td><td>−10</td></tr><tr><td>Firsthand</td><td>−5</td></tr><tr><td>Familiar</td><td>0</td></tr></table>
+			<table><thead><tr><td>What they did (highest only)</td><td>DC</td></tr></thead><tr><td>Broke a deal</td><td>+2</td></tr><tr><td>Spiteful envy</td><td>+5</td></tr><tr><td>Sworn enemy</td><td>+7</td></tr><tr><td>Desecrated your home</td><td>+8</td></tr><tr><td>Egregious betrayal</td><td>+10</td></tr></table>
+			<p class="indent"><b><i>Triggering event.</i></b> A target that fails its save carries the curse without knowing it. Nothing happens until the curse’s triggering event, which starts stage 1.</p>
+			<p class="indent"><b><i>Escalation.</i></b> Each dawn, the victim rolls a d20 with no modifiers and must beat the number of checks made at the current stage, counting this one. On a failure, the curse moves to its next stage and the count starts again. Effects add up; if two conflict, use the later stage’s.</p>
+			<p class="indent"><b><i>Culmination.</i></b> Failing a check at stage 3 brings on the culmination. The earlier effects continue, no more checks are made, and only <i>Wish</i> can undo it.</p>
+			<p class="indent"><b><i>Curing.</i></b> Before the culmination, cast <i>Remove Curse</i> on the victim using one cure component for each stage reached. Examples, which the GM can add to:</p>
+			<ul><li>A hag’s promise (a potion that hags brew).</li><li>A strand of hair from someone who is lost and not found.</li><li>A raven that has been killed, resurrected and killed again.</li><li>The highest pinecone in a forest.</li><li>A clock that runs backwards (casting <i>Slow</i> and <i>Haste</i> on a timepiece does this).</li><li>A black pearl harvested within the last week.</li><li>A book nobody has ever read.</li><li>A black rose, which grows in darkness but not sunlight.</li><li>A life given willingly to cure the victim.</li><li>A wish granted by a spell or being.</li></ul>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 29</i></p>
+			<div class="reference"><div element="ID_PHB_SPELL_REMOVE_CURSE" /><div element="ID_PHB_SPELL_WISH" /></div>
+		</description>
+	</element>
+
+	<element name="Variant Mechanics of Etharis" type="Rule" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_RULE_VARIANT_MECHANICS">
+		<description>
+			<p>These are optional rules. Ask your GM which ones are in use.</p>
+			<p class="indent"><b><i>Stabilization.</i></b> A character at 0 hit points who regains hit points wakes up at once but is incapacitated until the end of their next turn.</p>
+			<p class="indent"><b><i>Concentration checks.</i></b> If you fail a concentration check, you are dazed until the end of your next turn.</p>
+			<p class="indent"><b><i>Bleeding.</i></b> A bleeding creature can regain hit points only by spending Hit Dice or finishing a long rest.</p>
+			<p class="indent"><b><i>Dazed.</i></b> A dazed creature loses concentration on any spell and can’t concentrate on one.</p>
+			<p class="indent"><b><i>Dwarven blackpowder training.</i></b> Dwarves are proficient with Blackpowder weapons from 3rd level.</p>
+			<p class="indent"><b><i>Gnome specialist training.</i></b> Gnomes are proficient with Scatter weapons from 3rd level.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 34</i></p>
+		</description>
+	</element>
+</elements>

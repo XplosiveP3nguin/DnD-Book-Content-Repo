@@ -91,6 +91,10 @@
 		<sheet alt="Toxic Blood">
 			<description>A creature that hits you with a melee attack roll takes 1d6 Poison damage, or 1d{{martial arts:dice}} while you are Bloodied. [UA26VO2]</description>
 		</sheet>
+		<app>
+			<also dice="1d6" type="poison" gives="damage">A creature that hits you with a melee attack roll takes it.</also>
+			<also name="Toxic Blood (Bloodied)" dice="1d{{martial arts:dice}}" type="poison" gives="damage">In place of the 1d6 while you are Bloodied.</also>
+		</app>
 	</element>
 
 	<element name="Level 17: Hallucinogenic Breath" type="Archetype Feature" source="Unearthed Arcana 2026: Villainous Options 2" id="ID_UA26VO2_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_VENOM_HALLUCINOGENIC_BREATH">

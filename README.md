@@ -23,7 +23,7 @@ We have built on that baseline since:
   - Ravenloft: The Horrors Within
   - World of Warcraft
 - **Playtest options.** We have added Unearthed Arcana from 2025 and 2026, and some options from the 2022–23 playtests that were never published.
-- **Other publishers' books.** We have added Exploring Eberron and Grim Hollow: The Players Guide, both for the 2014 rules.
+- **Other publishers' books.** We have added Exploring Eberron, Grim Hollow: The Players Guide and Grim Hollow: The Campaign Guide, all for the 2014 rules.
 
 Please report problems with this version here, not to Aurora Legacy.
 
@@ -35,7 +35,7 @@ These files are meant for use with books you already own. They are not a replace
 
 - Dungeons & Dragons, its settings and its rules text belong to Wizards of the Coast LLC.
 - Warcraft and World of Warcraft, with their characters and settings, belong to Blizzard Entertainment, Inc.
-- Exploring Eberron belongs to Keith Baker Presents, and Grim Hollow to Ghostfire Gaming.
+- Exploring Eberron belongs to Keith Baker Presents, and both Grim Hollow books to Ghostfire Gaming.
 - Content from other publishers, and all images, belong to their respective owners.
 
 We claim no ownership of any of this material, and we grant no licence to it. This project is not affiliated with, endorsed by or sponsored by Wizards of the Coast, Blizzard Entertainment, Aurora Builder, Aurora Legacy or any other publisher.

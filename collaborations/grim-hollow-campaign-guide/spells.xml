@@ -1,0 +1,477 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Spells</name>
+		<description>Personal-use content for Grim Hollow: The Campaign Guide. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Assisted Aim" type="Spell" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_SPELL_ASSISTED_AIM">
+		<supports>Bard, Cleric, Druid, Paladin, Ranger</supports>
+		<description>
+			<p>Up to three creatures in range have +1 to hit with ranged weapon attacks for the duration. They can also double the normal and long range of the weapons they wield.</p>
+			<p class="indent"><b><i>At Higher Levels.</i></b> You can target one more creature for each slot level above 1st.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 25</i></p>
+		</description>
+		<setters>
+			<set name="keywords"></set>
+			<set name="level">1</set>
+			<set name="school">Enchantment</set>
+			<set name="time">1 action</set>
+			<set name="duration">1 minute</set>
+			<set name="range">30 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">false</set>
+			<set name="materialComponent"></set>
+			<set name="isConcentration">false</set>
+			<set name="isRitual">false</set>
+		</setters>
+	</element>
+
+	<element name="Conjure Plants" type="Spell" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_SPELL_CONJURE_PLANTS">
+		<supports>Druid, Ranger, Warlock</supports>
+		<description>
+			<p>You bring plants in range to life, each in an open, unoccupied space. If there is no space, the GM can have the spell grow plants, and decides how many. Choose what appears:</p>
+			<ul><li>One plant of CR 2 or lower</li><li>Two plants of CR 1 or lower</li><li>Four plants of CR 1/2 or lower</li><li>Eight plants of CR 1/4 or lower</li></ul>
+			<p class="indent">They count as elementals as well as their other types, and turn back into ordinary plants at 0 hit points or when the spell ends. They are friendly to you and your companions, roll initiative as one group, take their own turns and obey your spoken commands at no action cost. Without orders, they only defend themselves. The GM has their statistics.</p>
+			<p class="indent"><b><i>At Higher Levels.</i></b> With a 5th-level slot, twice as many plants appear; with a 7th-level slot, three times as many; and with a 9th-level slot, four times as many.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 25</i></p>
+		</description>
+		<setters>
+			<set name="keywords"></set>
+			<set name="level">3</set>
+			<set name="school">Conjuration</set>
+			<set name="time">1 action</set>
+			<set name="duration">Concentration, up to 1 hour</set>
+			<set name="range">60 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">the leaf of an Elder Tree or a piece of crystallized sap for each creature summoned</set>
+			<set name="isConcentration">true</set>
+			<set name="isRitual">false</set>
+		</setters>
+	</element>
+
+	<element name="Dazing Blast" type="Spell" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_SPELL_DAZING_BLAST">
+		<supports>Sorcerer, Warlock, Wizard, Spell Attack, Spell Saving Throw</supports>
+		<description>
+			<p>You launch a wave of force from your palms at one creature. Make a spell attack. On a hit, it takes 2d6 force damage and must succeed on a Constitution save or be dazed until the end of its next turn. A dazed creature loses concentration on any spell and can’t concentrate on one.</p>
+			<p class="indent"><b><i>At Higher Levels.</i></b> The damage increases by 1d6 for each slot level above 2nd.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 26</i></p>
+		</description>
+		<setters>
+			<set name="keywords"></set>
+			<set name="level">2</set>
+			<set name="school">Evocation</set>
+			<set name="time">1 action</set>
+			<set name="duration">Instantaneous</set>
+			<set name="range">60 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">false</set>
+			<set name="materialComponent"></set>
+			<set name="isConcentration">false</set>
+			<set name="isRitual">false</set>
+		</setters>
+	</element>
+
+	<element name="Greater Animate Dead" type="Spell" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_SPELL_GREATER_ANIMATE_DEAD">
+		<supports>Cleric, Wizard</supports>
+		<description>
+			<p>You can cast this only at night. Choose corpses in range that together match the size of what you want to raise (the GM decides how many you need). You animate any number of Large or smaller undead with a total CR of 2 or lower.</p>
+			<p class="indent">As a bonus action on your turn, you can mentally command any creatures you made with this spell within 120 feet, giving all of them the same order. You choose each one’s action and movement for its next turn, or give a general order such as guarding a corridor. Without orders, they only defend themselves; with one, they carry on until it is done.</p>
+			<p class="indent">You control them for 24 hours. To keep one for another 24, cast this spell on it again before that time is up. Casting it this way animates nothing new and doesn’t need the components that cost gold.</p>
+			<p class="indent"><b><i>At Higher Levels.</i></b> With a 7th-level slot or higher, you can animate or keep control of 1 more CR worth of undead made with this spell, or 2 more with a 9th-level slot. You still need enough corpses or bones.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 26</i></p>
+		</description>
+		<setters>
+			<set name="keywords"></set>
+			<set name="level">5</set>
+			<set name="school">Necromancy</set>
+			<set name="time">1 minute</set>
+			<set name="duration">Instantaneous</set>
+			<set name="range">10 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a drop of blood, a piece of flesh, a pinch of bone dust, and a black onyx worth at least 75 gp for each level of CR you animate</set>
+			<set name="isConcentration">false</set>
+			<set name="isRitual">false</set>
+		</setters>
+	</element>
+
+	<element name="Holy Word (Cantrip)" type="Spell" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_SPELL_HOLY_WORD_CANTRIP">
+		<supports>Cleric, Spell Attack</supports>
+		<description>
+			<p>You murmur a word of divine power. Make a ranged spell attack against a target. On a hit, it takes 1d8 radiant damage. If it is an undead, fiend or fey, its speed also drops by 10 feet and it can’t take reactions until the end of its next turn.</p>
+			<p class="indent">The damage increases by 1d8 at 5th level (2d8), 11th level (3d8) and 17th level (4d8).</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 26</i></p>
+		</description>
+		<setters>
+			<set name="keywords"></set>
+			<set name="level">0</set>
+			<set name="school">Evocation</set>
+			<set name="time">1 action</set>
+			<set name="duration">Instantaneous</set>
+			<set name="range">60 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">false</set>
+			<set name="materialComponent"></set>
+			<set name="isConcentration">false</set>
+			<set name="isRitual">false</set>
+		</setters>
+	</element>
+
+	<element name="Illusory Instrument" type="Spell" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_SPELL_ILLUSORY_INSTRUMENT">
+		<supports>Bard, Warlock</supports>
+		<description>
+			<p>You create an illusory copy of an ordinary musical instrument, shaped by your fondest memory of one. It moves like the real thing but is weightless, and only you can feel it. You can use it as a spellcasting focus. It vanishes if you move 10 feet away from it or end the spell.</p>
+			<p class="indent">As a bonus action, you can have it do one of the following:</p>
+			<ul><li>Imitate a simple everyday sound, such as birdsong, footsteps or a slamming door.</li><li>Play a basic beat at a tempo you choose.</li><li>Record what is played on it and loop it.</li><li>Record and replay any noise within 15 feet of it, such as a conversation.</li></ul>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 26</i></p>
+		</description>
+		<setters>
+			<set name="keywords"></set>
+			<set name="level">0</set>
+			<set name="school">Illusion</set>
+			<set name="time">1 action</set>
+			<set name="duration">10 minutes</set>
+			<set name="range">Touch</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">false</set>
+			<set name="materialComponent"></set>
+			<set name="isConcentration">false</set>
+			<set name="isRitual">false</set>
+		</setters>
+	</element>
+
+	<element name="Intaglio" type="Spell" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_SPELL_INTAGLIO">
+		<supports>Bard, Cleric, Paladin, Wizard</supports>
+		<description>
+			<p>For the duration, you can use an action to run your hand over nonmagical text or images on a surface in range and copy them onto parchment you supply, resized or cropped as you like. Each action copies one page, or a section up to 9 by 12 inches.</p>
+			<p class="indent">You can also use it to copy a spellbook. This works like replacing a lost spellbook, but takes half the time and half the gold.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 27</i></p>
+		</description>
+		<setters>
+			<set name="keywords"></set>
+			<set name="level">1</set>
+			<set name="school">Transmutation</set>
+			<set name="time">1 action</set>
+			<set name="duration">Concentration, up to 1 hour</set>
+			<set name="range">5 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a quill or a vial of ink</set>
+			<set name="isConcentration">true</set>
+			<set name="isRitual">false</set>
+		</setters>
+	</element>
+
+	<element name="Life Tether" type="Spell" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_SPELL_LIFE_TETHER">
+		<supports>Cleric, Sorcerer, Warlock, Wizard, Spell Saving Throw</supports>
+		<description>
+			<p>A target in range must succeed on a Wisdom save or be joined to you by a sickly green tether. Whenever you take damage, each tethered target takes half that much necrotic damage, worked out after your resistances and immunities.</p>
+			<p class="indent">A tether ends when its target drops to 0 hit points. As a bonus action, you can then move it to a new target, which makes the same save. A creature can have only one tether from this spell on it at a time.</p>
+			<p class="indent"><b><i>At Higher Levels.</i></b> With a slot of 4th level or higher, you create one more tether for every two slot levels above 2nd.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 27</i></p>
+		</description>
+		<setters>
+			<set name="keywords"></set>
+			<set name="level">2</set>
+			<set name="school">Necromancy</set>
+			<set name="time">1 action</set>
+			<set name="duration">Concentration, up to 1 minute</set>
+			<set name="range">120 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">false</set>
+			<set name="materialComponent"></set>
+			<set name="isConcentration">true</set>
+			<set name="isRitual">false</set>
+		</setters>
+	</element>
+
+	<element name="Mirror Spell" type="Spell" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_SPELL_MIRROR_SPELL">
+		<supports>Sorcerer, Warlock, Wizard</supports>
+		<description>
+			<p>You try to copy a spell as you see it cast. A spell of 2nd level or lower is copied automatically. For a spell of 3rd level or higher, make an ability check with your spellcasting ability against DC 10 + the spell’s level. If you succeed, you cast the copied spell at its lowest possible level and can choose new targets.</p>
+			<ul><li>You can’t copy a spell of a higher level than the slot you used for <i>Mirror Spell</i>.</li><li>You can’t copy your own spells, or a spell that wasn’t cast by a creature.</li><li>You count as the copied spell’s caster, using your own spellcasting ability, save DC and attack modifier.</li></ul>
+			<p class="indent"><b><i>At Higher Levels.</i></b> With a slot of 4th level or higher, you can copy a spell of that slot’s level or lower.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 27</i></p>
+		</description>
+		<setters>
+			<set name="keywords"></set>
+			<set name="level">3</set>
+			<set name="school">Abjuration</set>
+			<set name="time">1 reaction, which you take when you see a creature within 60 feet of you casting a spell</set>
+			<set name="duration">Instantaneous</set>
+			<set name="range">60 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">false</set>
+			<set name="materialComponent"></set>
+			<set name="isConcentration">false</set>
+			<set name="isRitual">false</set>
+		</setters>
+	</element>
+
+	<element name="Undead Enthrallment" type="Spell" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_SPELL_UNDEAD_ENTHRALLMENT">
+		<supports>Cleric, Warlock, Wizard</supports>
+		<description>
+			<p>You can cast this only at night. Choose corpses in range that match the size of what you want to raise (the GM decides how many you need). They rise as an undead creature of your choice of CR 3 or lower. The GM has its statistics.</p>
+			<p class="indent">As a bonus action on your turn, you can mentally command any creatures you made with this spell within 60 feet, giving all of them the same order. You choose each one’s action and movement for its next turn, or give a general order such as guarding a corridor. Without orders, they only defend themselves; with one, they carry on until it is done.</p>
+			<p class="indent">You control it for 24 hours. To keep it for another 24, cast this spell on it again before that time is up, which animates nothing new. A creature you keep this way for 30 days is yours permanently. You can control no more than four creatures with this spell.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 28</i></p>
+		</description>
+		<setters>
+			<set name="keywords"></set>
+			<set name="level">8</set>
+			<set name="school">Necromancy</set>
+			<set name="time">1 hour</set>
+			<set name="duration">Instantaneous</set>
+			<set name="range">10 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a clay pot of brackish water, a clay pot of grave dirt, and a black onyx worth at least 500 gp for each corpse</set>
+			<set name="isConcentration">false</set>
+			<set name="isRitual">false</set>
+		</setters>
+	</element>
+
+	<element name="Curse of Conceited Obsession" type="Spell" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_SPELL_CURSE_OF_CONCEITED_OBSESSION">
+		<supports>Bard, Cleric, Druid, Sorcerer, Warlock, Wizard, Spell Saving Throw</supports>
+		<description>
+			<p>You curse a creature on your plane with an obsession with itself. It must succeed on a Charisma save against your spell save DC, adjusted by the Curse Strength Table, or be cursed without knowing it. If it succeeds, it knows someone tried to curse it.</p>
+			<p class="indent"><b><i>Triggering event.</i></b> The next mirror or reflective surface the victim looks into cracks. The curse is then at stage 1.</p>
+			<p class="indent"><b><i>Stage 1.</i></b> The victim must stop and admire itself whenever it sees its reflection.</p>
+			<p class="indent"><b><i>Stage 2.</i></b> It seeks out its reflection wherever it goes, and has disadvantage on attack rolls.</p>
+			<p class="indent"><b><i>Stage 3.</i></b> It must find or build a place where it can see itself from many angles, and must stay there admiring itself. Attack rolls against it have advantage.</p>
+			<p class="indent"><b><i>Culmination.</i></b> The victim is warped into a Weeping Willow. A player character becomes an NPC the GM controls.</p>
+			<p class="indent">The save DC table, escalation checks and cures are under Curses of Etharis.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 30</i></p>
+			<div class="reference"><div element="ID_GHCG_RULE_CURSES" /></div>
+		</description>
+		<setters>
+			<set name="keywords"></set>
+			<set name="level">6</set>
+			<set name="school">Enchantment</set>
+			<set name="time">1 hour</set>
+			<set name="duration">Until cured</set>
+			<set name="range">Self</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a thread from the target’s bed, a handful of teeth, and a gilded Shadowsteel mirror worth at least 1,000 gp, all of which the spell consumes</set>
+			<set name="isConcentration">false</set>
+			<set name="isRitual">false</set>
+		</setters>
+	</element>
+
+	<element name="Curse of Damned Aging" type="Spell" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_SPELL_CURSE_OF_DAMNED_AGING">
+		<supports>Bard, Cleric, Druid, Sorcerer, Warlock, Wizard, Spell Saving Throw</supports>
+		<description>
+			<p>You curse a creature on your plane with withering age. It must succeed on a Strength save against your spell save DC, adjusted by the Curse Strength Table, or be cursed without knowing it. If it succeeds, it knows someone tried to curse it.</p>
+			<p class="indent"><b><i>Triggering event.</i></b> The next time the victim changes clothes, it finds new wrinkles, grey hairs and liver spots. The curse is then at stage 1.</p>
+			<p class="indent"><b><i>Stage 1.</i></b> The victim grows lazy and must rest whenever it gets the chance.</p>
+			<p class="indent"><b><i>Stage 2.</i></b> Its muscles waste away. It has disadvantage on Strength saves.</p>
+			<p class="indent"><b><i>Stage 3.</i></b> It ages rapidly. Its Strength score becomes 6 if it was higher.</p>
+			<p class="indent"><b><i>Culmination.</i></b> The victim is warped into a Body Snatcher. A player character becomes an NPC the GM controls.</p>
+			<p class="indent">The save DC table, escalation checks and cures are under Curses of Etharis.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 31</i></p>
+			<div class="reference"><div element="ID_GHCG_RULE_CURSES" /></div>
+		</description>
+		<setters>
+			<set name="keywords"></set>
+			<set name="level">4</set>
+			<set name="school">Necromancy</set>
+			<set name="time">1 hour</set>
+			<set name="duration">Until cured</set>
+			<set name="range">Self</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">one of the target’s childhood possessions, a pint of blood, and a Shadowsteel stopwatch worth at least 1,000 gp, all of which the spell consumes</set>
+			<set name="isConcentration">false</set>
+			<set name="isRitual">false</set>
+		</setters>
+	</element>
+
+	<element name="Curse of Foul Blight" type="Spell" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_SPELL_CURSE_OF_FOUL_BLIGHT">
+		<supports>Bard, Cleric, Druid, Sorcerer, Warlock, Wizard, Spell Saving Throw</supports>
+		<description>
+			<p>You curse a creature on your plane with a stinking, festering pox. It must succeed on a Charisma save against your spell save DC, adjusted by the Curse Strength Table, or be cursed without knowing it. If it succeeds, it knows someone tried to curse it.</p>
+			<p class="indent"><b><i>Triggering event.</i></b> The victim finds insects infesting the place it keeps its clothes. The curse is then at stage 1.</p>
+			<p class="indent"><b><i>Stage 1.</i></b> The victim coughs whenever it says more than a few words.</p>
+			<p class="indent"><b><i>Stage 2.</i></b> It reeks of rot. Within 10 feet of it, food and drink spoil quickly, jewelry tarnishes and wood rots. It has disadvantage on Charisma saves.</p>
+			<p class="indent"><b><i>Stage 3.</i></b> Sores and pustules cover its skin, and insects infest its clothes. Its Charisma score becomes 6 if it was higher.</p>
+			<p class="indent"><b><i>Culmination.</i></b> The victim is warped into a Plague Carrion. A player character becomes an NPC the GM controls.</p>
+			<p class="indent">The save DC table, escalation checks and cures are under Curses of Etharis.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 31</i></p>
+			<div class="reference"><div element="ID_GHCG_RULE_CURSES" /></div>
+		</description>
+		<setters>
+			<set name="keywords"></set>
+			<set name="level">4</set>
+			<set name="school">Necromancy</set>
+			<set name="time">1 hour</set>
+			<set name="duration">Until cured</set>
+			<set name="range">Self</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a shred of the target’s clothing, a chunk of rotten flesh, and a Shadowsteel jewelry box worth at least 1,000 gp, all of which the spell consumes</set>
+			<set name="isConcentration">false</set>
+			<set name="isRitual">false</set>
+		</setters>
+	</element>
+
+	<element name="Curse of Ill-Fated Fortune" type="Spell" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_SPELL_CURSE_OF_ILL_FATED_FORTUNE">
+		<supports>Bard, Cleric, Druid, Sorcerer, Warlock, Wizard, Spell Saving Throw</supports>
+		<description>
+			<p>You curse a creature on your plane with deadly bad luck. It must succeed on a Dexterity save against your spell save DC, adjusted by the Curse Strength Table, or be cursed without knowing it. If it succeeds, it knows someone tried to curse it.</p>
+			<p class="indent"><b><i>Triggering event.</i></b> The next time the victim goes through a doorway or up some stairs, it stubs and badly bruises a toe. The curse is then at stage 1.</p>
+			<p class="indent"><b><i>Stage 1.</i></b> Small misfortunes dog the victim: shops shut as it arrives, and gear breaks at bad moments.</p>
+			<p class="indent"><b><i>Stage 2.</i></b> Harmless setbacks turn dangerous. It has disadvantage on Dexterity saves.</p>
+			<p class="indent"><b><i>Stage 3.</i></b> Even simple tasks can have life-threatening results. Its Dexterity score becomes 6 if it was higher.</p>
+			<p class="indent"><b><i>Culmination.</i></b> The victim is warped into a Herald of Calamity. A player character becomes an NPC the GM controls.</p>
+			<p class="indent">The save DC table, escalation checks and cures are under Curses of Etharis.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 32</i></p>
+			<div class="reference"><div element="ID_GHCG_RULE_CURSES" /></div>
+		</description>
+		<setters>
+			<set name="keywords"></set>
+			<set name="level">5</set>
+			<set name="school">Divination</set>
+			<set name="time">1 hour</set>
+			<set name="duration">Until cured</set>
+			<set name="range">Self</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a shred of the target’s clothing, a splinter of bone, and a set of Shadowsteel dice worth at least 1,000 gp, all of which the spell consumes</set>
+			<set name="isConcentration">false</set>
+			<set name="isRitual">false</set>
+		</setters>
+	</element>
+
+	<element name="Curse of Insatiable Greed" type="Spell" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_SPELL_CURSE_OF_INSATIABLE_GREED">
+		<supports>Bard, Cleric, Druid, Sorcerer, Warlock, Wizard, Spell Saving Throw</supports>
+		<description>
+			<p>You curse a creature on your plane with ruinous greed. It must succeed on a Wisdom save against your spell save DC, adjusted by the Curse Strength Table, or be cursed without knowing it. If it succeeds, it knows someone tried to curse it.</p>
+			<p class="indent"><b><i>Triggering event.</i></b> After its next long rest, the victim finds that something it values is gone. The curse is then at stage 1.</p>
+			<p class="indent"><b><i>Stage 1.</i></b> The victim is compelled to steal trinkets.</p>
+			<p class="indent"><b><i>Stage 2.</i></b> It hides a hoard in a secret place and grows anxious when away from it for long. It has disadvantage on Wisdom saves.</p>
+			<p class="indent"><b><i>Stage 3.</i></b> It turns the hoard into a labyrinth of stolen goods, which it can’t leave. Its Wisdom score becomes 6 if it was higher.</p>
+			<p class="indent"><b><i>Culmination.</i></b> The victim is warped into a Verminous Abomination. A player character becomes an NPC the GM controls.</p>
+			<p class="indent">The save DC table, escalation checks and cures are under Curses of Etharis.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 32</i></p>
+			<div class="reference"><div element="ID_GHCG_RULE_CURSES" /></div>
+		</description>
+		<setters>
+			<set name="keywords"></set>
+			<set name="level">5</set>
+			<set name="school">Enchantment</set>
+			<set name="time">1 hour</set>
+			<set name="duration">Until cured</set>
+			<set name="range">Self</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a coin the target once owned, a rat’s tail, and a Shadowsteel crown of thorns worth at least 1,000 gp, all of which the spell consumes</set>
+			<set name="isConcentration">false</set>
+			<set name="isRitual">false</set>
+		</setters>
+	</element>
+
+	<element name="Curse of Lost Sentiment" type="Spell" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_SPELL_CURSE_OF_LOST_SENTIMENT">
+		<supports>Bard, Cleric, Druid, Sorcerer, Warlock, Wizard, Spell Saving Throw</supports>
+		<description>
+			<p>You curse a creature on your plane with memory loss and madness. It must succeed on an Intelligence save against your spell save DC, adjusted by the Curse Strength Table, or be cursed without knowing it. If it succeeds, it knows someone tried to curse it.</p>
+			<p class="indent"><b><i>Triggering event.</i></b> The next time the victim sleeps, it dreams that someone dear abandons it. The curse is then at stage 1.</p>
+			<p class="indent"><b><i>Stage 1.</i></b> The victim forgets the last few days and the names of acquaintances.</p>
+			<p class="indent"><b><i>Stage 2.</i></b> It forgets everyone but its closest companions and imagines threats and rivals. It has disadvantage on Intelligence saves.</p>
+			<p class="indent"><b><i>Stage 3.</i></b> It forgets its companions, itself and its goals, even curing the curse. It believes only it can stop a vast conspiracy and must do whatever it thinks will expose it. Its Intelligence score becomes 6 if it was higher.</p>
+			<p class="indent"><b><i>Culmination.</i></b> The victim is warped into a Dream Whisperer. A player character becomes an NPC the GM controls.</p>
+			<p class="indent">The save DC table, escalation checks and cures are under Curses of Etharis.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 32</i></p>
+			<div class="reference"><div element="ID_GHCG_RULE_CURSES" /></div>
+		</description>
+		<setters>
+			<set name="keywords"></set>
+			<set name="level">4</set>
+			<set name="school">Enchantment</set>
+			<set name="time">1 hour</set>
+			<set name="duration">Until cured</set>
+			<set name="range">Self</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a lock of hair from someone the target loves, an animal’s heart, and a Shadowsteel idol worth at least 1,000 gp, all of which the spell consumes</set>
+			<set name="isConcentration">false</set>
+			<set name="isRitual">false</set>
+		</setters>
+	</element>
+
+	<element name="Curse of Ravenous Hunger" type="Spell" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_SPELL_CURSE_OF_RAVENOUS_HUNGER">
+		<supports>Bard, Cleric, Druid, Sorcerer, Warlock, Wizard, Spell Saving Throw</supports>
+		<description>
+			<p>You curse a creature on your plane with endless, painful hunger. It must succeed on a Constitution save against your spell save DC, adjusted by the Curse Strength Table, or be cursed without knowing it. If it succeeds, it knows someone tried to curse it.</p>
+			<p class="indent"><b><i>Triggering event.</i></b> During its next meal, the victim bites its tongue and its mouth fills with blood. The curse is then at stage 1.</p>
+			<p class="indent"><b><i>Stage 1.</i></b> The victim’s appetite can’t be satisfied.</p>
+			<p class="indent"><b><i>Stage 2.</i></b> It must eat things that aren’t food, such as coins, glass and dirt. It has disadvantage on Constitution saves.</p>
+			<p class="indent"><b><i>Stage 3.</i></b> It must eat humanoid flesh, and nothing else satisfies it. Its Constitution score becomes 6 if it was higher.</p>
+			<p class="indent"><b><i>Culmination.</i></b> The victim is warped into a Bloated Gastromorph. A player character becomes an NPC the GM controls.</p>
+			<p class="indent">The save DC table, escalation checks and cures are under Curses of Etharis.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 33</i></p>
+			<div class="reference"><div element="ID_GHCG_RULE_CURSES" /></div>
+		</description>
+		<setters>
+			<set name="keywords"></set>
+			<set name="level">5</set>
+			<set name="school">Enchantment</set>
+			<set name="time">1 hour</set>
+			<set name="duration">Until cured</set>
+			<set name="range">Self</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a morsel of the target’s food, a sun-dried slug, and a Shadowsteel dining plate worth at least 1,000 gp, all of which the spell consumes</set>
+			<set name="isConcentration">false</set>
+			<set name="isRitual">false</set>
+		</setters>
+	</element>
+
+	<element name="Curse of Uncontrollable Wrath" type="Spell" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_SPELL_CURSE_OF_UNCONTROLLABLE_WRATH">
+		<supports>Bard, Cleric, Druid, Sorcerer, Warlock, Wizard, Spell Saving Throw</supports>
+		<description>
+			<p>You curse a creature on your plane with a violent, uncontrollable temper. It must succeed on a Wisdom save against your spell save DC, adjusted by the Curse Strength Table, or be cursed without knowing it. If it succeeds, it knows someone tried to curse it.</p>
+			<p class="indent"><b><i>Triggering event.</i></b> The next time the victim wields a weapon or spellcasting focus, an old wound reopens. The curse is then at stage 1.</p>
+			<p class="indent"><b><i>Stage 1.</i></b> The victim is easily angered.</p>
+			<p class="indent"><b><i>Stage 2.</i></b> It is obsessed with fighting alone and sours toward its allies. It can’t benefit from their spells or abilities.</p>
+			<p class="indent"><b><i>Stage 3.</i></b> Its bloodlust won’t let it rest while it has enemies. It can’t finish a long rest.</p>
+			<p class="indent"><b><i>Culmination.</i></b> The victim is warped into an Avatar of Slaughter. A player character becomes an NPC the GM controls.</p>
+			<p class="indent">The save DC table, escalation checks and cures are under Curses of Etharis.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 33</i></p>
+			<div class="reference"><div element="ID_GHCG_RULE_CURSES" /></div>
+		</description>
+		<setters>
+			<set name="keywords"></set>
+			<set name="level">6</set>
+			<set name="school">Enchantment</set>
+			<set name="time">1 hour</set>
+			<set name="duration">Until cured</set>
+			<set name="range">Self</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a weapon that belonged to the target, a severed hand, and a Shadowsteel knife worth at least 1,000 gp, all of which the spell consumes</set>
+			<set name="isConcentration">false</set>
+			<set name="isRitual">false</set>
+		</setters>
+	</element>
+</elements>

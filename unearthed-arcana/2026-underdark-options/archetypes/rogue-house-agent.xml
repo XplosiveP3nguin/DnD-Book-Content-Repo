@@ -74,6 +74,10 @@
 		<sheet alt="Backstab">
 			<description>You have Advantage on attack rolls against creatures within 5 ft. that are Friendly to you or Charmed. Stunning Betrayal (4d6): a target that was Friendly to you or Charmed when hit is Stunned until the start of your next turn. [UA26UD1]</description>
 		</sheet>
+		<app>
+			<advantage on="attacks" when="against a creature within 5 feet that is Friendly to you or Charmed" />
+			<also name="Stunning Betrayal (4d6)" beside="Sneak Attack">A target that was Friendly to you or Charmed when you hit it is Stunned until your next turn starts.</also>
+		</app>
 	</element>
 
 	<element name="Level 13: Infiltration Partner" type="Archetype Feature" source="Unearthed Arcana 2026: Underdark Options" id="ID_UA26UD1_ARCHETYPE_FEATURE_ROGUE_HOUSE_AGENT_INFILTRATION_PARTNER">
@@ -108,5 +112,9 @@
 		<sheet alt="Subtle Manipulator">
 			<description>Confound (5d6): the target makes a DC {{spellcasting:dc:cha}} Wisdom save or is Charmed for 1 minute, repeating the save when it takes damage. Cast Friends as a Bonus Action, with no automatic success for non-Humanoids or creatures you’re fighting. Targets don’t know your spells Charmed them. [UA26UD1]</description>
 		</sheet>
+		<app>
+			<also name="Confound (5d6)" beside="Sneak Attack">The target makes a Wisdom save against your spell save DC or is Charmed for 1 minute. It repeats the save whenever it takes damage.</also>
+			<also beside="Friends">You can cast it as a Bonus Action. Targets don’t succeed for not being Humanoid or because you are fighting them.</also>
+		</app>
 	</element>
 </elements>

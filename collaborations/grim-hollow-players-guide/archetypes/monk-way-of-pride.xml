@@ -50,6 +50,11 @@
 			<description>When you spend ki, gain {{proficiency}} temporary HP, +{{wisdom:modifier}} if at half HP or lower. [GHPG]</description>
 			<description level="17">When you spend ki, gain {{proficiency}} temporary HP, +{{wisdom:modifier}} if at half HP or lower (or merely below maximum, if a hostile creature damaged you in the past minute). [GHPG]</description>
 		</sheet>
+		<app>
+			<also dice="{{proficiency}}" gives="temp-hp" to="self">When you spend a ki point.</also>
+			<also name="Bruised Ego (half HP or lower)" dice="{{proficiency}}+{{wisdom:modifier}}" gives="temp-hp" to="self">When you spend a ki point.</also>
+			<also name="Bruised Ego (half HP or lower)" level="17" dice="{{proficiency}}+{{wisdom:modifier}}" gives="temp-hp" to="self">When you spend a ki point. Being below your maximum is enough if a hostile creature damaged you in the past minute.</also>
+		</app>
 	</element>
 
 	<element name="Assertive Attacker" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_MONK_WAY_OF_PRIDE_ASSERTIVE_ATTACKER">

@@ -1,0 +1,382 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Lycanthrope Transformation</name>
+		<description>Personal-use content for Grim Hollow: The Campaign Guide. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Hybrid Transformation" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_LYCANTHROPE_HYBRID_TRANSFORMATION">
+		<description>
+			<p>As an action, you become a hybrid of beast and person. You can stay this way for hours equal to your Constitution modifier (minimum of 1). It ends early if you are knocked unconscious, drop to 0 hit points or use an action to end it. Your statistics stay the same, and these rules apply.</p>
+			<ul><li>You can’t cast or concentrate on spells, and can speak only in short, basic phrases.</li><li>Your armor merges with you or falls off (the GM decides). Without armor or a shield, your AC is 10 + your Constitution modifier + your Dexterity modifier. You can still use weapons and equipment.</li><li>Your unarmed strikes can roll a d6 in place of their normal damage, and your claws deal slashing damage.</li><li>When you take the Attack action, you can replace one attack with a bite that deals 1d8 + your Strength modifier piercing damage. You can’t bite again until the start of your next turn.</li><li>After taking the Attack action, you can make a claw or bite attack as a bonus action.</li></ul>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 59</i></p>
+		</description>
+		<sheet action="Action">
+			<description>Hybrid form for {{hybrid form:hours}} hour(s): no spells; unarmored AC 10 + Dexterity + Constitution; claws 1d6 + {{strength:modifier}} slashing; one attack per turn can be a bite for 1d8 + {{strength:modifier}} piercing; claw or bite as a bonus action after the Attack action. [GHCG]</description>
+		</sheet>
+		<rules>
+			<stat name="hybrid form:hours" value="constitution:modifier" bonus="base" />
+			<stat name="hybrid form:hours" value="1" bonus="base" />
+		</rules>
+		<app>
+			<weapon name="Claws" dice="1d6" type="slashing" unarmed="true" requirements="!ID_GHCG_TRANSFORMATION_LYCANTHROPE_BESTIAL_SAVAGERY">In hybrid form. One claw or bite as a bonus action after you take the Attack action.</weapon>
+			<weapon name="Claws" dice="1d8" type="slashing" unarmed="true" requirements="ID_GHCG_TRANSFORMATION_LYCANTHROPE_BESTIAL_SAVAGERY">In hybrid form, and they count as magical. One claw or bite as a bonus action after you take the Attack action.</weapon>
+			<weapon name="Bite" dice="1d8" type="piercing" unarmed="true" requirements="!ID_GHPG_TRANSFORMATION_LYCANTHROPE_BLOOD_FRENZY">In hybrid form, once until your next turn starts.</weapon>
+			<weapon name="Bite" dice="2d8" type="piercing" unarmed="true" requirements="ID_GHPG_TRANSFORMATION_LYCANTHROPE_BLOOD_FRENZY">In hybrid form, once until your next turn starts. The target makes a Strength save or is grappled.</weapon>
+		</app>
+	</element>
+
+	<element name="Strength +2" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_LYCANTHROPE_STRENGTH_PLUS_2">
+		<compendium display="false" />
+		<description>
+			<p>Your Strength score increases by 2.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 59</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="strength" value="2" alt="Shapechanger’s Form" />
+		</rules>
+	</element>
+
+	<element name="Strength +1" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_LYCANTHROPE_STRENGTH_PLUS_1">
+		<compendium display="false" />
+		<description>
+			<p>Your Strength score increases by 1.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 59</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="strength" value="1" alt="Shapechanger’s Form" />
+		</rules>
+	</element>
+
+	<element name="No Strength Increase" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_LYCANTHROPE_STRENGTH_PLUS_0">
+		<compendium display="false" />
+		<description>
+			<p>Your Strength is already 16 or higher, so Shapechanger’s Form doesn’t raise it.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 59</i></p>
+		</description>
+		<sheet display="false" />
+	</element>
+
+	<element name="Constitution +1" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_LYCANTHROPE_CONSTITUTION_PLUS_1">
+		<compendium display="false" />
+		<description>
+			<p>Your Constitution score increases by 1.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 59</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="constitution" value="1" alt="Shapechanger’s Form" />
+		</rules>
+	</element>
+
+	<element name="No Constitution Increase" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_LYCANTHROPE_CONSTITUTION_PLUS_0">
+		<compendium display="false" />
+		<description>
+			<p>Your Constitution is already 16 or higher, so Shapechanger’s Form doesn’t raise it.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 59</i></p>
+		</description>
+		<sheet display="false" />
+	</element>
+
+	<element name="Shapechanger’s Form" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_LYCANTHROPE_SHAPECHANGERS_FORM">
+		<description>
+			<p>Your Strength increases by 2 and your Constitution by 1, but neither can go above 16 this way. You are a shapechanger as well as your other creature types. Effects that work only on shapechangers of a certain CR don’t affect you.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 59</i></p>
+		</description>
+		<sheet>
+			<description>You are a shapechanger as well as your other creature types. Effects that work only on shapechangers of a certain CR don’t affect you. [GHCG]</description>
+		</sheet>
+		<rules>
+			<select type="Racial Trait" name="Strength Increase, to a maximum of 16 (Lycanthrope)" supports="ID_GHCG_TRANSFORMATION_LYCANTHROPE_STRENGTH_PLUS_2|ID_GHCG_TRANSFORMATION_LYCANTHROPE_STRENGTH_PLUS_1|ID_GHCG_TRANSFORMATION_LYCANTHROPE_STRENGTH_PLUS_0" default="ID_GHCG_TRANSFORMATION_LYCANTHROPE_STRENGTH_PLUS_2" />
+			<select type="Racial Trait" name="Constitution Increase, to a maximum of 16 (Lycanthrope)" supports="ID_GHCG_TRANSFORMATION_LYCANTHROPE_CONSTITUTION_PLUS_1|ID_GHCG_TRANSFORMATION_LYCANTHROPE_CONSTITUTION_PLUS_0" default="ID_GHCG_TRANSFORMATION_LYCANTHROPE_CONSTITUTION_PLUS_1" />
+		</rules>
+	</element>
+
+	<element name="Lust for the Hunt (Flaw)" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_LYCANTHROPE_LUST_FOR_THE_HUNT_FLAW">
+		<description>
+			<p>At the start of each of your turns in hybrid form, you must succeed on a DC 10 Wisdom save or lose control. You fail automatically under a full moon. Until you succeed, you must do the following.</p>
+			<ul><li>Move toward the closest non-player creature you can see, smell or hear, choosing helpless ones first. If none is within 5 feet when you stop, use your action to Dash toward one.</li><li>If one is within 5 feet and you still have your action, make a melee attack against it, choosing helpless ones first.</li><li>If it survives your attack, use your bonus action to claw or bite it.</li></ul>
+			<p class="indent">If a full moon’s light falls on you, you must also succeed on a DC 20 Wisdom save or turn into your hybrid form until dawn. A success makes you immune to this for 24 hours.</p>
+			<p class="indent">A helpless creature is a humanoid that is unconscious, restrained, blinded, paralyzed or frightened, or that the GM judges defenseless.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 60</i></p>
+		</description>
+		<sheet alt="Flaw: Lust for the Hunt">
+			<description>In hybrid form, make a DC 10 Wisdom save at the start of each turn (automatic failure under a full moon) or hunt and attack the closest non-player creature. In a full moon’s light, make a DC 20 Wisdom save or become your hybrid form until dawn. [GHCG]</description>
+		</sheet>
+	</element>
+
+	<element name="Iron Pelt" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_LYCANTHROPE_IRON_PELT">
+		<supports>GHPG Lycanthrope Boon 2</supports>
+		<description>
+			<p>In hybrid form, you have resistance to bludgeoning, piercing and slashing damage from sources that are neither silvered nor magical.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 60</i></p>
+		</description>
+		<sheet>
+			<description>In hybrid form, you have resistance to nonmagical, non-silvered bludgeoning, piercing and slashing damage. [GHCG]</description>
+		</sheet>
+		<app>
+			<switch resist="Bludgeoning (not silvered or magical), Piercing (not silvered or magical), Slashing (not silvered or magical)">While in hybrid form.</switch>
+		</app>
+	</element>
+
+	<element name="Hunter’s Howl" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_LYCANTHROPE_HUNTERS_HOWL">
+		<supports>GHPG Lycanthrope Boon 2</supports>
+		<description>
+			<p>In hybrid form, you can howl as a bonus action and mark a creature within 60 feet as your prey for 1 hour or until it dies. Your melee attacks deal an extra 1d6 damage of their type to it, and you have advantage on Wisdom (Perception) and Wisdom (Survival) checks to track it.</p>
+			<p class="indent">You can do this a number of times equal to your Strength modifier (minimum of 1) per short or long rest.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 60</i></p>
+		</description>
+		<sheet action="Bonus Action" usage="{{hunters howl:uses}}/Short Rest">
+			<description>In hybrid form, mark a creature within 60 ft. for 1 hour: +1d6 damage on melee hits against it, and advantage on Perception and Survival checks to track it. [GHCG]</description>
+		</sheet>
+		<rules>
+			<stat name="hunters howl:uses" value="strength:modifier" bonus="base" />
+			<stat name="hunters howl:uses" value="1" bonus="base" />
+		</rules>
+		<app>
+			<hit name="Hunter’s Howl" dice="1d6" with="melee, unarmed">Against your prey, of the attack’s own damage type.</hit>
+			<advantage on="Perception, Survival" when="to track the prey of your Hunter’s Howl" />
+		</app>
+	</element>
+
+	<element name="Bear Form" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_LYCANTHROPE_KINDRED_BEAR_FORM">
+		<compendium display="false" />
+		<description>
+			<p>A Large bear. You can talk with bears, add your Constitution modifier to every save you make, and have 15 more maximum hit points.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 61</i></p>
+		</description>
+		<sheet>
+			<description>Kindred Form, Bear: talk with bears, +{{constitution:modifier}} to saves, +15 maximum HP. [GHCG]</description>
+		</sheet>
+		<app>
+			<switch max-hp="15" roll="{{constitution:modifier}}" on="saves">While in bear form. You can talk with bears.</switch>
+		</app>
+	</element>
+
+	<element name="Wolf Form" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_LYCANTHROPE_KINDRED_WOLF_FORM">
+		<compendium display="false" />
+		<description>
+			<p>A ferocious dire wolf. You can talk with wolves, have advantage on attacks against a creature while an ally who isn’t incapacitated is within 5 feet of it, and have 20 feet more speed, up to 60 feet.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 61</i></p>
+		</description>
+		<sheet>
+			<description>Kindred Form, Wolf: talk with wolves, advantage on attacks against a creature with an active ally within 5 ft. of it, +20 ft. speed (maximum 60). [GHCG]</description>
+		</sheet>
+		<app>
+			<switch speed="20">While in wolf form, up to a speed of 60 feet. You can talk with wolves.</switch>
+			<advantage on="attacks" when="in wolf form, while an ally who isn’t incapacitated is within 5 feet of the target" />
+		</app>
+	</element>
+
+	<element name="Kindred Form" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_LYCANTHROPE_KINDRED_FORM">
+		<supports>GHPG Lycanthrope Boon 2</supports>
+		<description>
+			<p>You can also become the animal of your kind of lycanthropy, a bear or a wolf. Apart from its size, you look like an ordinary animal. This follows the rules for Hybrid Transformation, and features that name the hybrid transformation apply to it, except as follows.</p>
+			<ul><li>You can’t speak.</li><li>You can’t take actions that need hands, apart from your transformation abilities.</li><li>Your only unarmed attacks are claws and bites.</li><li>You automatically succeed on saves for Lust for the Hunt.</li></ul>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 60</i></p>
+		</description>
+		<sheet action="Action">
+			<description>Become your animal form, using the hybrid form rules. You can’t speak or use hands, attack only with claws and bites, and always succeed on Lust for the Hunt saves. [GHCG]</description>
+		</sheet>
+		<rules>
+			<select type="Racial Trait" name="Kindred Form" supports="ID_GHCG_TRANSFORMATION_LYCANTHROPE_KINDRED_BEAR_FORM|ID_GHCG_TRANSFORMATION_LYCANTHROPE_KINDRED_WOLF_FORM" />
+		</rules>
+	</element>
+
+	<element name="Silver Sensitivity (Flaw)" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_LYCANTHROPE_SILVER_SENSITIVITY_FLAW">
+		<description>
+			<p>In hybrid or kindred form, you are vulnerable to damage from silvered weapons. You can never have resistance to them.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 61</i></p>
+		</description>
+		<sheet alt="Flaw: Silver Sensitivity">
+			<description>In hybrid or kindred form, you are vulnerable to silvered weapons. You can’t have resistance to them. [GHCG]</description>
+		</sheet>
+		<app>
+			<also name="Silver Sensitivity">In hybrid or kindred form, silvered weapons deal double damage to you. Resistance doesn’t help.</also>
+		</app>
+	</element>
+
+	<element name="Titanic Vigor" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_LYCANTHROPE_TITANIC_VIGOR">
+		<supports>GHPG Lycanthrope Boon 3</supports>
+		<description>
+			<p>Your hit point maximum increases by twice your character level.</p>
+			<p class="indent">In hybrid form, you gain 5 temporary hit points at the start of each of your turns.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 61</i></p>
+		</description>
+		<sheet>
+			<description>In hybrid form, gain 5 temporary HP at the start of each of your turns. [GHCG]</description>
+		</sheet>
+		<rules>
+			<stat name="titanic vigor:hp" value="level" />
+			<stat name="titanic vigor:hp" value="level" />
+			<stat name="hp" value="titanic vigor:hp" />
+		</rules>
+	</element>
+
+	<element name="Predatory Leap" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_LYCANTHROPE_PREDATORY_LEAP">
+		<supports>GHPG Lycanthrope Boon 3</supports>
+		<description>
+			<p>You jump twice as far as normal.</p>
+			<p class="indent">In hybrid form, if you jump more than 5 feet and land within 5 feet of a creature, you can take the Attack action against it at once. On a hit, it must succeed on a Strength save or fall prone, and you can choose to grapple it automatically if it fails.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 61</i></p>
+		</description>
+		<sheet>
+			<description>Your jump distance is doubled. In hybrid form, after jumping more than 5 ft. and landing within 5 ft. of a creature, take the Attack action against it; on a hit, DC {{lycanthrope transformation:dc}} Strength save or prone (and grappled if you wish). [GHCG]</description>
+		</sheet>
+	</element>
+
+	<element name="Bestial Savagery" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_LYCANTHROPE_BESTIAL_SAVAGERY">
+		<supports>GHPG Lycanthrope Boon 3</supports>
+		<description>
+			<p>While transformed into your hybrid form, your unarmed attacks deal 1d8 slashing damage and count as magical, your AC is 1 higher, and you are immune to the charmed and frightened conditions.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 62</i></p>
+		</description>
+		<sheet>
+			<description>In hybrid form: unarmed attacks deal 1d8 + {{strength:modifier}} magical slashing damage, +1 AC, and immunity to the charmed and frightened conditions. [GHCG]</description>
+		</sheet>
+		<app>
+			<switch ac="1" immune="Charmed, Frightened">While in hybrid form.</switch>
+		</app>
+	</element>
+
+	<element name="Fraying Memories (Flaw)" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_LYCANTHROPE_FRAYING_MEMORIES_FLAW">
+		<description>
+			<p>Midnight hunts crowd out what you once knew. You have disadvantage on Intelligence checks to recall information.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 62</i></p>
+		</description>
+		<sheet alt="Flaw: Fraying Memories">
+			<description>You have disadvantage on Intelligence checks to recall information. [GHCG]</description>
+		</sheet>
+	</element>
+
+	<element name="Savage Instincts" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_LYCANTHROPE_SAVAGE_INSTINCTS">
+		<supports>GHPG Lycanthrope Boon 4</supports>
+		<description>
+			<p>In hybrid form, your unarmed attacks roll a d12 for base damage against any creature that is missing hit points.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 62</i></p>
+		</description>
+		<sheet>
+			<description>In hybrid form, your unarmed attacks deal 1d12 base damage to a creature that is missing any HP. [GHCG]</description>
+		</sheet>
+		<app>
+			<weapon name="Claws or bite (hurt target)" dice="1d12" unarmed="true">In hybrid form, against a creature that is missing hit points. Slashing for claws, piercing for a bite.</weapon>
+		</app>
+	</element>
+
+	<element name="Kindred Affinity" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_LYCANTHROPE_KINDRED_AFFINITY">
+		<supports>GHPG Lycanthrope Boon 4</supports>
+		<requirements>ID_GHCG_TRANSFORMATION_LYCANTHROPE_KINDRED_FORM</requirements>
+		<description>
+			<p><b><i>Prerequisite.</i></b> Kindred Form</p>
+			<p class="indent">In your kindred form, you can speak, and you can cast spells without verbal or somatic components, or material components that have no cost. Friendly creatures within 20 feet have advantage on Wisdom checks and Wisdom saves.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 62</i></p>
+		</description>
+		<sheet>
+			<description>In kindred form: speak, cast spells without components (except costly materials), and friendly creatures within 20 ft. have advantage on Wisdom checks and saves. [GHCG]</description>
+		</sheet>
+		<app>
+			<also>In your kindred form, friendly creatures within 20 feet have advantage on Wisdom checks and Wisdom saves. You can speak, and cast spells whose components are only verbal, somatic or free.</also>
+		</app>
+	</element>
+
+	<element name="Unstoppable Rage" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_LYCANTHROPE_UNSTOPPABLE_RAGE">
+		<supports>GHPG Lycanthrope Boon 4</supports>
+		<description>
+			<p>When you drop to 0 hit points without being killed outright, you don’t fall unconscious and can act normally. Taking damage at 0 hit points still causes death saving throw failures, and three failures still kill you.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 62</i></p>
+		</description>
+		<sheet>
+			<description>At 0 HP you stay conscious and act normally. Damage still causes death save failures, and three still kill you. [GHCG]</description>
+		</sheet>
+	</element>
+
+	<element name="Predatory Nature (Flaw)" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_LYCANTHROPE_PREDATORY_NATURE_FLAW">
+		<description>
+			<p>While you can see, hear or smell a helpless creature, you have disadvantage on Wisdom saves.</p>
+			<p class="indent">If you can see, hear or smell a hostile or helpless non-player creature at the start of your turn, you must succeed on a DC 10 Wisdom save or change into your hybrid form. A success makes you immune until dawn.</p>
+			<p class="indent">If you kill a creature in hybrid form, you can’t return to your humanoid form until dawn the next day, though you can still take your kindred form.</p>
+			<p class="indent">A helpless creature is a humanoid that is unconscious, restrained, blinded, paralyzed or frightened, or that the GM judges defenseless.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 62</i></p>
+		</description>
+		<sheet alt="Flaw: Predatory Nature">
+			<description>Disadvantage on Wisdom saves near a helpless creature. If you sense a hostile or helpless non-player creature at the start of your turn, DC 10 Wisdom save or change to hybrid form (immune until dawn on a success). After a kill in hybrid form, you can’t become humanoid until the next dawn. [GHCG]</description>
+		</sheet>
+	</element>
+
+	<element name="Transformation Level 2" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_LYCANTHROPE_LEVEL_2">
+		<compendium display="false" />
+		<description>
+			<p>You reach transformation level 2 as a Lycanthrope. Choose one new boon of this level, provided you meet its prerequisite. You also gain this level’s flaw.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 60</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="lycanthrope transformation:level" value="1" />
+			<grant type="Racial Trait" id="ID_GHCG_TRANSFORMATION_LYCANTHROPE_SILVER_SENSITIVITY_FLAW" />
+			<select type="Racial Trait" name="Transformation Boon, Level 2 (Lycanthrope)" supports="GHPG Lycanthrope Boon 2" />
+		</rules>
+	</element>
+
+	<element name="Transformation Level 3" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_LYCANTHROPE_LEVEL_3">
+		<compendium display="false" />
+		<description>
+			<p>You reach transformation level 3 as a Lycanthrope. Choose one new boon of this level or a lower one, provided you meet its prerequisite. You also gain this level’s flaw.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 61</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="lycanthrope transformation:level" value="1" />
+			<grant type="Racial Trait" id="ID_GHCG_TRANSFORMATION_LYCANTHROPE_FRAYING_MEMORIES_FLAW" />
+			<select type="Racial Trait" name="Transformation Boon, Level 3 (Lycanthrope)" supports="GHPG Lycanthrope Boon 2||GHPG Lycanthrope Boon 3" />
+		</rules>
+	</element>
+
+	<element name="Transformation Level 4" type="Racial Trait" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_TRANSFORMATION_LYCANTHROPE_LEVEL_4">
+		<compendium display="false" />
+		<description>
+			<p>You reach transformation level 4 as a Lycanthrope. Choose one new boon of this level or a lower one, provided you meet its prerequisite. You also gain this level’s flaw.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 62</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="lycanthrope transformation:level" value="1" />
+			<grant type="Racial Trait" id="ID_GHCG_TRANSFORMATION_LYCANTHROPE_PREDATORY_NATURE_FLAW" />
+			<select type="Racial Trait" name="Transformation Boon, Level 4 (Lycanthrope)" supports="GHPG Lycanthrope Boon 2||GHPG Lycanthrope Boon 3||GHPG Lycanthrope Boon 4" />
+		</rules>
+	</element>
+
+	<element name="Lycanthrope Transformation" type="Item" source="Grim Hollow: The Campaign Guide" id="ID_GHCG_ITEM_LYCANTHROPE_TRANSFORMATION">
+		<description>
+			<p><i>Equip this item to begin the transformation, then make its choices. Pick “Transformation Level 2”, and later 3 and 4, as you reach them. It stays hidden from the inventory on the character sheet.</i></p>
+			<p class="indent">A bite you survived or a druidic rite, the Lunar Sacrament, woke a beast in you. You and it now share one body.</p>
+			<p class="indent"><b><i>Prerequisites.</i></b> Strength 13 or higher. You must have contracted the Curse of Lycanthropy or completed the Lunar Sacrament. Discuss how with your GM.</p>
+			<p class="indent"><b><i>Transformation Save DC.</i></b> 8 + your proficiency bonus + your Strength modifier.</p>
+			<p class="indent"><b><i>Leveling up.</i></b> You start with every level 1 boon and the level 1 flaw. Each further level needs a milestone agreed with your GM, such as founding a pack, killing an alpha lycanthrope, mastering your animal urges, or giving in to the beast and losing your humanity. Suggested character levels are 1–4 for transformation level 1, 5–10 for level 2, 11–16 for level 3, and 17–20 for level 4.</p>
+			<p class="indent"><b><i>Removal.</i></b> Treat it as a curse whose stage equals your transformation level, but cast <i>Regenerate</i> in place of <i>Remove Curse</i> along with the cure components. At level 4, or after more than a year, only <i>Wish</i> can cure it. If you die and are resurrected, the GM decides whether the transformation remains.</p>
+			<div element="ID_GHCG_TRANSFORMATION_LYCANTHROPE_HYBRID_TRANSFORMATION" />
+			<div element="ID_GHCG_TRANSFORMATION_LYCANTHROPE_SHAPECHANGERS_FORM" />
+			<div element="ID_GHCG_TRANSFORMATION_LYCANTHROPE_LUST_FOR_THE_HUNT_FLAW" />
+			<p><i>Source: Grim Hollow: The Campaign Guide, PDF p. 59</i></p>
+		</description>
+		<setters>
+			<set name="keywords">Grim Hollow, transformation, lycanthrope</set>
+			<set name="category">Additional Feature</set>
+			<set name="slot">misc</set>
+			<set name="inventory-hidden">true</set>
+		</setters>
+		<rules>
+			<stat name="lycanthrope transformation:level" value="1" />
+			<stat name="lycanthrope transformation:dc" value="8" />
+			<stat name="lycanthrope transformation:dc" value="proficiency" />
+			<stat name="lycanthrope transformation:dc" value="strength:modifier" />
+			<grant type="Racial Trait" id="ID_GHCG_TRANSFORMATION_LYCANTHROPE_HYBRID_TRANSFORMATION" />
+			<grant type="Racial Trait" id="ID_GHCG_TRANSFORMATION_LYCANTHROPE_SHAPECHANGERS_FORM" />
+			<grant type="Racial Trait" id="ID_GHCG_TRANSFORMATION_LYCANTHROPE_LUST_FOR_THE_HUNT_FLAW" />
+			<select type="Racial Trait" name="Transformation Level 2 (Lycanthrope)" supports="ID_GHCG_TRANSFORMATION_LYCANTHROPE_LEVEL_2" optional="true" />
+			<select type="Racial Trait" name="Transformation Level 3 (Lycanthrope)" supports="ID_GHCG_TRANSFORMATION_LYCANTHROPE_LEVEL_3" optional="true" requirements="ID_GHCG_TRANSFORMATION_LYCANTHROPE_LEVEL_2" />
+			<select type="Racial Trait" name="Transformation Level 4 (Lycanthrope)" supports="ID_GHCG_TRANSFORMATION_LYCANTHROPE_LEVEL_4" optional="true" requirements="ID_GHCG_TRANSFORMATION_LYCANTHROPE_LEVEL_3" />
+		</rules>
+	</element>
+</elements>

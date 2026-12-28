@@ -89,6 +89,11 @@
 			<description level="8">Your ghaal’shaarat (a simple or martial melee weapon, changed when you finish a long rest) is a magic weapon with +2 to attack and damage rolls, for you only. If it has the thrown property, it returns to your hand after a ranged attack. [EXE]</description>
 			<description level="13">Your ghaal’shaarat (a simple or martial melee weapon, changed when you finish a long rest) is a magic weapon with +3 to attack and damage rolls, for you only. If it has the thrown property, it returns to your hand after a ranged attack. [EXE]</description>
 		</sheet>
+		<app>
+			<also>The bonus comes from the item: add the Ghaal’shaarat, +1 magic item to your inventory, made from the weapon you chose.</also>
+			<also level="8">The bonus comes from the item: add the Ghaal’shaarat, +2 magic item to your inventory, made from the weapon you chose.</also>
+			<also level="13">The bonus comes from the item: add the Ghaal’shaarat, +3 magic item to your inventory, made from the weapon you chose.</also>
+		</app>
 	</element>
 
 	<element name="Extra Attack" type="Archetype Feature" source="Exploring Eberron" id="ID_EXE_ARCHETYPE_FEATURE_ARTIFICER_FORGE_ADEPT_EXTRA_ATTACK">
@@ -127,5 +132,12 @@
 		<sheet>
 			<description>On your first ghaal’shaarat attack of your turn, you can move any of its +3 bonus from attack and damage rolls (all attacks that turn) to your AC until the start of your next turn. After each long rest choose, while you hold it: resistance to psychic damage and immunity to being charmed or frightened; or +1d6 acid, cold, fire, lightning or thunder damage on its hits. [EXE]</description>
 		</sheet>
+		<app>
+			<switch name="Perfect Weapon: +1 AC" turn="next" ac="1" weapon-attack="-1" weapon-damage="-1">1 of your ghaal’shaarat’s bonus goes to your AC until your next turn starts. The 1 less on attack and damage rolls is only for this turn’s attacks with that weapon.</switch>
+			<switch name="Perfect Weapon: +2 AC" turn="next" ac="2" weapon-attack="-2" weapon-damage="-2">2 of your ghaal’shaarat’s bonus goes to your AC until your next turn starts. The 2 less on attack and damage rolls is only for this turn’s attacks with that weapon.</switch>
+			<switch name="Perfect Weapon: +3 AC" turn="next" ac="3" weapon-attack="-3" weapon-damage="-3">3 of your ghaal’shaarat’s bonus goes to your AC until your next turn starts. The 3 less on attack and damage rolls is only for this turn’s attacks with that weapon.</switch>
+			<switch name="Perfect Weapon: guarded mind" minutes="1440" resist="Psychic" immune="Charmed, Frightened">Chosen after a long rest. Only while you hold your ghaal’shaarat.</switch>
+			<hit name="Perfect Weapon" dice="1d6" type="acid, cold, fire, lightning or thunder" with="magic">With your ghaal’shaarat, if you chose this benefit and its damage type after your last long rest.</hit>
+		</app>
 	</element>
 </elements>
