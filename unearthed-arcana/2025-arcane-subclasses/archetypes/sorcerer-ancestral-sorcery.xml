@@ -37,11 +37,12 @@
 			<p><i>Source: Unearthed Arcana 2025: Arcane Subclasses, “Arcane Subclasses” (June 2025), PDF p. 5</i></p>
 		</description>
 		<sheet alt="Ancestor’s Lore">
-			<description>Add {{ancestors lore:bonus}} to every Intelligence check. Your Arcana, History, Investigation, Nature and Religion totals already include it. [UA25ARC]</description>
+			<description>Add {{ancestors lore:bonus}} to every Intelligence check. Your Intelligence check and your Arcana, History, Investigation, Nature and Religion totals already include it. [UA25ARC]</description>
 		</sheet>
 		<rules>
 			<stat name="ancestors lore:bonus" value="1" bonus="base" />
 			<stat name="ancestors lore:bonus" value="charisma:modifier" bonus="base" />
+			<stat name="intelligence:check:misc" value="ancestors lore:bonus" />
 			<stat name="arcana:misc" value="ancestors lore:bonus" />
 			<stat name="history:misc" value="ancestors lore:bonus" />
 			<stat name="investigation:misc" value="ancestors lore:bonus" />

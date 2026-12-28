@@ -1,14 +1,16 @@
 ---
-name: 'Content Issue '
-about: Create an issue to help improve the content.
+name: 'Content issue'
+about: Something in the content is wrong or missing.
 title: ''
 labels: content issue
 assignees: ''
 
 ---
 
-**Describe the issue**
-A clear and concise description of what the issue is.
+**Book, and what it's about**
+For example: Player's Handbook (2024), the Fireball spell.
 
-**Additional context**
-Add any other context about the problem here.
+**What the app shows**
+
+**What the book says**
+In your own words, with the page number if you can. Please don't paste whole pages.
