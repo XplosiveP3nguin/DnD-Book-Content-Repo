@@ -49,6 +49,7 @@
 			<p class="indent"><b><i>Shadow Spell (2 FP).</i></b> A creature that fails its save against the spell can’t perceive you, except by magical means, until the end of your next turn.</p>
 			<p class="indent"><b><i>Withering Spell (3 FP).</i></b> If the spell deals necrotic damage, it deals an extra 1d8 necrotic damage per spell level, and a creature it damages can’t take reactions until the end of your next turn.</p>
 			<p class="indent"><b><i>Vampiric Spell (3 FP).</i></b> If the spell deals necrotic damage, you regain up to half the damage dealt as hit points.</p>
+			<p class="indent">The book doesn’t name a spellcasting ability for these spells. Choose the one you cast your other spells with.</p>
 			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 87</i></p>
 			<div class="reference"><div element="ID_GHPG_SPELL_BLOOD_BOND" /><div element="ID_GHPG_SPELL_BLOOD_RUSH" /><div element="ID_GHPG_SPELL_CIRCLE_OF_SCARLET" /><div element="ID_GHPG_SPELL_CONSUMPTION" /><div element="ID_GHPG_SPELL_CREEPING_DEATH" /><div element="ID_GHPG_SPELL_CRIMSON_LASH" /><div element="ID_GHPG_SPELL_DARK_SACRAMENT" /><div element="ID_GHPG_SPELL_HEARTSEEKER" /><div element="ID_GHPG_SPELL_MORTALITY" /><div element="ID_GHPG_SPELL_REANIMATE" /><div element="ID_GHPG_SPELL_RED_RAIN" /><div element="ID_GHPG_SPELL_SANGUINE_POPPET" /><div element="ID_GHPG_SPELL_SANGUINE_SHIELD" /><div element="ID_GHPG_SPELL_SENSE_LIFEBLOOD" /><div element="ID_GHPG_SPELL_STEAL_IMMORTALITY" /><div element="ID_GHPG_SPELL_THEFT_OF_VITAE" /><div element="ID_GHPG_SPELL_WILTING_SMITE" /></div>
 		</description>
@@ -73,7 +74,41 @@
 			<grant type="Spell" id="ID_GHPG_SPELL_STEAL_IMMORTALITY" />
 			<grant type="Spell" id="ID_GHPG_SPELL_THEFT_OF_VITAE" />
 			<grant type="Spell" id="ID_GHPG_SPELL_WILTING_SMITE" />
+			<select type="Racial Trait" name="Spellcasting Ability (Innate Sangromancy)" supports="ID_GHPG_TRANSFORMATION_VAMPIRE_INNATE_SANGROMANCY_INTELLIGENCE|ID_GHPG_TRANSFORMATION_VAMPIRE_INNATE_SANGROMANCY_WISDOM|ID_GHPG_TRANSFORMATION_VAMPIRE_INNATE_SANGROMANCY_CHARISMA" />
 		</rules>
+	</element>
+
+	<element name="Intelligence" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_TRANSFORMATION_VAMPIRE_INNATE_SANGROMANCY_INTELLIGENCE">
+		<compendium display="false" />
+		<description>
+			<p>Intelligence is your spellcasting ability for the spells you cast with Innate Sangromancy.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 87</i></p>
+		</description>
+		<sheet alt="Innate Sangromancy">
+			<description>Intelligence is your spellcasting ability for these sangromancy spells. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Wisdom" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_TRANSFORMATION_VAMPIRE_INNATE_SANGROMANCY_WISDOM">
+		<compendium display="false" />
+		<description>
+			<p>Wisdom is your spellcasting ability for the spells you cast with Innate Sangromancy.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 87</i></p>
+		</description>
+		<sheet alt="Innate Sangromancy">
+			<description>Wisdom is your spellcasting ability for these sangromancy spells. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Charisma" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_TRANSFORMATION_VAMPIRE_INNATE_SANGROMANCY_CHARISMA">
+		<compendium display="false" />
+		<description>
+			<p>Charisma is your spellcasting ability for the spells you cast with Innate Sangromancy.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 87</i></p>
+		</description>
+		<sheet alt="Innate Sangromancy">
+			<description>Charisma is your spellcasting ability for these sangromancy spells. [GHPG]</description>
+		</sheet>
 	</element>
 
 	<element name="Vampire Transformation (Players Guide boons only)" type="Item" source="Grim Hollow: The Players Guide" id="ID_GHPG_ITEM_VAMPIRE_TRANSFORMATION">
