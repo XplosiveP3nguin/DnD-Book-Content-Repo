@@ -1,0 +1,234 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>College of Adventurers</name>
+		<description>Personal-use content for Grim Hollow: The Players Guide. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="College of Adventurers" type="Archetype" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_BARD_COLLEGE_OF_ADVENTURERS">
+		<supports>Bard College</supports>
+		<description>
+			<p class="flavor">You have studied every hero’s tale worth telling, and stolen a trick from each.</p>
+			<div element="ID_GHPG_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_ADVENTURERS_TALENTED_ADVENTURER" />
+			<div element="ID_GHPG_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_ADVENTURERS_PARTY_PLANNER" />
+			<div element="ID_GHPG_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_ADVENTURERS_WELL_ROUNDED" />
+			<div element="ID_GHPG_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_ADVENTURERS_IMPROVISATIONAL_TALENT" />
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 44</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_GHPG_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_ADVENTURERS_TALENTED_ADVENTURER" level="3" />
+			<grant type="Archetype Feature" id="ID_GHPG_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_ADVENTURERS_PARTY_PLANNER" level="3" />
+			<grant type="Archetype Feature" id="ID_GHPG_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_ADVENTURERS_WELL_ROUNDED" level="6" />
+			<grant type="Archetype Feature" id="ID_GHPG_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_ADVENTURERS_IMPROVISATIONAL_TALENT" level="14" />
+		</rules>
+	</element>
+
+	<element name="Talented Adventurer" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_ADVENTURERS_TALENTED_ADVENTURER">
+		<description>
+			<p>You learn one adventurer’s talent of your choice. You learn another at 6th level and a third at 14th level.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 44</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Archetype Feature" name="Adventurer’s Talent, 3rd Level" supports="GHPG Adventurer’s Talent" level="3" />
+			<select type="Archetype Feature" name="Adventurer’s Talent, 6th Level" supports="GHPG Adventurer’s Talent" level="6" />
+			<select type="Archetype Feature" name="Adventurer’s Talent, 14th Level" supports="GHPG Adventurer’s Talent" level="14" />
+		</rules>
+	</element>
+
+	<element name="Party Planner" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_ADVENTURERS_PARTY_PLANNER">
+		<description>
+			<p>A creature holding one of your Bardic Inspiration dice can take the Help action as a bonus action on each of its turns.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 44</i></p>
+		</description>
+		<sheet>
+			<description>A creature holding one of your Bardic Inspiration dice can Help as a bonus action. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Well-Rounded" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_ADVENTURERS_WELL_ROUNDED">
+		<description>
+			<p>You gain proficiency in one skill and with one tool, and you learn one language, all of your choice.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 44</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Proficiency" name="Skill (Well-Rounded)" supports="Skill" />
+			<select type="Proficiency" name="Tool (Well-Rounded)" supports="Tool" />
+			<select type="Language" name="Language (Well-Rounded)" supports="Standard||Exotic" />
+		</rules>
+	</element>
+
+	<element name="Improvisational Talent" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_ADVENTURERS_IMPROVISATIONAL_TALENT">
+		<description>
+			<p>Whenever you finish a long rest, you can swap one adventurer’s talent you know for one you don’t.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 44</i></p>
+		</description>
+		<sheet>
+			<description>After a long rest, swap one adventurer’s talent for another. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Barbarian" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_ADVENTURERS_TALENT_BARBARIAN">
+		<supports>GHPG Adventurer’s Talent</supports>
+		<compendium display="false" />
+		<description>
+			<p>As a bonus action on your turn, you go on a rampage for 1 minute, or until you are knocked unconscious. During it, you take half damage from bludgeoning, piercing and slashing (resistance) unless you wear heavy armor, and concentrating on spells is impossible.</p>
+			<p class="indent">You can’t rampage again until you finish a long rest.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 45</i></p>
+		</description>
+		<sheet alt="Rampage" action="Bonus Action" usage="1/Long Rest">
+			<description>For 1 minute, you have resistance to bludgeoning, piercing and slashing damage if not in heavy armor. You can’t concentrate on spells. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Cleric" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_ADVENTURERS_TALENT_CLERIC">
+		<supports>GHPG Adventurer’s Talent</supports>
+		<compendium display="false" />
+		<description>
+			<p>As a bonus action, choose a creature within 30 feet. For 10 minutes it gains temporary hit points equal to half your bard level + your Charisma modifier. When it hits with an attack while it has any of them, it can give them all up to deal that much extra radiant damage.</p>
+			<p class="indent">You can’t use this talent again until you finish a short or long rest.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 45</i></p>
+		</description>
+		<sheet alt="Divine Energy" action="Bonus Action" usage="1/Short Rest">
+			<description>A creature within 30 ft. gains {{adventurers talent cleric:thp}} temporary HP for 10 minutes. When it hits with an attack, it can lose the rest of them to deal that much extra radiant damage. [GHPG]</description>
+		</sheet>
+		<rules>
+			<stat name="adventurers talent cleric:thp" value="charisma:modifier" bonus="ability" />
+			<stat name="adventurers talent cleric:thp" value="level:bard:half" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Druid" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_ADVENTURERS_TALENT_DRUID">
+		<supports>GHPG Adventurer’s Talent</supports>
+		<compendium display="false" />
+		<description>
+			<p>You can cast <i>polymorph</i> without a spell slot, but only on yourself, and only to become a beast with a CR lower than half your bard level. You can’t do so again until you finish a long rest.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 45</i></p>
+		</description>
+		<sheet alt="Polymorph" usage="1/Long Rest">
+			<description>Cast polymorph on yourself without a slot, becoming a beast with a CR below {{level:bard:half}}. [GHPG]</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_PHB_SPELL_POLYMORPH" />
+		</rules>
+	</element>
+
+	<element name="Fighter" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_ADVENTURERS_TALENT_FIGHTER">
+		<supports>GHPG Adventurer’s Talent</supports>
+		<compendium display="false" />
+		<description>
+			<p>You gain proficiency with martial weapons and shields, and you learn one Fighting Style from the fighter’s list.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 45</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_WEAPON_PROFICIENCY_MARTIAL_WEAPONS" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_ARMOR_PROFICIENCY_SHIELDS" />
+			<select type="Class Feature" name="Fighting Style (Adventurer’s Talent)" supports="Fighting Style, Fighter" />
+		</rules>
+	</element>
+
+	<element name="Monk" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_ADVENTURERS_TALENT_MONK">
+		<supports>GHPG Adventurer’s Talent</supports>
+		<compendium display="false" />
+		<description>
+			<p>While you wear no armor and hold no shield, your AC is 10 + your Dexterity modifier + your Charisma modifier.</p>
+			<p class="indent">You can use Dexterity in place of Strength for the attack and damage rolls of your unarmed strikes, which can deal a d6 of damage in place of their normal damage. When you take the Attack action and make only unarmed strikes on your turn, you can make one more as a bonus action.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 45</i></p>
+		</description>
+		<sheet alt="Unarmed Fighting">
+			<description>Unarmed strikes can use Dexterity and deal 1d6. After an Attack action with only unarmed strikes this turn, make one more as a bonus action. [GHPG]</description>
+		</sheet>
+		<rules>
+			<stat name="ac:adventurers talent monk" value="10" bonus="base" />
+			<stat name="ac:adventurers talent monk" value="dexterity:modifier" bonus="dexterity" />
+			<stat name="ac:adventurers talent monk" value="charisma:modifier" bonus="ability" />
+			<stat name="ac:calculation" value="ac:adventurers talent monk" bonus="calculation" equipped="[armor:none],[shield:none]" alt="Adventurer’s Talent (Monk)" />
+		</rules>
+	</element>
+
+	<element name="Paladin" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_ADVENTURERS_TALENT_PALADIN">
+		<supports>GHPG Adventurer’s Talent</supports>
+		<compendium display="false" />
+		<description>
+			<p>When you hit a creature with a melee weapon attack, you can spend a spell slot to deal extra radiant damage: 1d6 for a 1st-level slot plus 1d6 per slot level above 1st, up to 5d6. Undead and fiends take another 1d6, up to 6d6. You can do this a number of times equal to your proficiency bonus, and regain all uses after a long rest.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 45</i></p>
+		</description>
+		<sheet alt="Radiant Strike" usage="{{proficiency}}/Long Rest">
+			<description>When you hit with a melee weapon attack, spend a spell slot to deal +1d6 radiant damage per slot level (max 5d6), and +1d6 more against undead and fiends (max 6d6). [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Ranger" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_ADVENTURERS_TALENT_RANGER">
+		<supports>GHPG Adventurer’s Talent</supports>
+		<compendium display="false" />
+		<description>
+			<p>You learn <i>hunter’s mark</i>, which counts as a bard spell for you but not against your spells known. You can cast it without a spell slot, as though you had used your highest-level slot. You can’t do so again until you finish a long rest.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 45</i></p>
+		</description>
+		<sheet alt="Hunter’s Mark" usage="1/Long Rest">
+			<description>Cast hunter’s mark without a slot, as if with your highest-level slot. [GHPG]</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_PHB_SPELL_HUNTERS_MARK" spellcasting="Bard" />
+		</rules>
+	</element>
+
+	<element name="Rogue" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_ADVENTURERS_TALENT_ROGUE">
+		<supports>GHPG Adventurer’s Talent</supports>
+		<compendium display="false" />
+		<description>
+			<p>On each of your turns in combat, you can take the Dash, Disengage or Hide action as a bonus action.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 45</i></p>
+		</description>
+		<sheet alt="Quick Thinking" action="Bonus Action">
+			<description>In combat, take the Dash, Disengage or Hide action. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Sorcerer" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_ADVENTURERS_TALENT_SORCERER">
+		<supports>GHPG Adventurer’s Talent</supports>
+		<compendium display="false" />
+		<description>
+			<p>You have 2 sorcery points and learn one of these Metamagic options: Careful, Distant, Empowered, Extended, Quickened or Subtle Spell. Whenever you gain a bard level, you can swap it for another from this list.</p>
+			<p class="indent">As an action, you can spend a spell slot to gain sorcery points equal to its level. After a long rest, your total resets to 2.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 45</i></p>
+		</description>
+		<sheet alt="Sorcery Points" usage="2/Long Rest">
+			<description>You have 2 sorcery points for your Metamagic option. As an action, spend a spell slot to gain points equal to its level. Your total resets to 2 after a long rest. [GHPG]</description>
+		</sheet>
+		<rules>
+			<select type="Class Feature" name="Metamagic (Adventurer’s Talent)" supports="ID_WOTC_PHB_CLASS_FEATURE_SORCERER_METAMAGIC_CAREFUL_SPELL|ID_WOTC_PHB_CLASS_FEATURE_SORCERER_METAMAGIC_DISTANT_SPELL|ID_WOTC_PHB_CLASS_FEATURE_SORCERER_METAMAGIC_EMPOWERED_SPELL|ID_WOTC_PHB_CLASS_FEATURE_SORCERER_METAMAGIC_EXTENDED_SPELL|ID_WOTC_PHB_CLASS_FEATURE_SORCERER_METAMAGIC_QUICKEND_SPELL|ID_WOTC_PHB_CLASS_FEATURE_SORCERER_METAMAGIC_SUBTLE_SPELL" />
+		</rules>
+	</element>
+
+	<element name="Warlock" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_ADVENTURERS_TALENT_WARLOCK">
+		<supports>GHPG Adventurer’s Talent</supports>
+		<compendium display="false" />
+		<description>
+			<p>You learn one eldritch invocation of your choice. If it has a level requirement, check that against half your bard level. Whenever you gain a bard level, you can swap an invocation you know for another you could learn at that level.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 45</i></p>
+		</description>
+		<sheet>
+			<description>Eldritch invocation level requirements are checked against half your bard level ({{level:bard:half}}). [GHPG]</description>
+		</sheet>
+		<rules>
+			<select type="Class Feature" name="Eldritch Invocation (Adventurer’s Talent)" supports="Eldritch Invocation" />
+		</rules>
+	</element>
+
+	<element name="Wizard" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_ADVENTURERS_TALENT_WIZARD">
+		<supports>GHPG Adventurer’s Talent</supports>
+		<compendium display="false" />
+		<description>
+			<p>You learn two wizard spells of any level you can cast. They count as bard spells for you but not against your spells known. Whenever you gain a bard level, you can swap one of them for another wizard spell of a level you can cast.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 45</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Spell" name="Wizard Spells (Adventurer’s Talent)" supports="$(spellcasting:slots), Wizard" number="2" spellcasting="Bard" />
+		</rules>
+	</element>
+</elements>

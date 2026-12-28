@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>The Bulwark Warrior</name>
+		<description>Personal-use content for Grim Hollow: The Players Guide. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="The Bulwark Warrior" type="Archetype" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FIGHTER_THE_BULWARK_WARRIOR">
+		<supports>Martial Archetype</supports>
+		<description>
+			<p class="flavor">You make very sure that you are the biggest problem in the room.</p>
+			<div element="ID_GHPG_ARCHETYPE_FEATURE_FIGHTER_THE_BULWARK_WARRIOR_PROTECTIVE_TAUNT" />
+			<div element="ID_GHPG_ARCHETYPE_FEATURE_FIGHTER_THE_BULWARK_WARRIOR_WEATHER_THE_STORM" />
+			<div element="ID_GHPG_ARCHETYPE_FEATURE_FIGHTER_THE_BULWARK_WARRIOR_LIVING_SHIELD" />
+			<div element="ID_GHPG_ARCHETYPE_FEATURE_FIGHTER_THE_BULWARK_WARRIOR_AGGRESSIVE_DEFENCE" />
+			<div element="ID_GHPG_ARCHETYPE_FEATURE_FIGHTER_THE_BULWARK_WARRIOR_IMPROVED_SECOND_WIND" />
+			<div element="ID_GHPG_ARCHETYPE_FEATURE_FIGHTER_THE_BULWARK_WARRIOR_HALT_THE_ASSAULT" />
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 53</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_GHPG_ARCHETYPE_FEATURE_FIGHTER_THE_BULWARK_WARRIOR_PROTECTIVE_TAUNT" level="3" />
+			<grant type="Archetype Feature" id="ID_GHPG_ARCHETYPE_FEATURE_FIGHTER_THE_BULWARK_WARRIOR_WEATHER_THE_STORM" level="3" />
+			<grant type="Archetype Feature" id="ID_GHPG_ARCHETYPE_FEATURE_FIGHTER_THE_BULWARK_WARRIOR_LIVING_SHIELD" level="7" />
+			<grant type="Archetype Feature" id="ID_GHPG_ARCHETYPE_FEATURE_FIGHTER_THE_BULWARK_WARRIOR_AGGRESSIVE_DEFENCE" level="10" />
+			<grant type="Archetype Feature" id="ID_GHPG_ARCHETYPE_FEATURE_FIGHTER_THE_BULWARK_WARRIOR_IMPROVED_SECOND_WIND" level="15" />
+			<grant type="Archetype Feature" id="ID_GHPG_ARCHETYPE_FEATURE_FIGHTER_THE_BULWARK_WARRIOR_HALT_THE_ASSAULT" level="18" />
+		</rules>
+	</element>
+
+	<element name="Protective Taunt" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_FIGHTER_THE_BULWARK_WARRIOR_PROTECTIVE_TAUNT">
+		<description>
+			<p>Once per turn when you make a melee weapon attack against a creature, you can taunt it. When a creature you have hit since the start of your last turn attacks someone else, you can use your reaction to make it attack you instead. The taunt ends early if the creature moves more than 5 feet beyond your reach, or if you are incapacitated or die.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 53</i></p>
+		</description>
+		<sheet action="Reaction">
+			<description>Once per turn, taunt a creature you attack in melee. When a creature you’ve hit since the start of your last turn attacks someone else, it must attack you instead. Ends if it is more than 5 ft. beyond your reach. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Weather the Storm" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_FIGHTER_THE_BULWARK_WARRIOR_WEATHER_THE_STORM">
+		<description>
+			<p>As a bonus action, you steel yourself for 1 minute. At the end of each of your turns in that time, you can gain temporary hit points equal to your fighter level. You can’t use this again until you finish a short or long rest.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 53</i></p>
+		</description>
+		<sheet action="Bonus Action" usage="1/Short Rest">
+			<description>For 1 minute, gain {{level:fighter}} temporary HP at the end of each of your turns. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Living Shield" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_FIGHTER_THE_BULWARK_WARRIOR_LIVING_SHIELD">
+		<description>
+			<p>As an action, choose any creatures within 30 feet that can hear you. Each makes a Wisdom save against DC 8 + your proficiency bonus + your Constitution modifier. Those that fail have disadvantage on attack rolls that don’t target you until the start of your next turn, and you can regain hit points equal to your Constitution modifier for each failure. You can do this twice, or three times from 15th level, regaining all uses after a long rest.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 53</i></p>
+		</description>
+		<sheet action="Action" usage="{{living shield:uses}}/Long Rest">
+			<description>Creatures of your choice within 30 ft. that can hear you make a DC {{living shield:dc}} Wisdom save or have disadvantage on attacks that don’t target you until your next turn starts. Regain {{constitution:modifier}} HP per failure. [GHPG]</description>
+		</sheet>
+		<rules>
+			<stat name="living shield:dc" value="8" bonus="base" />
+			<stat name="living shield:dc" value="proficiency" bonus="proficiency" />
+			<stat name="living shield:dc" value="constitution:modifier" bonus="ability" />
+			<stat name="living shield:uses" value="2" bonus="base" />
+			<stat name="living shield:uses" value="1" level="15" />
+		</rules>
+	</element>
+
+	<element name="Aggressive Defence" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_FIGHTER_THE_BULWARK_WARRIOR_AGGRESSIVE_DEFENCE">
+		<description>
+			<p>Once per turn, when you hit with a melee weapon attack while you have temporary hit points, you can spend some of them, up to half your fighter level, to deal that much extra damage to the target.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 53</i></p>
+		</description>
+		<sheet usage="1/Turn">
+			<description>When you hit with a melee weapon attack, spend up to {{level:fighter:half}} temporary HP to deal that much extra damage. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Improved Second Wind" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_FIGHTER_THE_BULWARK_WARRIOR_IMPROVED_SECOND_WIND">
+		<description>
+			<p>When Second Wind heals you, you can also gain temporary hit points equal to the amount healed.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 53</i></p>
+		</description>
+		<sheet>
+			<description>When Second Wind heals you, also gain that many temporary HP. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Halt the Assault" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_FIGHTER_THE_BULWARK_WARRIOR_HALT_THE_ASSAULT">
+		<description>
+			<p>When a creature within 5 feet of you takes damage, you can use your reaction to give up temporary hit points and reduce the damage by the same amount.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 53</i></p>
+		</description>
+		<sheet action="Reaction">
+			<description>When a creature within 5 ft. takes damage, give up temporary HP to reduce the damage by that amount. [GHPG]</description>
+		</sheet>
+	</element>
+</elements>

@@ -1,0 +1,249 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Feats</name>
+		<description>Personal-use content for Exploring Eberron. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Aereni Halflife" type="Feat" source="Exploring Eberron" id="ID_EXE_FEAT_AERENI_HALFLIFE">
+		<requirements>ID_EXE_SUB_RACE_AERENI_ELF</requirements>
+		<prerequisite>Elf (Aereni)</prerequisite>
+		<description>
+			<p><i>Prerequisite: Elf (Aereni)</i></p>
+			<ul><li>Increase your Intelligence or Wisdom score by 1, to a maximum of 20.</li><li>You have resistance to necrotic damage and radiant damage, and advantage on death saving throws.</li><li>When you cast a spell that deals necrotic damage, you can have it deal radiant damage instead.</li></ul>
+			<p><i>Source: Exploring Eberron, PDF p. 213</i></p>
+		</description>
+		<sheet>
+			<description>You have resistance to necrotic and radiant damage and advantage on death saving throws. When you cast a spell that deals necrotic damage, you can have it deal radiant damage instead. [EXE]</description>
+		</sheet>
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Increase (Aereni Halflife)" supports="ID_PHB_FEAT_ASI_INTELLIGENCE|ID_PHB_FEAT_ASI_WISDOM" />
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_NECROTIC" />
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_RADIANT" />
+		</rules>
+	</element>
+
+	<element name="Changeling Metamorphosis" type="Feat" source="Exploring Eberron" id="ID_EXE_FEAT_CHANGELING_METAMORPHOSIS">
+		<requirements>ID_WOTC_ERLW_RACE_CHANGELING||ID_INTERNAL_GRANT_RACE_CHANGELING</requirements>
+		<prerequisite>Changeling</prerequisite>
+		<description>
+			<p><i>Prerequisite: Changeling</i></p>
+			<ul><li>Increase your Constitution score by 1, to a maximum of 20.</li><li>When you use your Shapechanging trait, choose one of the benefits below. It lasts until you use the trait again. Some of them show, as gills or claws do.</li></ul>
+			<p class="indent"><b><i>Aquatic Adaptation.</i></b> You breathe underwater and have a swimming speed equal to your walking speed.</p>
+			<p class="indent"><b><i>Darkvision.</i></b> You have darkvision with a range of 60 feet.</p>
+			<p class="indent"><b><i>Natural Weapons.</i></b> You grow a natural weapon of your choice, such as claws, fangs, spines or horns. You are proficient with your unarmed strikes, which deal 1d6 bludgeoning, piercing or slashing damage, whichever suits the weapon.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 213</i></p>
+		</description>
+		<sheet>
+			<description>When you shapechange, choose one until you do so again: breathe underwater and gain a swimming speed equal to your walking speed; or darkvision 60 ft.; or natural weapons (proficient unarmed strikes, 1d6 bludgeoning, piercing or slashing). [EXE]</description>
+		</sheet>
+		<rules>
+			<stat name="constitution" value="1" />
+		</rules>
+	</element>
+
+	<element name="Focused Personas" type="Feat" source="Exploring Eberron" id="ID_EXE_FEAT_FOCUSED_PERSONAS">
+		<requirements>ID_WOTC_ERLW_RACE_CHANGELING||ID_INTERNAL_GRANT_RACE_CHANGELING</requirements>
+		<prerequisite>Changeling</prerequisite>
+		<description>
+			<p><i>Prerequisite: Changeling</i></p>
+			<ul><li>Increase your Charisma score by 1, to a maximum of 20.</li><li>Define two personas with your DM, each with its own look and personality. Each gives you a benefit while you wear its identity through your Shapechanging trait.</li><li>Tool persona: choose a tool. You are proficient with it, or if you already were, your proficiency bonus is doubled for ability checks with it.</li><li>Skill persona: choose a skill you’re proficient in. Your proficiency bonus is doubled for ability checks with it.</li></ul>
+			<p><i>Source: Exploring Eberron, PDF p. 214</i></p>
+		</description>
+		<sheet>
+			<description>While shapechanged into your tool persona, you are proficient with its tool (double proficiency bonus if you already were). While shapechanged into your skill persona, double your proficiency bonus on checks with its skill. [EXE]</description>
+		</sheet>
+		<rules>
+			<stat name="charisma" value="1" />
+		</rules>
+	</element>
+
+	<element name="Quori Bond" type="Feat" source="Exploring Eberron" id="ID_EXE_FEAT_QUORI_BOND">
+		<requirements>ID_WOTC_ERLW_RACE_KALASHTAR||ID_INTERNAL_GRANT_RACE_KALASHTAR</requirements>
+		<prerequisite>Kalashtar</prerequisite>
+		<description>
+			<p><i>Prerequisite: Kalashtar</i></p>
+			<ul><li>Increase your Wisdom or Charisma score by 1, to a maximum of 20.</li><li>Choose your quori lineage, which sets the skill and spell below.</li><li>When you use your lineage’s skill, you can roll 1d4 and add it to the ability check.</li><li>You learn your lineage’s spell and can cast it at its lowest level. Once you do so with this feat, you must finish a long rest before you can do so again. Choose Wisdom or Charisma as its spellcasting ability when you take this feat.</li></ul>
+			<table><thead><tr><td>Quori Lineage</td><td>Skill</td><td>Spell</td></tr></thead><tr><td>Du’ulora</td><td>Intimidation</td><td><i>crown of madness</i></td></tr><tr><td>Hashalaq</td><td>Persuasion</td><td><i>suggestion</i></td></tr><tr><td>Kalaraq</td><td>Perception</td><td><i>mind spike</i></td></tr><tr><td>Tsucora</td><td>Intimidation</td><td><i>wrathful smite</i>; deals 3d6 psychic damage when cast with this feat</td></tr></table>
+			<p><i>Source: Exploring Eberron, PDF p. 214</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Increase (Quori Bond)" supports="ID_PHB_FEAT_ASI_WISDOM|ID_PHB_FEAT_ASI_CHARISMA" />
+			<select type="Feat Feature" name="Quori Lineage (Quori Bond)" supports="Quori Bond Lineage" />
+		</rules>
+	</element>
+
+	<element name="Du’ulora" type="Feat Feature" source="Exploring Eberron" id="ID_EXE_FEAT_FEATURE_QUORI_BOND_DUULORA">
+		<supports>Quori Bond Lineage</supports>
+		<compendium display="false" />
+		<description>
+			<p>You can add 1d4 to Intimidation checks, and you can cast <i>crown of madness</i> once per long rest.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 214</i></p>
+			<div class="reference"><div element="ID_PHB_SPELL_CROWN_OF_MADNESS" /></div>
+		</description>
+		<sheet alt="Quori Bond (Du’ulora)" usage="1/Long Rest">
+			<description>Cast crown of madness at its lowest level, using Wisdom or Charisma (chosen with the feat). You can also add 1d4 to any ability check that uses Intimidation. [EXE]</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_PHB_SPELL_CROWN_OF_MADNESS" />
+		</rules>
+	</element>
+
+	<element name="Hashalaq" type="Feat Feature" source="Exploring Eberron" id="ID_EXE_FEAT_FEATURE_QUORI_BOND_HASHALAQ">
+		<supports>Quori Bond Lineage</supports>
+		<compendium display="false" />
+		<description>
+			<p>You can add 1d4 to Persuasion checks, and you can cast <i>suggestion</i> once per long rest.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 214</i></p>
+			<div class="reference"><div element="ID_PHB_SPELL_SUGGESTION" /></div>
+		</description>
+		<sheet alt="Quori Bond (Hashalaq)" usage="1/Long Rest">
+			<description>Cast suggestion at its lowest level, using Wisdom or Charisma (chosen with the feat). You can also add 1d4 to any ability check that uses Persuasion. [EXE]</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_PHB_SPELL_SUGGESTION" />
+		</rules>
+	</element>
+
+	<element name="Kalaraq" type="Feat Feature" source="Exploring Eberron" id="ID_EXE_FEAT_FEATURE_QUORI_BOND_KALARAQ">
+		<supports>Quori Bond Lineage</supports>
+		<compendium display="false" />
+		<description>
+			<p>You can add 1d4 to Perception checks, and you can cast <i>mind spike</i> once per long rest.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 214</i></p>
+			<div class="reference"><div element="ID_XGTE_SPELL_MIND_SPIKE" /></div>
+		</description>
+		<sheet alt="Quori Bond (Kalaraq)" usage="1/Long Rest">
+			<description>Cast mind spike at its lowest level, using Wisdom or Charisma (chosen with the feat). You can also add 1d4 to any ability check that uses Perception. [EXE]</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_XGTE_SPELL_MIND_SPIKE" />
+		</rules>
+	</element>
+
+	<element name="Tsucora" type="Feat Feature" source="Exploring Eberron" id="ID_EXE_FEAT_FEATURE_QUORI_BOND_TSUCORA">
+		<supports>Quori Bond Lineage</supports>
+		<compendium display="false" />
+		<description>
+			<p>You can add 1d4 to Intimidation checks, and you can cast <i>wrathful smite</i> once per long rest. When you cast it with this feat, it deals 3d6 psychic damage.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 214</i></p>
+			<div class="reference"><div element="ID_PHB_SPELL_WRATHFUL_SMITE" /></div>
+		</description>
+		<sheet alt="Quori Bond (Tsucora)" usage="1/Long Rest">
+			<description>Cast wrathful smite at its lowest level, using Wisdom or Charisma (chosen with the feat). When you cast it with this feat, it deals 3d6 psychic damage. You can also add 1d4 to any ability check that uses Intimidation. [EXE]</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_PHB_SPELL_WRATHFUL_SMITE" />
+		</rules>
+	</element>
+
+	<element name="Superior Shifting" type="Feat" source="Exploring Eberron" id="ID_EXE_FEAT_SUPERIOR_SHIFTING">
+		<requirements>ID_WOTC_ERLW_RACE_SHIFTER||ID_INTERNAL_GRANT_RACE_SHIFTER</requirements>
+		<prerequisite>Shifter</prerequisite>
+		<description>
+			<p><i>Prerequisite: Shifter</i></p>
+			<ul><li>Increase one of the ability scores raised by your subrace’s Ability Score Increase by 1, to a maximum of 20.</li><li>Your Shifting transformation now lasts for ten minutes. It still ends early if you die or if you end it as a bonus action.</li><li>You have one additional use of Shifting. All uses return when you finish a short or long rest.</li></ul>
+			<p><i>Source: Exploring Eberron, PDF p. 214</i></p>
+		</description>
+		<sheet usage="2/Short Rest">
+			<description>Your Shifting lasts for ten minutes (bonus action to end), and you can use it twice per short or long rest. [EXE]</description>
+		</sheet>
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Increase (Superior Shifting, Beasthide)" supports="ID_PHB_FEAT_ASI_CONSTITUTION|ID_PHB_FEAT_ASI_STRENGTH" requirements="ID_WOTC_ERLW_SUB_RACE_SHIFTER_BEASTHIDE" />
+			<select type="Ability Score Improvement" name="Ability Score Increase (Superior Shifting, Longtooth)" supports="ID_PHB_FEAT_ASI_STRENGTH|ID_PHB_FEAT_ASI_DEXTERITY" requirements="ID_WOTC_ERLW_SUB_RACE_SHIFTER_LONGTOOTH" />
+			<select type="Ability Score Improvement" name="Ability Score Increase (Superior Shifting, Swiftstride)" supports="ID_PHB_FEAT_ASI_DEXTERITY|ID_PHB_FEAT_ASI_CHARISMA" requirements="ID_WOTC_ERLW_SUB_RACE_SHIFTER_SWIFTSTRIDE" />
+			<select type="Ability Score Improvement" name="Ability Score Increase (Superior Shifting, Wildhunt)" supports="ID_PHB_FEAT_ASI_WISDOM|ID_PHB_FEAT_ASI_DEXTERITY" requirements="ID_WOTC_ERLW_SUB_RACE_SHIFTER_WILDHUNT" />
+			<select type="Ability Score Improvement" name="Ability Score Increase (Superior Shifting)" supports="Feat" requirements="!(ID_WOTC_ERLW_SUB_RACE_SHIFTER_BEASTHIDE||ID_WOTC_ERLW_SUB_RACE_SHIFTER_LONGTOOTH||ID_WOTC_ERLW_SUB_RACE_SHIFTER_SWIFTSTRIDE||ID_WOTC_ERLW_SUB_RACE_SHIFTER_WILDHUNT)" />
+		</rules>
+	</element>
+
+	<element name="Thoughtsinger" type="Feat" source="Exploring Eberron" id="ID_EXE_FEAT_THOUGHTSINGER">
+		<requirements>ID_WOTC_ERLW_RACE_KALASHTAR||ID_INTERNAL_GRANT_RACE_KALASHTAR</requirements>
+		<prerequisite>Kalashtar</prerequisite>
+		<description>
+			<p><i>Prerequisite: Kalashtar</i></p>
+			<ul><li>Increase your Wisdom or Charisma score by 1, to a maximum of 20.</li><li>With your Mind Link trait, you can keep links with up to 6 creatures at a time. When you make a link, decide whether the creature can speak telepathically only with you or with everyone you’re linked to. You can address one linked creature or all of them.</li><li>While you can speak telepathically to an ally through Mind Link, you can use the Help action to aid its attack against a creature even if you are more than 5 feet away.</li></ul>
+			<p><i>Source: Exploring Eberron, PDF p. 214</i></p>
+		</description>
+		<sheet>
+			<description>Mind Link works with up to 6 creatures at once; you choose whether each can talk only with you or with the whole group. You can use the Help action to aid the attack of an ally you can reach through Mind Link, even from more than 5 ft. away. [EXE]</description>
+		</sheet>
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Increase (Thoughtsinger)" supports="ID_PHB_FEAT_ASI_WISDOM|ID_PHB_FEAT_ASI_CHARISMA" />
+		</rules>
+	</element>
+
+	<element name="Envoy Specialist" type="Feat" source="Exploring Eberron" id="ID_EXE_FEAT_ENVOY_SPECIALIST">
+		<requirements>ID_WOTC_ERLW_RACE_WARFORGED||ID_INTERNAL_GRANT_RACE_WARFORGED</requirements>
+		<prerequisite>Warforged</prerequisite>
+		<description>
+			<p><i>Prerequisite: Warforged</i></p>
+			<ul><li>Increase one ability score of your choice by 1, to a maximum of 20.</li><li>You gain proficiency with one tool of your choice.</li><li>Choose an artisan’s tool, forgery kit, herbalism kit, poisoner’s kit, thieves’ tools or musical instrument that you’re proficient with and that weighs 10 pounds or less. A working version is built into your body. It can’t be removed, and you can use it as long as you have a hand free.</li><li>Your proficiency bonus is doubled for ability checks you make with the integrated tool.</li></ul>
+			<p><i>Source: Exploring Eberron, PDF p. 214</i></p>
+		</description>
+		<sheet>
+			<description>One tool (10 lb. or less) you’re proficient with is built into your body and works while you have a hand free. Double your proficiency bonus on ability checks with it. [EXE]</description>
+		</sheet>
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Increase (Envoy Specialist)" supports="Feat" />
+			<select type="Proficiency" name="Tool Proficiency (Envoy Specialist)" supports="Tool" />
+			<select type="Class Feature" name="Tool Expertise (Envoy Specialist, thieves’ tools only)" supports="ID_EXPERTISE_TOOL_THIEVES_TOOLS" optional="true" />
+		</rules>
+	</element>
+
+	<element name="Juggernaut Plating" type="Feat" source="Exploring Eberron" id="ID_EXE_FEAT_JUGGERNAUT_PLATING">
+		<requirements>ID_WOTC_ERLW_RACE_WARFORGED||ID_INTERNAL_GRANT_RACE_WARFORGED</requirements>
+		<prerequisite>Warforged</prerequisite>
+		<description>
+			<p><i>Prerequisite: Warforged</i></p>
+			<ul><li>Increase your Strength or Constitution score by 1, to a maximum of 20.</li><li>While light or medium armor is part of you through Integrated Protection, your Armor Class can use your Constitution modifier in place of Dexterity (maximum +2 with medium armor).</li><li>While heavy armor is part of you that way, you have advantage on Strength (Athletics) checks and Strength saving throws to resist being moved against your will or knocked prone.</li><li>While armor is part of your body, no effect can target it against your will (such as <i>heat metal</i> or a rust monster’s antennae).</li></ul>
+			<p><i>Source: Exploring Eberron, PDF p. 214</i></p>
+		</description>
+		<sheet>
+			<description>Integrated light or medium armor: you can add {{constitution:modifier}} to AC in place of your Dexterity modifier (maximum +2 with medium). Integrated heavy armor: advantage on Strength saves and Athletics checks against being knocked prone or moved. Your integrated armor can’t be targeted by effects against your will. [EXE]</description>
+		</sheet>
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Increase (Juggernaut Plating)" supports="ID_PHB_FEAT_ASI_STRENGTH|ID_PHB_FEAT_ASI_CONSTITUTION" />
+		</rules>
+	</element>
+
+	<element name="Siberys Dragonmark (Variant Rule)" type="Feat" source="Exploring Eberron" id="ID_EXE_FEAT_SIBERYS_DRAGONMARK_VARIANT_RULE">
+		<requirements>[character:12]</requirements>
+		<prerequisite>12th level, DM’s permission</prerequisite>
+		<description>
+			<p><i>Prerequisite: 12th level, DM’s permission</i></p>
+			<p class="indent">A Siberys dragonmark is normally a supernatural gift from the DM. Under this variant rule, the DM can let a character of 12th level or above take one instead of an Ability Score Improvement.</p>
+			<p class="indent">If you already have a dragonmark, you gain its Siberys version. If you have none, choose a dragonmark that your race can bear. You then gain its Siberys version, can use focus items for it, and add its Spells of the Mark to your class’s spell list.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 229</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Dragonmark" name="Dragonmark (Siberys Dragonmark, unmarked characters only)" supports="ID_WOTC_ERLW_DRAGONMARK_MARK_OF_DETECTION|ID_WOTC_ERLW_DRAGONMARK_MARK_OF_FINDING|ID_WOTC_ERLW_DRAGONMARK_MARK_OF_HANDLING|ID_WOTC_ERLW_DRAGONMARK_MARK_OF_HEALING|ID_WOTC_ERLW_DRAGONMARK_MARK_OF_HOSPITALITY|ID_WOTC_ERLW_DRAGONMARK_MARK_OF_MAKING|ID_WOTC_ERLW_DRAGONMARK_MARK_OF_PASSAGE|ID_WOTC_ERLW_DRAGONMARK_MARK_OF_SCRIBING|ID_WOTC_ERLW_DRAGONMARK_MARK_OF_SENTINEL|ID_WOTC_ERLW_DRAGONMARK_MARK_OF_SHADOW|ID_WOTC_ERLW_DRAGONMARK_MARK_OF_STORM|ID_WOTC_ERLW_DRAGONMARK_MARK_OF_WARDING" optional="true" requirements="!(ID_WOTC_ERLW_RACE_VARIANT_MARK_OF_DETECTION||ID_WOTC_ERLW_RACE_VARIANT_MARK_OF_FINDING||ID_WOTC_ERLW_RACE_VARIANT_MARK_OF_HANDLING||ID_WOTC_ERLW_SUB_RACE_MARK_OF_HEALING||ID_WOTC_ERLW_SUB_RACE_MARK_OF_HOSPITALITY||ID_WOTC_ERLW_RACE_VARIANT_MARK_OF_MAKING||ID_WOTC_ERLW_RACE_VARIANT_MARK_OF_PASSAGE||ID_WOTC_ERLW_SUB_RACE_MARK_OF_SCRIBING||ID_WOTC_ERLW_RACE_VARIANT_MARK_OF_SENTINEL||ID_WOTC_ERLW_SUB_RACE_MARK_OF_SHADOW||ID_WOTC_ERLW_RACE_VARIANT_MARK_OF_STORM||ID_WOTC_ERLW_SUB_RACE_MARK_OF_WARDING||ID_WOTC_ERLW_RACE_VARIANT_MARK_OF_FINDING_HALF_ORC)" />
+			<grant type="Racial Trait" id="ID_EXE_RACIAL_TRAIT_SIBERYS_DRAGONMARK_OF_DETECTION" requirements="ID_WOTC_ERLW_DRAGONMARK_MARK_OF_DETECTION" />
+			<grant type="Racial Trait" id="ID_EXE_RACIAL_TRAIT_SIBERYS_DRAGONMARK_OF_FINDING" requirements="ID_WOTC_ERLW_DRAGONMARK_MARK_OF_FINDING" />
+			<grant type="Racial Trait" id="ID_EXE_RACIAL_TRAIT_SIBERYS_DRAGONMARK_OF_HANDLING" requirements="ID_WOTC_ERLW_DRAGONMARK_MARK_OF_HANDLING" />
+			<grant type="Racial Trait" id="ID_EXE_RACIAL_TRAIT_SIBERYS_DRAGONMARK_OF_HEALING" requirements="ID_WOTC_ERLW_DRAGONMARK_MARK_OF_HEALING" />
+			<grant type="Racial Trait" id="ID_EXE_RACIAL_TRAIT_SIBERYS_DRAGONMARK_OF_HOSPITALITY" requirements="ID_WOTC_ERLW_DRAGONMARK_MARK_OF_HOSPITALITY" />
+			<grant type="Racial Trait" id="ID_EXE_RACIAL_TRAIT_SIBERYS_DRAGONMARK_OF_MAKING" requirements="ID_WOTC_ERLW_DRAGONMARK_MARK_OF_MAKING" />
+			<grant type="Racial Trait" id="ID_EXE_RACIAL_TRAIT_SIBERYS_DRAGONMARK_OF_PASSAGE" requirements="ID_WOTC_ERLW_DRAGONMARK_MARK_OF_PASSAGE" />
+			<grant type="Racial Trait" id="ID_EXE_RACIAL_TRAIT_SIBERYS_DRAGONMARK_OF_SCRIBING" requirements="ID_WOTC_ERLW_DRAGONMARK_MARK_OF_SCRIBING" />
+			<grant type="Racial Trait" id="ID_EXE_RACIAL_TRAIT_SIBERYS_DRAGONMARK_OF_SENTINEL" requirements="ID_WOTC_ERLW_DRAGONMARK_MARK_OF_SENTINEL" />
+			<grant type="Racial Trait" id="ID_EXE_RACIAL_TRAIT_SIBERYS_DRAGONMARK_OF_SHADOW" requirements="ID_WOTC_ERLW_DRAGONMARK_MARK_OF_SHADOW" />
+			<grant type="Racial Trait" id="ID_EXE_RACIAL_TRAIT_SIBERYS_DRAGONMARK_OF_STORM" requirements="ID_WOTC_ERLW_DRAGONMARK_MARK_OF_STORM" />
+			<grant type="Racial Trait" id="ID_EXE_RACIAL_TRAIT_SIBERYS_DRAGONMARK_OF_WARDING" requirements="ID_WOTC_ERLW_DRAGONMARK_MARK_OF_WARDING" />
+			<grant type="Racial Trait" id="ID_WOTC_ERLW_RACIAL_TRAIT_MARK_OF_DETECTION_SPELLS_OF_THE_MARK" requirements="ID_WOTC_ERLW_DRAGONMARK_MARK_OF_DETECTION,!(ID_WOTC_ERLW_RACE_VARIANT_MARK_OF_DETECTION||ID_WOTC_ERLW_RACE_VARIANT_MARK_OF_FINDING||ID_WOTC_ERLW_RACE_VARIANT_MARK_OF_HANDLING||ID_WOTC_ERLW_SUB_RACE_MARK_OF_HEALING||ID_WOTC_ERLW_SUB_RACE_MARK_OF_HOSPITALITY||ID_WOTC_ERLW_RACE_VARIANT_MARK_OF_MAKING||ID_WOTC_ERLW_RACE_VARIANT_MARK_OF_PASSAGE||ID_WOTC_ERLW_SUB_RACE_MARK_OF_SCRIBING||ID_WOTC_ERLW_RACE_VARIANT_MARK_OF_SENTINEL||ID_WOTC_ERLW_SUB_RACE_MARK_OF_SHADOW||ID_WOTC_ERLW_RACE_VARIANT_MARK_OF_STORM||ID_WOTC_ERLW_SUB_RACE_MARK_OF_WARDING||ID_WOTC_ERLW_RACE_VARIANT_MARK_OF_FINDING_HALF_ORC)" />
+			<grant type="Racial Trait" id="ID_WOTC_ERLW_RACIAL_TRAIT_MARK_OF_FINDING_SPELLS_OF_THE_MARK" requirements="ID_WOTC_ERLW_DRAGONMARK_MARK_OF_FINDING,!(ID_WOTC_ERLW_RACE_VARIANT_MARK_OF_DETECTION||ID_WOTC_ERLW_RACE_VARIANT_MARK_OF_FINDING||ID_WOTC_ERLW_RACE_VARIANT_MARK_OF_HANDLING||ID_WOTC_ERLW_SUB_RACE_MARK_OF_HEALING||ID_WOTC_ERLW_SUB_RACE_MARK_OF_HOSPITALITY||ID_WOTC_ERLW_RACE_VARIANT_MARK_OF_MAKING||ID_WOTC_ERLW_RACE_VARIANT_MARK_OF_PASSAGE||ID_WOTC_ERLW_SUB_RACE_MARK_OF_SCRIBING||ID_WOTC_ERLW_RACE_VARIANT_MARK_OF_SENTINEL||ID_WOTC_ERLW_SUB_RACE_MARK_OF_SHADOW||ID_WOTC_ERLW_RACE_VARIANT_MARK_OF_STORM||ID_WOTC_ERLW_SUB_RACE_MARK_OF_WARDING||ID_WOTC_ERLW_RACE_VARIANT_MARK_OF_FINDING_HALF_ORC)" />
+			<grant type="Racial Trait" id="ID_WOTC_ERLW_RACIAL_TRAIT_MARK_OF_HANDLING_SPELLS_OF_THE_MARK" requirements="ID_WOTC_ERLW_DRAGONMARK_MARK_OF_HANDLING,!(ID_WOTC_ERLW_RACE_VARIANT_MARK_OF_DETECTION||ID_WOTC_ERLW_RACE_VARIANT_MARK_OF_FINDING||ID_WOTC_ERLW_RACE_VARIANT_MARK_OF_HANDLING||ID_WOTC_ERLW_SUB_RACE_MARK_OF_HEALING||ID_WOTC_ERLW_SUB_RACE_MARK_OF_HOSPITALITY||ID_WOTC_ERLW_RACE_VARIANT_MARK_OF_MAKING||ID_WOTC_ERLW_RACE_VARIANT_MARK_OF_PASSAGE||ID_WOTC_ERLW_SUB_RACE_MARK_OF_SCRIBING||ID_WOTC_ERLW_RACE_VARIANT_MARK_OF_SENTINEL||ID_WOTC_ERLW_SUB_RACE_MARK_OF_SHADOW||ID_WOTC_ERLW_RACE_VARIANT_MARK_OF_STORM||ID_WOTC_ERLW_SUB_RACE_MARK_OF_WARDING||ID_WOTC_ERLW_RACE_VARIANT_MARK_OF_FINDING_HALF_ORC)" />
+			<grant type="Racial Trait" id="ID_WOTC_ERLW_RACIAL_TRAIT_MARK_OF_HEALING_SPELLS_OF_THE_MARK" requirements="ID_WOTC_ERLW_DRAGONMARK_MARK_OF_HEALING,!(ID_WOTC_ERLW_RACE_VARIANT_MARK_OF_DETECTION||ID_WOTC_ERLW_RACE_VARIANT_MARK_OF_FINDING||ID_WOTC_ERLW_RACE_VARIANT_MARK_OF_HANDLING||ID_WOTC_ERLW_SUB_RACE_MARK_OF_HEALING||ID_WOTC_ERLW_SUB_RACE_MARK_OF_HOSPITALITY||ID_WOTC_ERLW_RACE_VARIANT_MARK_OF_MAKING||ID_WOTC_ERLW_RACE_VARIANT_MARK_OF_PASSAGE||ID_WOTC_ERLW_SUB_RACE_MARK_OF_SCRIBING||ID_WOTC_ERLW_RACE_VARIANT_MARK_OF_SENTINEL||ID_WOTC_ERLW_SUB_RACE_MARK_OF_SHADOW||ID_WOTC_ERLW_RACE_VARIANT_MARK_OF_STORM||ID_WOTC_ERLW_SUB_RACE_MARK_OF_WARDING||ID_WOTC_ERLW_RACE_VARIANT_MARK_OF_FINDING_HALF_ORC)" />
+			<grant type="Racial Trait" id="ID_WOTC_ERLW_RACIAL_TRAIT_MARK_OF_HOSPITALITY_SPELLS_OF_THE_MARK" requirements="ID_WOTC_ERLW_DRAGONMARK_MARK_OF_HOSPITALITY,!(ID_WOTC_ERLW_RACE_VARIANT_MARK_OF_DETECTION||ID_WOTC_ERLW_RACE_VARIANT_MARK_OF_FINDING||ID_WOTC_ERLW_RACE_VARIANT_MARK_OF_HANDLING||ID_WOTC_ERLW_SUB_RACE_MARK_OF_HEALING||ID_WOTC_ERLW_SUB_RACE_MARK_OF_HOSPITALITY||ID_WOTC_ERLW_RACE_VARIANT_MARK_OF_MAKING||ID_WOTC_ERLW_RACE_VARIANT_MARK_OF_PASSAGE||ID_WOTC_ERLW_SUB_RACE_MARK_OF_SCRIBING||ID_WOTC_ERLW_RACE_VARIANT_MARK_OF_SENTINEL||ID_WOTC_ERLW_SUB_RACE_MARK_OF_SHADOW||ID_WOTC_ERLW_RACE_VARIANT_MARK_OF_STORM||ID_WOTC_ERLW_SUB_RACE_MARK_OF_WARDING||ID_WOTC_ERLW_RACE_VARIANT_MARK_OF_FINDING_HALF_ORC)" />
+			<grant type="Racial Trait" id="ID_WOTC_ERLW_RACIAL_TRAIT_MARK_OF_MAKING_SPELLS_OF_THE_MARK" requirements="ID_WOTC_ERLW_DRAGONMARK_MARK_OF_MAKING,!(ID_WOTC_ERLW_RACE_VARIANT_MARK_OF_DETECTION||ID_WOTC_ERLW_RACE_VARIANT_MARK_OF_FINDING||ID_WOTC_ERLW_RACE_VARIANT_MARK_OF_HANDLING||ID_WOTC_ERLW_SUB_RACE_MARK_OF_HEALING||ID_WOTC_ERLW_SUB_RACE_MARK_OF_HOSPITALITY||ID_WOTC_ERLW_RACE_VARIANT_MARK_OF_MAKING||ID_WOTC_ERLW_RACE_VARIANT_MARK_OF_PASSAGE||ID_WOTC_ERLW_SUB_RACE_MARK_OF_SCRIBING||ID_WOTC_ERLW_RACE_VARIANT_MARK_OF_SENTINEL||ID_WOTC_ERLW_SUB_RACE_MARK_OF_SHADOW||ID_WOTC_ERLW_RACE_VARIANT_MARK_OF_STORM||ID_WOTC_ERLW_SUB_RACE_MARK_OF_WARDING||ID_WOTC_ERLW_RACE_VARIANT_MARK_OF_FINDING_HALF_ORC)" />
+			<grant type="Racial Trait" id="ID_WOTC_ERLW_RACIAL_TRAIT_MARK_OF_PASSAGE_SPELLS_OF_THE_MARK" requirements="ID_WOTC_ERLW_DRAGONMARK_MARK_OF_PASSAGE,!(ID_WOTC_ERLW_RACE_VARIANT_MARK_OF_DETECTION||ID_WOTC_ERLW_RACE_VARIANT_MARK_OF_FINDING||ID_WOTC_ERLW_RACE_VARIANT_MARK_OF_HANDLING||ID_WOTC_ERLW_SUB_RACE_MARK_OF_HEALING||ID_WOTC_ERLW_SUB_RACE_MARK_OF_HOSPITALITY||ID_WOTC_ERLW_RACE_VARIANT_MARK_OF_MAKING||ID_WOTC_ERLW_RACE_VARIANT_MARK_OF_PASSAGE||ID_WOTC_ERLW_SUB_RACE_MARK_OF_SCRIBING||ID_WOTC_ERLW_RACE_VARIANT_MARK_OF_SENTINEL||ID_WOTC_ERLW_SUB_RACE_MARK_OF_SHADOW||ID_WOTC_ERLW_RACE_VARIANT_MARK_OF_STORM||ID_WOTC_ERLW_SUB_RACE_MARK_OF_WARDING||ID_WOTC_ERLW_RACE_VARIANT_MARK_OF_FINDING_HALF_ORC)" />
+			<grant type="Racial Trait" id="ID_WOTC_ERLW_RACIAL_TRAIT_MARK_OF_SCRIBING_SPELLS_OF_THE_MARK" requirements="ID_WOTC_ERLW_DRAGONMARK_MARK_OF_SCRIBING,!(ID_WOTC_ERLW_RACE_VARIANT_MARK_OF_DETECTION||ID_WOTC_ERLW_RACE_VARIANT_MARK_OF_FINDING||ID_WOTC_ERLW_RACE_VARIANT_MARK_OF_HANDLING||ID_WOTC_ERLW_SUB_RACE_MARK_OF_HEALING||ID_WOTC_ERLW_SUB_RACE_MARK_OF_HOSPITALITY||ID_WOTC_ERLW_RACE_VARIANT_MARK_OF_MAKING||ID_WOTC_ERLW_RACE_VARIANT_MARK_OF_PASSAGE||ID_WOTC_ERLW_SUB_RACE_MARK_OF_SCRIBING||ID_WOTC_ERLW_RACE_VARIANT_MARK_OF_SENTINEL||ID_WOTC_ERLW_SUB_RACE_MARK_OF_SHADOW||ID_WOTC_ERLW_RACE_VARIANT_MARK_OF_STORM||ID_WOTC_ERLW_SUB_RACE_MARK_OF_WARDING||ID_WOTC_ERLW_RACE_VARIANT_MARK_OF_FINDING_HALF_ORC)" />
+			<grant type="Racial Trait" id="ID_WOTC_ERLW_RACIAL_TRAIT_MARK_OF_SENTINEL_SPELLS_OF_THE_MARK" requirements="ID_WOTC_ERLW_DRAGONMARK_MARK_OF_SENTINEL,!(ID_WOTC_ERLW_RACE_VARIANT_MARK_OF_DETECTION||ID_WOTC_ERLW_RACE_VARIANT_MARK_OF_FINDING||ID_WOTC_ERLW_RACE_VARIANT_MARK_OF_HANDLING||ID_WOTC_ERLW_SUB_RACE_MARK_OF_HEALING||ID_WOTC_ERLW_SUB_RACE_MARK_OF_HOSPITALITY||ID_WOTC_ERLW_RACE_VARIANT_MARK_OF_MAKING||ID_WOTC_ERLW_RACE_VARIANT_MARK_OF_PASSAGE||ID_WOTC_ERLW_SUB_RACE_MARK_OF_SCRIBING||ID_WOTC_ERLW_RACE_VARIANT_MARK_OF_SENTINEL||ID_WOTC_ERLW_SUB_RACE_MARK_OF_SHADOW||ID_WOTC_ERLW_RACE_VARIANT_MARK_OF_STORM||ID_WOTC_ERLW_SUB_RACE_MARK_OF_WARDING||ID_WOTC_ERLW_RACE_VARIANT_MARK_OF_FINDING_HALF_ORC)" />
+			<grant type="Racial Trait" id="ID_WOTC_ERLW_RACIAL_TRAIT_MARK_OF_SHADOW_SPELLS_OF_THE_MARK" requirements="ID_WOTC_ERLW_DRAGONMARK_MARK_OF_SHADOW,!(ID_WOTC_ERLW_RACE_VARIANT_MARK_OF_DETECTION||ID_WOTC_ERLW_RACE_VARIANT_MARK_OF_FINDING||ID_WOTC_ERLW_RACE_VARIANT_MARK_OF_HANDLING||ID_WOTC_ERLW_SUB_RACE_MARK_OF_HEALING||ID_WOTC_ERLW_SUB_RACE_MARK_OF_HOSPITALITY||ID_WOTC_ERLW_RACE_VARIANT_MARK_OF_MAKING||ID_WOTC_ERLW_RACE_VARIANT_MARK_OF_PASSAGE||ID_WOTC_ERLW_SUB_RACE_MARK_OF_SCRIBING||ID_WOTC_ERLW_RACE_VARIANT_MARK_OF_SENTINEL||ID_WOTC_ERLW_SUB_RACE_MARK_OF_SHADOW||ID_WOTC_ERLW_RACE_VARIANT_MARK_OF_STORM||ID_WOTC_ERLW_SUB_RACE_MARK_OF_WARDING||ID_WOTC_ERLW_RACE_VARIANT_MARK_OF_FINDING_HALF_ORC)" />
+			<grant type="Racial Trait" id="ID_WOTC_ERLW_RACIAL_TRAIT_MARK_OF_STORM_SPELLS_OF_THE_MARK" requirements="ID_WOTC_ERLW_DRAGONMARK_MARK_OF_STORM,!(ID_WOTC_ERLW_RACE_VARIANT_MARK_OF_DETECTION||ID_WOTC_ERLW_RACE_VARIANT_MARK_OF_FINDING||ID_WOTC_ERLW_RACE_VARIANT_MARK_OF_HANDLING||ID_WOTC_ERLW_SUB_RACE_MARK_OF_HEALING||ID_WOTC_ERLW_SUB_RACE_MARK_OF_HOSPITALITY||ID_WOTC_ERLW_RACE_VARIANT_MARK_OF_MAKING||ID_WOTC_ERLW_RACE_VARIANT_MARK_OF_PASSAGE||ID_WOTC_ERLW_SUB_RACE_MARK_OF_SCRIBING||ID_WOTC_ERLW_RACE_VARIANT_MARK_OF_SENTINEL||ID_WOTC_ERLW_SUB_RACE_MARK_OF_SHADOW||ID_WOTC_ERLW_RACE_VARIANT_MARK_OF_STORM||ID_WOTC_ERLW_SUB_RACE_MARK_OF_WARDING||ID_WOTC_ERLW_RACE_VARIANT_MARK_OF_FINDING_HALF_ORC)" />
+			<grant type="Racial Trait" id="ID_WOTC_ERLW_RACIAL_TRAIT_MARK_OF_WARDING_SPELLS_OF_THE_MARK" requirements="ID_WOTC_ERLW_DRAGONMARK_MARK_OF_WARDING,!(ID_WOTC_ERLW_RACE_VARIANT_MARK_OF_DETECTION||ID_WOTC_ERLW_RACE_VARIANT_MARK_OF_FINDING||ID_WOTC_ERLW_RACE_VARIANT_MARK_OF_HANDLING||ID_WOTC_ERLW_SUB_RACE_MARK_OF_HEALING||ID_WOTC_ERLW_SUB_RACE_MARK_OF_HOSPITALITY||ID_WOTC_ERLW_RACE_VARIANT_MARK_OF_MAKING||ID_WOTC_ERLW_RACE_VARIANT_MARK_OF_PASSAGE||ID_WOTC_ERLW_SUB_RACE_MARK_OF_SCRIBING||ID_WOTC_ERLW_RACE_VARIANT_MARK_OF_SENTINEL||ID_WOTC_ERLW_SUB_RACE_MARK_OF_SHADOW||ID_WOTC_ERLW_RACE_VARIANT_MARK_OF_STORM||ID_WOTC_ERLW_SUB_RACE_MARK_OF_WARDING||ID_WOTC_ERLW_RACE_VARIANT_MARK_OF_FINDING_HALF_ORC)" />
+		</rules>
+	</element>
+</elements>

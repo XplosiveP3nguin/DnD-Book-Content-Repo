@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Gnoll</name>
+		<description>Personal-use content for Exploring Eberron. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Ability Score Increase (Strength)" type="Racial Trait" source="Exploring Eberron" id="ID_EXE_RACIAL_TRAIT_GNOLL_ASI_STRENGTH">
+		<supports>Gnoll Ability Score Increase</supports>
+		<compendium display="false" />
+		<description>
+			<p>Your Strength score increases by 2.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 212</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="strength" value="2" requirements="!(ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI||ID_INTERNAL_GRANTS_BACKGROUND_ASI)" />
+		</rules>
+	</element>
+
+	<element name="Ability Score Increase (Dexterity)" type="Racial Trait" source="Exploring Eberron" id="ID_EXE_RACIAL_TRAIT_GNOLL_ASI_DEXTERITY">
+		<supports>Gnoll Ability Score Increase</supports>
+		<compendium display="false" />
+		<description>
+			<p>Your Dexterity score increases by 2.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 212</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="dexterity" value="2" requirements="!(ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI||ID_INTERNAL_GRANTS_BACKGROUND_ASI)" />
+		</rules>
+	</element>
+
+	<element name="Bite" type="Racial Trait" source="Exploring Eberron" id="ID_EXE_RACIAL_TRAIT_GNOLL_BITE">
+		<description>
+			<p>Your teeth are natural weapons that you can use for unarmed strikes. A bite deals 1d4 + your Strength modifier piercing damage instead of an unarmed strike’s normal bludgeoning damage.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 213</i></p>
+		</description>
+		<sheet>
+			<description>You can bite as an unarmed strike: 1d4+{{gnoll bite:damage}} piercing damage. [EXE]</description>
+		</sheet>
+		<rules>
+			<stat name="gnoll bite:damage" value="strength:modifier" />
+		</rules>
+	</element>
+
+	<element name="Hunter’s Senses" type="Racial Trait" source="Exploring Eberron" id="ID_EXE_RACIAL_TRAIT_GNOLL_HUNTERS_SENSES">
+		<description>
+			<p>You gain proficiency in one of these skills of your choice: Perception, Stealth, Survival.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 213</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Proficiency" name="Skill Proficiency (Hunter’s Senses)" supports="ID_PROFICIENCY_SKILL_PERCEPTION|ID_PROFICIENCY_SKILL_STEALTH|ID_PROFICIENCY_SKILL_SURVIVAL" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_PROFICIENCY" />
+			<select type="Proficiency" name="Customized Skill Proficiency (Hunter’s Senses)" supports="Skill" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_PROFICIENCY" />
+		</rules>
+	</element>
+
+	<element name="Rampage" type="Racial Trait" source="Exploring Eberron" id="ID_EXE_RACIAL_TRAIT_GNOLL_RAMPAGE">
+		<description>
+			<p>On your turn, when you use your bite to make an unarmed strike, or an attack of yours reduces a creature to 0 hit points, you can use a bonus action to move up to half your speed and make one weapon attack or bite attack.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 213</i></p>
+		</description>
+		<sheet action="Bonus Action">
+			<description>On your turn, after you make a bite attack or reduce a creature to 0 HP with an attack, move up to half your speed and make one weapon attack or bite attack. [EXE]</description>
+		</sheet>
+	</element>
+
+	<element name="Gnoll" type="Race" source="Exploring Eberron" id="ID_EXE_RACE_GNOLL">
+		<description>
+			<p>The gnolls of the Znir Pact turned away from fiends centuries ago to live as free people. Most serve in Droaam.</p>
+			<p class="indent"><b><i>Ability Score Increase.</i></b> Your Constitution score increases by 1, and your Strength or Dexterity score increases by 2 (your choice).</p>
+			<p class="indent"><b><i>Age.</i></b> You could fend for yourself within months and were an adult at 5. Gnolls stay strong for about 30 years, then fail and die within days.</p>
+			<p class="indent"><b><i>Size.</i></b> You are Medium, 7 to 8 feet tall and 250 to 320 pounds.</p>
+			<p class="indent"><b><i>Speed.</i></b> 30 feet.</p>
+			<p class="indent"><b><i>Darkvision.</i></b> 60 feet: dim light counts as bright light for you, and darkness as dim light, though darkness shows you only shades of gray.</p>
+			<div element="ID_EXE_RACIAL_TRAIT_GNOLL_BITE" />
+			<div element="ID_EXE_RACIAL_TRAIT_GNOLL_HUNTERS_SENSES" />
+			<div element="ID_EXE_RACIAL_TRAIT_GNOLL_RAMPAGE" />
+			<p class="indent"><b><i>Languages.</i></b> You can speak, read and write Gnoll and either Common or Goblin (your choice).</p>
+			<p><i>Source: Exploring Eberron, PDF p. 212</i></p>
+		</description>
+		<sheet display="false" />
+		<setters>
+			<set name="names" type="custom">Dagnyr, Dhyrn, Ghyrryn, Gnasc, Gnoryc, Gnyrn, Gnyrl, Hyrn, Lhoryn, Lhyr, Lhyrl, Mognyr, Myrl, Sorgnyn, Thyrn, Toryc, Yrgnyn, Yrych</set>
+			<set name="names-format">{{custom}}</set>
+		</setters>
+		<rules>
+			<stat name="constitution" value="1" requirements="!(ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI||ID_INTERNAL_GRANTS_BACKGROUND_ASI)" />
+			<select type="Racial Trait" name="Ability Score Increase +2 (Gnoll)" supports="Gnoll Ability Score Increase" requirements="!(ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI||ID_INTERNAL_GRANTS_BACKGROUND_ASI)" />
+			<select type="Ability Score Improvement" name="Custom Ability Score Improvement +2 (Gnoll)" supports="Custom Ability Score Increase 2" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI,!ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<select type="Ability Score Improvement" name="Custom Ability Score Improvement +1 (Gnoll)" supports="Custom Ability Score Increase 1" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI,!ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<stat name="innate speed" value="30" bonus="base" />
+			<grant type="Size" id="ID_SIZE_MEDIUM" />
+			<grant type="Vision" id="ID_VISION_DARKVISION" />
+			<grant type="Language" id="ID_MM_LANGUAGE_GNOLL" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<select type="Language" name="Language (Gnoll)" supports="ID_LANGUAGE_COMMON|ID_LANGUAGE_GOBLIN" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<select type="Language" name="Customized Language (Gnoll)" supports="Custom Race Language" number="2" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<grant type="Racial Trait" id="ID_EXE_RACIAL_TRAIT_GNOLL_BITE" />
+			<grant type="Racial Trait" id="ID_EXE_RACIAL_TRAIT_GNOLL_HUNTERS_SENSES" />
+			<grant type="Racial Trait" id="ID_EXE_RACIAL_TRAIT_GNOLL_RAMPAGE" />
+		</rules>
+	</element>
+</elements>

@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Path of Ceremorphosis Feats</name>
+		<description>Personal-use content for Unearthed Arcana 2026: Underdark Options. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Tadpole Host" type="Feat" source="Unearthed Arcana 2026: Underdark Options" id="ID_UA26UD1_FEAT_TADPOLE_HOST">
+		<supports>General</supports>
+		<requirements>([character:4])||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Level 4+</prerequisite>
+		<description>
+			<p class="flavor">Path of Ceremorphosis Feat (Prerequisite: Level 4+)</p>
+			<p class="indent">A mind flayer tadpole lives in your head, and for now the two of you get along. Something shields you from the elder brain it belongs to; agree with your DM what that is, and what the elder brain can and can’t do. After this feat, take any other feat of the path, then finish it with <i>Full Ceremorphosis</i> at level 12 or higher.</p>
+			<p class="indent"><b><i>Ability Score Increase.</i></b> Raise Intelligence by 1 (maximum 20).</p>
+			<p class="indent"><b><i>Mind Sliver.</i></b> You know <i>Mind Sliver</i>, with Intelligence as your spellcasting ability for it.</p>
+			<p class="indent"><b><i>Psionic Power.</i></b> You have Psionic Energy Dice equal in number to your Proficiency Bonus. They are d6s, and later feats on this path make them larger. Features of this path use only these dice, some features expend them, and you can’t use such a feature with none left. You regain all of them when you finish a Long Rest.</p>
+			<p class="indent"><b><i>Psionic Overload.</i></b> When you deal Psychic damage, you can expend and roll a Psionic Energy Die to add that much Psychic damage.</p>
+			<p><i>Source: Unearthed Arcana 2026: Underdark Options, PDF p. 5</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_MIND_SLIVER" /></div>
+		</description>
+		<sheet usage="{{proficiency}}d{{ceremorphosis:die size}}/Long Rest">
+			<description>Your Psionic Energy Dice for this path. When you deal Psychic damage, you can expend one to deal +1d{{ceremorphosis:die size}} Psychic damage. [UA26UD1]</description>
+		</sheet>
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Increase (Tadpole Host)" supports="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_INTELLIGENCE" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_MIND_SLIVER" />
+			<stat name="ceremorphosis:die size" value="6" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Illithid Thrallmaker" type="Feat" source="Unearthed Arcana 2026: Underdark Options" id="ID_UA26UD1_FEAT_ILLITHID_THRALLMAKER">
+		<supports>General</supports>
+		<requirements>(ID_UA26UD1_FEAT_TADPOLE_HOST)||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Tadpole Host Feat</prerequisite>
+		<description>
+			<p class="flavor">Path of Ceremorphosis Feat (Prerequisite: Tadpole Host Feat)</p>
+			<p class="indent">Your psionic gifts make you a born manipulator.</p>
+			<p class="indent"><b><i>Ability Score Increase.</i></b> Raise Intelligence or Charisma by 1 (maximum 20).</p>
+			<p class="indent"><b><i>Psionic Energy Dice.</i></b> Your dice from this path become d8s.</p>
+			<p class="indent"><b><i>Telepathy.</i></b> You have telepathy out to 10 feet, or 10 feet farther if you already had it.</p>
+			<p class="indent"><b><i>Persuasive Presence.</i></b> <i>Charm Person</i> is always prepared, with Intelligence as your spellcasting ability for it. You can cast it by expending a Psionic Energy Die instead of a spell slot, or with slots as normal. If you expend a die, roll it: one target subtracts half the roll (round up) from its save against the spell.</p>
+			<p><i>Source: Unearthed Arcana 2026: Underdark Options, PDF p. 6</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_CHARM_PERSON" /></div>
+		</description>
+		<sheet usage="Tadpole Host">
+			<description>Cast Charm Person without a slot (Intelligence, DC {{spellcasting:dc:int}}). Roll the die (1d{{ceremorphosis:die size}}): one target subtracts half the roll (round up) from its save. Telepathy {{telepathy:range}} ft. [UA26UD1]</description>
+		</sheet>
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Increase (Illithid Thrallmaker)" supports="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_INTELLIGENCE|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_CHARISMA" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_CHARM_PERSON" />
+			<stat name="ceremorphosis:die size" value="8" bonus="base" />
+			<stat name="telepathy:range" value="10" />
+		</rules>
+	</element>
+
+	<element name="Tadpole’s Safeguard" type="Feat" source="Unearthed Arcana 2026: Underdark Options" id="ID_UA26UD1_FEAT_TADPOLES_SAFEGUARD">
+		<supports>General</supports>
+		<requirements>(ID_UA26UD1_FEAT_TADPOLE_HOST)||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Tadpole Host Feat</prerequisite>
+		<description>
+			<p class="flavor">Path of Ceremorphosis Feat (Prerequisite: Tadpole Host Feat)</p>
+			<p class="indent">The tadpole needs its shell whole, so it protects you.</p>
+			<p class="indent"><b><i>Ability Score Increase.</i></b> Raise Constitution or Intelligence by 1 (maximum 20).</p>
+			<p class="indent"><b><i>Psionic Energy Dice.</i></b> Your dice from this path become d8s.</p>
+			<p class="indent"><b><i>Telepathy.</i></b> You have telepathy out to 10 feet, or 10 feet farther if you already had it.</p>
+			<p class="indent"><b><i>Warding Backlash.</i></b> <i>Shield</i> is always prepared, with Intelligence as your spellcasting ability for it. You can cast it by expending a Psionic Energy Die instead of a spell slot, or with slots as normal. If you expend a die and the triggering attack misses because of the spell, roll the die: the attacker takes that much Psychic damage.</p>
+			<p><i>Source: Unearthed Arcana 2026: Underdark Options, PDF p. 6</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_SHIELD" /></div>
+		</description>
+		<sheet usage="Tadpole Host">
+			<description>Cast Shield without a slot. If it makes the triggering attack miss, the attacker takes 1d{{ceremorphosis:die size}} Psychic damage. Telepathy {{telepathy:range}} ft. [UA26UD1]</description>
+		</sheet>
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Increase (Tadpole’s Safeguard)" supports="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_CONSTITUTION|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_INTELLIGENCE" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SHIELD" />
+			<stat name="ceremorphosis:die size" value="8" bonus="base" />
+			<stat name="telepathy:range" value="10" />
+		</rules>
+	</element>
+
+	<element name="Ulitharid’s Might" type="Feat" source="Unearthed Arcana 2026: Underdark Options" id="ID_UA26UD1_FEAT_ULITHARIDS_MIGHT">
+		<supports>General</supports>
+		<requirements>(ID_UA26UD1_FEAT_TADPOLE_HOST)||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Tadpole Host Feat</prerequisite>
+		<description>
+			<p class="flavor">Path of Ceremorphosis Feat (Prerequisite: Tadpole Host Feat)</p>
+			<p class="indent">Your tadpole is turning you into an ulitharid, a rare, stronger breed of illithid with two extra tentacles.</p>
+			<p class="indent"><b><i>Ability Score Increase.</i></b> Raise Strength, Dexterity or Constitution by 1 (maximum 20).</p>
+			<p class="indent"><b><i>Psionic Energy Dice.</i></b> Your dice from this path become d8s.</p>
+			<p class="indent"><b><i>Telepathy.</i></b> You have telepathy out to 10 feet, or 10 feet farther if you already had it.</p>
+			<p class="indent"><b><i>Extended Tentacles.</i></b> Two long tentacles grow from around your mouth. You can make Unarmed Strikes with them, and your reach is 5 feet longer when you do.</p>
+			<p><i>Source: Unearthed Arcana 2026: Underdark Options, PDF p. 6</i></p>
+		</description>
+		<sheet>
+			<description>You can make Unarmed Strikes with your two long tentacles, with +5 ft. reach. Telepathy {{telepathy:range}} ft. [UA26UD1]</description>
+		</sheet>
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Increase (Ulitharid’s Might)" supports="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_STRENGTH|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_DEXTERITY|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_CONSTITUTION" />
+			<stat name="ceremorphosis:die size" value="8" bonus="base" />
+			<stat name="telepathy:range" value="10" />
+		</rules>
+	</element>
+
+	<element name="Brain-Seeking Tentacles" type="Feat Feature" source="Unearthed Arcana 2026: Underdark Options" id="ID_UA26UD1_FEAT_FEATURE_FULL_CEREMORPHOSIS_BRAIN_SEEKING_TENTACLES">
+		<compendium display="false" />
+		<description>
+			<p>When your Unarmed Strike hits as part of the Attack action on your turn, you can use both the Damage and Grapple options. When you do, you can expend and roll a Psionic Energy Die. The target takes extra Psychic damage equal to the roll + your Intelligence modifier, and subtracts half the roll (round up) from its save against being Grappled. If this benefit reduces the target to 0 Hit Points, the die isn’t expended. You can use this benefit once per turn.</p>
+			<p><i>Source: Unearthed Arcana 2026: Underdark Options, PDF p. 6</i></p>
+		</description>
+		<sheet alt="Brain-Seeking Tentacles" usage="1/Turn">
+			<description>When your Unarmed Strike hits as part of the Attack action on your turn, use both its Damage and Grapple options. You can expend a Psionic Energy Die: +1d{{ceremorphosis:die size}}+{{intelligence:modifier}} Psychic damage, and the target subtracts half the roll (round up) from its save against Grappled. The die isn’t expended if this drops the target to 0 HP. [UA26UD1]</description>
+		</sheet>
+	</element>
+
+	<element name="Mind Flayer Spells" type="Feat Feature" source="Unearthed Arcana 2026: Underdark Options" id="ID_UA26UD1_FEAT_FEATURE_FULL_CEREMORPHOSIS_MIND_FLAYER_SPELLS">
+		<compendium display="false" />
+		<description>
+			<p><i>Detect Thoughts</i>, <i>Levitate</i>, and <i>Mind Blast</i> are always prepared, with Intelligence as your spellcasting ability. You can cast each by expending a Psionic Energy Die instead of a spell slot, or with slots of the right level as normal.</p>
+			<p><i>Source: Unearthed Arcana 2026: Underdark Options, PDF p. 6</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_DETECT_THOUGHTS" /><div element="ID_WOTC_PHB24_SPELL_LEVITATE" /><div element="ID_UA26UD1_SPELL_MIND_BLAST" /></div>
+		</description>
+		<sheet alt="Mind Flayer Spells" usage="Tadpole Host">
+			<description>Cast Detect Thoughts, Levitate, or Mind Blast without a slot (Intelligence, DC {{spellcasting:dc:int}}). [UA26UD1]</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_DETECT_THOUGHTS" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_LEVITATE" />
+			<grant type="Spell" id="ID_UA26UD1_SPELL_MIND_BLAST" />
+		</rules>
+	</element>
+
+	<element name="Full Ceremorphosis" type="Feat" source="Unearthed Arcana 2026: Underdark Options" id="ID_UA26UD1_FEAT_FULL_CEREMORPHOSIS">
+		<supports>General</supports>
+		<requirements>([character:12],ID_UA26UD1_FEAT_TADPOLE_HOST,(ID_UA26UD1_FEAT_ILLITHID_THRALLMAKER||ID_UA26UD1_FEAT_TADPOLES_SAFEGUARD||ID_UA26UD1_FEAT_ULITHARIDS_MIGHT))||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Level 12+, at Least Two Path of Ceremorphosis Feats</prerequisite>
+		<description>
+			<p class="flavor">Path of Ceremorphosis Feat (Prerequisite: Level 12+, at Least Two Path of Ceremorphosis Feats)</p>
+			<p class="indent">Four tentacles ring your mouth, your skull stretches, and your skin turns purple and slick. You are a mind flayer now, though still yourself.</p>
+			<p class="indent"><b><i>Ability Score Increase.</i></b> Raise Intelligence by 1 (maximum 20).</p>
+			<p class="indent"><b><i>Psionic Energy Dice.</i></b> Your dice from this path become d10s, or d12s if they are already d10s.</p>
+			<p class="indent"><b><i>Aberration.</i></b> You are an Aberration.</p>
+			<p class="indent"><b><i>Illithid Specialization.</i></b> Choose one of these talents.</p>
+			<p class="indent"><b><i>Brain-Seeking Tentacles.</i></b> When your Unarmed Strike hits as part of the Attack action on your turn, you can use both the Damage and Grapple options. When you do, you can expend and roll a Psionic Energy Die. The target takes extra Psychic damage equal to the roll + your Intelligence modifier, and subtracts half the roll (round up) from its save against being Grappled. If this benefit reduces the target to 0 Hit Points, the die isn’t expended. You can use this benefit once per turn.</p>
+			<p class="indent"><b><i>Mind Flayer Spells.</i></b> <i>Detect Thoughts</i>, <i>Levitate</i>, and <i>Mind Blast</i> are always prepared, with Intelligence as your spellcasting ability. You can cast each by expending a Psionic Energy Die instead of a spell slot, or with slots of the right level as normal.</p>
+			<p class="indent"><b><i>Repeatable.</i></b> You can take this feat again, choosing the other Illithid Specialization option.</p>
+			<p><i>Source: Unearthed Arcana 2026: Underdark Options, PDF p. 6</i></p>
+			<div class="reference"><div element="ID_UA26UD1_SPELL_MIND_BLAST" /></div>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Increase (Full Ceremorphosis)" supports="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_INTELLIGENCE" />
+			<stat name="ceremorphosis:die size" value="10" bonus="base" />
+			<select type="Feat Feature" name="Illithid Specialization (Full Ceremorphosis)" supports="ID_UA26UD1_FEAT_FEATURE_FULL_CEREMORPHOSIS_BRAIN_SEEKING_TENTACLES|ID_UA26UD1_FEAT_FEATURE_FULL_CEREMORPHOSIS_MIND_FLAYER_SPELLS" />
+			<grant type="Racial Trait" id="ID_INTERNAL_RACIAL_TRAIT_TYPE_ABERRATION" />
+		</rules>
+	</element>
+
+	<element name="Full Ceremorphosis" type="Feat" source="Unearthed Arcana 2026: Underdark Options" id="ID_UA26UD1_FEAT_FULL_CEREMORPHOSIS_2">
+		<supports>General</supports>
+		<requirements>(ID_UA26UD1_FEAT_FULL_CEREMORPHOSIS)||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Level 12+, at Least Two Path of Ceremorphosis Feats</prerequisite>
+		<compendium display="false" />
+		<description>
+			<p class="flavor">Path of Ceremorphosis Feat (Prerequisite: Level 12+, at Least Two Path of Ceremorphosis Feats)</p>
+			<p class="indent">Four tentacles ring your mouth, your skull stretches, and your skin turns purple and slick. You are a mind flayer now, though still yourself.</p>
+			<p class="indent"><b><i>Ability Score Increase.</i></b> Raise Intelligence by 1 (maximum 20).</p>
+			<p class="indent"><b><i>Psionic Energy Dice.</i></b> Your dice from this path become d10s, or d12s if they are already d10s.</p>
+			<p class="indent"><b><i>Aberration.</i></b> You are an Aberration.</p>
+			<p class="indent"><b><i>Illithid Specialization.</i></b> Choose one of these talents.</p>
+			<p class="indent"><b><i>Brain-Seeking Tentacles.</i></b> When your Unarmed Strike hits as part of the Attack action on your turn, you can use both the Damage and Grapple options. When you do, you can expend and roll a Psionic Energy Die. The target takes extra Psychic damage equal to the roll + your Intelligence modifier, and subtracts half the roll (round up) from its save against being Grappled. If this benefit reduces the target to 0 Hit Points, the die isn’t expended. You can use this benefit once per turn.</p>
+			<p class="indent"><b><i>Mind Flayer Spells.</i></b> <i>Detect Thoughts</i>, <i>Levitate</i>, and <i>Mind Blast</i> are always prepared, with Intelligence as your spellcasting ability. You can cast each by expending a Psionic Energy Die instead of a spell slot, or with slots of the right level as normal.</p>
+			<p class="indent"><b><i>Repeatable.</i></b> You can take this feat again, choosing the other Illithid Specialization option.</p>
+			<p><i>Source: Unearthed Arcana 2026: Underdark Options, PDF p. 6</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Increase (Full Ceremorphosis)" supports="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_INTELLIGENCE" />
+			<stat name="ceremorphosis:die size" value="12" bonus="base" />
+			<select type="Feat Feature" name="Illithid Specialization (Full Ceremorphosis)" supports="ID_UA26UD1_FEAT_FEATURE_FULL_CEREMORPHOSIS_BRAIN_SEEKING_TENTACLES|ID_UA26UD1_FEAT_FEATURE_FULL_CEREMORPHOSIS_MIND_FLAYER_SPELLS" />
+		</rules>
+	</element>
+</elements>

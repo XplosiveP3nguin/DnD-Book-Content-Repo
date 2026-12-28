@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Dhakaani Guul’dar (Bugbear)</name>
+		<description>Personal-use content for Exploring Eberron. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Stand by the Strong" type="Racial Trait" source="Exploring Eberron" id="ID_EXE_RACIAL_TRAIT_DHAKAANI_GUULDAR_BUGBEAR_STAND_BY_THE_STRONG">
+		<description>
+			<p>If an ally within 30 feet fails a saving throw against becoming frightened and can see you, you can use your reaction to let it reroll the save.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 212</i></p>
+		</description>
+		<sheet action="Reaction">
+			<description>When an ally within 30 ft. that can see you fails a save against being frightened, it can reroll the save. [EXE]</description>
+		</sheet>
+	</element>
+
+	<element name="Dhakaani Guul’dar (Bugbear)" type="Race" source="Exploring Eberron" id="ID_EXE_RACE_DHAKAANI_GUULDAR_BUGBEAR">
+		<description>
+			<p>The guul’dar, or “strong folk”, are the bugbears of the Heirs of Dhakaan, honored for might and courage and hungry for glory in battle.</p>
+			<p class="indent"><b><i>Ability Score Increase.</i></b> Your Strength score increases by 2, and your Dexterity or Constitution score increases by 1 (your choice).</p>
+			<p class="indent"><b><i>Age.</i></b> You reach adulthood at age 16 and live up to 80 years.</p>
+			<p class="indent"><b><i>Size.</i></b> You are Medium, 6 to 8 feet tall and 250 to 300 pounds.</p>
+			<p class="indent"><b><i>Speed.</i></b> 30 feet.</p>
+			<p class="indent"><b><i>Darkvision.</i></b> 60 feet: dim light counts as bright light for you, and darkness as dim light, though darkness shows you only shades of gray.</p>
+			<div element="ID_RACIAL_TRAIT_BRAVE" />
+			<div element="ID_WOTC_VGTM_RACIAL_TRAIT_BUGBEAR_LONG_LIMBED" />
+			<div element="ID_WOTC_VGTM_RACIAL_TRAIT_BUGBEAR_POWERFUL_BUILD" />
+			<div element="ID_EXE_RACIAL_TRAIT_DHAKAANI_GUULDAR_BUGBEAR_STAND_BY_THE_STRONG" />
+			<p class="indent"><b><i>Languages.</i></b> You can speak, read and write Common and Goblin.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 212</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="strength" value="2" requirements="!(ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI||ID_INTERNAL_GRANTS_BACKGROUND_ASI)" />
+			<select type="Ability Score Improvement" name="Ability Score Increase (Dhakaani Guul’dar (Bugbear))" supports="ID_INTERNAL_ASI_DEXTERITY|ID_INTERNAL_ASI_CONSTITUTION" requirements="!(ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI||ID_INTERNAL_GRANTS_BACKGROUND_ASI)" />
+			<select type="Ability Score Improvement" name="Custom Ability Score Improvement +2 (Dhakaani Guul’dar (Bugbear))" supports="Custom Ability Score Increase 2" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI,!ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<select type="Ability Score Improvement" name="Custom Ability Score Improvement +1 (Dhakaani Guul’dar (Bugbear))" supports="Custom Ability Score Increase 1" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI,!ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<stat name="innate speed" value="30" bonus="base" />
+			<grant type="Size" id="ID_SIZE_MEDIUM" />
+			<grant type="Vision" id="ID_VISION_DARKVISION" />
+			<grant type="Language" id="ID_LANGUAGE_COMMON" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<grant type="Language" id="ID_LANGUAGE_GOBLIN" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<select type="Language" name="Customized Language (Dhakaani Guul’dar (Bugbear))" supports="Custom Race Language" number="2" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<grant type="Grants" id="ID_INTERNAL_GRANT_RACE_BUGBEAR" />
+			<grant type="Racial Trait" id="ID_RACIAL_TRAIT_BRAVE" />
+			<grant type="Racial Trait" id="ID_WOTC_VGTM_RACIAL_TRAIT_BUGBEAR_LONG_LIMBED" />
+			<grant type="Racial Trait" id="ID_WOTC_VGTM_RACIAL_TRAIT_BUGBEAR_POWERFUL_BUILD" />
+			<grant type="Racial Trait" id="ID_EXE_RACIAL_TRAIT_DHAKAANI_GUULDAR_BUGBEAR_STAND_BY_THE_STRONG" />
+		</rules>
+	</element>
+</elements>

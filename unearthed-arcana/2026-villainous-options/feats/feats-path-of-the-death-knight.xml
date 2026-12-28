@@ -1,0 +1,221 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Path of the Death Knight Feats</name>
+		<description>Personal-use content for Unearthed Arcana 2026: Villainous Options. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Death Knight Initiate" type="Feat" source="Unearthed Arcana 2026: Villainous Options" id="ID_UA26VO1_FEAT_DEATH_KNIGHT_INITIATE">
+		<supports>General</supports>
+		<requirements>([character:4],ID_INTERNAL_GRANTS_WEAPON_MASTERY_FEATURE)||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Level 4+, Weapon Mastery Feature</prerequisite>
+		<description>
+			<p class="flavor">Path of the Death Knight Feat (Prerequisite: Level 4+, Weapon Mastery Feature)</p>
+			<p class="indent">One shameful deed, such as a broken oath or a betrayed friend, sets you on the road to undeath. After this feat, take any other feat of the path, then finish it with <i>Death Knight Ascension</i> at level 12 or higher.</p>
+			<p class="indent"><b><i>Ability Score Increase.</i></b> Raise Strength or Charisma by 1 (maximum 20).</p>
+			<p class="indent"><b><i>Death Points.</i></b> You have a number of Death Points equal to your Proficiency Bonus, which fuel benefits of this path such as Dread Strike. You regain all of them when you finish a Long Rest.</p>
+			<p class="indent"><b><i>Dread Strike.</i></b> <i>Wrathful Smite</i> is always prepared, with Charisma as your spellcasting ability for it. You can cast it by expending 1 Death Point instead of a spell slot, or with slots as normal. If you expend a Death Point, the target has Disadvantage on Wisdom saves to avoid or end the spell’s effect.</p>
+			<p><i>Source: Unearthed Arcana 2026: Villainous Options, PDF p. 9</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_WRATHFUL_SMITE" /></div>
+		</description>
+		<sheet usage="1 Death Point">
+			<description>Expend 1 Death Point to cast Wrathful Smite without a slot (Charisma, DC {{spellcasting:dc:cha}}); the target has Disadvantage on Wisdom saves to avoid or end it. [UA26VO1]</description>
+		</sheet>
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Increase (Death Knight Initiate)" supports="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_STRENGTH|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_CHARISMA" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_WRATHFUL_SMITE" />
+			<grant type="Feat Feature" id="ID_UA26VO1_FEAT_FEATURE_DEATH_KNIGHT_INITIATE_DEATH_POINTS" />
+		</rules>
+	</element>
+
+	<element name="Death Points" type="Feat Feature" source="Unearthed Arcana 2026: Villainous Options" id="ID_UA26VO1_FEAT_FEATURE_DEATH_KNIGHT_INITIATE_DEATH_POINTS">
+		<compendium display="false" />
+		<description>
+			<p>You have a number of Death Points equal to your Proficiency Bonus, which fuel benefits of this path such as Dread Strike. You regain all of them when you finish a Long Rest.</p>
+			<p><i>Source: Unearthed Arcana 2026: Villainous Options, PDF p. 9</i></p>
+		</description>
+		<sheet usage="{{proficiency}}/Long Rest">
+			<description>Fuel for the feats of the Path of the Death Knight. Regain all of them on a Long Rest. [UA26VO1]</description>
+		</sheet>
+	</element>
+
+	<element name="Dread Authority" type="Feat" source="Unearthed Arcana 2026: Villainous Options" id="ID_UA26VO1_FEAT_DREAD_AUTHORITY">
+		<supports>General</supports>
+		<requirements>(ID_UA26VO1_FEAT_DEATH_KNIGHT_INITIATE)||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Death Knight Initiate Feat</prerequisite>
+		<description>
+			<p class="flavor">Path of the Death Knight Feat (Prerequisite: Death Knight Initiate Feat)</p>
+			<p class="indent">The dead heed your voice.</p>
+			<p class="indent"><b><i>Ability Score Increase.</i></b> Raise Constitution or Charisma by 1 (maximum 20).</p>
+			<p class="indent"><b><i>Dread Command.</i></b> <i>Command</i> is always prepared, with Charisma as your spellcasting ability for it. You can cast it by expending 1 Death Point instead of a spell slot, or with slots as normal. If you expend a Death Point, Undead targets have Disadvantage on the save.</p>
+			<p><i>Source: Unearthed Arcana 2026: Villainous Options, PDF p. 9</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_COMMAND" /></div>
+		</description>
+		<sheet usage="1 Death Point">
+			<description>Cast Command without a slot (Charisma, DC {{spellcasting:dc:cha}}). Undead targets have Disadvantage on the save. [UA26VO1]</description>
+		</sheet>
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Increase (Dread Authority)" supports="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_CONSTITUTION|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_CHARISMA" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_COMMAND" />
+		</rules>
+	</element>
+
+	<element name="Harbinger of Doom" type="Feat" source="Unearthed Arcana 2026: Villainous Options" id="ID_UA26VO1_FEAT_HARBINGER_OF_DOOM">
+		<supports>General</supports>
+		<requirements>(ID_UA26VO1_FEAT_DEATH_KNIGHT_INITIATE)||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Death Knight Initiate Feat</prerequisite>
+		<description>
+			<p class="flavor">Path of the Death Knight Feat (Prerequisite: Death Knight Initiate Feat)</p>
+			<p class="indent">Ill fortune walks ahead of you.</p>
+			<p class="indent"><b><i>Ability Score Increase.</i></b> Raise Strength, Constitution or Charisma by 1 (maximum 20).</p>
+			<p class="indent"><b><i>Ill Omen.</i></b> <i>Bane</i> is always prepared, with Charisma as your spellcasting ability for it. You can cast it by expending 1 Death Point instead of a spell slot, or with slots as normal. If you expend a Death Point, affected targets subtract 1d6 from attack rolls and saves instead of 1d4.</p>
+			<p><i>Source: Unearthed Arcana 2026: Villainous Options, PDF p. 10</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_BANE" /></div>
+		</description>
+		<sheet usage="1 Death Point">
+			<description>Cast Bane without a slot (Charisma, DC {{spellcasting:dc:cha}}). Targets subtract 1d6 instead of 1d4. [UA26VO1]</description>
+		</sheet>
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Increase (Harbinger of Doom)" supports="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_STRENGTH|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_CONSTITUTION|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_CHARISMA" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_BANE" />
+		</rules>
+	</element>
+
+	<element name="Deathly Presence" type="Feat" source="Unearthed Arcana 2026: Villainous Options" id="ID_UA26VO1_FEAT_DEATHLY_PRESENCE">
+		<supports>General</supports>
+		<requirements>([character:8],ID_UA26VO1_FEAT_DEATH_KNIGHT_INITIATE)||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Level 8+, Death Knight Initiate Feat</prerequisite>
+		<description>
+			<p class="flavor">Path of the Death Knight Feat (Prerequisite: Level 8+, Death Knight Initiate Feat)</p>
+			<p class="indent">The grave looks out through your eyes.</p>
+			<p class="indent"><b><i>Ability Score Increase.</i></b> Raise Strength, Constitution or Charisma by 1 (maximum 20).</p>
+			<p class="indent"><b><i>Awful Presence.</i></b> <i>Fear</i> is always prepared, with Charisma as your spellcasting ability for it. You can cast it by expending 1 Death Point instead of a spell slot, or with slots as normal. If you expend a Death Point, each creature that fails its save also takes 7 (2d6) Psychic damage.</p>
+			<p><i>Source: Unearthed Arcana 2026: Villainous Options, PDF p. 10</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_FEAR" /></div>
+		</description>
+		<sheet usage="1 Death Point">
+			<description>Cast Fear without a slot (Charisma, DC {{spellcasting:dc:cha}}). Each creature that fails its save also takes 2d6 Psychic damage. [UA26VO1]</description>
+		</sheet>
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Increase (Deathly Presence)" supports="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_STRENGTH|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_CONSTITUTION|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_CHARISMA" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_FEAR" />
+		</rules>
+	</element>
+
+	<element name="Unholy Steed" type="Feat" source="Unearthed Arcana 2026: Villainous Options" id="ID_UA26VO1_FEAT_UNHOLY_STEED">
+		<supports>General</supports>
+		<requirements>([character:8],ID_UA26VO1_FEAT_DEATH_KNIGHT_INITIATE)||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Level 8+, Death Knight Initiate Feat</prerequisite>
+		<description>
+			<p class="flavor">Path of the Death Knight Feat (Prerequisite: Level 8+, Death Knight Initiate Feat)</p>
+			<p class="indent">Something with burning eyes answers your call and lets you ride it.</p>
+			<p class="indent"><b><i>Ability Score Increase.</i></b> Raise Strength or Constitution by 1 (maximum 20).</p>
+			<p class="indent"><b><i>Spectral Steed.</i></b> <i>Find Steed</i> is always prepared, with Charisma as your spellcasting ability for it. You can cast it by expending 1 Death Point instead of a spell slot, or with slots as normal. If you expend a Death Point, the steed is a Fiend, and targets of your choice have Disadvantage on the Wisdom save against its Fell Glare.</p>
+			<p class="indent">The companion entry shows the steed as cast at level 2, which is how a Death Point casts it. With a higher-level slot, adjust its AC, Hit Points, and slam damage to the slot’s level; from level 4 it can also fly.</p>
+			<p><i>Source: Unearthed Arcana 2026: Villainous Options, PDF p. 10</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_FIND_STEED" /></div>
+		</description>
+		<sheet usage="1 Death Point">
+			<description>Cast Find Steed without a slot. The steed is a Fiend, and targets you choose have Disadvantage on the Wisdom save against its Fell Glare. [UA26VO1]</description>
+		</sheet>
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Increase (Unholy Steed)" supports="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_STRENGTH|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_CONSTITUTION" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_FIND_STEED" />
+			<select type="Companion" name="Spectral Steed (Unholy Steed)" supports="ID_UA26VO1_COMPANION_OTHERWORLDLY_STEED_FIEND" optional="true" />
+		</rules>
+	</element>
+
+	<element name="Otherworldly Steed (Fiend)" type="Companion" source="Unearthed Arcana 2026: Villainous Options" id="ID_UA26VO1_COMPANION_OTHERWORLDLY_STEED_FIEND">
+		<compendium display="false" />
+		<description>
+			<p><i>Source: Unearthed Arcana 2026: Villainous Options, PDF p. 10</i></p>
+		</description>
+		<setters>
+			<set name="size">Large</set>
+			<set name="type">Fiend</set>
+			<set name="alignment">Neutral</set>
+			<set name="ac">12 (10 + the spell’s level)</set>
+			<set name="hp">25 (5 + 10 per spell level)</set>
+			<set name="speed">60 ft., Fly 60 ft. (requires level 4+ spell)</set>
+			<set name="strength">18</set>
+			<set name="dexterity">12</set>
+			<set name="constitution">14</set>
+			<set name="intelligence">6</set>
+			<set name="wisdom">12</set>
+			<set name="charisma">8</set>
+			<set name="senses">Passive Perception 11</set>
+			<set name="languages">Telepathy 1 mile (works only with you)</set>
+			<set name="challenge">—</set>
+			<set name="traits">ID_UA26VO1_COMPANION_TRAIT_OTHERWORLDLY_STEED_FIEND_LIFE_BOND</set>
+			<set name="actions">ID_UA26VO1_COMPANION_ACTION_OTHERWORLDLY_STEED_FIEND_OTHERWORLDLY_SLAM,ID_UA26VO1_COMPANION_ACTION_OTHERWORLDLY_STEED_FIEND_FELL_GLARE_BONUS_ACTION_RECHARGES_AFTER_A_LONG_REST</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="12" bonus="base" />
+			<stat name="companion:hp:max" value="25" bonus="base" />
+			<stat name="companion:speed" value="60" bonus="base" />
+			<stat name="companion:proficiency" value="proficiency" bonus="base" />
+			<stat name="companion:proficiency" value="-2" bonus="base companion PB removal" />
+			<grant type="Companion Trait" id="ID_UA26VO1_COMPANION_TRAIT_OTHERWORLDLY_STEED_FIEND_LIFE_BOND" />
+		</rules>
+	</element>
+
+	<element name="Life Bond" type="Companion Trait" source="Unearthed Arcana 2026: Villainous Options" id="ID_UA26VO1_COMPANION_TRAIT_OTHERWORLDLY_STEED_FIEND_LIFE_BOND">
+		<compendium display="false" />
+		<description>
+			<p>When a level 1+ spell restores Hit Points to you, the steed regains as many if you are within 5 feet of it.</p>
+			<p><i>Source: Unearthed Arcana 2026: Villainous Options, PDF p. 10</i></p>
+		</description>
+		<sheet>
+			<description>When a level 1+ spell restores Hit Points to you, the steed regains as many if you are within 5 feet of it. [UA26VO1]</description>
+		</sheet>
+	</element>
+
+	<element name="Otherworldly Slam" type="Companion Action" source="Unearthed Arcana 2026: Villainous Options" id="ID_UA26VO1_COMPANION_ACTION_OTHERWORLDLY_STEED_FIEND_OTHERWORLDLY_SLAM">
+		<compendium display="false" />
+		<description>
+			<p>Melee Attack Roll with your spell attack modifier, reach 5 ft. Hit: 1d8 + 2 Necrotic damage (1d8 + the spell’s level).</p>
+			<p><i>Source: Unearthed Arcana 2026: Villainous Options, PDF p. 10</i></p>
+		</description>
+		<sheet>
+			<description>Melee Attack Roll with your spell attack modifier, reach 5 ft. Hit: 1d8 + 2 Necrotic damage (1d8 + the spell’s level). [UA26VO1]</description>
+		</sheet>
+	</element>
+
+	<element name="Fell Glare (Bonus Action; Recharges after a Long Rest)" type="Companion Action" source="Unearthed Arcana 2026: Villainous Options" id="ID_UA26VO1_COMPANION_ACTION_OTHERWORLDLY_STEED_FIEND_FELL_GLARE_BONUS_ACTION_RECHARGES_AFTER_A_LONG_REST">
+		<compendium display="false" />
+		<description>
+			<p>One creature the steed can see within 60 feet makes a Wisdom save against your spell save DC or is Frightened until your next turn ends. If you spent a Death Point on the spell, targets you choose have Disadvantage on the save.</p>
+			<p><i>Source: Unearthed Arcana 2026: Villainous Options, PDF p. 10</i></p>
+		</description>
+		<sheet>
+			<description>One creature the steed can see within 60 feet makes a Wisdom save against your spell save DC or is Frightened until your next turn ends. If you spent a Death Point on the spell, targets you choose have Disadvantage on the save. [UA26VO1]</description>
+		</sheet>
+	</element>
+
+	<element name="Death Knight Ascension" type="Feat" source="Unearthed Arcana 2026: Villainous Options" id="ID_UA26VO1_FEAT_DEATH_KNIGHT_ASCENSION">
+		<supports>General</supports>
+		<requirements>([character:12],ID_UA26VO1_FEAT_DEATH_KNIGHT_INITIATE,(ID_UA26VO1_FEAT_DREAD_AUTHORITY||ID_UA26VO1_FEAT_HARBINGER_OF_DOOM||ID_UA26VO1_FEAT_DEATHLY_PRESENCE||ID_UA26VO1_FEAT_UNHOLY_STEED))||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Level 12+, two Path of the Death Knight Feats</prerequisite>
+		<description>
+			<p class="flavor">Path of the Death Knight Feat (Prerequisite: Level 12+, two Path of the Death Knight Feats)</p>
+			<p class="indent">Your fall is complete, and you rise from it as a death knight.</p>
+			<p class="indent"><b><i>Ability Score Increase.</i></b> Raise Strength or Charisma by 1 (maximum 20).</p>
+			<p class="indent"><b><i>Undead.</i></b> You are Undead.</p>
+			<p class="indent"><b><i>Unholy Anatomy.</i></b> You have Resistance to Necrotic and Poison damage, and dehydration, malnutrition, and suffocation don’t give you Exhaustion.</p>
+			<p class="indent"><b><i>Hellfire Orb.</i></b> As a Magic action, expend 1 to 5 Death Points to hurl a ball of hellfire at a point you can see within 120 feet. Each creature in a 20-foot-radius Sphere there makes a Dexterity save (DC 8 + your Charisma modifier + your Proficiency Bonus). For each point expended, it takes 2d6 Fire damage and 2d6 Necrotic damage on a failure, or half as much on a success.</p>
+			<p><i>Source: Unearthed Arcana 2026: Villainous Options, PDF p. 10</i></p>
+		</description>
+		<sheet action="Magic Action" usage="1–5 Death Points">
+			<description>At a point you can see within 120 ft., each creature in a 20-ft.-radius Sphere makes a DC {{death knight:dc}} Dexterity save, taking 2d6 Fire and 2d6 Necrotic damage per point expended, or half on a success. Dehydration, malnutrition, and suffocation don’t give you Exhaustion. [UA26VO1]</description>
+		</sheet>
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Increase (Death Knight Ascension)" supports="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_STRENGTH|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_CHARISMA" />
+			<grant type="Racial Trait" id="ID_INTERNAL_RACIAL_TRAIT_TYPE_UNDEAD" />
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_NECROTIC" />
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_POISON" />
+			<stat name="death knight:dc" value="8" bonus="base" />
+			<stat name="death knight:dc" value="proficiency" bonus="proficiency" />
+			<stat name="death knight:dc" value="charisma:modifier" bonus="ability" />
+		</rules>
+	</element>
+</elements>

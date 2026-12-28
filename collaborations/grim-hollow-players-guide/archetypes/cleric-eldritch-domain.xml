@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Eldritch Domain</name>
+		<description>Personal-use content for Grim Hollow: The Players Guide. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Eldritch Domain" type="Archetype" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_CLERIC_ELDRITCH_DOMAIN">
+		<supports>Divine Domain</supports>
+		<description>
+			<p class="flavor">Something vast and wrong whispers to you in your sleep, and you have started to whisper back.</p>
+			<div element="ID_GHPG_ARCHETYPE_FEATURE_CLERIC_ELDRITCH_DOMAIN_DOMAIN_SPELLS" />
+			<div element="ID_GHPG_ARCHETYPE_FEATURE_CLERIC_ELDRITCH_DOMAIN_ELDRITCH_EFFECTS" />
+			<div element="ID_GHPG_ARCHETYPE_FEATURE_CLERIC_ELDRITCH_DOMAIN_UNPREDICTABLE_INSPIRATION" />
+			<div element="ID_GHPG_ARCHETYPE_FEATURE_CLERIC_ELDRITCH_DOMAIN_ELDRITCH_CONTAGION" />
+			<div element="ID_GHPG_ARCHETYPE_FEATURE_CLERIC_ELDRITCH_DOMAIN_CHANNEL_DIVINITY_PROPHECY_OF_DOOM" />
+			<div element="ID_GHPG_ARCHETYPE_FEATURE_CLERIC_ELDRITCH_DOMAIN_OTHERWORLDLY_CALM" />
+			<div element="ID_GHPG_ARCHETYPE_FEATURE_CLERIC_ELDRITCH_DOMAIN_POTENT_SPELLCASTING" />
+			<div element="ID_GHPG_ARCHETYPE_FEATURE_CLERIC_ELDRITCH_DOMAIN_SING_THE_SONG_THAT_ENDS_THE_WORLD" />
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 47</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_GHPG_ARCHETYPE_FEATURE_CLERIC_ELDRITCH_DOMAIN_DOMAIN_SPELLS" level="1" />
+			<grant type="Archetype Feature" id="ID_GHPG_ARCHETYPE_FEATURE_CLERIC_ELDRITCH_DOMAIN_ELDRITCH_EFFECTS" level="1" />
+			<grant type="Archetype Feature" id="ID_GHPG_ARCHETYPE_FEATURE_CLERIC_ELDRITCH_DOMAIN_UNPREDICTABLE_INSPIRATION" level="1" />
+			<grant type="Archetype Feature" id="ID_GHPG_ARCHETYPE_FEATURE_CLERIC_ELDRITCH_DOMAIN_ELDRITCH_CONTAGION" level="1" />
+			<grant type="Archetype Feature" id="ID_GHPG_ARCHETYPE_FEATURE_CLERIC_ELDRITCH_DOMAIN_CHANNEL_DIVINITY_PROPHECY_OF_DOOM" level="2" />
+			<grant type="Archetype Feature" id="ID_GHPG_ARCHETYPE_FEATURE_CLERIC_ELDRITCH_DOMAIN_OTHERWORLDLY_CALM" level="6" />
+			<grant type="Archetype Feature" id="ID_GHPG_ARCHETYPE_FEATURE_CLERIC_ELDRITCH_DOMAIN_POTENT_SPELLCASTING" level="8" />
+			<grant type="Archetype Feature" id="ID_GHPG_ARCHETYPE_FEATURE_CLERIC_ELDRITCH_DOMAIN_SING_THE_SONG_THAT_ENDS_THE_WORLD" level="17" />
+		</rules>
+	</element>
+
+	<element name="Domain Spells" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_CLERIC_ELDRITCH_DOMAIN_DOMAIN_SPELLS">
+		<description>
+			<p>You always have these spells prepared once you reach the cleric level shown. They don’t count against the number you can prepare, and they are cleric spells for you.</p>
+			<table><thead><tr><td>Cleric Level</td><td>Spells</td></tr></thead><tr><td>1</td><td><i>Hideous Laughter, Sleep</i></td></tr><tr><td>3</td><td><i>Detect Thoughts, See Invisibility</i></td></tr><tr><td>5</td><td><i>Fear, Tongues</i></td></tr><tr><td>7</td><td><i>Confusion, Phantasmal Killer</i></td></tr><tr><td>9</td><td><i>Contact Other Plane, Dream</i></td></tr></table>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 47</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Spell" id="ID_PHB_SPELL_TASHAS_HIDEOUS_LAUGHTER" level="1" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_PHB_SPELL_SLEEP" level="1" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_PHB_SPELL_DETECT_THOUGHTS" level="3" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_PHB_SPELL_SEE_INVISIBILITY" level="3" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_PHB_SPELL_FEAR" level="5" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_PHB_SPELL_TONGUES" level="5" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_PHB_SPELL_CONFUSION" level="7" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_PHB_SPELL_PHANTASMAL_KILLER" level="7" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_PHB_SPELL_CONTACT_OTHER_PLANE" level="9" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_PHB_SPELL_DREAM" level="9" spellcasting="Cleric" prepared="true" />
+		</rules>
+	</element>
+
+	<element name="Eldritch Effects" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_CLERIC_ELDRITCH_DOMAIN_ELDRITCH_EFFECTS">
+		<description>
+			<p>Your Eldritch Contagion and Prophecy of Doom features roll on this table.</p>
+			<table><thead><tr><td>d8</td><td>Effect</td></tr></thead><tr><td>1</td><td>Can’t speak or cast spells with verbal components.</td></tr><tr><td>2</td><td>Takes 1d8 psychic damage at the start of each of its turns.</td></tr><tr><td>3</td><td>Falls prone at once, and again at the end of any turn in which it moves 5 feet or more.</td></tr><tr><td>4</td><td>Has disadvantage on attack rolls and Wisdom (Perception) checks.</td></tr><tr><td>5</td><td>On its turn it can move or take an action, not both, and it can’t use reactions.</td></tr><tr><td>6</td><td>Has advantage on attack rolls, and attack rolls against it have advantage.</td></tr><tr><td>7</td><td>Is deafened, and can’t see anything more than 30 feet away.</td></tr><tr><td>8</td><td>Is frightened of you.</td></tr></table>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 47</i></p>
+		</description>
+		<sheet>
+			<description>d8: 1 no speech or verbal spells; 2 1d8 psychic at start of turns; 3 prone now and at the end of turns it moves 5+ ft.; 4 disadvantage on attacks and Perception; 5 move or act, no reactions; 6 attacks by and against it have advantage; 7 deafened, blind past 30 ft.; 8 frightened of you. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Unpredictable Inspiration" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_CLERIC_ELDRITCH_DOMAIN_UNPREDICTABLE_INSPIRATION">
+		<description>
+			<p>You learn any one cantrip, which is a cleric spell for you and doesn’t count against your cantrips known. You also gain proficiency in one skill. After each long rest, you can replace either or both with a different choice.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 48</i></p>
+		</description>
+		<sheet>
+			<description>After a long rest, you can change your bonus cantrip and your bonus skill. [GHPG]</description>
+		</sheet>
+		<rules>
+			<select type="Spell" name="Cantrip (Unpredictable Inspiration)" supports="0" spellcasting="Cleric" />
+			<select type="Proficiency" name="Skill (Unpredictable Inspiration)" supports="Skill" />
+		</rules>
+	</element>
+
+	<element name="Eldritch Contagion" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_CLERIC_ELDRITCH_DOMAIN_ELDRITCH_CONTAGION">
+		<description>
+			<p>When you cast a spell with a slot of 1st level or higher that targets at least one creature, you can use a bonus action that turn to make one of the targets roll a Wisdom save. If it fails, roll on the Eldritch Effects table; it suffers the result for 1 minute, repeating the save at the end of each of its turns to end it. The effect also ends if you use this feature again.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 48</i></p>
+		</description>
+		<sheet action="Bonus Action">
+			<description>When you cast a spell with a slot, one of its targets makes a DC {{cleric:spellcasting:dc}} Wisdom save or suffers a random Eldritch Effect for 1 minute (repeats the save at the end of its turns). Using this again ends the last one. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Channel Divinity: Prophecy of Doom" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_CLERIC_ELDRITCH_DOMAIN_CHANNEL_DIVINITY_PROPHECY_OF_DOOM">
+		<description>
+			<p>As an action, use your Channel Divinity and choose a point you can see within 120 feet, then roll on the Eldritch Effects table. Each creature in a 15-foot-radius sphere there must succeed on a Wisdom save or suffer the result for 1 minute, repeating the save at the end of each of its turns to end it.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 48</i></p>
+		</description>
+		<sheet alt="Prophecy of Doom" action="Action" usage="Channel Divinity">
+			<description>Point within 120 ft.: creatures in a 15-ft.-radius sphere make a DC {{cleric:spellcasting:dc}} Wisdom save or suffer one random Eldritch Effect for 1 minute (repeat at the end of each turn). [GHPG]</description>
+			<description level="17">Point within 120 ft.: creatures in a 15-ft.-radius sphere make a DC {{cleric:spellcasting:dc}} Wisdom save or take 10d10 psychic damage and suffer one random Eldritch Effect for 1 minute (repeat at the end of each turn). [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Otherworldly Calm" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_CLERIC_ELDRITCH_DOMAIN_OTHERWORLDLY_CALM">
+		<description>
+			<p>You have resistance to psychic damage and advantage on saves against being charmed and frightened. Attempts to read your thoughts fail automatically, and a creature that tries must succeed on a Wisdom save against your cleric spell save DC or take psychic damage equal to your cleric level.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 48</i></p>
+		</description>
+		<sheet>
+			<description>Advantage on saves against being charmed or frightened. Your thoughts can’t be read; a creature that tries makes a DC {{cleric:spellcasting:dc}} Wisdom save or takes {{level:cleric}} psychic damage. [GHPG]</description>
+		</sheet>
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_PSYCHIC" />
+		</rules>
+	</element>
+
+	<element name="Potent Spellcasting" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_CLERIC_ELDRITCH_DOMAIN_POTENT_SPELLCASTING">
+		<requirements>!ID_INTERNAL_FEATURE_REPLACEMENT_CLERIC_DIVINE_STRIKE_OR_POTENT_SPELLCASTING</requirements>
+		<description>
+			<p>You add your Wisdom modifier to the damage of your cleric cantrips.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 48</i></p>
+		</description>
+		<sheet>
+			<description>Add {{wisdom:modifier}} to the damage of your cleric cantrips. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Sing the Song That Ends the World" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_CLERIC_ELDRITCH_DOMAIN_SING_THE_SONG_THAT_ENDS_THE_WORLD">
+		<description>
+			<p>A creature that fails its save against your Prophecy of Doom also takes 10d10 psychic damage. After taking this damage, it is immune to it for 10 minutes.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 48</i></p>
+		</description>
+		<sheet>
+			<description>A creature that fails its save against Prophecy of Doom takes 10d10 psychic damage, at most once per 10 minutes. [GHPG]</description>
+		</sheet>
+	</element>
+</elements>

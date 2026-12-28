@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Ardling</name>
+		<description>Personal-use content for Unearthed Arcana: Unpublished Playtest Options. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Ardling" type="Race" source="Unearthed Arcana: Unpublished Playtest Options" id="ID_UAPT_RACE_ARDLING">
+		<description>
+			<p>Descendants of celestial animals from the Beastlands that learned to walk upright. An ardling has an animal’s head, sharp senses and a spark of divine magic, and may be small or hulking to match.</p>
+			<p class="indent"><b><i>Creature Type:</i></b> Humanoid</p>
+			<p class="indent"><b><i>Size:</i></b> Medium (about 4–7 feet tall) or Small (about 2–4 feet tall), chosen when you pick this species</p>
+			<p class="indent"><b><i>Speed:</i></b> 30 feet</p>
+			<div element="ID_UAPT_RACIAL_TRAIT_ARDLING_ANIMAL_ANCESTRY" />
+			<div element="ID_UAPT_RACIAL_TRAIT_ARDLING_DIVINE_MAGIC" />
+			<div element="ID_UAPT_RACIAL_TRAIT_ARDLING_KEEN_SENSES" />
+			<p><i>Source: Unearthed Arcana: Unpublished Playtest Options, Cleric and Revised Species, PDF p. 8</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Improvement Option (Ardling)" supports="Custom Ability Score Improvement Option" requirements="!ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<select type="Racial Trait" name="Size (Ardling)" supports="ID_INTERNAL_RACIAL_TRAIT_SMALL|ID_INTERNAL_RACIAL_TRAIT_MEDIUM" />
+			<stat name="innate speed" value="30" bonus="base" />
+			<grant type="Language" id="ID_LANGUAGE_COMMON" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<select type="Language" name="Language (Ardling)" supports="Standard" number="2" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<select type="Language" name="Customized Language (Ardling)" supports="Custom Race Language" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" number="3" />
+			<grant type="Racial Trait" id="ID_UAPT_RACIAL_TRAIT_ARDLING_ANIMAL_ANCESTRY" />
+			<grant type="Racial Trait" id="ID_UAPT_RACIAL_TRAIT_ARDLING_DIVINE_MAGIC" />
+			<grant type="Racial Trait" id="ID_UAPT_RACIAL_TRAIT_ARDLING_KEEN_SENSES" />
+		</rules>
+	</element>
+
+	<element name="Animal Ancestry" type="Racial Trait" source="Unearthed Arcana: Unpublished Playtest Options" id="ID_UAPT_RACIAL_TRAIT_ARDLING_ANIMAL_ANCESTRY">
+		<description>
+			<p>Your ancestor was a celestial animal. Choose Climber, Flyer, Racer, or Swimmer, then one of its animals or something similar. Your head looks like that animal’s.</p>
+			<p class="indent"><b><i>Climber.</i></b> (Bear, Cat, Lizard, Squirrel) You have a Climb Speed equal to your Speed. Once per turn when your Unarmed Strike damages a target, you can add your Proficiency Bonus to the damage.</p>
+			<p class="indent"><b><i>Flyer.</i></b> (Bat, Eagle, Owl, Raven) When you fall at least 10 feet, you can take a Reaction to glide down on small wings and take no damage from the fall. You can also flap them to have Advantage on the ability check you make to jump.</p>
+			<p class="indent"><b><i>Racer.</i></b> (Deer, Dog, Horse, Triceratops) When you Dash, your Speed rises for that action by ten times your Proficiency Bonus, in feet.</p>
+			<p class="indent"><b><i>Swimmer.</i></b> (Crocodile, Dolphin, Frog, Shark) You can hold your breath for 1 hour. You have a Swim Speed equal to your Speed and Resistance to Cold damage.</p>
+			<p><i>Source: Unearthed Arcana: Unpublished Playtest Options, Cleric and Revised Species, PDF p. 8</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Racial Trait" name="Animal Ancestry" supports="ID_UAPT_RACIAL_TRAIT_ARDLING_ANIMAL_ANCESTRY_CLIMBER|ID_UAPT_RACIAL_TRAIT_ARDLING_ANIMAL_ANCESTRY_FLYER|ID_UAPT_RACIAL_TRAIT_ARDLING_ANIMAL_ANCESTRY_RACER|ID_UAPT_RACIAL_TRAIT_ARDLING_ANIMAL_ANCESTRY_SWIMMER" />
+		</rules>
+	</element>
+
+	<element name="Divine Magic" type="Racial Trait" source="Unearthed Arcana: Unpublished Playtest Options" id="ID_UAPT_RACIAL_TRAIT_ARDLING_DIVINE_MAGIC">
+		<description>
+			<p>You know <i>Thaumaturgy</i>. Whenever you finish a Long Rest, you can swap it for another Cleric cantrip.</p>
+			<p class="indent">Choose Intelligence, Wisdom, or Charisma as your spellcasting ability for spells cast with this trait.</p>
+			<p><i>Source: Unearthed Arcana: Unpublished Playtest Options, Cleric and Revised Species, PDF p. 8</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Spell" name="Cantrip (Divine Magic)" supports="0,Cleric" default="ID_WOTC_PHB24_SPELL_THAUMATURGY" />
+			<select type="Racial Trait" name="Spellcasting Ability (Divine Magic)" supports="ID_UAPT_RACIAL_TRAIT_ARDLING_DIVINE_MAGIC_INTELLIGENCE|ID_UAPT_RACIAL_TRAIT_ARDLING_DIVINE_MAGIC_WISDOM|ID_UAPT_RACIAL_TRAIT_ARDLING_DIVINE_MAGIC_CHARISMA" />
+		</rules>
+	</element>
+
+	<element name="Keen Senses" type="Racial Trait" source="Unearthed Arcana: Unpublished Playtest Options" id="ID_UAPT_RACIAL_TRAIT_ARDLING_KEEN_SENSES">
+		<description>
+			<p>You have proficiency in Perception.</p>
+			<p><i>Source: Unearthed Arcana: Unpublished Playtest Options, Cleric and Revised Species, PDF p. 8</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_PERCEPTION" />
+		</rules>
+	</element>
+
+	<element name="Climber" type="Racial Trait" source="Unearthed Arcana: Unpublished Playtest Options" id="ID_UAPT_RACIAL_TRAIT_ARDLING_ANIMAL_ANCESTRY_CLIMBER">
+		<compendium display="false" />
+		<description>
+			<p>(Bear, Cat, Lizard, Squirrel) You have a Climb Speed equal to your Speed. Once per turn when your Unarmed Strike damages a target, you can add your Proficiency Bonus to the damage.</p>
+			<p><i>Source: Unearthed Arcana: Unpublished Playtest Options, Cleric and Revised Species, PDF p. 8</i></p>
+		</description>
+		<sheet alt="Animal Ancestry (Climber)">
+			<description>You have a Climb Speed equal to your Speed. Once per turn when your Unarmed Strike deals damage, add {{proficiency}} to it. [UAPT]</description>
+		</sheet>
+		<rules>
+			<stat name="innate speed:climb" value="innate speed" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Flyer" type="Racial Trait" source="Unearthed Arcana: Unpublished Playtest Options" id="ID_UAPT_RACIAL_TRAIT_ARDLING_ANIMAL_ANCESTRY_FLYER">
+		<compendium display="false" />
+		<description>
+			<p>(Bat, Eagle, Owl, Raven) When you fall at least 10 feet, you can take a Reaction to glide down on small wings and take no damage from the fall. You can also flap them to have Advantage on the ability check you make to jump.</p>
+			<p><i>Source: Unearthed Arcana: Unpublished Playtest Options, Cleric and Revised Species, PDF p. 8</i></p>
+		</description>
+		<sheet alt="Animal Ancestry (Flyer)">
+			<description>Reaction when you fall 10+ ft.: glide down and take no fall damage. You have Advantage on ability checks made to jump. [UAPT]</description>
+		</sheet>
+	</element>
+
+	<element name="Racer" type="Racial Trait" source="Unearthed Arcana: Unpublished Playtest Options" id="ID_UAPT_RACIAL_TRAIT_ARDLING_ANIMAL_ANCESTRY_RACER">
+		<compendium display="false" />
+		<description>
+			<p>(Deer, Dog, Horse, Triceratops) When you Dash, your Speed rises for that action by ten times your Proficiency Bonus, in feet.</p>
+			<p><i>Source: Unearthed Arcana: Unpublished Playtest Options, Cleric and Revised Species, PDF p. 8</i></p>
+		</description>
+		<sheet alt="Animal Ancestry (Racer)">
+			<description>When you Dash, your Speed rises by {{racer:speed}} ft. for that action. [UAPT]</description>
+		</sheet>
+		<rules>
+			<stat name="racer:speed" value="proficiency" />
+			<stat name="racer:speed" value="proficiency" />
+			<stat name="racer:speed" value="proficiency" />
+			<stat name="racer:speed" value="proficiency" />
+			<stat name="racer:speed" value="proficiency" />
+			<stat name="racer:speed" value="proficiency" />
+			<stat name="racer:speed" value="proficiency" />
+			<stat name="racer:speed" value="proficiency" />
+			<stat name="racer:speed" value="proficiency" />
+			<stat name="racer:speed" value="proficiency" />
+		</rules>
+	</element>
+
+	<element name="Swimmer" type="Racial Trait" source="Unearthed Arcana: Unpublished Playtest Options" id="ID_UAPT_RACIAL_TRAIT_ARDLING_ANIMAL_ANCESTRY_SWIMMER">
+		<compendium display="false" />
+		<description>
+			<p>(Crocodile, Dolphin, Frog, Shark) You can hold your breath for 1 hour. You have a Swim Speed equal to your Speed and Resistance to Cold damage.</p>
+			<p><i>Source: Unearthed Arcana: Unpublished Playtest Options, Cleric and Revised Species, PDF p. 8</i></p>
+		</description>
+		<sheet alt="Animal Ancestry (Swimmer)">
+			<description>You can hold your breath for 1 hour, and you have a Swim Speed equal to your Speed. [UAPT]</description>
+		</sheet>
+		<rules>
+			<stat name="innate speed:swim" value="innate speed" bonus="base" />
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_COLD" />
+		</rules>
+	</element>
+
+	<element name="Intelligence" type="Racial Trait" source="Unearthed Arcana: Unpublished Playtest Options" id="ID_UAPT_RACIAL_TRAIT_ARDLING_DIVINE_MAGIC_INTELLIGENCE">
+		<compendium display="false" />
+		<description>
+			<p>Intelligence is your spellcasting ability for Divine Magic.</p>
+			<p><i>Source: Unearthed Arcana: Unpublished Playtest Options, Cleric and Revised Species, PDF p. 8</i></p>
+		</description>
+		<sheet alt="Divine Magic">
+			<description>You know a Cleric cantrip and can swap it after each Long Rest (Intelligence). [UAPT]</description>
+		</sheet>
+	</element>
+
+	<element name="Wisdom" type="Racial Trait" source="Unearthed Arcana: Unpublished Playtest Options" id="ID_UAPT_RACIAL_TRAIT_ARDLING_DIVINE_MAGIC_WISDOM">
+		<compendium display="false" />
+		<description>
+			<p>Wisdom is your spellcasting ability for Divine Magic.</p>
+			<p><i>Source: Unearthed Arcana: Unpublished Playtest Options, Cleric and Revised Species, PDF p. 8</i></p>
+		</description>
+		<sheet alt="Divine Magic">
+			<description>You know a Cleric cantrip and can swap it after each Long Rest (Wisdom). [UAPT]</description>
+		</sheet>
+	</element>
+
+	<element name="Charisma" type="Racial Trait" source="Unearthed Arcana: Unpublished Playtest Options" id="ID_UAPT_RACIAL_TRAIT_ARDLING_DIVINE_MAGIC_CHARISMA">
+		<compendium display="false" />
+		<description>
+			<p>Charisma is your spellcasting ability for Divine Magic.</p>
+			<p><i>Source: Unearthed Arcana: Unpublished Playtest Options, Cleric and Revised Species, PDF p. 8</i></p>
+		</description>
+		<sheet alt="Divine Magic">
+			<description>You know a Cleric cantrip and can swap it after each Long Rest (Charisma). [UAPT]</description>
+		</sheet>
+	</element>
+</elements>

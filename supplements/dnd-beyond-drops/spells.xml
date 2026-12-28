@@ -176,4 +176,144 @@
 			<set name="duration">Instantaneous</set>
 		</setters>
 	</element>
+
+	<element name="Bolster from Death" type="Spell" source="D&amp;D Beyond Drops" id="ID_DROPS_SPELL_BOLSTER_FROM_DEATH">
+		<supports>Cleric, Druid, Sorcerer, Warlock</supports>
+		<description>
+			<p>You draw the last spark of life from a corpse you touch. It must have died within the past minute and can’t be a Construct or an Undead. You gain 15 Temporary Hit Points, and the spell ends early if you have none left.</p>
+			<p class="indent">For the duration, your Speed is 15 feet faster, you have Advantage on Strength, Dexterity, and Constitution saves, and once per round when you hit a creature with an attack roll, it takes an extra 2d6 Necrotic damage.</p>
+			<p class="indent"><b><i>Using a Higher-Level Spell Slot.</i></b> For each slot level above 3, you gain 5 more Temporary Hit Points and the extra damage grows by 1d6.</p>
+			<p><i>Source: D&amp;D Beyond Drops, D&amp;D Beyond page</i></p>
+		</description>
+		<setters>
+			<set name="keywords">necromancy</set>
+			<set name="level">3</set>
+			<set name="school">Necromancy</set>
+			<set name="time">Bonus Action</set>
+			<set name="range">Touch</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">2 Silver Pieces, which the spell consumes</set>
+			<set name="duration">10 minutes</set>
+		</setters>
+	</element>
+
+	<element name="Chilling Fog" type="Spell" source="D&amp;D Beyond Drops" id="ID_DROPS_SPELL_CHILLING_FOG">
+		<supports>Cleric, Druid, Ranger</supports>
+		<description>
+			<p>Cold fog spreads from you in a 10-foot Emanation. You and any creatures you choose when you cast the spell see through it normally. For everyone else, the area is Lightly Obscured, and their ranged attacks against targets inside it have Disadvantage.</p>
+			<p class="indent">Every creature in the Emanation has Resistance to Fire damage.</p>
+			<p class="indent"><b><i>Using a Higher-Level Spell Slot.</i></b> The Emanation grows by 10 feet for each slot level above 3.</p>
+			<p><i>Source: D&amp;D Beyond Drops, D&amp;D Beyond page</i></p>
+		</description>
+		<setters>
+			<set name="keywords">conjuration</set>
+			<set name="level">3</set>
+			<set name="school">Conjuration</set>
+			<set name="time">Action</set>
+			<set name="range">Self</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="isConcentration">true</set>
+			<set name="duration">Concentration, up to 10 minutes</set>
+		</setters>
+	</element>
+
+	<element name="Conjure Tools" type="Spell" source="D&amp;D Beyond Drops" id="ID_DROPS_SPELL_CONJURE_TOOLS">
+		<supports>Artificer, Bard, Ranger, Wizard</supports>
+		<description>
+			<p>You conjure one set of Artisan’s Tools of your choice and are proficient with it. When the spell ends the tools vanish, but anything you made or changed with them stays.</p>
+			<p class="indent">The spell ends early if you cast it again or if the tools are more than 10 feet from you.</p>
+			<p class="indent"><b><i>Using a Higher-Level Spell Slot.</i></b> With a level 3 slot, you count as two characters when working out how long it takes to craft a nonmagical item with the tools.</p>
+			<p><i>Source: D&amp;D Beyond Drops, D&amp;D Beyond page</i></p>
+		</description>
+		<setters>
+			<set name="keywords">conjuration</set>
+			<set name="level">2</set>
+			<set name="school">Conjuration</set>
+			<set name="time">Action</set>
+			<set name="range">30 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="duration">8 hours</set>
+		</setters>
+	</element>
+
+	<element name="Conjure Vermin" type="Spell" source="D&amp;D Beyond Drops" id="ID_DROPS_SPELL_CONJURE_VERMIN">
+		<supports>Druid, Ranger</supports>
+		<description>
+			<p>Spirits shaped like city pests (insects, rodents, bats or similar) gather as a Large swarm in a free space you can see in range. You have Half Cover while within 5 feet of it, and when you move on your turn you can move it up to 15 feet to a free space you can see.</p>
+			<p class="indent">When a creature you can see enters the swarm’s space or starts its turn within 5 feet of it, you can make that creature roll a Dexterity save, no more than once per turn. On a failure, it takes 3d10 Piercing damage and is Poisoned until the start of its next turn. On a success, it takes half as much damage only.</p>
+			<p class="indent"><b><i>Using a Higher-Level Spell Slot.</i></b> The damage grows by 1d10 for each slot level above 4.</p>
+			<p><i>Source: D&amp;D Beyond Drops, D&amp;D Beyond page</i></p>
+		</description>
+		<setters>
+			<set name="keywords">conjuration</set>
+			<set name="level">4</set>
+			<set name="school">Conjuration</set>
+			<set name="time">Action</set>
+			<set name="range">60 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="isConcentration">true</set>
+			<set name="duration">Concentration, up to 10 minutes</set>
+		</setters>
+	</element>
+
+	<element name="Feign Interest" type="Spell" source="D&amp;D Beyond Drops" id="ID_DROPS_SPELL_FEIGN_INTEREST">
+		<supports>Wizard</supports>
+		<description>
+			<p>To onlookers you seem alert and fascinated, whatever you’re really doing, even dozing off.</p>
+			<p class="indent">A creature can take the Search action to judge your state of mind. If its Wisdom (Insight) check meets your spell save DC, it sees how you truly look.</p>
+			<p><i>Source: D&amp;D Beyond Drops, D&amp;D Beyond page</i></p>
+		</description>
+		<setters>
+			<set name="keywords">illusion</set>
+			<set name="level">1</set>
+			<set name="school">Illusion</set>
+			<set name="time">Action</set>
+			<set name="range">Self</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="duration">1 hour</set>
+		</setters>
+	</element>
+
+	<element name="Pinky Swear" type="Spell" source="D&amp;D Beyond Drops" id="ID_DROPS_SPELL_PINKY_SWEAR">
+		<supports>Bard, Paladin, Wizard</supports>
+		<description>
+			<p>You touch a creature and make it a promise of 25 words or fewer. If you knowingly break the promise before the spell ends, the target knows at once if it is within 1 mile, and you start burning. This burning deals 1 Fire damage at the start of each of your turns instead of the usual amount.</p>
+			<p><i>Source: D&amp;D Beyond Drops, D&amp;D Beyond page</i></p>
+		</description>
+		<setters>
+			<set name="keywords">abjuration</set>
+			<set name="level">2</set>
+			<set name="school">Abjuration</set>
+			<set name="time">Action</set>
+			<set name="range">Touch</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="duration">24 hours</set>
+		</setters>
+	</element>
+
+	<element name="Quick Clothier" type="Spell" source="D&amp;D Beyond Drops" id="ID_DROPS_SPELL_QUICK_CLOTHIER">
+		<supports>Artificer, Bard, Wizard</supports>
+		<description>
+			<p>You change the color, style, decoration and form of one set of nonmagical clothing that nobody else is wearing, such as turning a ragged Robe into Fine Clothes. The new outfit can’t be worth more than 15 GP. The clothing changes back when the spell ends.</p>
+			<p><i>Source: D&amp;D Beyond Drops, D&amp;D Beyond page</i></p>
+		</description>
+		<setters>
+			<set name="keywords">transmutation</set>
+			<set name="level">1</set>
+			<set name="school">Transmutation</set>
+			<set name="time">Action</set>
+			<set name="range">Touch</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a set of clothing</set>
+			<set name="duration">24 hours</set>
+		</setters>
+	</element>
 </elements>

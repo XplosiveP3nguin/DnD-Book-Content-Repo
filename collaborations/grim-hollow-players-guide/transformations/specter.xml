@@ -1,0 +1,351 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Specter Transformation</name>
+		<description>Personal-use content for Grim Hollow: The Players Guide. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Undead" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_TRANSFORMATION_SPECTER_ORIGIN_UNDEAD">
+		<compendium display="false" />
+		<description>
+			<p>Contact with the afterlife caused your transformation. You are undead in addition to your other creature types.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 96</i></p>
+		</description>
+		<sheet alt="Spectral Presence: Undead">
+			<description>You are an undead in addition to your other creature types. Spells that affect humanoids still affect you, but effects that only affect undead of a specific CR don’t. You don’t age and can’t be aged magically. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Aberration" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_TRANSFORMATION_SPECTER_ORIGIN_ABERRATION">
+		<compendium display="false" />
+		<description>
+			<p>A flaw in reality caused your transformation. You are an aberration in addition to your other creature types.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 96</i></p>
+		</description>
+		<sheet alt="Spectral Presence: Aberration">
+			<description>You are an aberration in addition to your other creature types. Spells that affect humanoids still affect you, but effects that only affect aberrations of a specific CR don’t. You don’t age and can’t be aged magically. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Dexterity +2" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_TRANSFORMATION_SPECTER_DEXTERITY_PLUS_2">
+		<compendium display="false" />
+		<description>
+			<p>Your Dexterity score increases by 2.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 96</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="dexterity" value="2" alt="Spectral Presence" />
+		</rules>
+	</element>
+
+	<element name="Dexterity +1" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_TRANSFORMATION_SPECTER_DEXTERITY_PLUS_1">
+		<compendium display="false" />
+		<description>
+			<p>Your Dexterity score increases by 1.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 96</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="dexterity" value="1" alt="Spectral Presence" />
+		</rules>
+	</element>
+
+	<element name="No Dexterity Increase" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_TRANSFORMATION_SPECTER_DEXTERITY_PLUS_0">
+		<compendium display="false" />
+		<description>
+			<p>Your Dexterity is already 16 or higher, so Spectral Presence doesn’t raise it.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 96</i></p>
+		</description>
+		<sheet display="false" />
+	</element>
+
+	<element name="Charisma +1" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_TRANSFORMATION_SPECTER_CHARISMA_PLUS_1">
+		<compendium display="false" />
+		<description>
+			<p>Your Charisma score increases by 1.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 96</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="charisma" value="1" alt="Spectral Presence" />
+		</rules>
+	</element>
+
+	<element name="No Charisma Increase" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_TRANSFORMATION_SPECTER_CHARISMA_PLUS_0">
+		<compendium display="false" />
+		<description>
+			<p>Your Charisma is already 16 or higher, so Spectral Presence doesn’t raise it.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 96</i></p>
+		</description>
+		<sheet display="false" />
+	</element>
+
+	<element name="Spectral Presence" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_TRANSFORMATION_SPECTER_SPECTRAL_PRESENCE">
+		<description>
+			<p>Your Dexterity increases by 2 and your Charisma by 1, but neither can go above 16 this way. If the afterlife caused your transformation, you become undead as well as your other creature types; if something wrong with reality did, you become an aberration instead. Spells that affect humanoids still work on you, but effects that work only on your new type at a specific CR don’t.</p>
+			<p class="indent">You stop aging and can’t be aged by magic.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 96</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Racial Trait" name="Dexterity Increase, to a maximum of 16 (Specter)" supports="ID_GHPG_TRANSFORMATION_SPECTER_DEXTERITY_PLUS_2|ID_GHPG_TRANSFORMATION_SPECTER_DEXTERITY_PLUS_1|ID_GHPG_TRANSFORMATION_SPECTER_DEXTERITY_PLUS_0" default="ID_GHPG_TRANSFORMATION_SPECTER_DEXTERITY_PLUS_2" />
+			<select type="Racial Trait" name="Charisma Increase, to a maximum of 16 (Specter)" supports="ID_GHPG_TRANSFORMATION_SPECTER_CHARISMA_PLUS_1|ID_GHPG_TRANSFORMATION_SPECTER_CHARISMA_PLUS_0" default="ID_GHPG_TRANSFORMATION_SPECTER_CHARISMA_PLUS_1" />
+			<select type="Racial Trait" name="Specter Origin" supports="ID_GHPG_TRANSFORMATION_SPECTER_ORIGIN_UNDEAD|ID_GHPG_TRANSFORMATION_SPECTER_ORIGIN_ABERRATION" />
+		</rules>
+	</element>
+
+	<element name="Spectral Movement" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_TRANSFORMATION_SPECTER_SPECTRAL_MOVEMENT">
+		<description>
+			<p>Your walking speed increases by 10 feet, and difficult terrain doesn’t slow you. You can move through creatures and solid objects as if they were difficult terrain. If you end your turn inside one, you are pushed back to where you went in and take 1d6 force damage for every 10 feet (rounded up) you are moved. Objects you have carried for less than 1 minute can’t pass through with you.</p>
+			<p class="indent">During your turn, you have resistance to nonmagical bludgeoning, piercing and slashing damage from sources you can see.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 96</i></p>
+		</description>
+		<sheet>
+			<description>Ignore difficult terrain. Move through creatures and solid objects as if they were difficult terrain; if you end your turn inside one, you return to where you entered and take 1d6 force per 10 ft. (rounded up). During your turn, you have resistance to nonmagical bludgeoning, piercing and slashing damage from sources you can see. [GHPG]</description>
+		</sheet>
+		<rules>
+			<stat name="innate speed:misc" value="10" />
+		</rules>
+	</element>
+
+	<element name="Close to Death (Flaw)" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_TRANSFORMATION_SPECTER_CLOSE_TO_DEATH_FLAW">
+		<description>
+			<p>You have disadvantage on death saving throws. If you would be killed, the GM decides whether you die for good, beyond the reach of magic, or become an incorporeal undead or aberration under the GM’s control.</p>
+			<p class="indent">This flaw has no effect while you are on the Ethereal Plane.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 96</i></p>
+		</description>
+		<sheet alt="Flaw: Close to Death">
+			<description>You have disadvantage on death saves. If you would be killed, you either die beyond any restoring magic or become a creature the GM controls (GM’s choice). No effect on the Ethereal Plane. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Ethereal Phasing" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_TRANSFORMATION_SPECTER_ETHEREAL_PHASING">
+		<supports>GHPG Specter Boon 2</supports>
+		<description>
+			<p>You can cast <i>Blink</i> without a spell slot. You can do this a number of times equal to your transformation level, and you regain all uses when you finish a long rest.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 96</i></p>
+			<div class="reference"><div element="ID_PHB_SPELL_BLINK" /></div>
+		</description>
+		<sheet usage="{{specter transformation:level}}/Long Rest">
+			<description>Cast Blink without a spell slot. [GHPG]</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_PHB_SPELL_BLINK" />
+		</rules>
+	</element>
+
+	<element name="Spectral Flight" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_TRANSFORMATION_SPECTER_SPECTRAL_FLIGHT">
+		<supports>GHPG Specter Boon 2</supports>
+		<description>
+			<p>You gain a fly speed equal to your walking speed.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 96</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="speed:fly" value="speed" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Horrifying Visage" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_TRANSFORMATION_SPECTER_HORRIFYING_VISAGE">
+		<supports>GHPG Specter Boon 2</supports>
+		<description>
+			<p>As an action, you make each creature of your choice within 30 feet that can see you roll a Wisdom save. A creature that fails is frightened for 1 minute. It repeats the save at the end of each of its turns, with disadvantage if you are in its line of sight, ending the effect on itself on a success.</p>
+			<p class="indent">You can do this a number of times equal to your transformation level, and you regain all uses when you finish a long rest.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 96</i></p>
+		</description>
+		<sheet action="Action" usage="{{specter transformation:level}}/Long Rest">
+			<description>Creatures of your choice within 30 ft. that can see you make a DC {{specter transformation:dc}} Wisdom save or are frightened for 1 minute. They save again at the end of each of their turns, with disadvantage if you are in line of sight. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Hideous Appearance (Flaw)" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_TRANSFORMATION_SPECTER_HIDEOUS_APPEARANCE_FLAW">
+		<description>
+			<p>Your true form is ghostly and unnatural, and people may take you for a ghost or some other spirit. You can appear as the humanoid you once were, but this requires concentration. The GM decides how viewers react to your true form; fear and hostility are likely.</p>
+			<p class="indent">It shows itself when:</p>
+			<ul><li>You use concentration on something else, such as a spell.</li><li>You fall unconscious.</li><li>You enter hallowed ground.</li><li>You choose to reveal it.</li><li>You are under extreme emotional or physical stress and fail a Constitution save. The GM decides when to call for this and sets the DC.</li></ul>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 96</i></p>
+		</description>
+		<sheet alt="Flaw: Hideous Appearance">
+			<description>Looking like your old humanoid self requires concentration. Your true form shows if you concentrate on something else, fall unconscious, enter hallowed ground, choose to, or fail a Constitution save under extreme stress (GM’s call). [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Spectral Body" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_TRANSFORMATION_SPECTER_SPECTRAL_BODY">
+		<supports>GHPG Specter Boon 3</supports>
+		<description>
+			<ul><li>You are immune to disease, exhaustion and poison.</li><li>When you take damage other than force damage, you can use your reaction to gain resistance to that damage and reveal your Hideous Appearance.</li><li>You don’t need air, food, water or sleep.</li></ul>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 96</i></p>
+		</description>
+		<sheet action="Reaction">
+			<description>When you take damage other than force, gain resistance to it and reveal your Hideous Appearance. You are immune to disease, exhaustion and poison, and don’t need air, food, water or sleep. [GHPG]</description>
+		</sheet>
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_IMMUNITY_POISON" />
+		</rules>
+	</element>
+
+	<element name="Life Drain" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_TRANSFORMATION_SPECTER_LIFE_DRAIN">
+		<supports>GHPG Specter Boon 3</supports>
+		<description>
+			<p>As an action, a creature of your choice within 5 feet makes a Constitution save. On a failure, it takes 8d8 necrotic damage and you gain half that many temporary hit points. If this drops it to 0 hit points, it dies and you regain one use of this boon.</p>
+			<p class="indent">You can do this a number of times equal to your transformation level, and you regain all uses when you finish a long rest.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 97</i></p>
+		</description>
+		<sheet action="Action" usage="{{specter transformation:level}}/Long Rest">
+			<description>A creature within 5 ft. makes a DC {{specter transformation:dc}} Constitution save or takes 8d8 necrotic damage, and you gain half that as temporary HP. If it drops to 0 HP, it dies and you regain one use. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Haunting Jaunt" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_TRANSFORMATION_SPECTER_HAUNTING_JAUNT">
+		<supports>GHPG Specter Boon 3</supports>
+		<requirements>ID_GHPG_TRANSFORMATION_SPECTER_SPECTRAL_FLIGHT</requirements>
+		<description>
+			<p><b><i>Prerequisite.</i></b> Spectral Flight</p>
+			<p class="indent">As a bonus action, you fly in a straight line to an unoccupied space within 120 feet without provoking opportunity attacks. Each creature you pass through must succeed on a Constitution save or be frightened of you until the end of your next turn and take 3d6 + your Dexterity modifier psychic damage.</p>
+			<p class="indent">You can’t use this again until you finish a short or long rest.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 97</i></p>
+		</description>
+		<sheet action="Bonus Action" usage="1/Short Rest">
+			<description>Fly straight to an unoccupied space within 120 ft. without provoking opportunity attacks. Each creature you pass through makes a DC {{specter transformation:dc}} Constitution save or takes 3d6 + {{dexterity:modifier}} psychic damage and is frightened of you until the end of your next turn. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Untethered Mind (Flaw)" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_TRANSFORMATION_SPECTER_UNTETHERED_MIND_FLAW">
+		<description>
+			<p>Lesser memories of your old life are fading. When it is dramatic or would put you at a disadvantage, the GM can say you don’t remember something from it. You have disadvantage on Intelligence checks to recall information.</p>
+			<p class="indent">Your personality may shift too. You could let old grudges and traumas go, but it is more likely that you cling to what remains of yourself, turn bitter and come to resent the living.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 97</i></p>
+		</description>
+		<sheet alt="Flaw: Untethered Mind">
+			<description>You have disadvantage on Intelligence checks to recall information, and the GM can say you have forgotten something from your living past. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Call of Unmaking" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_TRANSFORMATION_SPECTER_CALL_OF_UNMAKING">
+		<supports>GHPG Specter Boon 4</supports>
+		<description>
+			<p>As a bonus action, you reveal your Hideous Appearance and give a mournful wail or a similar racking sound. Each creature of your choice within 30 feet, other than constructs and undead, makes a Constitution save, with advantage if it can’t hear you. On a failure, it is marked for 1 minute and takes an extra 1d6 necrotic damage each time it takes damage.</p>
+			<p class="indent">You can’t use this again until you finish a long rest.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 97</i></p>
+		</description>
+		<sheet action="Bonus Action" usage="1/Long Rest">
+			<description>Reveal your Hideous Appearance. Creatures of your choice within 30 ft. (not constructs or undead) make a DC {{specter transformation:dc}} Constitution save, with advantage if they can’t hear you. On a failure, they take an extra 1d6 necrotic each time they take damage for 1 minute. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Possession" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_TRANSFORMATION_SPECTER_POSSESSION">
+		<supports>GHPG Specter Boon 4</supports>
+		<description>
+			<p>As an action, you reveal your Hideous Appearance and enter the space of a humanoid or beast, which makes a Charisma save. On a failure, you vanish into it. The target is incapacitated and loses control of its body, though it stays aware, and you control the body.</p>
+			<p class="indent">Meanwhile you can’t be targeted by any attack, spell or other effect. You keep your alignment, Intelligence, Wisdom, Charisma, and any immunity to being charmed or frightened, and otherwise use the target’s statistics, but not its knowledge, class features or proficiencies.</p>
+			<p class="indent">This lasts until the body drops to 0 hit points, you end it as a bonus action, or an effect that ends possession forces you out. You then reappear in an unoccupied space within 5 feet of the body. You can’t use this again until you finish a short or long rest.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 97</i></p>
+		</description>
+		<sheet action="Action" usage="1/Short Rest">
+			<description>Reveal your Hideous Appearance and enter the space of a humanoid or beast. It makes a DC {{specter transformation:dc}} Charisma save or you possess it: you control its body with its statistics but your own Intelligence, Wisdom and Charisma, and can’t be targeted. Lasts until it drops to 0 HP, you end it (bonus action) or you are forced out. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Ethereal Denizen" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_TRANSFORMATION_SPECTER_ETHEREAL_DENIZEN">
+		<supports>GHPG Specter Boon 4</supports>
+		<description>
+			<p>You sense invisible creatures and objects, and those nearby on the Ethereal Plane, as if you were always under <i>See Invisibility</i>.</p>
+			<p class="indent">You can also use an action to cast <i>Etherealness</i> without a spell slot. You can’t do so again until you finish a short or long rest.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 97</i></p>
+			<div class="reference"><div element="ID_PHB_SPELL_SEE_INVISIBILITY" /><div element="ID_PHB_SPELL_ETHEREALNESS" /></div>
+		</description>
+		<sheet action="Action" usage="1/Short Rest">
+			<description>Cast Etherealness without a spell slot. You are always under the effect of See Invisibility. [GHPG]</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_PHB_SPELL_ETHEREALNESS" />
+		</rules>
+	</element>
+
+	<element name="Pull of Oblivion (Flaw)" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_TRANSFORMATION_SPECTER_PULL_OF_OBLIVION_FLAW">
+		<description>
+			<p>When you roll a natural 1 on a save against an effect that damages you, you lose 1d6 hit points for every two levels you have.</p>
+			<p class="indent">If you die, your body vanishes, and only <i>Wish</i> or <i>True Resurrection</i> can bring you back. If you and the GM agree, you might instead become a monster the GM controls, such as a wraith or a strange aberration.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 97</i></p>
+		</description>
+		<sheet alt="Flaw: Pull of Oblivion">
+			<description>When you roll a natural 1 on a save against an effect that damages you, you also lose {{level:half}}d6 HP. If you die, your body vanishes and only Wish or True Resurrection can restore you. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Transformation Level 2" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_TRANSFORMATION_SPECTER_LEVEL_2">
+		<compendium display="false" />
+		<description>
+			<p>You reach transformation level 2 as a specter. Choose one new boon of this level, provided you meet its prerequisite. You also gain this level’s flaw.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 96</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="specter transformation:level" value="1" />
+			<grant type="Racial Trait" id="ID_GHPG_TRANSFORMATION_SPECTER_HIDEOUS_APPEARANCE_FLAW" />
+			<select type="Racial Trait" name="Transformation Boon, Level 2 (Specter)" supports="GHPG Specter Boon 2" />
+		</rules>
+	</element>
+
+	<element name="Transformation Level 3" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_TRANSFORMATION_SPECTER_LEVEL_3">
+		<compendium display="false" />
+		<description>
+			<p>You reach transformation level 3 as a specter. Choose one new boon of this level or a lower one, provided you meet its prerequisite. You also gain this level’s flaw.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 96</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="specter transformation:level" value="1" />
+			<grant type="Racial Trait" id="ID_GHPG_TRANSFORMATION_SPECTER_UNTETHERED_MIND_FLAW" />
+			<select type="Racial Trait" name="Transformation Boon, Level 3 (Specter)" supports="GHPG Specter Boon 2||GHPG Specter Boon 3" />
+		</rules>
+	</element>
+
+	<element name="Transformation Level 4" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_TRANSFORMATION_SPECTER_LEVEL_4">
+		<compendium display="false" />
+		<description>
+			<p>You reach transformation level 4 as a specter. Choose one new boon of this level or a lower one, provided you meet its prerequisite. You also gain this level’s flaw.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 97</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="specter transformation:level" value="1" />
+			<grant type="Racial Trait" id="ID_GHPG_TRANSFORMATION_SPECTER_PULL_OF_OBLIVION_FLAW" />
+			<select type="Racial Trait" name="Transformation Boon, Level 4 (Specter)" supports="GHPG Specter Boon 2||GHPG Specter Boon 3||GHPG Specter Boon 4" />
+		</rules>
+	</element>
+
+	<element name="Specter Transformation" type="Item" source="Grim Hollow: The Players Guide" id="ID_GHPG_ITEM_SPECTER_TRANSFORMATION">
+		<description>
+			<p><i>Equip this item to begin the transformation, then make its choices. Pick “Transformation Level 2”, and later 3 and 4, as you reach them. It stays hidden from the inventory on the character sheet.</i></p>
+			<p class="indent">Death, or something from outside reality, has loosened your hold on the material world, and you are fading into a shade.</p>
+			<p class="indent"><b><i>Prerequisites.</i></b> Dexterity 13 or higher. You must also have touched the world of the dead, or met an entity or force that made your body start to slip out of existence.</p>
+			<p class="indent"><b><i>Transformation Save DC.</i></b> 8 + your proficiency bonus + your Dexterity modifier.</p>
+			<p class="indent"><b><i>Leveling up.</i></b> You start with every level 1 boon and the level 1 flaw. Each further level needs a milestone agreed with your GM, such as defeating a powerful ghostly undead and absorbing its power, surviving a near-death encounter with one, or opening a way to places of the dead. Suggested character levels are 1–4 for transformation level 1, 5–10 for level 2, 11–16 for level 3, and 17–20 for level 4.</p>
+			<p class="indent"><b><i>Removal.</i></b> Treat it as a curse with a level equal to your transformation level, but cast <i>Regenerate</i> in place of <i>Remove Curse</i> along with the cure components. At level 4, or after more than a year, only <i>Wish</i> can cure it. If you die and are resurrected, the GM decides whether the transformation remains.</p>
+			<div element="ID_GHPG_TRANSFORMATION_SPECTER_SPECTRAL_PRESENCE" />
+			<div element="ID_GHPG_TRANSFORMATION_SPECTER_SPECTRAL_MOVEMENT" />
+			<div element="ID_GHPG_TRANSFORMATION_SPECTER_CLOSE_TO_DEATH_FLAW" />
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 95</i></p>
+		</description>
+		<setters>
+			<set name="keywords">Grim Hollow, transformation, specter</set>
+			<set name="category">Additional Feature</set>
+			<set name="slot">misc</set>
+			<set name="inventory-hidden">true</set>
+		</setters>
+		<rules>
+			<stat name="specter transformation:level" value="1" />
+			<stat name="specter transformation:dc" value="8" />
+			<stat name="specter transformation:dc" value="proficiency" />
+			<stat name="specter transformation:dc" value="dexterity:modifier" />
+			<grant type="Racial Trait" id="ID_GHPG_TRANSFORMATION_SPECTER_SPECTRAL_PRESENCE" />
+			<grant type="Racial Trait" id="ID_GHPG_TRANSFORMATION_SPECTER_SPECTRAL_MOVEMENT" />
+			<grant type="Racial Trait" id="ID_GHPG_TRANSFORMATION_SPECTER_CLOSE_TO_DEATH_FLAW" />
+			<select type="Racial Trait" name="Transformation Level 2 (Specter)" supports="ID_GHPG_TRANSFORMATION_SPECTER_LEVEL_2" optional="true" />
+			<select type="Racial Trait" name="Transformation Level 3 (Specter)" supports="ID_GHPG_TRANSFORMATION_SPECTER_LEVEL_3" optional="true" requirements="ID_GHPG_TRANSFORMATION_SPECTER_LEVEL_2" />
+			<select type="Racial Trait" name="Transformation Level 4 (Specter)" supports="ID_GHPG_TRANSFORMATION_SPECTER_LEVEL_4" optional="true" requirements="ID_GHPG_TRANSFORMATION_SPECTER_LEVEL_3" />
+		</rules>
+	</element>
+</elements>

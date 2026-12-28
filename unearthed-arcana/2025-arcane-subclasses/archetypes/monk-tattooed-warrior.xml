@@ -1,0 +1,357 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Tattooed Warrior</name>
+		<description>Personal-use content for Unearthed Arcana 2025: Arcane Subclasses. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Bat" type="Archetype Feature" source="Unearthed Arcana 2025: Arcane Subclasses" id="ID_UA25ARC_ARCHETYPE_FEATURE_BEAST_TATTOO_BAT">
+		<supports>UA25ARC Beast Tattoo</supports>
+		<compendium display="false" />
+		<description>
+			<p>You know <i>Dancing Lights</i>, and you have Blindsight out to 10 feet.</p>
+			<p><i>Source: Unearthed Arcana 2025: Arcane Subclasses, “Arcane Subclasses Update” (September 2025), PDF p. 4</i></p>
+		</description>
+		<sheet>
+			<description>You know Dancing Lights (Wisdom) and have Blindsight 10 ft. [UA25ARC]</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_DANCING_LIGHTS" />
+			<grant type="Vision" id="ID_VISION_BLINDSIGHT" />
+			<stat name="blindsight:range" value="10" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Butterfly" type="Archetype Feature" source="Unearthed Arcana 2025: Arcane Subclasses" id="ID_UA25ARC_ARCHETYPE_FEATURE_BEAST_TATTOO_BUTTERFLY">
+		<supports>UA25ARC Beast Tattoo</supports>
+		<compendium display="false" />
+		<description>
+			<p>You know <i>Light</i>, and you can use your Dexterity modifier in place of Strength for the height of your High Jumps.</p>
+			<p><i>Source: Unearthed Arcana 2025: Arcane Subclasses, “Arcane Subclasses Update” (September 2025), PDF p. 4</i></p>
+		</description>
+		<sheet>
+			<description>You know Light (Wisdom). Use {{dexterity:modifier}} (Dexterity) instead of Strength for High Jump height. [UA25ARC]</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_LIGHT" />
+		</rules>
+	</element>
+
+	<element name="Crane" type="Archetype Feature" source="Unearthed Arcana 2025: Arcane Subclasses" id="ID_UA25ARC_ARCHETYPE_FEATURE_BEAST_TATTOO_CRANE">
+		<supports>UA25ARC Beast Tattoo</supports>
+		<compendium display="false" />
+		<description>
+			<p>You know <i>Guidance</i>. When an attack from your Flurry of Blows misses a creature, you have Advantage on your next attack roll against it before your next turn ends.</p>
+			<p><i>Source: Unearthed Arcana 2025: Arcane Subclasses, “Arcane Subclasses Update” (September 2025), PDF p. 4</i></p>
+		</description>
+		<sheet>
+			<description>You know Guidance (Wisdom). When a Flurry of Blows attack misses, your next attack roll against that target before the end of your next turn has Advantage. [UA25ARC]</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_GUIDANCE" />
+		</rules>
+	</element>
+
+	<element name="Horse" type="Archetype Feature" source="Unearthed Arcana 2025: Arcane Subclasses" id="ID_UA25ARC_ARCHETYPE_FEATURE_BEAST_TATTOO_HORSE">
+		<supports>UA25ARC Beast Tattoo</supports>
+		<compendium display="false" />
+		<description>
+			<p>You know <i>Message</i>. When you spend 1 Focus Point on Step of the Wind, your Speed rises by 10 feet until your next turn starts.</p>
+			<p><i>Source: Unearthed Arcana 2025: Arcane Subclasses, “Arcane Subclasses Update” (September 2025), PDF p. 4</i></p>
+		</description>
+		<sheet>
+			<description>You know Message (Wisdom). When you spend 1 Focus Point on Step of the Wind, gain +10 ft. Speed until the start of your next turn. [UA25ARC]</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_MESSAGE" />
+		</rules>
+	</element>
+
+	<element name="Tortoise" type="Archetype Feature" source="Unearthed Arcana 2025: Arcane Subclasses" id="ID_UA25ARC_ARCHETYPE_FEATURE_BEAST_TATTOO_TORTOISE">
+		<supports>UA25ARC Beast Tattoo</supports>
+		<compendium display="false" />
+		<description>
+			<p>You know <i>Spare the Dying</i>. When you spend 1 Focus Point on Patient Defense, you gain +1 AC until your next turn starts.</p>
+			<p><i>Source: Unearthed Arcana 2025: Arcane Subclasses, “Arcane Subclasses Update” (September 2025), PDF p. 4</i></p>
+		</description>
+		<sheet>
+			<description>You know Spare the Dying (Wisdom). When you spend 1 Focus Point on Patient Defense, gain +1 AC until the start of your next turn. [UA25ARC]</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SPARE_THE_DYING" />
+		</rules>
+	</element>
+
+	<element name="Comet" type="Archetype Feature" source="Unearthed Arcana 2025: Arcane Subclasses" id="ID_UA25ARC_ARCHETYPE_FEATURE_CELESTIAL_TATTOO_COMET">
+		<supports>UA25ARC Celestial Tattoo</supports>
+		<compendium display="false" />
+		<description>
+			<p>When you take the Search action, you can spend 1 Focus Point to add a roll of your Martial Arts die to the Wisdom check.</p>
+			<p><i>Source: Unearthed Arcana 2025: Arcane Subclasses, “Arcane Subclasses Update” (September 2025), PDF p. 4</i></p>
+		</description>
+		<sheet usage="1 Focus Point">
+			<description>When you take the Search action, add 1d{{martial arts:dice}} to the Wisdom check. [UA25ARC]</description>
+		</sheet>
+	</element>
+
+	<element name="Eclipse" type="Archetype Feature" source="Unearthed Arcana 2025: Arcane Subclasses" id="ID_UA25ARC_ARCHETYPE_FEATURE_CELESTIAL_TATTOO_ECLIPSE">
+		<supports>UA25ARC Celestial Tattoo</supports>
+		<compendium display="false" />
+		<description>
+			<p>When you take the Hide action, you can spend 1 Focus Point to add a roll of your Martial Arts die to the Dexterity (Stealth) check.</p>
+			<p><i>Source: Unearthed Arcana 2025: Arcane Subclasses, “Arcane Subclasses Update” (September 2025), PDF p. 4</i></p>
+		</description>
+		<sheet usage="1 Focus Point">
+			<description>When you take the Hide action, add 1d{{martial arts:dice}} to the Dexterity (Stealth) check. [UA25ARC]</description>
+		</sheet>
+	</element>
+
+	<element name="Sunburst" type="Archetype Feature" source="Unearthed Arcana 2025: Arcane Subclasses" id="ID_UA25ARC_ARCHETYPE_FEATURE_CELESTIAL_TATTOO_SUNBURST">
+		<supports>UA25ARC Celestial Tattoo</supports>
+		<compendium display="false" />
+		<description>
+			<p>When you take the Study action, you can spend 1 Focus Point to add a roll of your Martial Arts die to the Intelligence check.</p>
+			<p><i>Source: Unearthed Arcana 2025: Arcane Subclasses, “Arcane Subclasses Update” (September 2025), PDF p. 4</i></p>
+		</description>
+		<sheet usage="1 Focus Point">
+			<description>When you take the Study action, add 1d{{martial arts:dice}} to the Intelligence check. [UA25ARC]</description>
+		</sheet>
+	</element>
+
+	<element name="Cold" type="Archetype Feature" source="Unearthed Arcana 2025: Arcane Subclasses" id="ID_UA25ARC_ARCHETYPE_FEATURE_NATURE_TATTOO_SEA_STORM_COLD">
+		<compendium display="false" />
+		<description>
+			<p>You have Resistance to Cold damage.</p>
+			<p><i>Source: Unearthed Arcana 2025: Arcane Subclasses, “Arcane Subclasses Update” (September 2025), PDF p. 4</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_COLD" />
+		</rules>
+	</element>
+
+	<element name="Lightning" type="Archetype Feature" source="Unearthed Arcana 2025: Arcane Subclasses" id="ID_UA25ARC_ARCHETYPE_FEATURE_NATURE_TATTOO_SEA_STORM_LIGHTNING">
+		<compendium display="false" />
+		<description>
+			<p>You have Resistance to Lightning damage.</p>
+			<p><i>Source: Unearthed Arcana 2025: Arcane Subclasses, “Arcane Subclasses Update” (September 2025), PDF p. 4</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_LIGHTNING" />
+		</rules>
+	</element>
+
+	<element name="Thunder" type="Archetype Feature" source="Unearthed Arcana 2025: Arcane Subclasses" id="ID_UA25ARC_ARCHETYPE_FEATURE_NATURE_TATTOO_SEA_STORM_THUNDER">
+		<compendium display="false" />
+		<description>
+			<p>You have Resistance to Thunder damage.</p>
+			<p><i>Source: Unearthed Arcana 2025: Arcane Subclasses, “Arcane Subclasses Update” (September 2025), PDF p. 4</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_THUNDER" />
+		</rules>
+	</element>
+
+	<element name="Acid" type="Archetype Feature" source="Unearthed Arcana 2025: Arcane Subclasses" id="ID_UA25ARC_ARCHETYPE_FEATURE_NATURE_TATTOO_VOLCANO_ACID">
+		<compendium display="false" />
+		<description>
+			<p>You have Resistance to Acid damage.</p>
+			<p><i>Source: Unearthed Arcana 2025: Arcane Subclasses, “Arcane Subclasses Update” (September 2025), PDF p. 4</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_ACID" />
+		</rules>
+	</element>
+
+	<element name="Fire" type="Archetype Feature" source="Unearthed Arcana 2025: Arcane Subclasses" id="ID_UA25ARC_ARCHETYPE_FEATURE_NATURE_TATTOO_VOLCANO_FIRE">
+		<compendium display="false" />
+		<description>
+			<p>You have Resistance to Fire damage.</p>
+			<p><i>Source: Unearthed Arcana 2025: Arcane Subclasses, “Arcane Subclasses Update” (September 2025), PDF p. 4</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_FIRE" />
+		</rules>
+	</element>
+
+	<element name="Poison" type="Archetype Feature" source="Unearthed Arcana 2025: Arcane Subclasses" id="ID_UA25ARC_ARCHETYPE_FEATURE_NATURE_TATTOO_VOLCANO_POISON">
+		<compendium display="false" />
+		<description>
+			<p>You have Resistance to Poison damage.</p>
+			<p><i>Source: Unearthed Arcana 2025: Arcane Subclasses, “Arcane Subclasses Update” (September 2025), PDF p. 4</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_POISON" />
+		</rules>
+	</element>
+
+	<element name="Sea Storm" type="Archetype Feature" source="Unearthed Arcana 2025: Arcane Subclasses" id="ID_UA25ARC_ARCHETYPE_FEATURE_NATURE_TATTOO_SEA_STORM">
+		<supports>UA25ARC Nature Tattoo</supports>
+		<compendium display="false" />
+		<description>
+			<p>You have Resistance to Cold, Lightning, or Thunder damage (your choice). You can change it whenever you use Uncanny Metabolism or finish a Short or Long Rest.</p>
+			<p><i>Source: Unearthed Arcana 2025: Arcane Subclasses, “Arcane Subclasses Update” (September 2025), PDF p. 4</i></p>
+		</description>
+		<sheet>
+			<description>Resistance to Cold, Lightning, or Thunder damage. Change your choice after a Short or Long Rest, or when you use Uncanny Metabolism. [UA25ARC]</description>
+		</sheet>
+		<rules>
+			<select type="Archetype Feature" name="Damage Resistance (Sea Storm)" supports="ID_UA25ARC_ARCHETYPE_FEATURE_NATURE_TATTOO_SEA_STORM_COLD|ID_UA25ARC_ARCHETYPE_FEATURE_NATURE_TATTOO_SEA_STORM_LIGHTNING|ID_UA25ARC_ARCHETYPE_FEATURE_NATURE_TATTOO_SEA_STORM_THUNDER" />
+		</rules>
+	</element>
+
+	<element name="Volcano" type="Archetype Feature" source="Unearthed Arcana 2025: Arcane Subclasses" id="ID_UA25ARC_ARCHETYPE_FEATURE_NATURE_TATTOO_VOLCANO">
+		<supports>UA25ARC Nature Tattoo</supports>
+		<compendium display="false" />
+		<description>
+			<p>You have Resistance to Acid, Fire, or Poison damage (your choice). You can change it whenever you use Uncanny Metabolism or finish a Short or Long Rest.</p>
+			<p><i>Source: Unearthed Arcana 2025: Arcane Subclasses, “Arcane Subclasses Update” (September 2025), PDF p. 4</i></p>
+		</description>
+		<sheet>
+			<description>Resistance to Acid, Fire, or Poison damage. Change your choice after a Short or Long Rest, or when you use Uncanny Metabolism. [UA25ARC]</description>
+		</sheet>
+		<rules>
+			<select type="Archetype Feature" name="Damage Resistance (Volcano)" supports="ID_UA25ARC_ARCHETYPE_FEATURE_NATURE_TATTOO_VOLCANO_ACID|ID_UA25ARC_ARCHETYPE_FEATURE_NATURE_TATTOO_VOLCANO_FIRE|ID_UA25ARC_ARCHETYPE_FEATURE_NATURE_TATTOO_VOLCANO_POISON" />
+		</rules>
+	</element>
+
+	<element name="Beholder" type="Archetype Feature" source="Unearthed Arcana 2025: Arcane Subclasses" id="ID_UA25ARC_ARCHETYPE_FEATURE_MONSTER_TATTOO_BEHOLDER">
+		<supports>UA25ARC Monster Tattoo</supports>
+		<compendium display="false" />
+		<description>
+			<p>As your turn starts, you can spend 1 Focus Point to fly for 10 minutes, with a Fly Speed equal to your Speed, and hover.</p>
+			<p class="indent">As a Magic action, you can spend 1 Focus Point to shoot four eye rays at one or more targets you can see within 120 feet. Each is a ranged spell attack using Wisdom. A hit deals Force damage equal to a roll of your Martial Arts die + your Wisdom modifier.</p>
+			<p><i>Source: Unearthed Arcana 2025: Arcane Subclasses, “Arcane Subclasses Update” (September 2025), PDF p. 5</i></p>
+		</description>
+		<sheet usage="1 Focus Point">
+			<description>Start of turn (1 Focus Point): Fly {{speed}} ft. (hover) for 10 minutes. Magic action (1 Focus Point): four rays at targets you can see within 120 ft., +{{tattoo ray:attack}} to hit, 1d{{martial arts:dice}}+{{wisdom:modifier}} Force each. [UA25ARC]</description>
+		</sheet>
+		<rules>
+			<stat name="tattoo ray:attack" value="proficiency" bonus="proficiency" />
+			<stat name="tattoo ray:attack" value="wisdom:modifier" bonus="ability" />
+		</rules>
+	</element>
+
+	<element name="Chromatic Dragon" type="Archetype Feature" source="Unearthed Arcana 2025: Arcane Subclasses" id="ID_UA25ARC_ARCHETYPE_FEATURE_MONSTER_TATTOO_CHROMATIC_DRAGON">
+		<supports>UA25ARC Monster Tattoo</supports>
+		<compendium display="false" />
+		<description>
+			<p>When you take the Attack action on your turn, you can spend 1 Focus Point to swap one attack for a 30-foot Cone of Acid, Cold, Fire, Lightning, or Poison (your choice). Each creature there makes a Dexterity save against your tattoo DC, taking damage of that type equal to two rolls of your Martial Arts die + your Wisdom modifier on a failure or half as much on a success.</p>
+			<p><i>Source: Unearthed Arcana 2025: Arcane Subclasses, “Arcane Subclasses Update” (September 2025), PDF p. 5</i></p>
+		</description>
+		<sheet usage="1 Focus Point">
+			<description>Replace one attack of your Attack action with a 30-ft. Cone: DC {{monks focus:dc}} Dexterity save, 2d{{martial arts:dice}}+{{wisdom:modifier}} Acid, Cold, Fire, Lightning, or Poison damage, or half. [UA25ARC]</description>
+		</sheet>
+	</element>
+
+	<element name="Displacer Beast" type="Archetype Feature" source="Unearthed Arcana 2025: Arcane Subclasses" id="ID_UA25ARC_ARCHETYPE_FEATURE_MONSTER_TATTOO_DISPLACER_BEAST">
+		<supports>UA25ARC Monster Tattoo</supports>
+		<compendium display="false" />
+		<description>
+			<p>When you spend a Focus Point on Flurry of Blows or Step of the Wind, you can spend 1 more to cast <i>Mirror Image</i> as part of that Bonus Action.</p>
+			<p><i>Source: Unearthed Arcana 2025: Arcane Subclasses, “Arcane Subclasses Update” (September 2025), PDF p. 5</i></p>
+		</description>
+		<sheet usage="1 Focus Point">
+			<description>When you spend a Focus Point on Flurry of Blows or Step of the Wind, cast Mirror Image as part of the same Bonus Action. [UA25ARC]</description>
+		</sheet>
+	</element>
+
+	<element name="Troll" type="Archetype Feature" source="Unearthed Arcana 2025: Arcane Subclasses" id="ID_UA25ARC_ARCHETYPE_FEATURE_MONSTER_TATTOO_TROLL">
+		<supports>UA25ARC Monster Tattoo</supports>
+		<compendium display="false" />
+		<description>
+			<p>At the start of each of your turns, if you are Bloodied and have at least 1 Hit Point, you regain Hit Points equal to 5 + your Wisdom modifier. Severed body parts grow back when you finish a Short or Long Rest.</p>
+			<p><i>Source: Unearthed Arcana 2025: Arcane Subclasses, “Arcane Subclasses Update” (September 2025), PDF p. 5</i></p>
+		</description>
+		<sheet>
+			<description>At the start of each of your turns, if you are Bloodied and have at least 1 HP, regain 5+{{wisdom:modifier}} HP. Severed body parts regrow after a Short or Long Rest. [UA25ARC]</description>
+		</sheet>
+	</element>
+
+	<element name="Tattooed Warrior" type="Archetype" source="Unearthed Arcana 2025: Arcane Subclasses" id="ID_UA25ARC_ARCHETYPE_MONK_TATTOOED_WARRIOR">
+		<supports>Monk Subclass</supports>
+		<description>
+			<p class="flavor">Enhance Martial Arts with Your Magic Tattoos</p>
+			<p class="indent">Your skin is a spellbook of sorts. Each tattoo holds a power, and with focus you can redraw them.</p>
+			<div element="ID_UA25ARC_ARCHETYPE_FEATURE_MONK_TATTOOED_WARRIOR_MAGIC_TATTOOS" />
+			<div element="ID_UA25ARC_ARCHETYPE_FEATURE_MONK_TATTOOED_WARRIOR_BEAST_TATTOOS" />
+			<div element="ID_UA25ARC_ARCHETYPE_FEATURE_MONK_TATTOOED_WARRIOR_CELESTIAL_TATTOO" />
+			<div element="ID_UA25ARC_ARCHETYPE_FEATURE_MONK_TATTOOED_WARRIOR_NATURE_TATTOO" />
+			<div element="ID_UA25ARC_ARCHETYPE_FEATURE_MONK_TATTOOED_WARRIOR_MONSTER_TATTOO" />
+			<p><i>Source: Unearthed Arcana 2025: Arcane Subclasses, “Arcane Subclasses Update” (September 2025), PDF p. 4</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_UA25ARC_ARCHETYPE_FEATURE_MONK_TATTOOED_WARRIOR_MAGIC_TATTOOS" level="3" />
+			<grant type="Archetype Feature" id="ID_UA25ARC_ARCHETYPE_FEATURE_MONK_TATTOOED_WARRIOR_BEAST_TATTOOS" level="3" />
+			<grant type="Archetype Feature" id="ID_UA25ARC_ARCHETYPE_FEATURE_MONK_TATTOOED_WARRIOR_CELESTIAL_TATTOO" level="6" />
+			<grant type="Archetype Feature" id="ID_UA25ARC_ARCHETYPE_FEATURE_MONK_TATTOOED_WARRIOR_NATURE_TATTOO" level="11" />
+			<grant type="Archetype Feature" id="ID_UA25ARC_ARCHETYPE_FEATURE_MONK_TATTOOED_WARRIOR_MONSTER_TATTOO" level="17" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Magic Tattoos" type="Archetype Feature" source="Unearthed Arcana 2025: Arcane Subclasses" id="ID_UA25ARC_ARCHETYPE_FEATURE_MONK_TATTOOED_WARRIOR_MAGIC_TATTOOS">
+		<description>
+			<p>Your subclass features give you magic tattoos, which can look like any body marking you like and sit wherever you want. Injury doesn’t stop them from working.</p>
+			<p class="indent">Any save against a tattoo has a DC of 8 + your Wisdom modifier + your Proficiency Bonus, and Wisdom is your spellcasting ability for tattoo spells.</p>
+			<p class="indent">When you finish a Long Rest, you can reshape one tattoo, swapping its option for another from the same list.</p>
+			<p><i>Source: Unearthed Arcana 2025: Arcane Subclasses, “Arcane Subclasses Update” (September 2025), PDF p. 4</i></p>
+		</description>
+		<sheet alt="Magic Tattoos">
+			<description>Tattoo save DC {{monks focus:dc}}. Wisdom is your spellcasting ability for tattoo spells. After a Long Rest, you can swap one tattoo for another option from the same list. [UA25ARC]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 3: Beast Tattoos" type="Archetype Feature" source="Unearthed Arcana 2025: Arcane Subclasses" id="ID_UA25ARC_ARCHETYPE_FEATURE_MONK_TATTOOED_WARRIOR_BEAST_TATTOOS">
+		<description>
+			<p>You gain two of these animal tattoos: Bat, Butterfly, Crane, Horse, or Tortoise. Each grants a cantrip and another benefit.</p>
+			<p><i>Source: Unearthed Arcana 2025: Arcane Subclasses, “Arcane Subclasses Update” (September 2025), PDF p. 4</i></p>
+			<div class="reference"><div element="ID_UA25ARC_ARCHETYPE_FEATURE_BEAST_TATTOO_BAT" /><div element="ID_UA25ARC_ARCHETYPE_FEATURE_BEAST_TATTOO_BUTTERFLY" /><div element="ID_UA25ARC_ARCHETYPE_FEATURE_BEAST_TATTOO_CRANE" /><div element="ID_UA25ARC_ARCHETYPE_FEATURE_BEAST_TATTOO_HORSE" /><div element="ID_UA25ARC_ARCHETYPE_FEATURE_BEAST_TATTOO_TORTOISE" /></div>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Archetype Feature" name="Beast Tattoo" supports="UA25ARC Beast Tattoo" number="2" />
+		</rules>
+	</element>
+
+	<element name="Level 6: Celestial Tattoo" type="Archetype Feature" source="Unearthed Arcana 2025: Arcane Subclasses" id="ID_UA25ARC_ARCHETYPE_FEATURE_MONK_TATTOOED_WARRIOR_CELESTIAL_TATTOO">
+		<description>
+			<p>You gain one of these sky tattoos: Comet, Eclipse, or Sunburst.</p>
+			<p><i>Source: Unearthed Arcana 2025: Arcane Subclasses, “Arcane Subclasses Update” (September 2025), PDF p. 4</i></p>
+			<div class="reference"><div element="ID_UA25ARC_ARCHETYPE_FEATURE_CELESTIAL_TATTOO_COMET" /><div element="ID_UA25ARC_ARCHETYPE_FEATURE_CELESTIAL_TATTOO_ECLIPSE" /><div element="ID_UA25ARC_ARCHETYPE_FEATURE_CELESTIAL_TATTOO_SUNBURST" /></div>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Archetype Feature" name="Celestial Tattoo" supports="UA25ARC Celestial Tattoo" />
+		</rules>
+	</element>
+
+	<element name="Level 11: Nature Tattoo" type="Archetype Feature" source="Unearthed Arcana 2025: Arcane Subclasses" id="ID_UA25ARC_ARCHETYPE_FEATURE_MONK_TATTOOED_WARRIOR_NATURE_TATTOO">
+		<description>
+			<p>You gain one of these landscape tattoos: Sea Storm or Volcano.</p>
+			<p><i>Source: Unearthed Arcana 2025: Arcane Subclasses, “Arcane Subclasses Update” (September 2025), PDF p. 4</i></p>
+			<div class="reference"><div element="ID_UA25ARC_ARCHETYPE_FEATURE_NATURE_TATTOO_SEA_STORM" /><div element="ID_UA25ARC_ARCHETYPE_FEATURE_NATURE_TATTOO_VOLCANO" /></div>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Archetype Feature" name="Nature Tattoo" supports="UA25ARC Nature Tattoo" />
+		</rules>
+	</element>
+
+	<element name="Level 17: Monster Tattoo" type="Archetype Feature" source="Unearthed Arcana 2025: Arcane Subclasses" id="ID_UA25ARC_ARCHETYPE_FEATURE_MONK_TATTOOED_WARRIOR_MONSTER_TATTOO">
+		<description>
+			<p>You gain one of these monster tattoos: Beholder, Chromatic Dragon, Displacer Beast, or Troll.</p>
+			<p><i>Source: Unearthed Arcana 2025: Arcane Subclasses, “Arcane Subclasses Update” (September 2025), PDF p. 5</i></p>
+			<div class="reference"><div element="ID_UA25ARC_ARCHETYPE_FEATURE_MONSTER_TATTOO_BEHOLDER" /><div element="ID_UA25ARC_ARCHETYPE_FEATURE_MONSTER_TATTOO_CHROMATIC_DRAGON" /><div element="ID_UA25ARC_ARCHETYPE_FEATURE_MONSTER_TATTOO_DISPLACER_BEAST" /><div element="ID_UA25ARC_ARCHETYPE_FEATURE_MONSTER_TATTOO_TROLL" /></div>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Archetype Feature" name="Monster Tattoo" supports="UA25ARC Monster Tattoo" />
+		</rules>
+	</element>
+</elements>

@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Defiled Sorcery</name>
+		<description>Personal-use content for Unearthed Arcana 2025: Apocalyptic Subclasses. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Defiled Sorcery" type="Archetype" source="Unearthed Arcana 2025: Apocalyptic Subclasses" id="ID_UA25APO_ARCHETYPE_SORCERER_DEFILED_SORCERY">
+		<supports>Sorcerer Subclass</supports>
+		<description>
+			<p class="flavor">Siphon Life into Catastrophic Spells</p>
+			<p class="indent">Your magic feeds on living things. Grass blackens, neighbours sicken, and your spells hit all the harder for it.</p>
+			<div element="ID_UA25APO_ARCHETYPE_FEATURE_SORCERER_DEFILED_SORCERY_DEFILE_AND_EMPOWER" />
+			<div element="ID_UA25APO_ARCHETYPE_FEATURE_SORCERER_DEFILED_SORCERY_DEFILER_SPELLS" />
+			<div element="ID_UA25APO_ARCHETYPE_FEATURE_SORCERER_DEFILED_SORCERY_CORRUPTED_CASTER" />
+			<div element="ID_UA25APO_ARCHETYPE_FEATURE_SORCERER_DEFILED_SORCERY_WITHERING_AURA" />
+			<div element="ID_UA25APO_ARCHETYPE_FEATURE_SORCERER_DEFILED_SORCERY_SUPERIOR_DEFILER" />
+			<p><i>Source: Unearthed Arcana 2025: Apocalyptic Subclasses, PDF p. 4</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_UA25APO_ARCHETYPE_FEATURE_SORCERER_DEFILED_SORCERY_DEFILE_AND_EMPOWER" level="3" />
+			<grant type="Archetype Feature" id="ID_UA25APO_ARCHETYPE_FEATURE_SORCERER_DEFILED_SORCERY_DEFILER_SPELLS" level="3" />
+			<grant type="Archetype Feature" id="ID_UA25APO_ARCHETYPE_FEATURE_SORCERER_DEFILED_SORCERY_CORRUPTED_CASTER" level="6" />
+			<grant type="Archetype Feature" id="ID_UA25APO_ARCHETYPE_FEATURE_SORCERER_DEFILED_SORCERY_WITHERING_AURA" level="14" />
+			<grant type="Archetype Feature" id="ID_UA25APO_ARCHETYPE_FEATURE_SORCERER_DEFILED_SORCERY_SUPERIOR_DEFILER" level="18" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Defile and Empower" type="Archetype Feature" source="Unearthed Arcana 2025: Apocalyptic Subclasses" id="ID_UA25APO_ARCHETYPE_FEATURE_SORCERER_DEFILED_SORCERY_DEFILE_AND_EMPOWER">
+		<description>
+			<p>Once per turn when you roll damage for a spell you cast with a slot, you can feed it your own vitality. Roll and expend unspent Hit Point Dice, up to half the slot’s level (round up, minimum one), and add the total to one of the spell’s damage rolls.</p>
+			<p class="indent"><b><i>Life Steal.</i></b> You can try to drain another creature you can see within 30 feet instead. It makes a Constitution save against your spell save DC, succeeding automatically if it is immune to Exhaustion. On a failure, you roll and expend its unspent Hit Point Dice rather than yours, up to half the slot’s level (round down, minimum one), and add the total to one damage roll of the spell. Once a creature fails, you can’t use Life Steal again until you finish a Long Rest or spend 3 Sorcery Points (no action).</p>
+			<p class="indent"><b><i>Monsters.</i></b> A monster has Hit Point Dice too, usually shown in brackets after its Hit Points. Assume it hasn’t spent any when you meet it.</p>
+			<p><i>Source: Unearthed Arcana 2025: Apocalyptic Subclasses, PDF p. 4</i></p>
+		</description>
+		<sheet alt="Defile and Empower" usage="1/Turn">
+			<description>When you roll damage for a spell cast with a slot, expend your Hit Point Dice (up to half the slot’s level, round up) and add the roll to one damage roll. Life Steal (1/Long Rest or 3 Sorcery Points): a creature you can see within 30 ft. makes a DC {{sorcerer:spellcasting:dc}} Con save; on a failure, use its Hit Point Dice instead (up to half the slot’s level, round down, minimum 1). [UA25APO]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 3: Defiler Spells" type="Archetype Feature" source="Unearthed Arcana 2025: Apocalyptic Subclasses" id="ID_UA25APO_ARCHETYPE_FEATURE_SORCERER_DEFILED_SORCERY_DEFILER_SPELLS">
+		<description>
+			<p>These spells are always prepared for you from the listed Sorcerer level.</p>
+			<table><thead><tr><td>Sorcerer Level</td><td>Spells</td></tr></thead><tr><td>3</td><td><i>Blindness/Deafness, Inflict Wounds, Ray of Enfeeblement, Ray of Sickness</i></td></tr><tr><td>5</td><td><i>Bestow Curse, Vampiric Touch</i></td></tr><tr><td>7</td><td><i>Blight, Hallucinatory Terrain</i></td></tr><tr><td>9</td><td><i>Antilife Shell, Contagion</i></td></tr></table>
+			<p><i>Source: Unearthed Arcana 2025: Apocalyptic Subclasses, PDF p. 4</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_BLINDNESS_DEAFNESS" level="3" spellcasting="Sorcerer" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_INFLICT_WOUNDS" level="3" spellcasting="Sorcerer" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_RAY_OF_ENFEEBLEMENT" level="3" spellcasting="Sorcerer" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_RAY_OF_SICKNESS" level="3" spellcasting="Sorcerer" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_BESTOW_CURSE" level="5" spellcasting="Sorcerer" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_VAMPIRIC_TOUCH" level="5" spellcasting="Sorcerer" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_BLIGHT" level="7" spellcasting="Sorcerer" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_HALLUCINATORY_TERRAIN" level="7" spellcasting="Sorcerer" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_ANTILIFE_SHELL" level="9" spellcasting="Sorcerer" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_CONTAGION" level="9" spellcasting="Sorcerer" />
+		</rules>
+	</element>
+
+	<element name="Level 6: Corrupted Caster" type="Archetype Feature" source="Unearthed Arcana 2025: Apocalyptic Subclasses" id="ID_UA25APO_ARCHETYPE_FEATURE_SORCERER_DEFILED_SORCERY_CORRUPTED_CASTER">
+		<description>
+			<p><b><i>Defiler’s Ward.</i></b> When you use a Bonus Action to turn Sorcery Points into a spell slot, you can gain Temporary Hit Points equal to a number of d6s matching the slot’s level. While you have Temporary Hit Points, a creature that hits you with a melee attack roll takes Necrotic or Poison damage (your choice) equal to your Charisma modifier.</p>
+			<p class="indent"><b><i>Strengthened Rot.</i></b> Your Sorcerer spells and features ignore Resistance to Necrotic and Poison damage.</p>
+			<p><i>Source: Unearthed Arcana 2025: Apocalyptic Subclasses, PDF p. 4</i></p>
+		</description>
+		<sheet alt="Corrupted Caster">
+			<description>When you create a spell slot from Sorcery Points, gain 1d6 Temporary HP per slot level. While you have Temporary HP, a creature that hits you with a melee attack roll takes {{charisma:modifier}} Necrotic or Poison damage. Your Sorcerer spells and features ignore Necrotic and Poison Resistance. [UA25APO]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: Withering Aura" type="Archetype Feature" source="Unearthed Arcana 2025: Apocalyptic Subclasses" id="ID_UA25APO_ARCHETYPE_FEATURE_SORCERER_DEFILED_SORCERY_WITHERING_AURA">
+		<description>
+			<p>While your Innate Sorcery is active, a defiling aura fills a 15-foot Emanation from you, with these benefits.</p>
+			<p class="indent"><b><i>Defiling Shroud.</i></b> When an enemy in the aura hits you with an attack roll, you can reduce the attack’s total damage to you by your Charisma modifier.</p>
+			<p class="indent"><b><i>Essence Siphon.</i></b> When an enemy dies in the aura, you regain 1d4 Sorcery Points. This works once for each use of Innate Sorcery.</p>
+			<p><i>Source: Unearthed Arcana 2025: Apocalyptic Subclasses, PDF p. 4</i></p>
+		</description>
+		<sheet alt="Withering Aura">
+			<description>While Innate Sorcery is active, you have a 15-ft. aura. When an enemy in it hits you with an attack roll, reduce the damage by {{charisma:modifier}}. When an enemy dies in it, regain 1d4 Sorcery Points (once per use of Innate Sorcery). [UA25APO]</description>
+			<description level="18">While Innate Sorcery is active, you have a 30-ft. aura in which enemies can’t regain HP. When an enemy in it hits you with an attack roll, reduce the damage by {{charisma:modifier}}. When an enemy dies in it, regain 1d4 Sorcery Points (once per use of Innate Sorcery). [UA25APO]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 18: Superior Defiler" type="Archetype Feature" source="Unearthed Arcana 2025: Apocalyptic Subclasses" id="ID_UA25APO_ARCHETYPE_FEATURE_SORCERER_DEFILED_SORCERY_SUPERIOR_DEFILER">
+		<description>
+			<p><b><i>Fouled Soul.</i></b> You are immune to the Poisoned and Exhaustion conditions.</p>
+			<p class="indent"><b><i>Furthered Defilement.</i></b> Your Withering Aura grows to a 30-foot Emanation, and enemies can’t regain Hit Points in it.</p>
+			<p><i>Source: Unearthed Arcana 2025: Apocalyptic Subclasses, PDF p. 4</i></p>
+		</description>
+		<sheet alt="Superior Defiler">
+			<description>Immunity to the Poisoned and Exhaustion conditions. [UA25APO]</description>
+		</sheet>
+	</element>
+</elements>

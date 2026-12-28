@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Way of the Leaden Crown</name>
+		<description>Personal-use content for Grim Hollow: The Players Guide. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Way of the Leaden Crown" type="Archetype" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_MONK_WAY_OF_THE_LEADEN_CROWN">
+		<supports>Monastic Tradition</supports>
+		<description>
+			<p class="flavor">No god, fiend or primordial gets to rule your people. You will see to that, from behind the throne if need be.</p>
+			<div element="ID_GHPG_ARCHETYPE_FEATURE_MONK_WAY_OF_THE_LEADEN_CROWN_SUBTLE_HAND" />
+			<div element="ID_GHPG_ARCHETYPE_FEATURE_MONK_WAY_OF_THE_LEADEN_CROWN_PSIONIC_PROWESS" />
+			<div element="ID_GHPG_ARCHETYPE_FEATURE_MONK_WAY_OF_THE_LEADEN_CROWN_UNSUBTLE_STRIKE" />
+			<div element="ID_GHPG_ARCHETYPE_FEATURE_MONK_WAY_OF_THE_LEADEN_CROWN_PSYCHIC_CRUSH" />
+			<div element="ID_GHPG_ARCHETYPE_FEATURE_MONK_WAY_OF_THE_LEADEN_CROWN_PSIONIC_MASTERY" />
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 56</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_GHPG_ARCHETYPE_FEATURE_MONK_WAY_OF_THE_LEADEN_CROWN_SUBTLE_HAND" level="3" />
+			<grant type="Archetype Feature" id="ID_GHPG_ARCHETYPE_FEATURE_MONK_WAY_OF_THE_LEADEN_CROWN_PSIONIC_PROWESS" level="3" />
+			<grant type="Archetype Feature" id="ID_GHPG_ARCHETYPE_FEATURE_MONK_WAY_OF_THE_LEADEN_CROWN_UNSUBTLE_STRIKE" level="6" />
+			<grant type="Archetype Feature" id="ID_GHPG_ARCHETYPE_FEATURE_MONK_WAY_OF_THE_LEADEN_CROWN_PSYCHIC_CRUSH" level="11" />
+			<grant type="Archetype Feature" id="ID_GHPG_ARCHETYPE_FEATURE_MONK_WAY_OF_THE_LEADEN_CROWN_PSIONIC_MASTERY" level="17" />
+		</rules>
+	</element>
+
+	<element name="Subtle Hand" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_MONK_WAY_OF_THE_LEADEN_CROWN_SUBTLE_HAND">
+		<description>
+			<p>On your turn, your unarmed strikes have a reach of 10 feet and deal force damage instead of their normal type.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 56</i></p>
+		</description>
+		<sheet>
+			<description>On your turn, your unarmed strikes have 10 ft. reach and deal force damage. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Psionic Prowess" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_MONK_WAY_OF_THE_LEADEN_CROWN_PSIONIC_PROWESS">
+		<description>
+			<p>You learn <i>mage hand</i> if you don’t know it, and the hand you create is invisible.</p>
+			<p class="indent">You can use an action and ki to cast these spells without material components, using Wisdom: <i>detect evil and good</i> or <i>protection from evil and good</i> for 1 ki point, and <i>hold person</i>, <i>levitate</i> or <i>shatter</i> for 2 ki points.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 56</i></p>
+			<div class="reference"><div element="ID_PHB_SPELL_MAGE_HAND" /><div element="ID_PHB_SPELL_DETECT_EVIL_AND_GOOD" /><div element="ID_PHB_SPELL_PROTECTION_FROM_EVIL_AND_GOOD" /><div element="ID_PHB_SPELL_HOLD_PERSON" /><div element="ID_PHB_SPELL_LEVITATE" /><div element="ID_PHB_SPELL_SHATTER" /></div>
+		</description>
+		<sheet action="Action" usage="Ki">
+			<description>1 ki: cast detect evil and good or protection from evil and good. 2 ki: cast hold person, levitate or shatter. No material components (Wisdom, DC {{ki:dc}}). Your mage hand is invisible. [GHPG]</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_PHB_SPELL_MAGE_HAND" />
+			<grant type="Spell" id="ID_PHB_SPELL_DETECT_EVIL_AND_GOOD" />
+			<grant type="Spell" id="ID_PHB_SPELL_PROTECTION_FROM_EVIL_AND_GOOD" />
+			<grant type="Spell" id="ID_PHB_SPELL_HOLD_PERSON" />
+			<grant type="Spell" id="ID_PHB_SPELL_LEVITATE" />
+			<grant type="Spell" id="ID_PHB_SPELL_SHATTER" />
+		</rules>
+	</element>
+
+	<element name="Unsubtle Strike" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_MONK_WAY_OF_THE_LEADEN_CROWN_UNSUBTLE_STRIKE">
+		<description>
+			<p>When you hit a creature with an unarmed strike or monk weapon, you can make it roll a Strength save against your ki save DC. If it fails, you can push or pull it 10 feet. You can’t use this again until the start of your next turn.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 56</i></p>
+		</description>
+		<sheet usage="1/Round">
+			<description>When you hit with an unarmed strike or monk weapon, the target makes a DC {{ki:dc}} Strength save or you push or pull it 10 ft. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Psychic Crush" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_MONK_WAY_OF_THE_LEADEN_CROWN_PSYCHIC_CRUSH">
+		<description>
+			<p>Each time you hit a creature with an unarmed strike, it gains a pressure point. It loses them all if you give one to a different creature, or 1 minute after it last gained one.</p>
+			<p class="indent">As a bonus action on your turn, you can spend 1 ki point to crush a creature that has any. It makes a Strength save against your ki save DC. On a failure, it takes 1d8 force damage per pressure point and is restrained until the end of your next turn. On a success, it takes half as much and isn’t restrained. Either way, its pressure points are gone.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 56</i></p>
+		</description>
+		<sheet action="Bonus Action" usage="1 Ki">
+			<description>Your unarmed hits add a pressure point (one creature at a time, 1 minute). Crush: DC {{ki:dc}} Strength save, 1d8 force damage per point and restrained until the end of your next turn, or half damage on a success. All points are then lost. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Psionic Mastery" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_MONK_WAY_OF_THE_LEADEN_CROWN_PSIONIC_MASTERY">
+		<description>
+			<p>You can use an action and 5 ki points to cast <i>dispel evil and good</i>, <i>hold monster</i>, <i>telekinesis</i> or <i>wall of force</i> without material components, using Wisdom.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 56</i></p>
+			<div class="reference"><div element="ID_PHB_SPELL_DISPEL_EVIL_AND_GOOD" /><div element="ID_PHB_SPELL_HOLD_MONSTER" /><div element="ID_PHB_SPELL_TELEKINESIS" /><div element="ID_PHB_SPELL_WALL_OF_FORCE" /></div>
+		</description>
+		<sheet action="Action" usage="5 Ki">
+			<description>Cast dispel evil and good, hold monster, telekinesis or wall of force without material components (Wisdom, DC {{ki:dc}}). [GHPG]</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_PHB_SPELL_DISPEL_EVIL_AND_GOOD" />
+			<grant type="Spell" id="ID_PHB_SPELL_HOLD_MONSTER" />
+			<grant type="Spell" id="ID_PHB_SPELL_TELEKINESIS" />
+			<grant type="Spell" id="ID_PHB_SPELL_WALL_OF_FORCE" />
+		</rules>
+	</element>
+</elements>

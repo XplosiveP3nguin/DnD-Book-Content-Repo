@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Ruinbound Dwarf</name>
+		<description>Personal-use content for Exploring Eberron. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Personal Symbiont" type="Racial Trait" source="Exploring Eberron" id="ID_EXE_RACIAL_TRAIT_RUINBOUND_DWARF_PERSONAL_SYMBIONT">
+		<description>
+			<p>Your symbiont is part of your body, obviously alien, and can’t be removed. Choose a cantrip for it: <i>acid splash, guidance</i> (self only), <i>infestation, light, mage hand, poison spray</i> or <i>ray of frost</i>. Charisma is your spellcasting ability for it.</p>
+			<p class="indent">You can hide the symbiont, but you can cast the cantrip only while it is fully exposed, and it is plain that the symbiont is the source.</p>
+			<p class="indent">When you finish a long rest, you can mutate the symbiont and swap the cantrip for another on the list.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 211</i></p>
+		</description>
+		<sheet>
+			<description>You can cast the chosen cantrip while your symbiont is fully exposed (guidance: self only). You can swap the cantrip when you finish a long rest. (Spellcasting: Charisma) [EXE]</description>
+		</sheet>
+		<rules>
+			<select type="Spell" name="Cantrip (Personal Symbiont)" supports="ID_PHB_SPELL_ACID_SPLASH|ID_PHB_SPELL_GUIDANCE|ID_XGTE_SPELL_INFESTATION|ID_PHB_SPELL_LIGHT|ID_PHB_SPELL_MAGE_HAND|ID_PHB_SPELL_POISON_SPRAY|ID_PHB_SPELL_RAY_OF_FROST" />
+		</rules>
+	</element>
+
+	<element name="Symbiont Mastery" type="Racial Trait" source="Exploring Eberron" id="ID_EXE_RACIAL_TRAIT_RUINBOUND_DWARF_SYMBIONT_MASTERY">
+		<description>
+			<p>One magic item with the Symbiotic Nature property can be attuned to you without taking up an attunement slot. Also, after you finish a long rest, you can end your attunement to a magic item that has that property.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 211</i></p>
+		</description>
+		<sheet>
+			<description>One item with Symbiotic Nature doesn’t use an attunement slot. After a long rest, you can end your attunement to an item with Symbiotic Nature. [EXE]</description>
+		</sheet>
+	</element>
+
+	<element name="Ruinbound Dwarf" type="Sub Race" source="Exploring Eberron" id="ID_EXE_SUB_RACE_RUINBOUND_DWARF">
+		<supports>Dwarf</supports>
+		<description>
+			<p>A Mror dwarf born permanently fused to a personal symbiont. Ruinbound dwarves first appeared about thirty years ago, and nobody knows why.</p>
+			<p class="indent">Uses the dwarf traits from the <i>Player’s Handbook</i>, plus the traits below.</p>
+			<p class="indent"><b><i>Ability Score Increase.</i></b> Your Charisma score increases by 1.</p>
+			<p class="indent"><b><i>Mutations.</i></b> You may have other mutations, chosen from the list or rolled on a d8. They unsettle people but have no effect on the rules.</p>
+			<div element="ID_EXE_RACIAL_TRAIT_RUINBOUND_DWARF_PERSONAL_SYMBIONT" />
+			<div element="ID_EXE_RACIAL_TRAIT_RUINBOUND_DWARF_SYMBIONT_MASTERY" />
+			<p><i>Source: Exploring Eberron, PDF p. 211</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="charisma" value="1" requirements="!(ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI||ID_INTERNAL_GRANTS_BACKGROUND_ASI)" />
+			<select type="Ability Score Improvement" name="Custom Ability Score Improvement +1 (Ruinbound Dwarf)" supports="Custom Ability Score Increase 1" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI,!ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<select type="List" name="Ruinbound Mutation" optional="true">
+				<item id="1">Unnatural Hair: strange color, ectoplasmic, or moving by itself</item>
+				<item id="2">Unusual Skin: see-through, slick or oddly colored</item>
+				<item id="3">Aberrant Eyes: glowing, bestial, invisible or apparently missing</item>
+				<item id="4">Strange Appetites: burnt food, flowers or only live prey</item>
+				<item id="5">Living Tattoos: designs that drift over your skin beyond your control</item>
+				<item id="6">Ageless: you look far too old or too young, or seem to age backward</item>
+				<item id="7">Inexplicable Hearing: no visible ears, yet you hear perfectly</item>
+				<item id="8">Extra Joints: extra or reversed joints in fingers or limbs</item>
+			</select>
+			<grant type="Racial Trait" id="ID_EXE_RACIAL_TRAIT_RUINBOUND_DWARF_PERSONAL_SYMBIONT" />
+			<grant type="Racial Trait" id="ID_EXE_RACIAL_TRAIT_RUINBOUND_DWARF_SYMBIONT_MASTERY" />
+		</rules>
+	</element>
+</elements>

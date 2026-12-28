@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Companions</name>
+		<description>Personal-use content for Exploring Eberron. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Final Messenger" type="Companion" source="Exploring Eberron" id="ID_EXE_COMPANION_FINAL_MESSENGER">
+		<compendium display="false" />
+		<description>
+			<p>A tiny winged homunculus that carries messages for warforged.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 230</i></p>
+		</description>
+		<setters>
+			<set name="size">Tiny</set>
+			<set name="type">Construct</set>
+			<set name="alignment">unaligned</set>
+			<set name="ac">20</set>
+			<set name="hp">6</set>
+			<set name="speed">0 ft., fly 60 ft.</set>
+			<set name="strength">10</set>
+			<set name="dexterity">10</set>
+			<set name="constitution">10</set>
+			<set name="intelligence">10</set>
+			<set name="wisdom">10</set>
+			<set name="charisma">10</set>
+			<set name="immunities">poison, psychic</set>
+			<set name="conditionImmunities">all except unconscious</set>
+			<set name="senses">darkvision 60 ft., passive Perception 10</set>
+			<set name="languages">—</set>
+			<set name="challenge">—</set>
+			<set name="traits">ID_EXE_COMPANION_TRAIT_FINAL_MESSENGER_LIMITED_ENERGY</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="20" bonus="base" />
+			<stat name="companion:hp:max" value="6" />
+			<stat name="companion:speed:fly" value="60" bonus="base" />
+			<grant type="Companion Trait" id="ID_EXE_COMPANION_TRAIT_FINAL_MESSENGER_LIMITED_ENERGY" />
+		</rules>
+	</element>
+
+	<element name="Limited Energy" type="Companion Trait" source="Exploring Eberron" id="ID_EXE_COMPANION_TRAIT_FINAL_MESSENGER_LIMITED_ENERGY">
+		<compendium display="false" />
+		<description>
+			<p>It has no limbs, and Dash is the only action it can take. It stays active for 8 hours after detaching from a warforged, then falls unconscious until it completes a short or long rest attached to one, which also restores its hit points.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 230</i></p>
+		</description>
+		<sheet>
+			<description>It has no limbs, and Dash is the only action it can take. It stays active for 8 hours after detaching from a warforged, then falls unconscious until it completes a short or long rest attached to one, which also restores its hit points. [EXE]</description>
+		</sheet>
+	</element>
+</elements>

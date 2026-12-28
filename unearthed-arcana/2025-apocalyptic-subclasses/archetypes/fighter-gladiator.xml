@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Gladiator</name>
+		<description>Personal-use content for Unearthed Arcana 2025: Apocalyptic Subclasses. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Gladiator" type="Archetype" source="Unearthed Arcana 2025: Apocalyptic Subclasses" id="ID_UA25APO_ARCHETYPE_FIGHTER_GLADIATOR">
+		<supports>Fighter Subclass</supports>
+		<description>
+			<p class="flavor">Master Brutality and Blood Sport</p>
+			<p class="indent">You learned to fight in front of a crowd, where a dull victory is almost as bad as a loss.</p>
+			<div element="ID_UA25APO_ARCHETYPE_FEATURE_FIGHTER_GLADIATOR_BRUTALITY" />
+			<div element="ID_UA25APO_ARCHETYPE_FEATURE_FIGHTER_GLADIATOR_COMBAT_THEATRICS" />
+			<div element="ID_UA25APO_ARCHETYPE_FEATURE_FIGHTER_GLADIATOR_FLOURISH_PARRY" />
+			<div element="ID_UA25APO_ARCHETYPE_FEATURE_FIGHTER_GLADIATOR_BOLDER_BRUTALITIES" />
+			<div element="ID_UA25APO_ARCHETYPE_FEATURE_FIGHTER_GLADIATOR_BRUTAL_RESURGENCE" />
+			<div element="ID_UA25APO_ARCHETYPE_FEATURE_FIGHTER_GLADIATOR_MUTILATE" />
+			<p><i>Source: Unearthed Arcana 2025: Apocalyptic Subclasses, PDF p. 3</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_UA25APO_ARCHETYPE_FEATURE_FIGHTER_GLADIATOR_BRUTALITY" level="3" />
+			<grant type="Archetype Feature" id="ID_UA25APO_ARCHETYPE_FEATURE_FIGHTER_GLADIATOR_COMBAT_THEATRICS" level="3" />
+			<grant type="Archetype Feature" id="ID_UA25APO_ARCHETYPE_FEATURE_FIGHTER_GLADIATOR_FLOURISH_PARRY" level="7" />
+			<grant type="Archetype Feature" id="ID_UA25APO_ARCHETYPE_FEATURE_FIGHTER_GLADIATOR_BOLDER_BRUTALITIES" level="10" />
+			<grant type="Archetype Feature" id="ID_UA25APO_ARCHETYPE_FEATURE_FIGHTER_GLADIATOR_BRUTAL_RESURGENCE" level="15" />
+			<grant type="Archetype Feature" id="ID_UA25APO_ARCHETYPE_FEATURE_FIGHTER_GLADIATOR_MUTILATE" level="18" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Brutality" type="Archetype Feature" source="Unearthed Arcana 2025: Apocalyptic Subclasses" id="ID_UA25APO_ARCHETYPE_FEATURE_FIGHTER_GLADIATOR_BRUTALITY">
+		<description>
+			<p>Once per turn when your attack roll with a Melee weapon hits a creature, you can add one of the effects below. You can do this a number of times equal to your Charisma modifier (minimum once), regaining all uses on a Short or Long Rest.</p>
+			<p class="indent">Each effect lets you use a mastery property on top of a different one you are using with that weapon.</p>
+			<p class="indent"><b><i>Bleed.</i></b> You use Sap, and the target takes extra damage of the weapon’s type equal to your Charisma modifier (minimum 1).</p>
+			<p class="indent"><b><i>Bluff.</i></b> You use Vex, and you have Advantage on your next save before your next turn ends.</p>
+			<p class="indent"><b><i>Stumble.</i></b> You use Topple, and on its next turn the target can take an action or a Bonus Action, but not both.</p>
+			<p><i>Source: Unearthed Arcana 2025: Apocalyptic Subclasses, PDF p. 3</i></p>
+		</description>
+		<sheet alt="Brutality" usage="{{brutality:uses}}/Short Rest">
+			<description>Once per turn when you hit with a Melee weapon, add one mastery on top of a different one you are using. Bleed: Sap, +{{charisma:modifier}} damage (minimum 1). Bluff: Vex, Advantage on your next save before the end of your next turn. Stumble: Topple, target can’t take both an action and a Bonus Action on its next turn. [UA25APO]</description>
+			<description level="10">Once per turn when you hit with a Melee weapon, add one mastery on top of a different one you are using. Bleed: Sap, +{{charisma:modifier}} damage (minimum 1). Bluff: Vex, Advantage on your next save before the end of your next turn. Stumble: Topple, target can’t take both an action and a Bonus Action on its next turn. Rive: Cleave, ability modifier added to the extra attack’s damage. Rush: Push, then move up to your Speed without provoking Opportunity Attacks. Stagger: Slow, Disadvantage on the target’s next save before the end of your next turn. [UA25APO]</description>
+		</sheet>
+		<rules>
+			<stat name="brutality:uses" value="1" bonus="base" />
+			<stat name="brutality:uses" value="charisma:modifier" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Combat Theatrics" type="Archetype Feature" source="Unearthed Arcana 2025: Apocalyptic Subclasses" id="ID_UA25APO_ARCHETYPE_FEATURE_FIGHTER_GLADIATOR_COMBAT_THEATRICS">
+		<description>
+			<p><b><i>Athletic Flair.</i></b> You add your Charisma modifier (minimum +1) to Dexterity (Acrobatics) and Strength (Athletics) checks.</p>
+			<p class="indent"><b><i>Bonus Proficiency.</i></b> You are proficient in Acrobatics, Athletics, Deception, Intimidation, or Performance.</p>
+			<p><i>Source: Unearthed Arcana 2025: Apocalyptic Subclasses, PDF p. 3</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="athletic flair:bonus" value="1" bonus="base" />
+			<stat name="athletic flair:bonus" value="charisma:modifier" bonus="base" />
+			<stat name="acrobatics:misc" value="athletic flair:bonus" />
+			<stat name="athletics:misc" value="athletic flair:bonus" />
+			<select type="Proficiency" name="Skill Proficiency (Combat Theatrics)" supports="ID_PROFICIENCY_SKILL_ACROBATICS|ID_PROFICIENCY_SKILL_ATHLETICS|ID_PROFICIENCY_SKILL_DECEPTION|ID_PROFICIENCY_SKILL_INTIMIDATION|ID_PROFICIENCY_SKILL_PERFORMANCE" />
+		</rules>
+	</element>
+
+	<element name="Level 7: Flourish Parry" type="Archetype Feature" source="Unearthed Arcana 2025: Apocalyptic Subclasses" id="ID_UA25APO_ARCHETYPE_FEATURE_FIGHTER_GLADIATOR_FLOURISH_PARRY">
+		<description>
+			<p>When an enemy’s melee attack roll hits you, you can take a Reaction to add your Charisma modifier (minimum +1) to your AC against it, which might make it miss.</p>
+			<p class="indent"><b><i>Flourish Counter.</i></b> If it does miss, you can make an attack roll with a Melee weapon against that enemy as part of the Reaction. On a hit, you can add a Brutality effect without spending a use. Once this counterattack hits, you can’t make another until you finish a Long Rest or spend a use of Second Wind (no action).</p>
+			<p><i>Source: Unearthed Arcana 2025: Apocalyptic Subclasses, PDF p. 3</i></p>
+		</description>
+		<sheet alt="Flourish Parry" action="Reaction">
+			<description>When an enemy hits you with a melee attack roll, add {{charisma:modifier}} (minimum +1) to your AC against it. If it misses, counterattack with a Melee weapon; on a hit, add a Brutality effect for free. After a counterattack hits, you can’t counter again until a Long Rest or until you spend a use of Second Wind. [UA25APO]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 10: Bolder Brutalities" type="Archetype Feature" source="Unearthed Arcana 2025: Apocalyptic Subclasses" id="ID_UA25APO_ARCHETYPE_FEATURE_FIGHTER_GLADIATOR_BOLDER_BRUTALITIES">
+		<description>
+			<p>You gain three more Brutality options. Each also lets you use a mastery property on top of a different one.</p>
+			<p class="indent"><b><i>Rive.</i></b> You use Cleave, and you can add your ability modifier to the damage of the extra attack it grants.</p>
+			<p class="indent"><b><i>Rush.</i></b> You use Push, and you can move up to your Speed right away without provoking Opportunity Attacks.</p>
+			<p class="indent"><b><i>Stagger.</i></b> You use Slow, and the target has Disadvantage on its next save before your next turn ends.</p>
+			<p><i>Source: Unearthed Arcana 2025: Apocalyptic Subclasses, PDF p. 3</i></p>
+		</description>
+		<sheet display="false" />
+	</element>
+
+	<element name="Level 15: Brutal Resurgence" type="Archetype Feature" source="Unearthed Arcana 2025: Apocalyptic Subclasses" id="ID_UA25APO_ARCHETYPE_FEATURE_FIGHTER_GLADIATOR_BRUTAL_RESURGENCE">
+		<description>
+			<p>You regain one use of Brutality whenever you use Action Surge, or use Second Wind to regain Hit Points.</p>
+			<p><i>Source: Unearthed Arcana 2025: Apocalyptic Subclasses, PDF p. 3</i></p>
+		</description>
+		<sheet alt="Brutal Resurgence">
+			<description>Regain one use of Brutality when you use Action Surge, or when you use Second Wind to regain HP. [UA25APO]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 18: Mutilate" type="Archetype Feature" source="Unearthed Arcana 2025: Apocalyptic Subclasses" id="ID_UA25APO_ARCHETYPE_FEATURE_FIGHTER_GLADIATOR_MUTILATE">
+		<description>
+			<p>When your attack roll hits a Bloodied creature, you can try to maim it. It makes a Constitution save (DC 8 + your Charisma modifier + your Proficiency Bonus). A failure has these effects, which last until it regains Hit Points.</p>
+			<p class="indent"><b><i>Maimed.</i></b> When it takes the Attack action, it can make only one attack.</p>
+			<p class="indent"><b><i>Sluggish.</i></b> Its Speed is halved, and it has a −2 penalty to AC.</p>
+			<p class="indent">Once a target fails this save, you can’t use the feature again until you finish a Long Rest.</p>
+			<p><i>Source: Unearthed Arcana 2025: Apocalyptic Subclasses, PDF p. 3</i></p>
+		</description>
+		<sheet alt="Mutilate" usage="1/Long Rest">
+			<description>When you hit a Bloodied creature, it makes a DC {{mutilate:dc}} Constitution save. On a failure, until it regains HP: one attack per Attack action, Speed halved, −2 AC. The use is spent only when the target fails. [UA25APO]</description>
+		</sheet>
+		<rules>
+			<stat name="mutilate:dc" value="8" bonus="base" />
+			<stat name="mutilate:dc" value="proficiency" bonus="proficiency" />
+			<stat name="mutilate:dc" value="charisma:modifier" bonus="ability" />
+		</rules>
+	</element>
+</elements>

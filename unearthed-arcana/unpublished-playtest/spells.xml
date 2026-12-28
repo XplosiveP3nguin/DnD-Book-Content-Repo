@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Spells</name>
+		<description>Personal-use content for Unearthed Arcana: Unpublished Playtest Options. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Arcane Eruption" type="Spell" source="Unearthed Arcana: Unpublished Playtest Options" id="ID_UAPT_SPELL_ARCANE_ERUPTION">
+		<supports>Sorcerer</supports>
+		<description>
+			<p>Raw magic bursts in a 20-foot-radius Sphere centered on a point in range. Choose Acid, Cold, Fire, Lightning, Poison, Psychic, or Thunder. Each creature in the Sphere makes a Dexterity save, taking 6d6 damage of that type on a failure or half as much on a success.</p>
+			<p class="indent">Pick one of the d6s you rolled. Each creature that failed has the matching condition until the end of your next turn.</p>
+			<table><thead><tr><td>d6</td><td>Condition</td></tr></thead><tr><td>1</td><td>Incapacitated</td></tr><tr><td>2</td><td>Blinded</td></tr><tr><td>3</td><td>Frightened</td></tr><tr><td>4</td><td>Poisoned</td></tr><tr><td>5</td><td>Charmed</td></tr><tr><td>6</td><td>Deafened</td></tr></table>
+			<p class="indent"><b><i>Using a Higher-Level Spell Slot.</i></b> The damage grows by 1d6 for each slot level above 4.</p>
+			<p><i>Source: Unearthed Arcana: Unpublished Playtest Options, Player’s Handbook Playtest 7, PDF p. 43</i></p>
+		</description>
+		<setters>
+			<set name="keywords">evocation</set>
+			<set name="level">4</set>
+			<set name="school">Evocation</set>
+			<set name="time">Action</set>
+			<set name="range">120 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="duration">Instantaneous</set>
+		</setters>
+	</element>
+</elements>

@@ -2,7 +2,7 @@
 <elements>
 	<info>
 		<name>Magic Items from Bigby Presents: Glory of the Giants</name>
-		<update version="0.0.4">
+		<update version="0.0.5">
 			<file name="items-magic.xml" url="https://raw.githubusercontent.com/XplosiveP3nguin/DnD-Build-Content-Repo/master/supplements/glory-of-the-giants/items-magic.xml" />
 		</update>
 	</info>
@@ -556,6 +556,25 @@
 		</setters>
 	</element>
 
+	<element name="Sanctum Amulet" type="Magic Item" source="Bigby Presents: Glory of the Giants" id="ID_WOTC_GOTG_MAGIC_ITEM_SANCTUM_AMULET">
+		<description>
+			<p>A black opal pendant hangs at the base of this pearlescent chain. The sacred rune is inscribed on the back of the pendant.</p>
+			<p class="indent">While wearing this item, you have resistance to necrotic damage. Additionally, you can cast the <em>spare the dying</em> cantrip using either an action or a bonus action.</p>
+			<p class="indent"><strong><em>Invoking the Rune.</em></strong> When a creature you can see within 60 feet of you is reduced to 0 hit points as a result of taking damage, you can use your reaction to invoke the item’s rune, causing the pendant to flash with pale light. The creature then instead drops to 1 hit point.</p>
+			<p class="indent">Once the rune has been invoked, it can’t be invoked again until the next dawn.</p>
+		</description>
+		<setters>
+			<set name="keywords">necklace, amulet</set>
+			<set name="category">Wondrous Items</set>
+			<set name="slot">neck</set>
+			<set name="type">Wondrous Item</set>
+			<set name="attunement">true</set>
+			<set name="rarity">Very Rare</set>
+		</setters>
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_NECROTIC" />
+		</rules>
+	</element>
 	<element name="Shield of the Blazing Dreadnought" type="Magic Item" source="Bigby Presents: Glory of the Giants" id="ID_WOTC_GOTG_MAGIC_ITEM_SHIELD_OF_THE_BLAZING_DREADNOUGHT">
 		<description>
 			<p>Modeled after the formidable spiked tower shields wielded by some fire giants, this iron shield emanates a constant warmth.</p>

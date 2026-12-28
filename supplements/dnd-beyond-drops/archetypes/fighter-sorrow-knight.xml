@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Sorrow Knight</name>
+		<description>Personal-use content for D&amp;D Beyond Drops. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Sorrow Knight" type="Archetype" source="D&amp;D Beyond Drops" id="ID_DROPS_ARCHETYPE_FIGHTER_SORROW_KNIGHT">
+		<supports>Fighter Subclass</supports>
+		<description>
+			<p class="flavor">Channel Despair and Darkness to Protect Others</p>
+			<p class="indent">A sorrow knight has lost something past replacing: a love, a faith, a home. They draw on the Shadowfell’s gloom to turn that grief on their enemies, so that nobody else has to feel it.</p>
+			<table><thead><tr><td>1d6</td><td>The Shadowfell’s despair claimed you after...</td></tr></thead><tr><td>1</td><td>Monsters destroyed your home before you could reach it.</td></tr><tr><td>2</td><td>You saw that a good god would never answer you.</td></tr><tr><td>3</td><td>You couldn’t prevent the early death of the one you loved.</td></tr><tr><td>4</td><td>A shadow crossing opened under your childhood bed.</td></tr><tr><td>5</td><td>You realized your parents weren’t coming back for you.</td></tr><tr><td>6</td><td>You tumbled into an open grave.</td></tr></table>
+			<div element="ID_DROPS_ARCHETYPE_FEATURE_FIGHTER_SORROW_KNIGHT_DESPAIRING_STRIKES" />
+			<div element="ID_DROPS_ARCHETYPE_FEATURE_FIGHTER_SORROW_KNIGHT_SOLEMN_GAZE" />
+			<div element="ID_DROPS_ARCHETYPE_FEATURE_FIGHTER_SORROW_KNIGHT_DREADED_APPEARANCE" />
+			<div element="ID_DROPS_ARCHETYPE_FEATURE_FIGHTER_SORROW_KNIGHT_UNSETTLED_STRIKES" />
+			<div element="ID_DROPS_ARCHETYPE_FEATURE_FIGHTER_SORROW_KNIGHT_GRIM_CONSTITUTION" />
+			<div element="ID_DROPS_ARCHETYPE_FEATURE_FIGHTER_SORROW_KNIGHT_GRIEVING_MANTLE" />
+			<p><i>Source: D&amp;D Beyond Drops, D&amp;D Beyond page</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_DROPS_ARCHETYPE_FEATURE_FIGHTER_SORROW_KNIGHT_DESPAIRING_STRIKES" level="3" />
+			<grant type="Archetype Feature" id="ID_DROPS_ARCHETYPE_FEATURE_FIGHTER_SORROW_KNIGHT_SOLEMN_GAZE" level="3" />
+			<grant type="Archetype Feature" id="ID_DROPS_ARCHETYPE_FEATURE_FIGHTER_SORROW_KNIGHT_DREADED_APPEARANCE" level="7" />
+			<grant type="Archetype Feature" id="ID_DROPS_ARCHETYPE_FEATURE_FIGHTER_SORROW_KNIGHT_UNSETTLED_STRIKES" level="10" />
+			<grant type="Archetype Feature" id="ID_DROPS_ARCHETYPE_FEATURE_FIGHTER_SORROW_KNIGHT_GRIM_CONSTITUTION" level="15" />
+			<grant type="Archetype Feature" id="ID_DROPS_ARCHETYPE_FEATURE_FIGHTER_SORROW_KNIGHT_GRIEVING_MANTLE" level="18" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Despairing Strikes" type="Archetype Feature" source="D&amp;D Beyond Drops" id="ID_DROPS_ARCHETYPE_FEATURE_FIGHTER_SORROW_KNIGHT_DESPAIRING_STRIKES">
+		<description>
+			<p>Your grief fuels a pool of Despairing Strike Dice. You regain all expended dice when you finish a Short or Long Rest.</p>
+			<table><thead><tr><td>Fighter Level</td><td>Die Size</td><td>Number</td></tr></thead><tr><td>3</td><td>D8</td><td>3</td></tr><tr><td>10</td><td>D10</td><td>4</td></tr><tr><td>15</td><td>D12</td><td>5</td></tr></table>
+			<p class="indent">When you hit a creature with an attack roll using a weapon, you can expend one die, no more than one per attack. You deal extra Psychic damage equal to the roll and can add one of these effects. The save DC is 8 + your Wisdom modifier + your Proficiency Bonus.</p>
+			<p class="indent"><b><i>Abandoned.</i></b> The target must succeed on an Intelligence save or be Deafened until the end of your next turn. While Deafened, it treats every creature it can see as an enemy until the end of your next turn.</p>
+			<p class="indent"><b><i>Dread.</i></b> The target has Disadvantage on the next save it makes before the start of your next turn.</p>
+			<p><i>Source: D&amp;D Beyond Drops, D&amp;D Beyond page</i></p>
+		</description>
+		<sheet alt="Despairing Strikes" usage="{{despairing strikes:count}}d{{despairing strikes:die}}/Short Rest">
+			<description>When you hit with a weapon attack roll, expend one die (max one per attack) to deal extra Psychic damage equal to the roll and add an effect if you like. Abandoned: DC {{sorrow knight:dc}} Intelligence save or Deafened, regarding every creature it sees as an enemy, until the end of your next turn. Dread: Disadvantage on its next save before the start of your next turn. [DROPS]</description>
+			<description level="10">When you hit with a weapon attack roll, expend one die (max one per attack) to deal extra Psychic damage equal to the roll and add an effect if you like. Abandoned: DC {{sorrow knight:dc}} Intelligence save or Deafened, regarding every creature it sees as an enemy, until the end of your next turn. Dread: Disadvantage on its next save before the start of your next turn. Apathetic: Wisdom save or Incapacitated until the start of your next turn. Lost: Charisma save or Blinded with Speed 0 until the end of its next turn (half Speed on a success). Weary: Constitution save or 1 Exhaustion level (not above 2) until the end of your next turn. [DROPS]</description>
+		</sheet>
+		<rules>
+			<stat name="despairing strikes:count" value="3" />
+			<stat name="despairing strikes:count" value="1" level="10" />
+			<stat name="despairing strikes:count" value="1" level="15" />
+			<stat name="despairing strikes:die" value="8" />
+			<stat name="despairing strikes:die" value="2" level="10" />
+			<stat name="despairing strikes:die" value="2" level="15" />
+			<stat name="sorrow knight:dc" value="8" bonus="base" />
+			<stat name="sorrow knight:dc" value="proficiency" bonus="proficiency" />
+			<stat name="sorrow knight:dc" value="wisdom:modifier" bonus="ability" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Solemn Gaze" type="Archetype Feature" source="D&amp;D Beyond Drops" id="ID_DROPS_ARCHETYPE_FEATURE_FIGHTER_SORROW_KNIGHT_SOLEMN_GAZE">
+		<description>
+			<p><b><i>Darkvision.</i></b> You gain Darkvision out to 60 feet, or 60 feet more if you already have it.</p>
+			<p class="indent"><b><i>Empathetic Inquiry.</i></b> As a Magic action, you search the mind of a creature you can see within 30 feet. Unless it succeeds on a Wisdom save (DC 8 + your Wisdom modifier + your Proficiency Bonus), you learn one emotion that weighs on it, such as a worry, love or hatred. If it can see you, it knows what you did. You can do this a number of times equal to your Wisdom modifier (minimum of once) per Long Rest.</p>
+			<p><i>Source: D&amp;D Beyond Drops, D&amp;D Beyond page</i></p>
+		</description>
+		<sheet alt="Solemn Gaze" action="Magic Action" usage="{{solemn gaze:uses}}/Long Rest">
+			<description>A creature you can see within 30 ft. makes a DC {{sorrow knight:dc}} Wisdom save, or you learn an emotion that looms large in its mind. If it can see you, it knows. [DROPS]</description>
+		</sheet>
+		<rules>
+			<select type="Archetype Feature" name="Darkvision (Solemn Gaze)" supports="ID_DROPS_ARCHETYPE_FEATURE_FIGHTER_SORROW_KNIGHT_SOLEMN_GAZE_GAIN_DARKVISION|ID_DROPS_ARCHETYPE_FEATURE_FIGHTER_SORROW_KNIGHT_SOLEMN_GAZE_EXTEND_DARKVISION" />
+			<stat name="solemn gaze:uses" value="1" bonus="base" />
+			<stat name="solemn gaze:uses" value="wisdom:modifier" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Level 7: Dreaded Appearance" type="Archetype Feature" source="D&amp;D Beyond Drops" id="ID_DROPS_ARCHETYPE_FEATURE_FIGHTER_SORROW_KNIGHT_DREADED_APPEARANCE">
+		<description>
+			<p>When you use Tactical Shift, you can teleport to a free space you can see within 30 feet instead of moving.</p>
+			<p class="indent">Right after you reappear, you can briefly take the shape of other creatures’ fears. Each creature of your choice in a 5-foot Emanation from you makes a Wisdom save (DC 8 + your Wisdom modifier + your Proficiency Bonus). On a failure, it takes Psychic damage equal to a roll of your Despairing Strike Die and is Frightened until the end of your next turn. On a success, it takes half the damage only.</p>
+			<p><i>Source: D&amp;D Beyond Drops, D&amp;D Beyond page</i></p>
+		</description>
+		<sheet alt="Dreaded Appearance">
+			<description>Tactical Shift can teleport you up to 30 ft. to a space you can see. Then creatures of your choice in a 5-ft. Emanation make a DC {{sorrow knight:dc}} Wisdom save, taking 1d{{despairing strikes:die}} Psychic damage and becoming Frightened until the end of your next turn, or half damage only on a success. [DROPS]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 10: Unsettled Strikes" type="Archetype Feature" source="D&amp;D Beyond Drops" id="ID_DROPS_ARCHETYPE_FEATURE_FIGHTER_SORROW_KNIGHT_UNSETTLED_STRIKES">
+		<description>
+			<p>You gain these Despairing Strike effects.</p>
+			<p class="indent"><b><i>Apathetic.</i></b> The target must succeed on a Wisdom save or be Incapacitated until the start of your next turn. While Incapacitated this way, it can answer only in single words.</p>
+			<p class="indent"><b><i>Lost.</i></b> The target makes a Charisma save. On a failure, it is Blinded and its Speed is 0 until the end of its next turn. On a success, its Speed is halved until the end of its next turn.</p>
+			<p class="indent"><b><i>Weary.</i></b> The target must succeed on a Constitution save or gain 1 Exhaustion level. This can’t raise its Exhaustion above 2, and levels gained this way go away at the end of your next turn.</p>
+			<p><i>Source: D&amp;D Beyond Drops, D&amp;D Beyond page</i></p>
+		</description>
+		<sheet display="false" />
+	</element>
+
+	<element name="Level 15: Grim Constitution" type="Archetype Feature" source="D&amp;D Beyond Drops" id="ID_DROPS_ARCHETYPE_FEATURE_FIGHTER_SORROW_KNIGHT_GRIM_CONSTITUTION">
+		<description>
+			<p>You have Resistance to Necrotic and Psychic damage.</p>
+			<p class="indent">When an effect would reduce your Hit Point maximum, you can make a DC 15 Constitution save to prevent the reduction. The DC rises by 5 each time you make this save after the first, and resets to 15 when you finish a Short or Long Rest.</p>
+			<p><i>Source: D&amp;D Beyond Drops, D&amp;D Beyond page</i></p>
+		</description>
+		<sheet alt="Grim Constitution">
+			<description>When an effect would reduce your HP maximum, a DC 15 Constitution save prevents it. The DC rises by 5 each time after the first and resets on a Short or Long Rest. [DROPS]</description>
+		</sheet>
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_NECROTIC" />
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_PSYCHIC" />
+		</rules>
+	</element>
+
+	<element name="Level 18: Grieving Mantle" type="Archetype Feature" source="D&amp;D Beyond Drops" id="ID_DROPS_ARCHETYPE_FEATURE_FIGHTER_SORROW_KNIGHT_GRIEVING_MANTLE">
+		<description>
+			<p>When you use Action Surge, you attune yourself to the Shadowfell for 1 minute or until you are Incapacitated. While it lasts, you gain these benefits.</p>
+			<p class="indent"><b><i>Shade Form.</i></b> When an attack roll hits you, you can take a Reaction to turn insubstantial for a moment and reduce the attack’s damage to you to 0.</p>
+			<p class="indent"><b><i>Unwavering Resolve.</i></b> You have Immunity to the Charmed and Frightened conditions. If you had either when you activated this, it ends.</p>
+			<p><i>Source: D&amp;D Beyond Drops, D&amp;D Beyond page</i></p>
+		</description>
+		<sheet alt="Grieving Mantle">
+			<description>When you use Action Surge, for 1 minute or until Incapacitated: Reaction when an attack roll hits you to reduce its damage to 0, and you have Immunity to Charmed and Frightened (ending either on you). [DROPS]</description>
+		</sheet>
+	</element>
+
+	<element name="Gain Darkvision" type="Archetype Feature" source="D&amp;D Beyond Drops" id="ID_DROPS_ARCHETYPE_FEATURE_FIGHTER_SORROW_KNIGHT_SOLEMN_GAZE_GAIN_DARKVISION">
+		<compendium display="false" />
+		<description>
+			<p>Pick this if you have no Darkvision. You gain it out to 60 feet.</p>
+			<p><i>Source: D&amp;D Beyond Drops, D&amp;D Beyond page</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Vision" id="ID_VISION_DARKVISION" />
+		</rules>
+	</element>
+
+	<element name="Extend Darkvision" type="Archetype Feature" source="D&amp;D Beyond Drops" id="ID_DROPS_ARCHETYPE_FEATURE_FIGHTER_SORROW_KNIGHT_SOLEMN_GAZE_EXTEND_DARKVISION">
+		<compendium display="false" />
+		<description>
+			<p>Pick this if you already have Darkvision. Its range grows by 60 feet.</p>
+			<p><i>Source: D&amp;D Beyond Drops, D&amp;D Beyond page</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="darkvision:range" value="60" />
+		</rules>
+	</element>
+</elements>

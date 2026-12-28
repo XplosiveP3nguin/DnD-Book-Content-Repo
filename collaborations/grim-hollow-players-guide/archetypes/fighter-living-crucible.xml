@@ -1,0 +1,329 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Living Crucible</name>
+		<description>Personal-use content for Grim Hollow: The Players Guide. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Living Crucible" type="Archetype" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FIGHTER_LIVING_CRUCIBLE">
+		<supports>Martial Archetype</supports>
+		<description>
+			<p class="flavor">Your blood is one-third alchemy by now. Nobody else could survive a sip of what you drink before breakfast.</p>
+			<div element="ID_GHPG_ARCHETYPE_FEATURE_FIGHTER_LIVING_CRUCIBLE_COMPOUND_CREATOR" />
+			<div element="ID_GHPG_ARCHETYPE_FEATURE_FIGHTER_LIVING_CRUCIBLE_STUDENT_OF_ALCHEMY" />
+			<div element="ID_GHPG_ARCHETYPE_FEATURE_FIGHTER_LIVING_CRUCIBLE_QUICK_CREATION" />
+			<div element="ID_GHPG_ARCHETYPE_FEATURE_FIGHTER_LIVING_CRUCIBLE_LIVING_CAULDRON" />
+			<div element="ID_GHPG_ARCHETYPE_FEATURE_FIGHTER_LIVING_CRUCIBLE_TOXIN_TRANSMUTATION" />
+			<div element="ID_GHPG_ARCHETYPE_FEATURE_FIGHTER_LIVING_CRUCIBLE_LIVING_CATALYST" />
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 54</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_GHPG_ARCHETYPE_FEATURE_FIGHTER_LIVING_CRUCIBLE_COMPOUND_CREATOR" level="3" />
+			<grant type="Archetype Feature" id="ID_GHPG_ARCHETYPE_FEATURE_FIGHTER_LIVING_CRUCIBLE_STUDENT_OF_ALCHEMY" level="3" />
+			<grant type="Archetype Feature" id="ID_GHPG_ARCHETYPE_FEATURE_FIGHTER_LIVING_CRUCIBLE_QUICK_CREATION" level="7" />
+			<grant type="Archetype Feature" id="ID_GHPG_ARCHETYPE_FEATURE_FIGHTER_LIVING_CRUCIBLE_LIVING_CAULDRON" level="10" />
+			<grant type="Archetype Feature" id="ID_GHPG_ARCHETYPE_FEATURE_FIGHTER_LIVING_CRUCIBLE_TOXIN_TRANSMUTATION" level="15" />
+			<grant type="Archetype Feature" id="ID_GHPG_ARCHETYPE_FEATURE_FIGHTER_LIVING_CRUCIBLE_LIVING_CATALYST" level="18" />
+		</rules>
+	</element>
+
+	<element name="Compound Creator" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_FIGHTER_LIVING_CRUCIBLE_COMPOUND_CREATOR">
+		<description>
+			<p><b><i>Creating Compounds.</i></b> You learn three alchemical compounds. With alchemist’s supplies and 10 minutes, you can make any number of the compounds you know. They stay potent until the end of your next long rest. You learn two more at 7th, 10th and 15th level, and each time you can also swap one you know.</p>
+			<p class="indent"><b><i>Consuming Compounds.</i></b> You take one compound as a bonus action. Between long rests, you can safely take a number equal to 1 + your Constitution modifier (at least 1). Each one beyond that gives you a level of exhaustion. Different compounds work together, but repeating one adds nothing.</p>
+			<p class="indent"><b><i>Toxic to Others.</i></b> Only you gain the benefits. Any other creature that takes one must succeed on a Constitution save (DC 8 + your proficiency bonus + your Intelligence modifier) or be poisoned for 1 minute.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 54</i></p>
+		</description>
+		<sheet action="Bonus Action" usage="{{living crucible:compounds}}/Long Rest">
+			<description>Take one compound you have made. Each beyond your safe limit gives you a level of exhaustion. Anyone else who takes one makes a DC {{living crucible:dc}} Constitution save or is poisoned for 1 minute. [GHPG]</description>
+		</sheet>
+		<rules>
+			<stat name="living crucible:dc" value="8" bonus="base" />
+			<stat name="living crucible:dc" value="proficiency" bonus="proficiency" />
+			<stat name="living crucible:dc" value="intelligence:modifier" bonus="ability" />
+			<stat name="living crucible:compounds" value="1" bonus="base" />
+			<stat name="living crucible:compounds" value="constitution:modifier" bonus="ability" />
+			<select type="Archetype Feature" name="Compounds, 3rd Level" supports="GHPG Living Crucible Compound" number="3" level="3" />
+			<select type="Archetype Feature" name="Compounds, 7th Level" supports="GHPG Living Crucible Compound" number="2" level="7" />
+			<select type="Archetype Feature" name="Compounds, 10th Level" supports="GHPG Living Crucible Compound" number="2" level="10" />
+			<select type="Archetype Feature" name="Compounds, 15th Level" supports="GHPG Living Crucible Compound" number="2" level="15" />
+		</rules>
+	</element>
+
+	<element name="Student of Alchemy" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_FIGHTER_LIVING_CRUCIBLE_STUDENT_OF_ALCHEMY">
+		<description>
+			<p>You gain proficiency with alchemist’s supplies, and your proficiency bonus is doubled for ability checks that use it.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 55</i></p>
+		</description>
+		<sheet>
+			<description>Double your proficiency bonus for checks with alchemist’s supplies. [GHPG]</description>
+		</sheet>
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_TOOL_PROFICIENCY_ALCHEMISTS_SUPPLIES" />
+		</rules>
+	</element>
+
+	<element name="Quick Creation" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_FIGHTER_LIVING_CRUCIBLE_QUICK_CREATION">
+		<description>
+			<p>Once per long rest, you can make and take one compound you know with a single bonus action.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 55</i></p>
+		</description>
+		<sheet action="Bonus Action" usage="1/Long Rest">
+			<description>Make and take one compound you know. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Living Cauldron" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_FIGHTER_LIVING_CRUCIBLE_LIVING_CAULDRON">
+		<description>
+			<p>You can safely take 3 + your Constitution modifier compounds (at least 1) between long rests. From 18th level, this is 5 + your Constitution modifier.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 55</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="living crucible:compounds" value="2" />
+			<stat name="living crucible:compounds" value="2" level="18" />
+		</rules>
+	</element>
+
+	<element name="Toxin Transmutation" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_FIGHTER_LIVING_CRUCIBLE_TOXIN_TRANSMUTATION">
+		<description>
+			<p>As a bonus action, you can end one effect that is poisoning you. When you do, you gain temporary hit points equal to your fighter level.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 55</i></p>
+		</description>
+		<sheet action="Bonus Action">
+			<description>End one effect that is poisoning you and gain {{level:fighter}} temporary HP. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Living Catalyst" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_FIGHTER_LIVING_CRUCIBLE_LIVING_CATALYST">
+		<description>
+			<p>After each long rest, you can swap one compound you know for another.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 55</i></p>
+		</description>
+		<sheet>
+			<description>After a long rest, swap one compound you know for another. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Adrenal Injection" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_FIGHTER_LIVING_CRUCIBLE_COMPOUND_ADRENAL_INJECTION">
+		<supports>GHPG Living Crucible Compound</supports>
+		<compendium display="false" />
+		<description>
+			<p>For 1 minute, your speed increases by 10 feet and your jump distances triple.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 55</i></p>
+		</description>
+		<sheet>
+			<description>For 1 minute, your speed increases by 10 feet and your jump distances triple. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Allsense Injection" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_FIGHTER_LIVING_CRUCIBLE_COMPOUND_ALLSENSE_INJECTION">
+		<supports>GHPG Living Crucible Compound</supports>
+		<compendium display="false" />
+		<description>
+			<p>For 1 minute, you have blindsight out to 30 feet.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 55</i></p>
+		</description>
+		<sheet>
+			<description>For 1 minute, you have blindsight out to 30 feet. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Arcane Eye Oil" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_FIGHTER_LIVING_CRUCIBLE_COMPOUND_ARCANE_EYE_OIL">
+		<supports>GHPG Living Crucible Compound</supports>
+		<compendium display="false" />
+		<description>
+			<p>For 1 hour, you sense magic as though affected by <i>detect magic</i>.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 55</i></p>
+		</description>
+		<sheet>
+			<description>For 1 hour, you sense magic as though affected by detect magic. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Draught of Bull’s Strength" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_FIGHTER_LIVING_CRUCIBLE_COMPOUND_DRAUGHT_OF_BULLS_STRENGTH">
+		<supports>GHPG Living Crucible Compound</supports>
+		<compendium display="false" />
+		<description>
+			<p>For 10 minutes, you have advantage on Strength checks and Strength saves.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 55</i></p>
+		</description>
+		<sheet>
+			<description>For 10 minutes, you have advantage on Strength checks and Strength saves. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Draught of Cat’s Grace" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_FIGHTER_LIVING_CRUCIBLE_COMPOUND_DRAUGHT_OF_CATS_GRACE">
+		<supports>GHPG Living Crucible Compound</supports>
+		<compendium display="false" />
+		<description>
+			<p>For 10 minutes, you have advantage on Dexterity checks and Dexterity saves.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 55</i></p>
+		</description>
+		<sheet>
+			<description>For 10 minutes, you have advantage on Dexterity checks and Dexterity saves. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Draught of Bear’s Endurance" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_FIGHTER_LIVING_CRUCIBLE_COMPOUND_DRAUGHT_OF_BEARS_ENDURANCE">
+		<supports>GHPG Living Crucible Compound</supports>
+		<compendium display="false" />
+		<description>
+			<p>For 10 minutes, you have advantage on Constitution checks and Constitution saves.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 55</i></p>
+		</description>
+		<sheet>
+			<description>For 10 minutes, you have advantage on Constitution checks and Constitution saves. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Draught of Fox’s Cunning" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_FIGHTER_LIVING_CRUCIBLE_COMPOUND_DRAUGHT_OF_FOXS_CUNNING">
+		<supports>GHPG Living Crucible Compound</supports>
+		<compendium display="false" />
+		<description>
+			<p>For 10 minutes, you have advantage on Intelligence checks and Intelligence saves.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 55</i></p>
+		</description>
+		<sheet>
+			<description>For 10 minutes, you have advantage on Intelligence checks and Intelligence saves. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Draught of Owl’s Wisdom" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_FIGHTER_LIVING_CRUCIBLE_COMPOUND_DRAUGHT_OF_OWLS_WISDOM">
+		<supports>GHPG Living Crucible Compound</supports>
+		<compendium display="false" />
+		<description>
+			<p>For 10 minutes, you have advantage on Wisdom checks and Wisdom saves.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 55</i></p>
+		</description>
+		<sheet>
+			<description>For 10 minutes, you have advantage on Wisdom checks and Wisdom saves. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Draught of Eagle’s Splendor" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_FIGHTER_LIVING_CRUCIBLE_COMPOUND_DRAUGHT_OF_EAGLES_SPLENDOR">
+		<supports>GHPG Living Crucible Compound</supports>
+		<compendium display="false" />
+		<description>
+			<p>For 10 minutes, you have advantage on Charisma checks and Charisma saves.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 55</i></p>
+		</description>
+		<sheet>
+			<description>For 10 minutes, you have advantage on Charisma checks and Charisma saves. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Elfsight Oil" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_FIGHTER_LIVING_CRUCIBLE_COMPOUND_ELFSIGHT_OIL">
+		<supports>GHPG Living Crucible Compound</supports>
+		<compendium display="false" />
+		<description>
+			<p>For 8 hours, you have darkvision out to 120 feet.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 55</i></p>
+		</description>
+		<sheet>
+			<description>For 8 hours, you have darkvision out to 120 feet. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Fleshknit Phosphate" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_FIGHTER_LIVING_CRUCIBLE_COMPOUND_FLESHKNIT_PHOSPHATE">
+		<supports>GHPG Living Crucible Compound</supports>
+		<compendium display="false" />
+		<description>
+			<p>For 1 minute, you regain hit points equal to your proficiency bonus at the start of each of your turns, as long as you have at least 1 hit point.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 55</i></p>
+		</description>
+		<sheet>
+			<description>For 1 minute, regain {{proficiency}} HP at the start of each of your turns if you have at least 1 HP. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Ironmind Injection" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_FIGHTER_LIVING_CRUCIBLE_COMPOUND_IRONMIND_INJECTION">
+		<supports>GHPG Living Crucible Compound</supports>
+		<compendium display="false" />
+		<description>
+			<p>For 1 hour, you have advantage on saves against being charmed or frightened.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 55</i></p>
+		</description>
+		<sheet>
+			<description>For 1 hour, you have advantage on saves against being charmed or frightened. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Liquid Courage" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_FIGHTER_LIVING_CRUCIBLE_COMPOUND_LIQUID_COURAGE">
+		<supports>GHPG Living Crucible Compound</supports>
+		<compendium display="false" />
+		<description>
+			<p>You gain temporary hit points equal to your Constitution score + twice your fighter level. Any left after 1 minute are lost.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 55</i></p>
+		</description>
+		<sheet>
+			<description>Gain {{liquid courage:thp}} temporary HP for 1 minute. [GHPG]</description>
+		</sheet>
+		<rules>
+			<stat name="liquid courage:thp" value="constitution:score" />
+			<stat name="liquid courage:thp" value="level:fighter" />
+			<stat name="liquid courage:thp" value="level:fighter" />
+		</rules>
+	</element>
+
+	<element name="Liquid Rage" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_FIGHTER_LIVING_CRUCIBLE_COMPOUND_LIQUID_RAGE">
+		<supports>GHPG Living Crucible Compound</supports>
+		<compendium display="false" />
+		<description>
+			<p>For 1 minute, your weapon attacks deal an extra 1d4 damage.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 55</i></p>
+		</description>
+		<sheet>
+			<description>For 1 minute, your weapon attacks deal an extra 1d4 damage. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Presto Powder" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_FIGHTER_LIVING_CRUCIBLE_COMPOUND_PRESTO_POWDER">
+		<supports>GHPG Living Crucible Compound</supports>
+		<compendium display="false" />
+		<description>
+			<p>For 10 minutes, you have advantage on initiative rolls, and you can Dash or Disengage as a bonus action on each of your turns.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 55</i></p>
+		</description>
+		<sheet>
+			<description>For 10 minutes, you have advantage on initiative rolls, and you can Dash or Disengage as a bonus action on each of your turns. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Spellshine Ointment" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_FIGHTER_LIVING_CRUCIBLE_COMPOUND_SPELLSHINE_OINTMENT">
+		<supports>GHPG Living Crucible Compound</supports>
+		<compendium display="false" />
+		<description>
+			<p>For 1 minute, you have resistance to damage from spells.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 55</i></p>
+		</description>
+		<sheet>
+			<description>For 1 minute, you have resistance to damage from spells. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Steelskin Ointment" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_FIGHTER_LIVING_CRUCIBLE_COMPOUND_STEELSKIN_OINTMENT">
+		<supports>GHPG Living Crucible Compound</supports>
+		<compendium display="false" />
+		<description>
+			<p>For 1 minute, you have resistance to bludgeoning, piercing and slashing damage.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 55</i></p>
+		</description>
+		<sheet>
+			<description>For 1 minute, you have resistance to bludgeoning, piercing and slashing damage. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Tenmen Tincture" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_FIGHTER_LIVING_CRUCIBLE_COMPOUND_TENMEN_TINCTURE">
+		<supports>GHPG Living Crucible Compound</supports>
+		<compendium display="false" />
+		<description>
+			<p>For 1 hour, you count as one size larger for your carrying capacity, and you ignore the heavy property of weapons.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 55</i></p>
+		</description>
+		<sheet>
+			<description>For 1 hour, you count as one size larger for your carrying capacity, and you ignore the heavy property of weapons. [GHPG]</description>
+		</sheet>
+	</element>
+</elements>

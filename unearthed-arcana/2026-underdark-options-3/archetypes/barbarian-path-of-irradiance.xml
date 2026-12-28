@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Path of Irradiance</name>
+		<description>Personal-use content for Unearthed Arcana 2026: Underdark Options 3. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Path of Irradiance" type="Archetype" source="Unearthed Arcana 2026: Underdark Options 3" id="ID_UA26UD3_ARCHETYPE_BARBARIAN_PATH_OF_IRRADIANCE">
+		<supports>Barbarian Subclass</supports>
+		<description>
+			<p class="flavor">Unleash Your Inner Light as Blazing Fury</p>
+			<p class="indent">You carry Irradiance, the toxic and contagious light of the Deep Imaskari, and your fury lets it out. This is the renamed and revised Path of Unlight.</p>
+			<div element="ID_UA26UD3_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_IRRADIANCE_RADIANT_RAGE" />
+			<div element="ID_UA26UD3_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_IRRADIANCE_PIERCING_IRRADIANCE" />
+			<div element="ID_UA26UD3_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_IRRADIANCE_INFECTIOUS_IRRADIANCE" />
+			<div element="ID_UA26UD3_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_IRRADIANCE_CONSUMING_RAGE" />
+			<p><i>Source: Unearthed Arcana 2026: Underdark Options 3, PDF p. 1</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_UA26UD3_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_IRRADIANCE_RADIANT_RAGE" level="3" />
+			<grant type="Archetype Feature" id="ID_UA26UD3_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_IRRADIANCE_PIERCING_IRRADIANCE" level="6" />
+			<grant type="Archetype Feature" id="ID_UA26UD3_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_IRRADIANCE_INFECTIOUS_IRRADIANCE" level="10" />
+			<grant type="Archetype Feature" id="ID_UA26UD3_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_IRRADIANCE_CONSUMING_RAGE" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Radiant Rage" type="Archetype Feature" source="Unearthed Arcana 2026: Underdark Options 3" id="ID_UA26UD3_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_IRRADIANCE_RADIANT_RAGE">
+		<description>
+			<p>While you rage, you have Resistance to Radiant damage and give off Bright Light in a 20-foot radius.</p>
+			<p class="indent">A creature you hit using Reckless Attack while raging also sheds Bright Light, in a 10-foot radius, until your next turn ends. Until then it gets no benefit from the Invisible condition, and any attacker able to see it has Advantage on attack rolls against it.</p>
+			<p><i>Source: Unearthed Arcana 2026: Underdark Options 3, PDF p. 2</i></p>
+		</description>
+		<sheet alt="Radiant Rage">
+			<description>While raging, you have Resistance to Radiant damage and shed Bright Light in a 20-ft. radius. A creature you hit using Reckless Attack while raging sheds Bright Light 10 ft. until the end of your next turn; until then it can’t benefit from Invisible, and attackers who can see it have Advantage against it. [UA26UD3]</description>
+			<description level="14">While raging, you have Resistance to Radiant damage and shed Bright Light in a 30-ft. radius. A creature you hit using Reckless Attack while raging sheds Bright Light 10 ft. until the end of your next turn; until then it can’t benefit from Invisible, and attackers who can see it have Advantage against it. [UA26UD3]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 6: Piercing Irradiance" type="Archetype Feature" source="Unearthed Arcana 2026: Underdark Options 3" id="ID_UA26UD3_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_IRRADIANCE_PIERCING_IRRADIANCE">
+		<description>
+			<p>Your Radiant Rage light strips the Invisible condition’s benefits from enemies inside it, and dispels magical darkness there, including that of the <i>Darkness</i> spell.</p>
+			<p><i>Source: Unearthed Arcana 2026: Underdark Options 3, PDF p. 2</i></p>
+		</description>
+		<sheet alt="Piercing Irradiance">
+			<description>Enemies in your Radiant Rage light can’t benefit from Invisible, and magical darkness in the light is dispelled. [UA26UD3]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 10: Infectious Irradiance" type="Archetype Feature" source="Unearthed Arcana 2026: Underdark Options 3" id="ID_UA26UD3_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_IRRADIANCE_INFECTIOUS_IRRADIANCE">
+		<description>
+			<p>Your Brutal Strike damage can be Radiant instead of its usual type. You also gain a new Brutal Strike option.</p>
+			<p class="indent"><b><i>Toxic Blow.</i></b> Toxic Irradiance infects the target, which has Disadvantage on attack rolls before the end of its next turn.</p>
+			<p><i>Source: Unearthed Arcana 2026: Underdark Options 3, PDF p. 2</i></p>
+		</description>
+		<sheet alt="Infectious Irradiance">
+			<description>Brutal Strike damage can be Radiant. New option, Toxic Blow: the target has Disadvantage on attack rolls before the end of its next turn. [UA26UD3]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: Consuming Rage" type="Archetype Feature" source="Unearthed Arcana 2026: Underdark Options 3" id="ID_UA26UD3_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_IRRADIANCE_CONSUMING_RAGE">
+		<description>
+			<p>Once per turn while raging, when a Strength-based attack of yours hits, you can expend Hit Dice, up to your Rage Damage bonus, and roll them. The target takes that total as extra Radiant damage.</p>
+			<p class="indent">The Bright Light you shed while raging now reaches 30 feet.</p>
+			<p><i>Source: Unearthed Arcana 2026: Underdark Options 3, PDF p. 2</i></p>
+		</description>
+		<sheet alt="Consuming Rage" usage="1/Turn">
+			<description>While raging, when you hit with a Strength-based attack, expend up to {{barbarian rage:damage}} Hit Dice and deal their total as extra Radiant damage. [UA26UD3]</description>
+		</sheet>
+	</element>
+</elements>

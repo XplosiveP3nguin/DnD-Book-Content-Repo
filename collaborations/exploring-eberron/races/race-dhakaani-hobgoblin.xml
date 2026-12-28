@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Dhakaani Ghaal’dar (Hobgoblin)</name>
+		<description>Personal-use content for Exploring Eberron. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Discipline" type="Racial Trait" source="Exploring Eberron" id="ID_EXE_RACIAL_TRAIT_DHAKAANI_GHAALDAR_HOBGOBLIN_DISCIPLINE">
+		<description>
+			<p>You have advantage on saving throws against being charmed.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 211</i></p>
+		</description>
+		<sheet>
+			<description>You have advantage on saving throws against being charmed. [EXE]</description>
+		</sheet>
+	</element>
+
+	<element name="Dhakaani Ghaal’dar (Hobgoblin)" type="Race" source="Exploring Eberron" id="ID_EXE_RACE_DHAKAANI_GHAALDAR_HOBGOBLIN">
+		<description>
+			<p>The ghaal’dar, or “mighty folk”, are the hobgoblins of the Heirs of Dhakaan: soldiers, scholars and leaders.</p>
+			<p class="indent"><b><i>Ability Score Increase.</i></b> Your Constitution score increases by 2.</p>
+			<p class="indent"><b><i>Age.</i></b> You mature and age as humans do.</p>
+			<p class="indent"><b><i>Size.</i></b> You are Medium, 5 to 6 feet tall and 150 to 200 pounds.</p>
+			<p class="indent"><b><i>Speed.</i></b> 30 feet.</p>
+			<p class="indent"><b><i>Darkvision.</i></b> 60 feet: dim light counts as bright light for you, and darkness as dim light, though darkness shows you only shades of gray.</p>
+			<div element="ID_EXE_RACIAL_TRAIT_DHAKAANI_GHAALDAR_HOBGOBLIN_DISCIPLINE" />
+			<p class="indent"><b><i>Languages.</i></b> You can speak, read and write Common and Goblin.</p>
+			<p class="indent"><b><i>Subrace.</i></b> Choose the role you were raised for: guide or soldier.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 211</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="constitution" value="2" requirements="!(ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI||ID_INTERNAL_GRANTS_BACKGROUND_ASI)" />
+			<select type="Ability Score Improvement" name="Custom Ability Score Improvement +2 (Dhakaani Ghaal’dar (Hobgoblin))" supports="Custom Ability Score Increase 2" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI,!ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<stat name="innate speed" value="30" bonus="base" />
+			<grant type="Size" id="ID_SIZE_MEDIUM" />
+			<grant type="Vision" id="ID_VISION_DARKVISION" />
+			<grant type="Language" id="ID_LANGUAGE_COMMON" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<grant type="Language" id="ID_LANGUAGE_GOBLIN" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<select type="Language" name="Customized Language (Dhakaani Ghaal’dar (Hobgoblin))" supports="Custom Race Language" number="2" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<grant type="Grants" id="ID_INTERNAL_GRANT_RACE_HOBGOBLIN" />
+			<grant type="Racial Trait" id="ID_EXE_RACIAL_TRAIT_DHAKAANI_GHAALDAR_HOBGOBLIN_DISCIPLINE" />
+			<select type="Sub Race" name="Subrace (Dhakaani Ghaal’dar (Hobgoblin))" supports="Dhakaani Ghaaldar" />
+		</rules>
+	</element>
+
+	<element name="Lead By Example" type="Racial Trait" source="Exploring Eberron" id="ID_EXE_RACIAL_TRAIT_GUIDE_LEAD_BY_EXAMPLE">
+		<description>
+			<p>When you fail an ability check or a saving throw, you can raise the roll by 1 for each ally you can see within 30 feet of you (maximum +5). Once you use this trait, you must finish a short or long rest before you can use it again.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 212</i></p>
+		</description>
+		<sheet usage="1/Short Rest">
+			<description>When you fail an ability check or saving throw, add +1 per ally you can see within 30 ft. (maximum +5). [EXE]</description>
+		</sheet>
+	</element>
+
+	<element name="The Guiding Arts" type="Racial Trait" source="Exploring Eberron" id="ID_EXE_RACIAL_TRAIT_GUIDE_THE_GUIDING_ARTS">
+		<description>
+			<p>You have proficiency in two of these skills of your choice: History, Medicine, Performance, Persuasion.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 212</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Proficiency" name="Skill Proficiency (The Guiding Arts)" supports="ID_PROFICIENCY_SKILL_HISTORY|ID_PROFICIENCY_SKILL_MEDICINE|ID_PROFICIENCY_SKILL_PERFORMANCE|ID_PROFICIENCY_SKILL_PERSUASION" number="2" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_PROFICIENCY" />
+			<select type="Proficiency" name="Customized Skill Proficiency (The Guiding Arts)" supports="Skill" number="2" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_PROFICIENCY" />
+		</rules>
+	</element>
+
+	<element name="Guide" type="Sub Race" source="Exploring Eberron" id="ID_EXE_SUB_RACE_GUIDE">
+		<supports>Dhakaani Ghaaldar</supports>
+		<description>
+			<p>You were trained to lead your people as a diplomat, a scholar or perhaps a duur’kala bard.</p>
+			<p class="indent"><b><i>Ability Score Increase.</i></b> Your Intelligence or Charisma score increases by 1 (your choice).</p>
+			<div element="ID_EXE_RACIAL_TRAIT_GUIDE_LEAD_BY_EXAMPLE" />
+			<div element="ID_EXE_RACIAL_TRAIT_GUIDE_THE_GUIDING_ARTS" />
+			<p><i>Source: Exploring Eberron, PDF p. 212</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Increase (Ghaal’dar Guide)" supports="ID_INTERNAL_ASI_INTELLIGENCE|ID_INTERNAL_ASI_CHARISMA" requirements="!(ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI||ID_INTERNAL_GRANTS_BACKGROUND_ASI)" />
+			<select type="Ability Score Improvement" name="Custom Ability Score Improvement +1 (Ghaal’dar Guide)" supports="Custom Ability Score Increase 1" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI,!ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<grant type="Racial Trait" id="ID_EXE_RACIAL_TRAIT_GUIDE_LEAD_BY_EXAMPLE" />
+			<grant type="Racial Trait" id="ID_EXE_RACIAL_TRAIT_GUIDE_THE_GUIDING_ARTS" />
+		</rules>
+	</element>
+
+	<element name="Strength in Unity" type="Racial Trait" source="Exploring Eberron" id="ID_EXE_RACIAL_TRAIT_SOLDIER_STRENGTH_IN_UNITY">
+		<description>
+			<p>When you miss with an attack roll or fail a saving throw, you can raise the roll by 1 for each ally you can see within 30 feet of you (maximum +5). Once you use this trait, you must finish a short or long rest before you can use it again.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 212</i></p>
+		</description>
+		<sheet usage="1/Short Rest">
+			<description>When you miss with an attack roll or fail a saving throw, add +1 per ally you can see within 30 ft. (maximum +5). [EXE]</description>
+		</sheet>
+	</element>
+
+	<element name="The Arts of War" type="Racial Trait" source="Exploring Eberron" id="ID_EXE_RACIAL_TRAIT_SOLDIER_THE_ARTS_OF_WAR">
+		<description>
+			<p>You have proficiency in two of these skills of your choice: Athletics, Intimidation, Perception, Survival.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 212</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Proficiency" name="Skill Proficiency (The Arts of War)" supports="ID_PROFICIENCY_SKILL_ATHLETICS|ID_PROFICIENCY_SKILL_INTIMIDATION|ID_PROFICIENCY_SKILL_PERCEPTION|ID_PROFICIENCY_SKILL_SURVIVAL" number="2" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_PROFICIENCY" />
+			<select type="Proficiency" name="Customized Skill Proficiency (The Arts of War)" supports="Skill" number="2" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_PROFICIENCY" />
+		</rules>
+	</element>
+
+	<element name="Soldier" type="Sub Race" source="Exploring Eberron" id="ID_EXE_SUB_RACE_SOLDIER">
+		<supports>Dhakaani Ghaaldar</supports>
+		<description>
+			<p>You have drilled for war since childhood.</p>
+			<p class="indent"><b><i>Ability Score Increase.</i></b> Your Dexterity or Strength score increases by 1 (your choice).</p>
+			<div element="ID_EXE_RACIAL_TRAIT_SOLDIER_STRENGTH_IN_UNITY" />
+			<div element="ID_EXE_RACIAL_TRAIT_SOLDIER_THE_ARTS_OF_WAR" />
+			<p><i>Source: Exploring Eberron, PDF p. 212</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Increase (Ghaal’dar Soldier)" supports="ID_INTERNAL_ASI_DEXTERITY|ID_INTERNAL_ASI_STRENGTH" requirements="!(ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI||ID_INTERNAL_GRANTS_BACKGROUND_ASI)" />
+			<select type="Ability Score Improvement" name="Custom Ability Score Improvement +1 (Ghaal’dar Soldier)" supports="Custom Ability Score Increase 1" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI,!ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<grant type="Racial Trait" id="ID_EXE_RACIAL_TRAIT_SOLDIER_STRENGTH_IN_UNITY" />
+			<grant type="Racial Trait" id="ID_EXE_RACIAL_TRAIT_SOLDIER_THE_ARTS_OF_WAR" />
+		</rules>
+	</element>
+</elements>

@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Circle of Blood</name>
+		<description>Personal-use content for Grim Hollow: The Players Guide. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Circle of Blood" type="Archetype" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_DRUID_CIRCLE_OF_BLOOD">
+		<supports>Druid Circle</supports>
+		<description>
+			<p class="flavor">Before there were gods there was the hunt, the red moon and the price in blood. You still pay it.</p>
+			<div element="ID_GHPG_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_BLOOD_CIRCLE_SPELLS" />
+			<div element="ID_GHPG_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_BLOOD_BLOOD_BOON" />
+			<div element="ID_GHPG_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_BLOOD_RITE_OF_THE_BLOOD_MOON" />
+			<div element="ID_GHPG_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_BLOOD_BLOOD_LUST" />
+			<div element="ID_GHPG_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_BLOOD_CREATE_BLOOD_ELEMENTAL" />
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 50</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_GHPG_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_BLOOD_CIRCLE_SPELLS" level="2" />
+			<grant type="Archetype Feature" id="ID_GHPG_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_BLOOD_BLOOD_BOON" level="2" />
+			<grant type="Archetype Feature" id="ID_GHPG_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_BLOOD_RITE_OF_THE_BLOOD_MOON" level="6" />
+			<grant type="Archetype Feature" id="ID_GHPG_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_BLOOD_BLOOD_LUST" level="10" />
+			<grant type="Archetype Feature" id="ID_GHPG_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_BLOOD_CREATE_BLOOD_ELEMENTAL" level="14" />
+		</rules>
+	</element>
+
+	<element name="Circle Spells" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_BLOOD_CIRCLE_SPELLS">
+		<description>
+			<p>You always have these spells prepared once you reach the druid level shown. They don’t count against the number you can prepare, and they are druid spells for you.</p>
+			<table><thead><tr><td>Druid Level</td><td>Spells</td></tr></thead><tr><td>3</td><td><i>Hold Person, Sense Lifeblood</i></td></tr><tr><td>5</td><td><i>Blood Bond, Sanguine Poppet</i></td></tr><tr><td>7</td><td><i>Circle of Scarlet, Dark Sacrament</i></td></tr><tr><td>9</td><td><i>Dominate Person, Mortality</i></td></tr></table>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 50</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Spell" id="ID_PHB_SPELL_HOLD_PERSON" level="3" spellcasting="Druid" prepared="true" />
+			<grant type="Spell" id="ID_GHPG_SPELL_SENSE_LIFEBLOOD" level="3" spellcasting="Druid" prepared="true" />
+			<grant type="Spell" id="ID_GHPG_SPELL_BLOOD_BOND" level="5" spellcasting="Druid" prepared="true" />
+			<grant type="Spell" id="ID_GHPG_SPELL_SANGUINE_POPPET" level="5" spellcasting="Druid" prepared="true" />
+			<grant type="Spell" id="ID_GHPG_SPELL_CIRCLE_OF_SCARLET" level="7" spellcasting="Druid" prepared="true" />
+			<grant type="Spell" id="ID_GHPG_SPELL_DARK_SACRAMENT" level="7" spellcasting="Druid" prepared="true" />
+			<grant type="Spell" id="ID_PHB_SPELL_DOMINATE_PERSON" level="9" spellcasting="Druid" prepared="true" />
+			<grant type="Spell" id="ID_GHPG_SPELL_MORTALITY" level="9" spellcasting="Druid" prepared="true" />
+		</rules>
+	</element>
+
+	<element name="Blood Boon" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_BLOOD_BLOOD_BOON">
+		<description>
+			<p>When a creature you can see within 60 feet of you dies, you can use your reaction to regain one spent hit die. You can then give a creature you can see within 60 feet temporary hit points equal to your druid level. You can do this a number of times equal to your Wisdom modifier, regaining all uses after a long rest.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 50</i></p>
+		</description>
+		<sheet action="Reaction" usage="{{wisdom:modifier}}/Long Rest">
+			<description>When a creature you can see within 60 ft. dies, regain one hit die, and a creature you can see within 60 ft. can gain {{level:druid}} temporary HP. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Rite of the Blood Moon" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_BLOOD_RITE_OF_THE_BLOOD_MOON">
+		<description>
+			<p>As an action, you spend a use of Wild Shape to send yourself, or a willing creature within 5 feet, into a blood frenzy for 1 minute. The creature:</p>
+			<ul><li>has resistance to bludgeoning, piercing and slashing damage from nonmagical weapons;</li><li>has darkvision out to 60 feet and advantage on Wisdom (Perception) checks;</li><li>can deal a d8 with its unarmed strike in place of the normal damage, and can make one unarmed strike as a bonus action when it takes the Attack action on its turn;</li><li>has +10 feet of speed;</li><li>can’t speak or cast spells.</li></ul>
+			<p class="indent">Only one creature can be under this rite at a time. Using it on another ends it for the first.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 50</i></p>
+		</description>
+		<sheet action="Action" usage="Wild Shape">
+			<description>You or a willing creature within 5 ft. frenzies for 1 minute: resistance to nonmagical weapon damage, darkvision 60 ft., advantage on Perception, 1d8 unarmed strikes (one as a bonus action after Attacking), +10 ft. speed, no speech or spells. One creature at a time. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Blood Lust" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_BLOOD_BLOOD_LUST">
+		<description>
+			<p>Once on each of its turns, when a creature affected by your Rite of the Blood Moon rolls damage, it can spend a hit die and add that roll to the damage.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 50</i></p>
+		</description>
+		<sheet>
+			<description>Once on each of its turns, a creature under your Rite of the Blood Moon can spend a hit die to add it to a damage roll. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Create Blood Elemental" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_BLOOD_CREATE_BLOOD_ELEMENTAL">
+		<description>
+			<p>When a creature you can see within 60 feet of you dies, you can use your reaction to drain its corpse and shape a <i>water elemental</i> from the blood. It serves you for 1 hour or until it drops to 0 hit points. It rolls its own initiative, takes its own turns and obeys your verbal commands.</p>
+			<p class="indent">You can’t conjure another until you finish a long rest.</p>
+			<p class="indent">This creature isn’t printed in the book. Its statistics come from the System Reference Document 5.1 (CC BY 4.0).</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 50</i></p>
+		</description>
+		<sheet action="Reaction" usage="1/Long Rest">
+			<description>When a creature you can see within 60 ft. dies, conjure a water elemental from its blood for 1 hour. It rolls its own initiative and obeys your verbal commands. [GHPG]</description>
+		</sheet>
+		<rules>
+			<select type="Companion" name="Blood Elemental" supports="ID_GHPG_COMPANION_BLOOD_ELEMENTAL_WATER_ELEMENTAL" optional="true" />
+		</rules>
+	</element>
+
+	<element name="Blood Elemental (Water Elemental)" type="Companion" source="Grim Hollow: The Players Guide" id="ID_GHPG_COMPANION_BLOOD_ELEMENTAL_WATER_ELEMENTAL">
+		<compendium display="false" />
+		<description>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 50</i></p>
+		</description>
+		<setters>
+			<set name="size">Large</set>
+			<set name="type">Elemental</set>
+			<set name="alignment">neutral</set>
+			<set name="ac">14 (natural armor)</set>
+			<set name="hp">114 (12d10 + 48)</set>
+			<set name="speed">30 ft., swim 90 ft.</set>
+			<set name="strength">18</set>
+			<set name="dexterity">14</set>
+			<set name="constitution">18</set>
+			<set name="intelligence">5</set>
+			<set name="wisdom">10</set>
+			<set name="charisma">8</set>
+			<set name="resistances">acid; bludgeoning, piercing and slashing from nonmagical weapons</set>
+			<set name="immunities">poison</set>
+			<set name="conditionImmunities">exhaustion, grappled, paralyzed, petrified, poisoned, prone, restrained, unconscious</set>
+			<set name="senses">darkvision 60 ft., passive Perception 10</set>
+			<set name="languages">Aquan</set>
+			<set name="challenge">5</set>
+			<set name="traits">ID_GHPG_COMPANION_TRAIT_BLOOD_ELEMENTAL_WATER_ELEMENTAL_WATER_FORM,ID_GHPG_COMPANION_TRAIT_BLOOD_ELEMENTAL_WATER_ELEMENTAL_FREEZE</set>
+			<set name="actions">ID_GHPG_COMPANION_ACTION_BLOOD_ELEMENTAL_WATER_ELEMENTAL_MULTIATTACK,ID_GHPG_COMPANION_ACTION_BLOOD_ELEMENTAL_WATER_ELEMENTAL_SLAM,ID_GHPG_COMPANION_ACTION_BLOOD_ELEMENTAL_WATER_ELEMENTAL_WHELM_RECHARGE_4_6</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="14" bonus="base" />
+			<stat name="companion:hp:max" value="114" bonus="base" />
+			<stat name="companion:speed" value="30" bonus="base" />
+			<stat name="companion:speed:swim" value="90" bonus="base" />
+			<grant type="Companion Trait" id="ID_GHPG_COMPANION_TRAIT_BLOOD_ELEMENTAL_WATER_ELEMENTAL_WATER_FORM" />
+			<grant type="Companion Trait" id="ID_GHPG_COMPANION_TRAIT_BLOOD_ELEMENTAL_WATER_ELEMENTAL_FREEZE" />
+		</rules>
+	</element>
+
+	<element name="Water Form" type="Companion Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_COMPANION_TRAIT_BLOOD_ELEMENTAL_WATER_ELEMENTAL_WATER_FORM">
+		<compendium display="false" />
+		<description>
+			<p>It can enter a hostile creature’s space and stop there, and it can flow through gaps as narrow as 1 inch without squeezing.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 50</i></p>
+		</description>
+		<sheet>
+			<description>It can enter a hostile creature’s space and stop there, and it can flow through gaps as narrow as 1 inch without squeezing. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Freeze" type="Companion Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_COMPANION_TRAIT_BLOOD_ELEMENTAL_WATER_ELEMENTAL_FREEZE">
+		<compendium display="false" />
+		<description>
+			<p>Cold damage reduces its speed by 20 feet until the end of its next turn.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 50</i></p>
+		</description>
+		<sheet>
+			<description>Cold damage reduces its speed by 20 feet until the end of its next turn. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Multiattack" type="Companion Action" source="Grim Hollow: The Players Guide" id="ID_GHPG_COMPANION_ACTION_BLOOD_ELEMENTAL_WATER_ELEMENTAL_MULTIATTACK">
+		<compendium display="false" />
+		<description>
+			<p>It makes two slam attacks.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 50</i></p>
+		</description>
+		<sheet>
+			<description>It makes two slam attacks. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Slam" type="Companion Action" source="Grim Hollow: The Players Guide" id="ID_GHPG_COMPANION_ACTION_BLOOD_ELEMENTAL_WATER_ELEMENTAL_SLAM">
+		<compendium display="false" />
+		<description>
+			<p>Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 13 (2d8 + 4) bludgeoning damage.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 50</i></p>
+		</description>
+		<sheet>
+			<description>Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 13 (2d8 + 4) bludgeoning damage. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Whelm (Recharge 4–6)" type="Companion Action" source="Grim Hollow: The Players Guide" id="ID_GHPG_COMPANION_ACTION_BLOOD_ELEMENTAL_WATER_ELEMENTAL_WHELM_RECHARGE_4_6">
+		<compendium display="false" />
+		<description>
+			<p>Each creature in its space makes a DC 15 Strength save. Failure: 13 (2d8 + 4) bludgeoning damage, and a Large or smaller target is grappled (escape DC 14), restrained and unable to breathe unless it can breathe water. Success: the target is pushed out of the space. It can hold one Large creature or two of Medium size or smaller, and each takes 13 (2d8 + 4) bludgeoning damage at the start of the elemental’s turns. A creature within 5 feet can use an action to pull something free with a DC 14 Strength check.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 50</i></p>
+		</description>
+		<sheet>
+			<description>Each creature in its space makes a DC 15 Strength save. Failure: 13 (2d8 + 4) bludgeoning damage, and a Large or smaller target is grappled (escape DC 14), restrained and unable to breathe unless it can breathe water. Success: the target is pushed out of the space. It can hold one Large creature or two of Medium size or smaller, and each takes 13 (2d8 + 4) bludgeoning damage at the start of the elemental’s turns. A creature within 5 feet can use an action to pull something free with a DC 14 Strength check. [GHPG]</description>
+		</sheet>
+	</element>
+</elements>

@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Dhakaani Golin’dar (Goblin)</name>
+		<description>Personal-use content for Exploring Eberron. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Dhakaani Golin’dar (Goblin)" type="Race" source="Exploring Eberron" id="ID_EXE_RACE_DHAKAANI_GOLINDAR_GOBLIN">
+		<description>
+			<p>The golin’dar, or “quick folk”, are the goblins of the Heirs of Dhakaan. Most are the laborers and crafters who keep the empire alive; others serve in its shadows as the Khesh’dar, the Silent Folk.</p>
+			<p class="indent"><b><i>Ability Score Increase.</i></b> Your Dexterity score increases by 2.</p>
+			<p class="indent"><b><i>Age.</i></b> You reach adulthood at age 8 and live up to 60 years.</p>
+			<p class="indent"><b><i>Size.</i></b> You are Small, 3 to 4 feet tall and 40 to 80 pounds.</p>
+			<p class="indent"><b><i>Speed.</i></b> 30 feet.</p>
+			<p class="indent"><b><i>Darkvision.</i></b> 60 feet: dim light counts as bright light for you, and darkness as dim light, though darkness shows you only shades of gray.</p>
+			<div element="ID_RACIAL_TRAIT_NATURALLY_STEALTHY" />
+			<p class="indent"><b><i>Languages.</i></b> You can speak, read and write Common and Goblin.</p>
+			<p class="indent"><b><i>Subrace.</i></b> Choose the role you were raised for: artisan or Khesh’dar.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 212</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="dexterity" value="2" requirements="!(ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI||ID_INTERNAL_GRANTS_BACKGROUND_ASI)" />
+			<select type="Ability Score Improvement" name="Custom Ability Score Improvement +2 (Dhakaani Golin’dar (Goblin))" supports="Custom Ability Score Increase 2" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI,!ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<stat name="innate speed" value="30" bonus="base" />
+			<grant type="Size" id="ID_SIZE_SMALL" />
+			<grant type="Vision" id="ID_VISION_DARKVISION" />
+			<grant type="Language" id="ID_LANGUAGE_COMMON" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<grant type="Language" id="ID_LANGUAGE_GOBLIN" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<select type="Language" name="Customized Language (Dhakaani Golin’dar (Goblin))" supports="Custom Race Language" number="2" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<grant type="Grants" id="ID_INTERNAL_GRANT_RACE_GOBLIN" />
+			<grant type="Racial Trait" id="ID_RACIAL_TRAIT_NATURALLY_STEALTHY" />
+			<select type="Sub Race" name="Subrace (Dhakaani Golin’dar (Goblin))" supports="Dhakaani Golindar" />
+		</rules>
+	</element>
+
+	<element name="Basic Training" type="Racial Trait" source="Exploring Eberron" id="ID_EXE_RACIAL_TRAIT_ARTISAN_BASIC_TRAINING">
+		<description>
+			<p>You have proficiency with one artisan’s tool of your choice.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 212</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Proficiency" name="Artisan’s Tool (Basic Training)" supports="Artisan tools" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_PROFICIENCY" />
+			<select type="Proficiency" name="Simple Weapon or Tool (Basic Training)" supports="Simple||Tool" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_PROFICIENCY" />
+		</rules>
+	</element>
+
+	<element name="Artisan" type="Sub Race" source="Exploring Eberron" id="ID_EXE_SUB_RACE_ARTISAN">
+		<supports>Dhakaani Golindar</supports>
+		<description>
+			<p>You learned a trade, and it sharpened both your wits and your instincts.</p>
+			<p class="indent"><b><i>Ability Score Increase.</i></b> Your Intelligence score increases by 2.</p>
+			<div element="ID_EXE_RACIAL_TRAIT_ARTISAN_BASIC_TRAINING" />
+			<p><i>Source: Exploring Eberron, PDF p. 212</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="intelligence" value="2" requirements="!(ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI||ID_INTERNAL_GRANTS_BACKGROUND_ASI)" />
+			<select type="Ability Score Improvement" name="Custom Ability Score Improvement +2 (Golin’dar Artisan)" supports="Custom Ability Score Increase 2" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI,!ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<grant type="Racial Trait" id="ID_EXE_RACIAL_TRAIT_ARTISAN_BASIC_TRAINING" />
+		</rules>
+	</element>
+
+	<element name="The Silent Arts" type="Racial Trait" source="Exploring Eberron" id="ID_EXE_RACIAL_TRAIT_KHESHDAR_THE_SILENT_ARTS">
+		<description>
+			<p>You are proficient in Stealth, and your proficiency bonus is doubled for any ability check you make with it.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 212</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_STEALTH" />
+			<grant type="Proficiency" id="ID_INTERNAL_PROFICIENCY_SKILL_EXPERTISE_STEALTH" />
+		</rules>
+	</element>
+
+	<element name="Khesh’dar" type="Sub Race" source="Exploring Eberron" id="ID_EXE_SUB_RACE_KHESHDAR">
+		<supports>Dhakaani Golindar</supports>
+		<description>
+			<p>You trained among the Silent Folk as a spy, scout or assassin, honing your senses and your will.</p>
+			<p class="indent"><b><i>Ability Score Increase.</i></b> Your Wisdom score increases by 1.</p>
+			<div element="ID_EXE_RACIAL_TRAIT_KHESHDAR_THE_SILENT_ARTS" />
+			<p><i>Source: Exploring Eberron, PDF p. 212</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="wisdom" value="1" requirements="!(ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI||ID_INTERNAL_GRANTS_BACKGROUND_ASI)" />
+			<select type="Ability Score Improvement" name="Custom Ability Score Improvement +1 (Khesh’dar)" supports="Custom Ability Score Increase 1" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI,!ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<grant type="Racial Trait" id="ID_EXE_RACIAL_TRAIT_KHESHDAR_THE_SILENT_ARTS" />
+		</rules>
+	</element>
+</elements>

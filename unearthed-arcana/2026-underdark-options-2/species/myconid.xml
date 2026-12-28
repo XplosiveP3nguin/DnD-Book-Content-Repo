@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Myconid</name>
+		<description>Personal-use content for Unearthed Arcana 2026: Underdark Options 2. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Myconid" type="Race" source="Unearthed Arcana 2026: Underdark Options 2" id="ID_UA26UD2_RACE_MYCONID">
+		<description>
+			<p>Walking fungus folk of every shape and color who live in small, close circles. Those who have dealt with outsiders sometimes grow mouths, or caps and ruffles that pass for clothes. They live about 25 years.</p>
+			<p class="indent"><b><i>Creature Type:</i></b> Plant</p>
+			<p class="indent"><b><i>Size:</i></b> Medium (about 4–7 feet tall) or Small (about 2–4 feet tall), chosen when you pick this species</p>
+			<p class="indent"><b><i>Speed:</i></b> 30 feet</p>
+			<div element="ID_UA26UD2_RACIAL_TRAIT_MYCONID_DARKVISION" />
+			<div element="ID_UA26UD2_RACIAL_TRAIT_MYCONID_TELEPATHY" />
+			<div element="ID_UA26UD2_RACIAL_TRAIT_MYCONID_RAPPORT_SPORES" />
+			<div element="ID_UA26UD2_RACIAL_TRAIT_MYCONID_SKILL_MELD" />
+			<p><i>Source: Unearthed Arcana 2026: Underdark Options 2, PDF p. 8</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Improvement Option (Myconid)" supports="Custom Ability Score Improvement Option" requirements="!ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<select type="Racial Trait" name="Size (Myconid)" supports="ID_INTERNAL_RACIAL_TRAIT_SMALL|ID_INTERNAL_RACIAL_TRAIT_MEDIUM" />
+			<stat name="innate speed" value="30" bonus="base" />
+			<grant type="Language" id="ID_LANGUAGE_COMMON" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<select type="Language" name="Language (Myconid)" supports="Standard" number="2" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<select type="Language" name="Customized Language (Myconid)" supports="Custom Race Language" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" number="3" />
+			<grant type="Racial Trait" id="ID_INTERNAL_RACIAL_TRAIT_TYPE_PLANT" />
+			<grant type="Racial Trait" id="ID_UA26UD2_RACIAL_TRAIT_MYCONID_DARKVISION" />
+			<grant type="Racial Trait" id="ID_UA26UD2_RACIAL_TRAIT_MYCONID_TELEPATHY" />
+			<grant type="Racial Trait" id="ID_UA26UD2_RACIAL_TRAIT_MYCONID_RAPPORT_SPORES" />
+			<grant type="Racial Trait" id="ID_UA26UD2_RACIAL_TRAIT_MYCONID_SKILL_MELD" />
+		</rules>
+	</element>
+
+	<element name="Darkvision" type="Racial Trait" source="Unearthed Arcana 2026: Underdark Options 2" id="ID_UA26UD2_RACIAL_TRAIT_MYCONID_DARKVISION">
+		<description>
+			<p>You have Darkvision out to 120 feet.</p>
+			<p><i>Source: Unearthed Arcana 2026: Underdark Options 2, PDF p. 8</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Vision" id="ID_VISION_DARKVISION" />
+			<stat name="darkvision:range" value="120" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Telepathy" type="Racial Trait" source="Unearthed Arcana 2026: Underdark Options 2" id="ID_UA26UD2_RACIAL_TRAIT_MYCONID_TELEPATHY">
+		<description>
+			<p>You have telepathy out to 30 feet.</p>
+			<p><i>Source: Unearthed Arcana 2026: Underdark Options 2, PDF p. 8</i></p>
+		</description>
+		<sheet>
+			<description>You have telepathy out to {{telepathy:range}} ft. [UA26UD2]</description>
+		</sheet>
+		<rules>
+			<stat name="telepathy:range" value="30" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Rapport Spores" type="Racial Trait" source="Unearthed Arcana 2026: Underdark Options 2" id="ID_UA26UD2_RACIAL_TRAIT_MYCONID_RAPPORT_SPORES">
+		<description>
+			<p>As an action, you puff out spores in a 30-foot Emanation. Creatures in it with an Intelligence of 2 or higher, other than Constructs, Elementals, and Undead, gain telepathy out to 30 feet for 1 hour. This recharges on a Long Rest.</p>
+			<p><i>Source: Unearthed Arcana 2026: Underdark Options 2, PDF p. 8</i></p>
+		</description>
+		<sheet action="Action" usage="1/Long Rest">
+			<description>Creatures in a 30-ft. Emanation with Intelligence 2+ (not Constructs, Elementals, or Undead) gain telepathy out to 30 ft. for 1 hour. [UA26UD2]</description>
+		</sheet>
+	</element>
+
+	<element name="Skill Meld" type="Racial Trait" source="Unearthed Arcana 2026: Underdark Options 2" id="ID_UA26UD2_RACIAL_TRAIT_MYCONID_SKILL_MELD">
+		<description>
+			<p>When you finish a Long Rest, you can hold a melding ritual with up to six allies within 30 feet of you, and you can be one of the six. Choose a skill in which at least one participant is proficient. Everyone chosen is proficient in it until they finish a Long Rest.</p>
+			<p><i>Source: Unearthed Arcana 2026: Underdark Options 2, PDF p. 8</i></p>
+		</description>
+		<sheet>
+			<description>After a Long Rest, choose up to six allies within 30 ft. (you can be one) and a skill one of them is proficient in: all of them are proficient in it until they finish a Long Rest. [UA26UD2]</description>
+		</sheet>
+		<rules>
+			<select type="Proficiency" name="Current Skill (Skill Meld)" supports="Skill" optional="true" />
+		</rules>
+	</element>
+</elements>

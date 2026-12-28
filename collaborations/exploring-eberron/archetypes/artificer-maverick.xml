@@ -1,0 +1,832 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Maverick</name>
+		<description>Personal-use content for Exploring Eberron. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Maverick" type="Archetype" source="Exploring Eberron" id="ID_EXE_ARCHETYPE_ARTIFICER_MAVERICK">
+		<supports>Artificer Specialist</supports>
+		<description>
+			<p class="flavor">A jack of all trades who is always dropping yesterday’s project for tomorrow’s idea.</p>
+			<p class="indent">You borrow spells from other classes and keep changing what you can do. Other artificers can rarely repeat your results.</p>
+			<div element="ID_EXE_ARCHETYPE_FEATURE_ARTIFICER_MAVERICK_ARCANE_BREAKTHROUGHS" />
+			<div element="ID_EXE_ARCHETYPE_FEATURE_ARTIFICER_MAVERICK_CANTRIP_SPECIALIST" />
+			<div element="ID_EXE_ARCHETYPE_FEATURE_ARTIFICER_MAVERICK_CANTRIP_SAVANT" />
+			<div element="ID_EXE_ARCHETYPE_FEATURE_ARTIFICER_MAVERICK_SUPERIOR_BREAKTHROUGHS" />
+			<div element="ID_EXE_ARCHETYPE_FEATURE_ARTIFICER_MAVERICK_WORK_IN_PROGRESS" />
+			<div element="ID_EXE_ARCHETYPE_FEATURE_ARTIFICER_MAVERICK_FINAL_BREAKTHROUGH" />
+			<p><i>Source: Exploring Eberron, PDF p. 216</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_EXE_ARCHETYPE_FEATURE_ARTIFICER_MAVERICK_ARCANE_BREAKTHROUGHS" level="3" />
+			<grant type="Archetype Feature" id="ID_EXE_ARCHETYPE_FEATURE_ARTIFICER_MAVERICK_CANTRIP_SPECIALIST" level="3" />
+			<grant type="Archetype Feature" id="ID_EXE_ARCHETYPE_FEATURE_ARTIFICER_MAVERICK_CANTRIP_SAVANT" level="5" />
+			<grant type="Archetype Feature" id="ID_EXE_ARCHETYPE_FEATURE_ARTIFICER_MAVERICK_SUPERIOR_BREAKTHROUGHS" level="9" />
+			<grant type="Archetype Feature" id="ID_EXE_ARCHETYPE_FEATURE_ARTIFICER_MAVERICK_WORK_IN_PROGRESS" level="9" />
+			<grant type="Archetype Feature" id="ID_EXE_ARCHETYPE_FEATURE_ARTIFICER_MAVERICK_FINAL_BREAKTHROUGH" level="15" />
+		</rules>
+	</element>
+
+	<element name="Arcane Breakthroughs" type="Archetype Feature" source="Exploring Eberron" id="ID_EXE_ARCHETYPE_FEATURE_ARTIFICER_MAVERICK_ARCANE_BREAKTHROUGHS">
+		<description>
+			<p>From 3rd level, choose bard, cleric, druid, paladin, ranger, sorcerer, warlock or wizard. That class’s spells become your Breakthrough spell list. You add another of these classes at 5th, 9th, 13th and 17th level.</p>
+			<p class="indent">When you change your prepared artificer spells after a long rest, you can prepare one additional 1st-level spell, which must be from your Breakthrough list. You also prepare an additional 2nd-level one from 5th level, a 3rd-level one from 9th, a 4th-level one from 13th and a 5th-level one from 17th. None of them count against the number of artificer spells you prepare.</p>
+			<p class="indent">A Breakthrough spell you prepare is an artificer spell for you, with Intelligence as its spellcasting ability. When you swap one out, any ongoing benefit from having cast it ends (such as a steed from <i>find steed</i>).</p>
+			<p class="indent">In the app: pick your classes, then for each spell level pick which class’s list to prepare from, and then the spell.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 216</i></p>
+		</description>
+		<sheet>
+			<description>After a long rest, you can prepare one extra 1st-level spell from your Breakthrough classes. They count as artificer spells (Intelligence). Swapping one out ends ongoing benefits from casting it. [EXE]</description>
+			<description level="5">After a long rest, you can prepare one extra spell of each level from 1st to 2nd from your Breakthrough classes. They count as artificer spells (Intelligence). Swapping one out ends ongoing benefits from casting it. [EXE]</description>
+			<description level="9">After a long rest, you can prepare one extra spell of each level from 1st to 3rd from your Breakthrough classes. They count as artificer spells (Intelligence). Swapping one out ends ongoing benefits from casting it. [EXE]</description>
+			<description level="13">After a long rest, you can prepare one extra spell of each level from 1st to 4th from your Breakthrough classes. They count as artificer spells (Intelligence). Swapping one out ends ongoing benefits from casting it. [EXE]</description>
+			<description level="17">After a long rest, you can prepare one extra spell of each level from 1st to 5th from your Breakthrough classes. They count as artificer spells (Intelligence). Swapping one out ends ongoing benefits from casting it. [EXE]</description>
+		</sheet>
+		<rules>
+			<select type="Archetype Feature" name="Breakthrough Class (Level 3)" supports="Maverick Breakthrough Class" level="3" />
+			<select type="Archetype Feature" name="Breakthrough Class (Level 5)" supports="Maverick Breakthrough Class" level="5" />
+			<select type="Archetype Feature" name="Breakthrough Class (Level 9)" supports="Maverick Breakthrough Class" level="9" />
+			<select type="Archetype Feature" name="Breakthrough Class (Level 13)" supports="Maverick Breakthrough Class" level="13" />
+			<select type="Archetype Feature" name="Breakthrough Class (Level 17)" supports="Maverick Breakthrough Class" level="17" />
+			<select type="Archetype Feature" name="Breakthrough Spell, 1st Level" supports="Maverick Breakthrough Spell 1" level="3" />
+			<select type="Archetype Feature" name="Breakthrough Spell, 2nd Level" supports="Maverick Breakthrough Spell 2" level="5" />
+			<select type="Archetype Feature" name="Breakthrough Spell, 3rd Level" supports="Maverick Breakthrough Spell 3" level="9" />
+			<select type="Archetype Feature" name="Breakthrough Spell, 4th Level" supports="Maverick Breakthrough Spell 4" level="13" />
+			<select type="Archetype Feature" name="Breakthrough Spell, 5th Level" supports="Maverick Breakthrough Spell 5" level="17" />
+		</rules>
+	</element>
+
+	<element name="Cantrip Specialist" type="Archetype Feature" source="Exploring Eberron" id="ID_EXE_ARCHETYPE_FEATURE_ARTIFICER_MAVERICK_CANTRIP_SPECIALIST">
+		<description>
+			<p>From 3rd level, you know one more artificer cantrip than your level normally allows.</p>
+			<p class="indent">When you finish a short rest (rather than when you gain a level), you can replace one of your artificer cantrips with another from the artificer or Breakthrough spell list. It is an artificer cantrip for you.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 216</i></p>
+		</description>
+		<sheet>
+			<description>You know one extra artificer cantrip. When you finish a short rest, you can swap one of your artificer cantrips for another from the artificer or Breakthrough spell list. [EXE]</description>
+		</sheet>
+		<rules>
+			<select type="Spell" name="Cantrip (Cantrip Specialist)" supports="$(spellcasting:list), 0" spellcasting="Artificer" />
+		</rules>
+	</element>
+
+	<element name="Cantrip Savant" type="Archetype Feature" source="Exploring Eberron" id="ID_EXE_ARCHETYPE_FEATURE_ARTIFICER_MAVERICK_CANTRIP_SAVANT">
+		<description>
+			<p>From 5th level, you have a +1 bonus to attack rolls and to your artificer spell save DC for your artificer cantrips, unless your spellcasting focus gives a higher bonus. It becomes +2 at 9th level and +3 at 15th level.</p>
+			<p class="indent">As an action, you can replace an artificer cantrip you know with another from the artificer or Breakthrough spell list. Once you do so, you must finish a long rest before you can do so again.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 216</i></p>
+		</description>
+		<sheet action="Action" usage="1/Long Rest">
+			<description>Swap an artificer cantrip you know for another from the artificer or Breakthrough list. Always: your artificer cantrips have +{{cantrip savant:bonus}} to attack rolls and save DC (unless your focus gives a higher bonus). [EXE]</description>
+		</sheet>
+		<rules>
+			<stat name="cantrip savant:bonus" value="1" bonus="base" />
+			<stat name="cantrip savant:bonus" value="2" bonus="base" level="9" />
+			<stat name="cantrip savant:bonus" value="3" bonus="base" level="15" />
+		</rules>
+	</element>
+
+	<element name="Superior Breakthroughs" type="Archetype Feature" source="Exploring Eberron" id="ID_EXE_ARCHETYPE_FEATURE_ARTIFICER_MAVERICK_SUPERIOR_BREAKTHROUGHS">
+		<description>
+			<p>From 9th level, when you cast a spell you prepared with Arcane Breakthroughs, you can cast it as if you had used a spell slot two levels higher than the one you spend.</p>
+			<p class="indent">You can do this a number of times equal to your Intelligence modifier (minimum of 1), and you regain all uses when you finish a long rest.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 216</i></p>
+		</description>
+		<sheet usage="{{superior breakthroughs:usage}}/Long Rest">
+			<description>When you cast a Breakthrough spell, treat the slot as two levels higher. [EXE]</description>
+		</sheet>
+		<rules>
+			<stat name="superior breakthroughs:usage" value="1" bonus="base" />
+			<stat name="superior breakthroughs:usage" value="intelligence:modifier" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Work in Progress" type="Archetype Feature" source="Exploring Eberron" id="ID_EXE_ARCHETYPE_FEATURE_ARTIFICER_MAVERICK_WORK_IN_PROGRESS">
+		<description>
+			<p>From 9th level, you can use an action to swap any prepared artificer spell for another spell from the artificer spell list, which then counts as prepared. Once you do so, you must finish a short or long rest before you can do so again.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 216</i></p>
+		</description>
+		<sheet action="Action" usage="1/Short Rest">
+			<description>Swap a prepared artificer spell for any other spell from the artificer spell list. [EXE]</description>
+		</sheet>
+	</element>
+
+	<element name="Final Breakthrough" type="Archetype Feature" source="Exploring Eberron" id="ID_EXE_ARCHETYPE_FEATURE_ARTIFICER_MAVERICK_FINAL_BREAKTHROUGH">
+		<description>
+			<p>At 15th level, you gain one additional spell slot of each spell level you can prepare, including 5th level once you can prepare 5th-level artificer spells. These slots can be used only to cast the spells you prepared with Arcane Breakthroughs.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 216</i></p>
+		</description>
+		<sheet>
+			<description>You have one extra spell slot of each spell level you can prepare (1st to 4th, plus 5th from 17th level), usable only for your Breakthrough spells. Track these separately. [EXE]</description>
+		</sheet>
+	</element>
+
+	<element name="Bard" type="Archetype Feature" source="Exploring Eberron" id="ID_EXE_ARCHETYPE_FEATURE_ARTIFICER_MAVERICK_BREAKTHROUGH_CLASS_BARD">
+		<supports>Maverick Breakthrough Class</supports>
+		<compendium display="false" />
+		<description>
+			<p>The bard spell list is part of your Breakthrough spell list.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 216</i></p>
+		</description>
+		<sheet display="false" />
+		<spellcasting name="Artificer" extend="true">
+			<extend>ID_PHB_SPELL_BLADE_WARD</extend>
+			<extend>ID_PHB_SPELL_FRIENDS</extend>
+			<extend>ID_PHB_SPELL_MINOR_ILLUSION</extend>
+			<extend>ID_PHB_SPELL_TRUE_STRIKE</extend>
+			<extend>ID_PHB_SPELL_VICIOUS_MOCKERY</extend>
+		</spellcasting>
+	</element>
+
+	<element name="Bard Spell (1st Level)" type="Archetype Feature" source="Exploring Eberron" id="ID_EXE_ARCHETYPE_FEATURE_ARTIFICER_MAVERICK_BREAKTHROUGH_SPELL_1_BARD">
+		<supports>Maverick Breakthrough Spell 1</supports>
+		<requirements>ID_EXE_ARCHETYPE_FEATURE_ARTIFICER_MAVERICK_BREAKTHROUGH_CLASS_BARD</requirements>
+		<compendium display="false" />
+		<description>
+			<p>You prepare one 1st-level spell from the bard spell list.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 216</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Spell" name="1st-Level Bard Spell (Arcane Breakthroughs)" supports="1,Bard" spellcasting="Artificer" prepared="true" />
+		</rules>
+	</element>
+
+	<element name="Bard Spell (2nd Level)" type="Archetype Feature" source="Exploring Eberron" id="ID_EXE_ARCHETYPE_FEATURE_ARTIFICER_MAVERICK_BREAKTHROUGH_SPELL_2_BARD">
+		<supports>Maverick Breakthrough Spell 2</supports>
+		<requirements>ID_EXE_ARCHETYPE_FEATURE_ARTIFICER_MAVERICK_BREAKTHROUGH_CLASS_BARD</requirements>
+		<compendium display="false" />
+		<description>
+			<p>You prepare one 2nd-level spell from the bard spell list.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 216</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Spell" name="2nd-Level Bard Spell (Arcane Breakthroughs)" supports="2,Bard" spellcasting="Artificer" prepared="true" />
+		</rules>
+	</element>
+
+	<element name="Bard Spell (3rd Level)" type="Archetype Feature" source="Exploring Eberron" id="ID_EXE_ARCHETYPE_FEATURE_ARTIFICER_MAVERICK_BREAKTHROUGH_SPELL_3_BARD">
+		<supports>Maverick Breakthrough Spell 3</supports>
+		<requirements>ID_EXE_ARCHETYPE_FEATURE_ARTIFICER_MAVERICK_BREAKTHROUGH_CLASS_BARD</requirements>
+		<compendium display="false" />
+		<description>
+			<p>You prepare one 3rd-level spell from the bard spell list.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 216</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Spell" name="3rd-Level Bard Spell (Arcane Breakthroughs)" supports="3,Bard" spellcasting="Artificer" prepared="true" />
+		</rules>
+	</element>
+
+	<element name="Bard Spell (4th Level)" type="Archetype Feature" source="Exploring Eberron" id="ID_EXE_ARCHETYPE_FEATURE_ARTIFICER_MAVERICK_BREAKTHROUGH_SPELL_4_BARD">
+		<supports>Maverick Breakthrough Spell 4</supports>
+		<requirements>ID_EXE_ARCHETYPE_FEATURE_ARTIFICER_MAVERICK_BREAKTHROUGH_CLASS_BARD</requirements>
+		<compendium display="false" />
+		<description>
+			<p>You prepare one 4th-level spell from the bard spell list.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 216</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Spell" name="4th-Level Bard Spell (Arcane Breakthroughs)" supports="4,Bard" spellcasting="Artificer" prepared="true" />
+		</rules>
+	</element>
+
+	<element name="Bard Spell (5th Level)" type="Archetype Feature" source="Exploring Eberron" id="ID_EXE_ARCHETYPE_FEATURE_ARTIFICER_MAVERICK_BREAKTHROUGH_SPELL_5_BARD">
+		<supports>Maverick Breakthrough Spell 5</supports>
+		<requirements>ID_EXE_ARCHETYPE_FEATURE_ARTIFICER_MAVERICK_BREAKTHROUGH_CLASS_BARD</requirements>
+		<compendium display="false" />
+		<description>
+			<p>You prepare one 5th-level spell from the bard spell list.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 216</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Spell" name="5th-Level Bard Spell (Arcane Breakthroughs)" supports="5,Bard" spellcasting="Artificer" prepared="true" />
+		</rules>
+	</element>
+
+	<element name="Cleric" type="Archetype Feature" source="Exploring Eberron" id="ID_EXE_ARCHETYPE_FEATURE_ARTIFICER_MAVERICK_BREAKTHROUGH_CLASS_CLERIC">
+		<supports>Maverick Breakthrough Class</supports>
+		<compendium display="false" />
+		<description>
+			<p>The cleric spell list is part of your Breakthrough spell list.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 216</i></p>
+		</description>
+		<sheet display="false" />
+		<spellcasting name="Artificer" extend="true">
+			<extend>ID_PHB_SPELL_SACRED_FLAME</extend>
+			<extend>ID_PHB_SPELL_THAUMATURGY</extend>
+			<extend>ID_XGTE_SPELL_TOLL_THE_DEAD</extend>
+			<extend>ID_XGTE_SPELL_WORD_OF_RADIANCE</extend>
+		</spellcasting>
+	</element>
+
+	<element name="Cleric Spell (1st Level)" type="Archetype Feature" source="Exploring Eberron" id="ID_EXE_ARCHETYPE_FEATURE_ARTIFICER_MAVERICK_BREAKTHROUGH_SPELL_1_CLERIC">
+		<supports>Maverick Breakthrough Spell 1</supports>
+		<requirements>ID_EXE_ARCHETYPE_FEATURE_ARTIFICER_MAVERICK_BREAKTHROUGH_CLASS_CLERIC</requirements>
+		<compendium display="false" />
+		<description>
+			<p>You prepare one 1st-level spell from the cleric spell list.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 216</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Spell" name="1st-Level Cleric Spell (Arcane Breakthroughs)" supports="1,Cleric" spellcasting="Artificer" prepared="true" />
+		</rules>
+	</element>
+
+	<element name="Cleric Spell (2nd Level)" type="Archetype Feature" source="Exploring Eberron" id="ID_EXE_ARCHETYPE_FEATURE_ARTIFICER_MAVERICK_BREAKTHROUGH_SPELL_2_CLERIC">
+		<supports>Maverick Breakthrough Spell 2</supports>
+		<requirements>ID_EXE_ARCHETYPE_FEATURE_ARTIFICER_MAVERICK_BREAKTHROUGH_CLASS_CLERIC</requirements>
+		<compendium display="false" />
+		<description>
+			<p>You prepare one 2nd-level spell from the cleric spell list.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 216</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Spell" name="2nd-Level Cleric Spell (Arcane Breakthroughs)" supports="2,Cleric" spellcasting="Artificer" prepared="true" />
+		</rules>
+	</element>
+
+	<element name="Cleric Spell (3rd Level)" type="Archetype Feature" source="Exploring Eberron" id="ID_EXE_ARCHETYPE_FEATURE_ARTIFICER_MAVERICK_BREAKTHROUGH_SPELL_3_CLERIC">
+		<supports>Maverick Breakthrough Spell 3</supports>
+		<requirements>ID_EXE_ARCHETYPE_FEATURE_ARTIFICER_MAVERICK_BREAKTHROUGH_CLASS_CLERIC</requirements>
+		<compendium display="false" />
+		<description>
+			<p>You prepare one 3rd-level spell from the cleric spell list.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 216</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Spell" name="3rd-Level Cleric Spell (Arcane Breakthroughs)" supports="3,Cleric" spellcasting="Artificer" prepared="true" />
+		</rules>
+	</element>
+
+	<element name="Cleric Spell (4th Level)" type="Archetype Feature" source="Exploring Eberron" id="ID_EXE_ARCHETYPE_FEATURE_ARTIFICER_MAVERICK_BREAKTHROUGH_SPELL_4_CLERIC">
+		<supports>Maverick Breakthrough Spell 4</supports>
+		<requirements>ID_EXE_ARCHETYPE_FEATURE_ARTIFICER_MAVERICK_BREAKTHROUGH_CLASS_CLERIC</requirements>
+		<compendium display="false" />
+		<description>
+			<p>You prepare one 4th-level spell from the cleric spell list.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 216</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Spell" name="4th-Level Cleric Spell (Arcane Breakthroughs)" supports="4,Cleric" spellcasting="Artificer" prepared="true" />
+		</rules>
+	</element>
+
+	<element name="Cleric Spell (5th Level)" type="Archetype Feature" source="Exploring Eberron" id="ID_EXE_ARCHETYPE_FEATURE_ARTIFICER_MAVERICK_BREAKTHROUGH_SPELL_5_CLERIC">
+		<supports>Maverick Breakthrough Spell 5</supports>
+		<requirements>ID_EXE_ARCHETYPE_FEATURE_ARTIFICER_MAVERICK_BREAKTHROUGH_CLASS_CLERIC</requirements>
+		<compendium display="false" />
+		<description>
+			<p>You prepare one 5th-level spell from the cleric spell list.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 216</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Spell" name="5th-Level Cleric Spell (Arcane Breakthroughs)" supports="5,Cleric" spellcasting="Artificer" prepared="true" />
+		</rules>
+	</element>
+
+	<element name="Druid" type="Archetype Feature" source="Exploring Eberron" id="ID_EXE_ARCHETYPE_FEATURE_ARTIFICER_MAVERICK_BREAKTHROUGH_CLASS_DRUID">
+		<supports>Maverick Breakthrough Class</supports>
+		<compendium display="false" />
+		<description>
+			<p>The druid spell list is part of your Breakthrough spell list.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 216</i></p>
+		</description>
+		<sheet display="false" />
+		<spellcasting name="Artificer" extend="true">
+			<extend>ID_PHB_SPELL_DRUIDCRAFT</extend>
+			<extend>ID_PHB_SPELL_PRODUCE_FLAME</extend>
+			<extend>ID_PHB_SPELL_SHILLELAGH</extend>
+			<extend>ID_XGTE_SPELL_CONTROL_FLAMES</extend>
+			<extend>ID_XGTE_SPELL_FROSTBITE</extend>
+			<extend>ID_XGTE_SPELL_GUST</extend>
+			<extend>ID_XGTE_SPELL_INFESTATION</extend>
+			<extend>ID_XGTE_SPELL_MOLD_EARTH</extend>
+			<extend>ID_XGTE_SPELL_PRIMAL_SAVAGERY</extend>
+			<extend>ID_XGTE_SPELL_SHAPE_WATER</extend>
+		</spellcasting>
+	</element>
+
+	<element name="Druid Spell (1st Level)" type="Archetype Feature" source="Exploring Eberron" id="ID_EXE_ARCHETYPE_FEATURE_ARTIFICER_MAVERICK_BREAKTHROUGH_SPELL_1_DRUID">
+		<supports>Maverick Breakthrough Spell 1</supports>
+		<requirements>ID_EXE_ARCHETYPE_FEATURE_ARTIFICER_MAVERICK_BREAKTHROUGH_CLASS_DRUID</requirements>
+		<compendium display="false" />
+		<description>
+			<p>You prepare one 1st-level spell from the druid spell list.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 216</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Spell" name="1st-Level Druid Spell (Arcane Breakthroughs)" supports="1,Druid" spellcasting="Artificer" prepared="true" />
+		</rules>
+	</element>
+
+	<element name="Druid Spell (2nd Level)" type="Archetype Feature" source="Exploring Eberron" id="ID_EXE_ARCHETYPE_FEATURE_ARTIFICER_MAVERICK_BREAKTHROUGH_SPELL_2_DRUID">
+		<supports>Maverick Breakthrough Spell 2</supports>
+		<requirements>ID_EXE_ARCHETYPE_FEATURE_ARTIFICER_MAVERICK_BREAKTHROUGH_CLASS_DRUID</requirements>
+		<compendium display="false" />
+		<description>
+			<p>You prepare one 2nd-level spell from the druid spell list.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 216</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Spell" name="2nd-Level Druid Spell (Arcane Breakthroughs)" supports="2,Druid" spellcasting="Artificer" prepared="true" />
+		</rules>
+	</element>
+
+	<element name="Druid Spell (3rd Level)" type="Archetype Feature" source="Exploring Eberron" id="ID_EXE_ARCHETYPE_FEATURE_ARTIFICER_MAVERICK_BREAKTHROUGH_SPELL_3_DRUID">
+		<supports>Maverick Breakthrough Spell 3</supports>
+		<requirements>ID_EXE_ARCHETYPE_FEATURE_ARTIFICER_MAVERICK_BREAKTHROUGH_CLASS_DRUID</requirements>
+		<compendium display="false" />
+		<description>
+			<p>You prepare one 3rd-level spell from the druid spell list.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 216</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Spell" name="3rd-Level Druid Spell (Arcane Breakthroughs)" supports="3,Druid" spellcasting="Artificer" prepared="true" />
+		</rules>
+	</element>
+
+	<element name="Druid Spell (4th Level)" type="Archetype Feature" source="Exploring Eberron" id="ID_EXE_ARCHETYPE_FEATURE_ARTIFICER_MAVERICK_BREAKTHROUGH_SPELL_4_DRUID">
+		<supports>Maverick Breakthrough Spell 4</supports>
+		<requirements>ID_EXE_ARCHETYPE_FEATURE_ARTIFICER_MAVERICK_BREAKTHROUGH_CLASS_DRUID</requirements>
+		<compendium display="false" />
+		<description>
+			<p>You prepare one 4th-level spell from the druid spell list.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 216</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Spell" name="4th-Level Druid Spell (Arcane Breakthroughs)" supports="4,Druid" spellcasting="Artificer" prepared="true" />
+		</rules>
+	</element>
+
+	<element name="Druid Spell (5th Level)" type="Archetype Feature" source="Exploring Eberron" id="ID_EXE_ARCHETYPE_FEATURE_ARTIFICER_MAVERICK_BREAKTHROUGH_SPELL_5_DRUID">
+		<supports>Maverick Breakthrough Spell 5</supports>
+		<requirements>ID_EXE_ARCHETYPE_FEATURE_ARTIFICER_MAVERICK_BREAKTHROUGH_CLASS_DRUID</requirements>
+		<compendium display="false" />
+		<description>
+			<p>You prepare one 5th-level spell from the druid spell list.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 216</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Spell" name="5th-Level Druid Spell (Arcane Breakthroughs)" supports="5,Druid" spellcasting="Artificer" prepared="true" />
+		</rules>
+	</element>
+
+	<element name="Paladin" type="Archetype Feature" source="Exploring Eberron" id="ID_EXE_ARCHETYPE_FEATURE_ARTIFICER_MAVERICK_BREAKTHROUGH_CLASS_PALADIN">
+		<supports>Maverick Breakthrough Class</supports>
+		<compendium display="false" />
+		<description>
+			<p>The paladin spell list is part of your Breakthrough spell list.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 216</i></p>
+		</description>
+		<sheet display="false" />
+	</element>
+
+	<element name="Paladin Spell (1st Level)" type="Archetype Feature" source="Exploring Eberron" id="ID_EXE_ARCHETYPE_FEATURE_ARTIFICER_MAVERICK_BREAKTHROUGH_SPELL_1_PALADIN">
+		<supports>Maverick Breakthrough Spell 1</supports>
+		<requirements>ID_EXE_ARCHETYPE_FEATURE_ARTIFICER_MAVERICK_BREAKTHROUGH_CLASS_PALADIN</requirements>
+		<compendium display="false" />
+		<description>
+			<p>You prepare one 1st-level spell from the paladin spell list.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 216</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Spell" name="1st-Level Paladin Spell (Arcane Breakthroughs)" supports="1,Paladin" spellcasting="Artificer" prepared="true" />
+		</rules>
+	</element>
+
+	<element name="Paladin Spell (2nd Level)" type="Archetype Feature" source="Exploring Eberron" id="ID_EXE_ARCHETYPE_FEATURE_ARTIFICER_MAVERICK_BREAKTHROUGH_SPELL_2_PALADIN">
+		<supports>Maverick Breakthrough Spell 2</supports>
+		<requirements>ID_EXE_ARCHETYPE_FEATURE_ARTIFICER_MAVERICK_BREAKTHROUGH_CLASS_PALADIN</requirements>
+		<compendium display="false" />
+		<description>
+			<p>You prepare one 2nd-level spell from the paladin spell list.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 216</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Spell" name="2nd-Level Paladin Spell (Arcane Breakthroughs)" supports="2,Paladin" spellcasting="Artificer" prepared="true" />
+		</rules>
+	</element>
+
+	<element name="Paladin Spell (3rd Level)" type="Archetype Feature" source="Exploring Eberron" id="ID_EXE_ARCHETYPE_FEATURE_ARTIFICER_MAVERICK_BREAKTHROUGH_SPELL_3_PALADIN">
+		<supports>Maverick Breakthrough Spell 3</supports>
+		<requirements>ID_EXE_ARCHETYPE_FEATURE_ARTIFICER_MAVERICK_BREAKTHROUGH_CLASS_PALADIN</requirements>
+		<compendium display="false" />
+		<description>
+			<p>You prepare one 3rd-level spell from the paladin spell list.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 216</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Spell" name="3rd-Level Paladin Spell (Arcane Breakthroughs)" supports="3,Paladin" spellcasting="Artificer" prepared="true" />
+		</rules>
+	</element>
+
+	<element name="Paladin Spell (4th Level)" type="Archetype Feature" source="Exploring Eberron" id="ID_EXE_ARCHETYPE_FEATURE_ARTIFICER_MAVERICK_BREAKTHROUGH_SPELL_4_PALADIN">
+		<supports>Maverick Breakthrough Spell 4</supports>
+		<requirements>ID_EXE_ARCHETYPE_FEATURE_ARTIFICER_MAVERICK_BREAKTHROUGH_CLASS_PALADIN</requirements>
+		<compendium display="false" />
+		<description>
+			<p>You prepare one 4th-level spell from the paladin spell list.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 216</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Spell" name="4th-Level Paladin Spell (Arcane Breakthroughs)" supports="4,Paladin" spellcasting="Artificer" prepared="true" />
+		</rules>
+	</element>
+
+	<element name="Paladin Spell (5th Level)" type="Archetype Feature" source="Exploring Eberron" id="ID_EXE_ARCHETYPE_FEATURE_ARTIFICER_MAVERICK_BREAKTHROUGH_SPELL_5_PALADIN">
+		<supports>Maverick Breakthrough Spell 5</supports>
+		<requirements>ID_EXE_ARCHETYPE_FEATURE_ARTIFICER_MAVERICK_BREAKTHROUGH_CLASS_PALADIN</requirements>
+		<compendium display="false" />
+		<description>
+			<p>You prepare one 5th-level spell from the paladin spell list.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 216</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Spell" name="5th-Level Paladin Spell (Arcane Breakthroughs)" supports="5,Paladin" spellcasting="Artificer" prepared="true" />
+		</rules>
+	</element>
+
+	<element name="Ranger" type="Archetype Feature" source="Exploring Eberron" id="ID_EXE_ARCHETYPE_FEATURE_ARTIFICER_MAVERICK_BREAKTHROUGH_CLASS_RANGER">
+		<supports>Maverick Breakthrough Class</supports>
+		<compendium display="false" />
+		<description>
+			<p>The ranger spell list is part of your Breakthrough spell list.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 216</i></p>
+		</description>
+		<sheet display="false" />
+	</element>
+
+	<element name="Ranger Spell (1st Level)" type="Archetype Feature" source="Exploring Eberron" id="ID_EXE_ARCHETYPE_FEATURE_ARTIFICER_MAVERICK_BREAKTHROUGH_SPELL_1_RANGER">
+		<supports>Maverick Breakthrough Spell 1</supports>
+		<requirements>ID_EXE_ARCHETYPE_FEATURE_ARTIFICER_MAVERICK_BREAKTHROUGH_CLASS_RANGER</requirements>
+		<compendium display="false" />
+		<description>
+			<p>You prepare one 1st-level spell from the ranger spell list.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 216</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Spell" name="1st-Level Ranger Spell (Arcane Breakthroughs)" supports="1,Ranger" spellcasting="Artificer" prepared="true" />
+		</rules>
+	</element>
+
+	<element name="Ranger Spell (2nd Level)" type="Archetype Feature" source="Exploring Eberron" id="ID_EXE_ARCHETYPE_FEATURE_ARTIFICER_MAVERICK_BREAKTHROUGH_SPELL_2_RANGER">
+		<supports>Maverick Breakthrough Spell 2</supports>
+		<requirements>ID_EXE_ARCHETYPE_FEATURE_ARTIFICER_MAVERICK_BREAKTHROUGH_CLASS_RANGER</requirements>
+		<compendium display="false" />
+		<description>
+			<p>You prepare one 2nd-level spell from the ranger spell list.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 216</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Spell" name="2nd-Level Ranger Spell (Arcane Breakthroughs)" supports="2,Ranger" spellcasting="Artificer" prepared="true" />
+		</rules>
+	</element>
+
+	<element name="Ranger Spell (3rd Level)" type="Archetype Feature" source="Exploring Eberron" id="ID_EXE_ARCHETYPE_FEATURE_ARTIFICER_MAVERICK_BREAKTHROUGH_SPELL_3_RANGER">
+		<supports>Maverick Breakthrough Spell 3</supports>
+		<requirements>ID_EXE_ARCHETYPE_FEATURE_ARTIFICER_MAVERICK_BREAKTHROUGH_CLASS_RANGER</requirements>
+		<compendium display="false" />
+		<description>
+			<p>You prepare one 3rd-level spell from the ranger spell list.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 216</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Spell" name="3rd-Level Ranger Spell (Arcane Breakthroughs)" supports="3,Ranger" spellcasting="Artificer" prepared="true" />
+		</rules>
+	</element>
+
+	<element name="Ranger Spell (4th Level)" type="Archetype Feature" source="Exploring Eberron" id="ID_EXE_ARCHETYPE_FEATURE_ARTIFICER_MAVERICK_BREAKTHROUGH_SPELL_4_RANGER">
+		<supports>Maverick Breakthrough Spell 4</supports>
+		<requirements>ID_EXE_ARCHETYPE_FEATURE_ARTIFICER_MAVERICK_BREAKTHROUGH_CLASS_RANGER</requirements>
+		<compendium display="false" />
+		<description>
+			<p>You prepare one 4th-level spell from the ranger spell list.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 216</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Spell" name="4th-Level Ranger Spell (Arcane Breakthroughs)" supports="4,Ranger" spellcasting="Artificer" prepared="true" />
+		</rules>
+	</element>
+
+	<element name="Ranger Spell (5th Level)" type="Archetype Feature" source="Exploring Eberron" id="ID_EXE_ARCHETYPE_FEATURE_ARTIFICER_MAVERICK_BREAKTHROUGH_SPELL_5_RANGER">
+		<supports>Maverick Breakthrough Spell 5</supports>
+		<requirements>ID_EXE_ARCHETYPE_FEATURE_ARTIFICER_MAVERICK_BREAKTHROUGH_CLASS_RANGER</requirements>
+		<compendium display="false" />
+		<description>
+			<p>You prepare one 5th-level spell from the ranger spell list.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 216</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Spell" name="5th-Level Ranger Spell (Arcane Breakthroughs)" supports="5,Ranger" spellcasting="Artificer" prepared="true" />
+		</rules>
+	</element>
+
+	<element name="Sorcerer" type="Archetype Feature" source="Exploring Eberron" id="ID_EXE_ARCHETYPE_FEATURE_ARTIFICER_MAVERICK_BREAKTHROUGH_CLASS_SORCERER">
+		<supports>Maverick Breakthrough Class</supports>
+		<compendium display="false" />
+		<description>
+			<p>The sorcerer spell list is part of your Breakthrough spell list.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 216</i></p>
+		</description>
+		<sheet display="false" />
+		<spellcasting name="Artificer" extend="true">
+			<extend>ID_PHB_SPELL_BLADE_WARD</extend>
+			<extend>ID_PHB_SPELL_CHILL_TOUCH</extend>
+			<extend>ID_PHB_SPELL_FRIENDS</extend>
+			<extend>ID_PHB_SPELL_MINOR_ILLUSION</extend>
+			<extend>ID_PHB_SPELL_TRUE_STRIKE</extend>
+			<extend>ID_XGTE_SPELL_CONTROL_FLAMES</extend>
+			<extend>ID_XGTE_SPELL_FROSTBITE</extend>
+			<extend>ID_XGTE_SPELL_GUST</extend>
+			<extend>ID_XGTE_SPELL_INFESTATION</extend>
+			<extend>ID_XGTE_SPELL_MOLD_EARTH</extend>
+			<extend>ID_XGTE_SPELL_SHAPE_WATER</extend>
+			<extend>ID_WOTC_TCOE_SPELL_MIND_SLIVER</extend>
+		</spellcasting>
+	</element>
+
+	<element name="Sorcerer Spell (1st Level)" type="Archetype Feature" source="Exploring Eberron" id="ID_EXE_ARCHETYPE_FEATURE_ARTIFICER_MAVERICK_BREAKTHROUGH_SPELL_1_SORCERER">
+		<supports>Maverick Breakthrough Spell 1</supports>
+		<requirements>ID_EXE_ARCHETYPE_FEATURE_ARTIFICER_MAVERICK_BREAKTHROUGH_CLASS_SORCERER</requirements>
+		<compendium display="false" />
+		<description>
+			<p>You prepare one 1st-level spell from the sorcerer spell list.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 216</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Spell" name="1st-Level Sorcerer Spell (Arcane Breakthroughs)" supports="1,Sorcerer" spellcasting="Artificer" prepared="true" />
+		</rules>
+	</element>
+
+	<element name="Sorcerer Spell (2nd Level)" type="Archetype Feature" source="Exploring Eberron" id="ID_EXE_ARCHETYPE_FEATURE_ARTIFICER_MAVERICK_BREAKTHROUGH_SPELL_2_SORCERER">
+		<supports>Maverick Breakthrough Spell 2</supports>
+		<requirements>ID_EXE_ARCHETYPE_FEATURE_ARTIFICER_MAVERICK_BREAKTHROUGH_CLASS_SORCERER</requirements>
+		<compendium display="false" />
+		<description>
+			<p>You prepare one 2nd-level spell from the sorcerer spell list.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 216</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Spell" name="2nd-Level Sorcerer Spell (Arcane Breakthroughs)" supports="2,Sorcerer" spellcasting="Artificer" prepared="true" />
+		</rules>
+	</element>
+
+	<element name="Sorcerer Spell (3rd Level)" type="Archetype Feature" source="Exploring Eberron" id="ID_EXE_ARCHETYPE_FEATURE_ARTIFICER_MAVERICK_BREAKTHROUGH_SPELL_3_SORCERER">
+		<supports>Maverick Breakthrough Spell 3</supports>
+		<requirements>ID_EXE_ARCHETYPE_FEATURE_ARTIFICER_MAVERICK_BREAKTHROUGH_CLASS_SORCERER</requirements>
+		<compendium display="false" />
+		<description>
+			<p>You prepare one 3rd-level spell from the sorcerer spell list.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 216</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Spell" name="3rd-Level Sorcerer Spell (Arcane Breakthroughs)" supports="3,Sorcerer" spellcasting="Artificer" prepared="true" />
+		</rules>
+	</element>
+
+	<element name="Sorcerer Spell (4th Level)" type="Archetype Feature" source="Exploring Eberron" id="ID_EXE_ARCHETYPE_FEATURE_ARTIFICER_MAVERICK_BREAKTHROUGH_SPELL_4_SORCERER">
+		<supports>Maverick Breakthrough Spell 4</supports>
+		<requirements>ID_EXE_ARCHETYPE_FEATURE_ARTIFICER_MAVERICK_BREAKTHROUGH_CLASS_SORCERER</requirements>
+		<compendium display="false" />
+		<description>
+			<p>You prepare one 4th-level spell from the sorcerer spell list.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 216</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Spell" name="4th-Level Sorcerer Spell (Arcane Breakthroughs)" supports="4,Sorcerer" spellcasting="Artificer" prepared="true" />
+		</rules>
+	</element>
+
+	<element name="Sorcerer Spell (5th Level)" type="Archetype Feature" source="Exploring Eberron" id="ID_EXE_ARCHETYPE_FEATURE_ARTIFICER_MAVERICK_BREAKTHROUGH_SPELL_5_SORCERER">
+		<supports>Maverick Breakthrough Spell 5</supports>
+		<requirements>ID_EXE_ARCHETYPE_FEATURE_ARTIFICER_MAVERICK_BREAKTHROUGH_CLASS_SORCERER</requirements>
+		<compendium display="false" />
+		<description>
+			<p>You prepare one 5th-level spell from the sorcerer spell list.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 216</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Spell" name="5th-Level Sorcerer Spell (Arcane Breakthroughs)" supports="5,Sorcerer" spellcasting="Artificer" prepared="true" />
+		</rules>
+	</element>
+
+	<element name="Warlock" type="Archetype Feature" source="Exploring Eberron" id="ID_EXE_ARCHETYPE_FEATURE_ARTIFICER_MAVERICK_BREAKTHROUGH_CLASS_WARLOCK">
+		<supports>Maverick Breakthrough Class</supports>
+		<compendium display="false" />
+		<description>
+			<p>The warlock spell list is part of your Breakthrough spell list.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 216</i></p>
+		</description>
+		<sheet display="false" />
+		<spellcasting name="Artificer" extend="true">
+			<extend>ID_PHB_SPELL_BLADE_WARD</extend>
+			<extend>ID_PHB_SPELL_CHILL_TOUCH</extend>
+			<extend>ID_PHB_SPELL_ELDRITCH_BLAST</extend>
+			<extend>ID_PHB_SPELL_FRIENDS</extend>
+			<extend>ID_PHB_SPELL_MINOR_ILLUSION</extend>
+			<extend>ID_PHB_SPELL_TRUE_STRIKE</extend>
+			<extend>ID_XGTE_SPELL_FROSTBITE</extend>
+			<extend>ID_XGTE_SPELL_INFESTATION</extend>
+			<extend>ID_XGTE_SPELL_TOLL_THE_DEAD</extend>
+			<extend>ID_WOTC_TCOE_SPELL_MIND_SLIVER</extend>
+		</spellcasting>
+	</element>
+
+	<element name="Warlock Spell (1st Level)" type="Archetype Feature" source="Exploring Eberron" id="ID_EXE_ARCHETYPE_FEATURE_ARTIFICER_MAVERICK_BREAKTHROUGH_SPELL_1_WARLOCK">
+		<supports>Maverick Breakthrough Spell 1</supports>
+		<requirements>ID_EXE_ARCHETYPE_FEATURE_ARTIFICER_MAVERICK_BREAKTHROUGH_CLASS_WARLOCK</requirements>
+		<compendium display="false" />
+		<description>
+			<p>You prepare one 1st-level spell from the warlock spell list.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 216</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Spell" name="1st-Level Warlock Spell (Arcane Breakthroughs)" supports="1,Warlock" spellcasting="Artificer" prepared="true" />
+		</rules>
+	</element>
+
+	<element name="Warlock Spell (2nd Level)" type="Archetype Feature" source="Exploring Eberron" id="ID_EXE_ARCHETYPE_FEATURE_ARTIFICER_MAVERICK_BREAKTHROUGH_SPELL_2_WARLOCK">
+		<supports>Maverick Breakthrough Spell 2</supports>
+		<requirements>ID_EXE_ARCHETYPE_FEATURE_ARTIFICER_MAVERICK_BREAKTHROUGH_CLASS_WARLOCK</requirements>
+		<compendium display="false" />
+		<description>
+			<p>You prepare one 2nd-level spell from the warlock spell list.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 216</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Spell" name="2nd-Level Warlock Spell (Arcane Breakthroughs)" supports="2,Warlock" spellcasting="Artificer" prepared="true" />
+		</rules>
+	</element>
+
+	<element name="Warlock Spell (3rd Level)" type="Archetype Feature" source="Exploring Eberron" id="ID_EXE_ARCHETYPE_FEATURE_ARTIFICER_MAVERICK_BREAKTHROUGH_SPELL_3_WARLOCK">
+		<supports>Maverick Breakthrough Spell 3</supports>
+		<requirements>ID_EXE_ARCHETYPE_FEATURE_ARTIFICER_MAVERICK_BREAKTHROUGH_CLASS_WARLOCK</requirements>
+		<compendium display="false" />
+		<description>
+			<p>You prepare one 3rd-level spell from the warlock spell list.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 216</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Spell" name="3rd-Level Warlock Spell (Arcane Breakthroughs)" supports="3,Warlock" spellcasting="Artificer" prepared="true" />
+		</rules>
+	</element>
+
+	<element name="Warlock Spell (4th Level)" type="Archetype Feature" source="Exploring Eberron" id="ID_EXE_ARCHETYPE_FEATURE_ARTIFICER_MAVERICK_BREAKTHROUGH_SPELL_4_WARLOCK">
+		<supports>Maverick Breakthrough Spell 4</supports>
+		<requirements>ID_EXE_ARCHETYPE_FEATURE_ARTIFICER_MAVERICK_BREAKTHROUGH_CLASS_WARLOCK</requirements>
+		<compendium display="false" />
+		<description>
+			<p>You prepare one 4th-level spell from the warlock spell list.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 216</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Spell" name="4th-Level Warlock Spell (Arcane Breakthroughs)" supports="4,Warlock" spellcasting="Artificer" prepared="true" />
+		</rules>
+	</element>
+
+	<element name="Warlock Spell (5th Level)" type="Archetype Feature" source="Exploring Eberron" id="ID_EXE_ARCHETYPE_FEATURE_ARTIFICER_MAVERICK_BREAKTHROUGH_SPELL_5_WARLOCK">
+		<supports>Maverick Breakthrough Spell 5</supports>
+		<requirements>ID_EXE_ARCHETYPE_FEATURE_ARTIFICER_MAVERICK_BREAKTHROUGH_CLASS_WARLOCK</requirements>
+		<compendium display="false" />
+		<description>
+			<p>You prepare one 5th-level spell from the warlock spell list.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 216</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Spell" name="5th-Level Warlock Spell (Arcane Breakthroughs)" supports="5,Warlock" spellcasting="Artificer" prepared="true" />
+		</rules>
+	</element>
+
+	<element name="Wizard" type="Archetype Feature" source="Exploring Eberron" id="ID_EXE_ARCHETYPE_FEATURE_ARTIFICER_MAVERICK_BREAKTHROUGH_CLASS_WIZARD">
+		<supports>Maverick Breakthrough Class</supports>
+		<compendium display="false" />
+		<description>
+			<p>The wizard spell list is part of your Breakthrough spell list.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 216</i></p>
+		</description>
+		<sheet display="false" />
+		<spellcasting name="Artificer" extend="true">
+			<extend>ID_PHB_SPELL_BLADE_WARD</extend>
+			<extend>ID_PHB_SPELL_CHILL_TOUCH</extend>
+			<extend>ID_PHB_SPELL_FRIENDS</extend>
+			<extend>ID_PHB_SPELL_MINOR_ILLUSION</extend>
+			<extend>ID_PHB_SPELL_TRUE_STRIKE</extend>
+			<extend>ID_XGTE_SPELL_CONTROL_FLAMES</extend>
+			<extend>ID_XGTE_SPELL_FROSTBITE</extend>
+			<extend>ID_XGTE_SPELL_GUST</extend>
+			<extend>ID_XGTE_SPELL_INFESTATION</extend>
+			<extend>ID_XGTE_SPELL_MOLD_EARTH</extend>
+			<extend>ID_XGTE_SPELL_SHAPE_WATER</extend>
+			<extend>ID_XGTE_SPELL_TOLL_THE_DEAD</extend>
+			<extend>ID_WOTC_TCOE_SPELL_MIND_SLIVER</extend>
+			<extend>ID_WOTC_EGTW_SPELL_SAPPING_STING</extend>
+		</spellcasting>
+	</element>
+
+	<element name="Wizard Spell (1st Level)" type="Archetype Feature" source="Exploring Eberron" id="ID_EXE_ARCHETYPE_FEATURE_ARTIFICER_MAVERICK_BREAKTHROUGH_SPELL_1_WIZARD">
+		<supports>Maverick Breakthrough Spell 1</supports>
+		<requirements>ID_EXE_ARCHETYPE_FEATURE_ARTIFICER_MAVERICK_BREAKTHROUGH_CLASS_WIZARD</requirements>
+		<compendium display="false" />
+		<description>
+			<p>You prepare one 1st-level spell from the wizard spell list.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 216</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Spell" name="1st-Level Wizard Spell (Arcane Breakthroughs)" supports="1,Wizard" spellcasting="Artificer" prepared="true" />
+		</rules>
+	</element>
+
+	<element name="Wizard Spell (2nd Level)" type="Archetype Feature" source="Exploring Eberron" id="ID_EXE_ARCHETYPE_FEATURE_ARTIFICER_MAVERICK_BREAKTHROUGH_SPELL_2_WIZARD">
+		<supports>Maverick Breakthrough Spell 2</supports>
+		<requirements>ID_EXE_ARCHETYPE_FEATURE_ARTIFICER_MAVERICK_BREAKTHROUGH_CLASS_WIZARD</requirements>
+		<compendium display="false" />
+		<description>
+			<p>You prepare one 2nd-level spell from the wizard spell list.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 216</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Spell" name="2nd-Level Wizard Spell (Arcane Breakthroughs)" supports="2,Wizard" spellcasting="Artificer" prepared="true" />
+		</rules>
+	</element>
+
+	<element name="Wizard Spell (3rd Level)" type="Archetype Feature" source="Exploring Eberron" id="ID_EXE_ARCHETYPE_FEATURE_ARTIFICER_MAVERICK_BREAKTHROUGH_SPELL_3_WIZARD">
+		<supports>Maverick Breakthrough Spell 3</supports>
+		<requirements>ID_EXE_ARCHETYPE_FEATURE_ARTIFICER_MAVERICK_BREAKTHROUGH_CLASS_WIZARD</requirements>
+		<compendium display="false" />
+		<description>
+			<p>You prepare one 3rd-level spell from the wizard spell list.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 216</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Spell" name="3rd-Level Wizard Spell (Arcane Breakthroughs)" supports="3,Wizard" spellcasting="Artificer" prepared="true" />
+		</rules>
+	</element>
+
+	<element name="Wizard Spell (4th Level)" type="Archetype Feature" source="Exploring Eberron" id="ID_EXE_ARCHETYPE_FEATURE_ARTIFICER_MAVERICK_BREAKTHROUGH_SPELL_4_WIZARD">
+		<supports>Maverick Breakthrough Spell 4</supports>
+		<requirements>ID_EXE_ARCHETYPE_FEATURE_ARTIFICER_MAVERICK_BREAKTHROUGH_CLASS_WIZARD</requirements>
+		<compendium display="false" />
+		<description>
+			<p>You prepare one 4th-level spell from the wizard spell list.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 216</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Spell" name="4th-Level Wizard Spell (Arcane Breakthroughs)" supports="4,Wizard" spellcasting="Artificer" prepared="true" />
+		</rules>
+	</element>
+
+	<element name="Wizard Spell (5th Level)" type="Archetype Feature" source="Exploring Eberron" id="ID_EXE_ARCHETYPE_FEATURE_ARTIFICER_MAVERICK_BREAKTHROUGH_SPELL_5_WIZARD">
+		<supports>Maverick Breakthrough Spell 5</supports>
+		<requirements>ID_EXE_ARCHETYPE_FEATURE_ARTIFICER_MAVERICK_BREAKTHROUGH_CLASS_WIZARD</requirements>
+		<compendium display="false" />
+		<description>
+			<p>You prepare one 5th-level spell from the wizard spell list.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 216</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Spell" name="5th-Level Wizard Spell (Arcane Breakthroughs)" supports="5,Wizard" spellcasting="Artificer" prepared="true" />
+		</rules>
+	</element>
+</elements>

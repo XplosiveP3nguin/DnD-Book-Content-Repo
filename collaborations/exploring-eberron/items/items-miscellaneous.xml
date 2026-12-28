@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Magic Items</name>
+		<description>Personal-use content for Exploring Eberron. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Aereni Mask" type="Magic Item" source="Exploring Eberron" id="ID_EXE_MAGIC_ITEM_AERENI_MASK">
+		<description>
+			<p>A mask tied to one of Aerenal’s noble lines, whose spirits must judge you worthy before you can attune to it. It is imbued with two skills when it is made.</p>
+			<p class="indent">While wearing it, when you make an ability check using either of those skills, you can add 1d4 to the check.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 230</i></p>
+		</description>
+		<sheet>
+			<description>When you make an ability check with either of the mask’s two skills, you can add 1d4. [EXE]</description>
+		</sheet>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+			<set name="attunement" addition="by a worthy bearer">true</set>
+			<set name="slot">head</set>
+		</setters>
+	</element>
+
+	<element name="Final Messenger" type="Magic Item" source="Exploring Eberron" id="ID_EXE_MAGIC_ITEM_FINAL_MESSENGER">
+		<description>
+			<p>A tiny winged homunculus that carried word between warforged soldiers in the Last War.</p>
+			<p class="indent"><b><i>Attaching.</i></b> A warforged can use an action to hold it and integrate it into their body, where it can’t be targeted by any attack. You can have only one attached at a time.</p>
+			<p class="indent"><b><i>Data.</i></b> It holds four pieces of data that only the warforged it is attached to can access: a destination (specific or general), a target (a person or a category such as “any Karrnathi warforged”), one image recorded through the eyes of an attached warforged, and a message of up to 25 words. While it is attached, you can use an action to review the data and change any of it.</p>
+			<p class="indent"><b><i>Release.</i></b> As a bonus action, you can release it. It flies to its destination by the most direct route and looks for its target, or for the nearest warforged if no target is set. If you are reduced to 0 hit points while it is attached, it detaches at once and seeks its target, and the last thing you saw replaces its stored image.</p>
+			<p class="indent"><b><i>Statistics.</i></b> Tiny construct, AC 20, 6 hit points, flying speed 60 feet, darkvision 60 feet. It is immune to poison damage, psychic damage and all conditions except unconscious. It has no limbs, and Dash is the only action it can take. If it has to make an ability check or saving throw, treat all its ability scores as 10 (+0).</p>
+			<p class="indent"><b><i>Energy.</i></b> It stays active for 8 hours after it detaches, then falls unconscious. After a short or long rest attached to a warforged, it regains its energy and all lost hit points.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 230</i></p>
+			<div class="reference"><div element="ID_EXE_COMPANION_FINAL_MESSENGER" /></div>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="type" addition="warforged only">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+			<set name="slot">misc</set>
+		</setters>
+		<rules>
+			<select type="Companion" name="Final Messenger" supports="ID_EXE_COMPANION_FINAL_MESSENGER" optional="true" />
+		</rules>
+	</element>
+
+	<element name="Gloves of Storing" type="Magic Item" source="Exploring Eberron" id="ID_EXE_MAGIC_ITEM_GLOVES_OF_STORING">
+		<description>
+			<p>Each glove of this pair holds a small extradimensional space. While wearing them, you can use a bonus action to store an object you’re holding that weighs no more than 20 pounds and can be held in one hand, or to call a stored object into your empty hand. Each glove holds one object, for a total of two.</p>
+			<p class="indent">The gloves’ weight is negligible whatever they hold. A glove that is pierced or torn is destroyed, and its object is lost in the Astral Plane.</p>
+			<p class="indent">Putting the gloves into the extradimensional space of a <i>bag of holding</i>, <i>portable hole</i> or similar item destroys both items and opens a one-way gate to the Astral Plane where they met. Any creature within 10 feet of the gate is sucked through to a random location there. The gate then closes and can’t be reopened.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 230</i></p>
+		</description>
+		<sheet action="Bonus Action">
+			<description>Store an object you hold (up to 20 lb., one-handed) in a glove, or call a stored one to your empty hand. One object per glove. [EXE]</description>
+		</sheet>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+			<set name="slot">hands</set>
+		</setters>
+	</element>
+
+	<element name="Soarsled" type="Magic Item" source="Exploring Eberron" id="ID_EXE_MAGIC_ITEM_SOARSLED">
+		<description>
+			<p>A crystalline disk 5 feet across that flies on the same Syranian magic that holds up the towers of Sharn. It carries up to 400 pounds.</p>
+			<p class="indent">In Sharn or another Syranian manifest zone, you can stand on it and use an action to activate it, and it hovers beneath you. Once per turn, you can mentally command it to move up to 30 feet in any direction. You can also use an action each turn to make a DC 12 Dexterity (Acrobatics) check. On a success, it moves up to an additional 60 feet. It stops hovering when you step off.</p>
+			<p class="indent">Outside such a zone, you can activate it only once, using an action. After it has flown for a total of 10 minutes, or when you step off, it loses its energy and can’t be used again until it spends at least 8 hours in a Syranian manifest zone.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 230</i></p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+			<set name="slot">misc</set>
+		</setters>
+	</element>
+
+	<element name="Tools of the Master, +1" type="Magic Item" source="Exploring Eberron" id="ID_EXE_MAGIC_ITEM_TOOLS_OF_THE_MASTER_PLUS_1">
+		<description>
+			<p>Any type of artisan’s tool. While you use it as a spellcasting focus, you have a +1 bonus to spell attack rolls. You also add +1 to ability checks you make with the tool.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 230</i></p>
+		</description>
+		<sheet>
+			<description>+1 to spell attack rolls while you use this tool as your spellcasting focus (included), and +1 to ability checks made with it. [EXE]</description>
+		</sheet>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="type" addition="any artisan’s tool">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+			<set name="attunement" addition="by a character proficient with the tool">true</set>
+			<set name="slot">onehand</set>
+		</setters>
+		<rules>
+			<stat name="spellcasting:attack" value="1" />
+		</rules>
+	</element>
+
+	<element name="Tools of the Master, +2" type="Magic Item" source="Exploring Eberron" id="ID_EXE_MAGIC_ITEM_TOOLS_OF_THE_MASTER_PLUS_2">
+		<description>
+			<p>Any type of artisan’s tool. While you use it as a spellcasting focus, you have a +2 bonus to spell attack rolls. You also add +2 to ability checks you make with the tool.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 230</i></p>
+		</description>
+		<sheet>
+			<description>+2 to spell attack rolls while you use this tool as your spellcasting focus (included), and +2 to ability checks made with it. [EXE]</description>
+		</sheet>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="type" addition="any artisan’s tool">Wondrous Item</set>
+			<set name="rarity">Rare</set>
+			<set name="attunement" addition="by a character proficient with the tool">true</set>
+			<set name="slot">onehand</set>
+		</setters>
+		<rules>
+			<stat name="spellcasting:attack" value="2" />
+		</rules>
+	</element>
+
+	<element name="Tools of the Master, +3" type="Magic Item" source="Exploring Eberron" id="ID_EXE_MAGIC_ITEM_TOOLS_OF_THE_MASTER_PLUS_3">
+		<description>
+			<p>Any type of artisan’s tool. While you use it as a spellcasting focus, you have a +3 bonus to spell attack rolls. You also add +3 to ability checks you make with the tool.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 230</i></p>
+		</description>
+		<sheet>
+			<description>+3 to spell attack rolls while you use this tool as your spellcasting focus (included), and +3 to ability checks made with it. [EXE]</description>
+		</sheet>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="type" addition="any artisan’s tool">Wondrous Item</set>
+			<set name="rarity">Very Rare</set>
+			<set name="attunement" addition="by a character proficient with the tool">true</set>
+			<set name="slot">onehand</set>
+		</setters>
+		<rules>
+			<stat name="spellcasting:attack" value="3" />
+		</rules>
+	</element>
+</elements>

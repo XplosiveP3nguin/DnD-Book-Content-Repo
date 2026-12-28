@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Path of the Fractured</name>
+		<description>Personal-use content for Grim Hollow: The Players Guide. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Path of the Fractured" type="Archetype" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_BARBARIAN_PATH_OF_THE_FRACTURED">
+		<supports>Primal Path</supports>
+		<description>
+			<p class="flavor">You have split your mind in two: a calm, clever ego, and a monstrous id that comes out to fight.</p>
+			<div element="ID_GHPG_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_FRACTURED_FACE_OF_RAGE" />
+			<div element="ID_GHPG_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_FRACTURED_MASK_OF_CIVILITY" />
+			<div element="ID_GHPG_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_FRACTURED_BRAINS_AND_BRAWN" />
+			<div element="ID_GHPG_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_FRACTURED_CUNNING_AND_BRUTAL" />
+			<div element="ID_GHPG_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_FRACTURED_BETTER_HALF" />
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 41</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_GHPG_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_FRACTURED_FACE_OF_RAGE" level="3" />
+			<grant type="Archetype Feature" id="ID_GHPG_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_FRACTURED_MASK_OF_CIVILITY" level="3" />
+			<grant type="Archetype Feature" id="ID_GHPG_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_FRACTURED_BRAINS_AND_BRAWN" level="6" />
+			<grant type="Archetype Feature" id="ID_GHPG_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_FRACTURED_CUNNING_AND_BRUTAL" level="10" />
+			<grant type="Archetype Feature" id="ID_GHPG_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_FRACTURED_BETTER_HALF" level="14" />
+		</rules>
+	</element>
+
+	<element name="Face of Rage" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_FRACTURED_FACE_OF_RAGE">
+		<description>
+			<p>When you rage, your face and body twist so completely that anyone who hasn’t seen the change, now or in the past, doesn’t recognise you. While raging without heavy armor, you also gain these benefits:</p>
+			<ul><li>Your unarmed strikes can deal 1d8 damage in place of their normal damage, and they count as magical for overcoming resistance and immunity to nonmagical attacks.</li><li>When you take the Attack action with an unarmed strike and hold no shield, you can make one more unarmed strike as a bonus action.</li><li>For grappling, you count as one size larger when working out whom you can target and who can target you. Your unarmed attacks have a reach of 10 feet.</li></ul>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 41</i></p>
+		</description>
+		<sheet>
+			<description>While raging without heavy armor: unarmed strikes deal 1d8, count as magical and have 10 ft. reach; after an Attack action with an unarmed strike and no shield, make another as a bonus action; you count as one size larger for grappling. Those who haven’t seen you change don’t recognise you. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Mask of Civility" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_FRACTURED_MASK_OF_CIVILITY">
+		<description>
+			<p>You gain proficiency in one of these skills: Arcana, History, Investigation, Medicine, Nature, Persuasion or Religion. You also gain either proficiency with one kind of artisan’s tools or one new language.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 41</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Proficiency" name="Skill Proficiency (Mask of Civility)" supports="ID_PROFICIENCY_SKILL_ARCANA|ID_PROFICIENCY_SKILL_HISTORY|ID_PROFICIENCY_SKILL_INVESTIGATION|ID_PROFICIENCY_SKILL_MEDICINE|ID_PROFICIENCY_SKILL_NATURE|ID_PROFICIENCY_SKILL_PERSUASION|ID_PROFICIENCY_SKILL_RELIGION" />
+			<select type="Archetype Feature" name="Tool or Language (Mask of Civility)" supports="ID_GHPG_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_FRACTURED_CIVILITY_ARTISANS_TOOLS|ID_GHPG_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_FRACTURED_CIVILITY_LANGUAGE" />
+		</rules>
+	</element>
+
+	<element name="Brains and Brawn" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_FRACTURED_BRAINS_AND_BRAWN">
+		<description>
+			<p>You have resistance to psychic damage while not raging. While raging, you have resistance to every type of damage except psychic.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 41</i></p>
+		</description>
+		<sheet>
+			<description>Not raging: resistance to psychic damage. Raging: resistance to all damage except psychic. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Cunning and Brutal" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_FRACTURED_CUNNING_AND_BRUTAL">
+		<description>
+			<p>While not raging, you can take the Disengage or Help action as a bonus action on each of your turns. While raging, your unarmed strikes are critical hits on a 19 or 20.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 41</i></p>
+		</description>
+		<sheet>
+			<description>Not raging: Disengage or Help as a bonus action. Raging: your unarmed strikes crit on 19–20. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Better Half" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_FRACTURED_BETTER_HALF">
+		<description>
+			<p>When damage would drop you to 0 hit points, you can use your reaction to drop to 1 instead and gain temporary hit points equal to half your hit point maximum. If you were raging, the rage ends. If you weren’t, you start raging, even with no rages left.</p>
+			<p class="indent">Any of these temporary hit points still left after 1 minute are lost. You can’t use this again until you finish a long rest.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 41</i></p>
+		</description>
+		<sheet action="Reaction" usage="1/Long Rest">
+			<description>When damage would drop you to 0 HP, drop to 1 instead and gain temporary HP equal to half your maximum for 1 minute. If raging, your rage ends; if not, you start raging (no use needed). [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Artisan’s Tools" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_FRACTURED_CIVILITY_ARTISANS_TOOLS">
+		<compendium display="false" />
+		<description>
+			<p>You gain proficiency with one kind of artisan’s tools of your choice.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 41</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Proficiency" name="Artisan’s Tools (Mask of Civility)" supports="Artisan tools" />
+		</rules>
+	</element>
+
+	<element name="Language" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_FRACTURED_CIVILITY_LANGUAGE">
+		<compendium display="false" />
+		<description>
+			<p>You learn to speak, read and write one language of your choice.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 41</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Language" name="Language (Mask of Civility)" supports="Standard||Exotic" />
+		</rules>
+	</element>
+</elements>

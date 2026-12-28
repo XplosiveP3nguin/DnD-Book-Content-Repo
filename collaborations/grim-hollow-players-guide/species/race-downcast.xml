@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Downcast</name>
+		<description>Personal-use content for Grim Hollow: The Players Guide. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Downcast" type="Race" source="Grim Hollow: The Players Guide" id="ID_GHPG_RACE_DOWNCAST">
+		<description>
+			<p class="flavor">You were an angel once. Now you bleed like anyone else, though what you bleed is still holy.</p>
+			<p class="indent"><b><i>Ability Score Increase.</i></b> +2 Wisdom.</p>
+			<p class="indent"><b><i>Age.</i></b> You mature at human speed but can live 800 years.</p>
+			<p class="indent"><b><i>Alignment.</i></b> Most stay good. Galt’s servants lean lawful, Ulmyr’s lean chaotic, and those of Aurelia and Maligant are more often neutral.</p>
+			<p class="indent"><b><i>Size.</i></b> Generally 5 to 6 feet tall. You are Medium.</p>
+			<p class="indent"><b><i>Speed.</i></b> 30 feet walking.</p>
+			<p class="indent"><b><i>Languages.</i></b> Celestial and one other language you choose.</p>
+			<p class="indent"><b><i>Subrace.</i></b> Choose the god you served: Aurelian, Ulmyrite, Maliganti or Galtian.</p>
+			<div element="ID_GHPG_RACIAL_TRAIT_DOWNCAST_DIVINE_LEARNING" />
+			<div element="ID_GHPG_RACIAL_TRAIT_DOWNCAST_DIVINE_SANGROMANCY" />
+			<div element="ID_GHPG_RACIAL_TRAIT_DOWNCAST_LINGERING_DIVINITY" />
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 14</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="wisdom" value="2" requirements="!(ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI||ID_INTERNAL_GRANTS_BACKGROUND_ASI)" />
+			<select type="Ability Score Improvement" name="Custom Ability Score Improvement +2 (Downcast)" supports="Custom Ability Score Increase 2" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI,!ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<stat name="innate speed" value="30" bonus="base" />
+			<grant type="Size" id="ID_SIZE_MEDIUM" />
+			<grant type="Language" id="ID_LANGUAGE_CELESTIAL" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<select type="Language" name="Language (Downcast)" supports="Standard||Exotic" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<select type="Language" name="Customized Language (Downcast)" supports="Custom Race Language" number="2" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<grant type="Racial Trait" id="ID_GHPG_RACIAL_TRAIT_DOWNCAST_DIVINE_LEARNING" />
+			<grant type="Racial Trait" id="ID_GHPG_RACIAL_TRAIT_DOWNCAST_DIVINE_SANGROMANCY" />
+			<grant type="Racial Trait" id="ID_GHPG_RACIAL_TRAIT_DOWNCAST_LINGERING_DIVINITY" />
+			<select type="Sub Race" name="Downcast Subrace" supports="Downcast" />
+		</rules>
+	</element>
+
+	<element name="Divine Learning" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_RACIAL_TRAIT_DOWNCAST_DIVINE_LEARNING">
+		<description>
+			<p>You are proficient in Religion and know the <i>thaumaturgy</i> cantrip.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 15</i></p>
+			<div class="reference"><div element="ID_PHB_SPELL_THAUMATURGY" /></div>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_RELIGION" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_PROFICIENCY" />
+			<select type="Proficiency" name="Skill Proficiency (Divine Learning)" supports="Skill" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_PROFICIENCY" />
+			<grant type="Spell" id="ID_PHB_SPELL_THAUMATURGY" />
+		</rules>
+	</element>
+
+	<element name="Divine Sangromancy" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_RACIAL_TRAIT_DOWNCAST_DIVINE_SANGROMANCY">
+		<description>
+			<p>When an ally within 30 feet of you regains hit points, you can spend and roll a hit die to add the result to the healing.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 15</i></p>
+		</description>
+		<sheet>
+			<description>When an ally within 30 ft. of you regains hit points, spend a hit die and add the roll to the healing. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Lingering Divinity" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_RACIAL_TRAIT_DOWNCAST_LINGERING_DIVINITY">
+		<description>
+			<p>You have resistance to necrotic damage.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 15</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_NECROTIC" />
+		</rules>
+	</element>
+
+	<element name="Aurelian" type="Sub Race" source="Grim Hollow: The Players Guide" id="ID_GHPG_SUB_RACE_AURELIAN">
+		<supports>Downcast</supports>
+		<description>
+			<p>You once served in Aurelia’s host.</p>
+			<p class="indent"><b><i>Ability Score Increase.</i></b> +1 Charisma.</p>
+			<div element="ID_GHPG_RACIAL_TRAIT_AURELIAN_HAND_OF_AURELIA" />
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 15</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="charisma" value="1" requirements="!(ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI||ID_INTERNAL_GRANTS_BACKGROUND_ASI)" />
+			<select type="Ability Score Improvement" name="Custom Ability Score Improvement +1 (Aurelian)" supports="Custom Ability Score Increase 1" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI,!ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<grant type="Racial Trait" id="ID_GHPG_RACIAL_TRAIT_AURELIAN_HAND_OF_AURELIA" />
+		</rules>
+	</element>
+
+	<element name="Hand of Aurelia" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_RACIAL_TRAIT_AURELIAN_HAND_OF_AURELIA">
+		<description>
+			<p>Once per long rest, you can cast <i>cure wounds</i> at 1st level with this trait, using Wisdom.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 15</i></p>
+			<div class="reference"><div element="ID_PHB_SPELL_CURE_WOUNDS" /></div>
+		</description>
+		<sheet usage="1/Long Rest">
+			<description>Cast cure wounds at 1st level (Wisdom). [GHPG]</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_PHB_SPELL_CURE_WOUNDS" />
+		</rules>
+	</element>
+
+	<element name="Ulmyrite" type="Sub Race" source="Grim Hollow: The Players Guide" id="ID_GHPG_SUB_RACE_ULMYRITE">
+		<supports>Downcast</supports>
+		<description>
+			<p>You once served in Ulmyr’s host.</p>
+			<p class="indent"><b><i>Ability Score Increase.</i></b> +1 Intelligence.</p>
+			<div element="ID_GHPG_RACIAL_TRAIT_ULMYRITE_ULMYRS_SIGHT" />
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 15</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="intelligence" value="1" requirements="!(ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI||ID_INTERNAL_GRANTS_BACKGROUND_ASI)" />
+			<select type="Ability Score Improvement" name="Custom Ability Score Improvement +1 (Ulmyrite)" supports="Custom Ability Score Increase 1" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI,!ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<grant type="Racial Trait" id="ID_GHPG_RACIAL_TRAIT_ULMYRITE_ULMYRS_SIGHT" />
+		</rules>
+	</element>
+
+	<element name="Ulmyr’s Sight" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_RACIAL_TRAIT_ULMYRITE_ULMYRS_SIGHT">
+		<description>
+			<p>Once per long rest, you can cast <i>detect magic</i> with this trait.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 15</i></p>
+			<div class="reference"><div element="ID_PHB_SPELL_DETECT_MAGIC" /></div>
+		</description>
+		<sheet usage="1/Long Rest">
+			<description>Cast detect magic. [GHPG]</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_PHB_SPELL_DETECT_MAGIC" />
+		</rules>
+	</element>
+
+	<element name="Maliganti" type="Sub Race" source="Grim Hollow: The Players Guide" id="ID_GHPG_SUB_RACE_MALIGANTI">
+		<supports>Downcast</supports>
+		<description>
+			<p>You once served in Maligant’s host.</p>
+			<p class="indent"><b><i>Ability Score Increase.</i></b> +1 Strength.</p>
+			<div element="ID_GHPG_RACIAL_TRAIT_MALIGANTI_FURY_OF_MALIGANT" />
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 15</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="strength" value="1" requirements="!(ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI||ID_INTERNAL_GRANTS_BACKGROUND_ASI)" />
+			<select type="Ability Score Improvement" name="Custom Ability Score Improvement +1 (Maliganti)" supports="Custom Ability Score Increase 1" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI,!ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<grant type="Racial Trait" id="ID_GHPG_RACIAL_TRAIT_MALIGANTI_FURY_OF_MALIGANT" />
+		</rules>
+	</element>
+
+	<element name="Fury of Maligant" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_RACIAL_TRAIT_MALIGANTI_FURY_OF_MALIGANT">
+		<description>
+			<p>Once per long rest, you can cast <i>branding smite</i> as a 1st-level spell with this trait, using Wisdom.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 15</i></p>
+			<div class="reference"><div element="ID_PHB_SPELL_BRANDING_SMITE" /></div>
+		</description>
+		<sheet usage="1/Long Rest">
+			<description>Cast branding smite as a 1st-level spell (Wisdom). [GHPG]</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_PHB_SPELL_BRANDING_SMITE" />
+		</rules>
+	</element>
+
+	<element name="Galtian" type="Sub Race" source="Grim Hollow: The Players Guide" id="ID_GHPG_SUB_RACE_GALTIAN">
+		<supports>Downcast</supports>
+		<description>
+			<p>You once served in Galt’s host.</p>
+			<p class="indent"><b><i>Ability Score Increase.</i></b> +1 Constitution.</p>
+			<div element="ID_GHPG_RACIAL_TRAIT_GALTIAN_GALTS_BULWARK" />
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 15</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="constitution" value="1" requirements="!(ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI||ID_INTERNAL_GRANTS_BACKGROUND_ASI)" />
+			<select type="Ability Score Improvement" name="Custom Ability Score Improvement +1 (Galtian)" supports="Custom Ability Score Increase 1" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI,!ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<grant type="Racial Trait" id="ID_GHPG_RACIAL_TRAIT_GALTIAN_GALTS_BULWARK" />
+		</rules>
+	</element>
+
+	<element name="Galt’s Bulwark" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_RACIAL_TRAIT_GALTIAN_GALTS_BULWARK">
+		<description>
+			<p>Once per long rest, you can cast <i>shield of faith</i> with this trait.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 15</i></p>
+			<div class="reference"><div element="ID_PHB_SPELL_SHIELD_OF_FAITH" /></div>
+		</description>
+		<sheet usage="1/Long Rest">
+			<description>Cast shield of faith. [GHPG]</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_PHB_SPELL_SHIELD_OF_FAITH" />
+		</rules>
+	</element>
+</elements>

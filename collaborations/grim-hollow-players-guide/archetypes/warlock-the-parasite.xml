@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>The Parasite</name>
+		<description>Personal-use content for Grim Hollow: The Players Guide. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="The Parasite" type="Archetype" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_WARLOCK_THE_PARASITE">
+		<supports>Otherworldly Patron</supports>
+		<description>
+			<p class="flavor">It lives in you now, very small and very patient, and it wants what is best for its host.</p>
+			<div element="ID_GHPG_ARCHETYPE_FEATURE_WARLOCK_THE_PARASITE_SPELL_SIPHON" />
+			<div element="ID_GHPG_ARCHETYPE_FEATURE_WARLOCK_THE_PARASITE_PHYSICAL_SPECIMEN" />
+			<div element="ID_GHPG_ARCHETYPE_FEATURE_WARLOCK_THE_PARASITE_SYMBIOTIC_SENTINEL" />
+			<div element="ID_GHPG_ARCHETYPE_FEATURE_WARLOCK_THE_PARASITE_SPAWN_PAWN" />
+			<div element="ID_GHPG_ARCHETYPE_FEATURE_WARLOCK_THE_PARASITE_LARVAL_REGENERATION" />
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 75</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_GHPG_ARCHETYPE_FEATURE_WARLOCK_THE_PARASITE_SPELL_SIPHON" level="1" />
+			<grant type="Archetype Feature" id="ID_GHPG_ARCHETYPE_FEATURE_WARLOCK_THE_PARASITE_PHYSICAL_SPECIMEN" level="1" />
+			<grant type="Archetype Feature" id="ID_GHPG_ARCHETYPE_FEATURE_WARLOCK_THE_PARASITE_SYMBIOTIC_SENTINEL" level="6" />
+			<grant type="Archetype Feature" id="ID_GHPG_ARCHETYPE_FEATURE_WARLOCK_THE_PARASITE_SPAWN_PAWN" level="10" />
+			<grant type="Archetype Feature" id="ID_GHPG_ARCHETYPE_FEATURE_WARLOCK_THE_PARASITE_LARVAL_REGENERATION" level="14" />
+		</rules>
+	</element>
+
+	<element name="Spell Siphon" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_WARLOCK_THE_PARASITE_SPELL_SIPHON">
+		<description>
+			<p>When a creature you can see within 60 feet casts a spell of a level you could cast with your pact slots, you can use your reaction to make it roll a Charisma save against your warlock spell save DC. If it fails, the spell still goes off, but you siphon it. The creature can’t cast that spell again, and you can cast it as a warlock spell with a pact slot. Once you cast it, it is no longer siphoned.</p>
+			<p class="indent">You can hold siphoned spells up to 1 + your Charisma modifier (at least 1). Beyond that, you must let one go. You lose them all if you fall unconscious or die.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 75</i></p>
+		</description>
+		<sheet action="Reaction">
+			<description>When a creature you can see within 60 ft. casts a spell of a level you can cast with pact slots, it makes a DC {{warlock:spellcasting:dc}} Charisma save. Failure: it can’t cast that spell again and you can cast it once with a pact slot. Hold up to {{spell siphon:spells}} spells; lost if you are unconscious or dead. [GHPG]</description>
+		</sheet>
+		<rules>
+			<stat name="spell siphon:spells" value="1" bonus="base" />
+			<stat name="spell siphon:spells" value="charisma:modifier" bonus="ability" />
+		</rules>
+	</element>
+
+	<element name="Physical Specimen" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_WARLOCK_THE_PARASITE_PHYSICAL_SPECIMEN">
+		<description>
+			<p>After each long rest, choose a number of these benefits up to your Charisma modifier (at least 1). They last until your next long rest.</p>
+			<ul><li>Your hit point maximum increases by 1 for each warlock level you have.</li><li>You gain darkvision out to 60 feet, or 30 feet more if you already have it.</li><li>Each of your speeds increases by 5 feet.</li><li>You have advantage on saves against disease and poison.</li><li>You jump three times as far and can climb at your walking speed.</li><li>As a reaction, you can add your Charisma modifier to a Strength (Athletics) or Dexterity (Acrobatics) check you make.</li></ul>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 75</i></p>
+		</description>
+		<sheet>
+			<description>After a long rest, choose new benefits, up to your Charisma modifier (at least 1). [GHPG]</description>
+		</sheet>
+		<rules>
+			<select type="Archetype Feature" name="Physical Specimen, Benefit 1" supports="GHPG Physical Specimen" optional="true" />
+			<select type="Archetype Feature" name="Physical Specimen, Benefit 2" supports="GHPG Physical Specimen" requirements="[cha:14]" optional="true" />
+			<select type="Archetype Feature" name="Physical Specimen, Benefit 3" supports="GHPG Physical Specimen" requirements="[cha:16]" optional="true" />
+			<select type="Archetype Feature" name="Physical Specimen, Benefit 4" supports="GHPG Physical Specimen" requirements="[cha:18]" optional="true" />
+			<select type="Archetype Feature" name="Physical Specimen, Benefit 5" supports="GHPG Physical Specimen" requirements="[cha:20]" optional="true" />
+			<select type="Archetype Feature" name="Physical Specimen, Benefit 6" supports="GHPG Physical Specimen" requirements="[cha:22]" optional="true" />
+		</rules>
+	</element>
+
+	<element name="Symbiotic Sentinel" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_WARLOCK_THE_PARASITE_SYMBIOTIC_SENTINEL">
+		<description>
+			<p>You can’t be surprised. You have advantage on initiative rolls and on saves against being charmed and frightened.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 76</i></p>
+		</description>
+		<sheet>
+			<description>You can’t be surprised. Advantage on saves against being charmed or frightened. [GHPG]</description>
+		</sheet>
+		<rules>
+			<grant type="Grants" id="ID_INTERNAL_GRANTS_INITIATIVE_ADVANTAGE" />
+		</rules>
+	</element>
+
+	<element name="Spawn Pawn" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_WARLOCK_THE_PARASITE_SPAWN_PAWN">
+		<description>
+			<p>You learn <i>dominate person</i>, which is a warlock spell for you and doesn’t count against your spells known. You can also cast it once per long rest without a spell slot.</p>
+			<p class="indent">When you cast it, damage can’t break your concentration on it, and the target takes psychic damage equal to your warlock level if it succeeds on a save to end the spell.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 76</i></p>
+			<div class="reference"><div element="ID_PHB_SPELL_DOMINATE_PERSON" /></div>
+		</description>
+		<sheet usage="1/Long Rest">
+			<description>Cast dominate person without a slot. Whenever you cast it, damage can’t break your concentration, and the target takes {{level:warlock}} psychic damage if it saves to end it. [GHPG]</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_PHB_SPELL_DOMINATE_PERSON" spellcasting="Warlock" />
+		</rules>
+	</element>
+
+	<element name="Larval Regeneration" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_WARLOCK_THE_PARASITE_LARVAL_REGENERATION">
+		<description>
+			<p>When you die, a larva bursts from your corpse on your next turn in the initiative order. You control it, and it vanishes after 24 hours. It is Tiny, with AC 14, hit points equal to half your maximum and a walking speed of 30 feet. It otherwise uses your statistics but can’t cast spells.</p>
+			<p class="indent">As an action, the larva makes a creature within 5 feet roll a Strength or Dexterity save (your choice) against your warlock spell save DC. If it fails, the larva burrows into it, dealing piercing damage equal to your warlock level. While inside, the larva can’t act or be targeted by attacks, and only psychic damage harms it.</p>
+			<p class="indent">On each of its turns, the host can use its action to make a Constitution save against your warlock spell save DC. On a success, the larva is ejected into an unoccupied space the host chooses within 5 feet. If the larva is still inside when the host’s turn ends, the host takes necrotic damage equal to twice your warlock level. If that drops it to 0 hit points, it dies, the larva disappears, and you take over the body as if <i>reincarnate</i> had been cast on you and given you the host’s race.</p>
+			<p class="indent">If you are returned to life, for example by <i>revivify</i>, the larva disappears at once. You can’t use this feature again until you finish a long rest.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 76</i></p>
+			<div class="reference"><div element="ID_PHB_SPELL_REINCARNATE" /><div element="ID_PHB_SPELL_REVIVIFY" /></div>
+		</description>
+		<sheet usage="1/Long Rest">
+			<description>When you die, a Tiny larva you control emerges on your next turn (AC 14, half your max HP, speed 30 ft., lasts 24 hours). Action: a creature within 5 ft. makes a DC {{warlock:spellcasting:dc}} Strength or Dexterity save or is burrowed into for {{level:warlock}} piercing damage. The host takes {{larval regeneration:damage}} necrotic damage at the end of each of its turns until it uses its action to pass a Constitution save. If this drops it to 0 HP, you take its body. [GHPG]</description>
+		</sheet>
+		<rules>
+			<stat name="larval regeneration:damage" value="level:warlock" />
+			<stat name="larval regeneration:damage" value="level:warlock" />
+		</rules>
+	</element>
+
+	<element name="Hit Points" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_WARLOCK_THE_PARASITE_SPECIMEN_HIT_POINTS">
+		<supports>GHPG Physical Specimen</supports>
+		<compendium display="false" />
+		<description>
+			<p>Your hit point maximum increases by 1 for each warlock level you have.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 75</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="hp" value="level:warlock" />
+		</rules>
+	</element>
+
+	<element name="Darkvision" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_WARLOCK_THE_PARASITE_SPECIMEN_DARKVISION">
+		<supports>GHPG Physical Specimen</supports>
+		<compendium display="false" />
+		<description>
+			<p>You have darkvision out to 60 feet, or 30 feet more if you already have it.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 75</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Vision" id="ID_VISION_LESSER_DARKVISION" />
+			<stat name="darkvision:range" value="30" bonus="base" />
+			<stat name="darkvision:range" value="30" bonus="physical specimen" />
+		</rules>
+	</element>
+
+	<element name="Speed" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_WARLOCK_THE_PARASITE_SPECIMEN_SPEED">
+		<supports>GHPG Physical Specimen</supports>
+		<compendium display="false" />
+		<description>
+			<p>Each of your speeds increases by 5 feet.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 75</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="innate speed:misc" value="5" requirements="[innate speed:1]" />
+			<stat name="innate speed:climb:misc" value="5" requirements="[innate speed:climb:1]" />
+			<stat name="innate speed:fly:misc" value="5" requirements="[innate speed:fly:1]" />
+			<stat name="innate speed:swim:misc" value="5" requirements="[innate speed:swim:1]" />
+			<stat name="innate speed:burrow:misc" value="5" requirements="[innate speed:burrow:1]" />
+		</rules>
+	</element>
+
+	<element name="Disease and Poison" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_WARLOCK_THE_PARASITE_SPECIMEN_DISEASE_AND_POISON">
+		<supports>GHPG Physical Specimen</supports>
+		<compendium display="false" />
+		<description>
+			<p>You have advantage on saves against disease and poison.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 75</i></p>
+		</description>
+		<sheet>
+			<description>Advantage on saves against disease and poison. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Jumping and Climbing" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_WARLOCK_THE_PARASITE_SPECIMEN_JUMPING_AND_CLIMBING">
+		<supports>GHPG Physical Specimen</supports>
+		<compendium display="false" />
+		<description>
+			<p>Your jump distances triple, and you have a climb speed equal to your walking speed.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 75</i></p>
+		</description>
+		<sheet>
+			<description>Your jump distances are tripled. [GHPG]</description>
+		</sheet>
+		<rules>
+			<stat name="innate speed:climb" value="innate speed" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Athletics and Acrobatics" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_WARLOCK_THE_PARASITE_SPECIMEN_ATHLETICS_AND_ACROBATICS">
+		<supports>GHPG Physical Specimen</supports>
+		<compendium display="false" />
+		<description>
+			<p>When you make a Strength (Athletics) or Dexterity (Acrobatics) check, you can use your reaction to add your Charisma modifier to the roll.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 75</i></p>
+		</description>
+		<sheet action="Reaction">
+			<description>Add {{charisma:modifier}} to a Strength (Athletics) or Dexterity (Acrobatics) check you make. [GHPG]</description>
+		</sheet>
+	</element>
+</elements>

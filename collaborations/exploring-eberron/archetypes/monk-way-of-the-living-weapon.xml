@@ -1,0 +1,209 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Way of the Living Weapon</name>
+		<description>Personal-use content for Exploring Eberron. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Way of the Living Weapon" type="Archetype" source="Exploring Eberron" id="ID_EXE_ARCHETYPE_MONK_WAY_OF_THE_LIVING_WEAPON">
+		<supports>Monastic Tradition</supports>
+		<description>
+			<p class="flavor">Shifters, changelings, kalashtar and warforged each found their own road to this tradition.</p>
+			<p class="indent">You sharpen your body as a smith does a sword. Its disciplines are the Forged Heart (warforged), the Nightmare Shroud (kalashtar), the Traveler’s Blade (changelings) and the Weretouched (shifters), but anyone can learn any of them.</p>
+			<div element="ID_EXE_ARCHETYPE_FEATURE_MONK_WAY_OF_THE_LIVING_WEAPON_FISTS_OF_BONE_AND_STEEL" />
+			<div element="ID_EXE_ARCHETYPE_FEATURE_MONK_WAY_OF_THE_LIVING_WEAPON_MARTIAL_DISCIPLINE" />
+			<div element="ID_EXE_ARCHETYPE_FEATURE_MONK_WAY_OF_THE_LIVING_WEAPON_MUTABLE_STRIKE" />
+			<div element="ID_EXE_ARCHETYPE_FEATURE_MONK_WAY_OF_THE_LIVING_WEAPON_MANIFEST_BLOW" />
+			<div element="ID_EXE_ARCHETYPE_FEATURE_MONK_WAY_OF_THE_LIVING_WEAPON_REFLEXIVE_ADAPTATION" />
+			<div element="ID_EXE_ARCHETYPE_FEATURE_MONK_WAY_OF_THE_LIVING_WEAPON_PERFECT_FORM" />
+			<p><i>Source: Exploring Eberron, PDF p. 219</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_EXE_ARCHETYPE_FEATURE_MONK_WAY_OF_THE_LIVING_WEAPON_FISTS_OF_BONE_AND_STEEL" level="3" />
+			<grant type="Archetype Feature" id="ID_EXE_ARCHETYPE_FEATURE_MONK_WAY_OF_THE_LIVING_WEAPON_MARTIAL_DISCIPLINE" level="3" />
+			<grant type="Archetype Feature" id="ID_EXE_ARCHETYPE_FEATURE_MONK_WAY_OF_THE_LIVING_WEAPON_MUTABLE_STRIKE" level="3" />
+			<grant type="Archetype Feature" id="ID_EXE_ARCHETYPE_FEATURE_MONK_WAY_OF_THE_LIVING_WEAPON_MANIFEST_BLOW" level="6" />
+			<grant type="Archetype Feature" id="ID_EXE_ARCHETYPE_FEATURE_MONK_WAY_OF_THE_LIVING_WEAPON_REFLEXIVE_ADAPTATION" level="11" />
+			<grant type="Archetype Feature" id="ID_EXE_ARCHETYPE_FEATURE_MONK_WAY_OF_THE_LIVING_WEAPON_PERFECT_FORM" level="17" />
+		</rules>
+	</element>
+
+	<element name="Fists of Bone and Steel" type="Archetype Feature" source="Exploring Eberron" id="ID_EXE_ARCHETYPE_FEATURE_MONK_WAY_OF_THE_LIVING_WEAPON_FISTS_OF_BONE_AND_STEEL">
+		<description>
+			<p>At 3rd level, your Martial Arts die is larger for unarmed strikes: you can roll a d6 for their damage, which becomes a d8 at 5th level, a d10 at 11th level and a d12 at 17th level. This applies only to unarmed strikes, not to monk weapons.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 219</i></p>
+		</description>
+		<sheet>
+			<description>Your unarmed strikes deal 1d{{martial arts:dice}} damage. Your monk weapons still use the normal, one size smaller, Martial Arts die. [EXE]</description>
+		</sheet>
+		<rules>
+			<stat name="martial arts:dice" value="2" bonus="living weapon" />
+		</rules>
+	</element>
+
+	<element name="Martial Discipline" type="Archetype Feature" source="Exploring Eberron" id="ID_EXE_ARCHETYPE_FEATURE_MONK_WAY_OF_THE_LIVING_WEAPON_MARTIAL_DISCIPLINE">
+		<description>
+			<p>From 3rd level, you have the feature of one discipline of your choice: Forged Heart, Nightmare Shroud, Traveler’s Blade or Weretouched.</p>
+			<div element="ID_EXE_ARCHETYPE_FEATURE_MONK_LIVING_WEAPON_MARTIAL_DISCIPLINE_FORGED_HEART" />
+			<div element="ID_EXE_ARCHETYPE_FEATURE_MONK_LIVING_WEAPON_MARTIAL_DISCIPLINE_NIGHTMARE_SHROUD" />
+			<div element="ID_EXE_ARCHETYPE_FEATURE_MONK_LIVING_WEAPON_MARTIAL_DISCIPLINE_TRAVELERS_BLADE" />
+			<div element="ID_EXE_ARCHETYPE_FEATURE_MONK_LIVING_WEAPON_MARTIAL_DISCIPLINE_WERETOUCHED" />
+			<p><i>Source: Exploring Eberron, PDF p. 219</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Archetype Feature" name="Martial Discipline (Way of the Living Weapon)" supports="Living Weapon Martial Discipline" />
+		</rules>
+	</element>
+
+	<element name="Mutable Strike" type="Archetype Feature" source="Exploring Eberron" id="ID_EXE_ARCHETYPE_FEATURE_MONK_WAY_OF_THE_LIVING_WEAPON_MUTABLE_STRIKE">
+		<description>
+			<p>From 3rd level, when you use Martial Arts to make an unarmed strike, you can choose whether it deals bludgeoning, piercing or slashing damage.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 220</i></p>
+		</description>
+		<sheet>
+			<description>Your unarmed strikes deal bludgeoning, piercing or slashing damage (your choice). [EXE]</description>
+		</sheet>
+	</element>
+
+	<element name="Manifest Blow" type="Archetype Feature" source="Exploring Eberron" id="ID_EXE_ARCHETYPE_FEATURE_MONK_WAY_OF_THE_LIVING_WEAPON_MANIFEST_BLOW">
+		<description>
+			<p>From 6th level, when you finish a long rest, choose a damage type: bludgeoning, piercing, slashing, cold, lightning, necrotic, psychic or thunder. Your first unarmed strike hit on each of your turns deals an additional 1d6 damage of that type (2d6 from 11th level). Bludgeoning, piercing or slashing damage chosen this way counts as magical through your Ki-Empowered Strikes.</p>
+			<p class="indent">You can choose any type, whatever your discipline.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 220</i></p>
+		</description>
+		<sheet>
+			<description>The first creature you hit with an unarmed strike on your turn takes +1d6 damage of the type you chose at your last long rest (bludgeoning, piercing, slashing, cold, lightning, necrotic, psychic or thunder). [EXE]</description>
+			<description level="11">The first creature you hit with an unarmed strike on your turn takes +2d6 damage of the type you chose at your last long rest (bludgeoning, piercing, slashing, cold, lightning, necrotic, psychic or thunder). [EXE]</description>
+		</sheet>
+	</element>
+
+	<element name="Reflexive Adaptation" type="Archetype Feature" source="Exploring Eberron" id="ID_EXE_ARCHETYPE_FEATURE_MONK_WAY_OF_THE_LIVING_WEAPON_REFLEXIVE_ADAPTATION">
+		<description>
+			<p>From 11th level, when you make a Strength (Athletics) or Dexterity (Acrobatics) check, you can spend 1 ki point to roll an additional d20. You can decide after you roll but before the outcome is determined. You choose which d20 to use, leaving out the highest if the check had disadvantage.</p>
+			<p class="indent">The extra damage of your Manifest Blow also increases to 2d6.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 220</i></p>
+		</description>
+		<sheet usage="1 Ki">
+			<description>On an Athletics or Acrobatics check, roll an extra d20 (after rolling, before the outcome) and choose which to use. With disadvantage, leave out the highest. [EXE]</description>
+		</sheet>
+	</element>
+
+	<element name="Perfect Form" type="Archetype Feature" source="Exploring Eberron" id="ID_EXE_ARCHETYPE_FEATURE_MONK_WAY_OF_THE_LIVING_WEAPON_PERFECT_FORM">
+		<description>
+			<p>At 17th level, you gain the perfect form of one discipline of your choice, which can be your own or a different one.</p>
+			<div element="ID_EXE_ARCHETYPE_FEATURE_MONK_LIVING_WEAPON_PERFECT_FORM_FORGED_HEART" />
+			<div element="ID_EXE_ARCHETYPE_FEATURE_MONK_LIVING_WEAPON_PERFECT_FORM_NIGHTMARE_SHROUD" />
+			<div element="ID_EXE_ARCHETYPE_FEATURE_MONK_LIVING_WEAPON_PERFECT_FORM_TRAVELERS_BLADE" />
+			<div element="ID_EXE_ARCHETYPE_FEATURE_MONK_LIVING_WEAPON_PERFECT_FORM_WERETOUCHED" />
+			<p><i>Source: Exploring Eberron, PDF p. 220</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Archetype Feature" name="Perfect Form (Way of the Living Weapon)" supports="Living Weapon Perfect Form" />
+		</rules>
+	</element>
+
+	<element name="Forged Heart" type="Archetype Feature" source="Exploring Eberron" id="ID_EXE_ARCHETYPE_FEATURE_MONK_LIVING_WEAPON_MARTIAL_DISCIPLINE_FORGED_HEART">
+		<supports>Living Weapon Martial Discipline</supports>
+		<compendium display="false" />
+		<description>
+			<p>Your unarmed strikes count as adamantine weapons.</p>
+			<p class="indent">When you hit a creature with an unarmed attack, you can spend 1 ki point to make it attempt a Strength saving throw. On a failure, it takes 2d6 additional damage of the unarmed strike’s type and can be pushed up to 15 feet away from you. On a success, it takes 1d6 additional damage and isn’t pushed.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 219</i></p>
+		</description>
+		<sheet alt="Forged Heart" usage="1 Ki">
+			<description>When you hit with an unarmed attack, the target makes a DC {{ki:dc}} Strength save: +2d6 damage of the strike’s type and you can push it up to 15 ft., or +1d6 on a success. Your unarmed strikes count as adamantine. [EXE]</description>
+		</sheet>
+	</element>
+
+	<element name="Nightmare Shroud" type="Archetype Feature" source="Exploring Eberron" id="ID_EXE_ARCHETYPE_FEATURE_MONK_LIVING_WEAPON_MARTIAL_DISCIPLINE_NIGHTMARE_SHROUD">
+		<supports>Living Weapon Martial Discipline</supports>
+		<compendium display="false" />
+		<description>
+			<p>When you hit a creature with an unarmed attack, you can spend 1 ki point to make it attempt a Wisdom saving throw. On a failure, it takes 1d6 psychic damage and is frightened of you until the end of your next turn. A creature that succeeds is immune to this fear effect for 24 hours.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 220</i></p>
+		</description>
+		<sheet alt="Nightmare Shroud" usage="1 Ki">
+			<description>When you hit with an unarmed attack, the target must succeed on a DC {{ki:dc}} Wisdom save or take 1d6 psychic damage and be frightened of you until the end of your next turn. On a success, it is immune to the fear for 24 hours. [EXE]</description>
+		</sheet>
+	</element>
+
+	<element name="Traveler’s Blade" type="Archetype Feature" source="Exploring Eberron" id="ID_EXE_ARCHETYPE_FEATURE_MONK_LIVING_WEAPON_MARTIAL_DISCIPLINE_TRAVELERS_BLADE">
+		<supports>Living Weapon Martial Discipline</supports>
+		<compendium display="false" />
+		<description>
+			<p>Your reach extends by 5 feet. At the start of your turn, you can spend up to 4 ki points to extend it by a further 5 feet per point until the end of your turn.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 220</i></p>
+		</description>
+		<sheet alt="Traveler’s Blade" usage="1-4 Ki">
+			<description>Your reach is 5 ft. longer. At the start of your turn, spend up to 4 ki to extend it by 5 ft. more per point until the end of the turn. [EXE]</description>
+		</sheet>
+	</element>
+
+	<element name="Weretouched" type="Archetype Feature" source="Exploring Eberron" id="ID_EXE_ARCHETYPE_FEATURE_MONK_LIVING_WEAPON_MARTIAL_DISCIPLINE_WERETOUCHED">
+		<supports>Living Weapon Martial Discipline</supports>
+		<compendium display="false" />
+		<description>
+			<p>Once per turn, when you hit a creature with an unarmed attack, you can spend 1 ki point to leave bleeding wounds. For the next minute, the creature takes 1d4 slashing damage at the start of each of its turns. This ends early if the creature regains any hit points, or if a creature uses its action to expend one use of a healer’s kit or to make a successful Wisdom (Medicine) check against your ki save DC.</p>
+			<p class="indent">From 6th level, this damage counts as magical for overcoming resistance and immunity to nonmagical attacks and damage.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 220</i></p>
+		</description>
+		<sheet alt="Weretouched" usage="1 Ki">
+			<description>Once per turn, when you hit with an unarmed attack, the target takes 1d4 slashing damage at the start of each of its turns for 1 minute. Ends if it regains HP or someone uses an action for a healer’s kit or a DC {{ki:dc}} Medicine check. Magical from 6th level. [EXE]</description>
+		</sheet>
+	</element>
+
+	<element name="Forged Heart" type="Archetype Feature" source="Exploring Eberron" id="ID_EXE_ARCHETYPE_FEATURE_MONK_LIVING_WEAPON_PERFECT_FORM_FORGED_HEART">
+		<supports>Living Weapon Perfect Form</supports>
+		<compendium display="false" />
+		<description>
+			<p>As a reaction to being hit by an attack, you add your Wisdom modifier (minimum of 1) to your AC until the start of your next turn, including against that attack.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 220</i></p>
+		</description>
+		<sheet alt="Forged Heart (Perfect Form)" action="Reaction">
+			<description>When you are hit by an attack, add +{{perfect form:ac}} AC until the start of your next turn, including against that attack. [EXE]</description>
+		</sheet>
+		<rules>
+			<stat name="perfect form:ac" value="1" bonus="base" />
+			<stat name="perfect form:ac" value="wisdom:modifier" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Nightmare Shroud" type="Archetype Feature" source="Exploring Eberron" id="ID_EXE_ARCHETYPE_FEATURE_MONK_LIVING_WEAPON_PERFECT_FORM_NIGHTMARE_SHROUD">
+		<supports>Living Weapon Perfect Form</supports>
+		<compendium display="false" />
+		<description>
+			<p>When you damage a creature with Manifest Blow, up to 3 different creatures of your choice within 30 feet each take psychic damage equal to half your monk level.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 220</i></p>
+		</description>
+		<sheet alt="Nightmare Shroud (Perfect Form)">
+			<description>When you damage a creature with Manifest Blow, up to 3 different creatures of your choice within 30 ft. each take {{level:monk:half}} psychic damage. [EXE]</description>
+		</sheet>
+	</element>
+
+	<element name="Traveler’s Blade" type="Archetype Feature" source="Exploring Eberron" id="ID_EXE_ARCHETYPE_FEATURE_MONK_LIVING_WEAPON_PERFECT_FORM_TRAVELERS_BLADE">
+		<supports>Living Weapon Perfect Form</supports>
+		<compendium display="false" />
+		<description>
+			<p>Your unarmed strikes that deal piercing or slashing damage also deal 1d8 poison damage, and the target makes a Constitution saving throw against your ki save DC. On a failure, it is poisoned until the end of its next turn.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 220</i></p>
+		</description>
+		<sheet alt="Traveler’s Blade (Perfect Form)">
+			<description>When an unarmed strike of yours deals piercing or slashing damage, the target takes +1d8 poison damage and must succeed on a DC {{ki:dc}} Constitution save or be poisoned until the end of its next turn. [EXE]</description>
+		</sheet>
+	</element>
+
+	<element name="Weretouched" type="Archetype Feature" source="Exploring Eberron" id="ID_EXE_ARCHETYPE_FEATURE_MONK_LIVING_WEAPON_PERFECT_FORM_WERETOUCHED">
+		<supports>Living Weapon Perfect Form</supports>
+		<compendium display="false" />
+		<description>
+			<p>When you use Flurry of Blows, you can make three unarmed strikes as a bonus action instead of two, and you have advantage on these attacks.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 220</i></p>
+		</description>
+		<sheet alt="Weretouched (Perfect Form)" action="Bonus Action">
+			<description>Flurry of Blows lets you make three unarmed strikes instead of two, with advantage. [EXE]</description>
+		</sheet>
+	</element>
+</elements>

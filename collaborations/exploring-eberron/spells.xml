@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Spells</name>
+		<description>Personal-use content for Exploring Eberron. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Force Blast" type="Spell" source="Exploring Eberron" id="ID_EXE_SPELL_FORCE_BLAST">
+		<supports>Artificer, Sorcerer, Wizard, Ranged, Spell Attack</supports>
+		<description>
+			<p>You fire a bolt of raw magic at a creature or object in range. Make a ranged spell attack. On a hit, the target takes 1d8 force damage.</p>
+			<p class="indent">The damage rises to 2d8 at 5th level, 3d8 at 11th level and 4d8 at 17th level.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 23</i></p>
+		</description>
+		<setters>
+			<set name="keywords">force</set>
+			<set name="level">0</set>
+			<set name="school">Evocation</set>
+			<set name="time">1 action</set>
+			<set name="duration">Instantaneous</set>
+			<set name="range">180 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">false</set>
+			<set name="materialComponent"></set>
+			<set name="isConcentration">false</set>
+			<set name="isRitual">false</set>
+		</setters>
+	</element>
+
+	<element name="Concussive Burst" type="Spell" source="Exploring Eberron" id="ID_EXE_SPELL_CONCUSSIVE_BURST">
+		<supports>Sorcerer, Wizard, Spell Saving Throw</supports>
+		<description>
+			<p>A pulse of energy bursts from a point you choose in range. Each creature in a 20-foot-radius sphere around it makes a Constitution saving throw. On a failure, it takes 2d4 force damage and is deafened until the end of your next turn. On a success, it takes half as much damage and isn’t deafened.</p>
+			<p class="indent"><b><i>At Higher Levels.</i></b> The damage increases by 2d4 for each slot level above 1st.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 23</i></p>
+		</description>
+		<setters>
+			<set name="keywords">force, deafened</set>
+			<set name="level">1</set>
+			<set name="school">Evocation</set>
+			<set name="time">1 action</set>
+			<set name="duration">1 round</set>
+			<set name="range">60 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">false</set>
+			<set name="materialComponent"></set>
+			<set name="isConcentration">false</set>
+			<set name="isRitual">false</set>
+		</setters>
+	</element>
+
+	<element name="Aundair’s Silent Sanctum" type="Spell" source="Exploring Eberron" id="ID_EXE_SPELL_AUNDAIRS_SILENT_SANCTUM">
+		<supports>Artificer, Bard, Sorcerer, Wizard</supports>
+		<description>
+			<p>An invisible sphere with a 5-foot radius surrounds you and moves with you, muffling sound both ways. Creatures outside have disadvantage on Wisdom (Perception) checks to hear sounds from inside, and creatures inside have the same trouble with sounds from outside.</p>
+			<p class="indent">A creature also has advantage on saving throws against effects that depend on it hearing something from across the sphere’s edge, such as <i>command</i>.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 27</i></p>
+		</description>
+		<setters>
+			<set name="keywords">sound, stealth</set>
+			<set name="level">0</set>
+			<set name="school">Illusion</set>
+			<set name="time">1 action</set>
+			<set name="duration">Concentration, up to 1 minute</set>
+			<set name="range">Self (5-foot radius)</set>
+			<set name="hasVerbalComponent">false</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">false</set>
+			<set name="materialComponent"></set>
+			<set name="isConcentration">true</set>
+			<set name="isRitual">false</set>
+		</setters>
+	</element>
+
+	<element name="Magecraft" type="Spell" source="Exploring Eberron" id="ID_EXE_SPELL_MAGECRAFT">
+		<supports>Artificer, Bard, Wizard</supports>
+		<description>
+			<p>You cast this with a set of artisan’s tools you are proficient with. Once before the spell ends, you can have advantage on an ability check you make with those tools.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 27</i></p>
+		</description>
+		<setters>
+			<set name="keywords">tools, advantage</set>
+			<set name="level">0</set>
+			<set name="school">Divination</set>
+			<set name="time">1 action</set>
+			<set name="duration">Concentration, up to 1 minute</set>
+			<set name="range">Self</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a set of artisan’s tools</set>
+			<set name="isConcentration">true</set>
+			<set name="isRitual">false</set>
+		</setters>
+	</element>
+</elements>

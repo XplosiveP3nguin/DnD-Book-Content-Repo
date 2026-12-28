@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Oath of the Spellguard</name>
+		<description>Personal-use content for Unearthed Arcana 2026: Mystic Subclasses. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Oath of the Spellguard" type="Archetype" source="Unearthed Arcana 2026: Mystic Subclasses" id="ID_UA26MYS_ARCHETYPE_PALADIN_OATH_OF_THE_SPELLGUARD">
+		<supports>Paladin Subclass</supports>
+		<description>
+			<p class="flavor">Protect Your Allies from Villainous Magic</p>
+			<p class="indent">Mages need bodyguards too. You stand beside the honest ones and stand in the way of the rest.</p>
+			<p class="indent"><b><i>Tenets.</i></b> Shield innocents from cruel mages, keep magic out of villainous hands, and guard mages who use their power with honor.</p>
+			<div element="ID_UA26MYS_ARCHETYPE_FEATURE_PALADIN_OATH_OF_THE_SPELLGUARD_GUARDIAN_BOND" />
+			<div element="ID_UA26MYS_ARCHETYPE_FEATURE_PALADIN_OATH_OF_THE_SPELLGUARD_OATH_OF_THE_SPELLGUARD_SPELLS" />
+			<div element="ID_UA26MYS_ARCHETYPE_FEATURE_PALADIN_OATH_OF_THE_SPELLGUARD_SPELLGUARD_STRIKE" />
+			<div element="ID_UA26MYS_ARCHETYPE_FEATURE_PALADIN_OATH_OF_THE_SPELLGUARD_AURA_OF_CONCENTRATION" />
+			<div element="ID_UA26MYS_ARCHETYPE_FEATURE_PALADIN_OATH_OF_THE_SPELLGUARD_SPELL_BREAKING_BLADE" />
+			<div element="ID_UA26MYS_ARCHETYPE_FEATURE_PALADIN_OATH_OF_THE_SPELLGUARD_ETERNAL_SPELLGUARD" />
+			<p><i>Source: Unearthed Arcana 2026: Mystic Subclasses, PDF p. 3</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_UA26MYS_ARCHETYPE_FEATURE_PALADIN_OATH_OF_THE_SPELLGUARD_GUARDIAN_BOND" level="3" />
+			<grant type="Archetype Feature" id="ID_UA26MYS_ARCHETYPE_FEATURE_PALADIN_OATH_OF_THE_SPELLGUARD_OATH_OF_THE_SPELLGUARD_SPELLS" level="3" />
+			<grant type="Archetype Feature" id="ID_UA26MYS_ARCHETYPE_FEATURE_PALADIN_OATH_OF_THE_SPELLGUARD_SPELLGUARD_STRIKE" level="3" />
+			<grant type="Archetype Feature" id="ID_UA26MYS_ARCHETYPE_FEATURE_PALADIN_OATH_OF_THE_SPELLGUARD_AURA_OF_CONCENTRATION" level="7" />
+			<grant type="Archetype Feature" id="ID_UA26MYS_ARCHETYPE_FEATURE_PALADIN_OATH_OF_THE_SPELLGUARD_SPELL_BREAKING_BLADE" level="15" />
+			<grant type="Archetype Feature" id="ID_UA26MYS_ARCHETYPE_FEATURE_PALADIN_OATH_OF_THE_SPELLGUARD_ETERNAL_SPELLGUARD" level="20" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Guardian Bond" type="Archetype Feature" source="Unearthed Arcana 2026: Mystic Subclasses" id="ID_UA26MYS_ARCHETYPE_FEATURE_PALADIN_OATH_OF_THE_SPELLGUARD_GUARDIAN_BOND">
+		<description>
+			<p>As a Magic action, you can spend a use of Channel Divinity to bond with a willing creature within 5 feet. The bond lasts 1 hour. It ends early if you are Unconscious, end it (no action), or forge a new one.</p>
+			<p class="indent">When an attack roll hits the bonded creature while it is in your reach, you can take a Reaction to add your Charisma modifier (minimum +1) to its AC, which might make the attack miss.</p>
+			<p><i>Source: Unearthed Arcana 2026: Mystic Subclasses, PDF p. 3</i></p>
+		</description>
+		<sheet alt="Guardian Bond" action="Magic Action" usage="Channel Divinity">
+			<description>Bond with a willing creature within 5 ft. for 1 hour. Reaction: when it is hit by an attack roll within your reach, add {{charisma:modifier}} (minimum +1) to its AC against it. [UA26MYS]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 3: Oath of the Spellguard Spells" type="Archetype Feature" source="Unearthed Arcana 2026: Mystic Subclasses" id="ID_UA26MYS_ARCHETYPE_FEATURE_PALADIN_OATH_OF_THE_SPELLGUARD_OATH_OF_THE_SPELLGUARD_SPELLS">
+		<description>
+			<p>These spells are always prepared for you from the listed Paladin level.</p>
+			<table><thead><tr><td>Paladin Level</td><td>Spells</td></tr></thead><tr><td>3</td><td><i>Detect Magic, Shield</i></td></tr><tr><td>5</td><td><i>See Invisibility, Silence</i></td></tr><tr><td>9</td><td><i>Counterspell, Dispel Magic</i></td></tr><tr><td>13</td><td><i>Freedom of Movement, Otiluke’s Resilient Sphere</i></td></tr><tr><td>17</td><td><i>Circle of Power, Hallow</i></td></tr></table>
+			<p><i>Source: Unearthed Arcana 2026: Mystic Subclasses, PDF p. 3</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_DETECT_MAGIC" level="3" spellcasting="Paladin" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SHIELD" level="3" spellcasting="Paladin" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SEE_INVISIBILITY" level="5" spellcasting="Paladin" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SILENCE" level="5" spellcasting="Paladin" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_COUNTERSPELL" level="9" spellcasting="Paladin" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_DISPEL_MAGIC" level="9" spellcasting="Paladin" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_FREEDOM_OF_MOVEMENT" level="13" spellcasting="Paladin" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_OTILUKES_RESILIENT_SPHERE" level="13" spellcasting="Paladin" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_CIRCLE_OF_POWER" level="17" spellcasting="Paladin" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_HALLOW" level="17" spellcasting="Paladin" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Spellguard Strike" type="Archetype Feature" source="Unearthed Arcana 2026: Mystic Subclasses" id="ID_UA26MYS_ARCHETYPE_FEATURE_PALADIN_OATH_OF_THE_SPELLGUARD_SPELLGUARD_STRIKE">
+		<description>
+			<p>When you see a creature in your reach cast a spell with Verbal, Somatic, or Material components, you can take a Reaction to make one melee attack against it with a weapon or an Unarmed Strike.</p>
+			<p><i>Source: Unearthed Arcana 2026: Mystic Subclasses, PDF p. 3</i></p>
+		</description>
+		<sheet alt="Spellguard Strike" action="Reaction">
+			<description>When you see a creature within your reach cast a spell with V, S, or M components, make a melee attack against it with a weapon or Unarmed Strike. [UA26MYS]</description>
+			<description level="15">When you see a creature within your reach cast a spell with V, S, or M components, make a melee attack against it with a weapon or Unarmed Strike. On a hit, you can cast Counterspell as part of the same Reaction. [UA26MYS]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 7: Aura of Concentration" type="Archetype Feature" source="Unearthed Arcana 2026: Mystic Subclasses" id="ID_UA26MYS_ARCHETYPE_FEATURE_PALADIN_OATH_OF_THE_SPELLGUARD_AURA_OF_CONCENTRATION">
+		<description>
+			<p>You and your allies in your Aura of Protection have Advantage on Constitution saves to keep Concentration.</p>
+			<p><i>Source: Unearthed Arcana 2026: Mystic Subclasses, PDF p. 3</i></p>
+		</description>
+		<sheet alt="Aura of Concentration">
+			<description>You and allies in your Aura of Protection ({{aura of protection:range}} ft.) have Advantage on Constitution saves to maintain Concentration. [UA26MYS]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 15: Spell-Breaking Blade" type="Archetype Feature" source="Unearthed Arcana 2026: Mystic Subclasses" id="ID_UA26MYS_ARCHETYPE_FEATURE_PALADIN_OATH_OF_THE_SPELLGUARD_SPELL_BREAKING_BLADE">
+		<description>
+			<p>Right after your Spellguard Strike hits, you can cast <i>Counterspell</i> as part of the same Reaction.</p>
+			<p class="indent">When you cast <i>Counterspell</i> with a slot and it fails to stop the spell, you keep the slot.</p>
+			<p><i>Source: Unearthed Arcana 2026: Mystic Subclasses, PDF p. 3</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_COUNTERSPELL" /></div>
+		</description>
+		<sheet alt="Spell-Breaking Blade">
+			<description>When you cast Counterspell with a slot and it fails to stop the spell, the slot isn’t expended. [UA26MYS]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 20: Eternal Spellguard" type="Archetype Feature" source="Unearthed Arcana 2026: Mystic Subclasses" id="ID_UA26MYS_ARCHETYPE_FEATURE_PALADIN_OATH_OF_THE_SPELLGUARD_ETERNAL_SPELLGUARD">
+		<description>
+			<p>As a Bonus Action, you empower your Aura of Protection for 1 minute or until you end it (no action), gaining the benefits below. This recharges on a Long Rest, or you can spend a level 5 spell slot (no action) to use it again.</p>
+			<p class="indent"><b><i>Bodyguard.</i></b> The target of your Guardian Bond has Resistance to all damage while in the aura.</p>
+			<p class="indent"><b><i>Protection from Magic.</i></b> You and allies in the aura have Advantage on saves against spells.</p>
+			<p class="indent"><b><i>Spell Ward.</i></b> Spell attack rolls against you and allies in the aura have Disadvantage.</p>
+			<p><i>Source: Unearthed Arcana 2026: Mystic Subclasses, PDF p. 3</i></p>
+		</description>
+		<sheet alt="Eternal Spellguard" action="Bonus Action" usage="1/Long Rest">
+			<description>For 1 minute in your Aura of Protection: your Guardian Bond target has Resistance to all damage, and you and allies have Advantage on saves against spells and impose Disadvantage on spell attack rolls against you. Spend a level 5 slot (no action) to regain the use. [UA26MYS]</description>
+		</sheet>
+	</element>
+</elements>

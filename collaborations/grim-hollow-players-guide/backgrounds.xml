@@ -1,0 +1,928 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Backgrounds</name>
+		<description>Personal-use content for Grim Hollow: The Players Guide. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="One of the Taken" type="Background" source="Grim Hollow: The Players Guide" id="ID_GHPG_BACKGROUND_ONE_OF_THE_TAKEN">
+		<description>
+			<p>As a child you wandered too far from home and something took you: fey, a daemon’s cult or one of the Great Beast’s creatures. Months or years later you walked back into town, remembering nothing and not quite the same.</p>
+			<ul class="unstyled"><li><strong>Skill Proficiencies:</strong> Nature, Survival</li><li><strong>Tool Proficiencies:</strong> Tinker’s tools or woodcarver’s tools</li><li><strong>Languages:</strong> One common language of your choice</li><li><strong>Equipment:</strong> One set of artisan’s tools and 20 gp</li></ul>
+			<div element="ID_GHPG_BACKGROUND_FEATURE_INSIGHTFUL_FLASHBACKS" />
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 98</i></p>
+		</description>
+		<setters>
+			<set name="short">Nature, Survival, Tinker’s or Woodcarver’s Tools, 1 Language</set>
+		</setters>
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_NATURE" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_SURVIVAL" />
+			<select type="Proficiency" name="Tool Proficiency (One of the Taken)" supports="ID_PROFICIENCY_TOOL_PROFICIENCY_TINKERS_TOOLS|ID_PROFICIENCY_TOOL_PROFICIENCY_WOODCARVERS_TOOLS" />
+			<select type="Language" name="Language (One of the Taken)" supports="Standard" />
+			<grant type="Background Feature" id="ID_GHPG_BACKGROUND_FEATURE_INSIGHTFUL_FLASHBACKS" requirements="!ID_INTERNAL_GRANT_OPTIONAL_BACKGROUND_FEATURE" />
+			<select type="Background Feature" name="Variant Feature" supports="Optional Background Feature" optional="true" />
+			<select type="List" name="Personality Trait" number="2">
+				<item id="1">The smallest noise makes me jump.</item>
+				<item id="2">People get on my nerves. Animals never do.</item>
+				<item id="3">I can’t stand quiet, so I keep some sort of noise around me.</item>
+				<item id="4">I lose track of the day, the month and even the year.</item>
+				<item id="5">I trade on the story of my disappearance to feel important.</item>
+				<item id="6">Nothing I have or become is ever enough, so I keep looking for more.</item>
+			</select>
+			<select type="List" name="Ideal">
+				<item id="1">Protection. No innocent should go through what I did.</item>
+				<item id="2">Strength. Whatever fails to kill you leaves you stronger, and struggle is how you grow.</item>
+				<item id="3">Cruelty. The world is harsh and wears everyone down to dust in the end.</item>
+				<item id="4">Curiosity. Life is full of mysteries, and I mean to solve all I can.</item>
+				<item id="5">Aggression. Strike first or be the victim.</item>
+				<item id="6">Legacy. What I teach others will outlive me.</item>
+			</select>
+			<select type="List" name="Bond">
+				<item id="1">Someone was taken with me and also came back. Nothing can break the tie between us.</item>
+				<item id="2">I was found holding a strange object, and I never let it out of my keeping.</item>
+				<item id="3">Everyone else shunned me when I came back, but my pet stayed. It has lived oddly long and is everything to me.</item>
+				<item id="4">My community took me in and cared for me when I returned, and I defend it fiercely.</item>
+				<item id="5">An elder who was taken as a child too listens to me and helps me find my way.</item>
+				<item id="6">Only one fey grove in the nearby forest gives me real peace.</item>
+			</select>
+			<select type="List" name="Flaw">
+				<item id="1">Nightmares I can’t remember rob me of sleep, and I lose my temper easily.</item>
+				<item id="2">I chase money and power whatever they do to my soul.</item>
+				<item id="3">I say exactly what I think, and people find me rude.</item>
+				<item id="4">I want justice so badly that I forget to be sensible.</item>
+				<item id="5">The pain of others doesn’t move me.</item>
+				<item id="6">I believe what I’m told, so liars find me an easy mark.</item>
+			</select>
+		</rules>
+	</element>
+
+	<element name="Feature: Insightful Flashbacks" type="Background Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_BACKGROUND_FEATURE_INSIGHTFUL_FLASHBACKS">
+		<supports>Background Feature</supports>
+		<description>
+			<p>Scraps of your lost time surface now and then. When an ability check to know or recall something about a monster or another piece of lore gives you nothing, you can reroll it. If the new roll gives you information, you can’t use this feature again until you gain a level.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 98</i></p>
+		</description>
+		<sheet alt="Insightful Flashbacks">
+			<description>Reroll a check to know or recall lore that gave you no information. If the reroll provides information, you can’t use this again until you gain a level. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Pox-Touched" type="Background" source="Grim Hollow: The Players Guide" id="ID_GHPG_BACKGROUND_POX_TOUCHED">
+		<description>
+			<p>The Weeping Pox should have killed you. Then a stranger arrived with unfamiliar medicines, and you lived. You carry the scars, some of the healer’s knowledge, and your neighbors’ suspicion that you bargained with something dark.</p>
+			<ul class="unstyled"><li><strong>Skill Proficiencies:</strong> Intimidation, Medicine</li><li><strong>Tool Proficiencies:</strong> Herbalism kit</li><li><strong>Languages:</strong> One common language of your choice</li><li><strong>Equipment:</strong> Herbalism kit and 10 gp</li></ul>
+			<div element="ID_GHPG_BACKGROUND_FEATURE_MEDICAL_MARVEL" />
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 99</i></p>
+		</description>
+		<setters>
+			<set name="short">Intimidation, Medicine, Herbalism Kit, 1 Language</set>
+		</setters>
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_INTIMIDATION" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_MEDICINE" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_TOOL_PROFICIENCY_HERBALISM_KIT" />
+			<select type="Language" name="Language (Pox-Touched)" supports="Standard" />
+			<grant type="Background Feature" id="ID_GHPG_BACKGROUND_FEATURE_MEDICAL_MARVEL" requirements="!ID_INTERNAL_GRANT_OPTIONAL_BACKGROUND_FEATURE" />
+			<select type="Background Feature" name="Variant Feature" supports="Optional Background Feature" optional="true" />
+			<select type="List" name="Personality Trait" number="2">
+				<item id="1">I think far too much about what the Pox did to my face.</item>
+				<item id="2">The voices of the Pox’s dead speak to me, and I speak for them.</item>
+				<item id="3">I have deep respect for alchemists and anyone who brews potions.</item>
+				<item id="4">One sickness nearly killed me, and I dread the next.</item>
+				<item id="5">I talk my way through everything I see and do.</item>
+				<item id="6">Give me the dark and my own company over light and a crowd.</item>
+			</select>
+			<select type="List" name="Ideal">
+				<item id="1">Change. Death is a wonder: a transformation, not an end.</item>
+				<item id="2">Compassion. Judge us by how we treat people who have no power, not those who do.</item>
+				<item id="3">Knowledge. Learn enough and any problem can be beaten.</item>
+				<item id="4">Discipline. Order and hard work hold back the world’s chaos.</item>
+				<item id="5">Self-Reliance. Others may fail you, so learn to survive alone.</item>
+				<item id="6">Flexibility. What one person calls an ideal, another calls a flaw. Be ready to bend.</item>
+			</select>
+			<select type="List" name="Bond">
+				<item id="1">Everything I do is for people with terrible illnesses, who deserve respect, kindness and help.</item>
+				<item id="2">My doctor left me a book of cures. I can’t make sense of it, but I take it everywhere.</item>
+				<item id="3">My pet stayed by me while I was ill and reminds me how much I still have.</item>
+				<item id="4">My parents never lost hope for me, so I see them whenever I can.</item>
+				<item id="5">I can’t bear my twin, but I would do anything for them.</item>
+				<item id="6">A wandering healer saved my life, and I owe them for it.</item>
+			</select>
+			<select type="List" name="Flaw">
+				<item id="1">Being clean matters more than anything, and nobody around me is clean enough.</item>
+				<item id="2">I need a daily dose of one of the herbs that cured me, or I feel awful.</item>
+				<item id="3">My attention wanders easily.</item>
+				<item id="4">When I see innocents being hurt, I fly into a rage I can barely control.</item>
+				<item id="5">The Weeping Pox couldn’t finish me, so nothing can.</item>
+				<item id="6">I care about how I look more than I ought to.</item>
+			</select>
+		</rules>
+	</element>
+
+	<element name="Feature: Medical Marvel" type="Background Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_BACKGROUND_FEATURE_MEDICAL_MARVEL">
+		<supports>Background Feature</supports>
+		<description>
+			<p>Your recovery and your scars make you a marvel to ordinary people, if a slightly frightening one. You can ask common folk for small favors, such as a meal or somewhere to rest, and they are willing to help.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 99</i></p>
+		</description>
+		<sheet alt="Medical Marvel">
+			<description>Common folk will grant you small favors, such as meals or a place to rest, though they are a little afraid of you. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Lapsed Inquisitor" type="Background" source="Grim Hollow: The Players Guide" id="ID_GHPG_BACKGROUND_LAPSED_INQUISITOR">
+		<description>
+			<p>You hunted heretics, daemons and arcanists for the Arcanist Inquisition until your conscience gave out. Now your former colleagues want you back or dead, and your former victims haven’t forgotten you.</p>
+			<ul class="unstyled"><li><strong>Skill Proficiencies:</strong> Arcana, Religion</li><li><strong>Tool Proficiencies:</strong> Land-based vehicles</li><li><strong>Languages:</strong> One of Abyssal, Celestial or Infernal</li><li><strong>Equipment:</strong> A holy symbol, a diplomat’s pack and 10 gp</li></ul>
+			<div element="ID_GHPG_BACKGROUND_FEATURE_THE_INQUISITORS_STARE" />
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 100</i></p>
+		</description>
+		<setters>
+			<set name="short">Arcana, Religion, Vehicles (Land), Abyssal, Celestial, or Infernal</set>
+		</setters>
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_ARCANA" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_RELIGION" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_TOOL_PROFICIENCY_VEHICLES_LAND" />
+			<select type="Language" name="Language (Lapsed Inquisitor)" supports="ID_LANGUAGE_ABYSSAL|ID_LANGUAGE_CELESTIAL|ID_LANGUAGE_INFERNAL" />
+			<grant type="Background Feature" id="ID_GHPG_BACKGROUND_FEATURE_THE_INQUISITORS_STARE" requirements="!ID_INTERNAL_GRANT_OPTIONAL_BACKGROUND_FEATURE" />
+			<select type="Background Feature" name="Variant Feature" supports="Optional Background Feature" optional="true" />
+			<select type="List" name="Personality Trait" number="2">
+				<item id="1">The one real truth is whatever I happen to believe right now.</item>
+				<item id="2">I have seen so many versions of reality that I can’t always tell what is true.</item>
+				<item id="3">I am deeply ashamed of what I did as an inquisitor.</item>
+				<item id="4">I expect an enemy around every corner.</item>
+				<item id="5">Dancing and praying settle my nerves.</item>
+				<item id="6">Whatever you’ve seen or done, I have a better story.</item>
+			</select>
+			<select type="List" name="Ideal">
+				<item id="1">Mercy. Magic is dangerous and evil, but compassion will beat it where violence won’t.</item>
+				<item id="2">Simplicity. There is a blessing in a life nobody picks apart, so don’t overlook it, or overthink it.</item>
+				<item id="3">Zest. We don’t have long, so live fully.</item>
+				<item id="4">Tradition. Progress is where arch daemons play.</item>
+				<item id="5">Nihilism. Life is pointless, and nothing out there cares.</item>
+				<item id="6">Hope. Only children can put the world right.</item>
+			</select>
+			<select type="List" name="Bond">
+				<item id="1">One person showed me how wrong the Inquisition’s ways were, and they keep me steady.</item>
+				<item id="2">I still wear my old amulet of office to remind me of what I was and mustn’t become again.</item>
+				<item id="3">I took in the pet of someone I condemned. Caring for it is my penance for the lives I ruined.</item>
+				<item id="4">My assistant walked out of the Inquisition with me, and I owe them a better path.</item>
+				<item id="5">The ghost of someone I killed has become my friend and confessor.</item>
+				<item id="6">I left the Inquisition, but my old mentor still matters to me.</item>
+			</select>
+			<select type="List" name="Flaw">
+				<item id="1">Traces of an inquisitor’s fear and hatred still show in me.</item>
+				<item id="2">I sulk when I don’t get my way.</item>
+				<item id="3">People fear and hate me for the terrible things I once did.</item>
+				<item id="4">I struggle to keep calm when I know someone is lying to me.</item>
+				<item id="5">I turn coward when a fight isn’t going my way.</item>
+				<item id="6">I count every coin and never let a debt go.</item>
+			</select>
+		</rules>
+	</element>
+
+	<element name="Feature: The Inquisitor’s Stare" type="Background Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_BACKGROUND_FEATURE_THE_INQUISITORS_STARE">
+		<supports>Background Feature</supports>
+		<description>
+			<p>A lifetime of watching fear and pain lets you read people at a glance. Once per day, you can automatically succeed on a Wisdom (Insight) check, or know whether a living creature is below 10% of its hit point maximum.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 100</i></p>
+		</description>
+		<sheet alt="The Inquisitor’s Stare" usage="1/Day">
+			<description>Automatically succeed on a Wisdom (Insight) check, or learn whether a living creature is below 10% of its HP maximum. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Fey-Blessed" type="Background" source="Grim Hollow: The Players Guide" id="ID_GHPG_BACKGROUND_FEY_BLESSED">
+		<description>
+			<p>The local fey have taken a liking to you, whether through luck, a kind meeting or simple chance. Beasts warm to you, and small gifts turn up in your shoes. Whether the blessing will ever sour remains to be seen.</p>
+			<ul class="unstyled"><li><strong>Skill Proficiencies:</strong> Animal Handling, Nature</li><li><strong>Tool Proficiencies:</strong> One musical instrument</li><li><strong>Languages:</strong> Sylvan and one other common language</li><li><strong>Equipment:</strong> One musical instrument and 20 gp</li></ul>
+			<div element="ID_GHPG_BACKGROUND_FEATURE_FORTUNE_OF_THE_FOREST" />
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 101</i></p>
+		</description>
+		<setters>
+			<set name="short">Animal Handling, Nature, Musical Instrument, Sylvan, 1 Language</set>
+		</setters>
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_ANIMALHANDLING" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_NATURE" />
+			<select type="Proficiency" name="Musical Instrument (Fey-Blessed)" supports="Musical Instrument" />
+			<grant type="Language" id="ID_LANGUAGE_SYLVAN" />
+			<select type="Language" name="Language (Fey-Blessed)" supports="Standard" />
+			<grant type="Background Feature" id="ID_GHPG_BACKGROUND_FEATURE_FORTUNE_OF_THE_FOREST" requirements="!ID_INTERNAL_GRANT_OPTIONAL_BACKGROUND_FEATURE" />
+			<select type="Background Feature" name="Variant Feature" supports="Optional Background Feature" optional="true" />
+			<select type="List" name="Personality Trait" number="2">
+				<item id="1">Life’s wonders delight me, and my joy lifts everyone nearby.</item>
+				<item id="2">My mood follows the local weather.</item>
+				<item id="3">Whenever I’m free, I play the melodies I hear in my dreams.</item>
+				<item id="4">I act a lot like one of the local wild animals.</item>
+				<item id="5">In all this chaos, I find comfort in brief moments of quiet and solitude.</item>
+				<item id="6">However bad the dread and evil get, there is still hope.</item>
+			</select>
+			<select type="List" name="Ideal">
+				<item id="1">Nature. The wild and everything living in it must be kept safe, whatever that costs.</item>
+				<item id="2">Power. The fey gave me an advantage, and advantages are there to be used.</item>
+				<item id="3">Balance. All things have their balance, and whatever upsets it must go.</item>
+				<item id="4">Individuality. Being yourself matters most, and without freedom nobody truly lives.</item>
+				<item id="5">Understanding. You can’t know what someone has suffered, so don’t judge.</item>
+				<item id="6">Perfection. Nothing less is beautiful.</item>
+			</select>
+			<select type="List" name="Bond">
+				<item id="1">A little woodland animal is always close by, and it is my dearest friend.</item>
+				<item id="2">I have a few very close friends, and they are my world.</item>
+				<item id="3">An older relative has always lit my way through this dark world.</item>
+				<item id="4">I lost the love of my life, and I always carry something of theirs.</item>
+				<item id="5">I need no bond beyond my ideal. Keeping faith with it keeps me true to myself.</item>
+				<item id="6">My fellow adventurers are my closest allies, since I trust them with my life.</item>
+			</select>
+			<select type="List" name="Flaw">
+				<item id="1">I’m special, and I want everyone to realize it.</item>
+				<item id="2">I drift off mid-task into dreams of some distant paradise.</item>
+				<item id="3">I have the right answer for everybody’s problems and gladly share it.</item>
+				<item id="4">I overdo several unhealthy habits.</item>
+				<item id="5">I expect more of others than I could ever manage myself.</item>
+				<item id="6">I dither over what to do, above all when things are tense.</item>
+			</select>
+		</rules>
+	</element>
+
+	<element name="Feature: Fortune of the Forest" type="Background Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_BACKGROUND_FEATURE_FORTUNE_OF_THE_FOREST">
+		<supports>Background Feature</supports>
+		<description>
+			<p>The fey look after you outside civilization. When you are lost, need food or water, or are trying to build a fire or a rough shelter, there is a 50% chance that a wild creature helps you, perhaps a squirrel that leads you to a dry cave or a clean spring.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 101</i></p>
+		</description>
+		<sheet alt="Fortune of the Forest">
+			<description>In the wild, when you are lost, need food or water, or are building a fire or shelter, there is a 50% chance that a wild creature helps you. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Talent: Applied Leverage" type="Background Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_BACKGROUND_FEATURE_TALENT_APPLIED_LEVERAGE">
+		<supports>GHPG Clan Member Talent</supports>
+		<description>
+			<p>You can add your profession die to a Strength (Athletics) check to force open a door or container.</p>
+			<p class="indent">This talent is also added to the lists of these Campaign Guide backgrounds: Common Folk, Criminal, Militarist and Sea Farer.</p>
+			<p class="indent">The size of the profession die is set in <i>Grim Hollow: The Campaign Guide</i>.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 108</i></p>
+		</description>
+		<sheet alt="Applied Leverage">
+			<description>Add your profession die to a Strength (Athletics) check to force open a door or container. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Talent: Camper" type="Background Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_BACKGROUND_FEATURE_TALENT_CAMPER">
+		<supports>GHPG Pauper Talent, GHPG Clan Member Talent</supports>
+		<description>
+			<p>You can add your profession die to a Wisdom (Survival) check to build a temporary shelter.</p>
+			<p class="indent">This talent is also added to the lists of these Campaign Guide backgrounds: Outlander and Common Folk.</p>
+			<p class="indent">The size of the profession die is set in <i>Grim Hollow: The Campaign Guide</i>.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 108</i></p>
+		</description>
+		<sheet alt="Camper">
+			<description>Add your profession die to a Wisdom (Survival) check to build a temporary shelter. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Talent: Charity Case" type="Background Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_BACKGROUND_FEATURE_TALENT_CHARITY_CASE">
+		<supports>GHPG Pauper Talent</supports>
+		<description>
+			<p>You can add your profession die to a Charisma (Performance) check to fake an illness, injury or other condition.</p>
+			<p class="indent">This talent is also added to the lists of these Campaign Guide backgrounds: Common Folk, Criminal and Sea Farer.</p>
+			<p class="indent">The size of the profession die is set in <i>Grim Hollow: The Campaign Guide</i>.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 108</i></p>
+		</description>
+		<sheet alt="Charity Case">
+			<description>Add your profession die to a Charisma (Performance) check to fake an illness, injury or other condition. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Talent: Looter" type="Background Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_BACKGROUND_FEATURE_TALENT_LOOTER">
+		<supports>GHPG Clan Member Talent</supports>
+		<description>
+			<p>You can add your profession die to an Intelligence (Investigation) check to find hidden valuables.</p>
+			<p class="indent">This talent is also added to the lists of these Campaign Guide backgrounds: Criminal and Militarist.</p>
+			<p class="indent">The size of the profession die is set in <i>Grim Hollow: The Campaign Guide</i>.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 108</i></p>
+		</description>
+		<sheet alt="Looter">
+			<description>Add your profession die to an Intelligence (Investigation) check to find hidden valuables. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Talent: Pitiable" type="Background Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_BACKGROUND_FEATURE_TALENT_PITIABLE">
+		<supports>GHPG Pauper Talent</supports>
+		<description>
+			<p>You can add your profession die to a Charisma (Persuasion) check to seem harmless, or beneath notice, to an Aristocrat, Criminal, Militarist or Clergy.</p>
+			<p class="indent">This talent is also added to the lists of these Campaign Guide backgrounds: Academic and Common Folk.</p>
+			<p class="indent">The size of the profession die is set in <i>Grim Hollow: The Campaign Guide</i>.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 108</i></p>
+		</description>
+		<sheet alt="Pitiable">
+			<description>Add your profession die to a Charisma (Persuasion) check to seem harmless, or beneath notice, to an Aristocrat, Criminal, Militarist or Clergy. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Talent: Solidarity" type="Background Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_BACKGROUND_FEATURE_TALENT_SOLIDARITY">
+		<supports>GHPG Pauper Talent, GHPG Clan Member Talent</supports>
+		<description>
+			<p>You can add your profession die to a Charisma (Persuasion) check when dealing with members of your own background.</p>
+			<p class="indent">This talent is also added to the lists of these Campaign Guide backgrounds: Clergy and Common Folk.</p>
+			<p class="indent">The size of the profession die is set in <i>Grim Hollow: The Campaign Guide</i>.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 108</i></p>
+		</description>
+		<sheet alt="Solidarity">
+			<description>Add your profession die to a Charisma (Persuasion) check when dealing with members of your own background. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Talent: Sticky Fingers" type="Background Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_BACKGROUND_FEATURE_TALENT_STICKY_FINGERS">
+		<supports>GHPG Pauper Talent</supports>
+		<description>
+			<p>You can add your profession die to a Dexterity (Sleight of Hand) check to snatch something quickly.</p>
+			<p class="indent">This talent is also added to the lists of these Campaign Guide backgrounds: Criminal.</p>
+			<p class="indent">The size of the profession die is set in <i>Grim Hollow: The Campaign Guide</i>.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 108</i></p>
+		</description>
+		<sheet alt="Sticky Fingers">
+			<description>Add your profession die to a Dexterity (Sleight of Hand) check to snatch something quickly. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Talent: Temperature Tolerance" type="Background Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_BACKGROUND_FEATURE_TALENT_TEMPERATURE_TOLERANCE">
+		<supports>GHPG Clan Member Talent</supports>
+		<description>
+			<p>You can add your profession die to a Constitution save to avoid exhaustion from extreme temperatures.</p>
+			<p class="indent">This talent is also added to the lists of these Campaign Guide backgrounds: Outlander and Sea Farer.</p>
+			<p class="indent">The size of the profession die is set in <i>Grim Hollow: The Campaign Guide</i>.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 108</i></p>
+		</description>
+		<sheet alt="Temperature Tolerance">
+			<description>Add your profession die to a Constitution save to avoid exhaustion from extreme temperatures. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Talent: Tree Springer" type="Background Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_BACKGROUND_FEATURE_TALENT_TREE_SPRINGER">
+		<supports>GHPG Clan Member Talent</supports>
+		<description>
+			<p>You can add your profession die to a Dexterity (Acrobatics) check to climb up, climb down or travel between trees.</p>
+			<p class="indent">This talent is also added to the lists of these Campaign Guide backgrounds: Outlander.</p>
+			<p class="indent">The size of the profession die is set in <i>Grim Hollow: The Campaign Guide</i>.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 108</i></p>
+		</description>
+		<sheet alt="Tree Springer">
+			<description>Add your profession die to a Dexterity (Acrobatics) check to climb up, climb down or travel between trees. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Talent: Vacant Expression" type="Background Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_BACKGROUND_FEATURE_TALENT_VACANT_EXPRESSION">
+		<supports>GHPG Pauper Talent</supports>
+		<description>
+			<p>You can add your profession die to a Charisma (Deception) check to feign ignorance when dealing with an Academic, Aristocrat, Clergy or Militarist.</p>
+			<p class="indent">This talent is also added to the lists of these Campaign Guide backgrounds: Common Folk and Criminal.</p>
+			<p class="indent">The size of the profession die is set in <i>Grim Hollow: The Campaign Guide</i>.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 108</i></p>
+		</description>
+		<sheet alt="Vacant Expression">
+			<description>Add your profession die to a Charisma (Deception) check to feign ignorance when dealing with an Academic, Aristocrat, Clergy or Militarist. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Pauper" type="Background" source="Grim Hollow: The Players Guide" id="ID_GHPG_BACKGROUND_PAUPER">
+		<description>
+			<p>You fell through the cracks of society and get by as best you can. Adventure might be your way out.</p>
+			<ul class="unstyled"><li><strong>Skill Proficiency:</strong> One of Deception, Insight, Perception, Persuasion, Stealth or Survival, plus the skill of your profession</li><li><strong>Languages:</strong> One standard language</li><li><strong>Tool Proficiency:</strong> One gaming set</li><li><strong>Equipment:</strong> A worn blanket, ragged clothes, a sack and 10 cp</li></ul>
+			<p class="indent"><b><i>Advanced background.</i></b> Choose a profession as well. It adds a skill, equipment and a feature, and it has four ranks that you climb through your deeds. If one character uses an advanced background, the book suggests that the whole party does.</p>
+			<p class="indent"><b><i>Talents.</i></b> Choose from the talents printed in this book in the optional slots. The rest of this background’s list (Calloused Hands, Drunkard, Elusive, Flamboyant Presentation, Forecaster, Gambler, Gut Feeling, Hard-Working, Menacing Presence and Urban Sprinter), the number of talents you get and the profession die are in <i>Grim Hollow: The Campaign Guide</i>.</p>
+			<div element="ID_GHPG_BACKGROUND_VARIANT_PAUPER_BEGGAR" />
+			<div element="ID_GHPG_BACKGROUND_VARIANT_PAUPER_VAGABOND" />
+			<div element="ID_GHPG_BACKGROUND_VARIANT_PAUPER_PIT_FIGHTER" />
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 102</i></p>
+		</description>
+		<setters>
+			<set name="short">1 Skill, Gaming Set, 1 Language, and a profession</set>
+		</setters>
+		<rules>
+			<select type="Proficiency" name="Skill Proficiency (Pauper)" supports="ID_PROFICIENCY_SKILL_DECEPTION|ID_PROFICIENCY_SKILL_INSIGHT|ID_PROFICIENCY_SKILL_PERCEPTION|ID_PROFICIENCY_SKILL_PERSUASION|ID_PROFICIENCY_SKILL_STEALTH|ID_PROFICIENCY_SKILL_SURVIVAL" />
+			<select type="Language" name="Language (Pauper)" supports="Standard" />
+			<select type="Proficiency" name="Gaming Set (Pauper)" supports="Gaming Set" />
+			<select type="Background Variant" name="Profession (Pauper)" supports="GHPG Pauper Profession" />
+			<select type="Background Feature" name="Talent (Pauper)" supports="GHPG Pauper Talent" number="4" optional="true" />
+		</rules>
+	</element>
+
+	<element name="Beggar" type="Background Variant" source="Grim Hollow: The Players Guide" id="ID_GHPG_BACKGROUND_VARIANT_PAUPER_BEGGAR">
+		<supports>GHPG Pauper Profession</supports>
+		<description>
+			<p>You live on other people’s coins. Everyone looks down on you, and in return you see them exactly as they are.</p>
+			<ul class="unstyled"><li><strong>Skill Proficiency:</strong> Persuasion</li><li><strong>Additional Equipment:</strong> A begging bowl or tin cup, a crutch, scraps of cloth and a small stick of grease paint</li></ul>
+			<div element="ID_GHPG_BACKGROUND_FEATURE_FRIENDS_IN_LOW_PLACES" />
+			<div element="ID_GHPG_BACKGROUND_FEATURE_BEGGAR_RANK_1_STREET_BEGGAR" />
+			<div element="ID_GHPG_BACKGROUND_FEATURE_BEGGAR_RANK_2_MENDICANT" />
+			<div element="ID_GHPG_BACKGROUND_FEATURE_BEGGAR_RANK_3_GUTTER_BARON" />
+			<div element="ID_GHPG_BACKGROUND_FEATURE_BEGGAR_RANK_4_BEGGAR_KING" />
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 102</i></p>
+		</description>
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_PERSUASION" />
+			<grant type="Background Feature" id="ID_GHPG_BACKGROUND_FEATURE_FRIENDS_IN_LOW_PLACES" requirements="!ID_INTERNAL_GRANT_OPTIONAL_BACKGROUND_FEATURE" />
+			<select type="Background Feature" name="Variant Feature" supports="Optional Background Feature" optional="true" />
+			<select type="Background Feature" name="Rank (Beggar)" supports="ID_GHPG_BACKGROUND_FEATURE_BEGGAR_RANK_1_STREET_BEGGAR|ID_GHPG_BACKGROUND_FEATURE_BEGGAR_RANK_2_MENDICANT|ID_GHPG_BACKGROUND_FEATURE_BEGGAR_RANK_3_GUTTER_BARON|ID_GHPG_BACKGROUND_FEATURE_BEGGAR_RANK_4_BEGGAR_KING" default="ID_GHPG_BACKGROUND_FEATURE_BEGGAR_RANK_1_STREET_BEGGAR" />
+		</rules>
+	</element>
+
+	<element name="Feature: Friends in Low Places" type="Background Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_BACKGROUND_FEATURE_FRIENDS_IN_LOW_PLACES">
+		<supports>Background Feature</supports>
+		<description>
+			<p>Spend an hour talking with other beggars and make a DC 10 Charisma (Persuasion) check to steer the rumors that run beneath the city. You can turn the mood of the lower classes for or against one person, group or decision. The GM decides what form the unrest takes.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 102</i></p>
+		</description>
+		<sheet alt="Friends in Low Places">
+			<description>Spend 1 hour with other beggars and make a DC 10 Charisma (Persuasion) check to turn the lower classes’ mood for or against a person, group or decision. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Rank 1: Street Beggar" type="Background Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_BACKGROUND_FEATURE_BEGGAR_RANK_1_STREET_BEGGAR">
+		<compendium display="false" />
+		<description>
+			<p>Poor choices or bad luck have put you on the streets, with no steady work and no home.</p>
+			<p class="indent"><b><i>Holdings.</i></b> A spot in an alley that you must defend from newcomers; The name of a sympathetic merchant with space in a busy part of the city.</p>
+			<p class="indent"><b><i>Progression.</i></b> Befriend a local business owner by doing odd jobs or another service.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 103</i></p>
+		</description>
+		<sheet alt="Beggar, Rank 1: Street Beggar">
+			<description>Holdings: A spot in an alley that you must defend from newcomers; The name of a sympathetic merchant with space in a busy part of the city. To advance: befriend a local business owner by doing odd jobs or another service. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Rank 2: Mendicant" type="Background Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_BACKGROUND_FEATURE_BEGGAR_RANK_2_MENDICANT">
+		<compendium display="false" />
+		<description>
+			<p>You have a better spot on a busy street, the guards’ tolerance and a well-practiced begging pitch.</p>
+			<p class="indent"><b><i>Holdings.</i></b> A safe place to sleep near a merchant’s stall or building; The friendship of local beggars and a few traders, who sometimes offer coin, food or odd jobs.</p>
+			<p class="indent"><b><i>Progression.</i></b> Share a large windfall with other beggars and earn their loyalty.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 103</i></p>
+		</description>
+		<sheet alt="Beggar, Rank 2: Mendicant">
+			<description>Holdings: A safe place to sleep near a merchant’s stall or building; The friendship of local beggars and a few traders, who sometimes offer coin, food or odd jobs. To advance: share a large windfall with other beggars and earn their loyalty. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Rank 3: Gutter Baron" type="Background Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_BACKGROUND_FEATURE_BEGGAR_RANK_3_GUTTER_BARON">
+		<compendium display="false" />
+		<description>
+			<p>Other beggars respect you, follow your directions and split the takings with you.</p>
+			<p class="indent"><b><i>Holdings.</i></b> Squatter’s rights in an abandoned building; A handful of beggars who defer to you and help you gather money and information; Knowledge of an illicit alley deal that implicates a minor noble.</p>
+			<p class="indent"><b><i>Progression.</i></b> Do the city’s poor a great service, by thwarting a ranking noble’s plans or by winning a powerful aristocrat as patron.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 103</i></p>
+		</description>
+		<sheet alt="Beggar, Rank 3: Gutter Baron">
+			<description>Holdings: Squatter’s rights in an abandoned building; A handful of beggars who defer to you and help you gather money and information; Knowledge of an illicit alley deal that implicates a minor noble. To advance: do the city’s poor a great service, by thwarting a ranking noble’s plans or by winning a powerful aristocrat as patron. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Rank 4: Beggar King" type="Background Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_BACKGROUND_FEATURE_BEGGAR_RANK_4_BEGGAR_KING">
+		<compendium display="false" />
+		<description>
+			<p>Nobody among the city’s destitute acts without your knowledge, and even crime lords treat you with care.</p>
+			<p class="indent"><b><i>Holdings.</i></b> A comfortable hideout in the slums or sewers; A network of beggars, informants and criminals who report all illicit activity in the city; Influence with at least one major figure in local crime or politics.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 103</i></p>
+		</description>
+		<sheet alt="Beggar, Rank 4: Beggar King">
+			<description>Holdings: A comfortable hideout in the slums or sewers; A network of beggars, informants and criminals who report all illicit activity in the city; Influence with at least one major figure in local crime or politics. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Vagabond" type="Background Variant" source="Grim Hollow: The Players Guide" id="ID_GHPG_BACKGROUND_VARIANT_PAUPER_VAGABOND">
+		<supports>GHPG Pauper Profession</supports>
+		<description>
+			<p>You left your past behind and took to the open road. Every town is a chance to win trust, and to move on before it runs out.</p>
+			<ul class="unstyled"><li><strong>Skill Proficiency:</strong> Insight</li><li><strong>Additional Equipment:</strong> A walking stick, an old wool cloak and an iron pot</li></ul>
+			<div element="ID_GHPG_BACKGROUND_FEATURE_FRIENDLY_FACE" />
+			<div element="ID_GHPG_BACKGROUND_FEATURE_VAGABOND_RANK_1_OUTCAST" />
+			<div element="ID_GHPG_BACKGROUND_FEATURE_VAGABOND_RANK_2_DRIFTER" />
+			<div element="ID_GHPG_BACKGROUND_FEATURE_VAGABOND_RANK_3_SEEKER" />
+			<div element="ID_GHPG_BACKGROUND_FEATURE_VAGABOND_RANK_4_WANDERER" />
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 103</i></p>
+		</description>
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_INSIGHT" />
+			<grant type="Background Feature" id="ID_GHPG_BACKGROUND_FEATURE_FRIENDLY_FACE" requirements="!ID_INTERNAL_GRANT_OPTIONAL_BACKGROUND_FEATURE" />
+			<select type="Background Feature" name="Variant Feature" supports="Optional Background Feature" optional="true" />
+			<select type="Background Feature" name="Rank (Vagabond)" supports="ID_GHPG_BACKGROUND_FEATURE_VAGABOND_RANK_1_OUTCAST|ID_GHPG_BACKGROUND_FEATURE_VAGABOND_RANK_2_DRIFTER|ID_GHPG_BACKGROUND_FEATURE_VAGABOND_RANK_3_SEEKER|ID_GHPG_BACKGROUND_FEATURE_VAGABOND_RANK_4_WANDERER" default="ID_GHPG_BACKGROUND_FEATURE_VAGABOND_RANK_1_OUTCAST" />
+		</rules>
+	</element>
+
+	<element name="Feature: Friendly Face" type="Background Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_BACKGROUND_FEATURE_FRIENDLY_FACE">
+		<supports>Background Feature</supports>
+		<description>
+			<p>Spend an hour in a town or other settlement and make a DC 10 Wisdom (Insight) check to track down an ally from an earlier visit. The ally starts out friendly and answers your questions about the town, its services and its people.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 103</i></p>
+		</description>
+		<sheet alt="Friendly Face">
+			<description>Spend 1 hour in a settlement and make a DC 10 Wisdom (Insight) check to find a friendly ally from an earlier visit, who answers questions about the place and its people. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Rank 1: Outcast" type="Background Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_BACKGROUND_FEATURE_VAGABOND_RANK_1_OUTCAST">
+		<compendium display="false" />
+		<description>
+			<p>You can’t go home. Small settlements shun you, and the authorities in larger ones watch you closely.</p>
+			<p class="indent"><b><i>Holdings.</i></b> A tarnished compass; A posting from a town that wants able-bodied workers after a recent disaster.</p>
+			<p class="indent"><b><i>Progression.</i></b> Survive a major storm on the road, or play a real part in a town’s internal disputes.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 103</i></p>
+		</description>
+		<sheet alt="Vagabond, Rank 1: Outcast">
+			<description>Holdings: A tarnished compass; A posting from a town that wants able-bodied workers after a recent disaster. To advance: survive a major storm on the road, or play a real part in a town’s internal disputes. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Rank 2: Drifter" type="Background Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_BACKGROUND_FEATURE_VAGABOND_RANK_2_DRIFTER">
+		<compendium display="false" />
+		<description>
+			<p>You are used to the road, moving from odd job to odd job and between a few friends spread across Etharis.</p>
+			<p class="indent"><b><i>Holdings.</i></b> News from distant parts of the region that isn’t public; A letter or package that a contact asked you to take to another town.</p>
+			<p class="indent"><b><i>Progression.</i></b> Save the life of one of your contacts.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 103</i></p>
+		</description>
+		<sheet alt="Vagabond, Rank 2: Drifter">
+			<description>Holdings: News from distant parts of the region that isn’t public; A letter or package that a contact asked you to take to another town. To advance: save the life of one of your contacts. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Rank 3: Seeker" type="Background Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_BACKGROUND_FEATURE_VAGABOND_RANK_3_SEEKER">
+		<compendium display="false" />
+		<description>
+			<p>Your wandering has found a purpose, and people recognize you on the road for good or ill.</p>
+			<p class="indent"><b><i>Holdings.</i></b> A lightweight tent and bedroll; The ability to send messages over long distances through your contacts.</p>
+			<p class="indent"><b><i>Progression.</i></b> Play a major role in the downfall of a prominent member of society.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 104</i></p>
+		</description>
+		<sheet alt="Vagabond, Rank 3: Seeker">
+			<description>Holdings: A lightweight tent and bedroll; The ability to send messages over long distances through your contacts. To advance: play a major role in the downfall of a prominent member of society. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Rank 4: Wanderer" type="Background Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_BACKGROUND_FEATURE_VAGABOND_RANK_4_WANDERER">
+		<compendium display="false" />
+		<description>
+			<p>You now travel by choice. Your name is close to a legend, and whispers greet you in every town.</p>
+			<p class="indent"><b><i>Holdings.</i></b> A respected or feared reputation in any settlement you visit; News of major events in Etharis that hasn’t reached your current location yet.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 104</i></p>
+		</description>
+		<sheet alt="Vagabond, Rank 4: Wanderer">
+			<description>Holdings: A respected or feared reputation in any settlement you visit; News of major events in Etharis that hasn’t reached your current location yet. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Pit Fighter" type="Background Variant" source="Grim Hollow: The Players Guide" id="ID_GHPG_BACKGROUND_VARIANT_PAUPER_PIT_FIGHTER">
+		<supports>GHPG Pauper Profession</supports>
+		<description>
+			<p>You fight for money in the illegal arenas of the Fighter’s Guild, which knows its own by coded phrases and signs.</p>
+			<ul class="unstyled"><li><strong>Skill Proficiency:</strong> Intimidation</li><li><strong>Additional Equipment:</strong> A pair of tough leather gloves, one gaming set of your choice and a mess kit</li></ul>
+			<div element="ID_GHPG_BACKGROUND_FEATURE_STREET_TOUGH" />
+			<div element="ID_GHPG_BACKGROUND_FEATURE_PIT_FIGHTER_RANK_1_SCRAPPER" />
+			<div element="ID_GHPG_BACKGROUND_FEATURE_PIT_FIGHTER_RANK_2_PRIZE_FIGHTER" />
+			<div element="ID_GHPG_BACKGROUND_FEATURE_PIT_FIGHTER_RANK_3_CONTENDER" />
+			<div element="ID_GHPG_BACKGROUND_FEATURE_PIT_FIGHTER_RANK_4_ARENA_CHAMP" />
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 104</i></p>
+		</description>
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_INTIMIDATION" />
+			<grant type="Background Feature" id="ID_GHPG_BACKGROUND_FEATURE_STREET_TOUGH" requirements="!ID_INTERNAL_GRANT_OPTIONAL_BACKGROUND_FEATURE" />
+			<select type="Background Feature" name="Variant Feature" supports="Optional Background Feature" optional="true" />
+			<select type="Background Feature" name="Rank (Pit Fighter)" supports="ID_GHPG_BACKGROUND_FEATURE_PIT_FIGHTER_RANK_1_SCRAPPER|ID_GHPG_BACKGROUND_FEATURE_PIT_FIGHTER_RANK_2_PRIZE_FIGHTER|ID_GHPG_BACKGROUND_FEATURE_PIT_FIGHTER_RANK_3_CONTENDER|ID_GHPG_BACKGROUND_FEATURE_PIT_FIGHTER_RANK_4_ARENA_CHAMP" default="ID_GHPG_BACKGROUND_FEATURE_PIT_FIGHTER_RANK_1_SCRAPPER" />
+		</rules>
+	</element>
+
+	<element name="Feature: Street Tough" type="Background Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_BACKGROUND_FEATURE_STREET_TOUGH">
+		<supports>Background Feature</supports>
+		<description>
+			<p>In a large town or city, spend an hour and make a DC 10 Charisma (Intimidation) check. On a success, local Fighter’s Guild members notice you, and you learn where any underground fighting rings and guild-friendly businesses are, the names of upper-class patrons of the arenas, and any small jobs going for toughs, such as bodyguarding or debt collection.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 104</i></p>
+		</description>
+		<sheet alt="Street Tough">
+			<description>Spend 1 hour in a large town or city and make a DC 10 Charisma (Intimidation) check to learn of underground fighting rings, guild-friendly businesses, arena patrons and small jobs for toughs. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Rank 1: Scrapper" type="Background Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_BACKGROUND_FEATURE_PIT_FIGHTER_RANK_1_SCRAPPER">
+		<compendium display="false" />
+		<description>
+			<p>Street life has hardened you, and you have started down the path of the underground fighter. You only need a chance to prove yourself.</p>
+			<p class="indent"><b><i>Holdings.</i></b> Room and board at a guildhouse close to an arena; A place in an exhibition match with Fighter’s Guild promoters and scouts in the crowd.</p>
+			<p class="indent"><b><i>Progression.</i></b> Attract the notice of a patron among the Guild’s fight handlers.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 104</i></p>
+		</description>
+		<sheet alt="Pit Fighter, Rank 1: Scrapper">
+			<description>Holdings: Room and board at a guildhouse close to an arena; A place in an exhibition match with Fighter’s Guild promoters and scouts in the crowd. To advance: attract the notice of a patron among the Guild’s fight handlers. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Rank 2: Prize Fighter" type="Background Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_BACKGROUND_FEATURE_PIT_FIGHTER_RANK_2_PRIZE_FIGHTER">
+		<compendium display="false" />
+		<description>
+			<p>You have made your debut with a small stable of newcomers, fighting in minor tournaments and warming up crowds for bigger names.</p>
+			<p class="indent"><b><i>Holdings.</i></b> A mentor (a handler, trainer or promoter) who arranges your fights; Access to a small training area with dummies and possible sparring partners.</p>
+			<p class="indent"><b><i>Progression.</i></b> Fight a high-ranked fighter and either last three rounds or knock them out.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 104</i></p>
+		</description>
+		<sheet alt="Pit Fighter, Rank 2: Prize Fighter">
+			<description>Holdings: A mentor (a handler, trainer or promoter) who arranges your fights; Access to a small training area with dummies and possible sparring partners. To advance: fight a high-ranked fighter and either last three rounds or knock them out. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Rank 3: Contender" type="Background Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_BACKGROUND_FEATURE_PIT_FIGHTER_RANK_3_CONTENDER">
+		<compendium display="false" />
+		<description>
+			<p>You are one of the Guild’s most promising fighters and can enter major tournaments. Your handlers take most of the money, but you live far better than you did.</p>
+			<p class="indent"><b><i>Holdings.</i></b> A private room at a high-quality inn or similar establishment; Several admirers among the arena patrons who offer gifts or bribes.</p>
+			<p class="indent"><b><i>Progression.</i></b> Win a major championship bout.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 104</i></p>
+		</description>
+		<sheet alt="Pit Fighter, Rank 3: Contender">
+			<description>Holdings: A private room at a high-quality inn or similar establishment; Several admirers among the arena patrons who offer gifts or bribes. To advance: win a major championship bout. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Rank 4: Arena Champ" type="Background Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_BACKGROUND_FEATURE_PIT_FIGHTER_RANK_4_ARENA_CHAMP">
+		<compendium display="false" />
+		<description>
+			<p>You are a major figure in the Guild, with lighter duties, a life of relative luxury and a patron anxious to keep you happy.</p>
+			<p class="indent"><b><i>Holdings.</i></b> A group of toadies eager to do as you wish; Job offers and party invitations from nobles and criminals who know your status; A fancy championship trophy, such as a belt or cup.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 105</i></p>
+		</description>
+		<sheet alt="Pit Fighter, Rank 4: Arena Champ">
+			<description>Holdings: A group of toadies eager to do as you wish; Job offers and party invitations from nobles and criminals who know your status; A fancy championship trophy, such as a belt or cup. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Clan Member" type="Background" source="Grim Hollow: The Players Guide" id="ID_GHPG_BACKGROUND_CLAN_MEMBER">
+		<description>
+			<p>You belong to one of the tribes that keep the old ways and live alongside the spirits of the wild. City folk may call you a barbarian, but you make a fine guide, tracker or mercenary.</p>
+			<ul class="unstyled"><li><strong>Skill Proficiency:</strong> One of Athletics, History, Nature, Perception, Religion or Survival, plus the skill of your profession</li><li><strong>Languages:</strong> One standard language</li><li><strong>Tool Proficiency:</strong> One tool of your choice</li><li><strong>Equipment:</strong> Basic clothing, a basket, a hatchet and 10 gp</li></ul>
+			<p class="indent"><b><i>Advanced background.</i></b> Choose a profession as well. It adds a skill, equipment and a feature, and it has four ranks that you climb through your deeds. If one character uses an advanced background, the book suggests that the whole party does.</p>
+			<p class="indent"><b><i>Talents.</i></b> Choose from the talents printed in this book in the optional slots. The rest of this background’s list (Beast Whisperer, Biologist, Botanist, Calloused Hands, Disciplinarian, Drunkard, Gambler, Hard Working, Local Historian, Menacing Presence and Wayfarer), the number of talents you get and the profession die are in <i>Grim Hollow: The Campaign Guide</i>.</p>
+			<div element="ID_GHPG_BACKGROUND_VARIANT_CLAN_MEMBER_RAIDER" />
+			<div element="ID_GHPG_BACKGROUND_VARIANT_CLAN_MEMBER_SHAMAN" />
+			<div element="ID_GHPG_BACKGROUND_VARIANT_CLAN_MEMBER_TRIBESPERSON" />
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 105</i></p>
+		</description>
+		<setters>
+			<set name="short">1 Skill, 1 Tool, 1 Language, and a profession</set>
+		</setters>
+		<rules>
+			<select type="Proficiency" name="Skill Proficiency (Clan Member)" supports="ID_PROFICIENCY_SKILL_ATHLETICS|ID_PROFICIENCY_SKILL_HISTORY|ID_PROFICIENCY_SKILL_NATURE|ID_PROFICIENCY_SKILL_PERCEPTION|ID_PROFICIENCY_SKILL_RELIGION|ID_PROFICIENCY_SKILL_SURVIVAL" />
+			<select type="Language" name="Language (Clan Member)" supports="Standard" />
+			<select type="Proficiency" name="Tool Proficiency (Clan Member)" supports="Tool" />
+			<select type="Background Variant" name="Profession (Clan Member)" supports="GHPG Clan Member Profession" />
+			<select type="Background Feature" name="Talent (Clan Member)" supports="GHPG Clan Member Talent" number="4" optional="true" />
+		</rules>
+	</element>
+
+	<element name="Raider" type="Background Variant" source="Grim Hollow: The Players Guide" id="ID_GHPG_BACKGROUND_VARIANT_CLAN_MEMBER_RAIDER">
+		<supports>GHPG Clan Member Profession</supports>
+		<description>
+			<p>You were trained to raid other clans and settlements: move fast, hit hard and carry home enough to help feed the tribe. The feasts afterward are legendary.</p>
+			<ul class="unstyled"><li><strong>Skill Proficiency:</strong> Intimidation</li><li><strong>Additional Equipment:</strong> A tankard, a sack, a whetstone and several torches</li></ul>
+			<div element="ID_GHPG_BACKGROUND_FEATURE_DISPLAY_OF_STRENGTH" />
+			<div element="ID_GHPG_BACKGROUND_FEATURE_RAIDER_RANK_1_SHIELD_BEARER" />
+			<div element="ID_GHPG_BACKGROUND_FEATURE_RAIDER_RANK_2_PILLAGER" />
+			<div element="ID_GHPG_BACKGROUND_FEATURE_RAIDER_RANK_3_RAID_LEADER" />
+			<div element="ID_GHPG_BACKGROUND_FEATURE_RAIDER_RANK_4_WARLORD" />
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 105</i></p>
+		</description>
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_INTIMIDATION" />
+			<grant type="Background Feature" id="ID_GHPG_BACKGROUND_FEATURE_DISPLAY_OF_STRENGTH" requirements="!ID_INTERNAL_GRANT_OPTIONAL_BACKGROUND_FEATURE" />
+			<select type="Background Feature" name="Variant Feature" supports="Optional Background Feature" optional="true" />
+			<select type="Background Feature" name="Rank (Raider)" supports="ID_GHPG_BACKGROUND_FEATURE_RAIDER_RANK_1_SHIELD_BEARER|ID_GHPG_BACKGROUND_FEATURE_RAIDER_RANK_2_PILLAGER|ID_GHPG_BACKGROUND_FEATURE_RAIDER_RANK_3_RAID_LEADER|ID_GHPG_BACKGROUND_FEATURE_RAIDER_RANK_4_WARLORD" default="ID_GHPG_BACKGROUND_FEATURE_RAIDER_RANK_1_SHIELD_BEARER" />
+		</rules>
+	</element>
+
+	<element name="Feature: Display of Strength" type="Background Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_BACKGROUND_FEATURE_DISPLAY_OF_STRENGTH">
+		<supports>Background Feature</supports>
+		<description>
+			<p>Spend an hour in a tavern, inn or restaurant and succeed on a DC 10 Charisma (Intimidation) check to win over a local through drinking, boasting and contests of strength. This ally starts out friendly and can tell you about military organizations, the local guard and recent fighting in the area.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 105</i></p>
+		</description>
+		<sheet alt="Display of Strength">
+			<description>Spend 1 hour in a tavern, inn or restaurant and make a DC 10 Charisma (Intimidation) check to win a friendly local ally who knows about the military, the guard and recent fighting. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Rank 1: Shield Bearer" type="Background Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_BACKGROUND_FEATURE_RAIDER_RANK_1_SHIELD_BEARER">
+		<compendium display="false" />
+		<description>
+			<p>You support the senior raiders by looking after weapons and armor, tending the wounded and carrying loot, and you step in when one of them can’t fight.</p>
+			<p class="indent"><b><i>Holdings.</i></b> A bed among the other warriors; An ailing mentor; Word of an especially rich target for a raid.</p>
+			<p class="indent"><b><i>Progression.</i></b> Take a missing raider’s place and prove yourself in combat.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 106</i></p>
+		</description>
+		<sheet alt="Raider, Rank 1: Shield Bearer">
+			<description>Holdings: A bed among the other warriors; An ailing mentor; Word of an especially rich target for a raid. To advance: take a missing raider’s place and prove yourself in combat. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Rank 2: Pillager" type="Background Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_BACKGROUND_FEATURE_RAIDER_RANK_2_PILLAGER">
+		<compendium display="false" />
+		<description>
+			<p>You are a full raider, who sows confusion, grabs what there is to take and watches your comrades’ backs.</p>
+			<p class="indent"><b><i>Holdings.</i></b> A younger warrior who maintains your equipment and carries your loot; A share of what each raid brings in, chosen in order of seniority.</p>
+			<p class="indent"><b><i>Progression.</i></b> Perform notably brave deeds and be promoted by a warlord or chieftain.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 106</i></p>
+		</description>
+		<sheet alt="Raider, Rank 2: Pillager">
+			<description>Holdings: A younger warrior who maintains your equipment and carries your loot; A share of what each raid brings in, chosen in order of seniority. To advance: perform notably brave deeds and be promoted by a warlord or chieftain. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Rank 3: Raid Leader" type="Background Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_BACKGROUND_FEATURE_RAIDER_RANK_3_RAID_LEADER">
+		<compendium display="false" />
+		<description>
+			<p>You choose the tactics, rein in the reckless and bring your warriors home alive.</p>
+			<p class="indent"><b><i>Holdings.</i></b> A fine dwelling in the village, hung with trophies from past raids; Command of a raiding party and a voice at any war council; First pick of the goods seized on a raid.</p>
+			<p class="indent"><b><i>Progression.</i></b> Beat one of the tribe’s sworn enemies in single combat, or save a chieftain’s life.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 106</i></p>
+		</description>
+		<sheet alt="Raider, Rank 3: Raid Leader">
+			<description>Holdings: A fine dwelling in the village, hung with trophies from past raids; Command of a raiding party and a voice at any war council; First pick of the goods seized on a raid. To advance: beat one of the tribe’s sworn enemies in single combat, or save a chieftain’s life. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Rank 4: Warlord" type="Background Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_BACKGROUND_FEATURE_RAIDER_RANK_4_WARLORD">
+		<compendium display="false" />
+		<description>
+			<p>Your deeds are legend. You decide where and when the clan raids and how it uses its strength.</p>
+			<p class="indent"><b><i>Holdings.</i></b> Command of three or more of the tribe’s raiding parties; A seat at war councils and peace talks; The right to requisition goods and recruit raiders.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 106</i></p>
+		</description>
+		<sheet alt="Raider, Rank 4: Warlord">
+			<description>Holdings: Command of three or more of the tribe’s raiding parties; A seat at war councils and peace talks; The right to requisition goods and recruit raiders. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Shaman" type="Background Variant" source="Grim Hollow: The Players Guide" id="ID_GHPG_BACKGROUND_VARIANT_CLAN_MEMBER_SHAMAN">
+		<supports>GHPG Clan Member Profession</supports>
+		<description>
+			<p>You tend the tribe’s spiritual life and know its rituals and ceremonies. You might speak with spirits or ancestors, or simply be a good healer and storyteller.</p>
+			<ul class="unstyled"><li><strong>Skill Proficiency:</strong> Religion</li><li><strong>Additional Equipment:</strong> A totem of a spirit important to your clan, a clay jug and a tinderbox</li></ul>
+			<div element="ID_GHPG_BACKGROUND_FEATURE_SPIRITUAL_GUIDANCE" />
+			<div element="ID_GHPG_BACKGROUND_FEATURE_SHAMAN_RANK_1_DABBLER" />
+			<div element="ID_GHPG_BACKGROUND_FEATURE_SHAMAN_RANK_2_HEDGE_WITCH" />
+			<div element="ID_GHPG_BACKGROUND_FEATURE_SHAMAN_RANK_3_WITCH_DOCTOR" />
+			<div element="ID_GHPG_BACKGROUND_FEATURE_SHAMAN_RANK_4_SAGE" />
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 107</i></p>
+		</description>
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_RELIGION" />
+			<grant type="Background Feature" id="ID_GHPG_BACKGROUND_FEATURE_SPIRITUAL_GUIDANCE" requirements="!ID_INTERNAL_GRANT_OPTIONAL_BACKGROUND_FEATURE" />
+			<select type="Background Feature" name="Variant Feature" supports="Optional Background Feature" optional="true" />
+			<select type="Background Feature" name="Rank (Shaman)" supports="ID_GHPG_BACKGROUND_FEATURE_SHAMAN_RANK_1_DABBLER|ID_GHPG_BACKGROUND_FEATURE_SHAMAN_RANK_2_HEDGE_WITCH|ID_GHPG_BACKGROUND_FEATURE_SHAMAN_RANK_3_WITCH_DOCTOR|ID_GHPG_BACKGROUND_FEATURE_SHAMAN_RANK_4_SAGE" default="ID_GHPG_BACKGROUND_FEATURE_SHAMAN_RANK_1_DABBLER" />
+		</rules>
+	</element>
+
+	<element name="Feature: Spiritual Guidance" type="Background Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_BACKGROUND_FEATURE_SPIRITUAL_GUIDANCE">
+		<supports>Background Feature</supports>
+		<description>
+			<p>Spend an hour petitioning the spirits and succeed on a DC 10 Intelligence (Religion) check to commune with your tribe’s patron spirits, whether ancestors or spirits of the wild. If they answer, you can ask for guidance on one decision or course of action. They show approval or disapproval but give no concrete information about the future.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 107</i></p>
+		</description>
+		<sheet alt="Spiritual Guidance">
+			<description>Spend 1 hour and make a DC 10 Intelligence (Religion) check to ask your tribe’s patron spirits about one decision. They indicate approval or disapproval only. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Rank 1: Dabbler" type="Background Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_BACKGROUND_FEATURE_SHAMAN_RANK_1_DABBLER">
+		<compendium display="false" />
+		<description>
+			<p>You are learning under the tribe’s shaman, gathering ingredients and memorizing rituals through myth and fable.</p>
+			<p class="indent"><b><i>Holdings.</i></b> Lodging with your master on the outskirts of your clan; A complicated formula for a spirit amulet that needs several rare ingredients.</p>
+			<p class="indent"><b><i>Progression.</i></b> Be promoted by your master.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 107</i></p>
+		</description>
+		<sheet alt="Shaman, Rank 1: Dabbler">
+			<description>Holdings: Lodging with your master on the outskirts of your clan; A complicated formula for a spirit amulet that needs several rare ingredients. To advance: be promoted by your master. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Rank 2: Hedge Witch" type="Background Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_BACKGROUND_FEATURE_SHAMAN_RANK_2_HEDGE_WITCH">
+		<compendium display="false" />
+		<description>
+			<p>Clan members bring you their minor troubles. You can give small blessings and tell the young cautionary tales, while your master still leads the major rites.</p>
+			<p class="indent"><b><i>Holdings.</i></b> A small hut on the outskirts of your clan, near your master’s dwelling; A following among the tribe’s youth who will help with minor matters.</p>
+			<p class="indent"><b><i>Progression.</i></b> Succeed your master when they die or retire, or be picked as shaman of a new camp.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 107</i></p>
+		</description>
+		<sheet alt="Shaman, Rank 2: Hedge Witch">
+			<description>Holdings: A small hut on the outskirts of your clan, near your master’s dwelling; A following among the tribe’s youth who will help with minor matters. To advance: succeed your master when they die or retire, or be picked as shaman of a new camp. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Rank 3: Witch Doctor" type="Background Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_BACKGROUND_FEATURE_SHAMAN_RANK_3_WITCH_DOCTOR">
+		<compendium display="false" />
+		<description>
+			<p>You lead most of the tribe’s rituals, and people bring you their physical and spiritual problems.</p>
+			<p class="indent"><b><i>Holdings.</i></b> Respect and deference from most of your tribe, sometimes shown through gifts and offerings; A large hut well stocked with the tools of your trade; The secret herbs and chants needed for a vision quest.</p>
+			<p class="indent"><b><i>Progression.</i></b> Successfully guide an important decision by consulting the spirits for a chieftain.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 107</i></p>
+		</description>
+		<sheet alt="Shaman, Rank 3: Witch Doctor">
+			<description>Holdings: Respect and deference from most of your tribe, sometimes shown through gifts and offerings; A large hut well stocked with the tools of your trade; The secret herbs and chants needed for a vision quest. To advance: successfully guide an important decision by consulting the spirits for a chieftain. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Rank 4: Sage" type="Background Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_BACKGROUND_FEATURE_SHAMAN_RANK_4_SAGE">
+		<compendium display="false" />
+		<description>
+			<p>You are the voice of the spirits and the keeper of your tribe’s oral history. Strangers seek you out from far away, and the chieftain consults you on nearly everything.</p>
+			<p class="indent"><b><i>Holdings.</i></b> High-ranking tribe members and chieftains who value your advice and consult you before important decisions; Apprentices and pupils who do most of the mundane work of your position; The ability to declare sites holy or forbidden and limit the tribe’s access to them.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 107</i></p>
+		</description>
+		<sheet alt="Shaman, Rank 4: Sage">
+			<description>Holdings: High-ranking tribe members and chieftains who value your advice and consult you before important decisions; Apprentices and pupils who do most of the mundane work of your position; The ability to declare sites holy or forbidden and limit the tribe’s access to them. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Tribesperson" type="Background Variant" source="Grim Hollow: The Players Guide" id="ID_GHPG_BACKGROUND_VARIANT_CLAN_MEMBER_TRIBESPERSON">
+		<supports>GHPG Clan Member Profession</supports>
+		<description>
+			<p>You do the daily work that keeps a small tribe alive, among people who treat one another almost as family.</p>
+			<ul class="unstyled"><li><strong>Skill Proficiency:</strong> Survival</li><li><strong>Additional Equipment:</strong> One tool kit of your choice and a waterskin</li></ul>
+			<div element="ID_GHPG_BACKGROUND_FEATURE_TRIBAL_FAMILIARITY" />
+			<div element="ID_GHPG_BACKGROUND_FEATURE_TRIBESPERSON_RANK_1_TRIBAL_MEMBER" />
+			<div element="ID_GHPG_BACKGROUND_FEATURE_TRIBESPERSON_RANK_2_HUNTER_GATHERER" />
+			<div element="ID_GHPG_BACKGROUND_FEATURE_TRIBESPERSON_RANK_3_ELDER" />
+			<div element="ID_GHPG_BACKGROUND_FEATURE_TRIBESPERSON_RANK_4_CHIEFTAIN" />
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 107</i></p>
+		</description>
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_SURVIVAL" />
+			<grant type="Background Feature" id="ID_GHPG_BACKGROUND_FEATURE_TRIBAL_FAMILIARITY" requirements="!ID_INTERNAL_GRANT_OPTIONAL_BACKGROUND_FEATURE" />
+			<select type="Background Feature" name="Variant Feature" supports="Optional Background Feature" optional="true" />
+			<select type="Background Feature" name="Rank (Tribesperson)" supports="ID_GHPG_BACKGROUND_FEATURE_TRIBESPERSON_RANK_1_TRIBAL_MEMBER|ID_GHPG_BACKGROUND_FEATURE_TRIBESPERSON_RANK_2_HUNTER_GATHERER|ID_GHPG_BACKGROUND_FEATURE_TRIBESPERSON_RANK_3_ELDER|ID_GHPG_BACKGROUND_FEATURE_TRIBESPERSON_RANK_4_CHIEFTAIN" default="ID_GHPG_BACKGROUND_FEATURE_TRIBESPERSON_RANK_1_TRIBAL_MEMBER" />
+		</rules>
+	</element>
+
+	<element name="Feature: Tribal Familiarity" type="Background Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_BACKGROUND_FEATURE_TRIBAL_FAMILIARITY">
+		<supports>Background Feature</supports>
+		<description>
+			<p>Spend an hour in natural wilderness and make a DC 10 Wisdom (Survival) check to spot signs of other humanoids. You can tell the direction of any nearby settlements. If you know the area, you also know which tribe or group they belong to and how they generally feel about outsiders.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 107</i></p>
+		</description>
+		<sheet alt="Tribal Familiarity">
+			<description>Spend 1 hour in the wilderness and make a DC 10 Wisdom (Survival) check to find the direction of nearby settlements and, in areas you know, who lives there and how they treat outsiders. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Rank 1: Tribal Member" type="Background Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_BACKGROUND_FEATURE_TRIBESPERSON_RANK_1_TRIBAL_MEMBER">
+		<compendium display="false" />
+		<description>
+			<p>The wilds are dangerous, so your work keeps you in camp: simple crafts and upkeep, until the elders trust you with more.</p>
+			<p class="indent"><b><i>Holdings.</i></b> Food and lodging within the tribe, in a modest home or a communal dwelling; A traveler’s tales that point to good hunting or other resources in the wilds.</p>
+			<p class="indent"><b><i>Progression.</i></b> Gain an elder’s permission to go into the wilds on your own.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 107</i></p>
+		</description>
+		<sheet alt="Tribesperson, Rank 1: Tribal Member">
+			<description>Holdings: Food and lodging within the tribe, in a modest home or a communal dwelling; A traveler’s tales that point to good hunting or other resources in the wilds. To advance: gain an elder’s permission to go into the wilds on your own. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Rank 2: Hunter-Gatherer" type="Background Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_BACKGROUND_FEATURE_TRIBESPERSON_RANK_2_HUNTER_GATHERER">
+		<compendium display="false" />
+		<description>
+			<p>You can now leave the settlement to find food, deal with minor threats and scout for resources and places to expand.</p>
+			<p class="indent"><b><i>Holdings.</i></b> The tools of your work, including basic hunting and fishing gear, materials and help from local craftsmen; The ability to recruit tribe members to bring goods back from the wild or set up small camps outside your territory.</p>
+			<p class="indent"><b><i>Progression.</i></b> Show excellent leadership and aid the tribe during a crisis.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 108</i></p>
+		</description>
+		<sheet alt="Tribesperson, Rank 2: Hunter-Gatherer">
+			<description>Holdings: The tools of your work, including basic hunting and fishing gear, materials and help from local craftsmen; The ability to recruit tribe members to bring goods back from the wild or set up small camps outside your territory. To advance: show excellent leadership and aid the tribe during a crisis. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Rank 3: Elder" type="Background Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_BACKGROUND_FEATURE_TRIBESPERSON_RANK_3_ELDER">
+		<compendium display="false" />
+		<description>
+			<p>Your judgment has earned you a place among the elders, who run daily affairs, settle minor matters and advise the chieftain.</p>
+			<p class="indent"><b><i>Holdings.</i></b> Authority over almost everyone in the tribe; A fine home; The tribe’s goods and services, free of charge.</p>
+			<p class="indent"><b><i>Progression.</i></b> Serve the tribe wisely in times of trouble.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 108</i></p>
+		</description>
+		<sheet alt="Tribesperson, Rank 3: Elder">
+			<description>Holdings: Authority over almost everyone in the tribe; A fine home; The tribe’s goods and services, free of charge. To advance: serve the tribe wisely in times of trouble. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Rank 4: Chieftain" type="Background Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_BACKGROUND_FEATURE_TRIBESPERSON_RANK_4_CHIEFTAIN">
+		<compendium display="false" />
+		<description>
+			<p>You lead the tribe. Others may advise you, but your word is law, and you speak for your people when tribes band together.</p>
+			<p class="indent"><b><i>Holdings.</i></b> Counsel from your tribe’s elders, warlords and spiritual leaders; The final say in all tribal decisions and disputes, and complete authority over the tribe; The grandest house in the camp or village, where important meetings are held and dignitaries received.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 108</i></p>
+		</description>
+		<sheet alt="Tribesperson, Rank 4: Chieftain">
+			<description>Holdings: Counsel from your tribe’s elders, warlords and spiritual leaders; The final say in all tribal decisions and disputes, and complete authority over the tribe; The grandest house in the camp or village, where important meetings are held and dignitaries received. [GHPG]</description>
+		</sheet>
+	</element>
+</elements>

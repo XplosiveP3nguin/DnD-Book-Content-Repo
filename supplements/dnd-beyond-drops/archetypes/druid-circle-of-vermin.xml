@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Circle of Vermin</name>
+		<description>Personal-use content for D&amp;D Beyond Drops. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Circle of Vermin" type="Archetype" source="D&amp;D Beyond Drops" id="ID_DROPS_ARCHETYPE_DRUID_CIRCLE_OF_VERMIN">
+		<supports>Druid Subclass</supports>
+		<description>
+			<p class="flavor">Find Power in Pernicious Pests</p>
+			<p class="indent">These druids befriend and defend the small, unloved creatures that live under floors and inside walls, and they fight with a swarm at their side.</p>
+			<table><thead><tr><td>1d6</td><td>You are drawn to vermin because...</td></tr></thead><tr><td>1</td><td>They were the friends you grew up with on city streets.</td></tr><tr><td>2</td><td>You think many weak things beat a few strong ones.</td></tr><tr><td>3</td><td>People fear and misjudge you too.</td></tr><tr><td>4</td><td>Their variety fascinates you.</td></tr><tr><td>5</td><td>They quietly keep life and death in balance.</td></tr><tr><td>6</td><td>Wherever you go, a friend is never far away.</td></tr></table>
+			<div element="ID_DROPS_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_VERMIN_CIRCLE_OF_VERMIN_SPELLS" />
+			<div element="ID_DROPS_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_VERMIN_VERMIN_COMPANIONS" />
+			<div element="ID_DROPS_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_VERMIN_STRENGTHENED_SWARM" />
+			<div element="ID_DROPS_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_VERMIN_VERMIN_PROTECTORS" />
+			<div element="ID_DROPS_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_VERMIN_VERMIN_DOMINION" />
+			<p><i>Source: D&amp;D Beyond Drops, D&amp;D Beyond page</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_DROPS_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_VERMIN_CIRCLE_OF_VERMIN_SPELLS" level="3" />
+			<grant type="Archetype Feature" id="ID_DROPS_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_VERMIN_VERMIN_COMPANIONS" level="3" />
+			<grant type="Archetype Feature" id="ID_DROPS_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_VERMIN_STRENGTHENED_SWARM" level="6" />
+			<grant type="Archetype Feature" id="ID_DROPS_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_VERMIN_VERMIN_PROTECTORS" level="10" />
+			<grant type="Archetype Feature" id="ID_DROPS_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_VERMIN_VERMIN_DOMINION" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Circle of Vermin Spells" type="Archetype Feature" source="D&amp;D Beyond Drops" id="ID_DROPS_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_VERMIN_CIRCLE_OF_VERMIN_SPELLS">
+		<description>
+			<p>You always have these spells prepared once you reach the listed Druid levels.</p>
+			<table><thead><tr><td>Druid Level</td><td>Spells</td></tr></thead><tr><td>3</td><td><i>Animal Friendship, Animal Messenger, Expeditious Retreat, Pass without Trace</i></td></tr><tr><td>5</td><td><i>Conjure Animals, Fear</i></td></tr><tr><td>7</td><td><i>Conjure Vermin, Phantasmal Killer</i></td></tr><tr><td>9</td><td><i>Insect Plague, Yolande’s Regal Presence</i></td></tr></table>
+			<p><i>Source: D&amp;D Beyond Drops, D&amp;D Beyond page</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_ANIMAL_FRIENDSHIP" level="3" spellcasting="Druid" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_ANIMAL_MESSENGER" level="3" spellcasting="Druid" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_EXPEDITIOUS_RETREAT" level="3" spellcasting="Druid" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_PASS_WITHOUT_TRACE" level="3" spellcasting="Druid" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_CONJURE_ANIMALS" level="5" spellcasting="Druid" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_FEAR" level="5" spellcasting="Druid" />
+			<grant type="Spell" id="ID_DROPS_SPELL_CONJURE_VERMIN" level="7" spellcasting="Druid" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_PHANTASMAL_KILLER" level="7" spellcasting="Druid" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_INSECT_PLAGUE" level="9" spellcasting="Druid" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_YOLANDES_REGAL_PRESENCE" level="9" spellcasting="Druid" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Vermin Companions" type="Archetype Feature" source="D&amp;D Beyond Drops" id="ID_DROPS_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_VERMIN_VERMIN_COMPANIONS">
+		<description>
+			<p>When you cast <i>Find Familiar</i> with Wild Companion, your familiar can also take the form of a Swarm of Bats, Swarm of Piranhas, or Swarm of Rats. A swarm familiar gains these benefits.</p>
+			<p class="indent"><b><i>Biting Menace.</i></b> When the swarm ends its turn in another creature’s space, that creature takes 1d10 Piercing damage. You can exempt allies and other creatures.</p>
+			<p class="indent"><b><i>Underfoot.</i></b> A 5-foot Emanation around the swarm is Difficult Terrain for your enemies, unless the swarm is Incapacitated or its Speed is 0.</p>
+			<p><i>Source: D&amp;D Beyond Drops, D&amp;D Beyond page</i></p>
+		</description>
+		<sheet alt="Vermin Companions">
+			<description>Wild Companion can summon a Swarm of Bats, Piranhas, or Rats. A creature whose space it ends its turn in takes 1d10 Piercing damage (you can exempt creatures). A 5-ft. Emanation around it is Difficult Terrain for enemies. [DROPS]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 6: Strengthened Swarm" type="Archetype Feature" source="D&amp;D Beyond Drops" id="ID_DROPS_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_VERMIN_STRENGTHENED_SWARM">
+		<description>
+			<p>While your familiar has a swarm form, you gain these benefits.</p>
+			<p class="indent"><b><i>Greater Vigor.</i></b> When you summon it, its Hit Points and Hit Point maximum rise by three times your Druid level, and it adds your Wisdom modifier to its AC.</p>
+			<p class="indent"><b><i>Scamper.</i></b> You have a Climb Speed equal to your Speed, and can move along vertical surfaces and ceilings with your hands free.</p>
+			<p class="indent"><b><i>Vile Bites.</i></b> Each time Biting Menace deals damage, you choose whether it is Necrotic or its normal type.</p>
+			<p><i>Source: D&amp;D Beyond Drops, D&amp;D Beyond page</i></p>
+		</description>
+		<sheet alt="Strengthened Swarm">
+			<description>Your swarm familiar has +{{strengthened swarm:hp}} HP and +{{wisdom:modifier}} AC, and Biting Menace can deal Necrotic damage. While it is summoned, you have a Climb Speed equal to your Speed and can cross walls and ceilings hands-free. [DROPS]</description>
+		</sheet>
+		<rules>
+			<stat name="strengthened swarm:hp" value="level:druid" />
+			<stat name="strengthened swarm:hp" value="level:druid" />
+			<stat name="strengthened swarm:hp" value="level:druid" />
+		</rules>
+	</element>
+
+	<element name="Level 10: Vermin Protectors" type="Archetype Feature" source="D&amp;D Beyond Drops" id="ID_DROPS_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_VERMIN_VERMIN_PROTECTORS">
+		<description>
+			<p>As a Bonus Action, you surround yourself with spirits shaped like vermin in a 5-foot Emanation for 10 minutes. It ends early if you dismiss it (no action), use the feature again or are Incapacitated. This recharges on a Long Rest, or you can expend a use of Wild Shape to restore it (no action). While it lasts, you gain these benefits.</p>
+			<p class="indent"><b><i>Cloak of Scurrying Limbs.</i></b> You can Disengage and Dash as part of the Bonus Action that creates the Emanation, and later take both together as a Bonus Action.</p>
+			<p class="indent"><b><i>Infectious Bites.</i></b> When you hit a creature with a melee or ranged attack roll, or your swarm familiar deals damage with Biting Menace, you can make the target roll a Constitution save against your spell save DC. On a failure, it takes 1d8 Necrotic damage and is pushed 10 feet away from you.</p>
+			<p><i>Source: D&amp;D Beyond Drops, D&amp;D Beyond page</i></p>
+		</description>
+		<sheet alt="Vermin Protectors" action="Bonus Action" usage="1/Long Rest">
+			<description>Create a 5-ft. Emanation for 10 minutes, taking Disengage and Dash with it (and again later as a Bonus Action). When you hit with an attack roll or Biting Menace deals damage, the target makes a Constitution save (your spell save DC) or takes 1d8 Necrotic and is pushed 10 ft. Expend a Wild Shape use to restore this. [DROPS]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: Vermin Dominion" type="Archetype Feature" source="D&amp;D Beyond Drops" id="ID_DROPS_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_VERMIN_VERMIN_DOMINION">
+		<description>
+			<p>While your familiar has a swarm form, you gain these benefits.</p>
+			<p class="indent"><b><i>Biting Assault.</i></b> A target damaged by Biting Menace must succeed on a Strength save against your spell save DC or fall Prone.</p>
+			<p class="indent"><b><i>Swarm Defense.</i></b> While Vermin Protectors is active, you have Resistance to Bludgeoning, Piercing, and Slashing damage.</p>
+			<p><i>Source: D&amp;D Beyond Drops, D&amp;D Beyond page</i></p>
+		</description>
+		<sheet alt="Vermin Dominion">
+			<description>A target damaged by Biting Menace makes a Strength save (your spell save DC) or falls Prone. While Vermin Protectors is active, you have Resistance to Bludgeoning, Piercing, and Slashing damage. [DROPS]</description>
+		</sheet>
+	</element>
+</elements>

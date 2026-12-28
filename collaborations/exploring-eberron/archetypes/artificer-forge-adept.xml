@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Forge Adept</name>
+		<description>Personal-use content for Exploring Eberron. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Forge Adept" type="Archetype" source="Exploring Eberron" id="ID_EXE_ARCHETYPE_ARTIFICER_FORGE_ADEPT">
+		<supports>Artificer Specialist</supports>
+		<description>
+			<p class="flavor">The daashor of Dhakaan were the greatest weaponsmiths Khorvaire has known, and you carry on their craft.</p>
+			<p class="indent">You bind a piece of your spirit into a weapon, strengthen your allies’ arms, and fight in the front line.</p>
+			<div element="ID_EXE_ARCHETYPE_FEATURE_ARTIFICER_FORGE_ADEPT_TOOL_PROFICIENCY" />
+			<div element="ID_EXE_ARCHETYPE_FEATURE_ARTIFICER_FORGE_ADEPT_FORGE_ADEPT_SPELLS" />
+			<div element="ID_EXE_ARCHETYPE_FEATURE_ARTIFICER_FORGE_ADEPT_BATTLE_READY" />
+			<div element="ID_EXE_ARCHETYPE_FEATURE_ARTIFICER_FORGE_ADEPT_GHAALSHAARAT" />
+			<div element="ID_EXE_ARCHETYPE_FEATURE_ARTIFICER_FORGE_ADEPT_EXTRA_ATTACK" />
+			<div element="ID_EXE_ARCHETYPE_FEATURE_ARTIFICER_FORGE_ADEPT_RUNES_OF_WAR" />
+			<div element="ID_EXE_ARCHETYPE_FEATURE_ARTIFICER_FORGE_ADEPT_PERFECT_WEAPON" />
+			<p><i>Source: Exploring Eberron, PDF p. 215</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_EXE_ARCHETYPE_FEATURE_ARTIFICER_FORGE_ADEPT_TOOL_PROFICIENCY" level="3" />
+			<grant type="Archetype Feature" id="ID_EXE_ARCHETYPE_FEATURE_ARTIFICER_FORGE_ADEPT_FORGE_ADEPT_SPELLS" level="3" />
+			<grant type="Archetype Feature" id="ID_EXE_ARCHETYPE_FEATURE_ARTIFICER_FORGE_ADEPT_BATTLE_READY" level="3" />
+			<grant type="Archetype Feature" id="ID_EXE_ARCHETYPE_FEATURE_ARTIFICER_FORGE_ADEPT_GHAALSHAARAT" level="3" />
+			<grant type="Archetype Feature" id="ID_EXE_ARCHETYPE_FEATURE_ARTIFICER_FORGE_ADEPT_EXTRA_ATTACK" level="5" />
+			<grant type="Archetype Feature" id="ID_EXE_ARCHETYPE_FEATURE_ARTIFICER_FORGE_ADEPT_RUNES_OF_WAR" level="9" />
+			<grant type="Archetype Feature" id="ID_EXE_ARCHETYPE_FEATURE_ARTIFICER_FORGE_ADEPT_PERFECT_WEAPON" level="15" />
+		</rules>
+	</element>
+
+	<element name="Tool Proficiency" type="Archetype Feature" source="Exploring Eberron" id="ID_EXE_ARCHETYPE_FEATURE_ARTIFICER_FORGE_ADEPT_TOOL_PROFICIENCY">
+		<description>
+			<p>At 3rd level, you gain proficiency with smith’s tools. If you already have it, you gain proficiency with another type of artisan’s tools of your choice.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 215</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Proficiency" name="Tool Proficiency (Forge Adept)" supports="Artisan tools" default="ID_PROFICIENCY_TOOL_PROFICIENCY_SMITHS_TOOLS" />
+		</rules>
+	</element>
+
+	<element name="Forge Adept Spells" type="Archetype Feature" source="Exploring Eberron" id="ID_EXE_ARCHETYPE_FEATURE_ARTIFICER_FORGE_ADEPT_FORGE_ADEPT_SPELLS">
+		<description>
+			<p>From 3rd level, you always have the spells below prepared once you reach the listed artificer level. They are artificer spells for you and don’t count against the number you prepare.</p>
+			<table><thead><tr><td>Artificer Level</td><td>Spells</td></tr></thead><tr><td>3rd</td><td><i>armor of Agathys, shield of faith</i></td></tr><tr><td>5th</td><td><i>spiritual weapon, warding bond</i></td></tr><tr><td>9th</td><td><i>beacon of hope, remove curse</i></td></tr><tr><td>13th</td><td><i>death ward, fire shield</i></td></tr><tr><td>17th</td><td><i>banishing smite, wall of force</i></td></tr></table>
+			<p><i>Source: Exploring Eberron, PDF p. 215</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Spell" id="ID_PHB_SPELL_ARMOR_OF_AGATHYS" level="3" spellcasting="Artificer" prepared="true" />
+			<grant type="Spell" id="ID_PHB_SPELL_SHIELD_OF_FAITH" level="3" spellcasting="Artificer" prepared="true" />
+			<grant type="Spell" id="ID_PHB_SPELL_SPIRITUAL_WEAPON" level="5" spellcasting="Artificer" prepared="true" />
+			<grant type="Spell" id="ID_PHB_SPELL_WARDING_BOND" level="5" spellcasting="Artificer" prepared="true" />
+			<grant type="Spell" id="ID_PHB_SPELL_BEACON_OF_HOPE" level="9" spellcasting="Artificer" prepared="true" />
+			<grant type="Spell" id="ID_PHB_SPELL_REMOVE_CURSE" level="9" spellcasting="Artificer" prepared="true" />
+			<grant type="Spell" id="ID_PHB_SPELL_DEATH_WARD" level="13" spellcasting="Artificer" prepared="true" />
+			<grant type="Spell" id="ID_PHB_SPELL_FIRE_SHIELD" level="13" spellcasting="Artificer" prepared="true" />
+			<grant type="Spell" id="ID_PHB_SPELL_BANISHING_SMITE" level="17" spellcasting="Artificer" prepared="true" />
+			<grant type="Spell" id="ID_PHB_SPELL_WALL_OF_FORCE" level="17" spellcasting="Artificer" prepared="true" />
+		</rules>
+	</element>
+
+	<element name="Battle Ready" type="Archetype Feature" source="Exploring Eberron" id="ID_EXE_ARCHETYPE_FEATURE_ARTIFICER_FORGE_ADEPT_BATTLE_READY">
+		<description>
+			<p>At 3rd level, you gain proficiency with martial weapons. For attack and damage rolls with a magic weapon, Intelligence can replace Strength or Dexterity.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 215</i></p>
+		</description>
+		<sheet>
+			<description>When you attack with a magic weapon, you can use Intelligence instead of Strength or Dexterity for the attack and damage rolls. [EXE]</description>
+		</sheet>
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_WEAPON_PROFICIENCY_MARTIAL_WEAPONS" />
+		</rules>
+	</element>
+
+	<element name="Ghaal’shaarat" type="Archetype Feature" source="Exploring Eberron" id="ID_EXE_ARCHETYPE_FEATURE_ARTIFICER_FORGE_ADEPT_GHAALSHAARAT">
+		<description>
+			<p>From 3rd level, when you finish a long rest, you can touch a simple or martial melee weapon, magic or not, and make it your ghaal’shaarat (“mighty blade”). This works like an infusion but doesn’t count toward your number of infused items.</p>
+			<p class="indent">It is a magic weapon with a +1 bonus to attack and damage rolls, unless it already gives a higher bonus. The bonus becomes +2 at 8th level and +3 at 13th level. If the weapon has the thrown property, it returns to your hand right after a ranged attack.</p>
+			<p class="indent">The benefits last until the weapon is destroyed or you imbue another. For anyone else, it is just the original weapon.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 215</i></p>
+			<div class="reference"><div element="ID_EXE_MAGIC_ITEM_GHAALSHAARAT_PLUS_1" /><div element="ID_EXE_MAGIC_ITEM_GHAALSHAARAT_PLUS_2" /><div element="ID_EXE_MAGIC_ITEM_GHAALSHAARAT_PLUS_3" /></div>
+		</description>
+		<sheet>
+			<description>Your ghaal’shaarat (a simple or martial melee weapon, changed when you finish a long rest) is a magic weapon with +1 to attack and damage rolls, for you only. If it has the thrown property, it returns to your hand after a ranged attack. [EXE]</description>
+			<description level="8">Your ghaal’shaarat (a simple or martial melee weapon, changed when you finish a long rest) is a magic weapon with +2 to attack and damage rolls, for you only. If it has the thrown property, it returns to your hand after a ranged attack. [EXE]</description>
+			<description level="13">Your ghaal’shaarat (a simple or martial melee weapon, changed when you finish a long rest) is a magic weapon with +3 to attack and damage rolls, for you only. If it has the thrown property, it returns to your hand after a ranged attack. [EXE]</description>
+		</sheet>
+	</element>
+
+	<element name="Extra Attack" type="Archetype Feature" source="Exploring Eberron" id="ID_EXE_ARCHETYPE_FEATURE_ARTIFICER_FORGE_ADEPT_EXTRA_ATTACK">
+		<description>
+			<p>From 5th level, you can attack twice instead of once whenever you take the Attack action on your turn.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 215</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="extra attack:count" value="2" level="5" bonus="extra attack" />
+		</rules>
+	</element>
+
+	<element name="Runes of War" type="Archetype Feature" source="Exploring Eberron" id="ID_EXE_ARCHETYPE_FEATURE_ARTIFICER_FORGE_ADEPT_RUNES_OF_WAR">
+		<description>
+			<p>At 9th level, you can use an action to activate an aura in a 30-foot radius around you. It moves with you and lasts for 1 minute or until your concentration ends (as if on a spell). Choose acid, cold, fire, lightning or thunder when you activate it. Creatures you choose in the aura add 1d4 damage of that type to their weapon attack hits.</p>
+			<p class="indent">You can do this a number of times equal to your Intelligence modifier (minimum of once), and you regain all uses when you finish a long rest.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 215</i></p>
+		</description>
+		<sheet action="Action" usage="{{runes of war:usage}}/Long Rest">
+			<description>30-ft. aura for 1 minute (concentration). Choose acid, cold, fire, lightning or thunder: creatures of your choice in it deal +1d4 damage of that type when they hit with weapon attacks. [EXE]</description>
+		</sheet>
+		<rules>
+			<stat name="runes of war:usage" value="1" bonus="base" />
+			<stat name="runes of war:usage" value="intelligence:modifier" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Perfect Weapon" type="Archetype Feature" source="Exploring Eberron" id="ID_EXE_ARCHETYPE_FEATURE_ARTIFICER_FORGE_ADEPT_PERFECT_WEAPON">
+		<description>
+			<p>At 15th level, the first time you attack with your ghaal’shaarat on your turn, you can move some or all of its bonus to your Armor Class instead of using it on that turn’s attacks. For each 1 you take off its attack and damage rolls, you gain +1 AC. The AC bonus lasts until the start of your next turn, as long as you keep holding the weapon.</p>
+			<p class="indent">Also, when you finish a long rest, choose one benefit, which you have while holding your ghaal’shaarat until you finish your next long rest:</p>
+			<ul><li>You have resistance to psychic damage and can’t be charmed or frightened.</li><li>Choose acid, cold, fire, lightning or thunder. Your hits with the weapon deal an extra 1d6 damage of that type.</li></ul>
+			<p><i>Source: Exploring Eberron, PDF p. 216</i></p>
+		</description>
+		<sheet>
+			<description>On your first ghaal’shaarat attack of your turn, you can move any of its +3 bonus from attack and damage rolls (all attacks that turn) to your AC until the start of your next turn. After each long rest choose, while you hold it: resistance to psychic damage and immunity to being charmed or frightened; or +1d6 acid, cold, fire, lightning or thunder damage on its hits. [EXE]</description>
+		</sheet>
+	</element>
+</elements>

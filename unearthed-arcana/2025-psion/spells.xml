@@ -1,0 +1,366 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Spells</name>
+		<description>Personal-use content for Unearthed Arcana 2025: Psion. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Abi-Dalzim’s Horrid Wilting" type="Spell" source="Unearthed Arcana 2025: Psion" id="ID_UA25PSI_SPELL_ABI_DALZIMS_HORRID_WILTING">
+		<supports>Psion, Sorcerer, Wizard, Damaging Spell, Spell Saving Throw</supports>
+		<description>
+			<p>You wring the moisture out of everything in a 30-foot Cube centered on a point in range. Each creature there makes a Constitution save, taking 12d8 Necrotic damage on a failure or half as much on a success. Constructs succeed automatically, and Plant creatures fail automatically.</p>
+			<p class="indent">Nonmagical plants in the Cube that aren’t creatures die at once.</p>
+			<p><i>Source: Unearthed Arcana 2025: Psion, PDF p. 11</i></p>
+		</description>
+		<setters>
+			<set name="keywords">necromancy</set>
+			<set name="level">8</set>
+			<set name="school">Necromancy</set>
+			<set name="time">Action</set>
+			<set name="range">150 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a bit of sponge</set>
+			<set name="duration">Instantaneous</set>
+		</setters>
+	</element>
+
+	<element name="Bleeding Darkness" type="Spell" source="Unearthed Arcana 2025: Psion" id="ID_UA25PSI_SPELL_BLEEDING_DARKNESS">
+		<supports>Psion, Warlock, Wizard, Damaging Spell, Spell Saving Throw</supports>
+		<description>
+			<p>An inky void forms as a 10-foot-radius Sphere at a point above you that you can see in range. As you cast the spell, magical Darkness pours out of it, filling a 10-foot-radius, 40-foot-tall Cylinder below the Sphere until your next turn starts. The Cylinder is Difficult Terrain, and no light, even magical, can brighten it.</p>
+			<p class="indent">Each creature there when the Darkness appears must succeed on a Constitution save or take 3d8 Cold damage and be Blinded until its next turn ends. A creature also makes the save when it first enters the area on a turn or ends its turn there, but only once per turn.</p>
+			<p class="indent">For the duration, you can take a Magic action to slide the Sphere up to 20 feet horizontally and make it pour out Darkness again until your next turn starts.</p>
+			<p class="indent"><b><i>Using a Higher-Level Spell Slot.</i></b> The damage grows by 1d8 for each slot level above 3.</p>
+			<p><i>Source: Unearthed Arcana 2025: Psion, PDF p. 11</i></p>
+		</description>
+		<setters>
+			<set name="keywords">evocation</set>
+			<set name="level">3</set>
+			<set name="school">Evocation</set>
+			<set name="time">Action</set>
+			<set name="range">60 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a vial of rare ink worth 50+ GP</set>
+			<set name="isConcentration">true</set>
+			<set name="duration">Concentration, up to 1 minute</set>
+		</setters>
+	</element>
+
+	<element name="Ectoplasmic Trail" type="Spell" source="Unearthed Arcana 2025: Psion" id="ID_UA25PSI_SPELL_ECTOPLASMIC_TRAIL">
+		<supports>Psion, Warlock, Damaging Spell</supports>
+		<description>
+			<p>Spirits cloak you until your turn ends. You provoke no Opportunity Attacks by moving, and you can pass through occupied spaces as Difficult Terrain. If you finish the turn in one, you go back to the last unoccupied space you were in.</p>
+			<p class="indent">A creature whose space you enter while cloaked is coated in ectoplasm until the end of your next turn. Its Speed drops by 10 feet, and it takes 2d8 Necrotic damage at the start of its turn. A creature can be coated only once per turn.</p>
+			<p class="indent"><b><i>Using a Higher-Level Spell Slot.</i></b> While cloaked, your Speed grows by 10 feet for each slot level above 2.</p>
+			<p><i>Source: Unearthed Arcana 2025: Psion, PDF p. 11</i></p>
+		</description>
+		<setters>
+			<set name="keywords">necromancy</set>
+			<set name="level">2</set>
+			<set name="school">Necromancy</set>
+			<set name="time">Bonus Action</set>
+			<set name="range">Self</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="duration">Instantaneous</set>
+		</setters>
+	</element>
+
+	<element name="Ego Whip" type="Spell" source="Unearthed Arcana 2025: Psion" id="ID_UA25PSI_SPELL_EGO_WHIP">
+		<supports>Psion, Spell Saving Throw</supports>
+		<description>
+			<p>The triggering creature makes a Charisma save. On a failure, it subtracts 1d8 from the ability check or saving throw that triggered the spell.</p>
+			<p><i>Source: Unearthed Arcana 2025: Psion, PDF p. 11</i></p>
+		</description>
+		<setters>
+			<set name="keywords">enchantment</set>
+			<set name="level">2</set>
+			<set name="school">Enchantment</set>
+			<set name="time">Reaction, which you take when a creature you can see within 30 feet makes a Charisma-based ability check or saving throw</set>
+			<set name="range">120 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="duration">Instantaneous</set>
+		</setters>
+	</element>
+
+	<element name="Enemies Abound" type="Spell" source="Unearthed Arcana 2025: Psion" id="ID_UA25PSI_SPELL_ENEMIES_ABOUND">
+		<supports>Bard, Psion, Sorcerer, Warlock, Wizard, Spell Saving Throw</supports>
+		<description>
+			<p>One creature you can see in range must succeed on an Intelligence save or be Frightened for the duration. While Frightened this way, it can’t tell friend from foe:</p>
+			<p class="indent">It treats every creature it can see as an enemy, and it must make an Opportunity Attack whenever it can. When it picks a creature other than itself for an attack, spell, or other ability, it picks at random from those it can see in range.</p>
+			<p class="indent">It repeats the save each time it takes damage, ending the spell on a success.</p>
+			<p><i>Source: Unearthed Arcana 2025: Psion, PDF p. 12</i></p>
+		</description>
+		<setters>
+			<set name="keywords">enchantment</set>
+			<set name="level">3</set>
+			<set name="school">Enchantment</set>
+			<set name="time">Action</set>
+			<set name="range">120 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="isConcentration">true</set>
+			<set name="duration">Concentration, up to 1 minute</set>
+		</setters>
+	</element>
+
+	<element name="Intellect Fortress" type="Spell" source="Unearthed Arcana 2025: Psion" id="ID_UA25PSI_SPELL_INTELLECT_FORTRESS">
+		<supports>Artificer, Bard, Psion, Sorcerer, Warlock, Wizard</supports>
+		<description>
+			<p>One willing creature you can see in range has Resistance to Psychic damage and Advantage on Intelligence, Wisdom, and Charisma saves for the duration.</p>
+			<p class="indent"><b><i>Using a Higher-Level Spell Slot.</i></b> You can target one more creature for each slot level above 3.</p>
+			<p><i>Source: Unearthed Arcana 2025: Psion, PDF p. 12</i></p>
+		</description>
+		<setters>
+			<set name="keywords">abjuration</set>
+			<set name="level">3</set>
+			<set name="school">Abjuration</set>
+			<set name="time">Action</set>
+			<set name="range">30 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="isConcentration">true</set>
+			<set name="duration">Concentration, up to 1 hour</set>
+		</setters>
+	</element>
+
+	<element name="Life Inversion Field" type="Spell" source="Unearthed Arcana 2025: Psion" id="ID_UA25PSI_SPELL_LIFE_INVERSION_FIELD">
+		<supports>Cleric, Psion, Sorcerer, Damaging Spell, Spell Saving Throw</supports>
+		<description>
+			<p>You give off an aura in a 30-foot Emanation and regain 4d8 Hit Points as it appears.</p>
+			<p class="indent">Each time you regain Hit Points during the spell, you can make one creature you can see in the aura roll a Constitution save. On a failure, it takes Necrotic damage equal to half that healing (round up). No creature rolls this save more than once per turn.</p>
+			<p class="indent"><b><i>Using a Higher-Level Spell Slot.</i></b> The healing grows by 1d8 for each slot level above 4.</p>
+			<p><i>Source: Unearthed Arcana 2025: Psion, PDF p. 12</i></p>
+		</description>
+		<setters>
+			<set name="keywords">abjuration</set>
+			<set name="level">4</set>
+			<set name="school">Abjuration</set>
+			<set name="time">Action</set>
+			<set name="range">Self</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="isConcentration">true</set>
+			<set name="duration">Concentration, up to 1 minute</set>
+		</setters>
+	</element>
+
+	<element name="Life Siphon" type="Spell" source="Unearthed Arcana 2025: Psion" id="ID_UA25PSI_SPELL_LIFE_SIPHON">
+		<supports>Psion, Damaging Spell, Spell Attack</supports>
+		<description>
+			<p>You hurl an orb of psychic force, powered by your own vitality, at a creature you can see in range. Make a ranged spell attack. On a hit, it deals 1d10 Psychic damage, and you can expend one Hit Point Die to deal 1d10 more.</p>
+			<p class="indent"><b><i>Using a Higher-Level Spell Slot.</i></b> For each slot level above 1, the damage grows by 1d10 and you can expend one more Hit Point Die.</p>
+			<p><i>Source: Unearthed Arcana 2025: Psion, PDF p. 12</i></p>
+		</description>
+		<setters>
+			<set name="keywords">evocation</set>
+			<set name="level">1</set>
+			<set name="school">Evocation</set>
+			<set name="time">Action</set>
+			<set name="range">120 feet</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="duration">Instantaneous</set>
+		</setters>
+	</element>
+
+	<element name="Mental Prison" type="Spell" source="Unearthed Arcana 2025: Psion" id="ID_UA25PSI_SPELL_MENTAL_PRISON">
+		<supports>Bard, Psion, Sorcerer, Wizard, Damaging Spell, Spell Saving Throw</supports>
+		<description>
+			<p>You try to seal one creature you can see in range inside an imaginary cell. It makes an Intelligence save. On a success, it takes half of 8d10 Psychic damage and the spell ends. On a failure, it takes the full damage and is Charmed for the duration.</p>
+			<p class="indent">While Charmed, it is Restrained and believes its surroundings are deadly in a way you choose, such as fire, whirling blades, or snapping jaws. It can’t see or hear anything past the illusion. If it leaves the illusion, attacks through it in melee, or pushes any part of its body through it, it takes 5d10 Psychic damage and the spell ends.</p>
+			<p><i>Source: Unearthed Arcana 2025: Psion, PDF p. 13</i></p>
+		</description>
+		<setters>
+			<set name="keywords">illusion</set>
+			<set name="level">6</set>
+			<set name="school">Illusion</set>
+			<set name="time">Action</set>
+			<set name="range">60 feet</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="isConcentration">true</set>
+			<set name="duration">Concentration, up to 1 minute</set>
+		</setters>
+	</element>
+
+	<element name="Psionic Blast" type="Spell" source="Unearthed Arcana 2025: Psion" id="ID_UA25PSI_SPELL_PSIONIC_BLAST">
+		<supports>Psion, Wizard, Damaging Spell, Spell Saving Throw</supports>
+		<description>
+			<p>Psychic force bursts from you in a 60-foot Cone. Each creature in it makes an Intelligence save. On a failure, it takes 6d8 Psychic damage and is Stunned until your next turn starts. On a success, it takes only half the damage.</p>
+			<p class="indent"><b><i>Using a Higher-Level Spell Slot.</i></b> The damage grows by 1d8 for each slot level above 6.</p>
+			<p><i>Source: Unearthed Arcana 2025: Psion, PDF p. 13</i></p>
+		</description>
+		<setters>
+			<set name="keywords">evocation</set>
+			<set name="level">6</set>
+			<set name="school">Evocation</set>
+			<set name="time">Action</set>
+			<set name="range">Self</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">not specified in the playtest document</set>
+			<set name="duration">Instantaneous</set>
+		</setters>
+	</element>
+
+	<element name="Psychic Scream" type="Spell" source="Unearthed Arcana 2025: Psion" id="ID_UA25PSI_SPELL_PSYCHIC_SCREAM">
+		<supports>Bard, Psion, Sorcerer, Warlock, Damaging Spell, Spell Saving Throw</supports>
+		<description>
+			<p>Your mind lashes out at up to ten creatures you can see in range. Those with an Intelligence of 2 or lower are unaffected.</p>
+			<p class="indent">Each target makes an Intelligence save. On a failure, it takes 14d6 Psychic damage and is Stunned. On a success, it takes only half the damage. A target dropped to 0 Hit Points by this damage has its head explode, if it has one.</p>
+			<p class="indent">A Stunned target repeats the save at the end of each of its turns, ending the condition on itself on a success.</p>
+			<p><i>Source: Unearthed Arcana 2025: Psion, PDF p. 13</i></p>
+		</description>
+		<setters>
+			<set name="keywords">enchantment</set>
+			<set name="level">9</set>
+			<set name="school">Enchantment</set>
+			<set name="time">Action</set>
+			<set name="range">90 feet</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="duration">Instantaneous</set>
+		</setters>
+	</element>
+
+	<element name="Raulothim’s Psychic Lance" type="Spell" source="Unearthed Arcana 2025: Psion" id="ID_UA25PSI_SPELL_RAULOTHIMS_PSYCHIC_LANCE">
+		<supports>Bard, Psion, Sorcerer, Warlock, Wizard, Damaging Spell, Spell Saving Throw</supports>
+		<description>
+			<p>A gleaming psychic lance shoots from your forehead at a creature you can see in range. You can speak a creature’s name instead, but not a nickname, title, or alias. If that creature is in range, it becomes the target even if you can’t see it. If the name is wrong or the creature is out of range, the spell fails.</p>
+			<p class="indent">The target makes an Intelligence save. On a failure, it takes 7d6 Psychic damage and is Incapacitated until your next turn starts. On a success, it takes only half the damage.</p>
+			<p class="indent"><b><i>Using a Higher-Level Spell Slot.</i></b> The damage grows by 1d6 for each slot level above 4.</p>
+			<p><i>Source: Unearthed Arcana 2025: Psion, PDF p. 13</i></p>
+		</description>
+		<setters>
+			<set name="keywords">enchantment</set>
+			<set name="level">4</set>
+			<set name="school">Enchantment</set>
+			<set name="time">Action</set>
+			<set name="range">120 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="duration">Instantaneous</set>
+		</setters>
+	</element>
+
+	<element name="Summon Astral Entity" type="Spell" source="Unearthed Arcana 2025: Psion" id="ID_UA25PSI_SPELL_SUMMON_ASTRAL_ENTITY">
+		<supports>Psion, Sorcerer, Warlock, Wizard</supports>
+		<description>
+			<p>You call a psionic spirit to an unoccupied space you can see in range. It uses the <i>Psionic Spirit</i> stat block; choose Crystal Entity, Ectoplasmic Entity, or Ghostly Entity, which changes some of its details. It vanishes at 0 Hit Points or when the spell ends.</p>
+			<p class="indent">The spirit is an ally to you and your allies. It shares your Initiative, acting right after you, and follows your spoken commands (no action). With no orders, it Dodges and moves only to stay out of danger.</p>
+			<p class="indent"><b><i>Using a Higher-Level Spell Slot.</i></b> The spirit uses the slot’s level wherever its stat block mentions the spell’s level.</p>
+			<p><i>Source: Unearthed Arcana 2025: Psion, PDF p. 14</i></p>
+			<div class="reference"><div element="ID_UA25PSI_INFORMATION_PSIONIC_SPIRIT_STATBLOCK" /></div>
+		</description>
+		<setters>
+			<set name="keywords">conjuration</set>
+			<set name="level">3</set>
+			<set name="school">Conjuration</set>
+			<set name="time">Action</set>
+			<set name="range">90 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a gem or crystal worth 300+ GP</set>
+			<set name="isConcentration">true</set>
+			<set name="duration">Concentration, up to 1 hour</set>
+		</setters>
+		<rules>
+			<select type="Companion" name="Psionic Spirit (Summon Astral Entity)" supports="ID_UA25PSI_COMPANION_CRYSTAL_ENTITY|ID_UA25PSI_COMPANION_ECTOPLASMIC_ENTITY|ID_UA25PSI_COMPANION_GHOSTLY_ENTITY" optional="true" />
+		</rules>
+	</element>
+
+	<element name="Tasha’s Mind Whip" type="Spell" source="Unearthed Arcana 2025: Psion" id="ID_UA25PSI_SPELL_TASHAS_MIND_WHIP">
+		<supports>Psion, Sorcerer, Wizard, Damaging Spell, Spell Saving Throw</supports>
+		<description>
+			<p>You strike at the mind of one creature you can see in range. It makes an Intelligence save. On a success, it takes only half of 3d6 Psychic damage. On a failure, it takes all of it and can’t make Opportunity Attacks until its next turn ends. On that turn, it can move, take an action, or take a Bonus Action, but only one of them.</p>
+			<p class="indent"><b><i>Using a Higher-Level Spell Slot.</i></b> You can target one more creature for each slot level above 2.</p>
+			<p><i>Source: Unearthed Arcana 2025: Psion, PDF p. 15</i></p>
+		</description>
+		<setters>
+			<set name="keywords">enchantment</set>
+			<set name="level">2</set>
+			<set name="school">Enchantment</set>
+			<set name="time">Action</set>
+			<set name="range">90 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="duration">Instantaneous</set>
+		</setters>
+	</element>
+
+	<element name="Telekinetic Crush" type="Spell" source="Unearthed Arcana 2025: Psion" id="ID_UA25PSI_SPELL_TELEKINETIC_CRUSH">
+		<supports>Psion, Sorcerer, Warlock, Damaging Spell, Spell Saving Throw</supports>
+		<description>
+			<p>Telekinetic force bears down on a 30-foot Cube in range. Each creature there makes a Strength save. On a failure, it takes 5d6 Force damage and falls Prone. On a success, it takes only half the damage.</p>
+			<p class="indent"><b><i>Using a Higher-Level Spell Slot.</i></b> The damage grows by 1d6 for each slot level above 3.</p>
+			<p><i>Source: Unearthed Arcana 2025: Psion, PDF p. 15</i></p>
+		</description>
+		<setters>
+			<set name="keywords">transmutation</set>
+			<set name="level">3</set>
+			<set name="school">Transmutation</set>
+			<set name="time">Action</set>
+			<set name="range">120 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="duration">Instantaneous</set>
+		</setters>
+	</element>
+
+	<element name="Telekinetic Fling" type="Spell" source="Unearthed Arcana 2025: Psion" id="ID_UA25PSI_SPELL_TELEKINETIC_FLING">
+		<supports>Psion, Damaging Spell, Spell Attack</supports>
+		<description>
+			<p>Pick a nonmagical object of 1 to 5 pounds within 10 feet of you that nobody is wearing or carrying, and launch it at a creature in range. Make a ranged spell attack, dealing 1d10 Force damage on a hit. The object drops to the ground unharmed either way.</p>
+			<p class="indent"><b><i>Cantrip Upgrade.</i></b> The damage grows by 1d10 at levels 5 (2d10), 11 (3d10), and 17 (4d10).</p>
+			<p><i>Source: Unearthed Arcana 2025: Psion, PDF p. 15</i></p>
+		</description>
+		<setters>
+			<set name="keywords">evocation</set>
+			<set name="level">0</set>
+			<set name="school">Evocation</set>
+			<set name="time">Action</set>
+			<set name="range">60 feet</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="duration">Instantaneous</set>
+		</setters>
+	</element>
+
+	<element name="Thought Form" type="Spell" source="Unearthed Arcana 2025: Psion" id="ID_UA25PSI_SPELL_THOUGHT_FORM">
+		<supports>Psion</supports>
+		<description>
+			<p>You become a psionic spirit for the duration, with these benefits.</p>
+			<p class="indent"><b><i>Ghostly Form.</i></b> Poison damage, Psychic damage, and Exhaustion can’t affect you.</p>
+			<p class="indent"><b><i>Incorporeal Movement.</i></b> You can fly and hover, with a Fly Speed of 60 feet. You can pass through occupied spaces as Difficult Terrain, but ending your turn in one costs you 1d10 Force damage. If the spell ends while you are in one, you go back to the last unoccupied space you were in.</p>
+			<p class="indent"><b><i>Psionic Recharge.</i></b> As a Magic action, you can touch a creature, or yourself, and roll 1d6. It regains one spent spell slot of a level no higher than half the roll (round up). A creature that regains a slot this way can’t do so again until it finishes a Long Rest.</p>
+			<p><i>Source: Unearthed Arcana 2025: Psion, PDF p. 15</i></p>
+		</description>
+		<setters>
+			<set name="keywords">transmutation</set>
+			<set name="level">6</set>
+			<set name="school">Transmutation</set>
+			<set name="time">Bonus Action</set>
+			<set name="range">Self</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">brain matter in a vessel worth 500+ GP</set>
+			<set name="isConcentration">true</set>
+			<set name="duration">Concentration, up to 1 minute</set>
+		</setters>
+	</element>
+
+	<element name="Psionic Spirit" type="Information" source="Unearthed Arcana 2025: Psion" id="ID_UA25PSI_INFORMATION_PSIONIC_SPIRIT_STATBLOCK">
+		<description>
+			<p><em>Medium Aberration, Neutral</em></p>
+			<ul class="unstyled mb"><li><strong>AC</strong> 11 + the spell’s level, +2 (Crystal Entity only)</li><li><strong>HP</strong> 40 + 10 for each spell level above 3</li><li><strong>Speed</strong> 30 ft.; Fly 30 ft. (Ghostly Entity only)</li></ul>
+			<table style="text-align:center"><tr><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td></tr><tr><td><b>STR</b></td><td>16</td><td>+3</td><td>+3</td><td><b>DEX</b></td><td>12</td><td>+1</td><td>+1</td><td><b>CON</b></td><td>11</td><td>+0</td><td>+0</td></tr><tr><td><b>INT</b></td><td>16</td><td>+3</td><td>+3</td><td><b>WIS</b></td><td>12</td><td>+1</td><td>+1</td><td><b>CHA</b></td><td>10</td><td>+0</td><td>+0</td></tr></table>
+			<ul class="unstyled mb"><li><strong>Immunities</strong> Psychic</li><li><strong>Senses</strong> Darkvision 60 ft.; Passive Perception 11</li><li><strong>Languages</strong> Deep Speech, Telepathy 60 ft.</li><li><strong>CR</strong> None (XP 0; PB equals your Proficiency Bonus)</li></ul>
+			<p class="indent"><b><i>Trait: Incorporeal Passage (Ectoplasmic and Ghostly Only).</i></b> It can pass through creatures and objects as though they were Difficult Terrain. If it ends its turn inside one, it is pushed out to the nearest unoccupied space and takes 1d10 Force damage per 5 feet moved.</p>
+			<p class="indent"><b><i>Action: Multiattack.</i></b> The spirit makes attacks equal to half the spell’s level (round down).</p>
+			<p class="indent"><b><i>Action: Crystal Strike (Crystal Only).</i></b> Melee attack using your spell attack modifier, reach 5 ft. Hit: 1d10 + 3 + the spell’s level Piercing damage.</p>
+			<p class="indent"><b><i>Action: Ectoplasmic Splash (Ectoplasmic Only).</i></b> Ranged attack using your spell attack modifier, range 30 ft. Hit: 1d6 + 3 + the spell’s level Psychic damage. Hit or miss, the target and each creature in a 5-foot Emanation from it has its Speed reduced by 5 feet until its next turn ends.</p>
+			<p class="indent"><b><i>Action: Ephemeral Ray (Ghostly Only).</i></b> Ranged attack using your spell attack modifier, range 120 ft. Hit: 1d8 + 3 + the spell’s level Psychic damage.</p>
+			<p class="indent"><b><i>Reaction: Shard Swarm (Crystal Only).</i></b> When a melee attack roll hits it, the spirit halves that attack’s damage to it (round down). It can then teleport to an unoccupied space it can see within 30 feet.</p>
+			<p><i>Source: Unearthed Arcana 2025: Psion, PDF p. 14</i></p>
+		</description>
+	</element>
+</elements>

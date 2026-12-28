@@ -382,4 +382,163 @@
 			<select type="Ability Score Improvement" name="Ability Score Increase (Tactical Combatant)" supports="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_STRENGTH|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_DEXTERITY" />
 		</rules>
 	</element>
+
+	<element name="Elysium Diplomat" type="Feat" source="D&amp;D Beyond Drops" id="ID_DROPS_FEAT_ELYSIUM_DIPLOMAT">
+		<supports>General</supports>
+		<requirements>([character:4],ID_DROPS_FEAT_UPPER_PLANES_PACT)||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Level 4+, Upper Planes Pact Feat</prerequisite>
+		<description>
+			<p class="flavor">General Feat (Prerequisite: Level 4+, Upper Planes Pact Feat)</p>
+			<p class="indent">You gain the following benefits.</p>
+			<p class="indent"><b><i>Ability Score Increase.</i></b> Raise Intelligence, Wisdom, or Charisma by 1 (maximum 20).</p>
+			<p class="indent"><b><i>Celestial Communicator.</i></b> You learn two languages of your choice.</p>
+			<p class="indent"><b><i>Divine Calm.</i></b> A creature being Hostile toward you doesn’t give you Disadvantage on Charisma (Persuasion) checks to influence it.</p>
+			<p class="indent"><b><i>Quick Retreat.</i></b> When an enemy ends its turn within 5 feet of you, you can take a Reaction to move up to half your Speed without provoking Opportunity Attacks.</p>
+			<p><i>Source: D&amp;D Beyond Drops, D&amp;D Beyond page</i></p>
+		</description>
+		<sheet action="Reaction">
+			<description>When an enemy ends its turn within 5 ft. of you, move up to half your Speed without provoking Opportunity Attacks. A creature being Hostile doesn’t give you Disadvantage on Persuasion checks to influence it. [DROPS]</description>
+		</sheet>
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Increase (Elysium Diplomat)" supports="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_INTELLIGENCE|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_WISDOM|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_CHARISMA" />
+			<select type="Language" name="Language (Elysium Diplomat)" supports="Standard||Exotic" number="2" />
+		</rules>
+	</element>
+
+	<element name="Ysgardian Warrior" type="Feat" source="D&amp;D Beyond Drops" id="ID_DROPS_FEAT_YSGARDIAN_WARRIOR">
+		<supports>General</supports>
+		<requirements>([character:4],ID_DROPS_FEAT_UPPER_PLANES_PACT)||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Level 4+, Upper Planes Pact Feat</prerequisite>
+		<description>
+			<p class="flavor">General Feat (Prerequisite: Level 4+, Upper Planes Pact Feat)</p>
+			<p class="indent">You gain the following benefits.</p>
+			<p class="indent"><b><i>Ability Score Increase.</i></b> Raise Strength, Dexterity, or Constitution by 1 (maximum 20).</p>
+			<p class="indent"><b><i>Ysgardian Spirit.</i></b> When you become Bloodied, you have Advantage on the next attack roll you make before the end of your next turn. If it hits, you can add your Proficiency Bonus to the damage. This recharges on a Short or Long Rest.</p>
+			<p><i>Source: D&amp;D Beyond Drops, D&amp;D Beyond page</i></p>
+		</description>
+		<sheet usage="1/Short Rest">
+			<description>When you become Bloodied, your next attack roll before the end of your next turn has Advantage and, on a hit, can deal +{{proficiency}} damage. [DROPS]</description>
+		</sheet>
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Increase (Ysgardian Warrior)" supports="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_STRENGTH|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_DEXTERITY|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_CONSTITUTION" />
+		</rules>
+	</element>
+
+	<element name="Shadow Trapper" type="Feat" source="D&amp;D Beyond Drops" id="ID_DROPS_FEAT_SHADOW_TRAPPER">
+		<supports>General</supports>
+		<requirements>([character:4],ID_DROPS_FEAT_SHADOW_PACT)||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Level 4+, Shadow Pact Feat</prerequisite>
+		<description>
+			<p class="flavor">General Feat (Prerequisite: Level 4+, Shadow Pact Feat)</p>
+			<p class="indent">You gain the following benefits.</p>
+			<p class="indent"><b><i>Ability Score Increase.</i></b> Raise Strength or Wisdom by 1 (maximum 20).</p>
+			<p class="indent"><b><i>Dangerous Shroud.</i></b> You have Advantage on attack rolls against creatures inside your Shroud of Shadows Emanation.</p>
+			<p class="indent"><b><i>Sorrowful Embrace.</i></b> A creature Grappled by you must succeed on a Wisdom save at the start of its turn (DC 8 + your Proficiency Bonus + the modifier of the ability raised by this feat) or take Psychic damage equal to half your character level + that modifier.</p>
+			<p><i>Source: D&amp;D Beyond Drops, D&amp;D Beyond page</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Feat Feature" name="Ability Score Increase (Shadow Trapper)" supports="ID_DROPS_FEAT_FEATURE_SHADOW_TRAPPER_STRENGTH|ID_DROPS_FEAT_FEATURE_SHADOW_TRAPPER_WISDOM" />
+		</rules>
+	</element>
+
+	<element name="Strength" type="Feat Feature" source="D&amp;D Beyond Drops" id="ID_DROPS_FEAT_FEATURE_SHADOW_TRAPPER_STRENGTH">
+		<compendium display="false" />
+		<description>
+			<p>Your Strength increases by 1, and Sorrowful Embrace uses your Strength modifier.</p>
+			<p><i>Source: D&amp;D Beyond Drops, D&amp;D Beyond page</i></p>
+		</description>
+		<sheet alt="Shadow Trapper">
+			<description>A creature Grappled by you makes a DC {{shadow trapper:dc}} Wisdom save at the start of its turn or takes {{shadow trapper:damage}} Psychic damage. You have Advantage on attack rolls against creatures in your Shroud of Shadows. [DROPS]</description>
+		</sheet>
+		<rules>
+			<stat name="strength" value="1" alt="Shadow Trapper" />
+			<stat name="shadow trapper:dc" value="8" bonus="base" />
+			<stat name="shadow trapper:dc" value="proficiency" bonus="proficiency" />
+			<stat name="shadow trapper:dc" value="strength:modifier" bonus="ability" />
+			<stat name="shadow trapper:damage" value="level:half" bonus="base" />
+			<stat name="shadow trapper:damage" value="strength:modifier" bonus="ability" />
+		</rules>
+	</element>
+
+	<element name="Wisdom" type="Feat Feature" source="D&amp;D Beyond Drops" id="ID_DROPS_FEAT_FEATURE_SHADOW_TRAPPER_WISDOM">
+		<compendium display="false" />
+		<description>
+			<p>Your Wisdom increases by 1, and Sorrowful Embrace uses your Wisdom modifier.</p>
+			<p><i>Source: D&amp;D Beyond Drops, D&amp;D Beyond page</i></p>
+		</description>
+		<sheet alt="Shadow Trapper">
+			<description>A creature Grappled by you makes a DC {{shadow trapper:dc}} Wisdom save at the start of its turn or takes {{shadow trapper:damage}} Psychic damage. You have Advantage on attack rolls against creatures in your Shroud of Shadows. [DROPS]</description>
+		</sheet>
+		<rules>
+			<stat name="wisdom" value="1" alt="Shadow Trapper" />
+			<stat name="shadow trapper:dc" value="8" bonus="base" />
+			<stat name="shadow trapper:dc" value="proficiency" bonus="proficiency" />
+			<stat name="shadow trapper:dc" value="wisdom:modifier" bonus="ability" />
+			<stat name="shadow trapper:damage" value="level:half" bonus="base" />
+			<stat name="shadow trapper:damage" value="wisdom:modifier" bonus="ability" />
+		</rules>
+	</element>
+
+	<element name="Shadow Weaver" type="Feat" source="D&amp;D Beyond Drops" id="ID_DROPS_FEAT_SHADOW_WEAVER">
+		<supports>General</supports>
+		<requirements>([character:4],ID_DROPS_FEAT_SHADOW_PACT)||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Level 4+, Shadow Pact Feat</prerequisite>
+		<description>
+			<p class="flavor">General Feat (Prerequisite: Level 4+, Shadow Pact Feat)</p>
+			<p class="indent">You gain the following benefits.</p>
+			<p class="indent"><b><i>Ability Score Increase.</i></b> Raise Intelligence, Wisdom, or Charisma by 1 (maximum 20).</p>
+			<p class="indent"><b><i>Create Shadow.</i></b> You always have <i>Darkness</i> prepared. You can cast it without a spell slot once per Long Rest, as well as with slots you have. The ability raised by this feat is your spellcasting ability for it. When you cast it, choose a number of creatures you can see equal to your Proficiency Bonus. You and they can see normally in that magical Darkness.</p>
+			<p class="indent"><b><i>Manipulate Shadow.</i></b> As a Bonus Action, you can grow or shrink the radius of a <i>Darkness</i> spell you cast by 5 feet (minimum 5 feet, maximum 25 feet), or move its area to a space within 60 feet of you.</p>
+			<p><i>Source: D&amp;D Beyond Drops, D&amp;D Beyond page</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_DARKNESS" /></div>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Feat Feature" name="Ability Score Increase (Shadow Weaver)" supports="ID_DROPS_FEAT_FEATURE_SHADOW_WEAVER_INTELLIGENCE|ID_DROPS_FEAT_FEATURE_SHADOW_WEAVER_WISDOM|ID_DROPS_FEAT_FEATURE_SHADOW_WEAVER_CHARISMA" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_DARKNESS" />
+		</rules>
+	</element>
+
+	<element name="Intelligence" type="Feat Feature" source="D&amp;D Beyond Drops" id="ID_DROPS_FEAT_FEATURE_SHADOW_WEAVER_INTELLIGENCE">
+		<compendium display="false" />
+		<description>
+			<p>Your Intelligence increases by 1, and it is your spellcasting ability for this feat’s spell.</p>
+			<p><i>Source: D&amp;D Beyond Drops, D&amp;D Beyond page</i></p>
+		</description>
+		<sheet alt="Shadow Weaver" action="Bonus Action">
+			<description>Change the radius of your Darkness spell by 5 ft. (5 to 25 ft.) or move it to a space within 60 ft. You and up to {{proficiency}} creatures can see through it. Cast Darkness once per Long Rest without a slot (Intelligence). [DROPS]</description>
+		</sheet>
+		<rules>
+			<stat name="intelligence" value="1" alt="Shadow Weaver" />
+		</rules>
+	</element>
+
+	<element name="Wisdom" type="Feat Feature" source="D&amp;D Beyond Drops" id="ID_DROPS_FEAT_FEATURE_SHADOW_WEAVER_WISDOM">
+		<compendium display="false" />
+		<description>
+			<p>Your Wisdom increases by 1, and it is your spellcasting ability for this feat’s spell.</p>
+			<p><i>Source: D&amp;D Beyond Drops, D&amp;D Beyond page</i></p>
+		</description>
+		<sheet alt="Shadow Weaver" action="Bonus Action">
+			<description>Change the radius of your Darkness spell by 5 ft. (5 to 25 ft.) or move it to a space within 60 ft. You and up to {{proficiency}} creatures can see through it. Cast Darkness once per Long Rest without a slot (Wisdom). [DROPS]</description>
+		</sheet>
+		<rules>
+			<stat name="wisdom" value="1" alt="Shadow Weaver" />
+		</rules>
+	</element>
+
+	<element name="Charisma" type="Feat Feature" source="D&amp;D Beyond Drops" id="ID_DROPS_FEAT_FEATURE_SHADOW_WEAVER_CHARISMA">
+		<compendium display="false" />
+		<description>
+			<p>Your Charisma increases by 1, and it is your spellcasting ability for this feat’s spell.</p>
+			<p><i>Source: D&amp;D Beyond Drops, D&amp;D Beyond page</i></p>
+		</description>
+		<sheet alt="Shadow Weaver" action="Bonus Action">
+			<description>Change the radius of your Darkness spell by 5 ft. (5 to 25 ft.) or move it to a space within 60 ft. You and up to {{proficiency}} creatures can see through it. Cast Darkness once per Long Rest without a slot (Charisma). [DROPS]</description>
+		</sheet>
+		<rules>
+			<stat name="charisma" value="1" alt="Shadow Weaver" />
+		</rules>
+	</element>
 </elements>

@@ -1,0 +1,248 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Companions</name>
+		<description>Personal-use content for Unearthed Arcana 2025: Psion. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Crystal Entity" type="Companion" source="Unearthed Arcana 2025: Psion" id="ID_UA25PSI_COMPANION_CRYSTAL_ENTITY">
+		<compendium display="false" />
+		<description>
+			<p><i>Source: Unearthed Arcana 2025: Psion, PDF p. 14</i></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">Aberration</set>
+			<set name="alignment">Neutral</set>
+			<set name="ac">16</set>
+			<set name="hp">40</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">16</set>
+			<set name="dexterity">12</set>
+			<set name="constitution">11</set>
+			<set name="intelligence">16</set>
+			<set name="wisdom">12</set>
+			<set name="charisma">10</set>
+			<set name="immunities">Psychic</set>
+			<set name="senses">Darkvision 60 ft.; Passive Perception 11</set>
+			<set name="languages">Deep Speech, Telepathy 60 ft.</set>
+			<set name="challenge">—</set>
+			<set name="traits">ID_UA25PSI_COMPANION_TRAIT_CRYSTAL_ENTITY_SPELL_LEVEL</set>
+			<set name="actions">ID_UA25PSI_COMPANION_ACTION_CRYSTAL_ENTITY_MULTIATTACK,ID_UA25PSI_COMPANION_ACTION_CRYSTAL_ENTITY_CRYSTAL_STRIKE</set>
+			<set name="reactions">ID_UA25PSI_COMPANION_REACTION_CRYSTAL_ENTITY_SHARD_SWARM</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="16" bonus="base" />
+			<stat name="companion:hp:max" value="40" bonus="base" />
+			<stat name="companion:speed" value="30" bonus="base" />
+			<stat name="companion:proficiency" value="proficiency" bonus="base" />
+			<stat name="companion:proficiency" value="-2" bonus="base companion PB removal" />
+			<grant type="Companion Trait" id="ID_UA25PSI_COMPANION_TRAIT_CRYSTAL_ENTITY_SPELL_LEVEL" />
+		</rules>
+	</element>
+
+	<element name="Spell Level" type="Companion Trait" source="Unearthed Arcana 2025: Psion" id="ID_UA25PSI_COMPANION_TRAIT_CRYSTAL_ENTITY_SPELL_LEVEL">
+		<compendium display="false" />
+		<description>
+			<p>These statistics are for a level 3 slot. For each slot level above 3, add 1 to AC and 10 to Hit Points.</p>
+			<p><i>Source: Unearthed Arcana 2025: Psion, PDF p. 14</i></p>
+		</description>
+		<sheet>
+			<description>These statistics are for a level 3 slot. For each slot level above 3, add 1 to AC and 10 to Hit Points. [UA25PSI]</description>
+		</sheet>
+	</element>
+
+	<element name="Multiattack" type="Companion Action" source="Unearthed Arcana 2025: Psion" id="ID_UA25PSI_COMPANION_ACTION_CRYSTAL_ENTITY_MULTIATTACK">
+		<compendium display="false" />
+		<description>
+			<p>The spirit makes attacks equal to half the spell’s level (round down).</p>
+			<p><i>Source: Unearthed Arcana 2025: Psion, PDF p. 14</i></p>
+		</description>
+		<sheet>
+			<description>The spirit makes attacks equal to half the spell’s level (round down). [UA25PSI]</description>
+		</sheet>
+	</element>
+
+	<element name="Crystal Strike" type="Companion Action" source="Unearthed Arcana 2025: Psion" id="ID_UA25PSI_COMPANION_ACTION_CRYSTAL_ENTITY_CRYSTAL_STRIKE">
+		<compendium display="false" />
+		<description>
+			<p>Melee, your spell attack modifier, reach 5 ft. Hit: 1d10 + 3 + the spell’s level Piercing damage.</p>
+			<p><i>Source: Unearthed Arcana 2025: Psion, PDF p. 14</i></p>
+		</description>
+		<sheet>
+			<description>Melee, your spell attack modifier, reach 5 ft. Hit: 1d10 + 3 + the spell’s level Piercing damage. [UA25PSI]</description>
+		</sheet>
+	</element>
+
+	<element name="Shard Swarm" type="Companion Reaction" source="Unearthed Arcana 2025: Psion" id="ID_UA25PSI_COMPANION_REACTION_CRYSTAL_ENTITY_SHARD_SWARM">
+		<compendium display="false" />
+		<description>
+			<p>When a melee attack roll hits it, the spirit halves that attack’s damage to it (round down). It can then teleport to an unoccupied space it can see within 30 feet.</p>
+			<p><i>Source: Unearthed Arcana 2025: Psion, PDF p. 14</i></p>
+		</description>
+		<sheet>
+			<description>When a melee attack roll hits it, the spirit halves that attack’s damage to it (round down). It can then teleport to an unoccupied space it can see within 30 feet. [UA25PSI]</description>
+		</sheet>
+	</element>
+
+	<element name="Ectoplasmic Entity" type="Companion" source="Unearthed Arcana 2025: Psion" id="ID_UA25PSI_COMPANION_ECTOPLASMIC_ENTITY">
+		<compendium display="false" />
+		<description>
+			<p><i>Source: Unearthed Arcana 2025: Psion, PDF p. 14</i></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">Aberration</set>
+			<set name="alignment">Neutral</set>
+			<set name="ac">14</set>
+			<set name="hp">40</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">16</set>
+			<set name="dexterity">12</set>
+			<set name="constitution">11</set>
+			<set name="intelligence">16</set>
+			<set name="wisdom">12</set>
+			<set name="charisma">10</set>
+			<set name="immunities">Psychic</set>
+			<set name="senses">Darkvision 60 ft.; Passive Perception 11</set>
+			<set name="languages">Deep Speech, Telepathy 60 ft.</set>
+			<set name="challenge">—</set>
+			<set name="traits">ID_UA25PSI_COMPANION_TRAIT_ECTOPLASMIC_ENTITY_SPELL_LEVEL,ID_UA25PSI_COMPANION_TRAIT_ECTOPLASMIC_ENTITY_INCORPOREAL_PASSAGE</set>
+			<set name="actions">ID_UA25PSI_COMPANION_ACTION_ECTOPLASMIC_ENTITY_MULTIATTACK,ID_UA25PSI_COMPANION_ACTION_ECTOPLASMIC_ENTITY_ECTOPLASMIC_SPLASH</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="14" bonus="base" />
+			<stat name="companion:hp:max" value="40" bonus="base" />
+			<stat name="companion:speed" value="30" bonus="base" />
+			<stat name="companion:proficiency" value="proficiency" bonus="base" />
+			<stat name="companion:proficiency" value="-2" bonus="base companion PB removal" />
+			<grant type="Companion Trait" id="ID_UA25PSI_COMPANION_TRAIT_ECTOPLASMIC_ENTITY_SPELL_LEVEL" />
+			<grant type="Companion Trait" id="ID_UA25PSI_COMPANION_TRAIT_ECTOPLASMIC_ENTITY_INCORPOREAL_PASSAGE" />
+		</rules>
+	</element>
+
+	<element name="Spell Level" type="Companion Trait" source="Unearthed Arcana 2025: Psion" id="ID_UA25PSI_COMPANION_TRAIT_ECTOPLASMIC_ENTITY_SPELL_LEVEL">
+		<compendium display="false" />
+		<description>
+			<p>These statistics are for a level 3 slot. For each slot level above 3, add 1 to AC and 10 to Hit Points.</p>
+			<p><i>Source: Unearthed Arcana 2025: Psion, PDF p. 14</i></p>
+		</description>
+		<sheet>
+			<description>These statistics are for a level 3 slot. For each slot level above 3, add 1 to AC and 10 to Hit Points. [UA25PSI]</description>
+		</sheet>
+	</element>
+
+	<element name="Multiattack" type="Companion Action" source="Unearthed Arcana 2025: Psion" id="ID_UA25PSI_COMPANION_ACTION_ECTOPLASMIC_ENTITY_MULTIATTACK">
+		<compendium display="false" />
+		<description>
+			<p>The spirit makes attacks equal to half the spell’s level (round down).</p>
+			<p><i>Source: Unearthed Arcana 2025: Psion, PDF p. 14</i></p>
+		</description>
+		<sheet>
+			<description>The spirit makes attacks equal to half the spell’s level (round down). [UA25PSI]</description>
+		</sheet>
+	</element>
+
+	<element name="Incorporeal Passage" type="Companion Trait" source="Unearthed Arcana 2025: Psion" id="ID_UA25PSI_COMPANION_TRAIT_ECTOPLASMIC_ENTITY_INCORPOREAL_PASSAGE">
+		<compendium display="false" />
+		<description>
+			<p>It can pass through creatures and objects as though they were Difficult Terrain. If it ends its turn inside one, it is pushed out to the nearest unoccupied space and takes 1d10 Force damage per 5 feet moved.</p>
+			<p><i>Source: Unearthed Arcana 2025: Psion, PDF p. 14</i></p>
+		</description>
+		<sheet>
+			<description>It can pass through creatures and objects as though they were Difficult Terrain. If it ends its turn inside one, it is pushed out to the nearest unoccupied space and takes 1d10 Force damage per 5 feet moved. [UA25PSI]</description>
+		</sheet>
+	</element>
+
+	<element name="Ectoplasmic Splash" type="Companion Action" source="Unearthed Arcana 2025: Psion" id="ID_UA25PSI_COMPANION_ACTION_ECTOPLASMIC_ENTITY_ECTOPLASMIC_SPLASH">
+		<compendium display="false" />
+		<description>
+			<p>Ranged, your spell attack modifier, range 30 ft. Hit: 1d6 + 3 + the spell’s level Psychic damage. Hit or miss, the target and each creature in a 5-foot Emanation from it has its Speed reduced by 5 feet until its next turn ends.</p>
+			<p><i>Source: Unearthed Arcana 2025: Psion, PDF p. 14</i></p>
+		</description>
+		<sheet>
+			<description>Ranged, your spell attack modifier, range 30 ft. Hit: 1d6 + 3 + the spell’s level Psychic damage. Hit or miss, the target and each creature in a 5-foot Emanation from it has its Speed reduced by 5 feet until its next turn ends. [UA25PSI]</description>
+		</sheet>
+	</element>
+
+	<element name="Ghostly Entity" type="Companion" source="Unearthed Arcana 2025: Psion" id="ID_UA25PSI_COMPANION_GHOSTLY_ENTITY">
+		<compendium display="false" />
+		<description>
+			<p><i>Source: Unearthed Arcana 2025: Psion, PDF p. 14</i></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">Aberration</set>
+			<set name="alignment">Neutral</set>
+			<set name="ac">14</set>
+			<set name="hp">40</set>
+			<set name="speed">30 ft., Fly 30 ft.</set>
+			<set name="strength">16</set>
+			<set name="dexterity">12</set>
+			<set name="constitution">11</set>
+			<set name="intelligence">16</set>
+			<set name="wisdom">12</set>
+			<set name="charisma">10</set>
+			<set name="immunities">Psychic</set>
+			<set name="senses">Darkvision 60 ft.; Passive Perception 11</set>
+			<set name="languages">Deep Speech, Telepathy 60 ft.</set>
+			<set name="challenge">—</set>
+			<set name="traits">ID_UA25PSI_COMPANION_TRAIT_GHOSTLY_ENTITY_SPELL_LEVEL,ID_UA25PSI_COMPANION_TRAIT_GHOSTLY_ENTITY_INCORPOREAL_PASSAGE</set>
+			<set name="actions">ID_UA25PSI_COMPANION_ACTION_GHOSTLY_ENTITY_MULTIATTACK,ID_UA25PSI_COMPANION_ACTION_GHOSTLY_ENTITY_EPHEMERAL_RAY</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="14" bonus="base" />
+			<stat name="companion:hp:max" value="40" bonus="base" />
+			<stat name="companion:speed" value="30" bonus="base" />
+			<stat name="companion:speed:fly" value="30" bonus="base" />
+			<stat name="companion:proficiency" value="proficiency" bonus="base" />
+			<stat name="companion:proficiency" value="-2" bonus="base companion PB removal" />
+			<grant type="Companion Trait" id="ID_UA25PSI_COMPANION_TRAIT_GHOSTLY_ENTITY_SPELL_LEVEL" />
+			<grant type="Companion Trait" id="ID_UA25PSI_COMPANION_TRAIT_GHOSTLY_ENTITY_INCORPOREAL_PASSAGE" />
+		</rules>
+	</element>
+
+	<element name="Spell Level" type="Companion Trait" source="Unearthed Arcana 2025: Psion" id="ID_UA25PSI_COMPANION_TRAIT_GHOSTLY_ENTITY_SPELL_LEVEL">
+		<compendium display="false" />
+		<description>
+			<p>These statistics are for a level 3 slot. For each slot level above 3, add 1 to AC and 10 to Hit Points.</p>
+			<p><i>Source: Unearthed Arcana 2025: Psion, PDF p. 14</i></p>
+		</description>
+		<sheet>
+			<description>These statistics are for a level 3 slot. For each slot level above 3, add 1 to AC and 10 to Hit Points. [UA25PSI]</description>
+		</sheet>
+	</element>
+
+	<element name="Multiattack" type="Companion Action" source="Unearthed Arcana 2025: Psion" id="ID_UA25PSI_COMPANION_ACTION_GHOSTLY_ENTITY_MULTIATTACK">
+		<compendium display="false" />
+		<description>
+			<p>The spirit makes attacks equal to half the spell’s level (round down).</p>
+			<p><i>Source: Unearthed Arcana 2025: Psion, PDF p. 14</i></p>
+		</description>
+		<sheet>
+			<description>The spirit makes attacks equal to half the spell’s level (round down). [UA25PSI]</description>
+		</sheet>
+	</element>
+
+	<element name="Incorporeal Passage" type="Companion Trait" source="Unearthed Arcana 2025: Psion" id="ID_UA25PSI_COMPANION_TRAIT_GHOSTLY_ENTITY_INCORPOREAL_PASSAGE">
+		<compendium display="false" />
+		<description>
+			<p>It can pass through creatures and objects as though they were Difficult Terrain. If it ends its turn inside one, it is pushed out to the nearest unoccupied space and takes 1d10 Force damage per 5 feet moved.</p>
+			<p><i>Source: Unearthed Arcana 2025: Psion, PDF p. 14</i></p>
+		</description>
+		<sheet>
+			<description>It can pass through creatures and objects as though they were Difficult Terrain. If it ends its turn inside one, it is pushed out to the nearest unoccupied space and takes 1d10 Force damage per 5 feet moved. [UA25PSI]</description>
+		</sheet>
+	</element>
+
+	<element name="Ephemeral Ray" type="Companion Action" source="Unearthed Arcana 2025: Psion" id="ID_UA25PSI_COMPANION_ACTION_GHOSTLY_ENTITY_EPHEMERAL_RAY">
+		<compendium display="false" />
+		<description>
+			<p>Ranged, your spell attack modifier, range 120 ft. Hit: 1d8 + 3 + the spell’s level Psychic damage.</p>
+			<p><i>Source: Unearthed Arcana 2025: Psion, PDF p. 14</i></p>
+		</description>
+		<sheet>
+			<description>Ranged, your spell attack modifier, range 120 ft. Hit: 1d8 + 3 + the spell’s level Psychic damage. [UA25PSI]</description>
+		</sheet>
+	</element>
+</elements>

@@ -1,0 +1,211 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Magic Items</name>
+		<description>Personal-use content for Exploring Eberron. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Battle Rod" type="Magic Item" source="Exploring Eberron" id="ID_EXE_MAGIC_ITEM_BATTLE_ROD">
+		<description>
+			<p>A shorter rival to the <i>war staff</i>, popular with wandslingers. Any spellcaster who can use a rod as a spellcasting focus can use it as one.</p>
+			<p class="indent">While you hold it in two hands, you can cast cantrips with it at up to twice their normal range. When you cast a cantrip beyond its normal range, your attack rolls have disadvantage and other creatures have advantage on saves against it. For example, <i>fire bolt</i> reaches 240 feet, with disadvantage beyond 120 feet.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 222</i></p>
+		</description>
+		<sheet>
+			<description>Held in two hands: cast cantrips at up to twice normal range, but beyond normal range your attacks have disadvantage and targets have advantage on saves. [EXE]</description>
+		</sheet>
+		<setters>
+			<set name="category">Rods</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="weight" lb="2">2 lb.</set>
+			<set name="type">Rod</set>
+			<set name="rarity">Common</set>
+			<set name="slot">onehand</set>
+		</setters>
+	</element>
+
+	<element name="Charlatan’s Gloves" type="Magic Item" source="Exploring Eberron" id="ID_EXE_MAGIC_ITEM_CHARLATANS_GLOVES">
+		<description>
+			<p>While wearing these gloves, you can use an action to create an illusory image that fits in your palm. It lasts for 1 minute or until your concentration ends (as if on a spell). It can’t make sound, light, smell or any other sensory effect, and things pass through it, which reveals it as an illusion.</p>
+			<p class="indent">A creature that uses its action to examine the image can recognize it with an Intelligence (Investigation) check contested by your Charisma (Deception) check. The image then becomes faint to it.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 222</i></p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Common</set>
+			<set name="slot">hands</set>
+		</setters>
+	</element>
+
+	<element name="Drybrooch" type="Magic Item" source="Exploring Eberron" id="ID_EXE_MAGIC_ITEM_DRYBROOCH">
+		<description>
+			<p>While holding or wearing this brooch, you can use an action to summon or dismiss a dome of energy just over your head. It repels moderate amounts of rain, snow, bird droppings and similar nuisances, but gives no protection against attacks or harsh environmental hazards.</p>
+			<p class="indent">The field is usually silvery and translucent. Costlier models show illusions, such as a sunny sky.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 222</i></p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Common</set>
+			<set name="slot">misc</set>
+		</setters>
+	</element>
+
+	<element name="Duster" type="Magic Item" source="Exploring Eberron" id="ID_EXE_MAGIC_ITEM_DUSTER">
+		<description>
+			<p>While holding this wand, you can use an action to instantly clean dirt and grime from an area within 10 feet of you, no larger than 1 cubic foot.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 222</i></p>
+		</description>
+		<setters>
+			<set name="category">Wands</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="weight" lb="1">1 lb.</set>
+			<set name="type">Wand</set>
+			<set name="rarity">Common</set>
+			<set name="slot">onehand</set>
+		</setters>
+	</element>
+
+	<element name="Staff of Cleansing" type="Magic Item" source="Exploring Eberron" id="ID_EXE_MAGIC_ITEM_STAFF_OF_CLEANSING">
+		<description>
+			<p>A two-handed variation of the <i>duster</i>. With a single action, it cleans dirt and grime from a five-foot cube.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 222</i></p>
+		</description>
+		<setters>
+			<set name="category">Staffs</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="weight" lb="4">4 lb.</set>
+			<set name="type">Staff</set>
+			<set name="rarity">Common</set>
+			<set name="slot">twohand</set>
+		</setters>
+	</element>
+
+	<element name="Bright Basin" type="Magic Item" source="Exploring Eberron" id="ID_EXE_MAGIC_ITEM_BRIGHT_BASIN">
+		<description>
+			<p>A variation of the <i>duster</i>. It cleans clothing and cloth objects placed in it.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 222</i></p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Common</set>
+			<set name="slot">misc</set>
+		</setters>
+	</element>
+
+	<element name="Integrated Tool" type="Magic Item" source="Exploring Eberron" id="ID_EXE_MAGIC_ITEM_INTEGRATED_TOOL">
+		<description>
+			<p>This tool attaches to a warforged’s body. It works as one of these tools weighing 10 pounds or less: an artisan’s tool, forgery kit, herbalism kit, poisoner’s kit, thieves’ tools or musical instrument.</p>
+			<p class="indent">You must incorporate it before you can use it. Attaching or removing it takes 1 hour of contact, which can be during a short or long rest. While you live, it can’t be removed against your will. You need a free hand to use it, and you can have only one attached at a time.</p>
+			<p class="indent">Only a warforged can use it. It doesn’t require attunement.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 222</i></p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="type" addition="warforged only">Wondrous Item</set>
+			<set name="rarity">Common</set>
+			<set name="slot">misc</set>
+		</setters>
+	</element>
+
+	<element name="Lamplighter" type="Magic Item" source="Exploring Eberron" id="ID_EXE_MAGIC_ITEM_LAMPLIGHTER">
+		<description>
+			<p>While holding this wand, you can use an action to instantly light or put out a candle, torch, small campfire or similar flame within 10 feet of you.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 222</i></p>
+		</description>
+		<setters>
+			<set name="category">Wands</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="weight" lb="1">1 lb.</set>
+			<set name="type">Wand</set>
+			<set name="rarity">Common</set>
+			<set name="slot">onehand</set>
+		</setters>
+	</element>
+
+	<element name="Spark" type="Magic Item" source="Exploring Eberron" id="ID_EXE_MAGIC_ITEM_SPARK">
+		<description>
+			<p>A small oval stone marked with Fernian glyphs. While holding it, you can use a bonus action to touch a candle, torch, small campfire or similar object and set it alight.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 223</i></p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Common</set>
+			<set name="slot">onehand</set>
+		</setters>
+	</element>
+
+	<element name="Talking Wand" type="Magic Item" source="Exploring Eberron" id="ID_EXE_MAGIC_ITEM_TALKING_WAND">
+		<description>
+			<p>While you hold this wand, your voice and any other sounds you make are three times as loud as normal.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 223</i></p>
+		</description>
+		<setters>
+			<set name="category">Wands</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="weight" lb="1">1 lb.</set>
+			<set name="type">Wand</set>
+			<set name="rarity">Common</set>
+			<set name="slot">onehand</set>
+		</setters>
+	</element>
+
+	<element name="Thunderous Amulet" type="Magic Item" source="Exploring Eberron" id="ID_EXE_MAGIC_ITEM_THUNDEROUS_AMULET">
+		<description>
+			<p>A version of the <i>talking wand</i> used by House Phiarlan that leaves your hands free. While you wear it, your voice and any other sounds you make are three times as loud as normal.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 223</i></p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Common</set>
+			<set name="slot">neck</set>
+		</setters>
+	</element>
+
+	<element name="Thurimbar Rod" type="Magic Item" source="Exploring Eberron" id="ID_EXE_MAGIC_ITEM_THURIMBAR_ROD">
+		<description>
+			<p>A magical instrument from Zilargo. While holding it, you can use an action to make auditory illusions, much like <i>minor illusion</i>, that perfectly copy the sound of any instrument you’re proficient with. The sound comes from the rod. Make a Charisma check with that instrument to judge the performance.</p>
+			<p class="indent">If you are proficient with the Thurimbar rod itself, you can also make unearthly music like no natural instrument.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 223</i></p>
+			<div class="reference"><div element="ID_PHB_SPELL_MINOR_ILLUSION" /></div>
+		</description>
+		<setters>
+			<set name="category">Rods</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="weight" lb="2">2 lb.</set>
+			<set name="type">Rod</set>
+			<set name="rarity">Common</set>
+			<set name="slot">onehand</set>
+		</setters>
+	</element>
+
+	<element name="War Staff" type="Magic Item" source="Exploring Eberron" id="ID_EXE_MAGIC_ITEM_WAR_STAFF">
+		<description>
+			<p>Any spellcaster who can use a staff as an arcane focus can attune to this Aundairian staff. While you hold it in both hands, you can use it as an arcane focus and cast cantrips with it at up to four times their normal range.</p>
+			<p class="indent">When you cast a cantrip at more than twice its normal range, your attack rolls have disadvantage and other creatures have advantage on saves against it. For example, <i>fire bolt</i> reaches 480 feet, with disadvantage beyond 240 feet.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 223</i></p>
+		</description>
+		<sheet>
+			<description>Held in both hands: cast cantrips at up to four times normal range, but beyond twice normal range your attacks have disadvantage and targets have advantage on saves. [EXE]</description>
+		</sheet>
+		<setters>
+			<set name="category">Staffs</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="weight" lb="4">4 lb.</set>
+			<set name="type">Staff</set>
+			<set name="rarity">Common</set>
+			<set name="attunement" addition="by a spellcaster who can use a staff as an arcane focus">true</set>
+			<set name="slot">twohand</set>
+		</setters>
+	</element>
+</elements>

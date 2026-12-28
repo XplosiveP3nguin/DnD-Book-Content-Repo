@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Backgrounds</name>
+		<description>Personal-use content for Unearthed Arcana 2025: Psion. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Noble (Wild Talent)" type="Background" source="Unearthed Arcana 2025: Psion" id="ID_UA25PSI_BACKGROUND_NOBLE_WILD_TALENT">
+		<description>
+			<p><b><i>Ability Scores:</i></b> Strength, Intelligence, Charisma</p>
+			<p class="indent"><b><i>Feat:</i></b> Wild Talent feat of your choice</p>
+			<p class="indent"><b><i>Skill Proficiencies:</i></b> History and Persuasion</p>
+			<p class="indent"><b><i>Tool Proficiency:</i></b> One kind of Gaming Set</p>
+			<p class="indent"><b><i>Equipment:</i></b> Choose A or B: (A) Gaming Set (same as above), Fine Clothes, Perfume, 29 GP; or (B) 50 GP</p>
+			<p class="indent">The 2024 Player’s Handbook Noble, with a Wild Talent feat in place of Skilled. The playtest offers this swap to Nobles and Sages. Your talent surfaced somewhere between the fencing lessons and the formal dinners.</p>
+			<p><i>Source: Unearthed Arcana 2025: Psion, “The Psion” (first draft, May 2025), PDF p. 1</i></p>
+		</description>
+		<setters>
+			<set name="short">Strength, Intelligence, Charisma, Wild Talent feat of your choice Feat, History and Persuasion Skills, and One kind of Gaming Set</set>
+		</setters>
+		<rules>
+			<grant type="Ability Score Improvement" id="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_COMBINATION_STR_INT_CHA" />
+			<select type="Feat" name="Wild Talent Feat (Noble)" supports="Wild Talent" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_HISTORY" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_PERSUASION" />
+			<grant type="Grants" id="ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<select type="Proficiency" name="Gaming Set (Noble)" supports="Gaming Set" />
+		</rules>
+	</element>
+
+	<element name="Sage (Wild Talent)" type="Background" source="Unearthed Arcana 2025: Psion" id="ID_UA25PSI_BACKGROUND_SAGE_WILD_TALENT">
+		<description>
+			<p><b><i>Ability Scores:</i></b> Constitution, Intelligence, Wisdom</p>
+			<p class="indent"><b><i>Feat:</i></b> Wild Talent feat of your choice</p>
+			<p class="indent"><b><i>Skill Proficiencies:</i></b> Arcana and History</p>
+			<p class="indent"><b><i>Tool Proficiency:</i></b> Calligrapher’s Supplies</p>
+			<p class="indent"><b><i>Equipment:</i></b> Choose A or B: (A) Quarterstaff, Calligrapher’s Supplies, Book (history), Parchment (8 sheets), Robe, 8 GP; or (B) 50 GP</p>
+			<p class="indent">The 2024 Player’s Handbook Sage, with a Wild Talent feat in place of Magic Initiate (Wizard). The playtest offers this swap to Nobles and Sages. You went looking for power in old books and found it already in your head.</p>
+			<p><i>Source: Unearthed Arcana 2025: Psion, “The Psion” (first draft, May 2025), PDF p. 1</i></p>
+		</description>
+		<setters>
+			<set name="short">Constitution, Intelligence, Wisdom, Wild Talent feat of your choice Feat, Arcana and History Skills, and Calligrapher’s Supplies</set>
+		</setters>
+		<rules>
+			<grant type="Ability Score Improvement" id="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_COMBINATION_CON_INT_WIS" />
+			<select type="Feat" name="Wild Talent Feat (Sage)" supports="Wild Talent" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_ARCANA" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_HISTORY" />
+			<grant type="Grants" id="ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_TOOL_PROFICIENCY_CALLIGRAPHERS_SUPPLIES" />
+		</rules>
+	</element>
+</elements>

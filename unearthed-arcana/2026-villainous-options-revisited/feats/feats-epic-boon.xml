@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Epic Boon Feats</name>
+		<description>Personal-use content for Unearthed Arcana 2026: Villainous Options Revisited. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Boon of the Bandit King" type="Feat" source="Unearthed Arcana 2026: Villainous Options Revisited" id="ID_UA26VOR_FEAT_BOON_OF_THE_BANDIT_KING">
+		<supports>Epic Boon</supports>
+		<requirements>[character:19]||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Level 19+</prerequisite>
+		<description>
+			<p class="flavor">Epic Boon Feat (Prerequisite: Level 19+)</p>
+			<p class="indent">You gain the following benefits.</p>
+			<p class="indent"><b><i>Ability Score Increase.</i></b> Raise one ability score of your choice by 1 (maximum 30).</p>
+			<p class="indent"><b><i>Dastardly Charm.</i></b> Your Dexterity (Sleight of Hand) checks to pick pockets have Advantage. On a success, you can make the target hand the item over gladly and be Charmed for 1 minute or until it takes damage. This recharges on a Short or Long Rest.</p>
+			<p class="indent"><b><i>Uncatchable.</i></b> Moving out of a creature’s reach doesn’t provoke Opportunity Attacks from you.</p>
+			<p><i>Source: Unearthed Arcana 2026: Villainous Options Revisited, PDF p. 7</i></p>
+		</description>
+		<sheet usage="1/Short Rest">
+			<description>When you pick a pocket, the target willingly gives up the item and is Charmed for 1 minute or until it takes damage. You have Advantage on checks to pick a pocket. You don’t provoke Opportunity Attacks by leaving a creature’s reach. [UA26VOR]</description>
+		</sheet>
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Increase (Boon of the Bandit King)" supports="Boon Ability Score Increase" />
+		</rules>
+	</element>
+
+	<element name="Boon of the Cleansed Heart" type="Feat" source="Unearthed Arcana 2026: Villainous Options Revisited" id="ID_UA26VOR_FEAT_BOON_OF_THE_CLEANSED_HEART">
+		<supports>Epic Boon</supports>
+		<requirements>[character:19]||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Level 19+</prerequisite>
+		<description>
+			<p class="flavor">Epic Boon Feat (Prerequisite: Level 19+)</p>
+			<p class="indent">You gain the following benefits.</p>
+			<p class="indent"><b><i>Ability Score Increase.</i></b> Raise one ability score of your choice by 1 (maximum 30).</p>
+			<p class="indent"><b><i>Cleanse Heart.</i></b> You can cast <i>Dispel Evil and Good</i> without a spell slot. Cast this way, it can’t use its Dismissal special function.</p>
+			<p class="indent"><b><i>Radiant Reflection.</i></b> You have Immunity to Necrotic damage. When you would take Necrotic damage and aren’t Incapacitated, you can deal 2d8 Radiant damage to each creature of your choice in a 10-foot Emanation from you.</p>
+			<p><i>Source: Unearthed Arcana 2026: Villainous Options Revisited, PDF p. 7</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_DISPEL_EVIL_AND_GOOD" /></div>
+		</description>
+		<sheet>
+			<description>You have Immunity to Necrotic damage. When you would take Necrotic damage and aren’t Incapacitated, deal 2d8 Radiant damage to chosen creatures in a 10-ft. Emanation. Cast Dispel Evil and Good without a slot (no Dismissal option). [UA26VOR]</description>
+		</sheet>
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Increase (Boon of the Cleansed Heart)" supports="Boon Ability Score Increase" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_DISPEL_EVIL_AND_GOOD" />
+		</rules>
+	</element>
+
+	<element name="Boon of the Hunter’s Eye" type="Feat" source="Unearthed Arcana 2026: Villainous Options Revisited" id="ID_UA26VOR_FEAT_BOON_OF_THE_HUNTERS_EYE">
+		<supports>Epic Boon</supports>
+		<requirements>[character:19]||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Level 19+</prerequisite>
+		<description>
+			<p class="flavor">Epic Boon Feat (Prerequisite: Level 19+)</p>
+			<p class="indent">You gain the following benefits.</p>
+			<p class="indent"><b><i>Ability Score Increase.</i></b> Raise one ability score of your choice by 1 (maximum 30).</p>
+			<p class="indent"><b><i>Quick Capture.</i></b> When you damage a creature you mean to knock out rather than kill, and that leaves it with 20 Hit Points or fewer, it drops to 0 Hit Points instead.</p>
+			<p class="indent"><b><i>Studied Hunter.</i></b> When you roll Initiative, choose a creature you can see. You learn whether it has any Immunities, Resistances, or Vulnerabilities, and what they are.</p>
+			<p><i>Source: Unearthed Arcana 2026: Villainous Options Revisited, PDF p. 7</i></p>
+		</description>
+		<sheet>
+			<description>When you damage a creature you intend to knock out and leave it with 20 HP or fewer, it drops to 0 HP. When you roll Initiative, learn the Immunities, Resistances, and Vulnerabilities of one creature you can see. [UA26VOR]</description>
+		</sheet>
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Increase (Boon of the Hunter’s Eye)" supports="Boon Ability Score Increase" />
+		</rules>
+	</element>
+
+	<element name="Boon of Unwavering Devotion" type="Feat" source="Unearthed Arcana 2026: Villainous Options Revisited" id="ID_UA26VOR_FEAT_BOON_OF_UNWAVERING_DEVOTION">
+		<supports>Epic Boon</supports>
+		<requirements>[character:19]||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Level 19+</prerequisite>
+		<description>
+			<p class="flavor">Epic Boon Feat (Prerequisite: Level 19+)</p>
+			<p class="indent">You gain the following benefits.</p>
+			<p class="indent"><b><i>Ability Score Increase.</i></b> Raise one ability score of your choice by 1 (maximum 30).</p>
+			<p class="indent"><b><i>Possession Immunity.</i></b> You automatically succeed on saves to avoid or end possession.</p>
+			<p class="indent"><b><i>See Through Illusions.</i></b> Visual illusions look transparent to you, and you automatically succeed on saves against them.</p>
+			<p class="indent"><b><i>Undeniable Confidence.</i></b> Right after a creature you can see succeeds on a Wisdom save against an effect of yours, you can take a Reaction to make it reroll and use the new roll. This recharges when you roll Initiative or finish a Short or Long Rest.</p>
+			<p><i>Source: Unearthed Arcana 2026: Villainous Options Revisited, PDF p. 8</i></p>
+		</description>
+		<sheet action="Reaction" usage="1/Short Rest">
+			<description>When a creature you can see succeeds on a Wisdom save against your effect, it must reroll and use the new roll (also recharges when you roll Initiative). You automatically succeed on saves against possession and visual illusions, which look transparent to you. [UA26VOR]</description>
+		</sheet>
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Increase (Boon of Unwavering Devotion)" supports="Boon Ability Score Increase" />
+		</rules>
+	</element>
+</elements>

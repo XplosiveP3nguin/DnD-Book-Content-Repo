@@ -1,0 +1,453 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Primordial Transformation</name>
+		<description>Personal-use content for Grim Hollow: The Players Guide. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Air" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_TRANSFORMATION_PRIMORDIAL_AFFINITY_AIR">
+		<supports>GHPG Primordial Affinity</supports>
+		<compendium display="false" />
+		<description>
+			<p>You have resistance to lightning damage. On each of your turns, one ranged weapon or ranged spell attack you make can have advantage. This doesn’t work where there is no air current, such as underwater.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 92</i></p>
+		</description>
+		<sheet alt="Primordial Affinity: Air" usage="1/Turn">
+			<description>Make a ranged weapon or ranged spell attack with advantage. Doesn’t work without an air current, such as underwater. [GHPG]</description>
+		</sheet>
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_LIGHTNING" />
+		</rules>
+	</element>
+
+	<element name="Earth" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_TRANSFORMATION_PRIMORDIAL_AFFINITY_EARTH">
+		<supports>GHPG Primordial Affinity</supports>
+		<compendium display="false" />
+		<description>
+			<p>You have resistance to poison damage. Whenever you gain temporary hit points, you gain extra ones equal to your proficiency bonus.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 92</i></p>
+		</description>
+		<sheet alt="Primordial Affinity: Earth">
+			<description>Whenever you gain temporary HP, gain {{proficiency}} more. [GHPG]</description>
+		</sheet>
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_POISON" />
+		</rules>
+	</element>
+
+	<element name="Fire" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_TRANSFORMATION_PRIMORDIAL_AFFINITY_FIRE">
+		<supports>GHPG Primordial Affinity</supports>
+		<compendium display="false" />
+		<description>
+			<p>You have resistance to fire damage. Whenever you deal fire damage, you can add your Constitution modifier to it.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 92</i></p>
+		</description>
+		<sheet alt="Primordial Affinity: Fire">
+			<description>Whenever you deal fire damage, you can add {{constitution:modifier}}. [GHPG]</description>
+		</sheet>
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_FIRE" />
+		</rules>
+	</element>
+
+	<element name="Water" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_TRANSFORMATION_PRIMORDIAL_AFFINITY_WATER">
+		<supports>GHPG Primordial Affinity</supports>
+		<compendium display="false" />
+		<description>
+			<p>You have resistance to cold damage. Whenever a creature regains hit points from a spell or feature you control, you can have it regain an extra 1d6 + your Constitution modifier.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 92</i></p>
+		</description>
+		<sheet alt="Primordial Affinity: Water">
+			<description>When a creature regains HP from a spell or feature you control, it can regain an extra 1d6 + {{constitution:modifier}}. [GHPG]</description>
+		</sheet>
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_COLD" />
+		</rules>
+	</element>
+
+	<element name="Constitution +2" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_TRANSFORMATION_PRIMORDIAL_CONSTITUTION_PLUS_2">
+		<compendium display="false" />
+		<description>
+			<p>Your Constitution score increases by 2.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 91</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="constitution" value="2" alt="Elemental Form" />
+		</rules>
+	</element>
+
+	<element name="Constitution +1" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_TRANSFORMATION_PRIMORDIAL_CONSTITUTION_PLUS_1">
+		<compendium display="false" />
+		<description>
+			<p>Your Constitution score increases by 1.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 91</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="constitution" value="1" alt="Elemental Form" />
+		</rules>
+	</element>
+
+	<element name="No Constitution Increase" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_TRANSFORMATION_PRIMORDIAL_CONSTITUTION_PLUS_0">
+		<compendium display="false" />
+		<description>
+			<p>Your Constitution is already 16 or higher, so Elemental Form doesn’t raise it.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 91</i></p>
+		</description>
+		<sheet display="false" />
+	</element>
+
+	<element name="Wisdom +1" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_TRANSFORMATION_PRIMORDIAL_WISDOM_PLUS_1">
+		<compendium display="false" />
+		<description>
+			<p>Your Wisdom score increases by 1.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 91</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="wisdom" value="1" alt="Elemental Form" />
+		</rules>
+	</element>
+
+	<element name="No Wisdom Increase" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_TRANSFORMATION_PRIMORDIAL_WISDOM_PLUS_0">
+		<compendium display="false" />
+		<description>
+			<p>Your Wisdom is already 16 or higher, so Elemental Form doesn’t raise it.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 91</i></p>
+		</description>
+		<sheet display="false" />
+	</element>
+
+	<element name="Elemental Form" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_TRANSFORMATION_PRIMORDIAL_ELEMENTAL_FORM">
+		<description>
+			<p>Your Constitution increases by 2 and your Wisdom by 1, but neither can go above 16 this way. You become an elemental as well as your other creature types. Spells and abilities that affect elementals of a specific CR don’t affect you.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 91</i></p>
+		</description>
+		<sheet>
+			<description>You are an elemental in addition to your other creature types. Effects that target elementals of a specific CR don’t affect you. [GHPG]</description>
+		</sheet>
+		<rules>
+			<select type="Racial Trait" name="Constitution Increase, to a maximum of 16 (Primordial)" supports="ID_GHPG_TRANSFORMATION_PRIMORDIAL_CONSTITUTION_PLUS_2|ID_GHPG_TRANSFORMATION_PRIMORDIAL_CONSTITUTION_PLUS_1|ID_GHPG_TRANSFORMATION_PRIMORDIAL_CONSTITUTION_PLUS_0" default="ID_GHPG_TRANSFORMATION_PRIMORDIAL_CONSTITUTION_PLUS_2" />
+			<select type="Racial Trait" name="Wisdom Increase, to a maximum of 16 (Primordial)" supports="ID_GHPG_TRANSFORMATION_PRIMORDIAL_WISDOM_PLUS_1|ID_GHPG_TRANSFORMATION_PRIMORDIAL_WISDOM_PLUS_0" default="ID_GHPG_TRANSFORMATION_PRIMORDIAL_WISDOM_PLUS_1" />
+		</rules>
+	</element>
+
+	<element name="Primordial Affinity" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_TRANSFORMATION_PRIMORDIAL_PRIMORDIAL_AFFINITY">
+		<description>
+			<p>One element sparked your transformation. Choose it and gain its benefits:</p>
+			<p class="indent"><b><i>Air.</i></b> Resistance to lightning damage. Once on each of your turns, you can make a ranged weapon or ranged spell attack with advantage, unless there is no air current.</p>
+			<p class="indent"><b><i>Earth.</i></b> Resistance to poison damage. Whenever you gain temporary hit points, add your proficiency bonus.</p>
+			<p class="indent"><b><i>Fire.</i></b> Resistance to fire damage. You can add your Constitution modifier to fire damage you deal.</p>
+			<p class="indent"><b><i>Water.</i></b> Resistance to cold damage. When a creature regains hit points from a spell or feature you control, it can regain an extra 1d6 + your Constitution modifier.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 91</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Racial Trait" name="Primordial Affinity" supports="GHPG Primordial Affinity" />
+		</rules>
+	</element>
+
+	<element name="Planar Binding (Flaw)" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_TRANSFORMATION_PRIMORDIAL_PLANAR_BINDING_FLAW">
+		<description>
+			<p>Your body and soul belong to a primordial plane. You have disadvantage on death saving throws. If you would be killed, your soul is instead carried off to a plane of the GM’s choice, which becomes your new home, and you become an NPC the GM controls.</p>
+			<p class="indent">This flaw has no effect while you are on the primordial plane that caused your transformation.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 92</i></p>
+		</description>
+		<sheet alt="Flaw: Planar Binding">
+			<description>You have disadvantage on death saves. If you would be killed, your soul is taken to a plane of the GM’s choice and you become an NPC. No effect while you are on the primordial plane responsible. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Dual Nature" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_TRANSFORMATION_PRIMORDIAL_DUAL_NATURE">
+		<supports>GHPG Primordial Boon 2</supports>
+		<description>
+			<p>You add a second element from Primordial Affinity to your form and gain its benefits.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 92</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Racial Trait" name="Second Element (Dual Nature)" supports="GHPG Primordial Affinity" />
+		</rules>
+	</element>
+
+	<element name="Elemental Surge" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_TRANSFORMATION_PRIMORDIAL_ELEMENTAL_SURGE">
+		<supports>GHPG Primordial Boon 2</supports>
+		<description>
+			<p>As an action, you release a concentrated burst of one element. Each option’s dice increase by one for each transformation level above 2.</p>
+			<p class="indent"><b><i>Lightning Strike.</i></b> Make a ranged attack against a creature within 60 feet. You are proficient with it and use your Constitution modifier. A hit deals 3d8 + your Constitution modifier lightning damage. You can then use a bonus action to make the same attack against another creature within 30 feet of the first.</p>
+			<p class="indent"><b><i>Earth Shard.</i></b> A creature within 30 feet makes a Constitution save, taking 3d6 + your Constitution modifier bludgeoning damage on a failure or half as much on a success. You gain temporary hit points equal to half this amount.</p>
+			<p class="indent"><b><i>Flame Wave.</i></b> Each creature in a 15-foot cone makes a Dexterity save, taking 2d8 + your Constitution modifier fire damage on a failure.</p>
+			<p class="indent"><b><i>Aquatic Rejuvenation.</i></b> A creature you can see within 60 feet regains 2d8 + your Constitution modifier hit points.</p>
+			<p class="indent">You can do this a number of times equal to your Constitution modifier, and you regain all uses when you finish a long rest.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 92</i></p>
+		</description>
+		<sheet action="Action" usage="{{constitution:modifier}}/Long Rest">
+			<description>DC {{primordial transformation:dc}}. Lightning Strike: +{{elemental surge:attack}} to hit, 60 ft., {{elemental surge:dice}}d8 + {{constitution:modifier}} lightning; bonus action to repeat against another creature within 30 ft. of the first. Earth Shard: 30 ft., Constitution save, {{elemental surge:dice}}d6 + {{constitution:modifier}} bludgeoning (half on a success); gain half that as temporary HP. Flame Wave: 15-ft. cone, Dexterity save or {{primordial transformation:level}}d8 + {{constitution:modifier}} fire. Aquatic Rejuvenation: 60 ft., heal {{primordial transformation:level}}d8 + {{constitution:modifier}}. [GHPG]</description>
+		</sheet>
+		<rules>
+			<stat name="elemental surge:attack" value="proficiency" />
+			<stat name="elemental surge:attack" value="constitution:modifier" />
+			<stat name="elemental surge:dice" value="1" />
+			<stat name="elemental surge:dice" value="primordial transformation:level" />
+		</rules>
+	</element>
+
+	<element name="Call the Four" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_TRANSFORMATION_PRIMORDIAL_CALL_THE_FOUR">
+		<supports>GHPG Primordial Boon 2</supports>
+		<description>
+			<p>As an action, you summon or drive back the elements around you, choosing one effect:</p>
+			<p class="indent"><b><i>Air.</i></b> You make a globe of breathable air around you with a 15-foot radius. Creatures can pass in and out, but water, fire and similar forces can’t. Or you can empty the globe of air instead. It lasts 10 minutes and needs your concentration, as a spell does.</p>
+			<p class="indent"><b><i>Earth.</i></b> You conjure up to 50 pounds of loose earth at a point within 30 feet, or shape earth and stone within 15 feet of you. If you shape the ground, you can make it difficult terrain.</p>
+			<p class="indent"><b><i>Fire.</i></b> Every flammable object within 30 feet that isn’t worn or wielded catches fire, or every nonmagical flame within 30 feet goes out.</p>
+			<p class="indent"><b><i>Water.</i></b> You conjure up to 10 gallons of water at a point within 30 feet, or make it fall as rain in a 30-foot area. Or you repel water within 15 feet of you, which has no effect on living creatures but holds off mist and rain and makes an air pocket underwater.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 93</i></p>
+		</description>
+		<sheet action="Action">
+			<description>One of: a 15-ft. globe of breathable air, or without air (concentration, 10 minutes); conjure 50 lb. of earth within 30 ft., or shape earth and stone within 15 ft.; ignite loose flammable objects or put out nonmagical flames within 30 ft.; conjure 10 gallons of water within 30 ft., make it rain in a 30-ft. area, or repel water within 15 ft. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Hideous Appearance (Flaw)" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_TRANSFORMATION_PRIMORDIAL_HIDEOUS_APPEARANCE_FLAW">
+		<description>
+			<p>Your true form is grotesque: ember eyes, water running from your mouth, limbs that crumble like sand, or skin that fades to nothing. You can take on the look of the humanoid you once were, but this requires concentration. Creatures that aren’t chaotic and see your true form become hostile to you, unless the GM decides otherwise.</p>
+			<p class="indent">It shows itself when:</p>
+			<ul><li>You concentrate on a spell.</li><li>You fall unconscious.</li><li>You choose to reveal it.</li><li>You are under extreme emotional or physical stress and fail a Constitution save. The GM decides when to call for this and sets the DC.</li></ul>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 93</i></p>
+		</description>
+		<sheet alt="Flaw: Hideous Appearance">
+			<description>Looking like your old humanoid self requires concentration. Your true form shows if you concentrate on a spell, fall unconscious, choose to, or fail a Constitution save under extreme stress (GM’s call). Non-chaotic creatures that see it turn hostile. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Primeval Body" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_TRANSFORMATION_PRIMORDIAL_PRIMEVAL_BODY">
+		<supports>GHPG Primordial Boon 3</supports>
+		<description>
+			<p>You no longer need to sleep, breathe or eat. You have resistance to bludgeoning, piercing and slashing damage from nonmagical attacks.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 93</i></p>
+		</description>
+		<sheet>
+			<description>You don’t need to sleep, breathe or eat. You have resistance to bludgeoning, piercing and slashing damage from nonmagical attacks. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Light as Air" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_TRANSFORMATION_PRIMORDIAL_AURA_LIGHT_AS_AIR">
+		<compendium display="false" />
+		<description>
+			<p>You and friendly creatures within 10 feet add your Constitution modifier to Dexterity saves.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 93</i></p>
+		</description>
+		<sheet alt="Aura: Light as Air">
+			<description>You and friendly creatures within 10 ft. add {{constitution:modifier}} to Dexterity saves while you are conscious. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Forged in Fire" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_TRANSFORMATION_PRIMORDIAL_AURA_FORGED_IN_FIRE">
+		<compendium display="false" />
+		<description>
+			<p>When you or a friendly creature within 10 feet deals damage with a melee weapon attack, it deals extra fire damage equal to your Constitution modifier.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 93</i></p>
+		</description>
+		<sheet alt="Aura: Forged in Fire">
+			<description>Melee weapon attacks by you and friendly creatures within 10 ft. deal an extra {{constitution:modifier}} fire damage while you are conscious. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Heart of Stone" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_TRANSFORMATION_PRIMORDIAL_AURA_HEART_OF_STONE">
+		<compendium display="false" />
+		<description>
+			<p>At the start of your turn, you and creatures of your choice within 10 feet gain temporary hit points equal to your Constitution modifier. While a creature has them and isn’t incapacitated, it can’t be moved or knocked prone unless it chooses to be.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 93</i></p>
+		</description>
+		<sheet alt="Aura: Heart of Stone">
+			<description>At the start of your turn, you and creatures of your choice within 10 ft. gain {{constitution:modifier}} temporary HP while you are conscious. While a creature has them and isn’t incapacitated, it can’t be moved or knocked prone against its will. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Spring of Life" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_TRANSFORMATION_PRIMORDIAL_AURA_SPRING_OF_LIFE">
+		<compendium display="false" />
+		<description>
+			<p>Unconscious creatures of your choice within 10 feet regain 1 hit point at the start of their turns.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 93</i></p>
+		</description>
+		<sheet alt="Aura: Spring of Life">
+			<description>Unconscious creatures of your choice within 10 ft. regain 1 HP at the start of their turns while you are conscious. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Aura of Awakening" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_TRANSFORMATION_PRIMORDIAL_AURA_OF_AWAKENING">
+		<supports>GHPG Primordial Boon 3</supports>
+		<description>
+			<p>You give off an aura that wakes the elements in your companions. Choose one option now; you can change it when you finish a long rest. You must be conscious for it to work.</p>
+			<p class="indent"><b><i>Light as Air.</i></b> You and friendly creatures within 10 feet add your Constitution modifier to Dexterity saves.</p>
+			<p class="indent"><b><i>Forged in Fire.</i></b> Melee weapon attacks by you and friendly creatures within 10 feet deal extra fire damage equal to your Constitution modifier.</p>
+			<p class="indent"><b><i>Heart of Stone.</i></b> At the start of your turn, you and creatures of your choice within 10 feet gain temporary hit points equal to your Constitution modifier, and can’t be moved or knocked prone against their will while they have them and aren’t incapacitated.</p>
+			<p class="indent"><b><i>Spring of Life.</i></b> Unconscious creatures of your choice within 10 feet regain 1 hit point at the start of their turns.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 93</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Racial Trait" name="Aura of Awakening" supports="ID_GHPG_TRANSFORMATION_PRIMORDIAL_AURA_LIGHT_AS_AIR|ID_GHPG_TRANSFORMATION_PRIMORDIAL_AURA_FORGED_IN_FIRE|ID_GHPG_TRANSFORMATION_PRIMORDIAL_AURA_HEART_OF_STONE|ID_GHPG_TRANSFORMATION_PRIMORDIAL_AURA_SPRING_OF_LIFE" />
+		</rules>
+	</element>
+
+	<element name="Master of Many" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_TRANSFORMATION_PRIMORDIAL_MASTER_OF_MANY">
+		<supports>GHPG Primordial Boon 3</supports>
+		<requirements>ID_GHPG_TRANSFORMATION_PRIMORDIAL_DUAL_NATURE</requirements>
+		<description>
+			<p><b><i>Prerequisite.</i></b> Dual Nature</p>
+			<p class="indent">You add a third element from Primordial Affinity to your form and gain its benefits as well as those you have.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 94</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Racial Trait" name="Third Element (Master of Many)" supports="GHPG Primordial Affinity" />
+		</rules>
+	</element>
+
+	<element name="Force of Nature (Flaw)" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_TRANSFORMATION_PRIMORDIAL_FORCE_OF_NATURE_FLAW">
+		<description>
+			<p>You are losing touch with society. When you finish a long rest within civilization, you regain no Hit Dice and lose no levels of exhaustion. The GM decides what counts as civilized, and can rule that a park or grove in a city is wild enough.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 94</i></p>
+		</description>
+		<sheet alt="Flaw: Force of Nature">
+			<description>When you finish a long rest within civilization, you regain no Hit Dice and lose no exhaustion. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Potent Aura" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_TRANSFORMATION_PRIMORDIAL_POTENT_AURA">
+		<supports>GHPG Primordial Boon 4</supports>
+		<requirements>ID_GHPG_TRANSFORMATION_PRIMORDIAL_AURA_OF_AWAKENING</requirements>
+		<description>
+			<p><b><i>Prerequisite.</i></b> Aura of Awakening</p>
+			<p class="indent">Creatures of your choice within 10 feet of you have resistance to cold, fire, lightning and poison damage.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 94</i></p>
+		</description>
+		<sheet>
+			<description>Creatures of your choice within 10 ft. have resistance to cold, fire, lightning and poison damage. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Energy Flow" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_TRANSFORMATION_PRIMORDIAL_ENERGY_FLOW">
+		<supports>GHPG Primordial Boon 4</supports>
+		<description>
+			<p>As a bonus action, you burst into elemental matter and teleport up to 30 feet to an unoccupied space you can see, with everything you wear or carry. This doesn’t provoke opportunity attacks. You can then choose one effect:</p>
+			<p class="indent"><b><i>Swift Assault.</i></b> You make a weapon attack. If it is ranged, a hostile creature within 5 feet doesn’t give you disadvantage.</p>
+			<p class="indent"><b><i>Spark Storm.</i></b> Each creature within 10 feet of you must succeed on a Dexterity save or take 2d6 fire damage.</p>
+			<p class="indent"><b><i>Boulderous Hide.</i></b> You have resistance to one damage type of your choice until the start of your next turn.</p>
+			<p class="indent"><b><i>Sea Mother’s Tether.</i></b> A thread of water links you to a creature within 30 feet. While linked, if one of you would take damage, the other can choose to take it instead. That damage can’t be reduced or prevented.</p>
+			<p class="indent">You can do this a number of times equal to your Constitution modifier, and you regain all uses when you finish a long rest.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 94</i></p>
+		</description>
+		<sheet action="Bonus Action" usage="{{constitution:modifier}}/Long Rest">
+			<description>Teleport up to 30 ft. to a space you can see, then choose one: make a weapon attack (no disadvantage at range from a nearby enemy); creatures within 10 ft. make a DC {{primordial transformation:dc}} Dexterity save or take 2d6 fire; resist one damage type until your next turn; or link with a creature within 30 ft. so either can take the other’s damage. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Elemental Mastery" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_TRANSFORMATION_PRIMORDIAL_ELEMENTAL_MASTERY">
+		<supports>GHPG Primordial Boon 4</supports>
+		<requirements>ID_GHPG_TRANSFORMATION_PRIMORDIAL_MASTER_OF_MANY</requirements>
+		<description>
+			<p><b><i>Prerequisite.</i></b> Master of Many</p>
+			<p class="indent">You gain the fourth element from Primordial Affinity and its benefits.</p>
+			<p class="indent">When a creature hits you with a melee attack, you can also use your reaction to make it roll a Dexterity save. It takes 8d6 cold, fire, lightning or bludgeoning damage (your choice) on a failure, or half as much on a success. Until the end of your following turn, your elements are stronger:</p>
+			<p class="indent"><b><i>Air.</i></b> You have advantage on all ranged weapon and ranged spell attacks, not just one.</p>
+			<p class="indent"><b><i>Earth.</i></b> You gain temporary hit points equal to your character level at the start of your turn.</p>
+			<p class="indent"><b><i>Fire.</i></b> Each creature of your choice within 5 feet takes 2d6 fire damage at the start of your turn.</p>
+			<p class="indent"><b><i>Water.</i></b> A creature that regains hit points from a spell or feature you control regains extra hit points equal to your character level.</p>
+			<p class="indent">You can do this a number of times equal to your Constitution modifier, and you regain all uses when you finish a long rest.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 94</i></p>
+		</description>
+		<sheet action="Reaction" usage="{{constitution:modifier}}/Long Rest">
+			<description>When a creature hits you with a melee attack, it makes a DC {{primordial transformation:dc}} Dexterity save, taking 8d6 cold, fire, lightning or bludgeoning (half on a success). Until the end of your following turn: advantage on all ranged attacks; {{level}} temporary HP at the start of your turn; 2d6 fire to creatures of your choice within 5 ft. at the start of your turn; your healing restores {{level}} more HP. [GHPG]</description>
+		</sheet>
+		<rules>
+			<select type="Racial Trait" name="Fourth Element (Elemental Mastery)" supports="GHPG Primordial Affinity" />
+		</rules>
+	</element>
+
+	<element name="Pull of Chaos (Flaw)" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_TRANSFORMATION_PRIMORDIAL_PULL_OF_CHAOS_FLAW">
+		<description>
+			<p>Your new home plane keeps trying to claim you. When you roll a natural 1 on a save against a spell or magical ability, you take 1d6 force damage for every two character levels you have, on top of any other effect. This damage ignores resistance and immunity.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 94</i></p>
+		</description>
+		<sheet alt="Flaw: Pull of Chaos">
+			<description>When you roll a natural 1 on a save against a spell or magical ability, you also take {{level:half}}d6 force damage, ignoring resistance and immunity. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Transformation Level 2" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_TRANSFORMATION_PRIMORDIAL_LEVEL_2">
+		<compendium display="false" />
+		<description>
+			<p>You reach transformation level 2 as a primordial. Choose one new boon of this level, provided you meet its prerequisite. You also gain this level’s flaw.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 92</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="primordial transformation:level" value="1" />
+			<grant type="Racial Trait" id="ID_GHPG_TRANSFORMATION_PRIMORDIAL_HIDEOUS_APPEARANCE_FLAW" />
+			<select type="Racial Trait" name="Transformation Boon, Level 2 (Primordial)" supports="GHPG Primordial Boon 2" />
+		</rules>
+	</element>
+
+	<element name="Transformation Level 3" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_TRANSFORMATION_PRIMORDIAL_LEVEL_3">
+		<compendium display="false" />
+		<description>
+			<p>You reach transformation level 3 as a primordial. Choose one new boon of this level or a lower one, provided you meet its prerequisite. You also gain this level’s flaw.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 93</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="primordial transformation:level" value="1" />
+			<grant type="Racial Trait" id="ID_GHPG_TRANSFORMATION_PRIMORDIAL_FORCE_OF_NATURE_FLAW" />
+			<select type="Racial Trait" name="Transformation Boon, Level 3 (Primordial)" supports="GHPG Primordial Boon 2||GHPG Primordial Boon 3" />
+		</rules>
+	</element>
+
+	<element name="Transformation Level 4" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_TRANSFORMATION_PRIMORDIAL_LEVEL_4">
+		<compendium display="false" />
+		<description>
+			<p>You reach transformation level 4 as a primordial. Choose one new boon of this level or a lower one, provided you meet its prerequisite. You also gain this level’s flaw.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 94</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="primordial transformation:level" value="1" />
+			<grant type="Racial Trait" id="ID_GHPG_TRANSFORMATION_PRIMORDIAL_PULL_OF_CHAOS_FLAW" />
+			<select type="Racial Trait" name="Transformation Boon, Level 4 (Primordial)" supports="GHPG Primordial Boon 2||GHPG Primordial Boon 3||GHPG Primordial Boon 4" />
+		</rules>
+	</element>
+
+	<element name="Primordial Transformation" type="Item" source="Grim Hollow: The Players Guide" id="ID_GHPG_ITEM_PRIMORDIAL_TRANSFORMATION">
+		<description>
+			<p><i>Equip this item to begin the transformation, then make its choices. Pick “Transformation Level 2”, and later 3 and 4, as you reach them. It stays hidden from the inventory on the character sheet.</i></p>
+			<p class="indent">You carry a spark of primordial chaos, and it is burning away your mortal limits.</p>
+			<p class="indent"><b><i>Prerequisites.</i></b> Constitution 13 or higher. You must also have consumed a Primordial Spark, through a ritual, by defeating a greater elemental or by some other means.</p>
+			<p class="indent"><b><i>Transformation Save DC.</i></b> 8 + your proficiency bonus + your Constitution modifier.</p>
+			<p class="indent"><b><i>Leveling up.</i></b> You start with every level 1 boon and the level 1 flaw. Each further level needs a milestone agreed with your GM, such as defeating a greater elemental and absorbing its power, claiming an elemental node, or freeing a captive elemental. Suggested character levels are 1–4 for transformation level 1, 5–10 for level 2, 11–16 for level 3, and 17–20 for level 4.</p>
+			<p class="indent"><b><i>Removal.</i></b> Treat it as a curse with a level equal to your transformation level, but cast <i>Regenerate</i> in place of <i>Remove Curse</i> along with the cure components. At level 4, or after more than a year, only <i>Wish</i> can cure it. If you die and are resurrected, the GM decides whether the transformation remains.</p>
+			<div element="ID_GHPG_TRANSFORMATION_PRIMORDIAL_ELEMENTAL_FORM" />
+			<div element="ID_GHPG_TRANSFORMATION_PRIMORDIAL_PRIMORDIAL_AFFINITY" />
+			<div element="ID_GHPG_TRANSFORMATION_PRIMORDIAL_PLANAR_BINDING_FLAW" />
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 91</i></p>
+		</description>
+		<setters>
+			<set name="keywords">Grim Hollow, transformation, primordial</set>
+			<set name="category">Additional Feature</set>
+			<set name="slot">misc</set>
+			<set name="inventory-hidden">true</set>
+		</setters>
+		<rules>
+			<stat name="primordial transformation:level" value="1" />
+			<stat name="primordial transformation:dc" value="8" />
+			<stat name="primordial transformation:dc" value="proficiency" />
+			<stat name="primordial transformation:dc" value="constitution:modifier" />
+			<grant type="Racial Trait" id="ID_GHPG_TRANSFORMATION_PRIMORDIAL_ELEMENTAL_FORM" />
+			<grant type="Racial Trait" id="ID_GHPG_TRANSFORMATION_PRIMORDIAL_PRIMORDIAL_AFFINITY" />
+			<grant type="Racial Trait" id="ID_GHPG_TRANSFORMATION_PRIMORDIAL_PLANAR_BINDING_FLAW" />
+			<select type="Racial Trait" name="Transformation Level 2 (Primordial)" supports="ID_GHPG_TRANSFORMATION_PRIMORDIAL_LEVEL_2" optional="true" />
+			<select type="Racial Trait" name="Transformation Level 3 (Primordial)" supports="ID_GHPG_TRANSFORMATION_PRIMORDIAL_LEVEL_3" optional="true" requirements="ID_GHPG_TRANSFORMATION_PRIMORDIAL_LEVEL_2" />
+			<select type="Racial Trait" name="Transformation Level 4 (Primordial)" supports="ID_GHPG_TRANSFORMATION_PRIMORDIAL_LEVEL_4" optional="true" requirements="ID_GHPG_TRANSFORMATION_PRIMORDIAL_LEVEL_3" />
+		</rules>
+	</element>
+</elements>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Spells</name>
+		<description>Personal-use content for Unearthed Arcana 2026: Underdark Options. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Mind Blast" type="Spell" source="Unearthed Arcana 2026: Underdark Options" id="ID_UA26UD1_SPELL_MIND_BLAST">
+		<supports>Psion</supports>
+		<description>
+			<p>A shock of raw psionic force bursts from you in a 60-foot Cone. Each creature in it makes an Intelligence save. On a failure, it takes 6d8 Psychic damage and is Stunned until your next turn starts. On a success, it takes half as much damage and isn’t Stunned.</p>
+			<p class="indent"><b><i>Using a Higher-Level Spell Slot.</i></b> The damage grows by 1d8 for each slot level above 6.</p>
+			<p><i>Source: Unearthed Arcana 2026: Underdark Options, PDF p. 7</i></p>
+		</description>
+		<setters>
+			<set name="keywords">evocation</set>
+			<set name="level">6</set>
+			<set name="school">Evocation</set>
+			<set name="time">Action</set>
+			<set name="range">Self</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="duration">Instantaneous</set>
+		</setters>
+	</element>
+</elements>

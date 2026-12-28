@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Dreamer</name>
+		<description>Personal-use content for Grim Hollow: The Players Guide. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Dreamspeak" type="Language" source="Grim Hollow: The Players Guide" id="ID_GHPG_LANGUAGE_DREAMSPEAK">
+		<supports>Exotic</supports>
+		<description>
+			<p>Spoken by the dreamers of Stehlenwald.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 16</i></p>
+		</description>
+		<setters>
+			<set name="exotic">true</set>
+			<set name="speakers">The dreamers of Stehlenwald</set>
+		</setters>
+	</element>
+
+	<element name="Dreamer" type="Race" source="Grim Hollow: The Players Guide" id="ID_GHPG_RACE_DREAMER">
+		<description>
+			<p class="flavor">Your people slept through the end of their world, and you still can’t always tell which half of life was the dream.</p>
+			<p class="indent"><b><i>Ability Score Increase.</i></b> +2 Intelligence, +1 Constitution.</p>
+			<p class="indent"><b><i>Age.</i></b> Mature at 18, living up to 250 years.</p>
+			<p class="indent"><b><i>Alignment.</i></b> Detached from the waking world, so usually neutral.</p>
+			<p class="indent"><b><i>Size.</i></b> About human height and build. You are Medium.</p>
+			<p class="indent"><b><i>Speed.</i></b> 30 feet walking.</p>
+			<p class="indent"><b><i>Darkvision.</i></b> 60 feet.</p>
+			<p class="indent"><b><i>Languages.</i></b> Dreamspeak, Dwarvish and one other language you choose.</p>
+			<div element="ID_GHPG_RACIAL_TRAIT_DREAMER_DREAMWALKING" />
+			<div element="ID_GHPG_RACIAL_TRAIT_DREAMER_EVEN_IN_SLEEP" />
+			<div element="ID_GHPG_RACIAL_TRAIT_DREAMER_POWER_NAP" />
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 16</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="intelligence" value="2" requirements="!(ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI||ID_INTERNAL_GRANTS_BACKGROUND_ASI)" />
+			<stat name="constitution" value="1" requirements="!(ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI||ID_INTERNAL_GRANTS_BACKGROUND_ASI)" />
+			<select type="Ability Score Improvement" name="Custom Ability Score Improvement +2 (Dreamer)" supports="Custom Ability Score Increase 2" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI,!ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<select type="Ability Score Improvement" name="Custom Ability Score Improvement +1 (Dreamer)" supports="Custom Ability Score Increase 1" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI,!ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<stat name="innate speed" value="30" bonus="base" />
+			<grant type="Size" id="ID_SIZE_MEDIUM" />
+			<grant type="Vision" id="ID_VISION_DARKVISION" />
+			<grant type="Language" id="ID_GHPG_LANGUAGE_DREAMSPEAK" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<grant type="Language" id="ID_LANGUAGE_DWARVISH" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<select type="Language" name="Language (Dreamer)" supports="Standard||Exotic" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<select type="Language" name="Customized Language (Dreamer)" supports="Custom Race Language" number="3" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<grant type="Racial Trait" id="ID_GHPG_RACIAL_TRAIT_DREAMER_DREAMWALKING" />
+			<grant type="Racial Trait" id="ID_GHPG_RACIAL_TRAIT_DREAMER_EVEN_IN_SLEEP" />
+			<grant type="Racial Trait" id="ID_GHPG_RACIAL_TRAIT_DREAMER_POWER_NAP" />
+		</rules>
+	</element>
+
+	<element name="Dreamwalking" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_RACIAL_TRAIT_DREAMER_DREAMWALKING">
+		<description>
+			<p>While you sleep, you can reach into the dreams of others within 1 mile.</p>
+			<p class="indent">After any long rest during which you slept, you can pick one skill or tool proficiency. Until your next long rest, you can add your proficiency bonus to rolls made with it.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 16</i></p>
+		</description>
+		<sheet>
+			<description>While asleep, you can touch the dreams of others within 1 mile. After a long rest that included sleep, pick one skill or tool and add +{{proficiency}} to rolls with it until your next long rest. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Even in Sleep" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_RACIAL_TRAIT_DREAMER_EVEN_IN_SLEEP">
+		<description>
+			<p>Being asleep doesn’t penalise your Perception rolls that use senses other than sight.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 16</i></p>
+		</description>
+		<sheet>
+			<description>No penalty to Perception while asleep, except by sight. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Power Nap" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_RACIAL_TRAIT_DREAMER_POWER_NAP">
+		<description>
+			<p>You can sleep for 1 hour as part of a short rest. If you do, you also lose one level of exhaustion and regain one hit die.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 16</i></p>
+		</description>
+		<sheet>
+			<description>Sleep for 1 hour during a short rest to also remove one level of exhaustion and regain one hit die. [GHPG]</description>
+		</sheet>
+	</element>
+</elements>

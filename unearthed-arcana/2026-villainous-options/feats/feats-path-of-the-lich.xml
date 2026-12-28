@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Path of the Lich Feats</name>
+		<description>Personal-use content for Unearthed Arcana 2026: Villainous Options. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Lich Initiate" type="Feat" source="Unearthed Arcana 2026: Villainous Options" id="ID_UA26VO1_FEAT_LICH_INITIATE">
+		<supports>General</supports>
+		<requirements>([character:4],(ID_INTERNAL_GRANTS_SPELLCASTING_FEATURE||ID_INTERNAL_GRANTS_PACT_MAGIC_FEATURE))||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Level 4+, Spellcasting or Pact Magic Feature</prerequisite>
+		<description>
+			<p class="flavor">Path of the Lich Feat (Prerequisite: Level 4+, Spellcasting or Pact Magic Feature)</p>
+			<p class="indent">You perform a profane rite and make a spirit jar, a vessel that keeps your soul in the world should your body be destroyed. After this feat, take any other feat of the path, then finish it with <i>Lich Ascension</i> at level 12 or higher.</p>
+			<p class="indent"><b><i>Ability Score Increase.</i></b> Raise Intelligence, Wisdom or Charisma by 1 (maximum 20).</p>
+			<p class="indent"><b><i>Creating Your Spirit Jar.</i></b> Choose a Tiny object that matters deeply to you, such as an old love letter, an inkwell or a defaced holy symbol, and spend a Long Rest anchoring your soul to it. You can have only one spirit jar; making another destroys the first.</p>
+			<p class="indent"><b><i>Spirit Jar Destruction.</i></b> The jar’s AC equals your spell save DC, and its Hit Points equal your spellcasting ability modifier + your character level. If it is destroyed, you gain 2 Exhaustion levels and can’t use Soul Siphon until you make a new one.</p>
+			<p class="indent"><b><i>Soul Siphon.</i></b> When you reduce a Humanoid enemy to 0 Hit Points, or someone else does so within 10 feet of you, you can consume its soul (no action). On your next turn, the first creature you hit with an attack takes extra Necrotic damage equal to 1d6 + your spellcasting ability modifier. Only <i>True Resurrection</i> or <i>Wish</i> can restore a consumed soul.</p>
+			<p><i>Source: Unearthed Arcana 2026: Villainous Options, PDF p. 11</i></p>
+		</description>
+		<sheet>
+			<description>Soul Siphon: when you reduce a Humanoid enemy to 0 HP, or another creature does so within 10 ft. of you, you can consume its soul. The first creature you hit with an attack on your next turn takes +1d6 + your spellcasting ability modifier Necrotic damage. Spirit jar: AC equals your spell save DC, HP {{level}} + your spellcasting ability modifier; if it is destroyed, you gain 2 Exhaustion levels and can’t use Soul Siphon until you make another. [UA26VO1]</description>
+		</sheet>
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Increase (Lich Initiate)" supports="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_INTELLIGENCE|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_WISDOM|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_CHARISMA" />
+		</rules>
+	</element>
+
+	<element name="Arcane Restoration" type="Feat" source="Unearthed Arcana 2026: Villainous Options" id="ID_UA26VO1_FEAT_ARCANE_RESTORATION">
+		<supports>General</supports>
+		<requirements>(ID_UA26VO1_FEAT_LICH_INITIATE)||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Lich Initiate Feat</prerequisite>
+		<description>
+			<p class="flavor">Path of the Lich Feat (Prerequisite: Lich Initiate Feat)</p>
+			<p class="indent">Every soul you take feeds your magic.</p>
+			<p class="indent"><b><i>Ability Score Increase.</i></b> Raise Intelligence, Wisdom or Charisma by 1 (maximum 20).</p>
+			<p class="indent"><b><i>Essence Rejuvenation.</i></b> When you consume a soul with Soul Siphon, you can recover expended spell slots with a combined level of 4 or lower. This recharges on a Short or Long Rest.</p>
+			<p><i>Source: Unearthed Arcana 2026: Villainous Options, PDF p. 12</i></p>
+		</description>
+		<sheet usage="1/Short Rest">
+			<description>When you consume a soul with Soul Siphon, recover expended spell slots with a combined level of 4 or lower. [UA26VO1]</description>
+		</sheet>
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Increase (Arcane Restoration)" supports="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_INTELLIGENCE|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_WISDOM|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_CHARISMA" />
+		</rules>
+	</element>
+
+	<element name="Transfer Life" type="Feat" source="Unearthed Arcana 2026: Villainous Options" id="ID_UA26VO1_FEAT_TRANSFER_LIFE">
+		<supports>General</supports>
+		<requirements>(ID_UA26VO1_FEAT_LICH_INITIATE)||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Lich Initiate Feat</prerequisite>
+		<description>
+			<p class="flavor">Path of the Lich Feat (Prerequisite: Lich Initiate Feat)</p>
+			<p class="indent">You can pass stolen vitality to others.</p>
+			<p class="indent"><b><i>Ability Score Increase.</i></b> Raise Intelligence, Wisdom or Charisma by 1 (maximum 20).</p>
+			<p class="indent"><b><i>Soul Transference.</i></b> When you consume a soul with Soul Siphon, a creature you choose within 60 feet of you gains Temporary Hit Points equal to your Proficiency Bonus + your spellcasting ability modifier (minimum 1).</p>
+			<p><i>Source: Unearthed Arcana 2026: Villainous Options, PDF p. 12</i></p>
+		</description>
+		<sheet>
+			<description>When you consume a soul with Soul Siphon, a creature within 60 ft. of you gains {{proficiency}} + your spellcasting ability modifier Temporary HP (minimum 1). [UA26VO1]</description>
+		</sheet>
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Increase (Transfer Life)" supports="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_INTELLIGENCE|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_WISDOM|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_CHARISMA" />
+		</rules>
+	</element>
+
+	<element name="Intelligence" type="Feat Feature" source="Unearthed Arcana 2026: Villainous Options" id="ID_UA26VO1_FEAT_FEATURE_UNDEAD_GRASP_INTELLIGENCE">
+		<compendium display="false" />
+		<description>
+			<p>Intelligence is your spellcasting ability for this feat’s spell.</p>
+			<p><i>Source: Unearthed Arcana 2026: Villainous Options, PDF p. 12</i></p>
+		</description>
+		<sheet alt="Undead Grasp">
+			<description>When you deal damage with Chill Touch (Intelligence), you can expend a level 1+ spell slot: +1d10 Necrotic damage per slot level, and the target makes a DC {{spellcasting:dc:int}} Constitution save or is Paralyzed until the start of your next turn. [UA26VO1]</description>
+		</sheet>
+	</element>
+
+	<element name="Wisdom" type="Feat Feature" source="Unearthed Arcana 2026: Villainous Options" id="ID_UA26VO1_FEAT_FEATURE_UNDEAD_GRASP_WISDOM">
+		<compendium display="false" />
+		<description>
+			<p>Wisdom is your spellcasting ability for this feat’s spell.</p>
+			<p><i>Source: Unearthed Arcana 2026: Villainous Options, PDF p. 12</i></p>
+		</description>
+		<sheet alt="Undead Grasp">
+			<description>When you deal damage with Chill Touch (Wisdom), you can expend a level 1+ spell slot: +1d10 Necrotic damage per slot level, and the target makes a DC {{spellcasting:dc:wis}} Constitution save or is Paralyzed until the start of your next turn. [UA26VO1]</description>
+		</sheet>
+	</element>
+
+	<element name="Charisma" type="Feat Feature" source="Unearthed Arcana 2026: Villainous Options" id="ID_UA26VO1_FEAT_FEATURE_UNDEAD_GRASP_CHARISMA">
+		<compendium display="false" />
+		<description>
+			<p>Charisma is your spellcasting ability for this feat’s spell.</p>
+			<p><i>Source: Unearthed Arcana 2026: Villainous Options, PDF p. 12</i></p>
+		</description>
+		<sheet alt="Undead Grasp">
+			<description>When you deal damage with Chill Touch (Charisma), you can expend a level 1+ spell slot: +1d10 Necrotic damage per slot level, and the target makes a DC {{spellcasting:dc:cha}} Constitution save or is Paralyzed until the start of your next turn. [UA26VO1]</description>
+		</sheet>
+	</element>
+
+	<element name="Undead Grasp" type="Feat" source="Unearthed Arcana 2026: Villainous Options" id="ID_UA26VO1_FEAT_UNDEAD_GRASP">
+		<supports>General</supports>
+		<requirements>(ID_UA26VO1_FEAT_LICH_INITIATE)||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Lich Initiate Feat</prerequisite>
+		<description>
+			<p class="flavor">Path of the Lich Feat (Prerequisite: Lich Initiate Feat)</p>
+			<p class="indent">Your touch carries the stillness of the tomb.</p>
+			<p class="indent"><b><i>Ability Score Increase.</i></b> Raise Intelligence, Wisdom or Charisma by 1 (maximum 20).</p>
+			<p class="indent"><b><i>Paralyzing Touch.</i></b> You know <i>Chill Touch</i>, or another cantrip of your choice if you already know it. Choose Intelligence, Wisdom, or Charisma as your spellcasting ability for it.</p>
+			<p class="indent">When you deal damage with <i>Chill Touch</i>, you can expend a level 1+ spell slot. The target takes an extra 1d10 Necrotic damage per level of the slot and must succeed on a Constitution save against your spell save DC or be Paralyzed until your next turn starts.</p>
+			<p><i>Source: Unearthed Arcana 2026: Villainous Options, PDF p. 12</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_CHILL_TOUCH" /></div>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Increase (Undead Grasp)" supports="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_INTELLIGENCE|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_WISDOM|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_CHARISMA" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_CHILL_TOUCH" />
+			<select type="Spell" name="Cantrip (Undead Grasp, if you already know Chill Touch)" supports="0" optional="true" />
+			<select type="Feat Feature" name="Spellcasting Ability (Undead Grasp)" supports="ID_UA26VO1_FEAT_FEATURE_UNDEAD_GRASP_INTELLIGENCE|ID_UA26VO1_FEAT_FEATURE_UNDEAD_GRASP_WISDOM|ID_UA26VO1_FEAT_FEATURE_UNDEAD_GRASP_CHARISMA" />
+		</rules>
+	</element>
+
+	<element name="Intelligence" type="Feat Feature" source="Unearthed Arcana 2026: Villainous Options" id="ID_UA26VO1_FEAT_FEATURE_LICH_ASCENSION_INTELLIGENCE">
+		<compendium display="false" />
+		<description>
+			<p>Intelligence is your spellcasting ability for this feat’s spell.</p>
+			<p><i>Source: Unearthed Arcana 2026: Villainous Options, PDF p. 12</i></p>
+		</description>
+		<sheet alt="Lich Ascension" usage="{{frightening gaze:uses}}/Long Rest">
+			<description>Cast Fear without a slot (Intelligence, DC {{spellcasting:dc:int}}). If you die and have a spirit jar, you re-form beside it with all your HP in 1d10 days unless revived first. Dehydration, malnutrition, and suffocation don’t give you Exhaustion. [UA26VO1]</description>
+		</sheet>
+		<rules>
+			<stat name="frightening gaze:uses" value="1" bonus="base" />
+			<stat name="frightening gaze:uses" value="intelligence:modifier" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Wisdom" type="Feat Feature" source="Unearthed Arcana 2026: Villainous Options" id="ID_UA26VO1_FEAT_FEATURE_LICH_ASCENSION_WISDOM">
+		<compendium display="false" />
+		<description>
+			<p>Wisdom is your spellcasting ability for this feat’s spell.</p>
+			<p><i>Source: Unearthed Arcana 2026: Villainous Options, PDF p. 12</i></p>
+		</description>
+		<sheet alt="Lich Ascension" usage="{{frightening gaze:uses}}/Long Rest">
+			<description>Cast Fear without a slot (Wisdom, DC {{spellcasting:dc:wis}}). If you die and have a spirit jar, you re-form beside it with all your HP in 1d10 days unless revived first. Dehydration, malnutrition, and suffocation don’t give you Exhaustion. [UA26VO1]</description>
+		</sheet>
+		<rules>
+			<stat name="frightening gaze:uses" value="1" bonus="base" />
+			<stat name="frightening gaze:uses" value="wisdom:modifier" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Charisma" type="Feat Feature" source="Unearthed Arcana 2026: Villainous Options" id="ID_UA26VO1_FEAT_FEATURE_LICH_ASCENSION_CHARISMA">
+		<compendium display="false" />
+		<description>
+			<p>Charisma is your spellcasting ability for this feat’s spell.</p>
+			<p><i>Source: Unearthed Arcana 2026: Villainous Options, PDF p. 12</i></p>
+		</description>
+		<sheet alt="Lich Ascension" usage="{{frightening gaze:uses}}/Long Rest">
+			<description>Cast Fear without a slot (Charisma, DC {{spellcasting:dc:cha}}). If you die and have a spirit jar, you re-form beside it with all your HP in 1d10 days unless revived first. Dehydration, malnutrition, and suffocation don’t give you Exhaustion. [UA26VO1]</description>
+		</sheet>
+		<rules>
+			<stat name="frightening gaze:uses" value="1" bonus="base" />
+			<stat name="frightening gaze:uses" value="charisma:modifier" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Lich Ascension" type="Feat" source="Unearthed Arcana 2026: Villainous Options" id="ID_UA26VO1_FEAT_LICH_ASCENSION">
+		<supports>General</supports>
+		<requirements>([character:12],ID_UA26VO1_FEAT_LICH_INITIATE,(ID_UA26VO1_FEAT_ARCANE_RESTORATION||ID_UA26VO1_FEAT_TRANSFER_LIFE||ID_UA26VO1_FEAT_UNDEAD_GRASP))||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Level 12+, at least two Path of the Lich Feats</prerequisite>
+		<description>
+			<p class="flavor">Path of the Lich Feat (Prerequisite: Level 12+, at least two Path of the Lich Feats)</p>
+			<p class="indent">Your last breath is behind you. You are a lich.</p>
+			<p class="indent"><b><i>Ability Score Increase.</i></b> Raise Intelligence, Wisdom or Charisma by 1 (maximum 20).</p>
+			<p class="indent"><b><i>Undead.</i></b> You are Undead.</p>
+			<p class="indent"><b><i>Unholy Anatomy.</i></b> You have Resistance to Necrotic and Poison damage, and dehydration, malnutrition, and suffocation don’t give you Exhaustion.</p>
+			<p class="indent"><b><i>Frightening Gaze.</i></b> You learn <i>Fear</i> if you don’t know it, and it is always prepared. Choose Intelligence, Wisdom, or Charisma as your spellcasting ability for it. You can cast it without a spell slot a number of times equal to your spellcasting ability modifier (minimum once) per Long Rest.</p>
+			<p class="indent"><b><i>Rejuvenation.</i></b> If you die while you have a spirit jar and nobody revives you first, you re-form in 1d10 days. Your new body appears with full Hit Points in the nearest free space within 5 feet of the jar.</p>
+			<p><i>Source: Unearthed Arcana 2026: Villainous Options, PDF p. 12</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_FEAR" /></div>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Increase (Lich Ascension)" supports="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_INTELLIGENCE|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_WISDOM|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_CHARISMA" />
+			<grant type="Racial Trait" id="ID_INTERNAL_RACIAL_TRAIT_TYPE_UNDEAD" />
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_NECROTIC" />
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_POISON" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_FEAR" />
+			<select type="Feat Feature" name="Spellcasting Ability (Lich Ascension)" supports="ID_UA26VO1_FEAT_FEATURE_LICH_ASCENSION_INTELLIGENCE|ID_UA26VO1_FEAT_FEATURE_LICH_ASCENSION_WISDOM|ID_UA26VO1_FEAT_FEATURE_LICH_ASCENSION_CHARISMA" />
+		</rules>
+	</element>
+</elements>

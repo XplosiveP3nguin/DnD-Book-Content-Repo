@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Circle of Mutation</name>
+		<description>Personal-use content for Grim Hollow: The Players Guide. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Circle of Mutation" type="Archetype" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_DRUID_CIRCLE_OF_MUTATION">
+		<supports>Druid Circle</supports>
+		<description>
+			<p class="flavor">Nature is losing. You intend to fix that, one unsettling improvement at a time.</p>
+			<div element="ID_GHPG_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_MUTATION_MUTATE_SHAPE" />
+			<div element="ID_GHPG_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_MUTATION_CIRCLE_FORMS" />
+			<div element="ID_GHPG_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_MUTATION_UNNATURAL_AND_UNNERVING" />
+			<div element="ID_GHPG_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_MUTATION_ENDLESS_EVOLUTION" />
+			<div element="ID_GHPG_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_MUTATION_APEX_PREDATOR_AURA" />
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 51</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_GHPG_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_MUTATION_MUTATE_SHAPE" level="2" />
+			<grant type="Archetype Feature" id="ID_GHPG_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_MUTATION_CIRCLE_FORMS" level="2" />
+			<grant type="Archetype Feature" id="ID_GHPG_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_MUTATION_UNNATURAL_AND_UNNERVING" level="6" />
+			<grant type="Archetype Feature" id="ID_GHPG_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_MUTATION_ENDLESS_EVOLUTION" level="10" />
+			<grant type="Archetype Feature" id="ID_GHPG_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_MUTATION_APEX_PREDATOR_AURA" level="14" />
+		</rules>
+	</element>
+
+	<element name="Mutate Shape" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_MUTATION_MUTATE_SHAPE">
+		<description>
+			<p>You can use Wild Shape as a bonus action. While transformed, you can also use a bonus action to spend a spell slot and gain mutation points equal to its level. Unspent points are lost when that Wild Shape ends.</p>
+			<p class="indent">In beast shape, you can spend mutation points at any time (no action) to take on mutations from the list. Each lasts until that Wild Shape ends.</p>
+			<table><thead><tr><td>Mutation</td><td>Points</td><td>Effect</td></tr></thead><tr><td>Creature of the Sea</td><td>1</td><td>Breathe air and water, with a swim speed of 30 feet. Spend 1 more for 60 feet.</td></tr><tr><td>Creature of the Sky</td><td>3</td><td>A fly speed of 30 feet. Spend 2 more for 60 feet.</td></tr><tr><td>Darkvision</td><td>1</td><td>Darkvision out to 60 feet.</td></tr><tr><td>Echolocation</td><td>4</td><td>Blindsight out to 30 feet while you aren’t deafened.</td></tr><tr><td>Enchanted Attacks</td><td>1</td><td>Your attacks count as magical for overcoming resistance and immunity to nonmagical attacks.</td></tr><tr><td>Enlarge</td><td>1</td><td>You grow one size. Spend 2 more to grow two sizes instead.</td></tr><tr><td>Multiattack</td><td>2 + twice your form’s CR</td><td>When you use your action to make a natural weapon attack, you make two instead.</td></tr><tr><td>Natural Armor</td><td>1, 2 or 3</td><td>Your AC rises by the number of points spent.</td></tr><tr><td>Reduce</td><td>1</td><td>You shrink one size. Spend 2 more to shrink two sizes instead.</td></tr><tr><td>Unnatural Voice</td><td>1</td><td>You can speak normally in beast form, though you still can’t cast spells.</td></tr><tr><td>Venomous Attacks</td><td>2</td><td>Your natural weapon attacks deal an extra 1d4 poison damage.</td></tr></table>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 51</i></p>
+		</description>
+		<sheet action="Bonus Action">
+			<description>Use Wild Shape as a bonus action. While transformed, bonus action: spend a spell slot to gain mutation points equal to its level. Spend them freely: Sea 1 (+1), Sky 3 (+2), Darkvision 1, Echolocation 4, Enchanted Attacks 1, Enlarge or Reduce 1 (+2), Multiattack 2 + 2×CR, Natural Armor 1–3, Voice 1, Venomous 2. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Circle Forms" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_MUTATION_CIRCLE_FORMS">
+		<description>
+			<p>Your Wild Shape can become a beast of CR 1 or lower. Ignore the Max. CR column of the Beast Shapes table, but its other limits still apply. From 6th level, the highest CR you can choose is your druid level divided by 3, rounded down.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 52</i></p>
+		</description>
+		<sheet>
+			<description>Wild Shape into beasts of up to CR 1, subject to the other Beast Shapes limits. [GHPG]</description>
+			<description level="6">Wild Shape into beasts of a CR up to a third of your druid level (round down), subject to the other Beast Shapes limits. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Unnatural and Unnerving" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_MUTATION_UNNATURAL_AND_UNNERVING">
+		<description>
+			<p>You gain proficiency in Intimidation. If you already have it, you instead gain proficiency in Acrobatics, Athletics, Perception, Stealth or Survival. In beast shape with at least one mutation, you have advantage on Charisma (Intimidation) checks.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 52</i></p>
+		</description>
+		<sheet>
+			<description>Advantage on Charisma (Intimidation) checks while in beast shape with at least one mutation. [GHPG]</description>
+		</sheet>
+		<rules>
+			<select type="Proficiency" name="Skill Proficiency (Unnatural and Unnerving)" supports="ID_PROFICIENCY_SKILL_INTIMIDATION|ID_PROFICIENCY_SKILL_ACROBATICS|ID_PROFICIENCY_SKILL_ATHLETICS|ID_PROFICIENCY_SKILL_PERCEPTION|ID_PROFICIENCY_SKILL_STEALTH|ID_PROFICIENCY_SKILL_SURVIVAL" default="ID_PROFICIENCY_SKILL_INTIMIDATION" />
+		</rules>
+	</element>
+
+	<element name="Endless Evolution" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_MUTATION_ENDLESS_EVOLUTION">
+		<description>
+			<p>When you enter Wild Shape, you gain mutation points equal to your Wisdom modifier (at least 1). Any left are lost when you leave beast shape.</p>
+			<p class="indent">You can also use an action to touch a beast and spend a spell slot to mutate it. You get mutation points equal to the slot’s level or the beast’s CR, whichever is lower, and must spend them on its mutations at once or lose them. The changes last until you use this on the same beast again, or until ended by <i>dispel magic</i>, <i>remove curse</i> or similar magic.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 52</i></p>
+		</description>
+		<sheet>
+			<description>Entering Wild Shape gives you {{endless evolution:points}} mutation points. Action: touch a beast and spend a slot to mutate it with points equal to the lower of the slot’s level and its CR. This lasts until you redo it or it is dispelled. [GHPG]</description>
+		</sheet>
+		<rules>
+			<stat name="endless evolution:points" value="1" bonus="base" />
+			<stat name="endless evolution:points" value="wisdom:modifier" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Apex Predator Aura" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_MUTATION_APEX_PREDATOR_AURA">
+		<description>
+			<p>A beast that starts its turn within 30 feet of you must succeed on a Wisdom save against your druid spell save DC or be frightened for 10 minutes. It can use its action on later turns to repeat the save and end the fear. A success at any point makes it immune for 24 hours.</p>
+			<p class="indent">As an action, you can have the aura affect creatures you choose within 30 feet, not only beasts, until the start of your next turn. You can’t take this action again until you finish a long rest.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 52</i></p>
+		</description>
+		<sheet action="Action" usage="1/Long Rest">
+			<description>Always on: beasts starting their turn within 30 ft. make a DC {{druid:spellcasting:dc}} Wisdom save or are frightened for 10 minutes (action to repeat; a success gives 24 hours’ immunity). Action: until your next turn starts, it affects any creatures you choose. [GHPG]</description>
+		</sheet>
+	</element>
+</elements>

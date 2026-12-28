@@ -1,0 +1,223 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Backgrounds</name>
+		<description>Personal-use content for Exploring Eberron. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Changeling Traveler" type="Background" source="Exploring Eberron" id="ID_EXE_BACKGROUND_CHANGELING_TRAVELER">
+		<description>
+			<p>You grew up on the road with a clan of changelings, living by wit and borrowed faces. If you aren’t a changeling yourself, you had a changeling parent and were raised among them.</p>
+			<p class="indent">Clans share personas that are known and trusted in particular places. You are expected to grow a new one that your clan can use: pick or roll it below, then flesh it out.</p>
+			<ul><li>Skill Proficiencies: Deception, Insight</li><li>Tool Proficiencies: Thieves’ tools</li><li>Languages: Skin cant</li><li>Equipment: A <i>shiftweave</i> garment that holds five outfits, a trinket that matters to you, and a belt pouch containing 5 gp</li></ul>
+			<div class="reference"><div element="ID_WOTC_ERLW_MAGIC_ITEM_SHIFTWEAVE" /></div>
+			<div element="ID_EXE_BACKGROUND_FEATURE_CHANGELING_TRAVELER_THE_RIGHT_FACE_FOR_THE_JOB" />
+			<p><i>Source: Exploring Eberron, PDF p. 206</i></p>
+		</description>
+		<setters>
+			<set name="short">Deception, Insight, Thieves’ Tools, Skin Cant</set>
+		</setters>
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_DECEPTION" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_INSIGHT" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_TOOL_PROFICIENCY_THIEVES_TOOLS" />
+			<grant type="Language" id="ID_EXE_LANGUAGE_SKIN_CANT" />
+			<grant type="Background Feature" id="ID_EXE_BACKGROUND_FEATURE_CHANGELING_TRAVELER_THE_RIGHT_FACE_FOR_THE_JOB" requirements="!ID_INTERNAL_GRANT_OPTIONAL_BACKGROUND_FEATURE" />
+			<select type="Background Feature" name="Variant Feature" supports="Optional Background Feature" optional="true" />
+			<select type="List" name="Persona" optional="true">
+				<item id="1">Traveling merchant</item>
+				<item id="2">Charismatic outlaw</item>
+				<item id="3">Itinerant tinker</item>
+				<item id="4">Wandering priest</item>
+				<item id="5">Investigative reporter</item>
+				<item id="6">Bounty hunter</item>
+				<item id="7">Grim mercenary</item>
+				<item id="8">Beloved storyteller</item>
+			</select>
+			<select type="List" name="Personality Trait" number="2">
+				<item id="1">Every stranger has a story, and I want to hear it.</item>
+				<item id="2">I try on a new faith every few days and love them all.</item>
+				<item id="3">Pompous, entitled people need taking down a peg, and I’m happy to do it.</item>
+				<item id="4">Wherever I go, I gather the local rumors and pass on a few of my own.</item>
+				<item id="5">Change keeps me alive. Sitting still doesn’t.</item>
+				<item id="6">Beating a foe isn’t enough; they should look silly too.</item>
+				<item id="7">I keep an eye out for weak points I can use.</item>
+				<item id="8">Secrets delight me, from lost magic to kitchen gossip.</item>
+			</select>
+			<select type="List" name="Ideal">
+				<item id="1">Freedom. No rule or law decides where I go or what I do. (Chaotic)</item>
+				<item id="2">Survival. I do what it takes to keep me and mine alive and thriving. (Neutral)</item>
+				<item id="3">Empathy. I try to see the world through everyone else’s eyes. (Good)</item>
+				<item id="4">Change. Traditions are there to be questioned, and there’s always a newer way. (Chaotic)</item>
+				<item id="5">Predator. If I can fool you, you had it coming. (Evil)</item>
+				<item id="6">Knowledge. A good secret is worth more than gold. (Any)</item>
+			</select>
+			<select type="List" name="Bond">
+				<item id="1">Someone gave their life for mine, and I keep them alive as a persona.</item>
+				<item id="2">My inherited persona is a great folk hero, and I doubt I can measure up.</item>
+				<item id="3">My inherited persona is a notorious villain, and I mean to clear the name.</item>
+				<item id="4">Another changeling clan betrayed my family. I’ll make them pay.</item>
+				<item id="5">I ran with a gang under another face. I miss them, but I’m scared to return.</item>
+				<item id="6">I humiliated a noble I once served. Their thugs want me, and someone I love still works there.</item>
+			</select>
+			<select type="List" name="Flaw">
+				<item id="1">Other people’s property is a concept I’ve never quite grasped.</item>
+				<item id="2">I’d rather tell a good story than a true one.</item>
+				<item id="3">I don’t trust anyone or anything.</item>
+				<item id="4">Plans are for other people; I live for today.</item>
+				<item id="5">Cross me, and I can’t rest until we’re even.</item>
+				<item id="6">I struggle to be honest, even with those closest to me.</item>
+			</select>
+		</rules>
+	</element>
+
+	<element name="Feature: The Right Face for the Job" type="Background Feature" source="Exploring Eberron" id="ID_EXE_BACKGROUND_FEATURE_CHANGELING_TRAVELER_THE_RIGHT_FACE_FOR_THE_JOB">
+		<supports>Background Feature</supports>
+		<description>
+			<p>Your clan’s personas open doors: a priest fed at the temple, a folk hero hidden by the villagers, a veteran with a bunk at the garrison. When you near a community, work out with the DM whether such a persona is known there. While you keep up the act, you can usually get modest food and lodging and hear the local gossip.</p>
+			<p class="indent">You can also ask members of your clan for help or information that doesn’t endanger them. They can expect the same from you.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 207</i></p>
+		</description>
+		<sheet alt="The Right Face for the Job">
+			<description>While you play a clan persona known in a community, you can usually get modest food, lodging and local gossip. Clan members give help or information that doesn’t endanger them, and expect the same of you. [EXE]</description>
+		</sheet>
+	</element>
+
+	<element name="Malenti" type="Background" source="Exploring Eberron" id="ID_EXE_BACKGROUND_MALENTI">
+		<description>
+			<p>You were born a sahuagin of the Eternal Dominion. Through ritual magic you consumed a surface dweller, and took their shape and memories for good. In body you are whatever race you replaced; in mind you are a spy loyal to the Dominion, at least for now.</p>
+			<p class="indent">Decide with your DM why this person was chosen, what your mission is, and how common malenti are in Khorvaire.</p>
+			<ul><li>Skill Proficiencies: Deception, Insight</li><li>Tool Proficiencies: Thieves’ tools, poisoner’s kit or forgery kit</li><li>Languages: Sahuagin</li><li>Equipment: A seashell, a set of traveler’s clothes, and a purse containing 30 gp, which can be spent on gear that fits your victim’s identity</li></ul>
+			<div element="ID_EXE_BACKGROUND_FEATURE_MALENTI_STOLEN_IDENTITY" />
+			<p><i>Source: Exploring Eberron, PDF p. 208</i></p>
+		</description>
+		<setters>
+			<set name="short">Deception, Insight, 1 Tool (Thieves’ Tools, Poisoner’s Kit or Forgery Kit), Sahuagin</set>
+		</setters>
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_DECEPTION" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_INSIGHT" />
+			<select type="Proficiency" name="Tool Proficiency (Malenti)" supports="ID_PROFICIENCY_TOOL_PROFICIENCY_THIEVES_TOOLS|ID_PROFICIENCY_TOOL_PROFICIENCY_POISONERS_KIT|ID_PROFICIENCY_TOOL_PROFICIENCY_FORGERY_KIT" />
+			<grant type="Language" id="ID_MM_LANGUAGE_SAHUAGIN" />
+			<grant type="Background Feature" id="ID_EXE_BACKGROUND_FEATURE_MALENTI_STOLEN_IDENTITY" requirements="!ID_INTERNAL_GRANT_OPTIONAL_BACKGROUND_FEATURE" />
+			<select type="Background Feature" name="Variant Feature" supports="Optional Background Feature" optional="true" />
+			<select type="List" name="Tour of Duty" optional="true">
+				<item id="1">You took your victim’s place when they were young, and their family and friends are long used to you.</item>
+				<item id="2">You made the switch during the Last War and may have fought in it.</item>
+				<item id="3">Your victim vanished at sea years ago. You are their “miraculous” return.</item>
+				<item id="4">Malenti also replaced your victim’s parents or siblings, who now spy in a big city.</item>
+				<item id="5">You took over just a month ago, as your victim came home from Stormreach.</item>
+				<item id="6">It’s been a year, but the switch was messy and some old acquaintances still wonder.</item>
+			</select>
+			<select type="List" name="Personality Trait" number="2">
+				<item id="1">Food is a joy, and I’ll try any dish or drink once.</item>
+				<item id="2">My figures of speech all come from the sea.</item>
+				<item id="3">I despise weakness, my own above all.</item>
+				<item id="4">In matters of romance, I’m a fish on dry land.</item>
+				<item id="5">I’m full of questions about everything.</item>
+				<item id="6">Show me water and I’ll be swimming in it.</item>
+				<item id="7">I keep notes on everyone I meet and everything I see.</item>
+				<item id="8">Khorvaire’s people are crude barbarians. I’m one of them, of course. Truly.</item>
+			</select>
+			<select type="List" name="Ideal">
+				<item id="1">Victory. Whatever it takes to beat my enemy, I’ll do. (Neutral to Evil)</item>
+				<item id="2">The Mission. My task comes before my friends and before my life. (Lawful)</item>
+				<item id="3">Strength. The weak don’t last, so I can’t be weak. (Any)</item>
+				<item id="4">Commitment. What I start, I finish. (Lawful)</item>
+				<item id="5">Knowledge. I gave up my old life to learn for my people. (Neutral)</item>
+				<item id="6">Victim’s Ideals. My victim’s notions, even honor and mercy, are starting to pull at me. (Any)</item>
+			</select>
+			<select type="List" name="Bond">
+				<item id="1">I must learn everything I can about the surface nations and their ways.</item>
+				<item id="2">I’m under orders to watch and protect another member of the party, and nobody told me why.</item>
+				<item id="3">I’m tracking a fiendish overlord and working against its servants.</item>
+				<item id="4">I want to study the old civilizations of the surface: giants, demons and goblins.</item>
+				<item id="5">I’m here to study the magic of the Five Nations and learn what caused the Mourning.</item>
+				<item id="6">Manifest zones and other planes fascinate me.</item>
+			</select>
+			<select type="List" name="Flaw">
+				<item id="1">Charity and mercy make no sense to me.</item>
+				<item id="2">Tender feelings are hard for me to show.</item>
+				<item id="3">Anyone could be an enemy, so I’m always working out how to beat them.</item>
+				<item id="4">I keep getting pulled into helping my victim’s family and friends.</item>
+				<item id="5">I’m torn between the Dominion and what my victim believed in.</item>
+				<item id="6">My victim made terrible mistakes, and now they’re mine.</item>
+			</select>
+		</rules>
+	</element>
+
+	<element name="Feature: Stolen Identity" type="Background Feature" source="Exploring Eberron" id="ID_EXE_BACKGROUND_FEATURE_MALENTI_STOLEN_IDENTITY">
+		<supports>Background Feature</supports>
+		<description>
+			<p>You hold your victim’s place in the world, along with what people expect of it. Choose one of these background features for good: By Popular Demand (entertainer), Criminal Contact (criminal), Military Rank (soldier), Position of Privilege (noble) or Shelter of the Faithful (acolyte).</p>
+			<p><i>Source: Exploring Eberron, PDF p. 208</i></p>
+		</description>
+		<sheet alt="Stolen Identity">
+			<description>You have the memories and standing of the person you replaced, including the background feature you chose. [EXE]</description>
+		</sheet>
+		<rules>
+			<select type="Background Feature" name="Stolen Identity (Malenti)" supports="ID_BACKGROUND_FEATURE_BY_POPULAR_DEMAND|ID_BACKGROUND_FEATURE_CRIMINAL_CONTACT|ID_BACKGROUND_FEATURE_MILITARY_RANK|ID_BACKGROUND_FEATURE_POSITIONOFPRIVILEGE|ID_BACKGROUND_FEATURE_SHELTER_OF_THE_FAITHFUL" />
+		</rules>
+	</element>
+
+	<element name="Feature: Goblin Hospitality" type="Background Feature" source="Exploring Eberron" id="ID_EXE_BACKGROUND_FEATURE_GOBLIN_HOSPITALITY">
+		<supports>Background Feature, Optional Background Feature</supports>
+		<description>
+			<p>Variant feature for Dhakaani goblinoids. With your DM’s approval it can replace the standard feature of any background.</p>
+			<p class="indent">The Khesh’dar keep safe houses and agents in Khorvaire’s cities, and ordinary goblins gladly swap a meal for tales of Dhakaan. In any sizable goblin community you can find somewhere to hide, rest or recover. Your hosts will hide you from the law and other pursuers, but won’t risk their lives for you.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 208</i></p>
+		</description>
+		<sheet alt="Goblin Hospitality">
+			<description>You can hide, rest or recover in any sizable goblin community. They shield you from the law and other pursuers, but won’t risk their lives. [EXE]</description>
+		</sheet>
+		<rules>
+			<grant type="Grants" id="ID_INTERNAL_GRANT_OPTIONAL_BACKGROUND_FEATURE" />
+		</rules>
+	</element>
+
+	<element name="Feature: Uul Dhakaan" type="Background Feature" source="Exploring Eberron" id="ID_EXE_BACKGROUND_FEATURE_UUL_DHAKAAN">
+		<supports>Background Feature, Optional Background Feature</supports>
+		<description>
+			<p>Variant feature for Dhakaani goblinoids. With your DM’s approval it can replace the standard feature of any background.</p>
+			<p class="indent">You are closely tied to the shared dream of the Dhakaani Empire. You tend to remember your dreams, and you may have a mentor there: a dead hero, an ancestor or a living uul’kala bard. Whenever you take a long rest, you might be given a vision, a mission or a clue about what you face.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 208</i></p>
+		</description>
+		<sheet alt="Uul Dhakaan">
+			<description>You are tied to the dream of Dhakaan. A long rest may bring you a vision, a mission or a clue about your situation (DM’s call). [EXE]</description>
+		</sheet>
+		<rules>
+			<grant type="Grants" id="ID_INTERNAL_GRANT_OPTIONAL_BACKGROUND_FEATURE" />
+		</rules>
+	</element>
+
+	<element name="Feature: Aquatic Adaptation" type="Background Feature" source="Exploring Eberron" id="ID_EXE_BACKGROUND_FEATURE_AQUATIC_ADAPTATION">
+		<supports>Background Feature, Optional Background Feature</supports>
+		<requirements>ID_EXE_BACKGROUND_MALENTI</requirements>
+		<description>
+			<p>Variant feature for the malenti background, taken instead of Stolen Identity if your DM allows it.</p>
+			<p class="indent">The identity you wear carries no fame or influence, but you were magebred for land and sea and can breathe underwater. The gills along your ribs aren’t natural for your apparent race, and draw attention whenever your torso is bare.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 208</i></p>
+		</description>
+		<sheet alt="Aquatic Adaptation">
+			<description>You can breathe underwater. The gills along your ribs draw attention if your torso is exposed. [EXE]</description>
+		</sheet>
+		<rules>
+			<grant type="Grants" id="ID_INTERNAL_GRANT_OPTIONAL_BACKGROUND_FEATURE" />
+		</rules>
+	</element>
+
+	<element name="Feature: Fey Nature" type="Background Feature" source="Exploring Eberron" id="ID_EXE_BACKGROUND_FEATURE_FEY_NATURE">
+		<supports>Background Feature, Optional Background Feature</supports>
+		<description>
+			<p>Variant feature for a character of any race who spent part of their childhood in Thelanis. With your DM’s permission, it can replace your background’s feature.</p>
+			<p class="indent">You’re more at ease with fey than with your own kind, and they often welcome you. Hostile fey are as dangerous as ever, but others are more willing to talk, trade stories or let you cross their land in safety. Minor spirits hidden in cupboards and clearings may offer small favors or advice. You are always expected to pay for what you receive, even if only with a song or some food.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 199</i></p>
+		</description>
+		<sheet alt="Fey Nature">
+			<description>Fey who aren’t hostile are more likely to talk with you and may offer safe passage, stories, or minor aid and advice. You must always repay them, if only with a song or some food. [EXE]</description>
+		</sheet>
+		<rules>
+			<grant type="Grants" id="ID_INTERNAL_GRANT_OPTIONAL_BACKGROUND_FEATURE" />
+		</rules>
+	</element>
+</elements>

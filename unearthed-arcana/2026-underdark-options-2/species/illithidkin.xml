@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Illithidkin</name>
+		<description>Personal-use content for Unearthed Arcana 2026: Underdark Options 2. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Intelligence" type="Racial Trait" source="Unearthed Arcana 2026: Underdark Options 2" id="ID_UA26UD2_RACIAL_TRAIT_ILLITHIDKIN_PSIONIC_APTITUDE_INTELLIGENCE">
+		<compendium display="false" />
+		<description>
+			<p>Intelligence is your spellcasting ability for the spells of Psionic Aptitude.</p>
+			<p><i>Source: Unearthed Arcana 2026: Underdark Options 2, PDF p. 7</i></p>
+		</description>
+		<sheet alt="Psionic Aptitude">
+			<description>You know Mage Hand and can make the hand Invisible (Intelligence). [UA26UD2]</description>
+			<description level="3">You know Mage Hand and can make the hand Invisible. Cast Command once per Long Rest without a slot (Intelligence). [UA26UD2]</description>
+			<description level="5">You know Mage Hand and can make the hand Invisible. Cast Command and Levitate once each per Long Rest without a slot (Intelligence). [UA26UD2]</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_MAGE_HAND" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_COMMAND" level="3" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_LEVITATE" level="5" />
+		</rules>
+	</element>
+
+	<element name="Wisdom" type="Racial Trait" source="Unearthed Arcana 2026: Underdark Options 2" id="ID_UA26UD2_RACIAL_TRAIT_ILLITHIDKIN_PSIONIC_APTITUDE_WISDOM">
+		<compendium display="false" />
+		<description>
+			<p>Wisdom is your spellcasting ability for the spells of Psionic Aptitude.</p>
+			<p><i>Source: Unearthed Arcana 2026: Underdark Options 2, PDF p. 7</i></p>
+		</description>
+		<sheet alt="Psionic Aptitude">
+			<description>You know Mage Hand and can make the hand Invisible (Wisdom). [UA26UD2]</description>
+			<description level="3">You know Mage Hand and can make the hand Invisible. Cast Command once per Long Rest without a slot (Wisdom). [UA26UD2]</description>
+			<description level="5">You know Mage Hand and can make the hand Invisible. Cast Command and Levitate once each per Long Rest without a slot (Wisdom). [UA26UD2]</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_MAGE_HAND" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_COMMAND" level="3" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_LEVITATE" level="5" />
+		</rules>
+	</element>
+
+	<element name="Charisma" type="Racial Trait" source="Unearthed Arcana 2026: Underdark Options 2" id="ID_UA26UD2_RACIAL_TRAIT_ILLITHIDKIN_PSIONIC_APTITUDE_CHARISMA">
+		<compendium display="false" />
+		<description>
+			<p>Charisma is your spellcasting ability for the spells of Psionic Aptitude.</p>
+			<p><i>Source: Unearthed Arcana 2026: Underdark Options 2, PDF p. 7</i></p>
+		</description>
+		<sheet alt="Psionic Aptitude">
+			<description>You know Mage Hand and can make the hand Invisible (Charisma). [UA26UD2]</description>
+			<description level="3">You know Mage Hand and can make the hand Invisible. Cast Command once per Long Rest without a slot (Charisma). [UA26UD2]</description>
+			<description level="5">You know Mage Hand and can make the hand Invisible. Cast Command and Levitate once each per Long Rest without a slot (Charisma). [UA26UD2]</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_MAGE_HAND" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_COMMAND" level="3" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_LEVITATE" level="5" />
+		</rules>
+	</element>
+
+	<element name="Illithidkin" type="Race" source="Unearthed Arcana 2026: Underdark Options 2" id="ID_UA26UD2_RACE_ILLITHIDKIN">
+		<description>
+			<p>Survivors of mind flayer experiments who still resemble what they once were, but with purple skin, writhing tentacles and the first stirrings of psionic power. Most live as long as their original species.</p>
+			<p class="indent"><b><i>Creature Type:</i></b> Humanoid</p>
+			<p class="indent"><b><i>Size:</i></b> Medium (about 5–6 feet tall) or Small (about 2–4 feet tall), chosen when you pick this species</p>
+			<p class="indent"><b><i>Speed:</i></b> 30 feet</p>
+			<div element="ID_UA26UD2_RACIAL_TRAIT_ILLITHIDKIN_DARKVISION" />
+			<div element="ID_UA26UD2_RACIAL_TRAIT_ILLITHIDKIN_PSIONIC_APTITUDE" />
+			<div element="ID_UA26UD2_RACIAL_TRAIT_ILLITHIDKIN_SHARPENED_MIND" />
+			<div element="ID_UA26UD2_RACIAL_TRAIT_ILLITHIDKIN_TELEPATHY" />
+			<p><i>Source: Unearthed Arcana 2026: Underdark Options 2, PDF p. 7</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Improvement Option (Illithidkin)" supports="Custom Ability Score Improvement Option" requirements="!ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<select type="Racial Trait" name="Size (Illithidkin)" supports="ID_INTERNAL_RACIAL_TRAIT_SMALL|ID_INTERNAL_RACIAL_TRAIT_MEDIUM" />
+			<stat name="innate speed" value="30" bonus="base" />
+			<grant type="Language" id="ID_LANGUAGE_COMMON" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<select type="Language" name="Language (Illithidkin)" supports="Standard" number="2" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<select type="Language" name="Customized Language (Illithidkin)" supports="Custom Race Language" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" number="3" />
+			<grant type="Racial Trait" id="ID_UA26UD2_RACIAL_TRAIT_ILLITHIDKIN_DARKVISION" />
+			<grant type="Racial Trait" id="ID_UA26UD2_RACIAL_TRAIT_ILLITHIDKIN_PSIONIC_APTITUDE" />
+			<grant type="Racial Trait" id="ID_UA26UD2_RACIAL_TRAIT_ILLITHIDKIN_SHARPENED_MIND" />
+			<grant type="Racial Trait" id="ID_UA26UD2_RACIAL_TRAIT_ILLITHIDKIN_TELEPATHY" />
+		</rules>
+	</element>
+
+	<element name="Darkvision" type="Racial Trait" source="Unearthed Arcana 2026: Underdark Options 2" id="ID_UA26UD2_RACIAL_TRAIT_ILLITHIDKIN_DARKVISION">
+		<description>
+			<p>You have Darkvision out to 120 feet.</p>
+			<p><i>Source: Unearthed Arcana 2026: Underdark Options 2, PDF p. 7</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Vision" id="ID_VISION_DARKVISION" />
+			<stat name="darkvision:range" value="120" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Psionic Aptitude" type="Racial Trait" source="Unearthed Arcana 2026: Underdark Options 2" id="ID_UA26UD2_RACIAL_TRAIT_ILLITHIDKIN_PSIONIC_APTITUDE">
+		<description>
+			<p>You know <i>Mage Hand</i> and can make its hand Invisible. <i>Command</i> is always prepared from character level 3, and <i>Levitate</i> from level 5. You can cast each of those two once per Long Rest without a spell slot, as well as with slots of the right level.</p>
+			<p class="indent">Choose Intelligence, Wisdom, or Charisma as your spellcasting ability for these spells.</p>
+			<p><i>Source: Unearthed Arcana 2026: Underdark Options 2, PDF p. 7</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Racial Trait" name="Spellcasting Ability (Psionic Aptitude)" supports="ID_UA26UD2_RACIAL_TRAIT_ILLITHIDKIN_PSIONIC_APTITUDE_INTELLIGENCE|ID_UA26UD2_RACIAL_TRAIT_ILLITHIDKIN_PSIONIC_APTITUDE_WISDOM|ID_UA26UD2_RACIAL_TRAIT_ILLITHIDKIN_PSIONIC_APTITUDE_CHARISMA" />
+		</rules>
+	</element>
+
+	<element name="Sharpened Mind" type="Racial Trait" source="Unearthed Arcana 2026: Underdark Options 2" id="ID_UA26UD2_RACIAL_TRAIT_ILLITHIDKIN_SHARPENED_MIND">
+		<description>
+			<p>You have Resistance to Psychic damage and Advantage on saves to avoid or end the Charmed condition.</p>
+			<p><i>Source: Unearthed Arcana 2026: Underdark Options 2, PDF p. 7</i></p>
+		</description>
+		<sheet>
+			<description>You have Advantage on saves to avoid or end the Charmed condition. [UA26UD2]</description>
+		</sheet>
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_PSYCHIC" />
+		</rules>
+	</element>
+
+	<element name="Telepathy" type="Racial Trait" source="Unearthed Arcana 2026: Underdark Options 2" id="ID_UA26UD2_RACIAL_TRAIT_ILLITHIDKIN_TELEPATHY">
+		<description>
+			<p>You have telepathy out to 30 feet.</p>
+			<p><i>Source: Unearthed Arcana 2026: Underdark Options 2, PDF p. 7</i></p>
+		</description>
+		<sheet>
+			<description>You have telepathy out to {{telepathy:range}} ft. [UA26UD2]</description>
+		</sheet>
+		<rules>
+			<stat name="telepathy:range" value="30" bonus="base" />
+		</rules>
+	</element>
+</elements>

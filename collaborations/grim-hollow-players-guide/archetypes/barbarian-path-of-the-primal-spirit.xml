@@ -1,0 +1,621 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Path of the Primal Spirit</name>
+		<description>Personal-use content for Grim Hollow: The Players Guide. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Path of the Primal Spirit" type="Archetype" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_BARBARIAN_PATH_OF_THE_PRIMAL_SPIRIT">
+		<supports>Primal Path</supports>
+		<description>
+			<p class="flavor">A spirit of the wild walks beside you, and when you rage, it rages too.</p>
+			<div element="ID_GHPG_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_PRIMAL_SPIRIT_PRIMAL_COMPANION" />
+			<div element="ID_GHPG_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_PRIMAL_SPIRIT_SHARED_RAGE" />
+			<div element="ID_GHPG_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_PRIMAL_SPIRIT_KIN_TO_BEASTS" />
+			<div element="ID_GHPG_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_PRIMAL_SPIRIT_SKINRIDERS_TRANCE" />
+			<div element="ID_GHPG_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_PRIMAL_SPIRIT_SHAPE_OF_THE_WILD" />
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 42</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_GHPG_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_PRIMAL_SPIRIT_PRIMAL_COMPANION" level="3" />
+			<grant type="Archetype Feature" id="ID_GHPG_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_PRIMAL_SPIRIT_SHARED_RAGE" level="3" />
+			<grant type="Archetype Feature" id="ID_GHPG_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_PRIMAL_SPIRIT_KIN_TO_BEASTS" level="6" />
+			<grant type="Archetype Feature" id="ID_GHPG_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_PRIMAL_SPIRIT_SKINRIDERS_TRANCE" level="10" />
+			<grant type="Archetype Feature" id="ID_GHPG_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_PRIMAL_SPIRIT_SHAPE_OF_THE_WILD" level="14" />
+		</rules>
+	</element>
+
+	<element name="Primal Companion" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_PRIMAL_SPIRIT_PRIMAL_COMPANION">
+		<description>
+			<p>A spirit joins you as a primal companion. Choose Guardian or Striker, and then land, sea or sky. Its statistics use your proficiency bonus (PB), and its challenge rating equals your PB. How it looks is up to you and changes nothing. It has a physical body but doesn’t need to breathe, eat or sleep, and the two of you can speak telepathically while on the same plane.</p>
+			<p class="indent">As an action, you can dismiss it, or summon it to within 30 feet of you.</p>
+			<p class="indent"><b><i>In Combat.</i></b> It shares your initiative and acts right after you. It moves and uses its reaction on its own, but only takes the Dodge action unless you use a bonus action to command a different one. If you are incapacitated, it acts as it likes.</p>
+			<p class="indent"><b><i>Healing.</i></b> Spend one minute tending it to restore 2d6 of its hit points. It regains all of them when you finish a long rest. If it dies, it returns after your next long rest in a form you choose.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 42</i></p>
+		</description>
+		<sheet>
+			<description>Shares your initiative and acts right after you; it Dodges unless you command another action (bonus action). Action: dismiss it, or summon it within 30 ft. Tend it for 1 minute to heal it 2d6. Fully healed, or revived in a form you choose, when you finish a long rest. [GHPG]</description>
+		</sheet>
+		<rules>
+			<select type="Companion" name="Primal Companion" supports="ID_GHPG_COMPANION_PRIMAL_GUARDIAN_LAND|ID_GHPG_COMPANION_PRIMAL_GUARDIAN_SEA|ID_GHPG_COMPANION_PRIMAL_GUARDIAN_SKY|ID_GHPG_COMPANION_PRIMAL_STRIKER_LAND|ID_GHPG_COMPANION_PRIMAL_STRIKER_SEA|ID_GHPG_COMPANION_PRIMAL_STRIKER_SKY" />
+		</rules>
+	</element>
+
+	<element name="Shared Rage" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_PRIMAL_SPIRIT_SHARED_RAGE">
+		<description>
+			<p>Your primal companion has resistance to bludgeoning, piercing and slashing damage while you rage.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 43</i></p>
+		</description>
+		<sheet>
+			<description>While you rage, your primal companion has resistance to bludgeoning, piercing and slashing damage. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Kin to Beasts" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_PRIMAL_SPIRIT_KIN_TO_BEASTS">
+		<description>
+			<p>You can cast <i>animal friendship</i> and <i>speak with animals</i>, using Constitution as your spellcasting ability. Casting either one uses up this feature until you finish a short or long rest.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 43</i></p>
+			<div class="reference"><div element="ID_PHB_SPELL_ANIMAL_FRIENDSHIP" /><div element="ID_PHB_SPELL_SPEAK_WITH_ANIMALS" /></div>
+		</description>
+		<sheet usage="1/Short Rest">
+			<description>Cast animal friendship or speak with animals (one or the other) with Constitution. [GHPG]</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_PHB_SPELL_ANIMAL_FRIENDSHIP" />
+			<grant type="Spell" id="ID_PHB_SPELL_SPEAK_WITH_ANIMALS" />
+		</rules>
+	</element>
+
+	<element name="Skinrider’s Trance" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_PRIMAL_SPIRIT_SKINRIDERS_TRANCE">
+		<description>
+			<p>As an action, you enter a trance and possess either your primal companion or a beast affected by your <i>animal friendship</i> spell. You sense through the creature and fully control its movement and actions. You use its physical statistics and abilities but keep your own mental ones.</p>
+			<p class="indent">Meanwhile your own body is blind and deaf and can’t move or act. The trance can last a number of hours up to half your barbarian level + your Constitution modifier. It ends early if you choose (no action), if the creature drops to 0 hit points, or if you end up on different planes. You can’t enter it again until you finish a long rest.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 43</i></p>
+			<div class="reference"><div element="ID_PHB_SPELL_ANIMAL_FRIENDSHIP" /></div>
+		</description>
+		<sheet action="Action" usage="1/Long Rest">
+			<description>Possess your primal companion or a beast under your animal friendship for up to {{skinriders trance:hours}} hours. You control it fully and keep your mental scores. Your own body is blinded, deafened and can’t act. [GHPG]</description>
+		</sheet>
+		<rules>
+			<stat name="skinriders trance:hours" value="level:barbarian:half" bonus="base" />
+			<stat name="skinriders trance:hours" value="constitution:modifier" bonus="ability" />
+		</rules>
+	</element>
+
+	<element name="Shape of the Wild" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_PRIMAL_SPIRIT_SHAPE_OF_THE_WILD">
+		<description>
+			<p>As a bonus action on your turn, you change your primal companion into a different form. Its current hit points become the new form’s maximum. You can’t do this again until you finish a short or long rest.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 43</i></p>
+		</description>
+		<sheet action="Bonus Action" usage="1/Short Rest">
+			<description>Change your primal companion to a new form. Its hit points become the new form’s maximum. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Primal Guardian (Land)" type="Companion" source="Grim Hollow: The Players Guide" id="ID_GHPG_COMPANION_PRIMAL_GUARDIAN_LAND">
+		<compendium display="false" />
+		<description>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 43</i></p>
+		</description>
+		<setters>
+			<set name="size">Large</set>
+			<set name="type">Beast</set>
+			<set name="alignment">neutral</set>
+			<set name="ac">12 + PB (natural armor)</set>
+			<set name="hp">5 + six times your barbarian level</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">15</set>
+			<set name="dexterity">12</set>
+			<set name="constitution">16</set>
+			<set name="intelligence">4</set>
+			<set name="wisdom">12</set>
+			<set name="charisma">6</set>
+			<set name="saves">Str +2 plus PB, Con +3 plus PB</set>
+			<set name="skills">Athletics +2 plus PB, Intimidation -2 plus twice PB, Perception +1 plus PB</set>
+			<set name="senses">darkvision 60 ft., passive Perception 11 + PB</set>
+			<set name="languages">understands your languages but can’t speak</set>
+			<set name="challenge">—</set>
+			<set name="traits">ID_GHPG_COMPANION_TRAIT_PRIMAL_GUARDIAN_LAND_PROTECTIVE_INSTINCT,ID_GHPG_COMPANION_TRAIT_PRIMAL_GUARDIAN_LAND_VIGILANT</set>
+			<set name="actions">ID_GHPG_COMPANION_ACTION_PRIMAL_GUARDIAN_LAND_NATURAL_WEAPON</set>
+			<set name="reactions">ID_GHPG_COMPANION_REACTION_PRIMAL_GUARDIAN_LAND_BODY_BLOCK</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="12" />
+			<stat name="companion:ac" value="proficiency" />
+			<stat name="companion:hp:max" value="5" bonus="base" />
+			<stat name="companion:hp:max" value="level:barbarian" />
+			<stat name="companion:hp:max" value="level:barbarian" />
+			<stat name="companion:hp:max" value="level:barbarian" />
+			<stat name="companion:hp:max" value="level:barbarian" />
+			<stat name="companion:hp:max" value="level:barbarian" />
+			<stat name="companion:hp:max" value="level:barbarian" />
+			<stat name="companion:speed" value="30" bonus="base" />
+			<stat name="companion:proficiency" value="proficiency" bonus="base" />
+			<stat name="companion:proficiency" value="-2" bonus="base companion PB removal" />
+			<stat name="companion:strength:save:proficiency" value="companion:proficiency" bonus="base" />
+			<stat name="companion:constitution:save:proficiency" value="companion:proficiency" bonus="base" />
+			<stat name="companion:athletics:proficiency" value="companion:proficiency" bonus="base" />
+			<stat name="companion:perception:proficiency" value="companion:proficiency" bonus="base" />
+			<stat name="companion:intimidation:proficiency" value="companion:proficiency" bonus="base" />
+			<stat name="companion:intimidation:proficiency" value="companion:proficiency" bonus="double" />
+			<grant type="Companion Trait" id="ID_GHPG_COMPANION_TRAIT_PRIMAL_GUARDIAN_LAND_PROTECTIVE_INSTINCT" />
+			<grant type="Companion Trait" id="ID_GHPG_COMPANION_TRAIT_PRIMAL_GUARDIAN_LAND_VIGILANT" />
+		</rules>
+	</element>
+
+	<element name="Protective Instinct" type="Companion Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_COMPANION_TRAIT_PRIMAL_GUARDIAN_LAND_PROTECTIVE_INSTINCT">
+		<compendium display="false" />
+		<description>
+			<p>When the guardian falls below half its hit points, it becomes enraged for 10 minutes and gains temporary hit points equal to half its maximum. While it is enraged, hostile creatures within 5 feet of it have disadvantage on attack rolls against anyone else.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 43</i></p>
+		</description>
+		<sheet>
+			<description>When the guardian falls below half its hit points, it becomes enraged for 10 minutes and gains temporary hit points equal to half its maximum. While it is enraged, hostile creatures within 5 feet of it have disadvantage on attack rolls against anyone else. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Vigilant" type="Companion Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_COMPANION_TRAIT_PRIMAL_GUARDIAN_LAND_VIGILANT">
+		<compendium display="false" />
+		<description>
+			<p>The guardian can’t be surprised.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 43</i></p>
+		</description>
+		<sheet>
+			<description>The guardian can’t be surprised. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Natural Weapon" type="Companion Action" source="Grim Hollow: The Players Guide" id="ID_GHPG_COMPANION_ACTION_PRIMAL_GUARDIAN_LAND_NATURAL_WEAPON">
+		<compendium display="false" />
+		<description>
+			<p>Melee Weapon Attack: +2 plus PB to hit, reach 5 ft., one target. Hit: 1d4 + 2 bludgeoning, piercing or slashing damage, depending on its form.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 43</i></p>
+		</description>
+		<sheet>
+			<description>Melee Weapon Attack: +2 plus PB to hit, reach 5 ft., one target. Hit: 1d4 + 2 bludgeoning, piercing or slashing damage, depending on its form. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Body Block" type="Companion Reaction" source="Grim Hollow: The Players Guide" id="ID_GHPG_COMPANION_REACTION_PRIMAL_GUARDIAN_LAND_BODY_BLOCK">
+		<compendium display="false" />
+		<description>
+			<p>When an attack hits an ally within 5 feet of it, the guardian takes the damage in the ally’s place.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 43</i></p>
+		</description>
+		<sheet>
+			<description>When an attack hits an ally within 5 feet of it, the guardian takes the damage in the ally’s place. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Primal Guardian (Sea)" type="Companion" source="Grim Hollow: The Players Guide" id="ID_GHPG_COMPANION_PRIMAL_GUARDIAN_SEA">
+		<compendium display="false" />
+		<description>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 43</i></p>
+		</description>
+		<setters>
+			<set name="size">Large</set>
+			<set name="type">Beast</set>
+			<set name="alignment">neutral</set>
+			<set name="ac">12 + PB (natural armor)</set>
+			<set name="hp">5 + six times your barbarian level</set>
+			<set name="speed">30 ft., swim 45 ft.</set>
+			<set name="strength">15</set>
+			<set name="dexterity">12</set>
+			<set name="constitution">16</set>
+			<set name="intelligence">4</set>
+			<set name="wisdom">12</set>
+			<set name="charisma">6</set>
+			<set name="saves">Str +2 plus PB, Con +3 plus PB</set>
+			<set name="skills">Athletics +2 plus PB, Intimidation -2 plus twice PB, Perception +1 plus PB</set>
+			<set name="senses">darkvision 60 ft., passive Perception 11 + PB</set>
+			<set name="languages">understands your languages but can’t speak</set>
+			<set name="challenge">—</set>
+			<set name="traits">ID_GHPG_COMPANION_TRAIT_PRIMAL_GUARDIAN_SEA_PROTECTIVE_INSTINCT,ID_GHPG_COMPANION_TRAIT_PRIMAL_GUARDIAN_SEA_VIGILANT</set>
+			<set name="actions">ID_GHPG_COMPANION_ACTION_PRIMAL_GUARDIAN_SEA_NATURAL_WEAPON</set>
+			<set name="reactions">ID_GHPG_COMPANION_REACTION_PRIMAL_GUARDIAN_SEA_BODY_BLOCK</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="12" />
+			<stat name="companion:ac" value="proficiency" />
+			<stat name="companion:hp:max" value="5" bonus="base" />
+			<stat name="companion:hp:max" value="level:barbarian" />
+			<stat name="companion:hp:max" value="level:barbarian" />
+			<stat name="companion:hp:max" value="level:barbarian" />
+			<stat name="companion:hp:max" value="level:barbarian" />
+			<stat name="companion:hp:max" value="level:barbarian" />
+			<stat name="companion:hp:max" value="level:barbarian" />
+			<stat name="companion:speed" value="30" bonus="base" />
+			<stat name="companion:speed:swim" value="45" bonus="base" />
+			<stat name="companion:proficiency" value="proficiency" bonus="base" />
+			<stat name="companion:proficiency" value="-2" bonus="base companion PB removal" />
+			<stat name="companion:strength:save:proficiency" value="companion:proficiency" bonus="base" />
+			<stat name="companion:constitution:save:proficiency" value="companion:proficiency" bonus="base" />
+			<stat name="companion:athletics:proficiency" value="companion:proficiency" bonus="base" />
+			<stat name="companion:perception:proficiency" value="companion:proficiency" bonus="base" />
+			<stat name="companion:intimidation:proficiency" value="companion:proficiency" bonus="base" />
+			<stat name="companion:intimidation:proficiency" value="companion:proficiency" bonus="double" />
+			<grant type="Companion Trait" id="ID_GHPG_COMPANION_TRAIT_PRIMAL_GUARDIAN_SEA_PROTECTIVE_INSTINCT" />
+			<grant type="Companion Trait" id="ID_GHPG_COMPANION_TRAIT_PRIMAL_GUARDIAN_SEA_VIGILANT" />
+		</rules>
+	</element>
+
+	<element name="Protective Instinct" type="Companion Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_COMPANION_TRAIT_PRIMAL_GUARDIAN_SEA_PROTECTIVE_INSTINCT">
+		<compendium display="false" />
+		<description>
+			<p>When the guardian falls below half its hit points, it becomes enraged for 10 minutes and gains temporary hit points equal to half its maximum. While it is enraged, hostile creatures within 5 feet of it have disadvantage on attack rolls against anyone else.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 43</i></p>
+		</description>
+		<sheet>
+			<description>When the guardian falls below half its hit points, it becomes enraged for 10 minutes and gains temporary hit points equal to half its maximum. While it is enraged, hostile creatures within 5 feet of it have disadvantage on attack rolls against anyone else. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Vigilant" type="Companion Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_COMPANION_TRAIT_PRIMAL_GUARDIAN_SEA_VIGILANT">
+		<compendium display="false" />
+		<description>
+			<p>The guardian can’t be surprised.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 43</i></p>
+		</description>
+		<sheet>
+			<description>The guardian can’t be surprised. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Natural Weapon" type="Companion Action" source="Grim Hollow: The Players Guide" id="ID_GHPG_COMPANION_ACTION_PRIMAL_GUARDIAN_SEA_NATURAL_WEAPON">
+		<compendium display="false" />
+		<description>
+			<p>Melee Weapon Attack: +2 plus PB to hit, reach 5 ft., one target. Hit: 1d4 + 2 bludgeoning, piercing or slashing damage, depending on its form.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 43</i></p>
+		</description>
+		<sheet>
+			<description>Melee Weapon Attack: +2 plus PB to hit, reach 5 ft., one target. Hit: 1d4 + 2 bludgeoning, piercing or slashing damage, depending on its form. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Body Block" type="Companion Reaction" source="Grim Hollow: The Players Guide" id="ID_GHPG_COMPANION_REACTION_PRIMAL_GUARDIAN_SEA_BODY_BLOCK">
+		<compendium display="false" />
+		<description>
+			<p>When an attack hits an ally within 5 feet of it, the guardian takes the damage in the ally’s place.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 43</i></p>
+		</description>
+		<sheet>
+			<description>When an attack hits an ally within 5 feet of it, the guardian takes the damage in the ally’s place. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Primal Guardian (Sky)" type="Companion" source="Grim Hollow: The Players Guide" id="ID_GHPG_COMPANION_PRIMAL_GUARDIAN_SKY">
+		<compendium display="false" />
+		<description>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 43</i></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">Beast</set>
+			<set name="alignment">neutral</set>
+			<set name="ac">12 + PB (natural armor)</set>
+			<set name="hp">5 + six times your barbarian level</set>
+			<set name="speed">30 ft., fly 45 ft.</set>
+			<set name="strength">15</set>
+			<set name="dexterity">12</set>
+			<set name="constitution">16</set>
+			<set name="intelligence">4</set>
+			<set name="wisdom">12</set>
+			<set name="charisma">6</set>
+			<set name="saves">Str +2 plus PB, Con +3 plus PB</set>
+			<set name="skills">Athletics +2 plus PB, Intimidation -2 plus twice PB, Perception +1 plus PB</set>
+			<set name="senses">darkvision 60 ft., passive Perception 11 + PB</set>
+			<set name="languages">understands your languages but can’t speak</set>
+			<set name="challenge">—</set>
+			<set name="traits">ID_GHPG_COMPANION_TRAIT_PRIMAL_GUARDIAN_SKY_PROTECTIVE_INSTINCT,ID_GHPG_COMPANION_TRAIT_PRIMAL_GUARDIAN_SKY_VIGILANT</set>
+			<set name="actions">ID_GHPG_COMPANION_ACTION_PRIMAL_GUARDIAN_SKY_NATURAL_WEAPON</set>
+			<set name="reactions">ID_GHPG_COMPANION_REACTION_PRIMAL_GUARDIAN_SKY_BODY_BLOCK</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="12" />
+			<stat name="companion:ac" value="proficiency" />
+			<stat name="companion:hp:max" value="5" bonus="base" />
+			<stat name="companion:hp:max" value="level:barbarian" />
+			<stat name="companion:hp:max" value="level:barbarian" />
+			<stat name="companion:hp:max" value="level:barbarian" />
+			<stat name="companion:hp:max" value="level:barbarian" />
+			<stat name="companion:hp:max" value="level:barbarian" />
+			<stat name="companion:hp:max" value="level:barbarian" />
+			<stat name="companion:speed" value="30" bonus="base" />
+			<stat name="companion:speed:fly" value="45" bonus="base" />
+			<stat name="companion:proficiency" value="proficiency" bonus="base" />
+			<stat name="companion:proficiency" value="-2" bonus="base companion PB removal" />
+			<stat name="companion:strength:save:proficiency" value="companion:proficiency" bonus="base" />
+			<stat name="companion:constitution:save:proficiency" value="companion:proficiency" bonus="base" />
+			<stat name="companion:athletics:proficiency" value="companion:proficiency" bonus="base" />
+			<stat name="companion:perception:proficiency" value="companion:proficiency" bonus="base" />
+			<stat name="companion:intimidation:proficiency" value="companion:proficiency" bonus="base" />
+			<stat name="companion:intimidation:proficiency" value="companion:proficiency" bonus="double" />
+			<grant type="Companion Trait" id="ID_GHPG_COMPANION_TRAIT_PRIMAL_GUARDIAN_SKY_PROTECTIVE_INSTINCT" />
+			<grant type="Companion Trait" id="ID_GHPG_COMPANION_TRAIT_PRIMAL_GUARDIAN_SKY_VIGILANT" />
+		</rules>
+	</element>
+
+	<element name="Protective Instinct" type="Companion Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_COMPANION_TRAIT_PRIMAL_GUARDIAN_SKY_PROTECTIVE_INSTINCT">
+		<compendium display="false" />
+		<description>
+			<p>When the guardian falls below half its hit points, it becomes enraged for 10 minutes and gains temporary hit points equal to half its maximum. While it is enraged, hostile creatures within 5 feet of it have disadvantage on attack rolls against anyone else.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 43</i></p>
+		</description>
+		<sheet>
+			<description>When the guardian falls below half its hit points, it becomes enraged for 10 minutes and gains temporary hit points equal to half its maximum. While it is enraged, hostile creatures within 5 feet of it have disadvantage on attack rolls against anyone else. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Vigilant" type="Companion Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_COMPANION_TRAIT_PRIMAL_GUARDIAN_SKY_VIGILANT">
+		<compendium display="false" />
+		<description>
+			<p>The guardian can’t be surprised.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 43</i></p>
+		</description>
+		<sheet>
+			<description>The guardian can’t be surprised. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Natural Weapon" type="Companion Action" source="Grim Hollow: The Players Guide" id="ID_GHPG_COMPANION_ACTION_PRIMAL_GUARDIAN_SKY_NATURAL_WEAPON">
+		<compendium display="false" />
+		<description>
+			<p>Melee Weapon Attack: +2 plus PB to hit, reach 5 ft., one target. Hit: 1d4 + 2 bludgeoning, piercing or slashing damage, depending on its form.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 43</i></p>
+		</description>
+		<sheet>
+			<description>Melee Weapon Attack: +2 plus PB to hit, reach 5 ft., one target. Hit: 1d4 + 2 bludgeoning, piercing or slashing damage, depending on its form. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Body Block" type="Companion Reaction" source="Grim Hollow: The Players Guide" id="ID_GHPG_COMPANION_REACTION_PRIMAL_GUARDIAN_SKY_BODY_BLOCK">
+		<compendium display="false" />
+		<description>
+			<p>When an attack hits an ally within 5 feet of it, the guardian takes the damage in the ally’s place.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 43</i></p>
+		</description>
+		<sheet>
+			<description>When an attack hits an ally within 5 feet of it, the guardian takes the damage in the ally’s place. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Primal Striker (Land)" type="Companion" source="Grim Hollow: The Players Guide" id="ID_GHPG_COMPANION_PRIMAL_STRIKER_LAND">
+		<compendium display="false" />
+		<description>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 43</i></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">Beast</set>
+			<set name="alignment">neutral</set>
+			<set name="ac">12 + PB (natural armor)</set>
+			<set name="hp">5 + four times your barbarian level</set>
+			<set name="speed">40 ft.</set>
+			<set name="strength">15</set>
+			<set name="dexterity">15</set>
+			<set name="constitution">14</set>
+			<set name="intelligence">4</set>
+			<set name="wisdom">12</set>
+			<set name="charisma">7</set>
+			<set name="saves">Dex +2 plus PB, Wis +1 plus PB</set>
+			<set name="skills">Perception +1 plus PB, Stealth +2 plus PB</set>
+			<set name="senses">darkvision 60 ft., passive Perception 11 + PB</set>
+			<set name="languages">understands your languages but can’t speak</set>
+			<set name="challenge">—</set>
+			<set name="traits">ID_GHPG_COMPANION_TRAIT_PRIMAL_STRIKER_LAND_ENRAGED_STRIKES</set>
+			<set name="actions">ID_GHPG_COMPANION_ACTION_PRIMAL_STRIKER_LAND_NATURAL_WEAPON</set>
+			<set name="reactions">ID_GHPG_COMPANION_REACTION_PRIMAL_STRIKER_LAND_HARRY</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="12" />
+			<stat name="companion:ac" value="proficiency" />
+			<stat name="companion:hp:max" value="5" bonus="base" />
+			<stat name="companion:hp:max" value="level:barbarian" />
+			<stat name="companion:hp:max" value="level:barbarian" />
+			<stat name="companion:hp:max" value="level:barbarian" />
+			<stat name="companion:hp:max" value="level:barbarian" />
+			<stat name="companion:speed" value="40" bonus="base" />
+			<stat name="companion:proficiency" value="proficiency" bonus="base" />
+			<stat name="companion:proficiency" value="-2" bonus="base companion PB removal" />
+			<stat name="companion:dexterity:save:proficiency" value="companion:proficiency" bonus="base" />
+			<stat name="companion:wisdom:save:proficiency" value="companion:proficiency" bonus="base" />
+			<stat name="companion:perception:proficiency" value="companion:proficiency" bonus="base" />
+			<stat name="companion:stealth:proficiency" value="companion:proficiency" bonus="base" />
+			<grant type="Companion Trait" id="ID_GHPG_COMPANION_TRAIT_PRIMAL_STRIKER_LAND_ENRAGED_STRIKES" />
+		</rules>
+	</element>
+
+	<element name="Enraged Strikes" type="Companion Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_COMPANION_TRAIT_PRIMAL_STRIKER_LAND_ENRAGED_STRIKES">
+		<compendium display="false" />
+		<description>
+			<p>While you rage, the striker’s natural weapon attacks deal extra damage equal to your Rage Damage bonus.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 43</i></p>
+		</description>
+		<sheet>
+			<description>While you rage, the striker’s natural weapon attacks deal extra damage equal to your Rage Damage bonus. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Natural Weapon" type="Companion Action" source="Grim Hollow: The Players Guide" id="ID_GHPG_COMPANION_ACTION_PRIMAL_STRIKER_LAND_NATURAL_WEAPON">
+		<compendium display="false" />
+		<description>
+			<p>Melee Weapon Attack: +2 plus PB to hit, reach 5 ft., one target. Hit: 1d8 + PB bludgeoning, piercing or slashing damage, depending on its form.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 43</i></p>
+		</description>
+		<sheet>
+			<description>Melee Weapon Attack: +2 plus PB to hit, reach 5 ft., one target. Hit: 1d8 + PB bludgeoning, piercing or slashing damage, depending on its form. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Harry" type="Companion Reaction" source="Grim Hollow: The Players Guide" id="ID_GHPG_COMPANION_REACTION_PRIMAL_STRIKER_LAND_HARRY">
+		<compendium display="false" />
+		<description>
+			<p>The striker grants advantage on an attack roll made against a creature within 5 feet of it.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 43</i></p>
+		</description>
+		<sheet>
+			<description>The striker grants advantage on an attack roll made against a creature within 5 feet of it. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Primal Striker (Sea)" type="Companion" source="Grim Hollow: The Players Guide" id="ID_GHPG_COMPANION_PRIMAL_STRIKER_SEA">
+		<compendium display="false" />
+		<description>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 43</i></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">Beast</set>
+			<set name="alignment">neutral</set>
+			<set name="ac">12 + PB (natural armor)</set>
+			<set name="hp">5 + four times your barbarian level</set>
+			<set name="speed">40 ft., swim 60 ft.</set>
+			<set name="strength">15</set>
+			<set name="dexterity">15</set>
+			<set name="constitution">14</set>
+			<set name="intelligence">4</set>
+			<set name="wisdom">12</set>
+			<set name="charisma">7</set>
+			<set name="saves">Dex +2 plus PB, Wis +1 plus PB</set>
+			<set name="skills">Perception +1 plus PB, Stealth +2 plus PB</set>
+			<set name="senses">darkvision 60 ft., passive Perception 11 + PB</set>
+			<set name="languages">understands your languages but can’t speak</set>
+			<set name="challenge">—</set>
+			<set name="traits">ID_GHPG_COMPANION_TRAIT_PRIMAL_STRIKER_SEA_AQUATIC_ASSAULT,ID_GHPG_COMPANION_TRAIT_PRIMAL_STRIKER_SEA_ENRAGED_STRIKES</set>
+			<set name="actions">ID_GHPG_COMPANION_ACTION_PRIMAL_STRIKER_SEA_NATURAL_WEAPON</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="12" />
+			<stat name="companion:ac" value="proficiency" />
+			<stat name="companion:hp:max" value="5" bonus="base" />
+			<stat name="companion:hp:max" value="level:barbarian" />
+			<stat name="companion:hp:max" value="level:barbarian" />
+			<stat name="companion:hp:max" value="level:barbarian" />
+			<stat name="companion:hp:max" value="level:barbarian" />
+			<stat name="companion:speed" value="40" bonus="base" />
+			<stat name="companion:speed:swim" value="60" bonus="base" />
+			<stat name="companion:proficiency" value="proficiency" bonus="base" />
+			<stat name="companion:proficiency" value="-2" bonus="base companion PB removal" />
+			<stat name="companion:dexterity:save:proficiency" value="companion:proficiency" bonus="base" />
+			<stat name="companion:wisdom:save:proficiency" value="companion:proficiency" bonus="base" />
+			<stat name="companion:perception:proficiency" value="companion:proficiency" bonus="base" />
+			<stat name="companion:stealth:proficiency" value="companion:proficiency" bonus="base" />
+			<grant type="Companion Trait" id="ID_GHPG_COMPANION_TRAIT_PRIMAL_STRIKER_SEA_AQUATIC_ASSAULT" />
+			<grant type="Companion Trait" id="ID_GHPG_COMPANION_TRAIT_PRIMAL_STRIKER_SEA_ENRAGED_STRIKES" />
+		</rules>
+	</element>
+
+	<element name="Aquatic Assault" type="Companion Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_COMPANION_TRAIT_PRIMAL_STRIKER_SEA_AQUATIC_ASSAULT">
+		<compendium display="false" />
+		<description>
+			<p>While submerged, the striker has advantage on natural weapon attacks against submerged creatures that have no swim speed.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 43</i></p>
+		</description>
+		<sheet>
+			<description>While submerged, the striker has advantage on natural weapon attacks against submerged creatures that have no swim speed. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Enraged Strikes" type="Companion Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_COMPANION_TRAIT_PRIMAL_STRIKER_SEA_ENRAGED_STRIKES">
+		<compendium display="false" />
+		<description>
+			<p>While you rage, the striker’s natural weapon attacks deal extra damage equal to your Rage Damage bonus.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 43</i></p>
+		</description>
+		<sheet>
+			<description>While you rage, the striker’s natural weapon attacks deal extra damage equal to your Rage Damage bonus. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Natural Weapon" type="Companion Action" source="Grim Hollow: The Players Guide" id="ID_GHPG_COMPANION_ACTION_PRIMAL_STRIKER_SEA_NATURAL_WEAPON">
+		<compendium display="false" />
+		<description>
+			<p>Melee Weapon Attack: +2 plus PB to hit, reach 5 ft., one target. Hit: 1d8 + PB bludgeoning, piercing or slashing damage, depending on its form.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 43</i></p>
+		</description>
+		<sheet>
+			<description>Melee Weapon Attack: +2 plus PB to hit, reach 5 ft., one target. Hit: 1d8 + PB bludgeoning, piercing or slashing damage, depending on its form. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Primal Striker (Sky)" type="Companion" source="Grim Hollow: The Players Guide" id="ID_GHPG_COMPANION_PRIMAL_STRIKER_SKY">
+		<compendium display="false" />
+		<description>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 43</i></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">Beast</set>
+			<set name="alignment">neutral</set>
+			<set name="ac">12 + PB (natural armor)</set>
+			<set name="hp">5 + four times your barbarian level</set>
+			<set name="speed">40 ft., fly 60 ft.</set>
+			<set name="strength">15</set>
+			<set name="dexterity">15</set>
+			<set name="constitution">14</set>
+			<set name="intelligence">4</set>
+			<set name="wisdom">12</set>
+			<set name="charisma">7</set>
+			<set name="saves">Dex +2 plus PB, Wis +1 plus PB</set>
+			<set name="skills">Perception +1 plus PB, Stealth +2 plus PB</set>
+			<set name="senses">darkvision 60 ft., passive Perception 11 + PB</set>
+			<set name="languages">understands your languages but can’t speak</set>
+			<set name="challenge">—</set>
+			<set name="traits">ID_GHPG_COMPANION_TRAIT_PRIMAL_STRIKER_SKY_FLYBY,ID_GHPG_COMPANION_TRAIT_PRIMAL_STRIKER_SKY_ENRAGED_STRIKES</set>
+			<set name="actions">ID_GHPG_COMPANION_ACTION_PRIMAL_STRIKER_SKY_NATURAL_WEAPON</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="12" />
+			<stat name="companion:ac" value="proficiency" />
+			<stat name="companion:hp:max" value="5" bonus="base" />
+			<stat name="companion:hp:max" value="level:barbarian" />
+			<stat name="companion:hp:max" value="level:barbarian" />
+			<stat name="companion:hp:max" value="level:barbarian" />
+			<stat name="companion:hp:max" value="level:barbarian" />
+			<stat name="companion:speed" value="40" bonus="base" />
+			<stat name="companion:speed:fly" value="60" bonus="base" />
+			<stat name="companion:proficiency" value="proficiency" bonus="base" />
+			<stat name="companion:proficiency" value="-2" bonus="base companion PB removal" />
+			<stat name="companion:dexterity:save:proficiency" value="companion:proficiency" bonus="base" />
+			<stat name="companion:wisdom:save:proficiency" value="companion:proficiency" bonus="base" />
+			<stat name="companion:perception:proficiency" value="companion:proficiency" bonus="base" />
+			<stat name="companion:stealth:proficiency" value="companion:proficiency" bonus="base" />
+			<grant type="Companion Trait" id="ID_GHPG_COMPANION_TRAIT_PRIMAL_STRIKER_SKY_FLYBY" />
+			<grant type="Companion Trait" id="ID_GHPG_COMPANION_TRAIT_PRIMAL_STRIKER_SKY_ENRAGED_STRIKES" />
+		</rules>
+	</element>
+
+	<element name="Flyby" type="Companion Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_COMPANION_TRAIT_PRIMAL_STRIKER_SKY_FLYBY">
+		<compendium display="false" />
+		<description>
+			<p>Flying out of an enemy’s reach doesn’t provoke opportunity attacks against the striker.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 43</i></p>
+		</description>
+		<sheet>
+			<description>Flying out of an enemy’s reach doesn’t provoke opportunity attacks against the striker. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Enraged Strikes" type="Companion Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_COMPANION_TRAIT_PRIMAL_STRIKER_SKY_ENRAGED_STRIKES">
+		<compendium display="false" />
+		<description>
+			<p>While you rage, the striker’s natural weapon attacks deal extra damage equal to your Rage Damage bonus.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 43</i></p>
+		</description>
+		<sheet>
+			<description>While you rage, the striker’s natural weapon attacks deal extra damage equal to your Rage Damage bonus. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Natural Weapon" type="Companion Action" source="Grim Hollow: The Players Guide" id="ID_GHPG_COMPANION_ACTION_PRIMAL_STRIKER_SKY_NATURAL_WEAPON">
+		<compendium display="false" />
+		<description>
+			<p>Melee Weapon Attack: +2 plus PB to hit, reach 5 ft., one target. Hit: 1d8 + PB bludgeoning, piercing or slashing damage, depending on its form.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 43</i></p>
+		</description>
+		<sheet>
+			<description>Melee Weapon Attack: +2 plus PB to hit, reach 5 ft., one target. Hit: 1d8 + PB bludgeoning, piercing or slashing damage, depending on its form. [GHPG]</description>
+		</sheet>
+	</element>
+</elements>

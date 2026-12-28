@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Bariaur</name>
+		<description>Personal-use content for D&amp;D Beyond Drops. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Bariaur" type="Race" source="D&amp;D Beyond Drops" id="ID_DROPS_RACE_BARIAUR">
+		<description>
+			<p>Horned folk with a humanoid’s upper body and a sheep’s lower half, descended from the wild plane of Ysgard. They wander in search of adventure, riches and a good party, and never walk away from a righteous fight.</p>
+			<p class="indent"><b><i>Creature Type:</i></b> Celestial</p>
+			<p class="indent"><b><i>Size:</i></b> Medium (about 5–7 feet tall)</p>
+			<p class="indent"><b><i>Speed:</i></b> 35 feet</p>
+			<div element="ID_DROPS_RACIAL_TRAIT_BARIAUR_DARKVISION" />
+			<div element="ID_DROPS_RACIAL_TRAIT_BARIAUR_RAM" />
+			<div element="ID_DROPS_RACIAL_TRAIT_BARIAUR_STABLE_STANCE" />
+			<div element="ID_DROPS_RACIAL_TRAIT_BARIAUR_WANDERERS_INSTINCTS" />
+			<p><i>Source: D&amp;D Beyond Drops, D&amp;D Beyond page</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Improvement Option (Bariaur)" supports="Custom Ability Score Improvement Option" requirements="!ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<grant type="Size" id="ID_SIZE_MEDIUM" />
+			<stat name="innate speed" value="35" bonus="base" />
+			<grant type="Language" id="ID_LANGUAGE_COMMON" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<select type="Language" name="Language (Bariaur)" supports="Standard" number="2" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<select type="Language" name="Customized Language (Bariaur)" supports="Custom Race Language" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" number="3" />
+			<grant type="Racial Trait" id="ID_INTERNAL_RACIAL_TRAIT_TYPE_CELESTIAL" />
+			<grant type="Racial Trait" id="ID_DROPS_RACIAL_TRAIT_BARIAUR_DARKVISION" />
+			<grant type="Racial Trait" id="ID_DROPS_RACIAL_TRAIT_BARIAUR_RAM" />
+			<grant type="Racial Trait" id="ID_DROPS_RACIAL_TRAIT_BARIAUR_STABLE_STANCE" />
+			<grant type="Racial Trait" id="ID_DROPS_RACIAL_TRAIT_BARIAUR_WANDERERS_INSTINCTS" />
+		</rules>
+	</element>
+
+	<element name="Darkvision" type="Racial Trait" source="D&amp;D Beyond Drops" id="ID_DROPS_RACIAL_TRAIT_BARIAUR_DARKVISION">
+		<description>
+			<p>You have Darkvision out to 60 feet.</p>
+			<p><i>Source: D&amp;D Beyond Drops, D&amp;D Beyond page</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Vision" id="ID_VISION_DARKVISION" />
+		</rules>
+	</element>
+
+	<element name="Ram" type="Racial Trait" source="D&amp;D Beyond Drops" id="ID_DROPS_RACIAL_TRAIT_BARIAUR_RAM">
+		<description>
+			<p>On your turn, if you move at least 10 feet straight toward a creature and then hit it with an Unarmed Strike to Shove it, it has Disadvantage on the save.</p>
+			<p><i>Source: D&amp;D Beyond Drops, D&amp;D Beyond page</i></p>
+		</description>
+		<sheet>
+			<description>If you move 10+ ft. straight toward a creature and then use the Shove option of your Unarmed Strike on it, it has Disadvantage on the save. [DROPS]</description>
+		</sheet>
+	</element>
+
+	<element name="Stable Stance" type="Racial Trait" source="D&amp;D Beyond Drops" id="ID_DROPS_RACIAL_TRAIT_BARIAUR_STABLE_STANCE">
+		<description>
+			<p>You have Advantage on saves to avoid being knocked Prone.</p>
+			<p><i>Source: D&amp;D Beyond Drops, D&amp;D Beyond page</i></p>
+		</description>
+		<sheet>
+			<description>You have Advantage on saves to avoid being knocked Prone. [DROPS]</description>
+		</sheet>
+	</element>
+
+	<element name="Wanderer’s Instincts" type="Racial Trait" source="D&amp;D Beyond Drops" id="ID_DROPS_RACIAL_TRAIT_BARIAUR_WANDERERS_INSTINCTS">
+		<description>
+			<p>You have proficiency in your choice of Animal Handling, Arcana, Nature, or Survival.</p>
+			<p><i>Source: D&amp;D Beyond Drops, D&amp;D Beyond page</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Proficiency" name="Skill Proficiency (Wanderer’s Instincts)" supports="ID_PROFICIENCY_SKILL_ANIMALHANDLING|ID_PROFICIENCY_SKILL_ARCANA|ID_PROFICIENCY_SKILL_NATURE|ID_PROFICIENCY_SKILL_SURVIVAL" />
+		</rules>
+	</element>
+</elements>

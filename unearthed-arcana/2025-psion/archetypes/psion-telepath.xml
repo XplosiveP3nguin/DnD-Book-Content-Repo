@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Telepath</name>
+		<description>Personal-use content for Unearthed Arcana 2025: Psion. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Telepath" type="Archetype" source="Unearthed Arcana 2025: Psion" id="ID_UA25PSI_ARCHETYPE_PSION_TELEPATH">
+		<supports>Psion Subclass</supports>
+		<description>
+			<p class="flavor">Master Tactics in the Landscape of the Mind</p>
+			<p class="indent">Minds are open country to you. You can stand guard over a friend’s thoughts or slip unnoticed through an enemy’s.</p>
+			<div element="ID_UA25PSI_ARCHETYPE_FEATURE_PSION_TELEPATH_MIND_INFILTRATOR" />
+			<div element="ID_UA25PSI_ARCHETYPE_FEATURE_PSION_TELEPATH_TELEPATH_SPELLS" />
+			<div element="ID_UA25PSI_ARCHETYPE_FEATURE_PSION_TELEPATH_TELEPATHIC_DISTRACTION" />
+			<div element="ID_UA25PSI_ARCHETYPE_FEATURE_PSION_TELEPATH_BULWARK_MIND" />
+			<div element="ID_UA25PSI_ARCHETYPE_FEATURE_PSION_TELEPATH_POTENT_THOUGHTS" />
+			<div element="ID_UA25PSI_ARCHETYPE_FEATURE_PSION_TELEPATH_TELEPATHIC_BOLSTERING" />
+			<div element="ID_UA25PSI_ARCHETYPE_FEATURE_PSION_TELEPATH_SCRAMBLE_MINDS" />
+			<p><i>Source: Unearthed Arcana 2025: Psion, PDF p. 10</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_UA25PSI_ARCHETYPE_FEATURE_PSION_TELEPATH_MIND_INFILTRATOR" level="3" />
+			<grant type="Archetype Feature" id="ID_UA25PSI_ARCHETYPE_FEATURE_PSION_TELEPATH_TELEPATH_SPELLS" level="3" />
+			<grant type="Archetype Feature" id="ID_UA25PSI_ARCHETYPE_FEATURE_PSION_TELEPATH_TELEPATHIC_DISTRACTION" level="3" />
+			<grant type="Archetype Feature" id="ID_UA25PSI_ARCHETYPE_FEATURE_PSION_TELEPATH_BULWARK_MIND" level="6" />
+			<grant type="Archetype Feature" id="ID_UA25PSI_ARCHETYPE_FEATURE_PSION_TELEPATH_POTENT_THOUGHTS" level="6" />
+			<grant type="Archetype Feature" id="ID_UA25PSI_ARCHETYPE_FEATURE_PSION_TELEPATH_TELEPATHIC_BOLSTERING" level="10" />
+			<grant type="Archetype Feature" id="ID_UA25PSI_ARCHETYPE_FEATURE_PSION_TELEPATH_SCRAMBLE_MINDS" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Mind Infiltrator" type="Archetype Feature" source="Unearthed Arcana 2025: Psion" id="ID_UA25PSI_ARCHETYPE_FEATURE_PSION_TELEPATH_MIND_INFILTRATOR">
+		<description>
+			<p>When you cast <i>Detect Thoughts</i>, you can spend one Psionic Energy Die so the spell needs no components and no Concentration. When you use its Read Thoughts effect, a target that fails the Wisdom save doesn’t learn that you are probing its mind.</p>
+			<p><i>Source: Unearthed Arcana 2025: Psion, PDF p. 10</i></p>
+		</description>
+		<sheet alt="Mind Infiltrator" usage="Psionic Energy Die">
+			<description>Cast Detect Thoughts without components or Concentration. A target that fails its Wisdom save against Read Thoughts doesn’t know you’re probing its mind. [UA25PSI]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 3: Telepath Spells" type="Archetype Feature" source="Unearthed Arcana 2025: Psion" id="ID_UA25PSI_ARCHETYPE_FEATURE_PSION_TELEPATH_TELEPATH_SPELLS">
+		<description>
+			<p>These spells are always prepared for you from the listed Psion level.</p>
+			<table><thead><tr><td>Psion Level</td><td>Spells</td></tr></thead><tr><td>3</td><td><i>Bane, Command, Detect Thoughts, Mind Spike</i></td></tr><tr><td>5</td><td><i>Counterspell, Slow</i></td></tr><tr><td>7</td><td><i>Compulsion, Confusion</i></td></tr><tr><td>9</td><td><i>Modify Memory, Yolande’s Regal Presence</i></td></tr></table>
+			<p><i>Source: Unearthed Arcana 2025: Psion, PDF p. 10</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_BANE" level="3" spellcasting="Psion" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_COMMAND" level="3" spellcasting="Psion" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_DETECT_THOUGHTS" level="3" spellcasting="Psion" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_MIND_SPIKE" level="3" spellcasting="Psion" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_COUNTERSPELL" level="5" spellcasting="Psion" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SLOW" level="5" spellcasting="Psion" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_COMPULSION" level="7" spellcasting="Psion" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_CONFUSION" level="7" spellcasting="Psion" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_MODIFY_MEMORY" level="9" spellcasting="Psion" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_YOLANDES_REGAL_PRESENCE" level="9" spellcasting="Psion" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Telepathic Distraction" type="Archetype Feature" source="Unearthed Arcana 2025: Psion" id="ID_UA25PSI_ARCHETYPE_FEATURE_PSION_TELEPATH_TELEPATHIC_DISTRACTION">
+		<description>
+			<p>When an attack roll by a creature you can see hits, and that creature is in range of your telepathy, you can take a Reaction to lower the roll by one Psionic Energy Die. You spend the die only if the attack then misses.</p>
+			<p><i>Source: Unearthed Arcana 2025: Psion, PDF p. 10</i></p>
+		</description>
+		<sheet alt="Telepathic Distraction" action="Reaction" usage="Psionic Energy Die">
+			<description>A creature you can see within your telepathy range ({{psion:telepathy:range}} ft.) that hits subtracts 1d{{psion:psionic power:dice size}} from its attack roll. The die is spent only if the attack misses. [UA25PSI]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 6: Bulwark Mind" type="Archetype Feature" source="Unearthed Arcana 2025: Psion" id="ID_UA25PSI_ARCHETYPE_FEATURE_PSION_TELEPATH_BULWARK_MIND">
+		<description>
+			<p>As your turn starts, you can spend one Psionic Energy Die to fortify your mind for 10 minutes. You have Resistance to Psychic damage, and you add a roll of your Psionic Energy Die, without spending it, to your Intelligence, Wisdom, and Charisma saves. You lose this benefit while Incapacitated.</p>
+			<p><i>Source: Unearthed Arcana 2025: Psion, PDF p. 10</i></p>
+		</description>
+		<sheet alt="Bulwark Mind" usage="Psionic Energy Die">
+			<description>At the start of your turn, for 10 minutes: Resistance to Psychic damage, and add 1d{{psion:psionic power:dice size}} to Intelligence, Wisdom, and Charisma saves (die not spent). No benefit while Incapacitated. [UA25PSI]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 6: Potent Thoughts" type="Archetype Feature" source="Unearthed Arcana 2025: Psion" id="ID_UA25PSI_ARCHETYPE_FEATURE_PSION_TELEPATH_POTENT_THOUGHTS">
+		<description>
+			<p>Your telepathy reaches 60 feet, and you add your Intelligence modifier to the damage of your Psion cantrips.</p>
+			<p><i>Source: Unearthed Arcana 2025: Psion, PDF p. 10</i></p>
+		</description>
+		<sheet alt="Potent Thoughts">
+			<description>Add {{intelligence:modifier}} to the damage of your Psion cantrips. Your telepathy has a range of 60 ft. [UA25PSI]</description>
+		</sheet>
+		<rules>
+			<stat name="psion:telepathy:range" value="60" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Level 10: Telepathic Bolstering" type="Archetype Feature" source="Unearthed Arcana 2025: Psion" id="ID_UA25PSI_ARCHETYPE_FEATURE_PSION_TELEPATH_TELEPATHIC_BOLSTERING">
+		<description>
+			<p>When you fail an ability check or miss with an attack roll, or a creature you can see in range of your telepathy does, you can take a Reaction to add a Psionic Energy Die to the d20. You spend the die only if the check then succeeds or the attack then hits.</p>
+			<p><i>Source: Unearthed Arcana 2025: Psion, PDF p. 10</i></p>
+		</description>
+		<sheet alt="Telepathic Bolstering" action="Reaction" usage="Psionic Energy Die">
+			<description>On a failed ability check or missed attack roll by you or a creature you can see within your telepathy range, add 1d{{psion:psionic power:dice size}} to the d20. The die is spent only if that turns it into a success or hit. [UA25PSI]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: Scramble Minds" type="Archetype Feature" source="Unearthed Arcana 2025: Psion" id="ID_UA25PSI_ARCHETYPE_FEATURE_PSION_TELEPATH_SCRAMBLE_MINDS">
+		<description>
+			<p>You can spend four Psionic Energy Dice, rather than a slot, to cast <i>Confusion</i>. The Sphere of that casting can have a 30-foot radius, and you can pick one creature you can see in the area to succeed on its save automatically.</p>
+			<p class="indent">When a creature affected by the spell starts its turn, you choose its behavior from the spell’s table rather than having it roll.</p>
+			<p><i>Source: Unearthed Arcana 2025: Psion, PDF p. 10</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_CONFUSION" /></div>
+		</description>
+		<sheet alt="Scramble Minds" usage="4 Psionic Energy Die">
+			<description>Cast Confusion without a spell slot. Its radius can be 30 ft., and one creature you can see in the area can automatically save. You choose affected creatures’ behavior from the table at the start of their turns. [UA25PSI]</description>
+		</sheet>
+	</element>
+</elements>

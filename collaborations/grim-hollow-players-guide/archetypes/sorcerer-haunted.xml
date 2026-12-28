@@ -1,0 +1,201 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Haunted</name>
+		<description>Personal-use content for Grim Hollow: The Players Guide. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Haunted" type="Archetype" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_SORCERER_HAUNTED">
+		<supports>Sorcerous Origin</supports>
+		<description>
+			<p class="flavor">You nearly died once. Something followed you back and it still hasn’t left.</p>
+			<div element="ID_GHPG_ARCHETYPE_FEATURE_SORCERER_HAUNTED_HAUNTED_SPELLS" />
+			<div element="ID_GHPG_ARCHETYPE_FEATURE_SORCERER_HAUNTED_PHANTOM_COMPANION" />
+			<div element="ID_GHPG_ARCHETYPE_FEATURE_SORCERER_HAUNTED_SIXTH_SENSE" />
+			<div element="ID_GHPG_ARCHETYPE_FEATURE_SORCERER_HAUNTED_STRENGTH_OF_SPIRIT" />
+			<div element="ID_GHPG_ARCHETYPE_FEATURE_SORCERER_HAUNTED_DEATHLY_PALLOR" />
+			<div element="ID_GHPG_ARCHETYPE_FEATURE_SORCERER_HAUNTED_PHANTOM_POSSESSION" />
+			<div element="ID_GHPG_ARCHETYPE_FEATURE_SORCERER_HAUNTED_BECOME_DEATH" />
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 70</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_GHPG_ARCHETYPE_FEATURE_SORCERER_HAUNTED_HAUNTED_SPELLS" level="1" />
+			<grant type="Archetype Feature" id="ID_GHPG_ARCHETYPE_FEATURE_SORCERER_HAUNTED_PHANTOM_COMPANION" level="1" />
+			<grant type="Archetype Feature" id="ID_GHPG_ARCHETYPE_FEATURE_SORCERER_HAUNTED_SIXTH_SENSE" level="1" />
+			<grant type="Archetype Feature" id="ID_GHPG_ARCHETYPE_FEATURE_SORCERER_HAUNTED_STRENGTH_OF_SPIRIT" level="6" />
+			<grant type="Archetype Feature" id="ID_GHPG_ARCHETYPE_FEATURE_SORCERER_HAUNTED_DEATHLY_PALLOR" level="6" />
+			<grant type="Archetype Feature" id="ID_GHPG_ARCHETYPE_FEATURE_SORCERER_HAUNTED_PHANTOM_POSSESSION" level="14" />
+			<grant type="Archetype Feature" id="ID_GHPG_ARCHETYPE_FEATURE_SORCERER_HAUNTED_BECOME_DEATH" level="18" />
+		</rules>
+	</element>
+
+	<element name="Haunted Spells" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_SORCERER_HAUNTED_HAUNTED_SPELLS">
+		<description>
+			<p>You learn these spells at the sorcerer levels shown. They are sorcerer spells for you and don’t count against your spells known. You can cast each with a spell slot, or by spending sorcery points equal to its level.</p>
+			<table><thead><tr><td>Sorcerer Level</td><td>Spell</td></tr></thead><tr><td>1</td><td><i>Unseen Servant</i></td></tr><tr><td>3</td><td><i>See Invisibility</i></td></tr><tr><td>5</td><td><i>Speak with Dead</i></td></tr><tr><td>7</td><td><i>Death Ward</i></td></tr><tr><td>9</td><td><i>Little Death</i></td></tr></table>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 70</i></p>
+		</description>
+		<sheet>
+			<description>You can cast your Haunted Spells with sorcery points equal to the spell’s level instead of a slot. [GHPG]</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_PHB_SPELL_UNSEEN_SERVANT" level="1" spellcasting="Sorcerer" />
+			<grant type="Spell" id="ID_PHB_SPELL_SEE_INVISIBILITY" level="3" spellcasting="Sorcerer" />
+			<grant type="Spell" id="ID_PHB_SPELL_SPEAK_WITH_DEAD" level="5" spellcasting="Sorcerer" />
+			<grant type="Spell" id="ID_PHB_SPELL_DEATH_WARD" level="7" spellcasting="Sorcerer" />
+			<grant type="Spell" id="ID_GHPG_SPELL_LITTLE_DEATH" level="9" spellcasting="Sorcerer" />
+		</rules>
+	</element>
+
+	<element name="Phantom Companion" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_SORCERER_HAUNTED_PHANTOM_COMPANION">
+		<description>
+			<p>You learn <i>find familiar</i> and can cast it as a ritual. It doesn’t count against your spells known. The only form it can take is a <i>specter</i>, and its creature type is undead.</p>
+			<p class="indent">As an action, you can order your phantom to turn invisible until it attacks or you cast a spell through it. Only magic can track it while it is invisible, though anything it holds stays visible.</p>
+			<p class="indent">From 3rd level, when you take the Attack action, you can give up one of your attacks to let your phantom use its reaction to make a Life Drain attack.</p>
+			<p class="indent">This creature isn’t printed in the book. Its statistics come from the System Reference Document 5.1 (CC BY 4.0).</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 71</i></p>
+			<div class="reference"><div element="ID_PHB_SPELL_FIND_FAMILIAR" /></div>
+		</description>
+		<sheet>
+			<description>Your find familiar (ritual) summons a specter. Action: it turns invisible until it attacks or you cast through it. [GHPG]</description>
+			<description level="3">Your find familiar (ritual) summons a specter. Action: it turns invisible until it attacks or you cast through it. Give up one attack of your Attack action to let it make a Life Drain attack as a reaction. [GHPG]</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_PHB_SPELL_FIND_FAMILIAR" spellcasting="Sorcerer" />
+			<select type="Companion" name="Phantom Companion" supports="ID_GHPG_COMPANION_PHANTOM_COMPANION_SPECTER" />
+		</rules>
+	</element>
+
+	<element name="Sixth Sense" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_SORCERER_HAUNTED_SIXTH_SENSE">
+		<description>
+			<p>You add your Charisma modifier to your initiative rolls.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 71</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="initiative" value="charisma:modifier" />
+		</rules>
+	</element>
+
+	<element name="Strength of Spirit" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_SORCERER_HAUNTED_STRENGTH_OF_SPIRIT">
+		<description>
+			<p>Your specter grows stronger:</p>
+			<ul><li>Its hit point maximum increases by four times your sorcerer level.</li><li>It can deliver spells of any range, not only touch. The other rules for casting through a familiar still apply.</li><li>When you use your action to cast a spell, you can use a bonus action that turn to command it to make a Life Drain attack against a creature in range.</li></ul>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 71</i></p>
+		</description>
+		<sheet action="Bonus Action">
+			<description>After casting a spell with your action, your specter makes a Life Drain attack. It can deliver spells of any range and has extra HP equal to four times your sorcerer level. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Deathly Pallor" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_SORCERER_HAUNTED_DEATHLY_PALLOR">
+		<description>
+			<p>You have resistance to necrotic damage. When you cast a sorcerer spell that deals damage, you can change that damage to necrotic.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 71</i></p>
+		</description>
+		<sheet>
+			<description>You can change the damage type of your sorcerer spells to necrotic. [GHPG]</description>
+		</sheet>
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_NECROTIC" />
+		</rules>
+	</element>
+
+	<element name="Phantom Possession" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_SORCERER_HAUNTED_PHANTOM_POSSESSION">
+		<description>
+			<p>As an action, you send your phantom into a creature within 5 feet of it. The creature must succeed on a Charisma save against your spell save DC or be possessed for 1 minute. While inside, the phantom can’t act, interact with anything or be affected by spells or abilities.</p>
+			<p class="indent">While you and the target are within 100 feet of each other, you share a telepathic link. If you are conscious, you can use it to give orders (no action), which the creature does its best to follow. Without orders, it defends itself, Dodging if it still has its action.</p>
+			<p class="indent">Each time the target takes damage, it repeats the save. On a success, the possession ends and your phantom reappears in the nearest unoccupied space. You can’t use this again until you finish a short rest.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 71</i></p>
+		</description>
+		<sheet action="Action" usage="1/Short Rest">
+			<description>A creature within 5 ft. of your phantom makes a DC {{sorcerer:spellcasting:dc}} Charisma save or is possessed for 1 minute, obeying your telepathic orders within 100 ft. It repeats the save when it takes damage. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Become Death" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_SORCERER_HAUNTED_BECOME_DEATH">
+		<description>
+			<p>When damage would drop you to 0 hit points, you drop to 1 instead and gain temporary hit points equal to half your hit point maximum. While any remain, you have resistance to all damage and a fly speed of 30 feet, and you can move through creatures and objects as long as you end your movement in an unoccupied space.</p>
+			<p class="indent">At the start of each of your turns, you lose 5 of these temporary hit points, and creatures you choose within 30 feet take 5 necrotic damage. You can’t use this again until you finish a long rest.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 71</i></p>
+		</description>
+		<sheet usage="1/Long Rest">
+			<description>When damage would drop you to 0 HP, drop to 1 and gain temporary HP equal to half your maximum. While they last: resistance to all damage, fly 30 ft., and move through creatures and objects. At the start of each turn, lose 5 of them and creatures you choose within 30 ft. take 5 necrotic damage. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Phantom Companion (Specter)" type="Companion" source="Grim Hollow: The Players Guide" id="ID_GHPG_COMPANION_PHANTOM_COMPANION_SPECTER">
+		<compendium display="false" />
+		<description>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 71</i></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">Undead</set>
+			<set name="alignment">chaotic evil</set>
+			<set name="ac">12</set>
+			<set name="hp">22 (5d8), plus four times your sorcerer level from 6th level</set>
+			<set name="speed">0 ft., fly 50 ft. (hover)</set>
+			<set name="strength">1</set>
+			<set name="dexterity">14</set>
+			<set name="constitution">11</set>
+			<set name="intelligence">10</set>
+			<set name="wisdom">10</set>
+			<set name="charisma">11</set>
+			<set name="resistances">acid, cold, fire, lightning, thunder; bludgeoning, piercing and slashing from nonmagical weapons</set>
+			<set name="immunities">necrotic, poison</set>
+			<set name="conditionImmunities">charmed, exhaustion, grappled, paralyzed, petrified, poisoned, prone, restrained, unconscious</set>
+			<set name="senses">darkvision 60 ft., passive Perception 10</set>
+			<set name="languages">understands the languages it knew in life but can’t speak</set>
+			<set name="challenge">1</set>
+			<set name="traits">ID_GHPG_COMPANION_TRAIT_PHANTOM_COMPANION_SPECTER_INCORPOREAL_MOVEMENT,ID_GHPG_COMPANION_TRAIT_PHANTOM_COMPANION_SPECTER_SUNLIGHT_SENSITIVITY</set>
+			<set name="actions">ID_GHPG_COMPANION_ACTION_PHANTOM_COMPANION_SPECTER_LIFE_DRAIN</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="12" bonus="base" />
+			<stat name="companion:hp:max" value="22" bonus="base" />
+			<stat name="companion:speed" value="0" bonus="base" />
+			<stat name="companion:speed:fly" value="50" bonus="base" />
+			<stat name="companion:hp:max" value="level:sorcerer" requirements="ID_GHPG_ARCHETYPE_FEATURE_SORCERER_HAUNTED_STRENGTH_OF_SPIRIT" />
+			<stat name="companion:hp:max" value="level:sorcerer" requirements="ID_GHPG_ARCHETYPE_FEATURE_SORCERER_HAUNTED_STRENGTH_OF_SPIRIT" />
+			<stat name="companion:hp:max" value="level:sorcerer" requirements="ID_GHPG_ARCHETYPE_FEATURE_SORCERER_HAUNTED_STRENGTH_OF_SPIRIT" />
+			<stat name="companion:hp:max" value="level:sorcerer" requirements="ID_GHPG_ARCHETYPE_FEATURE_SORCERER_HAUNTED_STRENGTH_OF_SPIRIT" />
+			<grant type="Companion Trait" id="ID_GHPG_COMPANION_TRAIT_PHANTOM_COMPANION_SPECTER_INCORPOREAL_MOVEMENT" />
+			<grant type="Companion Trait" id="ID_GHPG_COMPANION_TRAIT_PHANTOM_COMPANION_SPECTER_SUNLIGHT_SENSITIVITY" />
+		</rules>
+	</element>
+
+	<element name="Incorporeal Movement" type="Companion Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_COMPANION_TRAIT_PHANTOM_COMPANION_SPECTER_INCORPOREAL_MOVEMENT">
+		<compendium display="false" />
+		<description>
+			<p>It can move through creatures and objects as if they were difficult terrain. It takes 5 (1d10) force damage if it ends its turn inside an object.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 71</i></p>
+		</description>
+		<sheet>
+			<description>It can move through creatures and objects as if they were difficult terrain. It takes 5 (1d10) force damage if it ends its turn inside an object. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Sunlight Sensitivity" type="Companion Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_COMPANION_TRAIT_PHANTOM_COMPANION_SPECTER_SUNLIGHT_SENSITIVITY">
+		<compendium display="false" />
+		<description>
+			<p>In sunlight, it has disadvantage on attack rolls and on Wisdom (Perception) checks that rely on sight.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 71</i></p>
+		</description>
+		<sheet>
+			<description>In sunlight, it has disadvantage on attack rolls and on Wisdom (Perception) checks that rely on sight. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Life Drain" type="Companion Action" source="Grim Hollow: The Players Guide" id="ID_GHPG_COMPANION_ACTION_PHANTOM_COMPANION_SPECTER_LIFE_DRAIN">
+		<compendium display="false" />
+		<description>
+			<p>Melee Spell Attack: +4 to hit, reach 5 ft., one creature. Hit: 10 (3d6) necrotic damage, and the target must succeed on a DC 10 Constitution save or its hit point maximum drops by the damage taken until it finishes a long rest. It dies if this brings its maximum to 0.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 71</i></p>
+		</description>
+		<sheet>
+			<description>Melee Spell Attack: +4 to hit, reach 5 ft., one creature. Hit: 10 (3d6) necrotic damage, and the target must succeed on a DC 10 Constitution save or its hit point maximum drops by the damage taken until it finishes a long rest. It dies if this brings its maximum to 0. [GHPG]</description>
+		</sheet>
+	</element>
+</elements>

@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Lycanthrope Transformation</name>
+		<description>Personal-use content for Grim Hollow: The Players Guide. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Heart of the Wild" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_TRANSFORMATION_LYCANTHROPE_HEART_OF_THE_WILD">
+		<supports>GHPG Lycanthrope Boon 2</supports>
+		<description>
+			<p>Hybrid form no longer stops you from casting spells or concentrating on them. You know Sylvan, and your Wisdom and Charisma checks to interact with beasts and fey have advantage.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 84</i></p>
+		</description>
+		<sheet>
+			<description>You can cast and concentrate on spells in hybrid form. You have advantage on Wisdom and Charisma checks to interact with fey and beasts. [GHPG]</description>
+		</sheet>
+		<rules>
+			<grant type="Language" id="ID_LANGUAGE_SYLVAN" />
+		</rules>
+	</element>
+
+	<element name="Call the Pack" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_TRANSFORMATION_LYCANTHROPE_CALL_THE_PACK">
+		<supports>GHPG Lycanthrope Boon 3</supports>
+		<description>
+			<p><b><i>Prerequisite.</i></b> Hunter’s Howl, from Grim Hollow: The Campaign Guide</p>
+			<p class="indent">When you use Hunter’s Howl, up to three allies you choose within 60 feet of the target gain its benefits too. Those allies also have advantage on attack rolls against the target while another affected ally who isn’t incapacitated is within 5 feet of it.</p>
+			<p class="indent">When a hostile creature affected by your Hunter’s Howl dies, you regain hit points equal to twice your Strength modifier.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 85</i></p>
+		</description>
+		<sheet>
+			<description>Your Hunter’s Howl also benefits up to three allies within 60 ft. of the target. They have advantage on attacks against it while another affected, non-incapacitated ally is within 5 ft. of it. When a hostile creature affected by it dies, you regain HP equal to twice your Strength modifier ({{strength:modifier}}). [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Blood Frenzy" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_TRANSFORMATION_LYCANTHROPE_BLOOD_FRENZY">
+		<supports>GHPG Lycanthrope Boon 4</supports>
+		<description>
+			<p><b><i>Prerequisite.</i></b> Bestial Savagery, from Grim Hollow: The Campaign Guide</p>
+			<p class="indent">Your bite damage becomes 2d8. When you hit a creature with your bite, you can make it roll a Strength save against your Transformation Save DC, and it is grappled on a failure. While it is grappled this way, you have advantage on attack rolls against it, and your natural weapons deal extra damage to it equal to your Strength modifier.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 85</i></p>
+		</description>
+		<sheet>
+			<description>Your bite deals 2d8. A creature you hit with it makes a Strength save (your Transformation Save DC) or is grappled. While it is, you have advantage on attacks against it and your natural weapons deal +{{strength:modifier}} damage to it. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Lycanthrope Transformation" type="Item" source="Grim Hollow: The Players Guide" id="ID_GHPG_ITEM_LYCANTHROPE_TRANSFORMATION">
+		<description>
+			<p><i>Equip this item to pick these boons. It stays hidden from the inventory on the character sheet.</i></p>
+			<p class="indent">New boons for the Lycanthrope transformation. The rest of it (its prerequisites, save DC, level 1 boons, flaws and other boons) is in <i>Grim Hollow: The Campaign Guide</i>, so track those by hand.</p>
+			<p class="indent">When you reach a transformation level, you can take the new boon of that level or a lower one in place of a Campaign Guide boon, if you meet its prerequisite. Leave the choice empty if you took a different boon.</p>
+			<div element="ID_GHPG_TRANSFORMATION_LYCANTHROPE_HEART_OF_THE_WILD" />
+			<div element="ID_GHPG_TRANSFORMATION_LYCANTHROPE_CALL_THE_PACK" />
+			<div element="ID_GHPG_TRANSFORMATION_LYCANTHROPE_BLOOD_FRENZY" />
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 84</i></p>
+		</description>
+		<setters>
+			<set name="keywords">Grim Hollow, transformation, lycanthrope</set>
+			<set name="category">Additional Feature</set>
+			<set name="slot">misc</set>
+			<set name="inventory-hidden">true</set>
+		</setters>
+		<rules>
+			<select type="Racial Trait" name="Transformation Boon, Level 2 (Lycanthrope)" supports="GHPG Lycanthrope Boon 2" optional="true" />
+			<select type="Racial Trait" name="Transformation Boon, Level 3 (Lycanthrope)" supports="GHPG Lycanthrope Boon 2||GHPG Lycanthrope Boon 3" optional="true" />
+			<select type="Racial Trait" name="Transformation Boon, Level 4 (Lycanthrope)" supports="GHPG Lycanthrope Boon 2||GHPG Lycanthrope Boon 3||GHPG Lycanthrope Boon 4" optional="true" />
+		</rules>
+	</element>
+</elements>

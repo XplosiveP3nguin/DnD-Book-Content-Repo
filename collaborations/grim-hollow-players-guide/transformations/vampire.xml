@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Vampire Transformation</name>
+		<description>Personal-use content for Grim Hollow: The Players Guide. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Night Stalker" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_TRANSFORMATION_VAMPIRE_NIGHT_STALKER">
+		<supports>GHPG Vampire Boon 2</supports>
+		<description>
+			<p>You gain proficiency in Stealth, or double your proficiency bonus for it if you are already proficient. You can try to hide when you are only lightly obscured, including by dim light.</p>
+			<p class="indent">You also gain a climb speed equal to your walking speed, and can climb difficult surfaces, even upside down on ceilings, without an ability check.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 86</i></p>
+		</description>
+		<sheet>
+			<description>You can hide when only lightly obscured, including by dim light. You can climb difficult surfaces, even upside down on ceilings, without an ability check. [GHPG]</description>
+		</sheet>
+		<rules>
+			<grant type="Grants" id="ID_INTERNAL_GRANTS_PROFICIENCY_SKILL_OR_DOUBLE_STEALTH" />
+			<stat name="innate speed:climb" value="innate speed" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Improved Shapechanger" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_TRANSFORMATION_VAMPIRE_IMPROVED_SHAPECHANGER">
+		<supports>GHPG Vampire Boon 3</supports>
+		<description>
+			<p><b><i>Prerequisite.</i></b> Shapechanger, from Grim Hollow: The Campaign Guide</p>
+			<p class="indent">When you use Shapechanger, you can also become a <i>dire wolf</i>. In that form your speed is 50 feet, and sunlight hypersensitivity is reduced to sunlight sensitivity: in sunlight you have disadvantage on attack rolls and ability checks, but contact with it doesn’t damage you.</p>
+			<p class="indent">You can’t speak as a dire wolf. Armor you wear and objects you hold merge into the form or drop to the ground, and the GM can rule that an object can’t merge. If you fall unconscious, you return to your vampiric form.</p>
+			<p class="indent">You can use Fanged Bite in animal form. Its piercing damage is 1 as a bat and 2d6 as a dire wolf.</p>
+			<p class="indent">In mist form, you can cast <i>Fog Cloud</i> once per long rest without a spell slot or components.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 86</i></p>
+			<div class="reference"><div element="ID_PHB_SPELL_FOG_CLOUD" /></div>
+		</description>
+		<sheet>
+			<description>Shapechanger can also turn you into a dire wolf (speed 50 ft.; sunlight gives you disadvantage on attacks and ability checks but no damage). You can use Fanged Bite in animal form: 1 piercing as a bat, 2d6 as a dire wolf. In mist form, cast Fog Cloud once per long rest without a slot or components. [GHPG]</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_PHB_SPELL_FOG_CLOUD" />
+		</rules>
+	</element>
+
+	<element name="Innate Sangromancy" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_TRANSFORMATION_VAMPIRE_INNATE_SANGROMANCY">
+		<supports>GHPG Vampire Boon 4</supports>
+		<description>
+			<p><b><i>Prerequisite.</i></b> Sanguine Magic, from Grim Hollow: The Campaign Guide</p>
+			<p class="indent">You know all sangromancy spells. When you cast one, you can spend FP in place of Hit Dice, treating each FP as a 1d12 Hit Die. If you do, you gain no FP from Sanguine Magic, and you can spend more FP to add one of these effects to the spell:</p>
+			<p class="indent"><b><i>Beguiling Spell (2 FP).</i></b> A creature that fails its save against the spell is also charmed by you until the end of your next turn.</p>
+			<p class="indent"><b><i>Shadow Spell (2 FP).</i></b> A creature that fails its save against the spell can’t perceive you, except by magical means, until the end of your next turn.</p>
+			<p class="indent"><b><i>Withering Spell (3 FP).</i></b> If the spell deals necrotic damage, it deals an extra 1d8 necrotic damage per spell level, and a creature it damages can’t take reactions until the end of your next turn.</p>
+			<p class="indent"><b><i>Vampiric Spell (3 FP).</i></b> If the spell deals necrotic damage, you regain up to half the damage dealt as hit points.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 87</i></p>
+			<div class="reference"><div element="ID_GHPG_SPELL_BLOOD_BOND" /><div element="ID_GHPG_SPELL_BLOOD_RUSH" /><div element="ID_GHPG_SPELL_CIRCLE_OF_SCARLET" /><div element="ID_GHPG_SPELL_CONSUMPTION" /><div element="ID_GHPG_SPELL_CREEPING_DEATH" /><div element="ID_GHPG_SPELL_CRIMSON_LASH" /><div element="ID_GHPG_SPELL_DARK_SACRAMENT" /><div element="ID_GHPG_SPELL_HEARTSEEKER" /><div element="ID_GHPG_SPELL_MORTALITY" /><div element="ID_GHPG_SPELL_REANIMATE" /><div element="ID_GHPG_SPELL_RED_RAIN" /><div element="ID_GHPG_SPELL_SANGUINE_POPPET" /><div element="ID_GHPG_SPELL_SANGUINE_SHIELD" /><div element="ID_GHPG_SPELL_SENSE_LIFEBLOOD" /><div element="ID_GHPG_SPELL_STEAL_IMMORTALITY" /><div element="ID_GHPG_SPELL_THEFT_OF_VITAE" /><div element="ID_GHPG_SPELL_WILTING_SMITE" /></div>
+		</description>
+		<sheet>
+			<description>Cast sangromancy spells with FP instead of Hit Dice (each FP is a d12). You then gain no FP from Sanguine Magic, but can add one effect: Beguiling (2 FP) charms, or Shadow (2 FP) hides you from, creatures that fail the save, until the end of your next turn; Withering (3 FP) +1d8 necrotic per spell level and no reactions; Vampiric (3 FP) heals you for half the necrotic damage. [GHPG]</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_GHPG_SPELL_BLOOD_BOND" />
+			<grant type="Spell" id="ID_GHPG_SPELL_BLOOD_RUSH" />
+			<grant type="Spell" id="ID_GHPG_SPELL_CIRCLE_OF_SCARLET" />
+			<grant type="Spell" id="ID_GHPG_SPELL_CONSUMPTION" />
+			<grant type="Spell" id="ID_GHPG_SPELL_CREEPING_DEATH" />
+			<grant type="Spell" id="ID_GHPG_SPELL_CRIMSON_LASH" />
+			<grant type="Spell" id="ID_GHPG_SPELL_DARK_SACRAMENT" />
+			<grant type="Spell" id="ID_GHPG_SPELL_HEARTSEEKER" />
+			<grant type="Spell" id="ID_GHPG_SPELL_MORTALITY" />
+			<grant type="Spell" id="ID_GHPG_SPELL_REANIMATE" />
+			<grant type="Spell" id="ID_GHPG_SPELL_RED_RAIN" />
+			<grant type="Spell" id="ID_GHPG_SPELL_SANGUINE_POPPET" />
+			<grant type="Spell" id="ID_GHPG_SPELL_SANGUINE_SHIELD" />
+			<grant type="Spell" id="ID_GHPG_SPELL_SENSE_LIFEBLOOD" />
+			<grant type="Spell" id="ID_GHPG_SPELL_STEAL_IMMORTALITY" />
+			<grant type="Spell" id="ID_GHPG_SPELL_THEFT_OF_VITAE" />
+			<grant type="Spell" id="ID_GHPG_SPELL_WILTING_SMITE" />
+		</rules>
+	</element>
+
+	<element name="Vampire Transformation" type="Item" source="Grim Hollow: The Players Guide" id="ID_GHPG_ITEM_VAMPIRE_TRANSFORMATION">
+		<description>
+			<p><i>Equip this item to pick these boons. It stays hidden from the inventory on the character sheet.</i></p>
+			<p class="indent">New boons for the Vampire transformation. The rest of it (its prerequisites, save DC, level 1 boons, flaws and other boons) is in <i>Grim Hollow: The Campaign Guide</i>, so track those by hand.</p>
+			<p class="indent">When you reach a transformation level, you can take the new boon of that level or a lower one in place of a Campaign Guide boon, if you meet its prerequisite. Leave the choice empty if you took a different boon.</p>
+			<div element="ID_GHPG_TRANSFORMATION_VAMPIRE_NIGHT_STALKER" />
+			<div element="ID_GHPG_TRANSFORMATION_VAMPIRE_IMPROVED_SHAPECHANGER" />
+			<div element="ID_GHPG_TRANSFORMATION_VAMPIRE_INNATE_SANGROMANCY" />
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 86</i></p>
+		</description>
+		<setters>
+			<set name="keywords">Grim Hollow, transformation, vampire</set>
+			<set name="category">Additional Feature</set>
+			<set name="slot">misc</set>
+			<set name="inventory-hidden">true</set>
+		</setters>
+		<rules>
+			<select type="Racial Trait" name="Transformation Boon, Level 2 (Vampire)" supports="GHPG Vampire Boon 2" optional="true" />
+			<select type="Racial Trait" name="Transformation Boon, Level 3 (Vampire)" supports="GHPG Vampire Boon 2||GHPG Vampire Boon 3" optional="true" />
+			<select type="Racial Trait" name="Transformation Boon, Level 4 (Vampire)" supports="GHPG Vampire Boon 2||GHPG Vampire Boon 3||GHPG Vampire Boon 4" optional="true" />
+		</rules>
+	</element>
+</elements>

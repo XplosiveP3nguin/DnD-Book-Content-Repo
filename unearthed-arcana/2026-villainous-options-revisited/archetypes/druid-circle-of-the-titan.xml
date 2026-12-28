@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Circle of the Titan</name>
+		<description>Personal-use content for Unearthed Arcana 2026: Villainous Options Revisited. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Circle of the Titan" type="Archetype" source="Unearthed Arcana 2026: Villainous Options Revisited" id="ID_UA26VOR_ARCHETYPE_DRUID_CIRCLE_OF_THE_TITAN">
+		<supports>Druid Subclass</supports>
+		<description>
+			<p class="flavor">Wreak Colossal Havoc</p>
+			<p class="indent">When civilization goes too far, by felling old groves, fouling sacred waters or hunting creatures to extinction, you become something enormous and put it right.</p>
+			<div element="ID_UA26VOR_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_THE_TITAN_CIRCLE_OF_THE_TITAN_SPELLS" />
+			<div element="ID_UA26VOR_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_THE_TITAN_TITAN_FORM" />
+			<div element="ID_UA26VOR_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_THE_TITAN_DIRE_IMPACT" />
+			<div element="ID_UA26VOR_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_THE_TITAN_PRIMAL_HAVOC" />
+			<div element="ID_UA26VOR_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_THE_TITAN_MONSTROUS_APPETITE" />
+			<p><i>Source: Unearthed Arcana 2026: Villainous Options Revisited, PDF p. 1</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_UA26VOR_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_THE_TITAN_CIRCLE_OF_THE_TITAN_SPELLS" level="3" />
+			<grant type="Archetype Feature" id="ID_UA26VOR_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_THE_TITAN_TITAN_FORM" level="3" />
+			<grant type="Archetype Feature" id="ID_UA26VOR_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_THE_TITAN_DIRE_IMPACT" level="6" />
+			<grant type="Archetype Feature" id="ID_UA26VOR_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_THE_TITAN_PRIMAL_HAVOC" level="10" />
+			<grant type="Archetype Feature" id="ID_UA26VOR_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_THE_TITAN_MONSTROUS_APPETITE" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Circle of the Titan Spells" type="Archetype Feature" source="Unearthed Arcana 2026: Villainous Options Revisited" id="ID_UA26VOR_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_THE_TITAN_CIRCLE_OF_THE_TITAN_SPELLS">
+		<description>
+			<p>You always have these spells prepared from the listed Druid level, and you can cast them while in your Titan Form.</p>
+			<table><thead><tr><td>Druid Level</td><td>Spells</td></tr></thead><tr><td>3</td><td><i>Enlarge/Reduce, Thaumaturgy, Thunderwave</i></td></tr><tr><td>5</td><td><i>Fear</i></td></tr><tr><td>7</td><td><i>Fire Shield</i></td></tr><tr><td>9</td><td><i>Destructive Wave</i></td></tr></table>
+			<p><i>Source: Unearthed Arcana 2026: Villainous Options Revisited, PDF p. 1</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_ENLARGE_REDUCE" level="3" spellcasting="Druid" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_THAUMATURGY" level="3" spellcasting="Druid" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_THUNDERWAVE" level="3" spellcasting="Druid" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_FEAR" level="5" spellcasting="Druid" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_FIRE_SHIELD" level="7" spellcasting="Druid" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_DESTRUCTIVE_WAVE" level="9" spellcasting="Druid" prepared="true" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Titan Form" type="Archetype Feature" source="Unearthed Arcana 2026: Villainous Options Revisited" id="ID_UA26VOR_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_THE_TITAN_TITAN_FORM">
+		<description>
+			<p>When you use Wild Shape, you can become a titan instead of a Beast: a Behemoth, Leviathan, or Insectoid. A Titan Form lasts up to 10 minutes rather than a number of hours. Its stat block gains more benefits at the Druid levels it lists, and features that apply to your Beast forms apply to it as well.</p>
+			<p class="indent">You decide what it looks like, perhaps with reflective scales, many tentacles, iridescent wings or a second head.</p>
+			<div element="ID_UA26VOR_ARCHETYPE_FEATURE_DRUID_TITAN_FORM_BEHEMOTH" />
+			<div element="ID_UA26VOR_ARCHETYPE_FEATURE_DRUID_TITAN_FORM_LEVIATHAN" />
+			<div element="ID_UA26VOR_ARCHETYPE_FEATURE_DRUID_TITAN_FORM_INSECTOID" />
+			<p><i>Source: Unearthed Arcana 2026: Villainous Options Revisited, PDF p. 1</i></p>
+		</description>
+		<sheet alt="Titan Form" action="Bonus Action" usage="Wild Shape">
+			<description>Take a Titan Form (Behemoth, Leviathan, or Insectoid) for 10 minutes: AC {{titan form:ac}}, {{titan form:thp}} Temporary HP, Strength and Dexterity equal to your Wisdom score, Darkvision 60 ft. You can cast your Circle of the Titan spells in this form. [UA26VOR]</description>
+		</sheet>
+		<rules>
+			<grant type="Archetype Feature" id="ID_UA26VOR_ARCHETYPE_FEATURE_DRUID_TITAN_FORM_BEHEMOTH" />
+			<grant type="Archetype Feature" id="ID_UA26VOR_ARCHETYPE_FEATURE_DRUID_TITAN_FORM_LEVIATHAN" />
+			<grant type="Archetype Feature" id="ID_UA26VOR_ARCHETYPE_FEATURE_DRUID_TITAN_FORM_INSECTOID" />
+			<stat name="titan form:ac" value="13" bonus="base" />
+			<stat name="titan form:ac" value="wisdom:modifier" bonus="ability" />
+			<stat name="titan form:thp" value="level:druid" />
+			<stat name="titan form:thp" value="level:druid" />
+			<stat name="titan form:thp" value="level:druid" />
+			<stat name="titan form:thp" value="level:druid" />
+		</rules>
+	</element>
+
+	<element name="Level 6: Dire Impact" type="Archetype Feature" source="Unearthed Arcana 2026: Villainous Options Revisited" id="ID_UA26VOR_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_THE_TITAN_DIRE_IMPACT">
+		<description>
+			<p>Your Titan Form gains these benefits.</p>
+			<p class="indent"><b><i>Elemental Rend.</i></b> Whenever its Rend attack hits, you can change the damage type to Acid, Cold, Fire, Lightning, or Thunder.</p>
+			<p class="indent"><b><i>Shock Wave.</i></b> Once per turn, right after moving at least half your Speed, you can send out a shock wave in a 10-foot Emanation. Each creature in it must succeed on a Constitution save against your spell save DC or fall Prone.</p>
+			<p><i>Source: Unearthed Arcana 2026: Villainous Options Revisited, PDF p. 2</i></p>
+		</description>
+		<sheet alt="Dire Impact" usage="1/Turn">
+			<description>Titan Form: after moving at least half your Speed, each creature in a 10-ft. Emanation makes a DC {{druid:spellcasting:dc}} Constitution save or falls Prone. Your Rend hits can deal Acid, Cold, Fire, Lightning, or Thunder damage instead. [UA26VOR]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 10: Primal Havoc" type="Archetype Feature" source="Unearthed Arcana 2026: Villainous Options Revisited" id="ID_UA26VOR_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_THE_TITAN_PRIMAL_HAVOC">
+		<description>
+			<p>You gain these benefits.</p>
+			<p class="indent"><b><i>Huge Size.</i></b> If there is room, you can be Huge when you take your Titan Form.</p>
+			<p class="indent"><b><i>Toughened Hide.</i></b> Right after taking a Titan Form that is Huge or larger, you can expend a level 1+ spell slot. Your AC rises by half that slot’s level (round up) while the form lasts.</p>
+			<p class="indent"><b><i>Above It All.</i></b> While you are Huge or larger in your Titan Form, Difficult Terrain made of heavy snow, ice, rubble, or undergrowth costs you no extra movement.</p>
+			<p><i>Source: Unearthed Arcana 2026: Villainous Options Revisited, PDF p. 2</i></p>
+		</description>
+		<sheet alt="Primal Havoc">
+			<description>Your Titan Form can be Huge if there is room. When you take a Huge or larger form, you can expend a level 1+ spell slot for a bonus to AC equal to half its level (round up) while the form lasts. A Huge or larger form ignores Difficult Terrain from heavy snow, ice, rubble, or undergrowth. [UA26VOR]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: Monstrous Appetite" type="Archetype Feature" source="Unearthed Arcana 2026: Villainous Options Revisited" id="ID_UA26VOR_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_THE_TITAN_MONSTROUS_APPETITE">
+		<description>
+			<p>You gain these benefits.</p>
+			<p class="indent"><b><i>Gargantuan Size.</i></b> If there is room, you can be Gargantuan when you take your Titan Form.</p>
+			<p class="indent"><b><i>Grappling Rend.</i></b> Once per turn while you are Huge or larger, a creature hit by your Titan Form’s Rend can also be Grappled (the escape DC is your spell save DC). You can grapple only one target this way at a time.</p>
+			<p class="indent"><b><i>Swallow.</i></b> While Gargantuan, you can take a Bonus Action to make a Large or smaller creature you are grappling roll a Strength save against your spell save DC. On a failure, you swallow it, and it is no longer Grappled. While swallowed, it is Blinded and Restrained, has Total Cover from everything outside your stomach, and takes Acid damage at the start of each of your turns: a number of d12s equal to your Wisdom modifier.</p>
+			<p class="indent">You can hold as many swallowed creatures as your Wisdom modifier (minimum one), which takes Concentration. If you lose Concentration or leave your Titan Form, you cough them all up. Each lands Prone in a space within 10 feet of you.</p>
+			<p><i>Source: Unearthed Arcana 2026: Villainous Options Revisited, PDF p. 2</i></p>
+		</description>
+		<sheet alt="Monstrous Appetite" action="Bonus Action">
+			<description>Your Titan Form can be Gargantuan if there is room. Gargantuan only: a Large or smaller creature you are grappling makes a DC {{druid:spellcasting:dc}} Strength save or is swallowed (Concentration, up to {{swallow:max}} at once): Blinded, Restrained, Total Cover, {{wisdom:modifier}}d12 Acid damage at the start of each of your turns. Huge or larger: once per turn, a Rend hit can also Grapple one target (escape DC {{druid:spellcasting:dc}}). [UA26VOR]</description>
+		</sheet>
+		<rules>
+			<stat name="swallow:max" value="1" bonus="base" />
+			<stat name="swallow:max" value="wisdom:modifier" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Behemoth" type="Archetype Feature" source="Unearthed Arcana 2026: Villainous Options Revisited" id="ID_UA26VOR_ARCHETYPE_FEATURE_DRUID_TITAN_FORM_BEHEMOTH">
+		<description>
+			<table><thead><tr><td>Behemoth</td><td>Titan Form</td></tr></thead><tr><td>Size</td><td>Large, Huge (requires Druid level 10+), or Gargantuan (requires Druid level 14+)</td></tr><tr><td>Type and alignment</td><td>Unchanged</td></tr><tr><td>AC</td><td>13 + your Wisdom modifier</td></tr><tr><td>Temporary Hit Points</td><td>4 times your Druid level</td></tr><tr><td>Speed</td><td>40 ft., Climb 40 ft.</td></tr><tr><td>Str., Dex.</td><td>Each score equals your Wisdom score</td></tr><tr><td>Con., Int., Wis., Cha.</td><td>Unchanged</td></tr><tr><td>Senses</td><td>Darkvision 60 ft.</td></tr><tr><td>Languages</td><td>Unchanged</td></tr><tr><td>CR</td><td>— (your Proficiency Bonus doesn’t change)</td></tr></table>
+			<p class="indent"><b><i>Trait: Siege Monster.</i></b> You deal double damage to objects and structures.</p>
+			<p class="indent"><b><i>Action: Multiattack (requires Druid level 5+).</i></b> You make two Rend attacks.</p>
+			<p class="indent"><b><i>Action: Rend.</i></b> Melee Attack Roll with your spell attack modifier, reach 10 ft. Hit: 1d8 + your Wisdom modifier Slashing damage. The damage dice become 2d8 at Druid level 6 and 3d8 at level 12.</p>
+			<p class="indent"><b><i>Action: Incandescent Breath.</i></b> Expend a level 1+ spell slot to fill a Line 60 feet long and 5 feet wide. Each creature in it makes a Dexterity save against your spell save DC, taking 2d10 Radiant damage per level of the slot on a failure or half as much on a success.</p>
+			<p class="indent"><b><i>Bonus Action: Rampager (requires Druid level 10+).</i></b> Expend a level 1+ spell slot and move up to half your Speed without provoking Opportunity Attacks. The first time on a turn that you enter the space of an enemy at least two sizes smaller than you, it makes a Strength save against your spell save DC. On a failure it falls Prone, or, if it is already Prone, it takes 1d10 Bludgeoning damage per level of the slot.</p>
+			<p><i>Source: Unearthed Arcana 2026: Villainous Options Revisited, PDF p. 2</i></p>
+		</description>
+		<sheet alt="Titan Form: Behemoth">
+			<description>Speed 40 ft., Climb 40 ft. Rend: your spell attack modifier to hit, reach 10 ft., 1d8+{{wisdom:modifier}} Slashing damage. Incandescent Breath (action, level 1+ slot): 60-ft. Line, 5 ft. wide, DC {{druid:spellcasting:dc}} Dexterity save, 2d10 Radiant damage per slot level, half on a success. Double damage to objects and structures. [UA26VOR]</description>
+			<description level="5">Speed 40 ft., Climb 40 ft. Two Rend attacks: your spell attack modifier to hit, reach 10 ft., 1d8+{{wisdom:modifier}} Slashing damage each. Incandescent Breath (action, level 1+ slot): 60-ft. Line, 5 ft. wide, DC {{druid:spellcasting:dc}} Dexterity save, 2d10 Radiant damage per slot level, half on a success. Double damage to objects and structures. [UA26VOR]</description>
+			<description level="6">Speed 40 ft., Climb 40 ft. Two Rend attacks: your spell attack modifier to hit, reach 10 ft., 2d8+{{wisdom:modifier}} Slashing damage each. Incandescent Breath (action, level 1+ slot): 60-ft. Line, 5 ft. wide, DC {{druid:spellcasting:dc}} Dexterity save, 2d10 Radiant damage per slot level, half on a success. Double damage to objects and structures. [UA26VOR]</description>
+			<description level="10">Speed 40 ft., Climb 40 ft. Two Rend attacks: your spell attack modifier to hit, reach 10 ft., 2d8+{{wisdom:modifier}} Slashing damage each. Incandescent Breath (action, level 1+ slot): 60-ft. Line, 5 ft. wide, DC {{druid:spellcasting:dc}} Dexterity save, 2d10 Radiant damage per slot level, half on a success. Rampager (Bonus Action, level 1+ slot): move half your Speed without Opportunity Attacks; enemies at least two sizes smaller whose space you enter make a DC {{druid:spellcasting:dc}} Strength save or fall Prone, or take 1d10 Bludgeoning damage per slot level if already Prone. Double damage to objects and structures. [UA26VOR]</description>
+			<description level="12">Speed 40 ft., Climb 40 ft. Two Rend attacks: your spell attack modifier to hit, reach 10 ft., 3d8+{{wisdom:modifier}} Slashing damage each. Incandescent Breath (action, level 1+ slot): 60-ft. Line, 5 ft. wide, DC {{druid:spellcasting:dc}} Dexterity save, 2d10 Radiant damage per slot level, half on a success. Rampager (Bonus Action, level 1+ slot): move half your Speed without Opportunity Attacks; enemies at least two sizes smaller whose space you enter make a DC {{druid:spellcasting:dc}} Strength save or fall Prone, or take 1d10 Bludgeoning damage per slot level if already Prone. Double damage to objects and structures. [UA26VOR]</description>
+			<description level="14">Speed 40 ft., Climb 40 ft. Two Rend attacks: your spell attack modifier to hit, reach 10 ft., 3d8+{{wisdom:modifier}} Slashing damage each. Incandescent Breath (action, level 1+ slot): 60-ft. Line, 5 ft. wide, DC {{druid:spellcasting:dc}} Dexterity save, 2d10 Radiant damage per slot level, half on a success. Rampager (Bonus Action, level 1+ slot): move half your Speed without Opportunity Attacks; enemies at least two sizes smaller whose space you enter make a DC {{druid:spellcasting:dc}} Strength save or fall Prone, or take 1d10 Bludgeoning damage per slot level if already Prone. Double damage to objects and structures. [UA26VOR]</description>
+		</sheet>
+	</element>
+
+	<element name="Leviathan" type="Archetype Feature" source="Unearthed Arcana 2026: Villainous Options Revisited" id="ID_UA26VOR_ARCHETYPE_FEATURE_DRUID_TITAN_FORM_LEVIATHAN">
+		<description>
+			<table><thead><tr><td>Leviathan</td><td>Titan Form</td></tr></thead><tr><td>Size</td><td>Large, Huge (requires Druid level 10+), or Gargantuan (requires Druid level 14+)</td></tr><tr><td>Type and alignment</td><td>Unchanged</td></tr><tr><td>AC</td><td>13 + your Wisdom modifier</td></tr><tr><td>Temporary Hit Points</td><td>4 times your Druid level</td></tr><tr><td>Speed</td><td>40 ft., Swim 40 ft.</td></tr><tr><td>Str., Dex.</td><td>Each score equals your Wisdom score</td></tr><tr><td>Con., Int., Wis., Cha.</td><td>Unchanged</td></tr><tr><td>Senses</td><td>Darkvision 60 ft.</td></tr><tr><td>Languages</td><td>Unchanged</td></tr><tr><td>CR</td><td>— (your Proficiency Bonus doesn’t change)</td></tr></table>
+			<p class="indent"><b><i>Trait: Amphibious.</i></b> You can breathe air and water.</p>
+			<p class="indent"><b><i>Trait: Siege Monster.</i></b> You deal double damage to objects and structures.</p>
+			<p class="indent"><b><i>Action: Multiattack (requires Druid level 5+).</i></b> You make two Rend attacks.</p>
+			<p class="indent"><b><i>Action: Rend.</i></b> Melee Attack Roll with your spell attack modifier, reach 10 ft. Hit: 1d8 + your Wisdom modifier Bludgeoning damage. The damage dice become 2d8 at Druid level 6 and 3d8 at level 12.</p>
+			<p class="indent"><b><i>Bonus Action: Toxic Deluge (requires Druid level 10+).</i></b> Expend a level 1+ spell slot to release poisonous vapor. Each creature of your choice in a 10-foot Emanation makes a Constitution save against your spell save DC. On a failure, it takes 2d4 Poison damage per level of the slot and is Poisoned until your next turn starts.</p>
+			<p><i>Source: Unearthed Arcana 2026: Villainous Options Revisited, PDF p. 3</i></p>
+		</description>
+		<sheet alt="Titan Form: Leviathan">
+			<description>Speed 40 ft., Swim 40 ft., breathe air and water. Rend: your spell attack modifier to hit, reach 10 ft., 1d8+{{wisdom:modifier}} Bludgeoning damage. Double damage to objects and structures. [UA26VOR]</description>
+			<description level="5">Speed 40 ft., Swim 40 ft., breathe air and water. Two Rend attacks: your spell attack modifier to hit, reach 10 ft., 1d8+{{wisdom:modifier}} Bludgeoning damage each. Double damage to objects and structures. [UA26VOR]</description>
+			<description level="6">Speed 40 ft., Swim 40 ft., breathe air and water. Two Rend attacks: your spell attack modifier to hit, reach 10 ft., 2d8+{{wisdom:modifier}} Bludgeoning damage each. Double damage to objects and structures. [UA26VOR]</description>
+			<description level="10">Speed 40 ft., Swim 40 ft., breathe air and water. Two Rend attacks: your spell attack modifier to hit, reach 10 ft., 2d8+{{wisdom:modifier}} Bludgeoning damage each. Toxic Deluge (Bonus Action, level 1+ slot): chosen creatures in a 10-ft. Emanation make a DC {{druid:spellcasting:dc}} Constitution save or take 2d4 Poison damage per slot level and are Poisoned until the start of your next turn. Double damage to objects and structures. [UA26VOR]</description>
+			<description level="12">Speed 40 ft., Swim 40 ft., breathe air and water. Two Rend attacks: your spell attack modifier to hit, reach 10 ft., 3d8+{{wisdom:modifier}} Bludgeoning damage each. Toxic Deluge (Bonus Action, level 1+ slot): chosen creatures in a 10-ft. Emanation make a DC {{druid:spellcasting:dc}} Constitution save or take 2d4 Poison damage per slot level and are Poisoned until the start of your next turn. Double damage to objects and structures. [UA26VOR]</description>
+			<description level="14">Speed 40 ft., Swim 40 ft., breathe air and water. Two Rend attacks: your spell attack modifier to hit, reach 10 ft., 3d8+{{wisdom:modifier}} Bludgeoning damage each. Toxic Deluge (Bonus Action, level 1+ slot): chosen creatures in a 10-ft. Emanation make a DC {{druid:spellcasting:dc}} Constitution save or take 2d4 Poison damage per slot level and are Poisoned until the start of your next turn. Double damage to objects and structures. [UA26VOR]</description>
+		</sheet>
+	</element>
+
+	<element name="Insectoid" type="Archetype Feature" source="Unearthed Arcana 2026: Villainous Options Revisited" id="ID_UA26VOR_ARCHETYPE_FEATURE_DRUID_TITAN_FORM_INSECTOID">
+		<description>
+			<table><thead><tr><td>Insectoid</td><td>Titan Form</td></tr></thead><tr><td>Size</td><td>Large, Huge (requires Druid level 10+), or Gargantuan (requires Druid level 14+)</td></tr><tr><td>Type and alignment</td><td>Unchanged</td></tr><tr><td>AC</td><td>13 + your Wisdom modifier</td></tr><tr><td>Temporary Hit Points</td><td>4 times your Druid level</td></tr><tr><td>Speed</td><td>40 ft., Fly 40 ft. (requires Druid level 10+)</td></tr><tr><td>Str., Dex.</td><td>Each score equals your Wisdom score</td></tr><tr><td>Con., Int., Wis., Cha.</td><td>Unchanged</td></tr><tr><td>Senses</td><td>Darkvision 60 ft.</td></tr><tr><td>Languages</td><td>Unchanged</td></tr><tr><td>CR</td><td>— (your Proficiency Bonus doesn’t change)</td></tr></table>
+			<p class="indent"><b><i>Trait: Flyby (requires Druid level 10+).</i></b> Flying out of an enemy’s reach doesn’t provoke an Opportunity Attack from you.</p>
+			<p class="indent"><b><i>Trait: Siege Monster.</i></b> You deal double damage to objects and structures.</p>
+			<p class="indent"><b><i>Action: Multiattack (requires Druid level 5+).</i></b> You make two Rend attacks.</p>
+			<p class="indent"><b><i>Action: Rend.</i></b> Melee Attack Roll with your spell attack modifier, reach 10 ft. Hit: 1d8 + your Wisdom modifier Piercing damage. The damage dice become 2d8 at Druid level 6 and 3d8 at level 12.</p>
+			<p class="indent"><b><i>Action: Energizing Pollen.</i></b> Expend a level 1+ spell slot. You can then move up to half your Speed without provoking Opportunity Attacks, trailing healing pollen. When this movement brings you within 5 feet of another creature, you can restore 2d6 Hit Points to it per level of the slot. A creature can be healed this way only once per turn.</p>
+			<p><i>Source: Unearthed Arcana 2026: Villainous Options Revisited, PDF p. 3</i></p>
+		</description>
+		<sheet alt="Titan Form: Insectoid">
+			<description>Speed 40 ft. Rend: your spell attack modifier to hit, reach 10 ft., 1d8+{{wisdom:modifier}} Piercing damage. Energizing Pollen (action, level 1+ slot): move half your Speed without Opportunity Attacks; each other creature you come within 5 ft. of can regain 2d6 HP per slot level (once per turn each). Double damage to objects and structures. [UA26VOR]</description>
+			<description level="5">Speed 40 ft. Two Rend attacks: your spell attack modifier to hit, reach 10 ft., 1d8+{{wisdom:modifier}} Piercing damage each. Energizing Pollen (action, level 1+ slot): move half your Speed without Opportunity Attacks; each other creature you come within 5 ft. of can regain 2d6 HP per slot level (once per turn each). Double damage to objects and structures. [UA26VOR]</description>
+			<description level="6">Speed 40 ft. Two Rend attacks: your spell attack modifier to hit, reach 10 ft., 2d8+{{wisdom:modifier}} Piercing damage each. Energizing Pollen (action, level 1+ slot): move half your Speed without Opportunity Attacks; each other creature you come within 5 ft. of can regain 2d6 HP per slot level (once per turn each). Double damage to objects and structures. [UA26VOR]</description>
+			<description level="10">Speed 40 ft., Fly 40 ft., no Opportunity Attacks when you fly out of reach. Two Rend attacks: your spell attack modifier to hit, reach 10 ft., 2d8+{{wisdom:modifier}} Piercing damage each. Energizing Pollen (action, level 1+ slot): move half your Speed without Opportunity Attacks; each other creature you come within 5 ft. of can regain 2d6 HP per slot level (once per turn each). Double damage to objects and structures. [UA26VOR]</description>
+			<description level="12">Speed 40 ft., Fly 40 ft., no Opportunity Attacks when you fly out of reach. Two Rend attacks: your spell attack modifier to hit, reach 10 ft., 3d8+{{wisdom:modifier}} Piercing damage each. Energizing Pollen (action, level 1+ slot): move half your Speed without Opportunity Attacks; each other creature you come within 5 ft. of can regain 2d6 HP per slot level (once per turn each). Double damage to objects and structures. [UA26VOR]</description>
+			<description level="14">Speed 40 ft., Fly 40 ft., no Opportunity Attacks when you fly out of reach. Two Rend attacks: your spell attack modifier to hit, reach 10 ft., 3d8+{{wisdom:modifier}} Piercing damage each. Energizing Pollen (action, level 1+ slot): move half your Speed without Opportunity Attacks; each other creature you come within 5 ft. of can regain 2d6 HP per slot level (once per turn each). Double damage to objects and structures. [UA26VOR]</description>
+		</sheet>
+	</element>
+</elements>

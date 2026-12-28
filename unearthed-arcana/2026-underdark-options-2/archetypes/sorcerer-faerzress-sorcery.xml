@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Faerzress Sorcery</name>
+		<description>Personal-use content for Unearthed Arcana 2026: Underdark Options 2. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Faerzress Sorcery" type="Archetype" source="Unearthed Arcana 2026: Underdark Options 2" id="ID_UA26UD2_ARCHETYPE_SORCERER_FAERZRESS_SORCERY">
+		<supports>Sorcerer Subclass</supports>
+		<description>
+			<p class="flavor">Wield the Weird Radiation of the Underdark</p>
+			<p class="indent">Faerzress, the strange radiation with which Lolth shaped the Underdark, has soaked into your body and changed you. You see through its static, slip through its barriers, and can spread it yourself.</p>
+			<div element="ID_UA26UD2_ARCHETYPE_FEATURE_SORCERER_FAERZRESS_SORCERY_FAERZRESS_SPELLS" />
+			<div element="ID_UA26UD2_ARCHETYPE_FEATURE_SORCERER_FAERZRESS_SORCERY_FAERZRESS_ZONE" />
+			<div element="ID_UA26UD2_ARCHETYPE_FEATURE_SORCERER_FAERZRESS_SORCERY_IMMUNITY_TO_FAERZRESS" />
+			<div element="ID_UA26UD2_ARCHETYPE_FEATURE_SORCERER_FAERZRESS_SORCERY_FAERZRESS_AFFINITY" />
+			<div element="ID_UA26UD2_ARCHETYPE_FEATURE_SORCERER_FAERZRESS_SORCERY_FAERZRESS_SPELL" />
+			<div element="ID_UA26UD2_ARCHETYPE_FEATURE_SORCERER_FAERZRESS_SORCERY_FAERZRESS_STEP" />
+			<div element="ID_UA26UD2_ARCHETYPE_FEATURE_SORCERER_FAERZRESS_SORCERY_FAERZRESS_FORM" />
+			<p><i>Source: Unearthed Arcana 2026: Underdark Options 2, PDF p. 4</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_UA26UD2_ARCHETYPE_FEATURE_SORCERER_FAERZRESS_SORCERY_FAERZRESS_SPELLS" level="3" />
+			<grant type="Archetype Feature" id="ID_UA26UD2_ARCHETYPE_FEATURE_SORCERER_FAERZRESS_SORCERY_FAERZRESS_ZONE" level="3" />
+			<grant type="Archetype Feature" id="ID_UA26UD2_ARCHETYPE_FEATURE_SORCERER_FAERZRESS_SORCERY_IMMUNITY_TO_FAERZRESS" level="3" />
+			<grant type="Archetype Feature" id="ID_UA26UD2_ARCHETYPE_FEATURE_SORCERER_FAERZRESS_SORCERY_FAERZRESS_AFFINITY" level="6" />
+			<grant type="Archetype Feature" id="ID_UA26UD2_ARCHETYPE_FEATURE_SORCERER_FAERZRESS_SORCERY_FAERZRESS_SPELL" level="14" />
+			<grant type="Archetype Feature" id="ID_UA26UD2_ARCHETYPE_FEATURE_SORCERER_FAERZRESS_SORCERY_FAERZRESS_STEP" level="14" />
+			<grant type="Archetype Feature" id="ID_UA26UD2_ARCHETYPE_FEATURE_SORCERER_FAERZRESS_SORCERY_FAERZRESS_FORM" level="18" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Faerzress Spells" type="Archetype Feature" source="Unearthed Arcana 2026: Underdark Options 2" id="ID_UA26UD2_ARCHETYPE_FEATURE_SORCERER_FAERZRESS_SORCERY_FAERZRESS_SPELLS">
+		<description>
+			<p>You always have these spells prepared from the listed Sorcerer level.</p>
+			<table><thead><tr><td>Sorcerer Level</td><td>Spells</td></tr></thead><tr><td>3</td><td><i>Faerie Fire, Magic Weapon, Misty Step, Witch Bolt</i></td></tr><tr><td>5</td><td><i>Nondetection, Sending</i></td></tr><tr><td>7</td><td><i>Arcane Eye, Stone Shape</i></td></tr><tr><td>9</td><td><i>Passwall, Scrying</i></td></tr></table>
+			<p><i>Source: Unearthed Arcana 2026: Underdark Options 2, PDF p. 4</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_FAERIE_FIRE" level="3" spellcasting="Sorcerer" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_MAGIC_WEAPON" level="3" spellcasting="Sorcerer" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_MISTY_STEP" level="3" spellcasting="Sorcerer" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_WITCH_BOLT" level="3" spellcasting="Sorcerer" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_NONDETECTION" level="5" spellcasting="Sorcerer" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SENDING" level="5" spellcasting="Sorcerer" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_ARCANE_EYE" level="7" spellcasting="Sorcerer" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_STONE_SHAPE" level="7" spellcasting="Sorcerer" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_PASSWALL" level="9" spellcasting="Sorcerer" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SCRYING" level="9" spellcasting="Sorcerer" prepared="true" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Faerzress Zone" type="Archetype Feature" source="Unearthed Arcana 2026: Underdark Options 2" id="ID_UA26UD2_ARCHETYPE_FEATURE_SORCERER_FAERZRESS_SORCERY_FAERZRESS_ZONE">
+		<description>
+			<p>As a Magic action, you can spend 3 Sorcery Points to flood an area with faerzress for 24 hours. The area must be within 120 feet of you and fit in a 40-foot Cube. Flooding the same area every day for 365 days makes the faerzress permanent.</p>
+			<p class="indent">An area of faerzress has these effects.</p>
+			<p class="indent"><b><i>Divination.</i></b> Creatures inside automatically succeed on saves against Divination effects. Magical sensors and invisible eyes, such as those of <i>Clairvoyance</i> and <i>Arcane Eye</i>, can’t enter.</p>
+			<p class="indent"><b><i>Teleportation.</i></b> A creature teleporting 1 mile or more can’t arrive in the area or leave from it.</p>
+			<p class="indent"><b><i>Light.</i></b> The area is lit by Dim Light. Creatures using Darkvision there see in color and have Advantage on Wisdom (Perception) checks that rely on sight.</p>
+			<p><i>Source: Unearthed Arcana 2026: Underdark Options 2, PDF p. 4</i></p>
+		</description>
+		<sheet alt="Faerzress Zone" action="Magic Action" usage="3 Sorcery Points">
+			<description>Fill an area within 120 ft., up to a 40-ft. Cube, with faerzress for 24 hours. Inside: Dim Light; saves against Divination effects succeed automatically; magical sensors can’t enter; no teleporting in or out over 1 mile or more; Darkvision sees color and gives Advantage on sight-based Wisdom (Perception) checks. [UA26UD2]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 3: Immunity to Faerzress" type="Archetype Feature" source="Unearthed Arcana 2026: Underdark Options 2" id="ID_UA26UD2_ARCHETYPE_FEATURE_SORCERER_FAERZRESS_SORCERY_IMMUNITY_TO_FAERZRESS">
+		<description>
+			<p>Faerzress never hinders you.</p>
+			<p class="indent"><b><i>Divination.</i></b> Creatures inside faerzress don’t automatically succeed on saves against your Divination spells, and the magical sensors and invisible eyes your spells create can enter it.</p>
+			<p class="indent"><b><i>Teleportation.</i></b> When you teleport yourself or others, the travelers can enter or leave faerzress over any distance.</p>
+			<p><i>Source: Unearthed Arcana 2026: Underdark Options 2, PDF p. 4</i></p>
+		</description>
+		<sheet alt="Immunity to Faerzress">
+			<description>You ignore faerzress’s drawbacks: creatures inside it don’t automatically save against your Divination spells, your magical sensors can enter it, and creatures you teleport can enter or leave it over any distance. [UA26UD2]</description>
+			<description level="6">You and allies within 30 ft. of you ignore faerzress’s drawbacks: creatures inside it don’t automatically save against your Divination spells, your magical sensors can enter it, and creatures you teleport can enter or leave it over any distance. [UA26UD2]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 6: Faerzress Affinity" type="Archetype Feature" source="Unearthed Arcana 2026: Underdark Options 2" id="ID_UA26UD2_ARCHETYPE_FEATURE_SORCERER_FAERZRESS_SORCERY_FAERZRESS_AFFINITY">
+		<description>
+			<p>You have Resistance to Lightning damage. You gain Darkvision out to 60 feet, or 30 feet more if you already have Darkvision, and you see color in Darkness with it.</p>
+			<p class="indent">You have Advantage on Wisdom (Perception) checks to see in Dim Light or Darkness. Your Immunity to Faerzress also covers allies within 30 feet of you.</p>
+			<p><i>Source: Unearthed Arcana 2026: Underdark Options 2, PDF p. 4</i></p>
+		</description>
+		<sheet alt="Faerzress Affinity">
+			<description>Your Darkvision shows color in Darkness. You have Advantage on Wisdom (Perception) checks to see in Dim Light or Darkness. [UA26UD2]</description>
+		</sheet>
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_LIGHTNING" />
+			<grant type="Vision" id="ID_VISION_LESSER_DARKVISION" />
+			<stat name="darkvision:range" value="60" bonus="faerzress affinity" requirements="!(ID_VISION_DARKVISION||ID_VISION_SUPERIORDARKVISION)" />
+			<stat name="darkvision:range" value="30" bonus="faerzress affinity" requirements="(ID_VISION_DARKVISION||ID_VISION_SUPERIORDARKVISION)" />
+		</rules>
+	</element>
+
+	<element name="Level 14: Faerzress Spell" type="Archetype Feature" source="Unearthed Arcana 2026: Underdark Options 2" id="ID_UA26UD2_ARCHETYPE_FEATURE_SORCERER_FAERZRESS_SORCERY_FAERZRESS_SPELL">
+		<description>
+			<p>When a spell of yours makes one or more creatures fail a save, you can spend 1 Sorcery Point to lace one of them with faerzress for 1 minute. It can’t teleport or cast Divination spells, and it has Disadvantage on saves against Divination spells.</p>
+			<p><i>Source: Unearthed Arcana 2026: Underdark Options 2, PDF p. 5</i></p>
+		</description>
+		<sheet alt="Faerzress Spell" usage="Sorcery Point">
+			<description>When a creature fails a save against your spell, for 1 minute it can’t teleport or cast Divination spells and has Disadvantage on saves against Divination spells (one target). [UA26UD2]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: Faerzress Step" type="Archetype Feature" source="Unearthed Arcana 2026: Underdark Options 2" id="ID_UA26UD2_ARCHETYPE_FEATURE_SORCERER_FAERZRESS_SORCERY_FAERZRESS_STEP">
+		<description>
+			<p><i>Teleport</i> is always prepared, and you can cast it once per Long Rest without a spell slot. When you roll on its Teleportation Outcome table, you can pick any outcome possible for your familiarity.</p>
+			<p><i>Source: Unearthed Arcana 2026: Underdark Options 2, PDF p. 5</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_TELEPORT" /></div>
+		</description>
+		<sheet alt="Faerzress Step" usage="1/Long Rest">
+			<description>Cast Teleport without a slot. Whenever you roll on the Teleportation Outcome table, choose any outcome available for your familiarity. [UA26UD2]</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_TELEPORT" spellcasting="Sorcerer" prepared="true" />
+		</rules>
+	</element>
+
+	<element name="Level 18: Faerzress Form" type="Archetype Feature" source="Unearthed Arcana 2026: Underdark Options 2" id="ID_UA26UD2_ARCHETYPE_FEATURE_SORCERER_FAERZRESS_SORCERY_FAERZRESS_FORM">
+		<description>
+			<p>When you use Innate Sorcery, you can become pure faerzress energy for 1 minute. You change back early if you choose to (no action) or if you die. You keep your general shape, mind, and voice, and can keep using your equipment, which doesn’t change with you. Your statistics stay the same except for the following.</p>
+			<p class="indent"><b><i>Condition Immunities.</i></b> You are immune to the Grappled, Paralyzed, Petrified, Poisoned, Prone, and Restrained conditions.</p>
+			<p class="indent"><b><i>Movement.</i></b> You can fly and hover, with a Fly Speed that matches your Speed. Creatures and objects count as Difficult Terrain that you can pass through, but ending your turn inside an object costs you 5 (1d10) Force damage.</p>
+			<p class="indent"><b><i>Damage Resistances.</i></b> You resist every damage type except Force and Psychic.</p>
+			<p class="indent">This recharges on a Long Rest, or when you spend 7 Sorcery Points (no action).</p>
+			<p><i>Source: Unearthed Arcana 2026: Underdark Options 2, PDF p. 5</i></p>
+		</description>
+		<sheet alt="Faerzress Form" usage="1/Long Rest">
+			<description>When you use Innate Sorcery, become energy for 1 minute: Immunity to Grappled, Paralyzed, Petrified, Poisoned, Prone, and Restrained; Resistance to all damage except Force and Psychic; Fly {{speed}} ft. (hover); move through creatures and objects as Difficult Terrain (1d10 Force damage if you end your turn in an object). Restore the use with 7 Sorcery Points (no action). [UA26UD2]</description>
+		</sheet>
+	</element>
+</elements>

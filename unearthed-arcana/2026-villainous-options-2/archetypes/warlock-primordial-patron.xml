@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Primordial Patron</name>
+		<description>Personal-use content for Unearthed Arcana 2026: Villainous Options 2. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Primordial Patron" type="Archetype" source="Unearthed Arcana 2026: Villainous Options 2" id="ID_UA26VO2_ARCHETYPE_WARLOCK_PRIMORDIAL_PATRON">
+		<supports>Warlock Subclass</supports>
+		<description>
+			<p class="flavor">Invoke Scions of Elemental Chaos</p>
+			<p class="indent">Your pact is with an ancient, destructive scion of air, earth, fire or water, perhaps one of the Elemental Evils. You ready the world for its arrival by opening nodes of elemental power.</p>
+			<p class="indent">Choose an element when you take this subclass. It sets the damage type of some features. Whenever you gain a level, you can change the element, and your patron with it.</p>
+			<table><thead><tr><td>Element</td><td>Example Patrons</td><td>Damage Type</td></tr></thead><tr><td>Air</td><td>Akadi or Yan-C-Bin</td><td>Thunder</td></tr><tr><td>Earth</td><td>Ogrémoch or Grumbar</td><td>Acid</td></tr><tr><td>Fire</td><td>Imix, Kossuth, or Zaaman Rul</td><td>Fire</td></tr><tr><td>Water</td><td>Istishia or Olhydra</td><td>Cold</td></tr></table>
+			<div element="ID_UA26VO2_ARCHETYPE_FEATURE_WARLOCK_PRIMORDIAL_PATRON_ELEMENTAL_NODE" />
+			<div element="ID_UA26VO2_ARCHETYPE_FEATURE_WARLOCK_PRIMORDIAL_PATRON_ELEMENTAL_SPELLS" />
+			<div element="ID_UA26VO2_ARCHETYPE_FEATURE_WARLOCK_PRIMORDIAL_PATRON_ELEMENTAL_HAVEN" />
+			<div element="ID_UA26VO2_ARCHETYPE_FEATURE_WARLOCK_PRIMORDIAL_PATRON_PRIMEVAL_PROTECTION" />
+			<div element="ID_UA26VO2_ARCHETYPE_FEATURE_WARLOCK_PRIMORDIAL_PATRON_ELEMENTAL_HARBINGER" />
+			<p><i>Source: Unearthed Arcana 2026: Villainous Options 2, PDF p. 4</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_UA26VO2_ARCHETYPE_FEATURE_WARLOCK_PRIMORDIAL_PATRON_ELEMENTAL_NODE" level="3" />
+			<grant type="Archetype Feature" id="ID_UA26VO2_ARCHETYPE_FEATURE_WARLOCK_PRIMORDIAL_PATRON_ELEMENTAL_SPELLS" level="3" />
+			<grant type="Archetype Feature" id="ID_UA26VO2_ARCHETYPE_FEATURE_WARLOCK_PRIMORDIAL_PATRON_ELEMENTAL_HAVEN" level="6" />
+			<grant type="Archetype Feature" id="ID_UA26VO2_ARCHETYPE_FEATURE_WARLOCK_PRIMORDIAL_PATRON_PRIMEVAL_PROTECTION" level="10" />
+			<grant type="Archetype Feature" id="ID_UA26VO2_ARCHETYPE_FEATURE_WARLOCK_PRIMORDIAL_PATRON_ELEMENTAL_HARBINGER" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Elemental Node" type="Archetype Feature" source="Unearthed Arcana 2026: Villainous Options 2" id="ID_UA26VO2_ARCHETYPE_FEATURE_WARLOCK_PRIMORDIAL_PATRON_ELEMENTAL_NODE">
+		<description>
+			<p>As a Magic action, you open a node of your element: a 5-foot-radius Sphere centered on a point you can see within 60 feet. On later turns, you can move it up to 30 feet as a Bonus Action.</p>
+			<p class="indent">When it appears, every creature in it except you makes a Dexterity save against your spell save DC, taking 1d6 damage of your element’s type, or half on a success. A creature also makes this save when the node moves into its space, when it enters the node, and when it ends its turn there, but only once per turn. The damage becomes 2d6 at Warlock level 6 and 3d6 at level 14.</p>
+			<p class="indent">The node lasts for 1 minute, until you dismiss it (no action), or until you make another. This recharges on a Short or Long Rest, or when you expend a Pact Magic spell slot (no action).</p>
+			<p><i>Source: Unearthed Arcana 2026: Villainous Options 2, PDF p. 4</i></p>
+		</description>
+		<sheet alt="Elemental Node" action="Magic Action" usage="1/Short Rest">
+			<description>Create a 5-ft.-radius Sphere centered on a point you can see within 60 ft., lasting 1 minute. It moves up to 30 ft. as a Bonus Action on later turns. Creatures other than you make a DC {{warlock:spellcasting:dc}} Dexterity save when it appears, or when it moves into their space, they enter it, or they end their turn in it (once per turn): 1d6 {{primordial patron:damage}} damage, half on a success. Expend a Pact Magic slot (no action) to restore the use. [UA26VO2]</description>
+			<description level="6">Create a 5-ft.-radius Sphere centered on a point you can see within 60 ft., lasting 1 minute. It moves up to 30 ft. as a Bonus Action on later turns. Creatures other than you make a DC {{warlock:spellcasting:dc}} Dexterity save when it appears, or when it moves into their space, they enter it, or they end their turn in it (once per turn): 2d6 {{primordial patron:damage}} damage, half on a success. Expend a Pact Magic slot (no action) to restore the use. [UA26VO2]</description>
+			<description level="10">Create a 10-ft.-radius Sphere centered on a point you can see within 60 ft., lasting 1 minute. It moves up to 30 ft. as a Bonus Action on later turns. Creatures other than you make a DC {{warlock:spellcasting:dc}} Dexterity save when it appears, or when it moves into their space, they enter it, or they end their turn in it (once per turn): 2d6 {{primordial patron:damage}} damage, half on a success. Expend a Pact Magic slot (no action) to restore the use. [UA26VO2]</description>
+			<description level="14">Create a 10-ft.-radius Sphere centered on a point you can see within 60 ft., lasting 1 hour. It moves up to 30 ft. as a Bonus Action on later turns. Creatures other than you make a DC {{warlock:spellcasting:dc}} Dexterity save when it appears, or when it moves into their space, they enter it, or they end their turn in it (once per turn): 3d6 {{primordial patron:damage}} damage, half on a success. Expend a Pact Magic slot (no action) to restore the use. [UA26VO2]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 3: Elemental Spells" type="Archetype Feature" source="Unearthed Arcana 2026: Villainous Options 2" id="ID_UA26VO2_ARCHETYPE_FEATURE_WARLOCK_PRIMORDIAL_PATRON_ELEMENTAL_SPELLS">
+		<description>
+			<p>From the listed Warlock level, you always have the Primordial spells prepared, along with those of your chosen element. The spirit of your <i>Summon Elemental</i> must match your element.</p>
+			<table><thead><tr><td>Warlock Level</td><td>Primordial</td><td>Air</td><td>Earth</td><td>Fire</td><td>Water</td></tr></thead><tr><td>3</td><td><i>Chromatic Orb, Darkvision</i></td><td><i>Feather Fall, Shatter</i></td><td><i>Entangle, Knock</i></td><td><i>Burning Hands, Heat Metal</i></td><td><i>Alter Self, Ice Knife</i></td></tr><tr><td>5</td><td><i>Elemental Weapon</i></td><td><i>Fly</i></td><td><i>Plant Growth</i></td><td><i>Fireball</i></td><td><i>Water Walk</i></td></tr><tr><td>7</td><td><i>Summon Elemental</i></td><td><i>Freedom of Movement</i></td><td><i>Vitriolic Sphere</i></td><td><i>Wall of Fire</i></td><td><i>Control Water</i></td></tr><tr><td>9</td><td><i>Commune with Nature</i></td><td><i>Steel Wind Strike</i></td><td><i>Wall of Stone</i></td><td><i>Flame Strike</i></td><td><i>Cone of Cold</i></td></tr></table>
+			<p><i>Source: Unearthed Arcana 2026: Villainous Options 2, PDF p. 4</i></p>
+		</description>
+		<sheet alt="Elemental Spells">
+			<description>You can change your element whenever you gain a level. Summon Elemental must use the spirit of your element. [UA26VO2]</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_CHROMATIC_ORB" level="3" spellcasting="Warlock" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_DARKVISION" level="3" spellcasting="Warlock" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_ELEMENTAL_WEAPON" level="5" spellcasting="Warlock" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SUMMON_ELEMENTAL" level="7" spellcasting="Warlock" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_COMMUNE_WITH_NATURE" level="9" spellcasting="Warlock" />
+			<select type="Archetype Feature" name="Element (Primordial Patron)" supports="ID_UA26VO2_ARCHETYPE_FEATURE_WARLOCK_PRIMORDIAL_PATRON_AIR|ID_UA26VO2_ARCHETYPE_FEATURE_WARLOCK_PRIMORDIAL_PATRON_EARTH|ID_UA26VO2_ARCHETYPE_FEATURE_WARLOCK_PRIMORDIAL_PATRON_FIRE|ID_UA26VO2_ARCHETYPE_FEATURE_WARLOCK_PRIMORDIAL_PATRON_WATER" />
+		</rules>
+	</element>
+
+	<element name="Level 6: Elemental Haven" type="Archetype Feature" source="Unearthed Arcana 2026: Villainous Options 2" id="ID_UA26VO2_ARCHETYPE_FEATURE_WARLOCK_PRIMORDIAL_PATRON_ELEMENTAL_HAVEN">
+		<description>
+			<p>Your Elemental Node protects you.</p>
+			<p class="indent"><b><i>Elemental Protection.</i></b> While inside it, you have a bonus to AC equal to your Charisma modifier (minimum 1).</p>
+			<p class="indent"><b><i>Elemental Teleport.</i></b> As a Bonus Action, you can teleport into the node or to the nearest free space within 5 feet of it. You can do this a number of times equal to your Charisma modifier (minimum once) per Long Rest.</p>
+			<p><i>Source: Unearthed Arcana 2026: Villainous Options 2, PDF p. 4</i></p>
+		</description>
+		<sheet alt="Elemental Haven" action="Bonus Action" usage="{{elemental haven:uses}}/Long Rest">
+			<description>Teleport into your Elemental Node, or to the nearest free space within 5 ft. of it. While in the node, you have +{{elemental haven:uses}} AC. [UA26VO2]</description>
+		</sheet>
+		<rules>
+			<stat name="elemental haven:uses" value="1" bonus="base" />
+			<stat name="elemental haven:uses" value="charisma:modifier" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Level 10: Primeval Protection" type="Archetype Feature" source="Unearthed Arcana 2026: Villainous Options 2" id="ID_UA26VO2_ARCHETYPE_FEATURE_WARLOCK_PRIMORDIAL_PATRON_PRIMEVAL_PROTECTION">
+		<description>
+			<p>You gain these benefits.</p>
+			<p class="indent"><b><i>Elemental Fortitude.</i></b> You have Resistance to your element’s damage type, or Immunity while inside your Elemental Node.</p>
+			<p class="indent"><b><i>Node Improvement.</i></b> Your Elemental Node becomes a 10-foot-radius Sphere.</p>
+			<p><i>Source: Unearthed Arcana 2026: Villainous Options 2, PDF p. 5</i></p>
+		</description>
+		<sheet alt="Primeval Protection">
+			<description>While in your Elemental Node, you have Immunity to {{primordial patron:damage}} damage. [UA26VO2]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: Elemental Harbinger" type="Archetype Feature" source="Unearthed Arcana 2026: Villainous Options 2" id="ID_UA26VO2_ARCHETYPE_FEATURE_WARLOCK_PRIMORDIAL_PATRON_ELEMENTAL_HARBINGER">
+		<description>
+			<p>You gain these benefits.</p>
+			<p class="indent"><b><i>Elemental Vortex.</i></b> When you expend a Pact Magic spell slot while inside your Elemental Node, you can choose one creature within 30 feet of the node. It must succeed on a Strength save or be pulled up to 15 feet toward the node’s center.</p>
+			<p class="indent"><b><i>Node Improvement.</i></b> Your Elemental Node lasts up to 1 hour.</p>
+			<p class="indent"><b><i>Primordial Herald.</i></b> While inside your node, you can cast <i>Planar Ally</i> without a spell slot, speaking your patron’s name. You can’t do so again until you finish 2d4 Long Rests.</p>
+			<p><i>Source: Unearthed Arcana 2026: Villainous Options 2, PDF p. 5</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_PLANAR_ALLY" /></div>
+		</description>
+		<sheet alt="Elemental Harbinger">
+			<description>When you expend a Pact Magic slot while in your Elemental Node, one creature within 30 ft. of the node makes a DC {{warlock:spellcasting:dc}} Strength save or is pulled 15 ft. toward its center. While in the node, you can cast Planar Ally without a slot, then not again until you finish 2d4 Long Rests. [UA26VO2]</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_PLANAR_ALLY" />
+		</rules>
+	</element>
+
+	<element name="Air" type="Archetype Feature" source="Unearthed Arcana 2026: Villainous Options 2" id="ID_UA26VO2_ARCHETYPE_FEATURE_WARLOCK_PRIMORDIAL_PATRON_AIR">
+		<compendium display="false" />
+		<description>
+			<p>Your patron is a power of elemental air, such as Akadi or Yan-C-Bin. Your element’s damage type is Thunder.</p>
+			<table><thead><tr><td>Warlock Level</td><td>Spells</td></tr></thead><tr><td>3</td><td><i>Feather Fall, Shatter</i></td></tr><tr><td>5</td><td><i>Fly</i></td></tr><tr><td>7</td><td><i>Freedom of Movement</i></td></tr><tr><td>9</td><td><i>Steel Wind Strike</i></td></tr></table>
+			<p><i>Source: Unearthed Arcana 2026: Villainous Options 2, PDF p. 4</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_FEATHER_FALL" level="3" spellcasting="Warlock" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SHATTER" level="3" spellcasting="Warlock" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_FLY" level="5" spellcasting="Warlock" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_FREEDOM_OF_MOVEMENT" level="7" spellcasting="Warlock" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_STEEL_WIND_STRIKE" level="9" spellcasting="Warlock" />
+			<stat name="primordial patron:damage" value="Thunder" inline="true" />
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_THUNDER" requirements="ID_UA26VO2_ARCHETYPE_FEATURE_WARLOCK_PRIMORDIAL_PATRON_PRIMEVAL_PROTECTION" />
+		</rules>
+	</element>
+
+	<element name="Earth" type="Archetype Feature" source="Unearthed Arcana 2026: Villainous Options 2" id="ID_UA26VO2_ARCHETYPE_FEATURE_WARLOCK_PRIMORDIAL_PATRON_EARTH">
+		<compendium display="false" />
+		<description>
+			<p>Your patron is a power of elemental earth, such as Ogrémoch or Grumbar. Your element’s damage type is Acid.</p>
+			<table><thead><tr><td>Warlock Level</td><td>Spells</td></tr></thead><tr><td>3</td><td><i>Entangle, Knock</i></td></tr><tr><td>5</td><td><i>Plant Growth</i></td></tr><tr><td>7</td><td><i>Vitriolic Sphere</i></td></tr><tr><td>9</td><td><i>Wall of Stone</i></td></tr></table>
+			<p><i>Source: Unearthed Arcana 2026: Villainous Options 2, PDF p. 4</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_ENTANGLE" level="3" spellcasting="Warlock" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_KNOCK" level="3" spellcasting="Warlock" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_PLANT_GROWTH" level="5" spellcasting="Warlock" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_VITRIOLIC_SPHERE" level="7" spellcasting="Warlock" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_WALL_OF_STONE" level="9" spellcasting="Warlock" />
+			<stat name="primordial patron:damage" value="Acid" inline="true" />
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_ACID" requirements="ID_UA26VO2_ARCHETYPE_FEATURE_WARLOCK_PRIMORDIAL_PATRON_PRIMEVAL_PROTECTION" />
+		</rules>
+	</element>
+
+	<element name="Fire" type="Archetype Feature" source="Unearthed Arcana 2026: Villainous Options 2" id="ID_UA26VO2_ARCHETYPE_FEATURE_WARLOCK_PRIMORDIAL_PATRON_FIRE">
+		<compendium display="false" />
+		<description>
+			<p>Your patron is a power of elemental fire, such as Imix, Kossuth, or Zaaman Rul. Your element’s damage type is Fire.</p>
+			<table><thead><tr><td>Warlock Level</td><td>Spells</td></tr></thead><tr><td>3</td><td><i>Burning Hands, Heat Metal</i></td></tr><tr><td>5</td><td><i>Fireball</i></td></tr><tr><td>7</td><td><i>Wall of Fire</i></td></tr><tr><td>9</td><td><i>Flame Strike</i></td></tr></table>
+			<p><i>Source: Unearthed Arcana 2026: Villainous Options 2, PDF p. 4</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_BURNING_HANDS" level="3" spellcasting="Warlock" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_HEAT_METAL" level="3" spellcasting="Warlock" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_FIREBALL" level="5" spellcasting="Warlock" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_WALL_OF_FIRE" level="7" spellcasting="Warlock" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_FLAME_STRIKE" level="9" spellcasting="Warlock" />
+			<stat name="primordial patron:damage" value="Fire" inline="true" />
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_FIRE" requirements="ID_UA26VO2_ARCHETYPE_FEATURE_WARLOCK_PRIMORDIAL_PATRON_PRIMEVAL_PROTECTION" />
+		</rules>
+	</element>
+
+	<element name="Water" type="Archetype Feature" source="Unearthed Arcana 2026: Villainous Options 2" id="ID_UA26VO2_ARCHETYPE_FEATURE_WARLOCK_PRIMORDIAL_PATRON_WATER">
+		<compendium display="false" />
+		<description>
+			<p>Your patron is a power of elemental water, such as Istishia or Olhydra. Your element’s damage type is Cold.</p>
+			<table><thead><tr><td>Warlock Level</td><td>Spells</td></tr></thead><tr><td>3</td><td><i>Alter Self, Ice Knife</i></td></tr><tr><td>5</td><td><i>Water Walk</i></td></tr><tr><td>7</td><td><i>Control Water</i></td></tr><tr><td>9</td><td><i>Cone of Cold</i></td></tr></table>
+			<p><i>Source: Unearthed Arcana 2026: Villainous Options 2, PDF p. 4</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_ALTER_SELF" level="3" spellcasting="Warlock" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_ICE_KNIFE" level="3" spellcasting="Warlock" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_WATER_WALK" level="5" spellcasting="Warlock" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_CONTROL_WATER" level="7" spellcasting="Warlock" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_CONE_OF_COLD" level="9" spellcasting="Warlock" />
+			<stat name="primordial patron:damage" value="Cold" inline="true" />
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_COLD" requirements="ID_UA26VO2_ARCHETYPE_FEATURE_WARLOCK_PRIMORDIAL_PATRON_PRIMEVAL_PROTECTION" />
+		</rules>
+	</element>
+</elements>

@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Eldritch Invocations</name>
+		<description>Personal-use content for Unearthed Arcana 2026: Villainous Options 2. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Elemental Overflow" type="Class Feature" source="Unearthed Arcana 2026: Villainous Options 2" id="ID_UA26VO2_CLASS_FEATURE_ELDRITCH_INVOCATION_ELEMENTAL_OVERFLOW">
+		<supports>PHB24 Eldritch Invocation</supports>
+		<requirements>[level:warlock:5]</requirements>
+		<prerequisite>Level 5+ Warlock</prerequisite>
+		<description>
+			<p><i>Prerequisite: Level 5+ Warlock</i></p>
+			<p class="indent">Choose Acid, Cold, Fire, Lightning, or Thunder. When you cast a spell that deals damage of that type, you can wrap yourself in elemental energy until your next turn ends. Until then, a creature within 5 feet of you that hits you with a melee attack roll takes 1d4 damage of that type.</p>
+			<p class="indent"><b><i>Repeatable.</i></b> You can take this invocation again, choosing a new damage type each time.</p>
+			<p><i>Source: Unearthed Arcana 2026: Villainous Options 2, PDF p. 5</i></p>
+		</description>
+		<sheet display="false" />
+		<setters>
+			<set name="allow duplicate">true</set>
+		</setters>
+		<rules>
+			<select type="Class Feature" name="Damage Type (Elemental Overflow)" supports="ID_UA26VO2_CLASS_FEATURE_ELDRITCH_INVOCATION_ELEMENTAL_OVERFLOW_ACID|ID_UA26VO2_CLASS_FEATURE_ELDRITCH_INVOCATION_ELEMENTAL_OVERFLOW_COLD|ID_UA26VO2_CLASS_FEATURE_ELDRITCH_INVOCATION_ELEMENTAL_OVERFLOW_FIRE|ID_UA26VO2_CLASS_FEATURE_ELDRITCH_INVOCATION_ELEMENTAL_OVERFLOW_LIGHTNING|ID_UA26VO2_CLASS_FEATURE_ELDRITCH_INVOCATION_ELEMENTAL_OVERFLOW_THUNDER" />
+		</rules>
+	</element>
+
+	<element name="Acid" type="Class Feature" source="Unearthed Arcana 2026: Villainous Options 2" id="ID_UA26VO2_CLASS_FEATURE_ELDRITCH_INVOCATION_ELEMENTAL_OVERFLOW_ACID">
+		<compendium display="false" />
+		<description>
+			<p>Elemental Overflow uses Acid damage.</p>
+			<p><i>Source: Unearthed Arcana 2026: Villainous Options 2, PDF p. 5</i></p>
+		</description>
+		<sheet alt="Elemental Overflow (Acid)">
+			<description>When you cast a spell that deals Acid damage, until the end of your next turn a creature within 5 ft. that hits you with a melee attack roll takes 1d4 Acid damage. [UA26VO2]</description>
+		</sheet>
+	</element>
+
+	<element name="Cold" type="Class Feature" source="Unearthed Arcana 2026: Villainous Options 2" id="ID_UA26VO2_CLASS_FEATURE_ELDRITCH_INVOCATION_ELEMENTAL_OVERFLOW_COLD">
+		<compendium display="false" />
+		<description>
+			<p>Elemental Overflow uses Cold damage.</p>
+			<p><i>Source: Unearthed Arcana 2026: Villainous Options 2, PDF p. 5</i></p>
+		</description>
+		<sheet alt="Elemental Overflow (Cold)">
+			<description>When you cast a spell that deals Cold damage, until the end of your next turn a creature within 5 ft. that hits you with a melee attack roll takes 1d4 Cold damage. [UA26VO2]</description>
+		</sheet>
+	</element>
+
+	<element name="Fire" type="Class Feature" source="Unearthed Arcana 2026: Villainous Options 2" id="ID_UA26VO2_CLASS_FEATURE_ELDRITCH_INVOCATION_ELEMENTAL_OVERFLOW_FIRE">
+		<compendium display="false" />
+		<description>
+			<p>Elemental Overflow uses Fire damage.</p>
+			<p><i>Source: Unearthed Arcana 2026: Villainous Options 2, PDF p. 5</i></p>
+		</description>
+		<sheet alt="Elemental Overflow (Fire)">
+			<description>When you cast a spell that deals Fire damage, until the end of your next turn a creature within 5 ft. that hits you with a melee attack roll takes 1d4 Fire damage. [UA26VO2]</description>
+		</sheet>
+	</element>
+
+	<element name="Lightning" type="Class Feature" source="Unearthed Arcana 2026: Villainous Options 2" id="ID_UA26VO2_CLASS_FEATURE_ELDRITCH_INVOCATION_ELEMENTAL_OVERFLOW_LIGHTNING">
+		<compendium display="false" />
+		<description>
+			<p>Elemental Overflow uses Lightning damage.</p>
+			<p><i>Source: Unearthed Arcana 2026: Villainous Options 2, PDF p. 5</i></p>
+		</description>
+		<sheet alt="Elemental Overflow (Lightning)">
+			<description>When you cast a spell that deals Lightning damage, until the end of your next turn a creature within 5 ft. that hits you with a melee attack roll takes 1d4 Lightning damage. [UA26VO2]</description>
+		</sheet>
+	</element>
+
+	<element name="Thunder" type="Class Feature" source="Unearthed Arcana 2026: Villainous Options 2" id="ID_UA26VO2_CLASS_FEATURE_ELDRITCH_INVOCATION_ELEMENTAL_OVERFLOW_THUNDER">
+		<compendium display="false" />
+		<description>
+			<p>Elemental Overflow uses Thunder damage.</p>
+			<p><i>Source: Unearthed Arcana 2026: Villainous Options 2, PDF p. 5</i></p>
+		</description>
+		<sheet alt="Elemental Overflow (Thunder)">
+			<description>When you cast a spell that deals Thunder damage, until the end of your next turn a creature within 5 ft. that hits you with a melee attack roll takes 1d4 Thunder damage. [UA26VO2]</description>
+		</sheet>
+	</element>
+
+	<element name="Elemental Transmutation" type="Class Feature" source="Unearthed Arcana 2026: Villainous Options 2" id="ID_UA26VO2_CLASS_FEATURE_ELDRITCH_INVOCATION_ELEMENTAL_TRANSMUTATION">
+		<supports>PHB24 Eldritch Invocation</supports>
+		<requirements>[level:warlock:2]</requirements>
+		<prerequisite>Level 2+ Warlock</prerequisite>
+		<description>
+			<p><i>Prerequisite: Level 2+ Warlock</i></p>
+			<p class="indent">Choose Acid, Cold, Fire, Lightning, or Thunder. Once per turn, when you deal damage of any of those five types, you can deal the chosen type instead.</p>
+			<p><i>Source: Unearthed Arcana 2026: Villainous Options 2, PDF p. 5</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Class Feature" name="Damage Type (Elemental Transmutation)" supports="ID_UA26VO2_CLASS_FEATURE_ELDRITCH_INVOCATION_ELEMENTAL_TRANSMUTATION_ACID|ID_UA26VO2_CLASS_FEATURE_ELDRITCH_INVOCATION_ELEMENTAL_TRANSMUTATION_COLD|ID_UA26VO2_CLASS_FEATURE_ELDRITCH_INVOCATION_ELEMENTAL_TRANSMUTATION_FIRE|ID_UA26VO2_CLASS_FEATURE_ELDRITCH_INVOCATION_ELEMENTAL_TRANSMUTATION_LIGHTNING|ID_UA26VO2_CLASS_FEATURE_ELDRITCH_INVOCATION_ELEMENTAL_TRANSMUTATION_THUNDER" />
+		</rules>
+	</element>
+
+	<element name="Acid" type="Class Feature" source="Unearthed Arcana 2026: Villainous Options 2" id="ID_UA26VO2_CLASS_FEATURE_ELDRITCH_INVOCATION_ELEMENTAL_TRANSMUTATION_ACID">
+		<compendium display="false" />
+		<description>
+			<p>Elemental Transmutation uses Acid damage.</p>
+			<p><i>Source: Unearthed Arcana 2026: Villainous Options 2, PDF p. 5</i></p>
+		</description>
+		<sheet alt="Elemental Transmutation (Acid)">
+			<description>Once per turn when you deal Acid, Cold, Fire, Lightning, or Thunder damage, you can make it Acid damage. [UA26VO2]</description>
+		</sheet>
+	</element>
+
+	<element name="Cold" type="Class Feature" source="Unearthed Arcana 2026: Villainous Options 2" id="ID_UA26VO2_CLASS_FEATURE_ELDRITCH_INVOCATION_ELEMENTAL_TRANSMUTATION_COLD">
+		<compendium display="false" />
+		<description>
+			<p>Elemental Transmutation uses Cold damage.</p>
+			<p><i>Source: Unearthed Arcana 2026: Villainous Options 2, PDF p. 5</i></p>
+		</description>
+		<sheet alt="Elemental Transmutation (Cold)">
+			<description>Once per turn when you deal Acid, Cold, Fire, Lightning, or Thunder damage, you can make it Cold damage. [UA26VO2]</description>
+		</sheet>
+	</element>
+
+	<element name="Fire" type="Class Feature" source="Unearthed Arcana 2026: Villainous Options 2" id="ID_UA26VO2_CLASS_FEATURE_ELDRITCH_INVOCATION_ELEMENTAL_TRANSMUTATION_FIRE">
+		<compendium display="false" />
+		<description>
+			<p>Elemental Transmutation uses Fire damage.</p>
+			<p><i>Source: Unearthed Arcana 2026: Villainous Options 2, PDF p. 5</i></p>
+		</description>
+		<sheet alt="Elemental Transmutation (Fire)">
+			<description>Once per turn when you deal Acid, Cold, Fire, Lightning, or Thunder damage, you can make it Fire damage. [UA26VO2]</description>
+		</sheet>
+	</element>
+
+	<element name="Lightning" type="Class Feature" source="Unearthed Arcana 2026: Villainous Options 2" id="ID_UA26VO2_CLASS_FEATURE_ELDRITCH_INVOCATION_ELEMENTAL_TRANSMUTATION_LIGHTNING">
+		<compendium display="false" />
+		<description>
+			<p>Elemental Transmutation uses Lightning damage.</p>
+			<p><i>Source: Unearthed Arcana 2026: Villainous Options 2, PDF p. 5</i></p>
+		</description>
+		<sheet alt="Elemental Transmutation (Lightning)">
+			<description>Once per turn when you deal Acid, Cold, Fire, Lightning, or Thunder damage, you can make it Lightning damage. [UA26VO2]</description>
+		</sheet>
+	</element>
+
+	<element name="Thunder" type="Class Feature" source="Unearthed Arcana 2026: Villainous Options 2" id="ID_UA26VO2_CLASS_FEATURE_ELDRITCH_INVOCATION_ELEMENTAL_TRANSMUTATION_THUNDER">
+		<compendium display="false" />
+		<description>
+			<p>Elemental Transmutation uses Thunder damage.</p>
+			<p><i>Source: Unearthed Arcana 2026: Villainous Options 2, PDF p. 5</i></p>
+		</description>
+		<sheet alt="Elemental Transmutation (Thunder)">
+			<description>Once per turn when you deal Acid, Cold, Fire, Lightning, or Thunder damage, you can make it Thunder damage. [UA26VO2]</description>
+		</sheet>
+	</element>
+</elements>

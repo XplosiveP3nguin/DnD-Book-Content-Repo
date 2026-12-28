@@ -1,0 +1,243 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Misfortune Bringer</name>
+		<description>Personal-use content for Grim Hollow: The Players Guide. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Misfortune Bringer" type="Archetype" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_ROGUE_MISFORTUNE_BRINGER">
+		<supports>Roguish Archetype</supports>
+		<description>
+			<p class="flavor">One look from you and the day goes wrong for someone.</p>
+			<div element="ID_GHPG_ARCHETYPE_FEATURE_ROGUE_MISFORTUNE_BRINGER_EVIL_EYE" />
+			<div element="ID_GHPG_ARCHETYPE_FEATURE_ROGUE_MISFORTUNE_BRINGER_MISFORTUNIST" />
+			<div element="ID_GHPG_ARCHETYPE_FEATURE_ROGUE_MISFORTUNE_BRINGER_STEAL_LUCK" />
+			<div element="ID_GHPG_ARCHETYPE_FEATURE_ROGUE_MISFORTUNE_BRINGER_CURSE_CASTER" />
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 68</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_GHPG_ARCHETYPE_FEATURE_ROGUE_MISFORTUNE_BRINGER_EVIL_EYE" level="3" />
+			<grant type="Archetype Feature" id="ID_GHPG_ARCHETYPE_FEATURE_ROGUE_MISFORTUNE_BRINGER_MISFORTUNIST" level="3" />
+			<grant type="Archetype Feature" id="ID_GHPG_ARCHETYPE_FEATURE_ROGUE_MISFORTUNE_BRINGER_STEAL_LUCK" level="9" />
+			<grant type="Archetype Feature" id="ID_GHPG_ARCHETYPE_FEATURE_ROGUE_MISFORTUNE_BRINGER_CURSE_CASTER" level="13" />
+		</rules>
+	</element>
+
+	<element name="Evil Eye" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_ROGUE_MISFORTUNE_BRINGER_EVIL_EYE">
+		<description>
+			<p>As a bonus action on your turn, choose a creature you can see within 60 feet. It must succeed on a Charisma save against your misfortune save DC or be marked for 1 minute, or until you mark another creature. You can Sneak Attack a marked creature without advantage, but not with disadvantage.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 68</i></p>
+		</description>
+		<sheet action="Bonus Action">
+			<description>A creature you can see within 60 ft. makes a DC {{misfortune:dc}} Charisma save or is marked for 1 minute. You can Sneak Attack it without advantage (but not with disadvantage). One creature at a time. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Misfortunist" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_ROGUE_MISFORTUNE_BRINGER_MISFORTUNIST">
+		<description>
+			<p><b><i>Misfortunes.</i></b> You learn two misfortunes to inflict on creatures marked by your evil eye, and one more at 9th, 13th and 17th level. After each long rest, you can swap one you know for another.</p>
+			<p class="indent"><b><i>Jinx Points.</i></b> You have three jinx points to fuel them, and five from 13th level. You regain all spent points after a short or long rest.</p>
+			<p class="indent"><b><i>Misfortune Save DC.</i></b> 8 + your proficiency bonus + your Charisma modifier.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 68</i></p>
+		</description>
+		<sheet alt="Jinx Points" usage="{{jinx points:count}}/Short Rest">
+			<description>Spend jinx points on your misfortunes. Misfortune save DC {{misfortune:dc}}. After a long rest, you can swap one misfortune. [GHPG]</description>
+		</sheet>
+		<rules>
+			<stat name="misfortune:dc" value="8" bonus="base" />
+			<stat name="misfortune:dc" value="proficiency" bonus="proficiency" />
+			<stat name="misfortune:dc" value="charisma:modifier" bonus="ability" />
+			<stat name="jinx points:count" value="3" bonus="base" />
+			<stat name="jinx points:count" value="2" level="13" />
+			<select type="Archetype Feature" name="Misfortune, 3rd Level" supports="GHPG Misfortune" number="2" level="3" />
+			<select type="Archetype Feature" name="Misfortune, 9th Level" supports="GHPG Misfortune" level="9" />
+			<select type="Archetype Feature" name="Misfortune, 13th Level" supports="GHPG Misfortune" level="13" />
+			<select type="Archetype Feature" name="Misfortune, 17th Level" supports="GHPG Misfortune" level="17" />
+		</rules>
+	</element>
+
+	<element name="Steal Luck" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_ROGUE_MISFORTUNE_BRINGER_STEAL_LUCK">
+		<description>
+			<p>When a creature you can see within 30 feet makes an ability check, attack roll or saving throw with advantage, you can use your reaction to remove the advantage and regain one spent jinx point. You can do this once per short or long rest, or three times from 17th level.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 69</i></p>
+		</description>
+		<sheet action="Reaction" usage="{{steal luck:uses}}/Short Rest">
+			<description>When a creature you can see within 30 ft. rolls with advantage, remove the advantage and regain one jinx point. [GHPG]</description>
+		</sheet>
+		<rules>
+			<stat name="steal luck:uses" value="1" bonus="base" />
+			<stat name="steal luck:uses" value="2" level="17" />
+		</rules>
+	</element>
+
+	<element name="Curse Caster" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_ROGUE_MISFORTUNE_BRINGER_CURSE_CASTER">
+		<description>
+			<p>You can use an action and spend 3 jinx points to cast <i>bestow curse</i>, with Charisma as your spellcasting ability.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 69</i></p>
+			<div class="reference"><div element="ID_PHB_SPELL_BESTOW_CURSE" /></div>
+		</description>
+		<sheet action="Action" usage="3 Jinx Points">
+			<description>Cast bestow curse (Charisma, DC {{misfortune:dc}}). [GHPG]</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_PHB_SPELL_BESTOW_CURSE" />
+		</rules>
+	</element>
+
+	<element name="Curse of the Befuddled" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_ROGUE_MISFORTUNE_BRINGER_MISFORTUNE_CURSE_OF_THE_BEFUDDLED">
+		<supports>GHPG Misfortune</supports>
+		<compendium display="false" />
+		<description>
+			<p>As an action, spend 2 jinx points to charm the marked creature for 10 minutes. The creature is then no longer marked. The charm ends early if you or your allies damage it or make it roll a save. When the 10 minutes are up, it knows you used magic to sway it.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 69</i></p>
+		</description>
+		<sheet action="Action" usage="2 Jinx Points">
+			<description>The marked creature is charmed for 10 minutes, or until you or your allies damage it or force a save. Ends the mark. After 10 minutes, it knows you used magic. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Curse of the Clumsy" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_ROGUE_MISFORTUNE_BRINGER_MISFORTUNE_CURSE_OF_THE_CLUMSY">
+		<supports>GHPG Misfortune</supports>
+		<compendium display="false" />
+		<description>
+			<p>When the marked creature moves 5 feet or more, you can use your reaction and 3 jinx points to knock it prone and reduce its speed to 0 until the end of the turn. The creature is then no longer marked.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 69</i></p>
+		</description>
+		<sheet action="Reaction" usage="3 Jinx Points">
+			<description>When the marked creature moves 5+ ft., it falls prone and its speed is 0 until the end of the turn. Ends the mark. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Curse of the Debilitated" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_ROGUE_MISFORTUNE_BRINGER_MISFORTUNE_CURSE_OF_THE_DEBILITATED">
+		<supports>GHPG Misfortune</supports>
+		<compendium display="false" />
+		<description>
+			<p>When the marked creature takes damage, you can use your reaction and 1 jinx point to roll 1d12. It takes that much necrotic damage, and its hit point maximum drops by the same amount.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 69</i></p>
+		</description>
+		<sheet action="Reaction" usage="1 Jinx Point">
+			<description>When the marked creature takes damage, it takes 1d12 necrotic damage and its HP maximum drops by the same amount. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Curse of the Doomed" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_ROGUE_MISFORTUNE_BRINGER_MISFORTUNE_CURSE_OF_THE_DOOMED">
+		<supports>GHPG Misfortune</supports>
+		<compendium display="false" />
+		<description>
+			<p>When you miss the marked creature with a weapon attack, you can use your reaction and 1 jinx point to make another weapon attack against it as part of the same action.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 69</i></p>
+		</description>
+		<sheet action="Reaction" usage="1 Jinx Point">
+			<description>When you miss the marked creature with a weapon attack, make another against it. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Curse of the Fearful" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_ROGUE_MISFORTUNE_BRINGER_MISFORTUNE_CURSE_OF_THE_FEARFUL">
+		<supports>GHPG Misfortune</supports>
+		<compendium display="false" />
+		<description>
+			<p>As an action, spend 2 jinx points to frighten the marked creature for 1 minute. The creature is then no longer marked. It makes a Wisdom save at the end of each of its turns, ending this on a success.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 69</i></p>
+		</description>
+		<sheet action="Action" usage="2 Jinx Points">
+			<description>The marked creature is frightened for 1 minute (DC {{misfortune:dc}} Wisdom save at the end of each of its turns ends it). Ends the mark. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Curse of the Inept" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_ROGUE_MISFORTUNE_BRINGER_MISFORTUNE_CURSE_OF_THE_INEPT">
+		<supports>GHPG Misfortune</supports>
+		<compendium display="false" />
+		<description>
+			<p>When the marked creature makes an ability check or attack roll, you can use your reaction and 1 jinx point, before the DM says whether it succeeds, to make it reroll and use the lower result.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 69</i></p>
+		</description>
+		<sheet action="Reaction" usage="1 Jinx Point">
+			<description>Before the result of the marked creature’s ability check or attack roll is known, it rerolls and uses the lower result. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Curse of the Insensate" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_ROGUE_MISFORTUNE_BRINGER_MISFORTUNE_CURSE_OF_THE_INSENSATE">
+		<supports>GHPG Misfortune</supports>
+		<compendium display="false" />
+		<description>
+			<p>As an action, spend 3 jinx points to blind and deafen the marked creature for 1 minute. The creature is then no longer marked. It makes a Constitution save at the end of each of its turns, ending this on a success.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 69</i></p>
+		</description>
+		<sheet action="Action" usage="3 Jinx Points">
+			<description>The marked creature is blinded and deafened for 1 minute (DC {{misfortune:dc}} Constitution save at the end of each of its turns ends it). Ends the mark. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Curse of the Maimed" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_ROGUE_MISFORTUNE_BRINGER_MISFORTUNE_CURSE_OF_THE_MAIMED">
+		<supports>GHPG Misfortune</supports>
+		<compendium display="false" />
+		<description>
+			<p>When you hit the marked creature with a weapon attack and the die shows an 18 or 19, you can use your reaction and 2 jinx points to make it a critical hit.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 69</i></p>
+		</description>
+		<sheet action="Reaction" usage="2 Jinx Points">
+			<description>When you hit the marked creature with a weapon attack roll of 18 or 19 on the die, it becomes a critical hit. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Curse of the Marked" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_ROGUE_MISFORTUNE_BRINGER_MISFORTUNE_CURSE_OF_THE_MARKED">
+		<supports>GHPG Misfortune</supports>
+		<compendium display="false" />
+		<description>
+			<p>As a bonus action on your turn, spend 2 jinx points to extend your mark on a creature to 24 hours, or until you mark another. While it is marked and on your plane, you always know how far away it is and in which direction.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 69</i></p>
+		</description>
+		<sheet action="Bonus Action" usage="2 Jinx Points">
+			<description>Your mark on a creature lasts 24 hours, or until you mark another. You know its distance and direction while on the same plane. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Curse of the Plagued" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_ROGUE_MISFORTUNE_BRINGER_MISFORTUNE_CURSE_OF_THE_PLAGUED">
+		<supports>GHPG Misfortune</supports>
+		<compendium display="false" />
+		<description>
+			<p>When the marked creature regains hit points, you can use your reaction and 1 jinx point to halve the amount. It then can’t regain any more until the start of your next turn.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 69</i></p>
+		</description>
+		<sheet action="Reaction" usage="1 Jinx Point">
+			<description>When the marked creature regains HP, halve the amount. It can’t regain more until the start of your next turn. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Curse of the Ruined" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_ROGUE_MISFORTUNE_BRINGER_MISFORTUNE_CURSE_OF_THE_RUINED">
+		<supports>GHPG Misfortune</supports>
+		<compendium display="false" />
+		<description>
+			<p>When the marked creature makes a saving throw, you can use your reaction and 2 jinx points, before the DM says whether it succeeds, to make it reroll and use the lower result.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 69</i></p>
+		</description>
+		<sheet action="Reaction" usage="2 Jinx Points">
+			<description>Before the result of the marked creature’s save is known, it rerolls and uses the lower result. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Curse of the Somnolent" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_ROGUE_MISFORTUNE_BRINGER_MISFORTUNE_CURSE_OF_THE_SOMNOLENT">
+		<supports>GHPG Misfortune</supports>
+		<compendium display="false" />
+		<description>
+			<p>As an action, spend 3 jinx points and roll a number of d10s equal to your rogue level, then add 15. If the marked creature’s current hit points are no higher than the total, it falls unconscious. It wakes after 10 minutes, when it takes damage, or when another creature uses its action to rouse it.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 69</i></p>
+		</description>
+		<sheet action="Action" usage="3 Jinx Points">
+			<description>Roll {{level:rogue}}d10 + 15. If the marked creature’s current HP are no higher, it is unconscious for 10 minutes, until damaged, or until roused with an action. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Curse of the Unlucky" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_ROGUE_MISFORTUNE_BRINGER_MISFORTUNE_CURSE_OF_THE_UNLUCKY">
+		<supports>GHPG Misfortune</supports>
+		<compendium display="false" />
+		<description>
+			<p>As a bonus action on your turn, spend 2 jinx points to put a pox on the marked creature. Whenever it makes an attack roll or saving throw, roll 1d4 and subtract it from the total. The pox ends when the mark does.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 69</i></p>
+		</description>
+		<sheet action="Bonus Action" usage="2 Jinx Points">
+			<description>The marked creature subtracts 1d4 from its attack rolls and saves until the mark ends. [GHPG]</description>
+		</sheet>
+	</element>
+</elements>

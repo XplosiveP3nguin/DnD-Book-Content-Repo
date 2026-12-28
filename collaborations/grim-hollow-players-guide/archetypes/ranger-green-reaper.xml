@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Green Reaper</name>
+		<description>Personal-use content for Grim Hollow: The Players Guide. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Green Reaper" type="Archetype" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_RANGER_GREEN_REAPER">
+		<supports>Ranger Archetype, Ranger Conclave</supports>
+		<description>
+			<p class="flavor">Every toadstool, viper and nightshade flower is a colleague of yours.</p>
+			<div element="ID_GHPG_ARCHETYPE_FEATURE_RANGER_GREEN_REAPER_GREEN_REAPER_MAGIC" />
+			<div element="ID_GHPG_ARCHETYPE_FEATURE_RANGER_GREEN_REAPER_ENVENOMED_ATTACK" />
+			<div element="ID_GHPG_ARCHETYPE_FEATURE_RANGER_GREEN_REAPER_TOXIC_TRADECRAFT" />
+			<div element="ID_GHPG_ARCHETYPE_FEATURE_RANGER_GREEN_REAPER_TOXIN_EFFECTS" />
+			<div element="ID_GHPG_ARCHETYPE_FEATURE_RANGER_GREEN_REAPER_POISON_CONTROL" />
+			<div element="ID_GHPG_ARCHETYPE_FEATURE_RANGER_GREEN_REAPER_VARIEGATED_VEXATIONS" />
+			<div element="ID_GHPG_ARCHETYPE_FEATURE_RANGER_GREEN_REAPER_PAIN_TOLERANCE" />
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 62</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_GHPG_ARCHETYPE_FEATURE_RANGER_GREEN_REAPER_GREEN_REAPER_MAGIC" level="3" />
+			<grant type="Archetype Feature" id="ID_GHPG_ARCHETYPE_FEATURE_RANGER_GREEN_REAPER_ENVENOMED_ATTACK" level="3" />
+			<grant type="Archetype Feature" id="ID_GHPG_ARCHETYPE_FEATURE_RANGER_GREEN_REAPER_TOXIC_TRADECRAFT" level="3" />
+			<grant type="Archetype Feature" id="ID_GHPG_ARCHETYPE_FEATURE_RANGER_GREEN_REAPER_TOXIN_EFFECTS" level="3" />
+			<grant type="Archetype Feature" id="ID_GHPG_ARCHETYPE_FEATURE_RANGER_GREEN_REAPER_POISON_CONTROL" level="7" />
+			<grant type="Archetype Feature" id="ID_GHPG_ARCHETYPE_FEATURE_RANGER_GREEN_REAPER_VARIEGATED_VEXATIONS" level="11" />
+			<grant type="Archetype Feature" id="ID_GHPG_ARCHETYPE_FEATURE_RANGER_GREEN_REAPER_PAIN_TOLERANCE" level="15" />
+		</rules>
+	</element>
+
+	<element name="Green Reaper Magic" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_RANGER_GREEN_REAPER_GREEN_REAPER_MAGIC">
+		<description>
+			<p>You learn these spells at the ranger levels shown. They are ranger spells for you and don’t count against your spells known.</p>
+			<table><thead><tr><td>Ranger Level</td><td>Spell</td></tr></thead><tr><td>3</td><td><i>Detect Poison and Disease</i></td></tr><tr><td>5</td><td><i>Hold Person</i></td></tr><tr><td>9</td><td><i>Bestow Curse</i></td></tr><tr><td>13</td><td><i>Greater Invisibility</i></td></tr><tr><td>17</td><td><i>Cloudkill</i></td></tr></table>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 62</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Spell" id="ID_PHB_SPELL_DETECT_POISON_AND_DISEASE" level="3" spellcasting="Ranger" />
+			<grant type="Spell" id="ID_PHB_SPELL_HOLD_PERSON" level="5" spellcasting="Ranger" />
+			<grant type="Spell" id="ID_PHB_SPELL_BESTOW_CURSE" level="9" spellcasting="Ranger" />
+			<grant type="Spell" id="ID_PHB_SPELL_GREATER_INVISIBILITY" level="13" spellcasting="Ranger" />
+			<grant type="Spell" id="ID_PHB_SPELL_CLOUDKILL" level="17" spellcasting="Ranger" />
+		</rules>
+	</element>
+
+	<element name="Envenomed Attack" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_RANGER_GREEN_REAPER_ENVENOMED_ATTACK">
+		<description>
+			<p>With your poisoner’s kit, you can use a bonus action to coat a weapon or up to 20 pieces of ammunition. For 1 minute, each time the weapon or ammunition deals damage, it deals an extra 1d4 poison damage. You can do this a number of times equal to your proficiency bonus, regaining all uses after a long rest.</p>
+			<p class="indent">From 11th level, the extra damage is 2d4, and you regain your uses after a short or long rest.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 62</i></p>
+		</description>
+		<sheet action="Bonus Action" usage="{{proficiency}}/Long Rest">
+			<description>Coat a weapon or up to 20 pieces of ammunition. For 1 minute, it deals +1d4 poison damage each time it deals damage. [GHPG]</description>
+			<description level="11">Coat a weapon or up to 20 pieces of ammunition. For 1 minute, it deals +2d4 poison, acid or necrotic damage each time it deals damage. Uses also return on a short rest. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Toxic Tradecraft" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_RANGER_GREEN_REAPER_TOXIC_TRADECRAFT">
+		<description>
+			<p>You gain a poisoner’s kit and proficiency with it, and your proficiency bonus is doubled for checks that use it. If you lose the kit, you can put together a new one in 8 hours from poisonous plants and animals.</p>
+			<p class="indent">Once per turn when you hit with a weapon or ammunition coated by Envenomed Attack, you can spend a spell slot to add a magical toxin. It deals an extra 1d6 poison damage and poisons the creature until the end of your next turn. It also has extra effects that depend on the slot (see Toxin Effects).</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 63</i></p>
+		</description>
+		<sheet usage="1/Turn">
+			<description>When you hit with a coated weapon or ammunition, spend a spell slot: +1d6 poison damage, the target is poisoned until the end of your next turn, and the toxin gains Toxin Effects. Double your proficiency bonus with the poisoner’s kit. [GHPG]</description>
+		</sheet>
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_TOOL_PROFICIENCY_POISONERS_KIT" />
+		</rules>
+	</element>
+
+	<element name="Toxin Effects" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_RANGER_GREEN_REAPER_TOXIN_EFFECTS">
+		<description>
+			<p>When you spend a slot on a toxin, choose one effect from each list whose level is no higher than the slot’s.</p>
+			<p class="indent"><b>1st-Level Effects</b></p>
+			<ul><li><b><i>Attenuate.</i></b> While poisoned by the toxin, it has disadvantage on Strength and Dexterity saves.</li><li><b><i>Befuddled.</i></b> While poisoned by the toxin, it can’t speak, read or write any language, and it has disadvantage on saves to keep concentration.</li><li><b><i>Uncoordinated.</i></b> While poisoned by the toxin, it can’t take reactions or the Disengage or Dodge action.</li></ul>
+			<p class="indent"><b>2nd-Level Effects</b></p>
+			<ul><li><b><i>Debilitate.</i></b> It can’t regain hit points for 1 minute.</li><li><b><i>Potent.</i></b> It loses any resistance to poison damage for 1 minute.</li><li><b><i>Suffer.</i></b> For 1 minute, it takes an extra 1d6 poison damage the first time it takes poison damage each turn.</li></ul>
+			<p class="indent"><b>3rd-Level Effects</b></p>
+			<ul><li><b><i>Lingering.</i></b> It stays poisoned for 10 minutes instead. It makes a Constitution save against your ranger spell save DC at the end of each of its turns, and three successes, not necessarily in a row, end the poisoned condition.</li><li><b><i>Supernatural.</i></b> When the dosed weapon attack deals damage, it loses any immunity to the poisoned condition. It also stays poisoned for 1 minute instead, with a Constitution save against your ranger spell save DC at the end of each of its turns to end it.</li></ul>
+			<p class="indent"><b>4th-Level Effects</b></p>
+			<ul><li><b><i>Flesh Eating.</i></b> While poisoned by the toxin, it takes 2d6 acid damage at the start of each of its turns.</li><li><b><i>Insensate.</i></b> While poisoned by the toxin, it is also blinded and deafened.</li><li><b><i>Paraplegia.</i></b> While poisoned by the toxin, its speeds are 0 and it has disadvantage on Dexterity saves.</li></ul>
+			<p class="indent"><b>5th-Level Effects</b></p>
+			<ul><li><b><i>Enhanced.</i></b> Add one more effect from the 4th-level list, and one more from the 1st- or 2nd-level list.</li><li><b><i>Stinging Application.</i></b> The weapon attack that carried the toxin deals an extra 5d6 acid, necrotic or poison damage (your choice).</li></ul>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 63</i></p>
+		</description>
+		<sheet>
+			<description>Choose one effect per tier up to the slot’s level. Slot 1+: Attenuate (disadv. Str/Dex saves), Befuddled (no language, disadv. concentration) or Uncoordinated (no reactions, Dodge or Disengage). [GHPG]</description>
+			<description level="5">Choose one effect per tier up to the slot’s level. Slot 1+: Attenuate (disadv. Str/Dex saves), Befuddled (no language, disadv. concentration) or Uncoordinated (no reactions, Dodge or Disengage). Slot 2+: Debilitate (no healing 1 min.), Potent (loses poison resistance 1 min.) or Suffer (+1d6 on first poison damage each turn, 1 min.). [GHPG]</description>
+			<description level="9">Choose one effect per tier up to the slot’s level. Slot 1+: Attenuate (disadv. Str/Dex saves), Befuddled (no language, disadv. concentration) or Uncoordinated (no reactions, Dodge or Disengage). Slot 2+: Debilitate (no healing 1 min.), Potent (loses poison resistance 1 min.) or Suffer (+1d6 on first poison damage each turn, 1 min.). Slot 3+: Lingering (poisoned 10 min.; three DC {{ranger:spellcasting:dc}} Con saves end it) or Supernatural (beats poisoned immunity; 1 min., one save ends). [GHPG]</description>
+			<description level="13">Choose one effect per tier up to the slot’s level. Slot 1+: Attenuate (disadv. Str/Dex saves), Befuddled (no language, disadv. concentration) or Uncoordinated (no reactions, Dodge or Disengage). Slot 2+: Debilitate (no healing 1 min.), Potent (loses poison resistance 1 min.) or Suffer (+1d6 on first poison damage each turn, 1 min.). Slot 3+: Lingering (poisoned 10 min.; three DC {{ranger:spellcasting:dc}} Con saves end it) or Supernatural (beats poisoned immunity; 1 min., one save ends). Slot 4+: Flesh Eating (2d6 acid at start of turns), Insensate (blinded, deafened) or Paraplegia (speed 0, disadv. Dex saves). [GHPG]</description>
+			<description level="17">Choose one effect per tier up to the slot’s level. Slot 1+: Attenuate (disadv. Str/Dex saves), Befuddled (no language, disadv. concentration) or Uncoordinated (no reactions, Dodge or Disengage). Slot 2+: Debilitate (no healing 1 min.), Potent (loses poison resistance 1 min.) or Suffer (+1d6 on first poison damage each turn, 1 min.). Slot 3+: Lingering (poisoned 10 min.; three DC {{ranger:spellcasting:dc}} Con saves end it) or Supernatural (beats poisoned immunity; 1 min., one save ends). Slot 4+: Flesh Eating (2d6 acid at start of turns), Insensate (blinded, deafened) or Paraplegia (speed 0, disadv. Dex saves). Slot 5: Enhanced (one more level 4 effect and one more level 1 or 2 effect) or Stinging Application (+5d6 acid, necrotic or poison). [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Poison Control" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_RANGER_GREEN_REAPER_POISON_CONTROL">
+		<description>
+			<p>You have resistance to poison damage and advantage on saves against being poisoned. You can also cast <i>protection from poison</i> without a spell slot a number of times up to your Wisdom modifier, regaining all uses after a long rest.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 63</i></p>
+			<div class="reference"><div element="ID_PHB_SPELL_PROTECTION_FROM_POISON" /></div>
+		</description>
+		<sheet usage="{{wisdom:modifier}}/Long Rest">
+			<description>Cast protection from poison without a slot. You always have advantage on saves against being poisoned. [GHPG]</description>
+		</sheet>
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_POISON" />
+			<grant type="Spell" id="ID_PHB_SPELL_PROTECTION_FROM_POISON" spellcasting="Ranger" />
+		</rules>
+	</element>
+
+	<element name="Variegated Vexations" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_RANGER_GREEN_REAPER_VARIEGATED_VEXATIONS">
+		<description>
+			<p>When you apply the toxin from Envenomed Attack, you can make its extra damage acid or necrotic instead of poison.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 63</i></p>
+		</description>
+		<sheet>
+			<description>Your Envenomed Attack damage can be acid or necrotic instead of poison. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Pain Tolerance" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_RANGER_GREEN_REAPER_PAIN_TOLERANCE">
+		<description>
+			<p>After you take damage from an attack, you can use your reaction to gain that many temporary hit points. They vanish at the end of your next turn.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 63</i></p>
+		</description>
+		<sheet action="Reaction">
+			<description>After an attack damages you, gain that many temporary HP until the end of your next turn. [GHPG]</description>
+		</sheet>
+	</element>
+</elements>

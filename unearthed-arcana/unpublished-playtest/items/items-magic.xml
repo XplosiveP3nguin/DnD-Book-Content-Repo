@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Magic Items</name>
+		<description>Personal-use content for Unearthed Arcana: Unpublished Playtest Options. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Radiant Weapon" type="Magic Item" source="Unearthed Arcana: Unpublished Playtest Options" id="ID_UAPT_MAGIC_ITEM_RADIANT_WEAPON">
+		<description>
+			<p>You have a +1 bonus to attack and damage rolls made with this magic weapon. While holding it, you can take a Bonus Action to make it shed Bright Light in a 30-foot radius and Dim Light for 30 feet more, or to put the light out.</p>
+			<p class="indent">The weapon has 4 charges and regains 1d4 daily at dawn. When an attack roll hits you, you can take a Reaction and expend 1 charge to make the attacker roll a DC 15 Constitution save. On a failure, it is Blinded until the end of its next turn.</p>
+			<p><i>Source: Unearthed Arcana: Unpublished Playtest Options, Eberron Updates (2025), PDF p. 8</i></p>
+		</description>
+		<setters>
+			<set name="keywords">enhancement, charges, recharge, dawn, light, blinded</set>
+			<set name="category">Magic Weapons</set>
+			<set name="type" addition="Any Simple or Martial">Weapon</set>
+			<set name="weapon">ID_INTERNAL_WEAPON_CATEGORY_SIMPLE_MELEE||ID_INTERNAL_WEAPON_CATEGORY_SIMPLE_RANGED||ID_INTERNAL_WEAPON_CATEGORY_MARTIAL_MELEE||ID_INTERNAL_WEAPON_CATEGORY_MARTIAL_RANGED</set>
+			<set name="rarity">Rare</set>
+			<set name="attunement" addition="by a Spellcaster">true</set>
+			<set name="enhancement">1</set>
+			<set name="cost" currency="gp">4000</set>
+			<set name="charges">4</set>
+			<set name="name-format">Radiant {{parent}}</set>
+		</setters>
+	</element>
+</elements>

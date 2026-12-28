@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Drider</name>
+		<description>Personal-use content for Unearthed Arcana 2026: Underdark Options 2. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Intelligence" type="Racial Trait" source="Unearthed Arcana 2026: Underdark Options 2" id="ID_UA26UD2_RACIAL_TRAIT_DRIDER_SPELLS_OF_THE_SPIDER_QUEEN_INTELLIGENCE">
+		<compendium display="false" />
+		<description>
+			<p>Intelligence is your spellcasting ability for the spells of Spells of the Spider Queen.</p>
+			<p><i>Source: Unearthed Arcana 2026: Underdark Options 2, PDF p. 6</i></p>
+		</description>
+		<sheet alt="Spells of the Spider Queen">
+			<description>You know Dancing Lights (Intelligence). [UA26UD2]</description>
+			<description level="3">You know Dancing Lights. Cast Faerie Fire once per Long Rest without a slot (Intelligence). [UA26UD2]</description>
+			<description level="5">You know Dancing Lights. Cast Faerie Fire and Web once each per Long Rest without a slot (Intelligence). [UA26UD2]</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_DANCING_LIGHTS" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_FAERIE_FIRE" level="3" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_WEB" level="5" />
+		</rules>
+	</element>
+
+	<element name="Wisdom" type="Racial Trait" source="Unearthed Arcana 2026: Underdark Options 2" id="ID_UA26UD2_RACIAL_TRAIT_DRIDER_SPELLS_OF_THE_SPIDER_QUEEN_WISDOM">
+		<compendium display="false" />
+		<description>
+			<p>Wisdom is your spellcasting ability for the spells of Spells of the Spider Queen.</p>
+			<p><i>Source: Unearthed Arcana 2026: Underdark Options 2, PDF p. 6</i></p>
+		</description>
+		<sheet alt="Spells of the Spider Queen">
+			<description>You know Dancing Lights (Wisdom). [UA26UD2]</description>
+			<description level="3">You know Dancing Lights. Cast Faerie Fire once per Long Rest without a slot (Wisdom). [UA26UD2]</description>
+			<description level="5">You know Dancing Lights. Cast Faerie Fire and Web once each per Long Rest without a slot (Wisdom). [UA26UD2]</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_DANCING_LIGHTS" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_FAERIE_FIRE" level="3" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_WEB" level="5" />
+		</rules>
+	</element>
+
+	<element name="Charisma" type="Racial Trait" source="Unearthed Arcana 2026: Underdark Options 2" id="ID_UA26UD2_RACIAL_TRAIT_DRIDER_SPELLS_OF_THE_SPIDER_QUEEN_CHARISMA">
+		<compendium display="false" />
+		<description>
+			<p>Charisma is your spellcasting ability for the spells of Spells of the Spider Queen.</p>
+			<p><i>Source: Unearthed Arcana 2026: Underdark Options 2, PDF p. 6</i></p>
+		</description>
+		<sheet alt="Spells of the Spider Queen">
+			<description>You know Dancing Lights (Charisma). [UA26UD2]</description>
+			<description level="3">You know Dancing Lights. Cast Faerie Fire once per Long Rest without a slot (Charisma). [UA26UD2]</description>
+			<description level="5">You know Dancing Lights. Cast Faerie Fire and Web once each per Long Rest without a slot (Charisma). [UA26UD2]</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_DANCING_LIGHTS" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_FAERIE_FIRE" level="3" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_WEB" level="5" />
+		</rules>
+	</element>
+
+	<element name="Drider" type="Race" source="Unearthed Arcana 2026: Underdark Options 2" id="ID_UA26UD2_RACE_DRIDER">
+		<description>
+			<p>Drow marked by the Spider Queen’s curse, with an elf’s head and torso on a giant spider’s body. They are patient hunters that climb, spin webs and spit acid, and they live around 750 years.</p>
+			<p class="indent"><b><i>Creature Type:</i></b> Monstrosity</p>
+			<p class="indent"><b><i>Size:</i></b> Medium (about 6–8 feet tall)</p>
+			<p class="indent"><b><i>Speed:</i></b> 30 feet</p>
+			<div element="ID_UA26UD2_RACIAL_TRAIT_DRIDER_ARACHNID_BUILD" />
+			<div element="ID_UA26UD2_RACIAL_TRAIT_DRIDER_DARKVISION" />
+			<div element="ID_UA26UD2_RACIAL_TRAIT_DRIDER_SPELLS_OF_THE_SPIDER_QUEEN" />
+			<div element="ID_UA26UD2_RACIAL_TRAIT_DRIDER_SPIDER_CLIMB" />
+			<div element="ID_UA26UD2_RACIAL_TRAIT_DRIDER_WEB_WALKER" />
+			<p><i>Source: Unearthed Arcana 2026: Underdark Options 2, PDF p. 6</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Improvement Option (Drider)" supports="Custom Ability Score Improvement Option" requirements="!ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<grant type="Size" id="ID_SIZE_MEDIUM" />
+			<stat name="innate speed" value="30" bonus="base" />
+			<grant type="Language" id="ID_LANGUAGE_COMMON" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<select type="Language" name="Language (Drider)" supports="Standard" number="2" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<select type="Language" name="Customized Language (Drider)" supports="Custom Race Language" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" number="3" />
+			<grant type="Racial Trait" id="ID_INTERNAL_RACIAL_TRAIT_TYPE_MONSTROSITY" />
+			<grant type="Racial Trait" id="ID_UA26UD2_RACIAL_TRAIT_DRIDER_ARACHNID_BUILD" />
+			<grant type="Racial Trait" id="ID_UA26UD2_RACIAL_TRAIT_DRIDER_DARKVISION" />
+			<grant type="Racial Trait" id="ID_UA26UD2_RACIAL_TRAIT_DRIDER_SPELLS_OF_THE_SPIDER_QUEEN" />
+			<grant type="Racial Trait" id="ID_UA26UD2_RACIAL_TRAIT_DRIDER_SPIDER_CLIMB" />
+			<grant type="Racial Trait" id="ID_UA26UD2_RACIAL_TRAIT_DRIDER_WEB_WALKER" />
+		</rules>
+	</element>
+
+	<element name="Arachnid Build" type="Racial Trait" source="Unearthed Arcana 2026: Underdark Options 2" id="ID_UA26UD2_RACIAL_TRAIT_DRIDER_ARACHNID_BUILD">
+		<description>
+			<p>Your carrying capacity is worked out as if you were one size larger.</p>
+			<p><i>Source: Unearthed Arcana 2026: Underdark Options 2, PDF p. 6</i></p>
+		</description>
+		<sheet>
+			<description>You count as one size larger for carrying capacity. [UA26UD2]</description>
+		</sheet>
+	</element>
+
+	<element name="Darkvision" type="Racial Trait" source="Unearthed Arcana 2026: Underdark Options 2" id="ID_UA26UD2_RACIAL_TRAIT_DRIDER_DARKVISION">
+		<description>
+			<p>You have Darkvision out to 120 feet.</p>
+			<p><i>Source: Unearthed Arcana 2026: Underdark Options 2, PDF p. 6</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Vision" id="ID_VISION_DARKVISION" />
+			<stat name="darkvision:range" value="120" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Spells of the Spider Queen" type="Racial Trait" source="Unearthed Arcana 2026: Underdark Options 2" id="ID_UA26UD2_RACIAL_TRAIT_DRIDER_SPELLS_OF_THE_SPIDER_QUEEN">
+		<description>
+			<p>You know <i>Dancing Lights</i>. <i>Faerie Fire</i> is always prepared from character level 3, and <i>Web</i> from level 5. You can cast each of those two once per Long Rest without a spell slot, as well as with slots of the right level.</p>
+			<p class="indent">Choose Intelligence, Wisdom, or Charisma as your spellcasting ability for these spells.</p>
+			<p><i>Source: Unearthed Arcana 2026: Underdark Options 2, PDF p. 6</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Racial Trait" name="Spellcasting Ability (Spells of the Spider Queen)" supports="ID_UA26UD2_RACIAL_TRAIT_DRIDER_SPELLS_OF_THE_SPIDER_QUEEN_INTELLIGENCE|ID_UA26UD2_RACIAL_TRAIT_DRIDER_SPELLS_OF_THE_SPIDER_QUEEN_WISDOM|ID_UA26UD2_RACIAL_TRAIT_DRIDER_SPELLS_OF_THE_SPIDER_QUEEN_CHARISMA" />
+		</rules>
+	</element>
+
+	<element name="Spider Climb" type="Racial Trait" source="Unearthed Arcana 2026: Underdark Options 2" id="ID_UA26UD2_RACIAL_TRAIT_DRIDER_SPIDER_CLIMB">
+		<description>
+			<p>You have a Climb Speed equal to your Speed. From character level 3, you can also climb walls and cross ceilings with your hands free.</p>
+			<p><i>Source: Unearthed Arcana 2026: Underdark Options 2, PDF p. 6</i></p>
+		</description>
+		<sheet>
+			<description>You have a Climb Speed equal to your Speed. [UA26UD2]</description>
+			<description level="3">You have a Climb Speed equal to your Speed and can move on vertical surfaces and ceilings with your hands free. [UA26UD2]</description>
+		</sheet>
+		<rules>
+			<stat name="innate speed:climb" value="innate speed" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Web Walker" type="Racial Trait" source="Unearthed Arcana 2026: Underdark Options 2" id="ID_UA26UD2_RACIAL_TRAIT_DRIDER_WEB_WALKER">
+		<description>
+			<p>Webs don’t restrict your movement, and you know where every other creature touching the same web is.</p>
+			<p><i>Source: Unearthed Arcana 2026: Underdark Options 2, PDF p. 6</i></p>
+		</description>
+		<sheet>
+			<description>Webs don’t restrict your movement. You know the location of any creature touching the same web as you. [UA26UD2]</description>
+		</sheet>
+	</element>
+</elements>

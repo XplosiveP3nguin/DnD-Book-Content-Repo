@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Magic Items</name>
+		<description>Personal-use content for Exploring Eberron. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Ghaal’shaarat, +1" type="Magic Item" source="Exploring Eberron" id="ID_EXE_MAGIC_ITEM_GHAALSHAARAT_PLUS_1">
+		<description>
+			<p>The imbued weapon of a Forge Adept of 3rd to 7th level. For its maker, it is a magic weapon with a +1 bonus to attack and damage rolls (unless the base weapon’s own bonus is higher), and if it has the thrown property it returns to the hand right after a ranged attack. For anyone else, it is just the base weapon.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 215</i></p>
+		</description>
+		<setters>
+			<set name="keywords">artificer, forge adept</set>
+			<set name="category">Magic Weapons</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="type" addition="any simple or martial melee weapon">Weapon</set>
+			<set name="weapon">ID_INTERNAL_WEAPON_CATEGORY_SIMPLE_MELEE||ID_INTERNAL_WEAPON_CATEGORY_MARTIAL_MELEE</set>
+			<set name="rarity">Artificer Infusion</set>
+			<set name="enhancement">1</set>
+			<set name="name-format">Ghaal’shaarat, {{parent}} +{{enhancement}}</set>
+		</setters>
+	</element>
+
+	<element name="Ghaal’shaarat, +2" type="Magic Item" source="Exploring Eberron" id="ID_EXE_MAGIC_ITEM_GHAALSHAARAT_PLUS_2">
+		<description>
+			<p>The imbued weapon of a Forge Adept of 8th to 12th level. For its maker, it is a magic weapon with a +2 bonus to attack and damage rolls (unless the base weapon’s own bonus is higher), and if it has the thrown property it returns to the hand right after a ranged attack. For anyone else, it is just the base weapon.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 215</i></p>
+		</description>
+		<setters>
+			<set name="keywords">artificer, forge adept</set>
+			<set name="category">Magic Weapons</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="type" addition="any simple or martial melee weapon">Weapon</set>
+			<set name="weapon">ID_INTERNAL_WEAPON_CATEGORY_SIMPLE_MELEE||ID_INTERNAL_WEAPON_CATEGORY_MARTIAL_MELEE</set>
+			<set name="rarity">Artificer Infusion</set>
+			<set name="enhancement">2</set>
+			<set name="name-format">Ghaal’shaarat, {{parent}} +{{enhancement}}</set>
+		</setters>
+	</element>
+
+	<element name="Ghaal’shaarat, +3" type="Magic Item" source="Exploring Eberron" id="ID_EXE_MAGIC_ITEM_GHAALSHAARAT_PLUS_3">
+		<description>
+			<p>The imbued weapon of a Forge Adept of 13th or higher level. For its maker, it is a magic weapon with a +3 bonus to attack and damage rolls (unless the base weapon’s own bonus is higher), and if it has the thrown property it returns to the hand right after a ranged attack. For anyone else, it is just the base weapon.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 215</i></p>
+		</description>
+		<setters>
+			<set name="keywords">artificer, forge adept</set>
+			<set name="category">Magic Weapons</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="type" addition="any simple or martial melee weapon">Weapon</set>
+			<set name="weapon">ID_INTERNAL_WEAPON_CATEGORY_SIMPLE_MELEE||ID_INTERNAL_WEAPON_CATEGORY_MARTIAL_MELEE</set>
+			<set name="rarity">Artificer Infusion</set>
+			<set name="enhancement">3</set>
+			<set name="name-format">Ghaal’shaarat, {{parent}} +{{enhancement}}</set>
+		</setters>
+	</element>
+
+	<element name="Bane Weapon" type="Magic Item" source="Exploring Eberron" id="ID_EXE_MAGIC_ITEM_INFUSION_BANE_WEAPON">
+		<description>
+			<p>This magic weapon has a +1 bonus to attack and damage rolls.</p>
+			<p class="indent">When you infuse it, choose aberration, beast, celestial, dragon, fiend, giant or undead. The weapon has 4 charges. When its wielder hits a creature of that type with it, the wielder can expend 1 charge to deal an additional 2d6 damage of the weapon’s type. The weapon regains 1d4 charges daily at dawn.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 216</i></p>
+		</description>
+		<setters>
+			<set name="keywords">artificer infusion</set>
+			<set name="category">Magic Weapons</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="type" addition="any simple or martial melee weapon">Weapon</set>
+			<set name="weapon">ID_INTERNAL_WEAPON_CATEGORY_SIMPLE_MELEE||ID_INTERNAL_WEAPON_CATEGORY_MARTIAL_MELEE</set>
+			<set name="rarity">Artificer Infusion</set>
+			<set name="attunement">true</set>
+			<set name="enhancement">1</set>
+			<set name="charges">4</set>
+			<set name="name-format">Bane {{parent}} +{{enhancement}}</set>
+		</setters>
+	</element>
+
+	<element name="Fortify Defense" type="Magic Item" source="Exploring Eberron" id="ID_EXE_MAGIC_ITEM_INFUSION_FORTIFY_DEFENSE">
+		<description>
+			<p>A creature wearing this armor has a +1 bonus to Armor Class.</p>
+			<p class="indent">The armor has 4 charges and regains 1d4 expended charges daily at dawn. When the wearer suffers a critical hit, they can use their reaction to expend 1 charge and treat it as a normal hit. Any effects triggered by the critical hit don’t happen.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 217</i></p>
+		</description>
+		<setters>
+			<set name="keywords">artificer infusion</set>
+			<set name="category">Magic Armor</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="type" addition="light, medium, or heavy">Armor</set>
+			<set name="armor">ID_INTERNAL_ARMOR_GROUP_LIGHT|ID_INTERNAL_ARMOR_GROUP_MEDIUM|ID_INTERNAL_ARMOR_GROUP_HEAVY</set>
+			<set name="rarity">Artificer Infusion</set>
+			<set name="attunement">true</set>
+			<set name="enhancement">1</set>
+			<set name="charges">4</set>
+			<set name="name-format">Fortified {{parent}} +{{enhancement}}</set>
+		</setters>
+		<rules>
+			<stat name="ac:armored:enhancement" value="1" bonus="enhancement" />
+		</rules>
+	</element>
+
+	<element name="Healing Salve" type="Magic Item" source="Exploring Eberron" id="ID_EXE_MAGIC_ITEM_INFUSION_HEALING_SALVE">
+		<description>
+			<p>This salve has 4 charges and regains all expended charges daily at dawn. As an action, you can expend one charge and touch a creature to restore hit points to it equal to 1d6 + your Intelligence modifier.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 217</i></p>
+		</description>
+		<setters>
+			<set name="keywords">artificer infusion</set>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Artificer Infusion</set>
+			<set name="slot">misc</set>
+			<set name="charges">4</set>
+		</setters>
+	</element>
+
+	<element name="Quiver of Energy" type="Magic Item" source="Exploring Eberron" id="ID_EXE_MAGIC_ITEM_INFUSION_QUIVER_OF_ENERGY">
+		<description>
+			<p>When you infuse this item, choose cold, fire, lightning or poison. The first time each turn that the bearer hits a target with a weapon attack using ammunition drawn from the quiver, the attack deals an extra 1d6 damage of that type.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 217</i></p>
+		</description>
+		<setters>
+			<set name="keywords">artificer infusion</set>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Artificer Infusion</set>
+			<set name="attunement">true</set>
+			<set name="slot">misc</set>
+		</setters>
+	</element>
+
+	<element name="Resistance Breaker" type="Magic Item" source="Exploring Eberron" id="ID_EXE_MAGIC_ITEM_INFUSION_RESISTANCE_BREAKER">
+		<description>
+			<p>This magic weapon has 5 charges and regains 1d4+1 charges daily at dawn. On a hit, the wielder can expend 1 charge to strip the target of all its damage resistances until the end of the wielder’s next turn.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 217</i></p>
+		</description>
+		<setters>
+			<set name="keywords">artificer infusion</set>
+			<set name="category">Magic Weapons</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="type" addition="any simple or martial melee weapon">Weapon</set>
+			<set name="weapon">ID_INTERNAL_WEAPON_CATEGORY_SIMPLE_MELEE||ID_INTERNAL_WEAPON_CATEGORY_MARTIAL_MELEE</set>
+			<set name="rarity">Artificer Infusion</set>
+			<set name="charges">5</set>
+			<set name="name-format">Resistance Breaker {{parent}}</set>
+		</setters>
+	</element>
+
+	<element name="Silent Weapon" type="Magic Item" source="Exploring Eberron" id="ID_EXE_MAGIC_ITEM_INFUSION_SILENT_WEAPON">
+		<description>
+			<p>This magic weapon has a +1 bonus to attack and damage rolls. A missed ranged attack with it doesn’t give away the position of a wielder who is hidden from the target.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 217</i></p>
+		</description>
+		<setters>
+			<set name="keywords">artificer infusion</set>
+			<set name="category">Magic Weapons</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="type" addition="any simple or martial ranged weapon">Weapon</set>
+			<set name="weapon">ID_INTERNAL_WEAPON_CATEGORY_SIMPLE_RANGED||ID_INTERNAL_WEAPON_CATEGORY_MARTIAL_RANGED</set>
+			<set name="rarity">Artificer Infusion</set>
+			<set name="enhancement">1</set>
+			<set name="name-format">Silent {{parent}} +{{enhancement}}</set>
+		</setters>
+	</element>
+</elements>

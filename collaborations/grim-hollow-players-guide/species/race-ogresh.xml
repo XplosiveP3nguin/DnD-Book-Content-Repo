@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Ogresh</name>
+		<description>Personal-use content for Grim Hollow: The Players Guide. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Ogresh" type="Race" source="Grim Hollow: The Players Guide" id="ID_GHPG_RACE_OGRESH">
+		<description>
+			<p class="flavor">Broad, sharp-eyed and easy to talk to, you read people the way scholars read books.</p>
+			<p class="indent"><b><i>Ability Score Increase.</i></b> +2 Charisma, +1 Constitution, +1 Wisdom.</p>
+			<p class="indent"><b><i>Age.</i></b> Mature at about 25, living as long as 300 years.</p>
+			<p class="indent"><b><i>Alignment.</i></b> Usually neutral, the better to fit in with their neighbours.</p>
+			<p class="indent"><b><i>Size.</i></b> 6 to 7 feet tall and very wide: 200 to 300 pounds when young, and up to 700 or 800 once settled. You are Medium.</p>
+			<p class="indent"><b><i>Speed.</i></b> 30 feet walking.</p>
+			<p class="indent"><b><i>Languages.</i></b> Three languages you choose.</p>
+			<div element="ID_GHPG_RACIAL_TRAIT_OGRESH_TAKES_ONE_TO_KNOW_ONE" />
+			<div element="ID_GHPG_RACIAL_TRAIT_OGRESH_POWERFUL_BUILD" />
+			<div element="ID_GHPG_RACIAL_TRAIT_OGRESH_GIFT_OF_GAB" />
+			<div element="ID_GHPG_RACIAL_TRAIT_OGRESH_A_FRIENDLY_EAR" />
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 13</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="charisma" value="2" requirements="!(ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI||ID_INTERNAL_GRANTS_BACKGROUND_ASI)" />
+			<stat name="constitution" value="1" requirements="!(ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI||ID_INTERNAL_GRANTS_BACKGROUND_ASI)" />
+			<stat name="wisdom" value="1" requirements="!(ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI||ID_INTERNAL_GRANTS_BACKGROUND_ASI)" />
+			<select type="Ability Score Improvement" name="Custom Ability Score Improvement +2 (Ogresh)" supports="Custom Ability Score Increase 2" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI,!ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<select type="Ability Score Improvement" name="Custom Ability Score Improvement +1 (Ogresh)" supports="Custom Ability Score Increase 1" number="2" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI,!ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<stat name="innate speed" value="30" bonus="base" />
+			<grant type="Size" id="ID_SIZE_MEDIUM" />
+			<select type="Language" name="Language (Ogresh)" supports="Standard||Exotic" number="3" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<select type="Language" name="Customized Language (Ogresh)" supports="Custom Race Language" number="3" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<grant type="Racial Trait" id="ID_GHPG_RACIAL_TRAIT_OGRESH_TAKES_ONE_TO_KNOW_ONE" />
+			<grant type="Racial Trait" id="ID_GHPG_RACIAL_TRAIT_OGRESH_POWERFUL_BUILD" />
+			<grant type="Racial Trait" id="ID_GHPG_RACIAL_TRAIT_OGRESH_GIFT_OF_GAB" />
+			<grant type="Racial Trait" id="ID_GHPG_RACIAL_TRAIT_OGRESH_A_FRIENDLY_EAR" />
+		</rules>
+	</element>
+
+	<element name="Takes One to Know One" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_RACIAL_TRAIT_OGRESH_TAKES_ONE_TO_KNOW_ONE">
+		<description>
+			<p>You have advantage on saves against being charmed.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 14</i></p>
+		</description>
+		<sheet>
+			<description>Advantage on saves against being charmed. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Powerful Build" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_RACIAL_TRAIT_OGRESH_POWERFUL_BUILD">
+		<description>
+			<p>For carrying capacity and for the weight you can push, drag or lift, you count as one size larger.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 14</i></p>
+		</description>
+		<sheet>
+			<description>You count as one size larger for carrying capacity and for what you can push, drag or lift. [GHPG]</description>
+		</sheet>
+		<rules>
+			<grant type="Grants" id="ID_INTERNAL_GRANTS_WEIGHT_CAPACITY_COUNTS_AS_LARGER" />
+		</rules>
+	</element>
+
+	<element name="Gift of Gab" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_RACIAL_TRAIT_OGRESH_GIFT_OF_GAB">
+		<description>
+			<p>You are proficient in two of these skills: Deception, Insight, Performance and Persuasion.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 14</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Proficiency" name="Skill Proficiency (Gift of Gab)" supports="ID_PROFICIENCY_SKILL_DECEPTION|ID_PROFICIENCY_SKILL_INSIGHT|ID_PROFICIENCY_SKILL_PERFORMANCE|ID_PROFICIENCY_SKILL_PERSUASION" number="2" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_PROFICIENCY" />
+			<select type="Proficiency" name="Customized Skill Proficiency (Gift of Gab)" supports="Skill" number="2" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_PROFICIENCY" />
+		</rules>
+	</element>
+
+	<element name="A Friendly Ear" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_RACIAL_TRAIT_OGRESH_A_FRIENDLY_EAR">
+		<description>
+			<p>After at least one minute of conversation with a non-hostile creature, you can try to charm it. It makes a Wisdom save against DC 8 + your proficiency bonus + your Charisma modifier. If it fails, it is charmed by you for one hour, and you learn one thing it knows about the subject you discussed (DM’s choice).</p>
+			<p class="indent">Pass or fail, the creature never notices the attempt. You can do this once per short rest.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 14</i></p>
+		</description>
+		<sheet usage="1/Short Rest">
+			<description>After 1 minute of talk with a non-hostile creature, it makes a DC {{friendly ear:dc}} Wisdom save or is charmed for 1 hour, and you learn one thing it knows about your topic. It doesn’t notice the attempt either way. [GHPG]</description>
+		</sheet>
+		<rules>
+			<stat name="friendly ear:dc" value="8" bonus="base" />
+			<stat name="friendly ear:dc" value="proficiency" bonus="proficiency" />
+			<stat name="friendly ear:dc" value="charisma:modifier" bonus="ability" />
+		</rules>
+	</element>
+</elements>

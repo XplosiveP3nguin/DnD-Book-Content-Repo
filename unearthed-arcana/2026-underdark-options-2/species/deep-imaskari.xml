@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Deep Imaskari</name>
+		<description>Personal-use content for Unearthed Arcana 2026: Underdark Options 2. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Deep Imaskari" type="Race" source="Unearthed Arcana 2026: Underdark Options 2" id="ID_UA26UD2_RACE_DEEP_IMASKARI">
+		<description>
+			<p>Descendants of an old human empire that sealed itself in the depths beneath a synthetic sun. Its Unlight has worked its way into them: glowing crystals break through their skin, and their eyes are golden-white. They live as long as humans.</p>
+			<p class="indent"><b><i>Creature Type:</i></b> Humanoid</p>
+			<p class="indent"><b><i>Size:</i></b> Medium (about 4–6 feet tall) or Small (about 2–4 feet tall), chosen when you pick this species</p>
+			<p class="indent"><b><i>Speed:</i></b> 30 feet</p>
+			<div element="ID_UA26UD2_RACIAL_TRAIT_DEEP_IMASKARI_PHOTORESISTANT" />
+			<div element="ID_UA26UD2_RACIAL_TRAIT_DEEP_IMASKARI_RESOURCEFUL" />
+			<div element="ID_UA26UD2_RACIAL_TRAIT_DEEP_IMASKARI_UNLUMINESCENT" />
+			<div element="ID_UA26UD2_RACIAL_TRAIT_DEEP_IMASKARI_AURA_OF_UNLIGHT" />
+			<p><i>Source: Unearthed Arcana 2026: Underdark Options 2, PDF p. 6</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Improvement Option (Deep Imaskari)" supports="Custom Ability Score Improvement Option" requirements="!ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<select type="Racial Trait" name="Size (Deep Imaskari)" supports="ID_INTERNAL_RACIAL_TRAIT_SMALL|ID_INTERNAL_RACIAL_TRAIT_MEDIUM" />
+			<stat name="innate speed" value="30" bonus="base" />
+			<grant type="Language" id="ID_LANGUAGE_COMMON" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<select type="Language" name="Language (Deep Imaskari)" supports="Standard" number="2" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<select type="Language" name="Customized Language (Deep Imaskari)" supports="Custom Race Language" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" number="3" />
+			<grant type="Racial Trait" id="ID_UA26UD2_RACIAL_TRAIT_DEEP_IMASKARI_PHOTORESISTANT" />
+			<grant type="Racial Trait" id="ID_UA26UD2_RACIAL_TRAIT_DEEP_IMASKARI_RESOURCEFUL" />
+			<grant type="Racial Trait" id="ID_UA26UD2_RACIAL_TRAIT_DEEP_IMASKARI_UNLUMINESCENT" />
+			<grant type="Racial Trait" id="ID_UA26UD2_RACIAL_TRAIT_DEEP_IMASKARI_AURA_OF_UNLIGHT" />
+		</rules>
+	</element>
+
+	<element name="Photoresistant" type="Racial Trait" source="Unearthed Arcana 2026: Underdark Options 2" id="ID_UA26UD2_RACIAL_TRAIT_DEEP_IMASKARI_PHOTORESISTANT">
+		<description>
+			<p>You have Resistance to Radiant damage.</p>
+			<p><i>Source: Unearthed Arcana 2026: Underdark Options 2, PDF p. 6</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_RADIANT" />
+		</rules>
+	</element>
+
+	<element name="Resourceful" type="Racial Trait" source="Unearthed Arcana 2026: Underdark Options 2" id="ID_UA26UD2_RACIAL_TRAIT_DEEP_IMASKARI_RESOURCEFUL">
+		<description>
+			<p>Each Long Rest you finish gives you Heroic Inspiration.</p>
+			<p><i>Source: Unearthed Arcana 2026: Underdark Options 2, PDF p. 6</i></p>
+		</description>
+		<sheet>
+			<description>You gain Heroic Inspiration when you finish a Long Rest. [UA26UD2]</description>
+		</sheet>
+	</element>
+
+	<element name="Unluminescent" type="Racial Trait" source="Unearthed Arcana 2026: Underdark Options 2" id="ID_UA26UD2_RACIAL_TRAIT_DEEP_IMASKARI_UNLUMINESCENT">
+		<description>
+			<p>As an action, you can make your crystals shed Bright Light in a 5-foot radius. It lasts until you take another action to stop it, or until you die or fall Unconscious.</p>
+			<p><i>Source: Unearthed Arcana 2026: Underdark Options 2, PDF p. 6</i></p>
+		</description>
+		<sheet action="Action">
+			<description>Make your crystals shed Bright Light in a 5-ft. radius, or stop them. [UA26UD2]</description>
+		</sheet>
+	</element>
+
+	<element name="Aura of Unlight" type="Racial Trait" source="Unearthed Arcana 2026: Underdark Options 2" id="ID_UA26UD2_RACIAL_TRAIT_DEEP_IMASKARI_AURA_OF_UNLIGHT">
+		<description>
+			<p>From character level 3, you can take a Bonus Action to give off an aura that sheds Bright Light in a 10-foot Emanation from you. It lasts 1 minute or until you end it (no action), and recharges on a Long Rest. Each time, choose one effect.</p>
+			<p class="indent"><b><i>Abjuring Unlight.</i></b> You and your allies in the aura have a bonus to AC equal to half your Proficiency Bonus (round down).</p>
+			<p class="indent"><b><i>Brilliant Unlight.</i></b> A creature that isn’t your ally and starts its turn in the aura must succeed on a Constitution save (DC 8 + your Charisma modifier + your Proficiency Bonus) or be Blinded until your next turn ends.</p>
+			<p class="indent"><b><i>Corrupting Unlight.</i></b> When your attack or spell damages a creature, you can make that damage Radiant. You can also expend one Hit Point Die, roll it, and deal the result as extra Radiant damage.</p>
+			<p><i>Source: Unearthed Arcana 2026: Underdark Options 2, PDF p. 6</i></p>
+		</description>
+		<sheet action="Bonus Action" usage="1/Long Rest">
+			<description level="3">For 1 minute (or until you end it), shed Bright Light in a 10-ft. Emanation with one effect. Abjuring: you and allies in it gain +{{imaskari aura:ac}} AC. Brilliant: non-allies that start their turn in it make a DC {{imaskari aura:dc}} Constitution save or are Blinded until the end of your next turn. Corrupting: your attack and spell damage can be Radiant, and you can expend and roll one Hit Point Die to add it as Radiant damage. [UA26UD2]</description>
+		</sheet>
+		<rules>
+			<stat name="imaskari aura:dc" value="8" bonus="base" />
+			<stat name="imaskari aura:dc" value="proficiency" bonus="proficiency" />
+			<stat name="imaskari aura:dc" value="charisma:modifier" bonus="ability" />
+			<stat name="imaskari aura:ac" value="proficiency:half" />
+		</rules>
+	</element>
+</elements>

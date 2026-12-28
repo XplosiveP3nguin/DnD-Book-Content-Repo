@@ -1,0 +1,440 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Fey Transformation</name>
+		<description>Personal-use content for Grim Hollow: The Players Guide. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Summer Court" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_TRANSFORMATION_FEY_COURT_SUMMER_COURT">
+		<supports>GHPG Fey Court</supports>
+		<compendium display="false" />
+		<description>
+			<p>Warmth, plenty and long bright days. Summer’s fey are merry, changeable and vain, with cruelty hidden behind their beauty.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 88</i></p>
+		</description>
+		<sheet>
+			<description>You belong to the Summer Court. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Winter Court" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_TRANSFORMATION_FEY_COURT_WINTER_COURT">
+		<supports>GHPG Fey Court</supports>
+		<compendium display="false" />
+		<description>
+			<p>Stillness, cold and the dark of the year. Winter’s fey are grave, cruel and often dreadful to look at, but they say plainly what they want.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 88</i></p>
+		</description>
+		<sheet>
+			<description>You belong to the Winter Court. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Charisma +2" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_TRANSFORMATION_FEY_CHARISMA_PLUS_2">
+		<compendium display="false" />
+		<description>
+			<p>Your Charisma score increases by 2.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 88</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="charisma" value="2" alt="Fey Form" />
+		</rules>
+	</element>
+
+	<element name="Charisma +1" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_TRANSFORMATION_FEY_CHARISMA_PLUS_1">
+		<compendium display="false" />
+		<description>
+			<p>Your Charisma score increases by 1.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 88</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="charisma" value="1" alt="Fey Form" />
+		</rules>
+	</element>
+
+	<element name="No Charisma Increase" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_TRANSFORMATION_FEY_CHARISMA_PLUS_0">
+		<compendium display="false" />
+		<description>
+			<p>Your Charisma is already 16 or higher, so Fey Form doesn’t raise it.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 88</i></p>
+		</description>
+		<sheet display="false" />
+	</element>
+
+	<element name="Dexterity +1" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_TRANSFORMATION_FEY_DEXTERITY_PLUS_1">
+		<compendium display="false" />
+		<description>
+			<p>Your Dexterity score increases by 1.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 88</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="dexterity" value="1" alt="Fey Form" />
+		</rules>
+	</element>
+
+	<element name="No Dexterity Increase" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_TRANSFORMATION_FEY_DEXTERITY_PLUS_0">
+		<compendium display="false" />
+		<description>
+			<p>Your Dexterity is already 16 or higher, so Fey Form doesn’t raise it.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 88</i></p>
+		</description>
+		<sheet display="false" />
+	</element>
+
+	<element name="Fey Form" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_TRANSFORMATION_FEY_FEY_FORM">
+		<description>
+			<p>Your Charisma increases by 2 and your Dexterity by 1, but neither can go above 16 this way. You become a fey as well as your other creature types. Spells that affect humanoids still work on you, but effects that work only on fey of a specific CR don’t.</p>
+			<p class="indent">You also choose the court that fuels your transformation: Summer or Winter.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 88</i></p>
+		</description>
+		<sheet>
+			<description>You are a fey in addition to your other creature types. Spells that affect humanoids still affect you, but effects that only affect fey of a specific CR don’t. [GHPG]</description>
+		</sheet>
+		<rules>
+			<select type="Racial Trait" name="Charisma Increase, to a maximum of 16 (Fey)" supports="ID_GHPG_TRANSFORMATION_FEY_CHARISMA_PLUS_2|ID_GHPG_TRANSFORMATION_FEY_CHARISMA_PLUS_1|ID_GHPG_TRANSFORMATION_FEY_CHARISMA_PLUS_0" default="ID_GHPG_TRANSFORMATION_FEY_CHARISMA_PLUS_2" />
+			<select type="Racial Trait" name="Dexterity Increase, to a maximum of 16 (Fey)" supports="ID_GHPG_TRANSFORMATION_FEY_DEXTERITY_PLUS_1|ID_GHPG_TRANSFORMATION_FEY_DEXTERITY_PLUS_0" default="ID_GHPG_TRANSFORMATION_FEY_DEXTERITY_PLUS_1" />
+			<select type="Racial Trait" name="Fey Court" supports="GHPG Fey Court" />
+		</rules>
+	</element>
+
+	<element name="Twilight Step (Summer)" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_TRANSFORMATION_FEY_TWILIGHT_STEP_SUMMER">
+		<compendium display="false" />
+		<description>
+			<p>Your Twilight Step deals fire damage equal to your Charisma modifier (minimum of 1).</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 88</i></p>
+		</description>
+		<sheet alt="Twilight Step" action="Bonus Action" usage="{{twilight step:uses}}/Long Rest">
+			<description>Teleport up to 30 ft. to an unoccupied space you can see. Then one creature of your choice that you can see within 5 ft. takes {{twilight step:damage}} fire damage. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Twilight Step (Winter)" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_TRANSFORMATION_FEY_TWILIGHT_STEP_WINTER">
+		<compendium display="false" />
+		<description>
+			<p>Your Twilight Step deals cold damage equal to your Charisma modifier (minimum of 1).</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 88</i></p>
+		</description>
+		<sheet alt="Twilight Step" action="Bonus Action" usage="{{twilight step:uses}}/Long Rest">
+			<description>Teleport up to 30 ft. to an unoccupied space you can see. Then one creature of your choice that you can see within 5 ft. takes {{twilight step:damage}} cold damage. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Twilight Step" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_TRANSFORMATION_FEY_TWILIGHT_STEP">
+		<description>
+			<p>As a bonus action, you teleport up to 30 feet to an unoccupied space you can see. Right after that, one creature of your choice that you can see within 5 feet takes damage equal to your Charisma modifier (minimum of 1): fire damage if you belong to the Summer Court, or cold damage if you belong to the Winter Court.</p>
+			<p class="indent">You can do this a number of times equal to your Charisma modifier (minimum of once), and you regain all uses when you finish a long rest.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 88</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="twilight step:uses" value="charisma:modifier" bonus="base" />
+			<stat name="twilight step:uses" value="1" bonus="base" />
+			<stat name="twilight step:damage" value="charisma:modifier" bonus="base" />
+			<stat name="twilight step:damage" value="1" bonus="base" />
+			<grant type="Racial Trait" id="ID_GHPG_TRANSFORMATION_FEY_TWILIGHT_STEP_SUMMER" requirements="ID_GHPG_TRANSFORMATION_FEY_COURT_SUMMER_COURT" />
+			<grant type="Racial Trait" id="ID_GHPG_TRANSFORMATION_FEY_TWILIGHT_STEP_WINTER" requirements="ID_GHPG_TRANSFORMATION_FEY_COURT_WINTER_COURT" />
+		</rules>
+	</element>
+
+	<element name="Planar Binding (Flaw)" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_TRANSFORMATION_FEY_PLANAR_BINDING_FLAW">
+		<description>
+			<p>Your body and soul belong to one of the faerie realms. You have disadvantage on death saving throws. If you would be killed, your soul is instead carried off to a plane of the GM’s choice, which becomes your new home, and you become an NPC the GM controls.</p>
+			<p class="indent">This flaw has no effect while you are in the faerie realm that caused your transformation.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 88</i></p>
+		</description>
+		<sheet alt="Flaw: Planar Binding">
+			<description>You have disadvantage on death saves. If you would be killed, your soul is taken to a plane of the GM’s choice and you become an NPC. No effect while you are in the faerie realm responsible. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Two-Faced (Summer)" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_TRANSFORMATION_FEY_TWO_FACED_SUMMER">
+		<compendium display="false" />
+		<description>
+			<p>Creatures that fail the save are charmed.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 88</i></p>
+		</description>
+		<sheet alt="Two-Faced" usage="{{two-faced:uses}}/Long Rest">
+			<description>Each non-fey creature within 30 ft. makes a DC {{fey transformation:dc}} Wisdom save or is charmed for 1 minute, or until you or an ally harms it. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Two-Faced (Winter)" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_TRANSFORMATION_FEY_TWO_FACED_WINTER">
+		<compendium display="false" />
+		<description>
+			<p>Creatures that fail the save are frightened of you.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 88</i></p>
+		</description>
+		<sheet alt="Two-Faced" usage="{{two-faced:uses}}/Long Rest">
+			<description>Each non-fey creature within 30 ft. makes a DC {{fey transformation:dc}} Wisdom save or is frightened of you for 1 minute, or until it ends its turn out of your line of sight. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Two-Faced" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_TRANSFORMATION_FEY_TWO_FACED">
+		<supports>GHPG Fey Boon 2</supports>
+		<description>
+			<p>You make your face enchantingly lovely or horribly ugly. Each non-fey creature within 30 feet when you do so must succeed on a Wisdom save or be affected for 1 minute.</p>
+			<p class="indent"><b><i>Summer.</i></b> The creature is charmed. This ends early for it if you or an ally damages it or does something else harmful to it.</p>
+			<p class="indent"><b><i>Winter.</i></b> The creature is frightened of you. This ends early for it if it ends its turn out of your line of sight.</p>
+			<p class="indent">You can do this a number of times equal to your Charisma modifier (minimum of once), and you regain all uses when you finish a long rest.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 88</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="two-faced:uses" value="charisma:modifier" bonus="base" />
+			<stat name="two-faced:uses" value="1" bonus="base" />
+			<grant type="Racial Trait" id="ID_GHPG_TRANSFORMATION_FEY_TWO_FACED_SUMMER" requirements="ID_GHPG_TRANSFORMATION_FEY_COURT_SUMMER_COURT" />
+			<grant type="Racial Trait" id="ID_GHPG_TRANSFORMATION_FEY_TWO_FACED_WINTER" requirements="ID_GHPG_TRANSFORMATION_FEY_COURT_WINTER_COURT" />
+		</rules>
+	</element>
+
+	<element name="Sprite Servant" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_TRANSFORMATION_FEY_SPRITE_SERVANT">
+		<supports>GHPG Fey Boon 2</supports>
+		<description>
+			<p>A fey sprite serves you. It is a floating ball of light that counts as a Tiny creature and can’t be harmed or affected in any way.</p>
+			<ul><li>It has a fly speed of 40 feet.</li><li>It can’t speak aloud, but it understands every language you do and can communicate with you telepathically within a mile.</li><li>It sheds dim light in a 10-foot radius, except while it is invisible, which it can be at will. As a bonus action, you can have it shed bright light for 20 feet and dim light for 20 feet more.</li></ul>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 89</i></p>
+		</description>
+		<sheet>
+			<description>An untouchable ball of light serves you: Tiny, fly 40 ft., telepathy with you within 1 mile, invisible at will. It sheds dim light for 10 ft.; as a bonus action, have it shed bright light for 20 ft. and dim light for 20 ft. more. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Magic Tricks" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_TRANSFORMATION_FEY_MAGIC_TRICKS">
+		<supports>GHPG Fey Boon 2</supports>
+		<description>
+			<p>You learn one enchantment or illusion cantrip. Also choose one 1st-level and one 2nd-level enchantment or illusion spell. You can cast each of them once without a spell slot, regaining the ability when you finish a short or long rest. Charisma is your spellcasting ability for these spells.</p>
+			<p class="indent">When you finish a long rest, you can swap either spell for another enchantment or illusion spell of the same level.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 89</i></p>
+		</description>
+		<sheet>
+			<description>Cast your chosen 1st- and 2nd-level spells {{magic tricks:uses}} time(s) each per short or long rest without a slot (Charisma). You can swap each for another enchantment or illusion spell of its level after a long rest. [GHPG]</description>
+		</sheet>
+		<rules>
+			<stat name="magic tricks:uses" value="1" />
+			<select type="Spell" name="Cantrip (Magic Tricks)" supports="0,(Enchantment||Illusion)" />
+			<select type="Spell" name="1st-Level Spell (Magic Tricks)" supports="1,(Enchantment||Illusion)" />
+			<select type="Spell" name="2nd-Level Spell (Magic Tricks)" supports="2,(Enchantment||Illusion)" />
+		</rules>
+	</element>
+
+	<element name="Queen’s Command (Flaw)" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_TRANSFORMATION_FEY_QUEENS_COMMAND_FLAW">
+		<description>
+			<p>Twice a year, at the summer and winter solstices, you must bring your court’s queen a treasure or another significant tribute. Miss the day and she pulls you into her faerie realm at once, where you stay for 100 years or until you bargain your way home.</p>
+			<p class="indent">The GM decides what counts. One queen might want magic items, while another prefers old secrets, captured fey criminals or humanoid servants.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 89</i></p>
+		</description>
+		<sheet alt="Flaw: Queen’s Command">
+			<description>Pay your queen a significant tribute at each summer and winter solstice, or be pulled to her realm for 100 years or until you strike a bargain. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Faerie Mantle" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_TRANSFORMATION_FEY_FAERIE_MANTLE">
+		<supports>GHPG Fey Boon 3</supports>
+		<description>
+			<p>As an action, you cloak yourself in faerie majesty for 1 minute, giving off blinding beauty out to 30 feet. When a creature of your choice moves into the aura or starts its turn there, it must succeed on a Charisma save or be blinded for 1 minute. It repeats the save at the end of each of its turns, ending the blindness on a success.</p>
+			<p class="indent">You can’t use this again until you finish a long rest.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 90</i></p>
+		</description>
+		<sheet action="Action" usage="1/Long Rest">
+			<description>For 1 minute, creatures of your choice that enter or start their turn within 30 ft. make a DC {{fey transformation:dc}} Charisma save or are blinded for 1 minute (save at the end of each of their turns to end it). [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Made of Magic" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_TRANSFORMATION_FEY_MADE_OF_MAGIC">
+		<supports>GHPG Fey Boon 3</supports>
+		<description>
+			<p>You have resistance to damage from spells. When you make a save against a spell, you can also use your reaction to gain advantage on the roll. You can’t use this reaction again until you finish a short or long rest.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 90</i></p>
+		</description>
+		<sheet action="Reaction" usage="1/Short Rest">
+			<description>Gain advantage on a save against a spell. You always have resistance to damage from spells. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Courtly Graces (Summer)" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_TRANSFORMATION_FEY_COURTLY_GRACES_SUMMER">
+		<compendium display="false" />
+		<description>
+			<p>You are proficient in Performance and Persuasion (doubled if you already were) and immune to being charmed.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 90</i></p>
+		</description>
+		<sheet alt="Courtly Graces">
+			<description>You are immune to being charmed. If you have double proficiency in Performance or Persuasion from another source, add +2 to that skill. [GHPG]</description>
+		</sheet>
+		<rules>
+			<grant type="Grants" id="ID_INTERNAL_GRANTS_PROFICIENCY_SKILL_OR_DOUBLE_PERFORMANCE" />
+			<grant type="Grants" id="ID_INTERNAL_GRANTS_PROFICIENCY_SKILL_OR_DOUBLE_PERSUASION" />
+		</rules>
+	</element>
+
+	<element name="Courtly Graces (Winter)" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_TRANSFORMATION_FEY_COURTLY_GRACES_WINTER">
+		<compendium display="false" />
+		<description>
+			<p>You are proficient in Deception and Intimidation (doubled if you already were) and immune to being frightened.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 90</i></p>
+		</description>
+		<sheet alt="Courtly Graces">
+			<description>You are immune to being frightened. If you have double proficiency in Deception or Intimidation from another source, add +2 to that skill. [GHPG]</description>
+		</sheet>
+		<rules>
+			<grant type="Grants" id="ID_INTERNAL_GRANTS_PROFICIENCY_SKILL_OR_DOUBLE_DECEPTION" />
+			<grant type="Grants" id="ID_INTERNAL_GRANTS_PROFICIENCY_SKILL_OR_DOUBLE_INTIMIDATION" />
+		</rules>
+	</element>
+
+	<element name="Courtly Graces" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_TRANSFORMATION_FEY_COURTLY_GRACES">
+		<supports>GHPG Fey Boon 3</supports>
+		<description>
+			<p>Your court gives you two skill proficiencies and protects you from one emotion.</p>
+			<p class="indent"><b><i>Summer.</i></b> You gain proficiency in Performance and Persuasion, and you can’t be charmed.</p>
+			<p class="indent"><b><i>Winter.</i></b> You gain proficiency in Deception and Intimidation, and you can’t be frightened.</p>
+			<p class="indent">If you are already proficient in one of these skills, your proficiency bonus is doubled for it instead. If you have, or later gain, double your proficiency bonus in it from another source, you get an extra +2 with that skill.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 90</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Racial Trait" id="ID_GHPG_TRANSFORMATION_FEY_COURTLY_GRACES_SUMMER" requirements="ID_GHPG_TRANSFORMATION_FEY_COURT_SUMMER_COURT" />
+			<grant type="Racial Trait" id="ID_GHPG_TRANSFORMATION_FEY_COURTLY_GRACES_WINTER" requirements="ID_GHPG_TRANSFORMATION_FEY_COURT_WINTER_COURT" />
+		</rules>
+	</element>
+
+	<element name="Bound by Words (Flaw)" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_TRANSFORMATION_FEY_BOUND_BY_WORDS_FLAW">
+		<description>
+			<p>Any promise, pledge, contract or spoken agreement you make with a humanoid is magically enforced. If you break your side of it, you lose the benefits of all your fey transformation boons until you give your queen an extra tribute, on top of those Queen’s Command demands.</p>
+			<p class="indent">Only the exact wording binds you, not the intent behind it.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 90</i></p>
+		</description>
+		<sheet alt="Flaw: Bound by Words">
+			<description>If you break your word to a humanoid, you lose all your fey boons until you pay your queen an extra tribute. You are bound by the letter of an agreement, not its spirit. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Greater Magic Tricks" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_TRANSFORMATION_FEY_GREATER_MAGIC_TRICKS">
+		<supports>GHPG Fey Boon 4</supports>
+		<requirements>ID_GHPG_TRANSFORMATION_FEY_MAGIC_TRICKS</requirements>
+		<description>
+			<p><b><i>Prerequisite.</i></b> Magic Tricks</p>
+			<p class="indent">Choose one enchantment or illusion spell each of 3rd, 4th and 5th level. You can cast each once without a spell slot, regaining the ability when you finish a long rest. Charisma is your spellcasting ability for them. When you finish a long rest, you can swap any of them for another enchantment or illusion spell of the same level.</p>
+			<p class="indent">You can also cast your 1st- and 2nd-level Magic Tricks spells twice each per short or long rest.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 90</i></p>
+		</description>
+		<sheet usage="1 each/Long Rest">
+			<description>Cast your chosen 3rd-, 4th- and 5th-level spells once each without a slot (Charisma). You can swap them after a long rest. [GHPG]</description>
+		</sheet>
+		<rules>
+			<stat name="magic tricks:uses" value="1" />
+			<select type="Spell" name="3rd-Level Spell (Greater Magic Tricks)" supports="3,(Enchantment||Illusion)" />
+			<select type="Spell" name="4th-Level Spell (Greater Magic Tricks)" supports="4,(Enchantment||Illusion)" />
+			<select type="Spell" name="5th-Level Spell (Greater Magic Tricks)" supports="5,(Enchantment||Illusion)" />
+		</rules>
+	</element>
+
+	<element name="Misdirection" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_TRANSFORMATION_FEY_MISDIRECTION">
+		<supports>GHPG Fey Boon 4</supports>
+		<description>
+			<p>Light and magic bend around you. While you are conscious, attack rolls against you have disadvantage. If an attack hits you, this stops working until the end of your next turn.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 90</i></p>
+		</description>
+		<sheet>
+			<description>While you are conscious, attack rolls against you have disadvantage. When an attack hits you, this stops until the end of your next turn. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Twilight Glamour" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_TRANSFORMATION_FEY_TWILIGHT_GLAMOUR">
+		<supports>GHPG Fey Boon 4</supports>
+		<description>
+			<p>As an action, while conscious, you turn invisible along with everything you wear or carry. This lasts until you end it, attack or cast a spell. You then can’t use this feature again for 1 minute.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 90</i></p>
+		</description>
+		<sheet action="Action">
+			<description>Become invisible, with everything you wear or carry, until you end it, attack or cast a spell. You then can’t use this for 1 minute. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Seasonally Affected (Flaw)" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_TRANSFORMATION_FEY_SEASONALLY_AFFECTED_FLAW">
+		<description>
+			<p>You have a weakness to the opposite season: cold damage if you belong to the Summer Court, or fire damage if you belong to the Winter Court. If you would normally resist that type, it affects you normally instead. If you would normally be immune, you resist it instead.</p>
+			<p class="indent">Whenever you take damage of that type, your hit point maximum drops by the same amount until you finish a long rest.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 90</i></p>
+		</description>
+		<sheet alt="Flaw: Seasonally Affected">
+			<description>You have a weakness to cold damage (Summer) or fire damage (Winter). Resistance to it is lost, and immunity becomes resistance. When you take that damage, your HP maximum drops by the same amount until you finish a long rest. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Transformation Level 2" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_TRANSFORMATION_FEY_LEVEL_2">
+		<compendium display="false" />
+		<description>
+			<p>You reach transformation level 2 as a fey. Choose one new boon of this level, provided you meet its prerequisite. You also gain this level’s flaw.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 88</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="fey transformation:level" value="1" />
+			<grant type="Racial Trait" id="ID_GHPG_TRANSFORMATION_FEY_QUEENS_COMMAND_FLAW" />
+			<select type="Racial Trait" name="Transformation Boon, Level 2 (Fey)" supports="GHPG Fey Boon 2" />
+		</rules>
+	</element>
+
+	<element name="Transformation Level 3" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_TRANSFORMATION_FEY_LEVEL_3">
+		<compendium display="false" />
+		<description>
+			<p>You reach transformation level 3 as a fey. Choose one new boon of this level or a lower one, provided you meet its prerequisite. You also gain this level’s flaw.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 90</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="fey transformation:level" value="1" />
+			<grant type="Racial Trait" id="ID_GHPG_TRANSFORMATION_FEY_BOUND_BY_WORDS_FLAW" />
+			<select type="Racial Trait" name="Transformation Boon, Level 3 (Fey)" supports="GHPG Fey Boon 2||GHPG Fey Boon 3" />
+		</rules>
+	</element>
+
+	<element name="Transformation Level 4" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_TRANSFORMATION_FEY_LEVEL_4">
+		<compendium display="false" />
+		<description>
+			<p>You reach transformation level 4 as a fey. Choose one new boon of this level or a lower one, provided you meet its prerequisite. You also gain this level’s flaw.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 90</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="fey transformation:level" value="1" />
+			<grant type="Racial Trait" id="ID_GHPG_TRANSFORMATION_FEY_SEASONALLY_AFFECTED_FLAW" />
+			<select type="Racial Trait" name="Transformation Boon, Level 4 (Fey)" supports="GHPG Fey Boon 2||GHPG Fey Boon 3||GHPG Fey Boon 4" />
+		</rules>
+	</element>
+
+	<element name="Fey Transformation" type="Item" source="Grim Hollow: The Players Guide" id="ID_GHPG_ITEM_FEY_TRANSFORMATION">
+		<description>
+			<p><i>Equip this item to begin the transformation, then make its choices. Pick “Transformation Level 2”, and later 3 and 4, as you reach them. It stays hidden from the inventory on the character sheet.</i></p>
+			<p class="indent">Faerie has remade you. The change grants wild freedom and power, and ties you to one of its courts.</p>
+			<p class="indent"><b><i>Prerequisites.</i></b> Charisma 13 or higher. You must also have sworn fealty to a fey court, grown up in its realm as a changeling, or have another believable reason, worked out with your GM.</p>
+			<p class="indent"><b><i>Transformation Save DC.</i></b> 8 + your proficiency bonus + your Charisma modifier.</p>
+			<p class="indent"><b><i>Leveling up.</i></b> You start with every level 1 boon and the level 1 flaw. Each further level needs a milestone agreed with your GM, such as bargaining with a greater fey, doing a great deed for a faerie queen, or defeating a powerful agent of the rival court. Suggested character levels are 1–4 for transformation level 1, 5–10 for level 2, 11–16 for level 3, and 17–20 for level 4.</p>
+			<p class="indent"><b><i>Removal.</i></b> Treat it as a curse with a level equal to your transformation level, but cast <i>Regenerate</i> in place of <i>Remove Curse</i> along with the cure components. At level 4, or after more than a year, only <i>Wish</i> can cure it. If you die and are resurrected, the GM decides whether the transformation remains.</p>
+			<div element="ID_GHPG_TRANSFORMATION_FEY_FEY_FORM" />
+			<div element="ID_GHPG_TRANSFORMATION_FEY_TWILIGHT_STEP" />
+			<div element="ID_GHPG_TRANSFORMATION_FEY_PLANAR_BINDING_FLAW" />
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 87</i></p>
+		</description>
+		<setters>
+			<set name="keywords">Grim Hollow, transformation, fey</set>
+			<set name="category">Additional Feature</set>
+			<set name="slot">misc</set>
+			<set name="inventory-hidden">true</set>
+		</setters>
+		<rules>
+			<stat name="fey transformation:level" value="1" />
+			<stat name="fey transformation:dc" value="8" />
+			<stat name="fey transformation:dc" value="proficiency" />
+			<stat name="fey transformation:dc" value="charisma:modifier" />
+			<grant type="Racial Trait" id="ID_GHPG_TRANSFORMATION_FEY_FEY_FORM" />
+			<grant type="Racial Trait" id="ID_GHPG_TRANSFORMATION_FEY_TWILIGHT_STEP" />
+			<grant type="Racial Trait" id="ID_GHPG_TRANSFORMATION_FEY_PLANAR_BINDING_FLAW" />
+			<select type="Racial Trait" name="Transformation Level 2 (Fey)" supports="ID_GHPG_TRANSFORMATION_FEY_LEVEL_2" optional="true" />
+			<select type="Racial Trait" name="Transformation Level 3 (Fey)" supports="ID_GHPG_TRANSFORMATION_FEY_LEVEL_3" optional="true" requirements="ID_GHPG_TRANSFORMATION_FEY_LEVEL_2" />
+			<select type="Racial Trait" name="Transformation Level 4 (Fey)" supports="ID_GHPG_TRANSFORMATION_FEY_LEVEL_4" optional="true" requirements="ID_GHPG_TRANSFORMATION_FEY_LEVEL_3" />
+		</rules>
+	</element>
+</elements>

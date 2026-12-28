@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Oathbreaker</name>
+		<description>Personal-use content for Unearthed Arcana 2025: Subclasses Update. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Oathbreaker" type="Archetype" source="Unearthed Arcana 2025: Subclasses Update" id="ID_UA25SUB_ARCHETYPE_PALADIN_OATHBREAKER">
+		<supports>Paladin Subclass</supports>
+		<description>
+			<p class="flavor">Obtain Great Power at Any Cost</p>
+			<p class="indent">A broken oath still has power, and it has curdled into yours. Oathbreakers rule through fear, though a few turn that strength toward atonement.</p>
+			<p class="indent">You can take this subclass at level 3, or your DM can have it replace your subclass at any level if you break your oath’s tenets.</p>
+			<p class="indent"><b><i>Tenets.</i></b> Oathbreakers often see fear as a tool for the powerful, reach for strength whatever it costs, and do what the goal demands without losing sight of it.</p>
+			<div element="ID_UA25SUB_ARCHETYPE_FEATURE_PALADIN_OATHBREAKER_CONJURE_UNDEAD" />
+			<div element="ID_UA25SUB_ARCHETYPE_FEATURE_PALADIN_OATHBREAKER_DREADFUL_ASPECT" />
+			<div element="ID_UA25SUB_ARCHETYPE_FEATURE_PALADIN_OATHBREAKER_OATHBREAKER_SPELLS" />
+			<div element="ID_UA25SUB_ARCHETYPE_FEATURE_PALADIN_OATHBREAKER_AURA_OF_HATE" />
+			<div element="ID_UA25SUB_ARCHETYPE_FEATURE_PALADIN_OATHBREAKER_SUPERNATURAL_RESISTANCE" />
+			<div element="ID_UA25SUB_ARCHETYPE_FEATURE_PALADIN_OATHBREAKER_DREAD_LORD" />
+			<p><i>Source: Unearthed Arcana 2025: Subclasses Update, PDF p. 5</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_UA25SUB_ARCHETYPE_FEATURE_PALADIN_OATHBREAKER_CONJURE_UNDEAD" level="3" />
+			<grant type="Archetype Feature" id="ID_UA25SUB_ARCHETYPE_FEATURE_PALADIN_OATHBREAKER_DREADFUL_ASPECT" level="3" />
+			<grant type="Archetype Feature" id="ID_UA25SUB_ARCHETYPE_FEATURE_PALADIN_OATHBREAKER_OATHBREAKER_SPELLS" level="3" />
+			<grant type="Archetype Feature" id="ID_UA25SUB_ARCHETYPE_FEATURE_PALADIN_OATHBREAKER_AURA_OF_HATE" level="7" />
+			<grant type="Archetype Feature" id="ID_UA25SUB_ARCHETYPE_FEATURE_PALADIN_OATHBREAKER_SUPERNATURAL_RESISTANCE" level="15" />
+			<grant type="Archetype Feature" id="ID_UA25SUB_ARCHETYPE_FEATURE_PALADIN_OATHBREAKER_DREAD_LORD" level="20" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Conjure Undead" type="Archetype Feature" source="Unearthed Arcana 2025: Subclasses Update" id="ID_UA25SUB_ARCHETYPE_FEATURE_PALADIN_OATHBREAKER_CONJURE_UNDEAD">
+		<description>
+			<p>As a Bonus Action, you can spend a use of Channel Divinity to summon Undead, as many as half your Charisma modifier (round up, minimum one). Each appears in an unoccupied space you can see within 30 feet, and you choose <i>Skeleton</i> or <i>Zombie</i> for each. They crumble to ash after 1 minute.</p>
+			<p class="indent">They are allies to you and your allies. Each shares your Initiative, acting right after you, and follows your spoken commands (no action). With no orders, they Dodge and move only to stay out of danger.</p>
+			<p><i>Source: Unearthed Arcana 2025: Subclasses Update, PDF p. 5</i></p>
+			<div class="reference"><div element="ID_WOTC_MM25_COMPANION_SKELETON" /><div element="ID_UA25SUB_COMPANION_ZOMBIE" /></div>
+		</description>
+		<sheet alt="Conjure Undead" action="Bonus Action" usage="Channel Divinity">
+			<description>Summon {{conjure undead:count}} Skeletons or Zombies (your choice for each) in unoccupied spaces you can see within 30 ft. for 1 minute. They act right after you and obey spoken commands. [UA25SUB]</description>
+		</sheet>
+		<rules>
+			<stat name="conjure undead:count" value="1" bonus="base" />
+			<stat name="conjure undead:count" value="charisma:modifier:half:up" bonus="base" />
+			<select type="Companion" name="Conjure Undead" supports="ID_WOTC_MM25_COMPANION_SKELETON|ID_UA25SUB_COMPANION_ZOMBIE" optional="true" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Dreadful Aspect" type="Archetype Feature" source="Unearthed Arcana 2025: Subclasses Update" id="ID_UA25SUB_ARCHETYPE_FEATURE_PALADIN_OATHBREAKER_DREADFUL_ASPECT">
+		<description>
+			<p>Right after you cast <i>Divine Smite</i>, you can spend a use of Channel Divinity to radiate menace. Each creature you choose in a 30-foot Emanation from you must succeed on a Wisdom save or be Frightened for 1 minute. It repeats the save at the end of each of its turns, ending the effect on a success.</p>
+			<p><i>Source: Unearthed Arcana 2025: Subclasses Update, PDF p. 6</i></p>
+		</description>
+		<sheet alt="Dreadful Aspect" usage="Channel Divinity">
+			<description>Right after casting Divine Smite, creatures of your choice within 30 ft. make a DC {{paladin:spellcasting:dc}} Wisdom save or are Frightened for 1 minute, repeating the save at the end of each of their turns. [UA25SUB]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 3: Oathbreaker Spells" type="Archetype Feature" source="Unearthed Arcana 2025: Subclasses Update" id="ID_UA25SUB_ARCHETYPE_FEATURE_PALADIN_OATHBREAKER_OATHBREAKER_SPELLS">
+		<description>
+			<p>These spells are always prepared for you from the listed Paladin level.</p>
+			<table><thead><tr><td>Paladin Level</td><td>Spells</td></tr></thead><tr><td>3</td><td><i>Hellish Rebuke, Witch Bolt</i></td></tr><tr><td>5</td><td><i>Crown of Madness, Darkness</i></td></tr><tr><td>9</td><td><i>Fear, Summon Undead</i></td></tr><tr><td>13</td><td><i>Blight, Phantasmal Killer</i></td></tr><tr><td>17</td><td><i>Contagion, Steel Wind Strike</i></td></tr></table>
+			<p><i>Source: Unearthed Arcana 2025: Subclasses Update, PDF p. 6</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_HELLISH_REBUKE" level="3" spellcasting="Paladin" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_WITCH_BOLT" level="3" spellcasting="Paladin" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_CROWN_OF_MADNESS" level="5" spellcasting="Paladin" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_DARKNESS" level="5" spellcasting="Paladin" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_FEAR" level="9" spellcasting="Paladin" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SUMMON_UNDEAD" level="9" spellcasting="Paladin" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_BLIGHT" level="13" spellcasting="Paladin" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_PHANTASMAL_KILLER" level="13" spellcasting="Paladin" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_CONTAGION" level="17" spellcasting="Paladin" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_STEEL_WIND_STRIKE" level="17" spellcasting="Paladin" />
+		</rules>
+	</element>
+
+	<element name="Level 7: Aura of Hate" type="Archetype Feature" source="Unearthed Arcana 2025: Subclasses Update" id="ID_UA25SUB_ARCHETYPE_FEATURE_PALADIN_OATHBREAKER_AURA_OF_HATE">
+		<description>
+			<p>Your melee attacks deal extra Necrotic damage equal to your Charisma modifier when they hit. So do those of allied Fiends and Undead in your Aura of Protection.</p>
+			<p><i>Source: Unearthed Arcana 2025: Subclasses Update, PDF p. 6</i></p>
+		</description>
+		<sheet alt="Aura of Hate">
+			<description>Melee attack hits by you and by allied Fiends and Undead in your Aura of Protection ({{aura of protection:range}} ft.) deal +{{charisma:modifier}} Necrotic damage. [UA25SUB]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 15: Supernatural Resistance" type="Archetype Feature" source="Unearthed Arcana 2025: Subclasses Update" id="ID_UA25SUB_ARCHETYPE_FEATURE_PALADIN_OATHBREAKER_SUPERNATURAL_RESISTANCE">
+		<description>
+			<p>You have Resistance to Bludgeoning, Piercing, and Slashing damage.</p>
+			<p><i>Source: Unearthed Arcana 2025: Subclasses Update, PDF p. 6</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_BLUDGEONING" />
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_PIERCING" />
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_SLASHING" />
+		</rules>
+	</element>
+
+	<element name="Level 20: Dread Lord" type="Archetype Feature" source="Unearthed Arcana 2025: Subclasses Update" id="ID_UA25SUB_ARCHETYPE_FEATURE_PALADIN_OATHBREAKER_DREAD_LORD">
+		<description>
+			<p>As a Bonus Action, you fill your Aura of Protection with unholy gloom for 10 minutes or until you end it (no action), gaining the benefits below. This recharges on a Long Rest, or you can spend a level 5 spell slot (no action) to use it again.</p>
+			<p class="indent"><b><i>Darkness.</i></b> Magical Darkness fills the aura. You and your allies in it can see through that Darkness.</p>
+			<p class="indent"><b><i>Fear.</i></b> A Frightened creature that starts its turn in the aura takes 4d10 Psychic damage.</p>
+			<p class="indent"><b><i>Shadow Strike.</i></b> A blade of gloom lets you make a melee spell attack against one creature in the aura as a Bonus Action, dealing Necrotic damage equal to 3d10 + your Charisma modifier on a hit.</p>
+			<p><i>Source: Unearthed Arcana 2025: Subclasses Update, PDF p. 6</i></p>
+		</description>
+		<sheet alt="Dread Lord" action="Bonus Action" usage="1/Long Rest">
+			<description>For 10 minutes your Aura of Protection is magical Darkness you and allies in it can see through. Frightened creatures starting their turn there take 4d10 Psychic. Bonus Action: melee spell attack against a creature in the aura, 3d10+{{charisma:modifier}} Necrotic. Spend a level 5 slot (no action) to regain the use. [UA25SUB]</description>
+		</sheet>
+	</element>
+</elements>

@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Pestilence Domain</name>
+		<description>Personal-use content for Unearthed Arcana 2026: Villainous Options. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Pestilence Domain" type="Archetype" source="Unearthed Arcana 2026: Villainous Options" id="ID_UA26VO1_ARCHETYPE_CLERIC_PESTILENCE_DOMAIN">
+		<supports>Cleric Subclass</supports>
+		<description>
+			<p class="flavor">Foment Plague and Rot</p>
+			<p class="indent">You serve a god of disease, poison, famine or rot, and use plague with a surgeon’s care, whether to punish the wicked or to keep sickness away from your own people.</p>
+			<div element="ID_UA26VO1_ARCHETYPE_FEATURE_CLERIC_PESTILENCE_DOMAIN_BLIGHT_WEAVER" />
+			<div element="ID_UA26VO1_ARCHETYPE_FEATURE_CLERIC_PESTILENCE_DOMAIN_PESTILENCE_DOMAIN_SPELLS" />
+			<div element="ID_UA26VO1_ARCHETYPE_FEATURE_CLERIC_PESTILENCE_DOMAIN_PLAGUE_BLESSING" />
+			<div element="ID_UA26VO1_ARCHETYPE_FEATURE_CLERIC_PESTILENCE_DOMAIN_VIRULENT_BURST" />
+			<div element="ID_UA26VO1_ARCHETYPE_FEATURE_CLERIC_PESTILENCE_DOMAIN_VERMIN_FORM" />
+			<p><i>Source: Unearthed Arcana 2026: Villainous Options, PDF p. 1</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_UA26VO1_ARCHETYPE_FEATURE_CLERIC_PESTILENCE_DOMAIN_BLIGHT_WEAVER" level="3" />
+			<grant type="Archetype Feature" id="ID_UA26VO1_ARCHETYPE_FEATURE_CLERIC_PESTILENCE_DOMAIN_PESTILENCE_DOMAIN_SPELLS" level="3" />
+			<grant type="Archetype Feature" id="ID_UA26VO1_ARCHETYPE_FEATURE_CLERIC_PESTILENCE_DOMAIN_PLAGUE_BLESSING" level="3" />
+			<grant type="Archetype Feature" id="ID_UA26VO1_ARCHETYPE_FEATURE_CLERIC_PESTILENCE_DOMAIN_VIRULENT_BURST" level="6" />
+			<grant type="Archetype Feature" id="ID_UA26VO1_ARCHETYPE_FEATURE_CLERIC_PESTILENCE_DOMAIN_VERMIN_FORM" level="17" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Blight Weaver" type="Archetype Feature" source="Unearthed Arcana 2026: Villainous Options" id="ID_UA26VO1_ARCHETYPE_FEATURE_CLERIC_PESTILENCE_DOMAIN_BLIGHT_WEAVER">
+		<description>
+			<p>You gain these benefits.</p>
+			<p class="indent"><b><i>Inoculated Soul.</i></b> You have Resistance to Necrotic and Poison damage, and magical contagions can’t infect you.</p>
+			<p class="indent"><b><i>Rot and Fester.</i></b> Your Cleric spells and features ignore Resistance to Necrotic and Poison damage. When one of them deals either type, you can swap it for the other.</p>
+			<p><i>Source: Unearthed Arcana 2026: Villainous Options, PDF p. 1</i></p>
+		</description>
+		<sheet alt="Blight Weaver">
+			<description>Magical contagions can’t infect you. Damage from your Cleric spells and features ignores Resistance to Necrotic and Poison damage, and you can swap either of those types for the other. [UA26VO1]</description>
+		</sheet>
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_NECROTIC" />
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_POISON" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Pestilence Domain Spells" type="Archetype Feature" source="Unearthed Arcana 2026: Villainous Options" id="ID_UA26VO1_ARCHETYPE_FEATURE_CLERIC_PESTILENCE_DOMAIN_PESTILENCE_DOMAIN_SPELLS">
+		<description>
+			<p>You always have these spells prepared from the listed Cleric level.</p>
+			<table><thead><tr><td>Cleric Level</td><td>Spells</td></tr></thead><tr><td>3</td><td><i>Detect Poison and Disease, Protection from Poison, Ray of Enfeeblement, Ray of Sickness</i></td></tr><tr><td>5</td><td><i>Stinking Cloud, Vampiric Touch</i></td></tr><tr><td>7</td><td><i>Blight, Giant Insect</i></td></tr><tr><td>9</td><td><i>Contagion, Insect Plague</i></td></tr></table>
+			<p><i>Source: Unearthed Arcana 2026: Villainous Options, PDF p. 1</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_DETECT_POISON_AND_DISEASE" level="3" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_PROTECTION_FROM_POISON" level="3" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_RAY_OF_ENFEEBLEMENT" level="3" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_RAY_OF_SICKNESS" level="3" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_STINKING_CLOUD" level="5" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_VAMPIRIC_TOUCH" level="5" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_BLIGHT" level="7" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_GIANT_INSECT" level="7" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_CONTAGION" level="9" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_INSECT_PLAGUE" level="9" spellcasting="Cleric" prepared="true" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Plague Blessing" type="Archetype Feature" source="Unearthed Arcana 2026: Villainous Options" id="ID_UA26VO1_ARCHETYPE_FEATURE_CLERIC_PESTILENCE_DOMAIN_PLAGUE_BLESSING">
+		<description>
+			<p>As a Magic action, present your Holy Symbol and expend a use of Channel Divinity. For 1 minute, plague fills a 5-foot Emanation from you or from a willing creature you touch. Dismissing it (no action), creating it again, or becoming Incapacitated ends it early.</p>
+			<p class="indent">Each creature of your choice that starts its turn in the Emanation must succeed on a Constitution save against your spell save DC or gain 1 Exhaustion level. This can’t take a creature above an Exhaustion level equal to your Wisdom modifier (minimum 1).</p>
+			<p class="indent">Choose or roll the plague’s symptom, which has no further effect on the rules: 1, the victim turns gray all over; 2, it creaks and drops flakes of rust; 3, it oozes stinking mucus; 4, insects swarm around it; 5, fungi or leaves sprout from its skin; 6, glowing pustules cover it.</p>
+			<p><i>Source: Unearthed Arcana 2026: Villainous Options, PDF p. 2</i></p>
+		</description>
+		<sheet alt="Plague Blessing" action="Magic Action" usage="Channel Divinity">
+			<description>For 1 minute, a 5-ft. Emanation surrounds you or a willing creature you touch. Chosen creatures that start their turn in it make a DC {{cleric:spellcasting:dc}} Constitution save or gain 1 Exhaustion level (up to {{plague blessing:max}}). [UA26VO1]</description>
+		</sheet>
+		<rules>
+			<stat name="plague blessing:max" value="1" bonus="base" />
+			<stat name="plague blessing:max" value="wisdom:modifier" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Level 6: Virulent Burst" type="Archetype Feature" source="Unearthed Arcana 2026: Villainous Options" id="ID_UA26VO1_ARCHETYPE_FEATURE_CLERIC_PESTILENCE_DOMAIN_VIRULENT_BURST">
+		<description>
+			<p>When an enemy within 60 feet drops to 0 Hit Points, you can take a Reaction to make plague burst out of it in a 10-foot Emanation, or 20 feet if it had at least 1 Exhaustion level. Each creature of your choice in the area makes a Constitution save against your spell save DC. On a failure, it suffers one of these effects.</p>
+			<p class="indent"><b><i>Putrid Shock.</i></b> It is Incapacitated until its next turn ends, and its Speed is 0 for as long.</p>
+			<p class="indent"><b><i>Toxic Infection.</i></b> It takes 3d6 Necrotic or Poison damage (your choice).</p>
+			<p class="indent">You can do this a number of times equal to your Wisdom modifier (minimum once) per Long Rest.</p>
+			<p><i>Source: Unearthed Arcana 2026: Villainous Options, PDF p. 2</i></p>
+		</description>
+		<sheet alt="Virulent Burst" action="Reaction" usage="{{virulent burst:uses}}/Long Rest">
+			<description>When an enemy within 60 ft. drops to 0 HP, chosen creatures in a 10-ft. Emanation from it (20 ft. if it had Exhaustion) make a DC {{cleric:spellcasting:dc}} Constitution save or suffer one: Incapacitated with Speed 0 until the end of its next turn; or 3d6 Necrotic or Poison damage. [UA26VO1]</description>
+		</sheet>
+		<rules>
+			<stat name="virulent burst:uses" value="1" bonus="base" />
+			<stat name="virulent burst:uses" value="wisdom:modifier" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Level 17: Vermin Form" type="Archetype Feature" source="Unearthed Arcana 2026: Villainous Options" id="ID_UA26VO1_ARCHETYPE_FEATURE_CLERIC_PESTILENCE_DOMAIN_VERMIN_FORM">
+		<description>
+			<p>As a Bonus Action, you turn into a Medium swarm of Tiny pests for 10 minutes. You change back early if you choose to (no action), become Incapacitated, or die. You keep your general shape, mind, and voice, and can keep using your equipment, which doesn’t change with you. Your statistics stay the same except for the following.</p>
+			<p class="indent"><b><i>Condition Immunities.</i></b> You are immune to the Grappled, Paralyzed, Prone, and Restrained conditions.</p>
+			<p class="indent"><b><i>Damage Resistances.</i></b> You resist Bludgeoning, Piercing, and Slashing damage.</p>
+			<p class="indent"><b><i>Movement.</i></b> You and other creatures can share a space. You have a Climb Speed equal to your Speed and can scale difficult surfaces, ceilings included, without an ability check.</p>
+			<p class="indent"><b><i>Plague Bites.</i></b> When you enter an enemy’s space, it takes Necrotic, Piercing, or Poison damage (your choice) equal to your Wisdom modifier. A creature also takes this damage when it enters your space or ends its turn there. It can take this damage only once per turn.</p>
+			<p class="indent">This recharges on a Long Rest, or when you expend a level 5+ spell slot (no action).</p>
+			<p><i>Source: Unearthed Arcana 2026: Villainous Options, PDF p. 2</i></p>
+		</description>
+		<sheet alt="Vermin Form" action="Bonus Action" usage="1/Long Rest">
+			<description>Become a swarm for 10 minutes: Immunity to Grappled, Paralyzed, Prone, and Restrained; Resistance to Bludgeoning, Piercing, and Slashing; Climb {{speed}} ft., including ceilings; share spaces with creatures. An enemy whose space you enter, or a creature that enters your space or ends its turn there, takes {{wisdom:modifier}} Necrotic, Piercing, or Poison damage (once per turn). Restore the use with a level 5+ slot (no action). [UA26VO1]</description>
+		</sheet>
+	</element>
+</elements>

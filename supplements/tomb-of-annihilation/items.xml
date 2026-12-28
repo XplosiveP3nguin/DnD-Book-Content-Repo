@@ -2,7 +2,7 @@
 <elements>
 	<info>
 		<name>Items</name>
-		<update version="0.0.2">
+		<update version="0.0.3">
 			<file name="items.xml" url="https://raw.githubusercontent.com/XplosiveP3nguin/DnD-Build-Content-Repo/master/supplements/tomb-of-annihilation/items.xml" />
 		</update>
 	</info>
@@ -48,5 +48,274 @@
 			<set name="cost" currency="gp">1</set>
 			<set name="weight" lb="5">5 lb.</set>
 		</setters>
+	</element>
+
+	<!-- appendix C: flora and fauna -->
+	<element name="Dancing Monkey Fruit" type="Item" source="Tomb of Annihilation" id="ID_WOTC_TOA_ITEM_DANCING_MONKEY_FRUIT">
+		<description>
+			<p>This rare magical fruit produces enough juice to fill a vial. Any humanoid that eats a dancing monkey fruit or drinks its juice must succeed on a DC 14 Constitution saving throw or begin a comic dance that lasts for 1 minute. Humanoids that can’t be poisoned are immune to this magical effect.</p>
+			<p class="indent">The dancer must use all its movement to dance without leaving its space and has disadvantage on attack rolls and Dexterity saving throws, and other creatures have advantage on attack rolls against it. Each time it takes damage, the dancer can repeat the saving throw, ending the effect on itself on a success. When the dancing effect ends, the humanoid suffers the poisoned condition for 1 hour.</p>
+			<p class="indent">A character with proficiency in the Nature skill recognizes this on sight, and can recall its properties with a successful DC 15 Intelligence (Nature) check. If the character is a native of Chult, this check is made with advantage.</p>
+		</description>
+		<setters>
+			<set name="category">Adventuring Gear</set>
+			<set name="cost" currency="gp">5</set>
+			<set name="weight" lb="0">0 lb.</set>
+			<set name="stackable">true</set>
+		</setters>
+	</element>
+	<element name="Menga Leaves (1 ounce)" type="Item" source="Tomb of Annihilation" id="ID_WOTC_TOA_ITEM_MENGA_LEAVES">
+		<description>
+			<p>The dried leaves of a menga bush can be ground, dissolved in a liquid, heated, and ingested. A creature that ingests 1 ounce of menga leaves in this fashion regains 1 hit point. A creature that ingests more than 5 ounces of menga leaves in a 24-hour period gains no additional benefit and must succeed on a DC 11 Constitution saving throw or fall unconscious for 1 hour. The unconscious creature awakens if it takes at least 5 damage on one turn.</p>
+			<p class="indent">A healthy menga bush usually has 2d6 ounces of leaves. Once picked, the leaves require 1 day to dry out before they can confer any benefit.</p>
+			<p class="indent">A character with proficiency in the Nature skill recognizes this on sight, and can recall its properties with a successful DC 15 Intelligence (Nature) check. If the character is a native of Chult, this check is made with advantage.</p>
+		</description>
+		<setters>
+			<set name="category">Adventuring Gear</set>
+			<set name="cost" currency="gp">2</set>
+			<set name="weight" lb="0">0 lb.</set>
+			<set name="stackable">true</set>
+		</setters>
+	</element>
+	<element name="Ryath Root" type="Item" source="Tomb of Annihilation" id="ID_WOTC_TOA_ITEM_RYATH_ROOT">
+		<description>
+			<p>Any creature that ingests a ryath root gains 2d4 temporary hit points. A creature that consumes more than one ryath root in a 24-hour period must succeed on a DC 13 Constitution saving throw or suffer the poisoned condition for 1 hour.</p>
+			<p class="indent">A character with proficiency in the Nature skill recognizes this on sight, and can recall its properties with a successful DC 15 Intelligence (Nature) check. If the character is a native of Chult, this check is made with advantage.</p>
+		</description>
+		<setters>
+			<set name="category">Adventuring Gear</set>
+			<set name="cost" currency="gp">50</set>
+			<set name="weight" lb="0">0 lb.</set>
+			<set name="stackable">true</set>
+		</setters>
+	</element>
+	<element name="Sinda Berries (10)" type="Item" source="Tomb of Annihilation" id="ID_WOTC_TOA_ITEM_SINDA_BERRIES">
+		<description>
+			<p>These berries are dark brown and bitter. A full-grown sinda berry bush has 4d6 berries growing on it. A bush plucked of all its berries grows new berries in 1d4 months. Picked berries lose their freshness and efficacy after 24 hours.</p>
+			<p class="indent">Fresh sinda berries can be eaten raw or crushed and added to a drink to dull the bitterness. A creature that consumes at least ten fresh sinda berries gains advantage on saving throws against disease and poison for the next 24 hours.</p>
+			<p class="indent">A character with proficiency in the Nature skill recognizes this on sight, and can recall its properties with a successful DC 15 Intelligence (Nature) check. If the character is a native of Chult, this check is made with advantage.</p>
+		</description>
+		<setters>
+			<set name="category">Adventuring Gear</set>
+			<set name="cost" currency="gp">5</set>
+			<set name="weight" lb="0">0 lb.</set>
+			<set name="stackable">true</set>
+		</setters>
+	</element>
+	<element name="Wildroot" type="Item" source="Tomb of Annihilation" id="ID_WOTC_TOA_ITEM_WILDROOT">
+		<description>
+			<p>Introducing the juice of a wildroot into a poisoned creature’s bloodstream (for example, by rubbing it on an open wound) rids the creature of the poisoned condition. Once used in this way, a wildroot loses this property.</p>
+			<p class="indent">A character with proficiency in the Nature skill recognizes this on sight, and can recall its properties with a successful DC 15 Intelligence (Nature) check. If the character is a native of Chult, this check is made with advantage.</p>
+		</description>
+		<setters>
+			<set name="category">Adventuring Gear</set>
+			<set name="cost" currency="gp">25</set>
+			<set name="weight" lb="0">0 lb.</set>
+			<set name="stackable">true</set>
+		</setters>
+	</element>
+	<element name="Wukka Nut" type="Item" source="Tomb of Annihilation" id="ID_WOTC_TOA_ITEM_WUKKA_NUT">
+		<description>
+			<p>These fist-sized nuts grow on wukka trees, which are popular haunts for jaculi, su-monsters, and zorbos. A wukka nut rattles when shaken, causing its shell to shed bright light in a 10-foot radius and dim light for an additional 10 feet. This magical light fades after 1 minute, but shaking the nut again causes the light to reappear. If the shell of the nut is cracked open, it loses its magic.</p>
+			<p class="indent">A character with proficiency in the Nature skill recognizes this on sight, and can recall its properties with a successful DC 15 Intelligence (Nature) check. If the character is a native of Chult, this check is made with advantage.</p>
+		</description>
+		<setters>
+			<set name="category">Adventuring Gear</set>
+			<set name="cost" currency="gp">1</set>
+			<set name="weight" lb="0">0 lb.</set>
+			<set name="stackable">true</set>
+		</setters>
+	</element>
+	<element name="Yahcha" type="Item" source="Tomb of Annihilation" id="ID_WOTC_TOA_ITEM_YAHCHA">
+		<description>
+			<p>A yahcha (pronounced YAH-chah) is a harmless, meaty beetle about the size of a human hand, which feeds on worms and maggots. It moves slowly (walking speed 10 feet) and is easy to catch. A creature with mad monkey fever that eats a raw or cooked yahcha can immediately make a saving throw with advantage against that disease.</p>
+			<p class="indent">A character with proficiency in the Nature skill recognizes this on sight, and can recall its properties with a successful DC 15 Intelligence (Nature) check. If the character is a native of Chult, this check is made with advantage.</p>
+		</description>
+		<setters>
+			<set name="category">Adventuring Gear</set>
+			<set name="cost" currency="gp">1</set>
+			<set name="weight" lb="0">0 lb.</set>
+			<set name="stackable">true</set>
+		</setters>
+	</element>
+	<element name="Zabou" type="Item" source="Tomb of Annihilation" id="ID_WOTC_TOA_ITEM_ZABOU">
+		<description>
+			<p>Zabou mushrooms feed on offal and the rotting wood of dead trees. If handled carefully, a zabou can be picked or uprooted without causing it to release its spores. If crushed or struck, a zabou releases its spores in a 10-foot-radius sphere. A zabou can also be hurled up to 30 feet away or dropped like a grenade, releasing its cloud of spores on impact. Any creature in that area must succeed on a DC 10 Constitution saving throw or be poisoned for 1 minute. The poisoned creature’s skin itches for the duration. The creature can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success.</p>
+			<p class="indent">A character with proficiency in the Nature skill recognizes this on sight, and can recall its properties with a successful DC 15 Intelligence (Nature) check. If the character is a native of Chult, this check is made with advantage.</p>
+		</description>
+		<setters>
+			<set name="category">Adventuring Gear</set>
+			<set name="cost" currency="gp">10</set>
+			<set name="weight" lb="0">0 lb.</set>
+			<set name="stackable">true</set>
+		</setters>
+	</element>
+
+	<!-- appendix C: magic items -->
+	<element name="Amulet of the Black Skull" type="Magic Item" source="Tomb of Annihilation" id="ID_WOTC_TOA_MAGIC_ITEM_AMULET_OF_THE_BLACK_SKULL">
+		<description>
+			<p>This amulet is carved from obsidian and shaped like a screaming humanoid skull, with ruby eyes and emeralds for teeth. It hangs from an iron chain necklace.</p>
+			<p class="indent">The amulet has 6 charges and regains 1d6 charges daily at dawn. While wearing the amulet, you can use an action to expend 1 of its charges to transport yourself and anything you are wearing or carrying to a location within 100 feet of you. The destination you choose doesn’t need to be in your line of sight, but it must be familiar to you (in other words, a place you have seen or visited), and it must be on the same plane of existence as you. This effect isn’t subject to the magic restrictions placed on the Tomb of the Nine Gods; thus, the amulet can be used to enter and exit the tomb.</p>
+			<p class="indent">If you aren’t undead, you must make a DC 16 Constitution saving throw each time you use the amulet to teleport. On a failed saving throw, the black skull cackles as you are transformed in transit. The transformation takes effect as soon as you arrive at the destination, and is determined randomly by rolling percentile dice and consulting the Black Skull Transformation table.</p>
+			<h5 class="caption">Black Skull Transformation</h5>
+			<table>
+				<thead>
+					<tr><td>d100</td><td>Transformation</td></tr>
+				</thead>
+				<tr><td>01–20</td><td>The symbol of Acererak is burned into your flesh, a curse that can only be removed with a <em>remove curse</em> spell or similar magic. Until the curse ends, your hit points can’t be restored by magic.</td></tr>
+				<tr><td>21–35</td><td>You grow larger as if affected by an <em>enlarge/reduce</em> spell, except the effect lasts for 1 hour.</td></tr>
+				<tr><td>36–50</td><td>You grow smaller as if affected by an <em>enlarge/reduce</em> spell, except the effect lasts for 1 hour.</td></tr>
+				<tr><td>51–70</td><td>You arrive at the destination wearing nothing but the <em>amulet of the black skull</em>. Everything else that you were wearing or carrying appears in a random unoccupied space within 100 feet of you.</td></tr>
+				<tr><td>71–95</td><td>You are paralyzed for 1 minute or until this effect is ended with a <em>lesser restoration</em> spell or similar magic.</td></tr>
+				<tr><td>96–00</td><td>You become petrified. This effect can be ended only with a <em>greater restoration</em> spell or similar magic.</td></tr>
+			</table>
+		</description>
+		<setters>
+			<set name="keywords">necklace, amulet</set>
+			<set name="category">Wondrous Items</set>
+			<set name="slot">neck</set>
+			<set name="type">Wondrous Item</set>
+			<set name="attunement">true</set>
+			<set name="rarity">Very Rare</set>
+			<set name="charges">6</set>
+		</setters>
+	</element>
+	<element name="Bookmark" type="Magic Item" source="Tomb of Annihilation" id="ID_WOTC_TOA_MAGIC_ITEM_BOOKMARK">
+		<description>
+			<p>This +3 dagger belongs to Artus Cimber. While you have the dagger drawn, you can use a bonus action to activate one of the following properties:</p>
+			<ul>
+				<li>Cause a blue gem set into the dagger’s pommel to shed bright light in a 20-foot radius and dim light for an additional 20 feet, or make the gem go dark.</li>
+				<li>Turn the dagger into a compass that, while resting on your palm, points north.</li>
+				<li>Cast <em>dimension door</em> from the dagger. Once this property is used, it can’t be used again until the next dawn.</li>
+				<li>Cast <em>compulsion</em> (save DC 15) from the dagger. The range of the spell increases to 90 feet, but it targets only spiders that are beasts. Once this property is used, it can’t be used again until the next dawn.</li>
+			</ul>
+		</description>
+		<setters>
+			<set name="keywords">dagger</set>
+			<set name="category">Magic Weapons</set>
+			<set name="type" addition="dagger">Weapon</set>
+			<set name="attunement">true</set>
+			<set name="rarity">Legendary</set>
+			<set name="enhancement">3</set>
+			<set name="weapon">Dagger</set>
+		</setters>
+	</element>
+	<element name="Ghost Lantern" type="Magic Item" source="Tomb of Annihilation" id="ID_WOTC_TOA_MAGIC_ITEM_GHOST_LANTERN">
+		<description>
+			<p>A restless spirit is trapped inside this lantern. While holding the lantern, you can command the spirit as a bonus action to shed bright light in a 30-foot radius and dim light for an additional 30 feet.</p>
+			<p class="indent">While holding the lantern, you can use an action to order the spirit to leave the lantern and duplicate the effect of the <em>mage hand</em> spell. The spirit returns to the lantern when the spell ends.</p>
+			<p class="indent">If you fall unconscious within 10 feet of the lantern, the spirit emerges from it, magically stabilizes you with a touch, and then quickly returns to the lantern.</p>
+			<p class="indent">The spirit is bound to the lantern and can’t be harmed, turned, or raised from the dead. Casting a <em>dispel evil and good</em> spell on the lantern releases the spirit to the afterlife and renders the lantern nonmagical.</p>
+		</description>
+		<setters>
+			<set name="keywords">lantern</set>
+			<set name="category">Wondrous Items</set>
+			<set name="slot">onehand</set>
+			<set name="type">Wondrous Item</set>
+			<set name="attunement">true</set>
+			<set name="rarity">Rare</set>
+		</setters>
+	</element>
+	<element name="Mask of the Beast" type="Magic Item" source="Tomb of Annihilation" id="ID_WOTC_TOA_MAGIC_ITEM_MASK_OF_THE_BEAST">
+		<description>
+			<p>This wooden mask is shaped in the likeness of a beast’s visage and has 3 charges. While wearing the mask, you can expend 1 charge and use the mask to cast the <em>animal friendship</em> spell as an action. The mask regains all expended charges at dawn.</p>
+		</description>
+		<setters>
+			<set name="keywords">mask</set>
+			<set name="category">Wondrous Items</set>
+			<set name="slot">head</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+			<set name="charges">3</set>
+		</setters>
+	</element>
+	<element name="Ring of Winter" type="Magic Item" source="Tomb of Annihilation" id="ID_WOTC_TOA_MAGIC_ITEM_RING_OF_WINTER">
+		<description>
+			<p>Artus Cimber has kept this item in his possession for over a century. The <em>Ring of Winter</em> is a golden band that resizes to fit snugly on the finger of its wearer. A thin layer of frost coats the outside of the ring, which normal heat can’t melt. The ring feels ice cold to the touch and initially numbs the hand that wears it, but this cold ceases to be felt by one who is attuned to the ring.</p>
+			<p class="indent">The <em>Ring of Winter</em> is sentient and tries to take control of any creature that wears it (see “Sentient Magic Items” in chapter 7 of the <em>Dungeon Master’s Guide</em>). If it succeeds, the ring compels its wearer to cause undue harm to everyone and everything around it, in a cold-hearted attempt to incur the wrath of enemies and bring about the wearer’s doom.</p>
+			<p class="indent"><strong><em>Sentience.</em></strong> The <em>Ring of Winter</em> is a sentient chaotic evil item with an Intelligence of 14, a Wisdom of 14, and a Charisma of 17. The ring communicates by transmitting emotion to the creature carrying or wielding it, and it has hearing and normal vision out to a range of 60 feet. The ring craves destruction, and it likes inflicting indiscriminate harm on others.</p>
+			<p class="indent"><strong><em>Nondetection.</em></strong> The <em>Ring of Winter</em> defies attempts to magically locate it. Neither the ring nor its wearer can be targeted by any divination magic or perceived through magical scrying sensors.</p>
+			<p class="indent"><strong><em>Frozen Time.</em></strong> As long as you wear the ring, you don’t age naturally. This effect is similar to suspended animation, in that your age doesn’t catch up to you once the ring is removed. The ring doesn’t protect its wearer from magical or supernatural aging effects, such as the Horrifying Visage of a ghost.</p>
+			<p class="indent"><strong><em>Cold Immunity.</em></strong> While attuned to and wearing the ring, you have immunity to cold damage and don’t suffer any ill effects from extreme cold (see chapter 5 of the <em>Dungeon Master’s Guide</em>).</p>
+			<p class="indent"><strong><em>Magic.</em></strong> The <em>Ring of Winter</em> has 12 charges and regains all its expended charges daily at dawn. While wearing the ring, you can expend the necessary number of charges to activate one of the following properties:</p>
+			<ul>
+				<li>You can expend 1 charge as an action and use the ring to lower the temperature in a 120-foot-radius sphere centered on a point you can see within 300 feet of you. The temperature in that area drops 20 degrees per minute, to a minimum of −30 degrees Fahrenheit. Frost and ice begin to form on surfaces once the temperature drops below 32 degrees. This effect is permanent unless you use the ring to end it as an action, at which point the temperature in the area returns to normal at a rate of 10 degrees per minute.</li>
+				<li>You can cast one of the following spells from the ring (spell save DC 17) by expending the necessary number of charges: <em>Bigby’s hand</em> (2 charges; the hand is made of ice, is immune to cold damage, and deals bludgeoning damage instead of force damage as a clenched fist), <em>cone of cold</em> (2 charges), <em>flesh to ice</em> (3 charges; as <em>flesh to stone</em> except that the target turns to solid ice with the density and durability of stone), <em>ice storm</em> (2 charges), <em>Otiluke’s freezing sphere</em> (3 charges), <em>sleet storm</em> (1 charge), <em>spike growth</em> (1 charge; the spikes are made of ice), or <em>wall of ice</em> (2 charges).</li>
+				<li>You can expend the necessary number of charges as an action and use the ring to create either an inanimate ice object (2 charges) or an animated ice creature (4 charges). The ice object can’t have any moving parts, must be able to fit inside a 10-foot cube, and has the density and durability of metal or stone (your choice). The ice creature must be modeled after a beast with a challenge rating of 2 or less. The ice creature has the same statistics as the beast it models, with the following changes: the creature is a construct with vulnerability to fire damage, immunity to cold and poison damage, and immunity to the following conditions: charmed, exhaustion, frightened, paralyzed, petrified, and poisoned. The ice creature obeys only its creator’s commands. The ice object or creature appears in an unoccupied space within 60 feet of you. It melts into a pool of normal water after 24 hours or when it drops to 0 hit points. In extreme heat, it loses 5 (1d10) hit points per minute as it melts. Use the guidelines in chapter 8 of the <em>Dungeon Master’s Guide</em> to determine the hit points of an inanimate object if they become necessary.</li>
+			</ul>
+			<p class="indent"><strong><em>Other Properties.</em></strong> The <em>Ring of Winter</em> is rumored to possess other properties that can be activated only by an evil being whose will the ring can’t break. Frost giants have long believed that the ring can be used to freeze entire worlds, while a djinni in the service of a Calishite pasha once claimed that the ring could be used to summon and control white dragons, as well as a mighty ice primordial named Cryonax.</p>
+			<p class="indent"><strong><em>Destroying the Ring.</em></strong> The ring is nigh indestructible, resisting even the most intense magical heat. If it is placed on the finger of the powerful archfey known as the Summer Queen, the ring melts away and is destroyed forever.</p>
+		</description>
+		<setters>
+			<set name="category">Rings</set>
+			<set name="slot">ring</set>
+			<set name="type">Ring</set>
+			<set name="attunement">true</set>
+			<set name="rarity">Artifact</set>
+			<set name="charges">12</set>
+		</setters>
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_IMMUNITY_COLD" />
+		</rules>
+	</element>
+	<element name="Scorpion Armor" type="Magic Item" source="Tomb of Annihilation" id="ID_WOTC_TOA_MAGIC_ITEM_SCORPION_ARMOR">
+		<description>
+			<p>This suit of plate armor is fashioned from giant scorpion chitin. While wearing this armor, you gain the following benefits:</p>
+			<ul>
+				<li>The armor improves your combat readiness, granting you a +5 bonus to initiative as long as you aren’t incapacitated.</li>
+				<li>The armor doesn’t impose disadvantage on your Dexterity (Stealth) checks.</li>
+				<li>The armor doesn’t impose disadvantage on saving throws made to resist the effects of extreme heat (see chapter 5 of the <em>Dungeon Master’s Guide</em>).</li>
+			</ul>
+			<p class="indent"><strong><em>Curse.</em></strong> This armor is cursed. Whenever you don or doff it, you must make a DC 15 Constitution saving throw, taking 100 (10d10 + 45) poison damage on a failed save, or half as much damage on a successful one. Only a <em>wish</em> spell can remove the armor’s curse.</p>
+		</description>
+		<setters>
+			<set name="keywords">plate</set>
+			<set name="category">Magic Armor</set>
+			<set name="slot">body</set>
+			<set name="type" addition="plate">Armor</set>
+			<set name="attunement">true</set>
+			<set name="rarity">Rare</set>
+			<set name="cursed">true</set>
+			<set name="armor">Plate</set>
+		</setters>
+		<rules>
+			<stat name="initiative" value="5" alt="Scorpion Armor" />
+			<grant type="Grants" id="ID_INTERNAL_GRANTS_IGNORE_STEALTH_DISADVANTAGE" />
+		</rules>
+	</element>
+	<element name="Staff of the Forgotten One" type="Magic Item" source="Tomb of Annihilation" id="ID_WOTC_TOA_MAGIC_ITEM_STAFF_OF_THE_FORGOTTEN_ONE">
+		<description>
+			<p>This crooked staff is carved from bone and topped with the skull of a forgotten archmage whom Acererak destroyed long ago. Etched into the skull’s forehead is Acererak’s rune, which is known on many worlds as a sign of death.</p>
+			<p class="indent"><strong><em>Beneficial Properties.</em></strong> While the staff is on your person, you gain the following benefits:</p>
+			<ul>
+				<li>Your proficiency bonus to Intelligence (Arcana) and Intelligence (History) checks is doubled.</li>
+				<li>You can’t be blinded, charmed, deafened, frightened, petrified, or stunned.</li>
+				<li>Undead with a challenge rating of 2 or lower will neither threaten nor attack you unless you harm them.</li>
+				<li>You can wield the staff as a +3 quarterstaff that deals an extra 10 (3d6) necrotic damage on a hit.</li>
+			</ul>
+			<p class="indent"><strong><em>Invoke Curse.</em></strong> The <em>Staff of the Forgotten One</em> has 7 charges and regains 1d4 + 3 expended charges daily at dawn. While holding the staff, you can use an action to expend 1 charge and target one creature you can see within 60 feet of you. The target must succeed on a Constitution saving throw (using your spell save DC) or be cursed. While cursed in this way, the target can’t regain hit points and has vulnerability to necrotic damage. A <em>greater restoration</em>, <em>remove curse</em>, or similar spell ends the curse on the target.</p>
+			<p class="indent"><strong><em>The Forgotten One.</em></strong> The bodiless life force of a dead archmage empowers the staff and is imprisoned within it. The rune carved into the staff’s skull protects Acererak from this spirit’s vengeance. Each time a creature other than Acererak expends any of the staff’s charges, there is a 50 percent chance that the life force tries to possess the staff wielder. The wielder must succeed on a DC 20 Charisma saving throw or be possessed, becoming an NPC under the DM’s control. If the intruding life force is targeted by magic such as a <em>dispel evil and good</em> spell, it becomes trapped in the staff once more. Once it takes control of another creature, the insane spirit of the dead archmage attempts to destroy the staff.</p>
+			<p class="indent"><strong><em>Destroying the Staff.</em></strong> A creature in possession of the staff can use an action to break it over one knee or a solid surface. The staff is destroyed and releases its remaining magic in an explosion that expands to fill a 30-foot-radius sphere centered on it. Each creature in the area must make a DC 18 Dexterity saving throw, taking 132 (24d10) force damage on a failed save, or half as much damage on a successful one. When the staff is destroyed, the life force of the Forgotten One is released to the afterlife. Where it goes is anyone’s guess.</p>
+			<p class="indent">Casting the staff into a <em>sphere of annihilation</em> destroys both the staff and the life force trapped within it. The staff doesn’t explode if destroyed in this manner, but its destruction causes the sphere to be destroyed as well.</p>
+		</description>
+		<setters>
+			<set name="keywords">sorcerer, warlock, wizard</set>
+			<set name="category">Staffs</set>
+			<set name="weight" lb="4">4 lb.</set>
+			<set name="slot">onehand</set>
+			<set name="weapon">Quarterstaff</set>
+			<set name="type">Staff</set>
+			<set name="attunement" addition="by a sorcerer, warlock, or wizard">true</set>
+			<set name="rarity">Artifact</set>
+			<set name="enhancement">3</set>
+			<set name="charges">7</set>
+		</setters>
+		<rules>
+			<stat name="arcana:proficiency" value="proficiency" bonus="double" requirements="ID_PROFICIENCY_SKILL_ARCANA" />
+			<stat name="history:proficiency" value="proficiency" bonus="double" requirements="ID_PROFICIENCY_SKILL_HISTORY" />
+		</rules>
+		<app>
+			<hit name="Staff of the Forgotten One" dice="3d6" type="necrotic" with="Staff of the Forgotten One" always="true" />
+		</app>
 	</element>
 </elements>

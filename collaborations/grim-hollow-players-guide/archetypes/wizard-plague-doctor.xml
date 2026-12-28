@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Plague Doctor</name>
+		<description>Personal-use content for Grim Hollow: The Players Guide. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Plague Doctor" type="Archetype" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_WIZARD_PLAGUE_DOCTOR">
+		<supports>Arcane Tradition</supports>
+		<description>
+			<p class="flavor">The mask keeps the fumes out. It also stops patients from seeing your face when you’re guessing.</p>
+			<div element="ID_GHPG_ARCHETYPE_FEATURE_WIZARD_PLAGUE_DOCTOR_POTION_CRAFT" />
+			<div element="ID_GHPG_ARCHETYPE_FEATURE_WIZARD_PLAGUE_DOCTOR_GOOD_MEDICINE" />
+			<div element="ID_GHPG_ARCHETYPE_FEATURE_WIZARD_PLAGUE_DOCTOR_BAD_MEDICINE" />
+			<div element="ID_GHPG_ARCHETYPE_FEATURE_WIZARD_PLAGUE_DOCTOR_BREATHE_IT_IN" />
+			<div element="ID_GHPG_ARCHETYPE_FEATURE_WIZARD_PLAGUE_DOCTOR_MEDICINAL_MASTER" />
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 78</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_GHPG_ARCHETYPE_FEATURE_WIZARD_PLAGUE_DOCTOR_POTION_CRAFT" level="2" />
+			<grant type="Archetype Feature" id="ID_GHPG_ARCHETYPE_FEATURE_WIZARD_PLAGUE_DOCTOR_GOOD_MEDICINE" level="2" />
+			<grant type="Archetype Feature" id="ID_GHPG_ARCHETYPE_FEATURE_WIZARD_PLAGUE_DOCTOR_BAD_MEDICINE" level="6" />
+			<grant type="Archetype Feature" id="ID_GHPG_ARCHETYPE_FEATURE_WIZARD_PLAGUE_DOCTOR_BREATHE_IT_IN" level="10" />
+			<grant type="Archetype Feature" id="ID_GHPG_ARCHETYPE_FEATURE_WIZARD_PLAGUE_DOCTOR_MEDICINAL_MASTER" level="14" />
+		</rules>
+	</element>
+
+	<element name="Potion Craft" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_WIZARD_PLAGUE_DOCTOR_POTION_CRAFT">
+		<description>
+			<p>You gain proficiency in Medicine and with alchemist’s supplies and herbalism kits.</p>
+			<p class="indent">With either set of tools, you can spend 10 minutes and any number of spell slots to make one concoction per slot. For each, choose a spell from your spellbook that targets only one creature, of a level no higher than the slot.</p>
+			<p class="indent">A creature that drinks a concoction becomes the target of its spell, as if you had just cast it. If the spell needs concentration, the drinker must concentrate on it. Concoctions lose their magic at the end of your next long rest.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 78</i></p>
+		</description>
+		<sheet>
+			<description>10 minutes with alchemist’s supplies or a herbalism kit: spend spell slots to store single-target spells from your spellbook, one per concoction. The drinker becomes the target and holds any concentration. They last until the end of your next long rest. [GHPG]</description>
+		</sheet>
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_MEDICINE" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_TOOL_PROFICIENCY_ALCHEMISTS_SUPPLIES" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_TOOL_PROFICIENCY_HERBALISM_KIT" />
+		</rules>
+	</element>
+
+	<element name="Good Medicine" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_WIZARD_PLAGUE_DOCTOR_GOOD_MEDICINE">
+		<description>
+			<p>When you craft a concoction, you can spend a slot without choosing a spell to make good medicine instead. Whoever drinks it regains 1d8 hit points per level of the slot. If the slot was 3rd level or higher, the drinker is also cured of all diseases.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 78</i></p>
+		</description>
+		<sheet>
+			<description>Craft with a slot and no spell: the drinker regains 1d8 HP per slot level, and a slot of 3rd level or higher also ends all diseases. [GHPG]</description>
+			<description level="14">Craft with a slot and no spell: the drinker regains 1d8 HP per slot level + 2d8, and a slot of 3rd level or higher also ends all diseases. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Bad Medicine" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_WIZARD_PLAGUE_DOCTOR_BAD_MEDICINE">
+		<description>
+			<p>When you craft a concoction, you can spend a slot without choosing a spell to make bad medicine instead. Choose one effect per level of the slot:</p>
+			<ul><li>The creature is poisoned.</li><li>The creature’s speeds are halved.</li><li>The first damage it takes each turn comes with an extra 1d4 necrotic damage.</li><li>Every action, bonus action or reaction it takes on a turn costs it 1d6 poison damage.</li><li>Its turns each start with acid damage equal to the slot’s level.</li></ul>
+			<p class="indent">As an action, you can throw a dose at a point you can see within 30 feet. Creatures within 10 feet of that point must succeed on a Constitution save against your wizard spell save DC or suffer all the chosen effects for 1 minute. An affected creature can use its action to repeat the save and end them.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 78</i></p>
+		</description>
+		<sheet action="Action">
+			<description>Throw a dose at a point within 30 ft. Creatures within 10 ft. of it make a DC {{wizard:spellcasting:dc}} Constitution save or suffer its effects for 1 minute (action to repeat). One effect per slot level: poisoned; half speed; +1d4 necrotic on first damage each turn; 1d6 poison per action, bonus action or reaction; acid damage equal to slot level at the start of turns. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Breathe It In" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_WIZARD_PLAGUE_DOCTOR_BREATHE_IT_IN">
+		<description>
+			<p>After you take necrotic or poison damage, you gain temporary hit points equal to the damage. You are also immune to disease and have advantage on saves against being poisoned.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 78</i></p>
+		</description>
+		<sheet>
+			<description>After you take necrotic or poison damage, gain that many temporary HP. Immune to disease. Advantage on saves against being poisoned. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Medicinal Master" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_WIZARD_PLAGUE_DOCTOR_MEDICINAL_MASTER">
+		<description>
+			<p>When you heal with Good Medicine or deal damage with Bad Medicine, roll an extra 2d8 for the hit points regained or the necrotic damage dealt.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 78</i></p>
+		</description>
+		<sheet>
+			<description>Roll an extra 2d8 for Good Medicine’s healing or Bad Medicine’s necrotic damage. [GHPG]</description>
+		</sheet>
+	</element>
+</elements>

@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Inquisition Domain</name>
+		<description>Personal-use content for Grim Hollow: The Players Guide. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Inquisition Domain" type="Archetype" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_CLERIC_INQUISITION_DOMAIN">
+		<supports>Divine Domain</supports>
+		<description>
+			<p class="flavor">Magic belongs to the heavens. Everyone else who wields it answers to you.</p>
+			<div element="ID_GHPG_ARCHETYPE_FEATURE_CLERIC_INQUISITION_DOMAIN_DOMAIN_SPELLS" />
+			<div element="ID_GHPG_ARCHETYPE_FEATURE_CLERIC_INQUISITION_DOMAIN_BONUS_PROFICIENCIES" />
+			<div element="ID_GHPG_ARCHETYPE_FEATURE_CLERIC_INQUISITION_DOMAIN_WITCH_HUNTERS_STRIKE" />
+			<div element="ID_GHPG_ARCHETYPE_FEATURE_CLERIC_INQUISITION_DOMAIN_CHANNEL_DIVINITY_SPELL_SHIELD" />
+			<div element="ID_GHPG_ARCHETYPE_FEATURE_CLERIC_INQUISITION_DOMAIN_REBUKE_INVOKER" />
+			<div element="ID_GHPG_ARCHETYPE_FEATURE_CLERIC_INQUISITION_DOMAIN_DIVINE_STRIKE" />
+			<div element="ID_GHPG_ARCHETYPE_FEATURE_CLERIC_INQUISITION_DOMAIN_SUPERNAL_SAFEGUARD" />
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 49</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_GHPG_ARCHETYPE_FEATURE_CLERIC_INQUISITION_DOMAIN_DOMAIN_SPELLS" level="1" />
+			<grant type="Archetype Feature" id="ID_GHPG_ARCHETYPE_FEATURE_CLERIC_INQUISITION_DOMAIN_BONUS_PROFICIENCIES" level="1" />
+			<grant type="Archetype Feature" id="ID_GHPG_ARCHETYPE_FEATURE_CLERIC_INQUISITION_DOMAIN_WITCH_HUNTERS_STRIKE" level="1" />
+			<grant type="Archetype Feature" id="ID_GHPG_ARCHETYPE_FEATURE_CLERIC_INQUISITION_DOMAIN_CHANNEL_DIVINITY_SPELL_SHIELD" level="2" />
+			<grant type="Archetype Feature" id="ID_GHPG_ARCHETYPE_FEATURE_CLERIC_INQUISITION_DOMAIN_REBUKE_INVOKER" level="6" />
+			<grant type="Archetype Feature" id="ID_GHPG_ARCHETYPE_FEATURE_CLERIC_INQUISITION_DOMAIN_DIVINE_STRIKE" level="8" />
+			<grant type="Archetype Feature" id="ID_GHPG_ARCHETYPE_FEATURE_CLERIC_INQUISITION_DOMAIN_SUPERNAL_SAFEGUARD" level="17" />
+		</rules>
+	</element>
+
+	<element name="Domain Spells" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_CLERIC_INQUISITION_DOMAIN_DOMAIN_SPELLS">
+		<description>
+			<p>You always have these spells prepared once you reach the cleric level shown. They don’t count against the number you can prepare, and they are cleric spells for you.</p>
+			<table><thead><tr><td>Cleric Level</td><td>Spells</td></tr></thead><tr><td>1</td><td><i>Detect Magic, Identify</i></td></tr><tr><td>3</td><td><i>See Invisibility, Silence</i></td></tr><tr><td>5</td><td><i>Dispel Magic, Remove Curse</i></td></tr><tr><td>7</td><td><i>Arcane Eye, Locate Creature</i></td></tr><tr><td>9</td><td><i>Creation, Hallow</i></td></tr></table>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 49</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Spell" id="ID_PHB_SPELL_DETECT_MAGIC" level="1" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_PHB_SPELL_IDENTIFY" level="1" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_PHB_SPELL_SEE_INVISIBILITY" level="3" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_PHB_SPELL_SILENCE" level="3" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_PHB_SPELL_DISPEL_MAGIC" level="5" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_PHB_SPELL_REMOVE_CURSE" level="5" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_PHB_SPELL_ARCANE_EYE" level="7" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_PHB_SPELL_LOCATE_CREATURE" level="7" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_PHB_SPELL_CREATION" level="9" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_PHB_SPELL_HALLOW" level="9" spellcasting="Cleric" prepared="true" />
+		</rules>
+	</element>
+
+	<element name="Bonus Proficiencies" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_CLERIC_INQUISITION_DOMAIN_BONUS_PROFICIENCIES">
+		<description>
+			<p>You are proficient with martial weapons and heavy armor.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 49</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_WEAPON_PROFICIENCY_MARTIAL_WEAPONS" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_ARMOR_PROFICIENCY_HEAVY_ARMOR" />
+		</rules>
+	</element>
+
+	<element name="Witch Hunter’s Strike" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_CLERIC_INQUISITION_DOMAIN_WITCH_HUNTERS_STRIKE">
+		<description>
+			<p>When you hit with a weapon attack, you can deal an extra 1d8 force damage, or 2d8 if the target is concentrating on a spell. If that damage breaks its concentration, you gain temporary hit points equal to the extra force damage.</p>
+			<p class="indent">From 14th level, the damage is 2d8, or 3d8 against a concentrating target. You can use this a number of times equal to your Wisdom modifier (at least once), regaining all uses after a long rest.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 49</i></p>
+		</description>
+		<sheet usage="{{witch hunters strike:uses}}/Long Rest">
+			<description>When you hit with a weapon attack, deal +1d8 force damage (+2d8 if the target is concentrating). If it loses concentration from this, gain that much temporary HP. [GHPG]</description>
+			<description level="14">When you hit with a weapon attack, deal +2d8 force damage (+3d8 if the target is concentrating). If it loses concentration from this, gain that much temporary HP. [GHPG]</description>
+		</sheet>
+		<rules>
+			<stat name="witch hunters strike:uses" value="1" bonus="base" />
+			<stat name="witch hunters strike:uses" value="wisdom:modifier" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Channel Divinity: Spell Shield" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_CLERIC_INQUISITION_DOMAIN_CHANNEL_DIVINITY_SPELL_SHIELD">
+		<description>
+			<p>As a bonus action, you present your holy symbol and use your Channel Divinity on yourself or another creature you can see within 30 feet. It gains temporary hit points equal to 1d10 + your cleric level. While it has them, it has resistance to damage from spells and advantage on saves against spells. Any left after 1 hour are lost.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 49</i></p>
+		</description>
+		<sheet alt="Spell Shield" action="Bonus Action" usage="Channel Divinity">
+			<description>You or a creature you can see within 30 ft. gains 1d10 + {{level:cleric}} temporary HP for up to 1 hour. While they last: resistance to spell damage and advantage on saves against spells. [GHPG]</description>
+			<description level="17">Up to {{supernal safeguard:targets}} creatures you can see within 30 ft. (you can be one) each gain 1d10 + {{level:cleric}} temporary HP for up to 1 hour. While they last: resistance to spell damage and advantage on saves against spells. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Rebuke Invoker" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_CLERIC_INQUISITION_DOMAIN_REBUKE_INVOKER">
+		<description>
+			<p>When a creature you can see within 60 feet casts a spell, you can use your reaction to make it roll a Constitution save. It takes 1d8 force damage per level of the slot used + your Wisdom modifier, or half as much on a success. Cantrips count as 1st-level spells for this. You can do this a number of times equal to your Wisdom modifier (at least once), regaining all uses after a long rest.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 49</i></p>
+		</description>
+		<sheet action="Reaction" usage="{{rebuke invoker:uses}}/Long Rest">
+			<description>When a creature you can see within 60 ft. casts a spell, it makes a DC {{cleric:spellcasting:dc}} Constitution save, taking 1d8 per slot level + {{wisdom:modifier}} force damage (half on a success). Cantrips count as 1st level. [GHPG]</description>
+		</sheet>
+		<rules>
+			<stat name="rebuke invoker:uses" value="1" bonus="base" />
+			<stat name="rebuke invoker:uses" value="wisdom:modifier" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Divine Strike" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_CLERIC_INQUISITION_DOMAIN_DIVINE_STRIKE">
+		<requirements>!ID_INTERNAL_FEATURE_REPLACEMENT_CLERIC_DIVINE_STRIKE_OR_POTENT_SPELLCASTING</requirements>
+		<description>
+			<p>Once on each of your turns, when you hit a creature with a weapon attack, you can deal an extra 1d8 force damage to it. This becomes 2d8 at 14th level.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 49</i></p>
+		</description>
+		<sheet>
+			<description>Once on each of your turns when you hit with a weapon attack, deal +1d8 force damage. [GHPG]</description>
+			<description level="14">Once on each of your turns when you hit with a weapon attack, deal +2d8 force damage. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Supernal Safeguard" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_CLERIC_INQUISITION_DOMAIN_SUPERNAL_SAFEGUARD">
+		<description>
+			<p>Your Spell Shield can protect a number of creatures up to your Wisdom modifier (at least two) instead of one.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 49</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="supernal safeguard:targets" value="2" bonus="base" />
+			<stat name="supernal safeguard:targets" value="wisdom:modifier" bonus="base" />
+		</rules>
+	</element>
+</elements>

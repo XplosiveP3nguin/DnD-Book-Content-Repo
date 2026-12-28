@@ -14,7 +14,7 @@ We have built on that baseline since:
   - Arcana Unleashed
   - Arcana Unleashed: Deadfall
   - Astarion's Book of Hungers
-  - D&D Beyond Drops (May to August 2026)
+  - D&D Beyond Drops (May to December 2026)
   - Eberron: Forge of the Artificer
   - Heroes of Faerûn
   - Heroes of the Borderlands
@@ -22,6 +22,8 @@ We have built on that baseline since:
   - Netheril's Fall
   - Ravenloft: The Horrors Within
   - World of Warcraft
+- **Playtest options.** We have added Unearthed Arcana from 2025 and 2026, and some options from the 2022–23 playtests that were never published.
+- **Other publishers' books.** We have added Exploring Eberron and Grim Hollow: The Players Guide, both for the 2014 rules.
 
 Please report problems with this version here, not to Aurora Legacy.
 
@@ -33,6 +35,7 @@ These files are meant for use with books you already own. They are not a replace
 
 - Dungeons & Dragons, its settings and its rules text belong to Wizards of the Coast LLC.
 - Warcraft and World of Warcraft, with their characters and settings, belong to Blizzard Entertainment, Inc.
+- Exploring Eberron belongs to Keith Baker Presents, and Grim Hollow to Ghostfire Gaming.
 - Content from other publishers, and all images, belong to their respective owners.
 
 We claim no ownership of any of this material, and we grant no licence to it. This project is not affiliated with, endorsed by or sponsored by Wizards of the Coast, Blizzard Entertainment, Aurora Builder, Aurora Legacy or any other publisher.
@@ -43,4 +46,5 @@ If you own the rights to something here and have a concern, please [open an issu
 
 - `core`, `supplements`, `unearthed-arcana` and `collaborations` follow Aurora Legacy's layout.
 - The books we added are in `supplements`, one folder each: `adventures-in-faerun`, `arcana-unleashed`, `arcana-unleashed-deadfall`, `astarions-book-of-hungers`, `dnd-beyond-drops`, `eberron-forge-of-the-artificer`, `heroes-of-faerun`, `heroes-of-the-borderlands`, `lorwyn-first-light`, `netherils-fall`, `ravenloft-the-horror-within` and `world-of-warcraft`. They need no index file, because the app downloads every `.xml` file in a book's folder when there is no index beside it.
+- The playtest options we added are in `unearthed-arcana`, in the folders whose names start with `2025-` or `2026-`, and in `unpublished-playtest`. The other publishers' books are in `collaborations`. The app leaves both out of a character until you switch them on.
 - To bring in later changes from the baseline, merge the `master` branch of `https://github.com/AuroraLegacy/elements.git`. The files' download addresses point to this repository, so point any the merge brings in here too. The check in `.github/scripts` finds the ones that don't. It runs by itself only on a pull request, so run it by hand before pushing a merge.

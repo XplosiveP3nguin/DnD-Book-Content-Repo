@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Ancestral Sorcery</name>
+		<description>Personal-use content for Unearthed Arcana 2025: Arcane Subclasses. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Ancestral Sorcery" type="Archetype" source="Unearthed Arcana 2025: Arcane Subclasses" id="ID_UA25ARC_ARCHETYPE_SORCERER_ANCESTRAL_SORCERY">
+		<supports>Sorcerer Subclass</supports>
+		<description>
+			<p class="flavor">Bear the Power of a Spellcasting Lineage</p>
+			<p class="indent">An ancestor of yours was a mage of such power that part of them never left. Now it whispers advice to you, asked for or not.</p>
+			<div element="ID_UA25ARC_ARCHETYPE_FEATURE_SORCERER_ANCESTRAL_SORCERY_ANCESTORS_LORE" />
+			<div element="ID_UA25ARC_ARCHETYPE_FEATURE_SORCERER_ANCESTRAL_SORCERY_ANCESTRAL_SPELLS" />
+			<div element="ID_UA25ARC_ARCHETYPE_FEATURE_SORCERER_ANCESTRAL_SORCERY_VISAGE_OF_THE_ANCESTOR" />
+			<div element="ID_UA25ARC_ARCHETYPE_FEATURE_SORCERER_ANCESTRAL_SORCERY_SUPERIOR_SPELL_DISRUPTION" />
+			<div element="ID_UA25ARC_ARCHETYPE_FEATURE_SORCERER_ANCESTRAL_SORCERY_ANCESTRAL_MAJESTY" />
+			<div element="ID_UA25ARC_ARCHETYPE_FEATURE_SORCERER_ANCESTRAL_SORCERY_STEADY_SPELLCASTER" />
+			<div element="ID_UA25ARC_ARCHETYPE_FEATURE_SORCERER_ANCESTRAL_SORCERY_ANCESTORS_WARD" />
+			<p><i>Source: Unearthed Arcana 2025: Arcane Subclasses, “Arcane Subclasses” (June 2025), PDF p. 5</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_UA25ARC_ARCHETYPE_FEATURE_SORCERER_ANCESTRAL_SORCERY_ANCESTORS_LORE" level="3" />
+			<grant type="Archetype Feature" id="ID_UA25ARC_ARCHETYPE_FEATURE_SORCERER_ANCESTRAL_SORCERY_ANCESTRAL_SPELLS" level="3" />
+			<grant type="Archetype Feature" id="ID_UA25ARC_ARCHETYPE_FEATURE_SORCERER_ANCESTRAL_SORCERY_VISAGE_OF_THE_ANCESTOR" level="3" />
+			<grant type="Archetype Feature" id="ID_UA25ARC_ARCHETYPE_FEATURE_SORCERER_ANCESTRAL_SORCERY_SUPERIOR_SPELL_DISRUPTION" level="6" />
+			<grant type="Archetype Feature" id="ID_UA25ARC_ARCHETYPE_FEATURE_SORCERER_ANCESTRAL_SORCERY_ANCESTRAL_MAJESTY" level="14" />
+			<grant type="Archetype Feature" id="ID_UA25ARC_ARCHETYPE_FEATURE_SORCERER_ANCESTRAL_SORCERY_STEADY_SPELLCASTER" level="14" />
+			<grant type="Archetype Feature" id="ID_UA25ARC_ARCHETYPE_FEATURE_SORCERER_ANCESTRAL_SORCERY_ANCESTORS_WARD" level="18" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Ancestor’s Lore" type="Archetype Feature" source="Unearthed Arcana 2025: Arcane Subclasses" id="ID_UA25ARC_ARCHETYPE_FEATURE_SORCERER_ANCESTRAL_SORCERY_ANCESTORS_LORE">
+		<description>
+			<p>You add your Charisma modifier (minimum +1) to your Intelligence checks. You are also proficient in Arcana, History, Investigation, Nature, or Religion.</p>
+			<p><i>Source: Unearthed Arcana 2025: Arcane Subclasses, “Arcane Subclasses” (June 2025), PDF p. 5</i></p>
+		</description>
+		<sheet alt="Ancestor’s Lore">
+			<description>Add {{ancestors lore:bonus}} to every Intelligence check. Your Arcana, History, Investigation, Nature and Religion totals already include it. [UA25ARC]</description>
+		</sheet>
+		<rules>
+			<stat name="ancestors lore:bonus" value="1" bonus="base" />
+			<stat name="ancestors lore:bonus" value="charisma:modifier" bonus="base" />
+			<stat name="arcana:misc" value="ancestors lore:bonus" />
+			<stat name="history:misc" value="ancestors lore:bonus" />
+			<stat name="investigation:misc" value="ancestors lore:bonus" />
+			<stat name="nature:misc" value="ancestors lore:bonus" />
+			<stat name="religion:misc" value="ancestors lore:bonus" />
+			<select type="Proficiency" name="Skill Proficiency (Ancestor’s Lore)" supports="ID_PROFICIENCY_SKILL_ARCANA|ID_PROFICIENCY_SKILL_HISTORY|ID_PROFICIENCY_SKILL_INVESTIGATION|ID_PROFICIENCY_SKILL_NATURE|ID_PROFICIENCY_SKILL_RELIGION" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Ancestral Spells" type="Archetype Feature" source="Unearthed Arcana 2025: Arcane Subclasses" id="ID_UA25ARC_ARCHETYPE_FEATURE_SORCERER_ANCESTRAL_SORCERY_ANCESTRAL_SPELLS">
+		<description>
+			<p>These spells are always prepared for you from the listed Sorcerer level.</p>
+			<table><thead><tr><td>Sorcerer Level</td><td>Spells</td></tr></thead><tr><td>3</td><td><i>Command, Guidance, Locate Object, Protection from Evil and Good, Resistance, Spiritual Weapon</i></td></tr><tr><td>5</td><td><i>Magic Circle, Spirit Guardians</i></td></tr><tr><td>7</td><td><i>Divination, Locate Creature</i></td></tr><tr><td>9</td><td><i>Legend Lore, Yolande’s Regal Presence</i></td></tr></table>
+			<p><i>Source: Unearthed Arcana 2025: Arcane Subclasses, “Arcane Subclasses” (June 2025), PDF p. 5</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_COMMAND" level="3" spellcasting="Sorcerer" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_GUIDANCE" level="3" spellcasting="Sorcerer" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_LOCATE_OBJECT" level="3" spellcasting="Sorcerer" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_PROTECTION_FROM_EVIL_AND_GOOD" level="3" spellcasting="Sorcerer" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_RESISTANCE" level="3" spellcasting="Sorcerer" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SPIRITUAL_WEAPON" level="3" spellcasting="Sorcerer" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_MAGIC_CIRCLE" level="5" spellcasting="Sorcerer" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SPIRIT_GUARDIANS" level="5" spellcasting="Sorcerer" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_DIVINATION" level="7" spellcasting="Sorcerer" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_LOCATE_CREATURE" level="7" spellcasting="Sorcerer" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_LEGEND_LORE" level="9" spellcasting="Sorcerer" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_YOLANDES_REGAL_PRESENCE" level="9" spellcasting="Sorcerer" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Visage of the Ancestor" type="Archetype Feature" source="Unearthed Arcana 2025: Arcane Subclasses" id="ID_UA25ARC_ARCHETYPE_FEATURE_SORCERER_ANCESTRAL_SORCERY_VISAGE_OF_THE_ANCESTOR">
+		<description>
+			<p>Choose how your ancestor appears, as they were in life or as a symbolic creature. The form surrounds you as a spectral haze while your Innate Sorcery is active, giving you Advantage on ability checks for the Influence action.</p>
+			<p><i>Source: Unearthed Arcana 2025: Arcane Subclasses, “Arcane Subclasses” (June 2025), PDF p. 5</i></p>
+		</description>
+		<sheet alt="Visage of the Ancestor">
+			<description>While Innate Sorcery is active, you have Advantage on ability checks made as part of the Influence action. [UA25ARC]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 6: Superior Spell Disruption" type="Archetype Feature" source="Unearthed Arcana 2025: Arcane Subclasses" id="ID_UA25ARC_ARCHETYPE_FEATURE_SORCERER_ANCESTRAL_SORCERY_SUPERIOR_SPELL_DISRUPTION">
+		<description>
+			<p>You always have <i>Counterspell</i> and <i>Dispel Magic</i> prepared.</p>
+			<p class="indent">While your Innate Sorcery is active, you can cast each one without a spell slot, once per Long Rest. Cast this way, <i>Counterspell</i> gives its target Disadvantage on the Constitution save, and <i>Dispel Magic</i> gives you Advantage on ability checks to end spells.</p>
+			<p><i>Source: Unearthed Arcana 2025: Arcane Subclasses, “Arcane Subclasses” (June 2025), PDF p. 5</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_COUNTERSPELL" /><div element="ID_WOTC_PHB24_SPELL_DISPEL_MAGIC" /></div>
+		</description>
+		<sheet alt="Superior Spell Disruption">
+			<description>While Innate Sorcery is active, cast Counterspell and Dispel Magic once each without a slot. The Counterspell target has Disadvantage on its save; you have Advantage on Dispel Magic checks. [UA25ARC]</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_COUNTERSPELL" spellcasting="Sorcerer" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_DISPEL_MAGIC" spellcasting="Sorcerer" />
+		</rules>
+	</element>
+
+	<element name="Level 14: Ancestral Majesty" type="Archetype Feature" source="Unearthed Arcana 2025: Arcane Subclasses" id="ID_UA25ARC_ARCHETYPE_FEATURE_SORCERER_ANCESTRAL_SORCERY_ANCESTRAL_MAJESTY">
+		<description>
+			<p>While your Innate Sorcery is active, an aura fills a 5-foot Emanation from you. When a creature you can see enters it or ends its turn there, you can force a Charisma save. On a failure, you either knock the creature Prone or make it Frightened until your next turn ends. A creature makes this save only once per turn.</p>
+			<p><i>Source: Unearthed Arcana 2025: Arcane Subclasses, “Arcane Subclasses” (June 2025), PDF p. 6</i></p>
+		</description>
+		<sheet alt="Ancestral Majesty">
+			<description>While Innate Sorcery is active, a creature you can see that enters or ends its turn within 5 ft. of you makes a DC {{sorcerer:spellcasting:dc}} Charisma save (once per turn) or is Prone, or Frightened until the end of your next turn (your choice). [UA25ARC]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: Steady Spellcaster" type="Archetype Feature" source="Unearthed Arcana 2025: Arcane Subclasses" id="ID_UA25ARC_ARCHETYPE_FEATURE_SORCERER_ANCESTRAL_SORCERY_STEADY_SPELLCASTER">
+		<description>
+			<p>You can’t lose Concentration on a Sorcerer spell from taking damage.</p>
+			<p><i>Source: Unearthed Arcana 2025: Arcane Subclasses, “Arcane Subclasses” (June 2025), PDF p. 6</i></p>
+		</description>
+		<sheet alt="Steady Spellcaster">
+			<description>Taking damage can’t break your Concentration on Sorcerer spells. [UA25ARC]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 18: Ancestor’s Ward" type="Archetype Feature" source="Unearthed Arcana 2025: Arcane Subclasses" id="ID_UA25ARC_ARCHETYPE_FEATURE_SORCERER_ANCESTRAL_SORCERY_ANCESTORS_WARD">
+		<description>
+			<p>While your Innate Sorcery is active, you have Advantage on saves against spells. Once during each use of it, you can turn a failed save against a spell into a success.</p>
+			<p><i>Source: Unearthed Arcana 2025: Arcane Subclasses, “Arcane Subclasses” (June 2025), PDF p. 6</i></p>
+		</description>
+		<sheet alt="Ancestor’s Ward">
+			<description>While Innate Sorcery is active, you have Advantage on saves against spells. Once per use of Innate Sorcery, succeed on a failed save against a spell. [UA25ARC]</description>
+		</sheet>
+	</element>
+</elements>

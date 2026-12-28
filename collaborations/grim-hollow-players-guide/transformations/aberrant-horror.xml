@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Aberrant Horror Transformation</name>
+		<description>Personal-use content for Grim Hollow: The Players Guide. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Unearthly Senses" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_TRANSFORMATION_ABERRANT_HORROR_UNEARTHLY_SENSES">
+		<supports>GHPG Aberrant Horror Boon 2</supports>
+		<description>
+			<p>As a bonus action, you sharpen your senses or grow new ones, gaining one of these adaptations:</p>
+			<p class="indent"><b><i>Keen Senses.</i></b> You have advantage on Wisdom (Perception) checks that rely on sight, hearing or smell.</p>
+			<p class="indent"><b><i>Darkvision.</i></b> You have darkvision out to 60 feet, or 120 feet if you already have darkvision from another source.</p>
+			<p class="indent"><b><i>Third Eye.</i></b> You can see invisible creatures and objects as if they were visible.</p>
+			<p class="indent">The adaptation lasts until you fall unconscious, switch to a different one, or end it with a bonus action on your turn. From transformation level 4, you can have two at once.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 82</i></p>
+		</description>
+		<sheet action="Bonus Action">
+			<description>Gain one adaptation (two at transformation level 4) until you fall unconscious, switch or end it: advantage on Perception checks using sight, hearing or smell; darkvision 60 ft. (120 ft. if you already have it); or see invisible creatures and objects. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Shifting Form" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_TRANSFORMATION_ABERRANT_HORROR_SHIFTING_FORM">
+		<supports>GHPG Aberrant Horror Boon 3</supports>
+		<description>
+			<p>Your body has gone soft and shifts like jelly. Critical hits deal no extra damage to you, and you have resistance to acid damage. Whenever you attack with your Eldritch Limbs, in melee or at range, you deal an extra 1d6 acid damage.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 82</i></p>
+		</description>
+		<sheet>
+			<description>You take no extra damage from critical hits. Your Eldritch Limbs attacks deal an extra 1d6 acid damage. [GHPG]</description>
+		</sheet>
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_ACID" />
+		</rules>
+	</element>
+
+	<element name="Amorphous Flesh" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_TRANSFORMATION_ABERRANT_HORROR_AMORPHOUS_FLESH">
+		<supports>GHPG Aberrant Horror Boon 4</supports>
+		<requirements>ID_GHPG_TRANSFORMATION_ABERRANT_HORROR_SHIFTING_FORM</requirements>
+		<description>
+			<p><b><i>Prerequisite.</i></b> Shifting Form</p>
+			<p class="indent">You can move through gaps as narrow as 1 inch, and you are immune to the grappled, prone and restrained conditions.</p>
+			<p class="indent">Whenever you take 10 or more bludgeoning, piercing or slashing damage, you can split into two bodies, each one size smaller than you and with half your current hit points. If the total is odd, you choose which body gets the extra hit point. You also choose how your armor and equipment are divided.</p>
+			<p class="indent">On your turn, each body can move and take one action. You still have only one bonus action and one reaction, used by whichever body you like.</p>
+			<p class="indent">As an action, either body can merge the two back together while they are within 5 feet of each other. You return to your normal size and regain hit points equal to those the other body has. The second body dissolves after one hour.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 82</i></p>
+		</description>
+		<sheet>
+			<description>Immune to being grappled, prone or restrained; squeeze through 1-inch gaps. When you take 10+ bludgeoning, piercing or slashing damage, you can split into two bodies one size smaller, each with half your current HP. Each moves and takes an action; you share one bonus action and one reaction. Action within 5 ft. of each other: merge, regaining the other body’s HP. The second body lasts 1 hour. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Aberrant Horror Transformation" type="Item" source="Grim Hollow: The Players Guide" id="ID_GHPG_ITEM_ABERRANT_HORROR_TRANSFORMATION">
+		<description>
+			<p><i>Equip this item to pick these boons. It stays hidden from the inventory on the character sheet.</i></p>
+			<p class="indent">New boons for the Aberrant Horror transformation. The rest of it (its prerequisites, save DC, level 1 boons, flaws and other boons) is in <i>Grim Hollow: The Campaign Guide</i>, so track those by hand.</p>
+			<p class="indent">When you reach a transformation level, you can take the new boon of that level or a lower one in place of a Campaign Guide boon, if you meet its prerequisite. Leave the choice empty if you took a different boon.</p>
+			<div element="ID_GHPG_TRANSFORMATION_ABERRANT_HORROR_UNEARTHLY_SENSES" />
+			<div element="ID_GHPG_TRANSFORMATION_ABERRANT_HORROR_SHIFTING_FORM" />
+			<div element="ID_GHPG_TRANSFORMATION_ABERRANT_HORROR_AMORPHOUS_FLESH" />
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 82</i></p>
+		</description>
+		<setters>
+			<set name="keywords">Grim Hollow, transformation, aberrant horror</set>
+			<set name="category">Additional Feature</set>
+			<set name="slot">misc</set>
+			<set name="inventory-hidden">true</set>
+		</setters>
+		<rules>
+			<select type="Racial Trait" name="Transformation Boon, Level 2 (Aberrant Horror)" supports="GHPG Aberrant Horror Boon 2" optional="true" />
+			<select type="Racial Trait" name="Transformation Boon, Level 3 (Aberrant Horror)" supports="GHPG Aberrant Horror Boon 2||GHPG Aberrant Horror Boon 3" optional="true" />
+			<select type="Racial Trait" name="Transformation Boon, Level 4 (Aberrant Horror)" supports="GHPG Aberrant Horror Boon 2||GHPG Aberrant Horror Boon 3||GHPG Aberrant Horror Boon 4" optional="true" />
+		</rules>
+	</element>
+</elements>

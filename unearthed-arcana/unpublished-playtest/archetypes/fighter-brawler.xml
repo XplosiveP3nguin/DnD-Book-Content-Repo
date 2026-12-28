@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Brawler</name>
+		<description>Personal-use content for Unearthed Arcana: Unpublished Playtest Options. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Brawler" type="Archetype" source="Unearthed Arcana: Unpublished Playtest Options" id="ID_UAPT_ARCHETYPE_FIGHTER_BRAWLER">
+		<supports>Fighter Subclass</supports>
+		<description>
+			<p class="flavor">Turn Fists and Furniture into Weapons</p>
+			<p class="indent">Brawlers leave swordplay to others. They learn to make every punch count and to fight with whatever is in reach, whether in a tavern scuffle or on a quiet assassination.</p>
+			<div element="ID_UAPT_ARCHETYPE_FEATURE_FIGHTER_BRAWLER_UNARMED_EXPERT" />
+			<div element="ID_UAPT_ARCHETYPE_FEATURE_FIGHTER_BRAWLER_IMPROVISED_EXPERT" />
+			<div element="ID_UAPT_ARCHETYPE_FEATURE_FIGHTER_BRAWLER_GRAPPLING_EXPERT" />
+			<div element="ID_UAPT_ARCHETYPE_FEATURE_FIGHTER_BRAWLER_DIRTY_FIGHTING" />
+			<div element="ID_UAPT_ARCHETYPE_FEATURE_FIGHTER_BRAWLER_IMPROVISED_SPECIALIST" />
+			<div element="ID_UAPT_ARCHETYPE_FEATURE_FIGHTER_BRAWLER_UNARMED_SPECIALIST" />
+			<p><i>Source: Unearthed Arcana: Unpublished Playtest Options, Player’s Handbook Playtest 7, PDF p. 14</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_UAPT_ARCHETYPE_FEATURE_FIGHTER_BRAWLER_UNARMED_EXPERT" level="3" />
+			<grant type="Archetype Feature" id="ID_UAPT_ARCHETYPE_FEATURE_FIGHTER_BRAWLER_IMPROVISED_EXPERT" level="3" />
+			<grant type="Archetype Feature" id="ID_UAPT_ARCHETYPE_FEATURE_FIGHTER_BRAWLER_GRAPPLING_EXPERT" level="7" />
+			<grant type="Archetype Feature" id="ID_UAPT_ARCHETYPE_FEATURE_FIGHTER_BRAWLER_DIRTY_FIGHTING" level="10" />
+			<grant type="Archetype Feature" id="ID_UAPT_ARCHETYPE_FEATURE_FIGHTER_BRAWLER_IMPROVISED_SPECIALIST" level="15" />
+			<grant type="Archetype Feature" id="ID_UAPT_ARCHETYPE_FEATURE_FIGHTER_BRAWLER_UNARMED_SPECIALIST" level="18" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Unarmed Expert" type="Archetype Feature" source="Unearthed Arcana: Unpublished Playtest Options" id="ID_UAPT_ARCHETYPE_FEATURE_FIGHTER_BRAWLER_UNARMED_EXPERT">
+		<description>
+			<p>Your Unarmed Strike can deal 1d6 + your Strength modifier instead of its normal damage. If you hold no weapon or Shield when you attack, the d6 becomes a d8.</p>
+			<p><i>Source: Unearthed Arcana: Unpublished Playtest Options, Player’s Handbook Playtest 7, PDF p. 14</i></p>
+		</description>
+		<sheet alt="Unarmed Expert">
+			<description>Your Unarmed Strike deals 1d6 + {{strength:modifier}} damage, or 1d8 + {{strength:modifier}} if you hold no weapon or Shield. [UAPT]</description>
+			<description level="18">Your Unarmed Strike deals 1d8 + {{strength:modifier}} damage, or 1d10 + {{strength:modifier}} if you hold no weapon or Shield. [UAPT]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 3: Improvised Expert" type="Archetype Feature" source="Unearthed Arcana: Unpublished Playtest Options" id="ID_UAPT_ARCHETYPE_FEATURE_FIGHTER_BRAWLER_IMPROVISED_EXPERT">
+		<description>
+			<p>You are proficient with Improvised Weapons. When you finish a Long Rest, choose one property for one-handed Improvised Weapons (Light, or Thrown with range 20/60) and one for two-handed ones (Reach, or Thrown with range 10/30). They last until the end of your next Long Rest.</p>
+			<p class="indent">Whenever you attack with an Improvised Weapon, you can also use a mastery property for that attack: Sap, Slow, or Vex if it is one-handed, or Cleave, Push, or Topple if it is two-handed.</p>
+			<p><i>Source: Unearthed Arcana: Unpublished Playtest Options, Player’s Handbook Playtest 7, PDF p. 14</i></p>
+		</description>
+		<sheet alt="Improvised Expert">
+			<description>You are proficient with Improvised Weapons. After a Long Rest, pick Light or Thrown (20/60) for one-handed ones, and Reach or Thrown (10/30) for two-handed ones. Each attack can use one mastery: Sap, Slow, or Vex (one-handed); Cleave, Push, or Topple (two-handed). [UAPT]</description>
+			<description level="15">You are proficient with Improvised Weapons and add {{proficiency}} to their damage. Two-handed ones deal 1d12. After a Long Rest, pick Light or Thrown (20/60) for one-handed ones, and Reach or Thrown (10/30) for two-handed ones. Each attack can use two masteries: Sap, Slow, or Vex (one-handed); Cleave, Push, or Topple (two-handed). [UAPT]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 7: Grappling Expert" type="Archetype Feature" source="Unearthed Arcana: Unpublished Playtest Options" id="ID_UAPT_ARCHETYPE_FEATURE_FIGHTER_BRAWLER_GRAPPLING_EXPERT">
+		<description>
+			<p>You can make one Unarmed Strike as a Bonus Action, but only to Grapple or Shove.</p>
+			<p class="indent">At the start of each of your turns, you can deal 1d6 Bludgeoning damage to one creature Grappled by you.</p>
+			<p><i>Source: Unearthed Arcana: Unpublished Playtest Options, Player’s Handbook Playtest 7, PDF p. 14</i></p>
+		</description>
+		<sheet alt="Grappling Expert" action="Bonus Action">
+			<description>Make one Unarmed Strike using Grapple or Shove. At the start of each of your turns, deal 1d6 Bludgeoning damage to one creature Grappled by you. [UAPT]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 10: Dirty Fighting" type="Archetype Feature" source="Unearthed Arcana: Unpublished Playtest Options" id="ID_UAPT_ARCHETYPE_FEATURE_FIGHTER_BRAWLER_DIRTY_FIGHTING">
+		<description>
+			<p>Your attack rolls with Improvised Weapons and Unarmed Strikes have Advantage against a creature Grappled by you.</p>
+			<p><i>Source: Unearthed Arcana: Unpublished Playtest Options, Player’s Handbook Playtest 7, PDF p. 14</i></p>
+		</description>
+		<sheet alt="Dirty Fighting">
+			<description>You have Advantage on attack rolls with Improvised Weapons and Unarmed Strikes against a creature Grappled by you. [UAPT]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 15: Improvised Specialist" type="Archetype Feature" source="Unearthed Arcana: Unpublished Playtest Options" id="ID_UAPT_ARCHETYPE_FEATURE_FIGHTER_BRAWLER_IMPROVISED_SPECIALIST">
+		<description>
+			<p>When you hit with an Improvised Weapon, you can add your Proficiency Bonus to the damage, and your two-handed Improvised Weapons use a d12 for damage. Each attack can also use two mastery properties from Improvised Expert instead of one.</p>
+			<p><i>Source: Unearthed Arcana: Unpublished Playtest Options, Player’s Handbook Playtest 7, PDF p. 14</i></p>
+		</description>
+		<sheet display="false" />
+	</element>
+
+	<element name="Level 18: Unarmed Specialist" type="Archetype Feature" source="Unearthed Arcana: Unpublished Playtest Options" id="ID_UAPT_ARCHETYPE_FEATURE_FIGHTER_BRAWLER_UNARMED_SPECIALIST">
+		<description>
+			<p>Your Unarmed Strike’s damage die becomes a d8, or a d10 if you hold no weapon or Shield when you attack.</p>
+			<p><i>Source: Unearthed Arcana: Unpublished Playtest Options, Player’s Handbook Playtest 7, PDF p. 14</i></p>
+		</description>
+		<sheet display="false" />
+	</element>
+</elements>

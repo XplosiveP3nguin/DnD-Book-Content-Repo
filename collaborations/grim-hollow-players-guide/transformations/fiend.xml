@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Fiend Transformation</name>
+		<description>Personal-use content for Grim Hollow: The Players Guide. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Brand of the Slaver’s Leash" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_TRANSFORMATION_FIEND_BRAND_OF_THE_SLAVERS_LEASH">
+		<supports>GHPG Fiend Boon 2</supports>
+		<description>
+			<p>As an action, you lash out with a flaming whip at a creature you can see within 10 feet. It must make a Dexterity save against your Transformation Save DC. On a failure it takes 2d4 fire damage and is branded for 1 minute.</p>
+			<p class="indent">A leash of flame ties the branded creature to you, and it can’t use its movement to go more than 10 feet from you. On your turn, you can use a bonus action to drag it up to 10 feet in any direction.</p>
+			<p class="indent">You can use your reaction to stop anything that would take it out of range, such as <i>Misty Step</i> or an ally hauling it away. Magic that teleports several creatures, such as <i>Dimension Door</i>, still works for everyone except the branded creature.</p>
+			<p class="indent">The brand ends early if the creature is knocked unconscious, enters hallowed ground, is targeted by <i>Remove Curse</i>, or is more than 10 feet from you at the end of any turn.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 83</i></p>
+			<div class="reference"><div element="ID_PHB_SPELL_MISTY_STEP" /><div element="ID_PHB_SPELL_DIMENSION_DOOR" /><div element="ID_PHB_SPELL_REMOVE_CURSE" /></div>
+		</description>
+		<sheet action="Action">
+			<description>A creature you can see within 10 ft. makes a Dexterity save (your Transformation Save DC) or takes 2d4 fire damage and is branded for 1 minute: it can’t move more than 10 ft. from you. Bonus action: drag it up to 10 ft. Reaction: stop an effect that would take it out of range. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Infernal Sub-Contractor" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_TRANSFORMATION_FIEND_INFERNAL_SUB_CONTRACTOR">
+		<supports>GHPG Fiend Boon 3</supports>
+		<description>
+			<p>You can have the benefits of two Gifts of Damnation at once, and you can change your gifts when you finish a short rest instead of a long rest.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 83</i></p>
+		</description>
+		<sheet>
+			<description>You benefit from two Gifts of Damnation at once and can change them on a short rest. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Loophole" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_TRANSFORMATION_FIEND_LOOPHOLE">
+		<supports>GHPG Fiend Boon 4</supports>
+		<description>
+			<p>You know at once when a creature you encounter was summoned. As an action, you can try to seize a summoning spell from its caster, who must make a Wisdom save against your Transformation Save DC. On a failure, you control the spell and any creatures left from it as if you had cast it, and you take over concentration for the time remaining.</p>
+			<p class="indent">You can do this a number of times equal to your Charisma modifier (minimum of 1), and you regain all uses when you finish a long rest.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 83</i></p>
+		</description>
+		<sheet action="Action" usage="{{loophole:uses}}/Long Rest">
+			<description>You always recognize summoned creatures. The caster of a summoning spell makes a Wisdom save (your Transformation Save DC) or you take control of the spell, its creatures and its concentration. [GHPG]</description>
+		</sheet>
+		<rules>
+			<stat name="loophole:uses" value="charisma:modifier" bonus="base" />
+			<stat name="loophole:uses" value="1" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Fiend Transformation" type="Item" source="Grim Hollow: The Players Guide" id="ID_GHPG_ITEM_FIEND_TRANSFORMATION">
+		<description>
+			<p><i>Equip this item to pick these boons. It stays hidden from the inventory on the character sheet.</i></p>
+			<p class="indent">New boons for the Fiend transformation. The rest of it (its prerequisites, save DC, level 1 boons, flaws and other boons) is in <i>Grim Hollow: The Campaign Guide</i>, so track those by hand.</p>
+			<p class="indent">When you reach a transformation level, you can take the new boon of that level or a lower one in place of a Campaign Guide boon, if you meet its prerequisite. Leave the choice empty if you took a different boon.</p>
+			<div element="ID_GHPG_TRANSFORMATION_FIEND_BRAND_OF_THE_SLAVERS_LEASH" />
+			<div element="ID_GHPG_TRANSFORMATION_FIEND_INFERNAL_SUB_CONTRACTOR" />
+			<div element="ID_GHPG_TRANSFORMATION_FIEND_LOOPHOLE" />
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 83</i></p>
+		</description>
+		<setters>
+			<set name="keywords">Grim Hollow, transformation, fiend</set>
+			<set name="category">Additional Feature</set>
+			<set name="slot">misc</set>
+			<set name="inventory-hidden">true</set>
+		</setters>
+		<rules>
+			<select type="Racial Trait" name="Transformation Boon, Level 2 (Fiend)" supports="GHPG Fiend Boon 2" optional="true" />
+			<select type="Racial Trait" name="Transformation Boon, Level 3 (Fiend)" supports="GHPG Fiend Boon 2||GHPG Fiend Boon 3" optional="true" />
+			<select type="Racial Trait" name="Transformation Boon, Level 4 (Fiend)" supports="GHPG Fiend Boon 2||GHPG Fiend Boon 3||GHPG Fiend Boon 4" optional="true" />
+		</rules>
+	</element>
+</elements>

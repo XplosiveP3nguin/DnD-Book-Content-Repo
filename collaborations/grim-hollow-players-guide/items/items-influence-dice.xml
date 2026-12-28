@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Influence Dice</name>
+		<description>Personal-use content for Grim Hollow: The Players Guide. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Resolve Abilities" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_INFLUENCE_DICE_RESOLVE_ABILITIES">
+		<description>
+			<p>The party shares a pool of d6s called Resolve Dice. It starts at one die and holds up to six. The GM adds dice for good roleplaying of bonds, ideals and flaws, for acts of sacrifice, kindness or charity, and at key moments. Resolve Abilities can be paid for only from this pool.</p>
+			<p class="indent"><b><i>Hasty Recovery (1 die).</i></b> During a short or long rest, remove one condition or one level of exhaustion. If you must make a save during that rest, such as against disease or poison, you can roll the die and add it.</p>
+			<p class="indent"><b><i>Inner Strength (1 die).</i></b> Use a Resolve Die in place of a Hit Die, either to regain hit points on a short rest or for any other ability that costs a Hit Die.</p>
+			<p class="indent"><b><i>Final Push (2 dice).</i></b> Reroll a death save you failed.</p>
+			<p class="indent"><b><i>I’ve Just the Thing (any number).</i></b> Roll the dice and at once gain a single item worth no more than twice the total in gold pieces.</p>
+			<p class="indent"><b><i>Blaze of Glory (6 dice).</i></b> For one round, everyone in the party has advantage on all rolls and resistance to all damage, and deals double damage.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 145</i></p>
+		</description>
+		<sheet>
+			<description>Spend the party’s Resolve Dice (d6s, up to 6). Hasty Recovery (1, during a rest): remove a condition or one exhaustion level. Inner Strength (1): use in place of a Hit Die. Final Push (2): reroll a failed death save. I’ve Just the Thing (any): gain an item worth up to twice the roll in gp. Blaze of Glory (6): for one round, the party has advantage on all rolls, resistance to all damage and double damage. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Neutral Abilities" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_INFLUENCE_DICE_NEUTRAL_ABILITIES">
+		<description>
+			<p>These can be paid for from either pool, so the party uses Resolve Dice and the GM uses Beast Dice.</p>
+			<p class="indent"><b><i>Minor Fate (1 die).</i></b> Roll it and add it to one attack roll, ability check or saving throw.</p>
+			<p class="indent"><b><i>Bolster (2 dice).</i></b> Roll them and raise a creature’s hit point maximum by the total for eight hours.</p>
+			<p class="indent"><b><i>Brutal Strike (2 dice).</i></b> When an attack roll hits a creature, the attacker also makes it bleeding, dazed, prone or stunned for one round.</p>
+			<p class="indent"><b><i>Magical Flux (spell level + 1 dice).</i></b> Copy the effects of a spell whose level is no higher than your proficiency bonus. Cantrips count as 1st-level spells.</p>
+			<p class="indent"><b><i>Stroke of Luck (2 dice).</i></b> Make a small change to the surroundings, such as adding a minor item or feature, moving an object five feet, or slightly altering the weather or light.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 146</i></p>
+		</description>
+		<sheet>
+			<description>Spend the party’s Resolve Dice. Minor Fate (1): add the roll to one attack, check or save. Bolster (2): raise a creature’s HP maximum by the roll for 8 hours. Brutal Strike (2): on a hit, the target is also bleeding, dazed, prone or stunned for one round. Magical Flux (spell level + 1): mimic a spell of a level up to {{proficiency}}. Stroke of Luck (2): make a minor change to the environment. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Influence Dice (Resolve Pool)" type="Item" source="Grim Hollow: The Players Guide" id="ID_GHPG_ITEM_INFLUENCE_DICE">
+		<description>
+			<p><i>Equip this item if your table uses Influence dice, to put the players’ options on your character sheet. It stays hidden from the inventory.</i></p>
+			<p class="indent">The dice belong to the whole party, so track the pool at the table. The GM’s Beast Dice, Beast Abilities and Dark Bargains aren’t included.</p>
+			<div element="ID_GHPG_INFLUENCE_DICE_RESOLVE_ABILITIES" />
+			<div element="ID_GHPG_INFLUENCE_DICE_NEUTRAL_ABILITIES" />
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 144</i></p>
+		</description>
+		<setters>
+			<set name="keywords">Grim Hollow, resolve, influence dice</set>
+			<set name="category">Additional Feature</set>
+			<set name="slot">misc</set>
+			<set name="inventory-hidden">true</set>
+		</setters>
+		<rules>
+			<grant type="Racial Trait" id="ID_GHPG_INFLUENCE_DICE_RESOLVE_ABILITIES" />
+			<grant type="Racial Trait" id="ID_GHPG_INFLUENCE_DICE_NEUTRAL_ABILITIES" />
+		</rules>
+	</element>
+</elements>

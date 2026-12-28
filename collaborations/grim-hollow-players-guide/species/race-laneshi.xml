@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Laneshi</name>
+		<description>Personal-use content for Grim Hollow: The Players Guide. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Laneshi" type="Language" source="Grim Hollow: The Players Guide" id="ID_GHPG_LANGUAGE_LANESHI">
+		<supports>Exotic</supports>
+		<description>
+			<p>Spoken by the laneshi of the Llana’Shi Empire.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 13</i></p>
+		</description>
+		<setters>
+			<set name="exotic">true</set>
+			<set name="speakers">The laneshi of the Llana’Shi Empire</set>
+		</setters>
+	</element>
+
+	<element name="Laneshi" type="Race" source="Grim Hollow: The Players Guide" id="ID_GHPG_RACE_LANESHI">
+		<description>
+			<p class="flavor">Your people rule a deep-sea empire where the living and the dead each have their appointed place.</p>
+			<p class="indent"><b><i>Ability Score Increase.</i></b> +1 Strength, +1 Wisdom.</p>
+			<p class="indent"><b><i>Age.</i></b> Adult at around 14, with a lifespan of up to 150 years.</p>
+			<p class="indent"><b><i>Alignment.</i></b> Strongly lawful, with no lean toward good or evil.</p>
+			<p class="indent"><b><i>Size.</i></b> Built much like humans. You are Medium.</p>
+			<p class="indent"><b><i>Speed.</i></b> 30 feet walking and 30 feet swimming.</p>
+			<p class="indent"><b><i>Darkvision.</i></b> 60 feet.</p>
+			<p class="indent"><b><i>Languages.</i></b> Laneshi and one other language you choose.</p>
+			<p class="indent"><b><i>Subrace.</i></b> Your caste is your subrace: Laneshi Warrior or Laneshi Mystic.</p>
+			<div element="ID_GHPG_RACIAL_TRAIT_LANESHI_AMPHIBIOUS" />
+			<div element="ID_GHPG_RACIAL_TRAIT_LANESHI_BEAST_WHISPERERS" />
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 12</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="strength" value="1" requirements="!(ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI||ID_INTERNAL_GRANTS_BACKGROUND_ASI)" />
+			<stat name="wisdom" value="1" requirements="!(ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI||ID_INTERNAL_GRANTS_BACKGROUND_ASI)" />
+			<select type="Ability Score Improvement" name="Custom Ability Score Improvement +1 (Laneshi)" supports="Custom Ability Score Increase 1" number="2" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI,!ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<stat name="innate speed" value="30" bonus="base" />
+			<grant type="Size" id="ID_SIZE_MEDIUM" />
+			<stat name="innate speed:swim" value="30" bonus="base" />
+			<grant type="Vision" id="ID_VISION_DARKVISION" />
+			<grant type="Language" id="ID_GHPG_LANGUAGE_LANESHI" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<select type="Language" name="Language (Laneshi)" supports="Standard||Exotic" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<select type="Language" name="Customized Language (Laneshi)" supports="Custom Race Language" number="2" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<grant type="Racial Trait" id="ID_GHPG_RACIAL_TRAIT_LANESHI_AMPHIBIOUS" />
+			<grant type="Racial Trait" id="ID_GHPG_RACIAL_TRAIT_LANESHI_BEAST_WHISPERERS" />
+			<select type="Sub Race" name="Laneshi Subrace" supports="Laneshi" />
+		</rules>
+	</element>
+
+	<element name="Amphibious" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_RACIAL_TRAIT_LANESHI_AMPHIBIOUS">
+		<description>
+			<p>You breathe air and water equally well.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 13</i></p>
+		</description>
+		<sheet>
+			<description>You can breathe air and water. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Beast Whisperers" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_RACIAL_TRAIT_LANESHI_BEAST_WHISPERERS">
+		<description>
+			<p>You know <i>speak with animals</i> and can cast it once per long rest with this trait.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 13</i></p>
+			<div class="reference"><div element="ID_PHB_SPELL_SPEAK_WITH_ANIMALS" /></div>
+		</description>
+		<sheet usage="1/Long Rest">
+			<description>Cast speak with animals. [GHPG]</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_PHB_SPELL_SPEAK_WITH_ANIMALS" />
+		</rules>
+	</element>
+
+	<element name="Laneshi Warrior" type="Sub Race" source="Grim Hollow: The Players Guide" id="ID_GHPG_SUB_RACE_LANESHI_WARRIOR">
+		<supports>Laneshi</supports>
+		<description>
+			<p>The warrior caste fights, farms, rules and raises the young.</p>
+			<p class="indent"><b><i>Ability Score Increase.</i></b> A further +1 Strength (+2 in total).</p>
+			<div element="ID_GHPG_RACIAL_TRAIT_LANESHI_WARRIOR_SKIRMISH_TACTICS" />
+			<div element="ID_GHPG_RACIAL_TRAIT_LANESHI_WARRIOR_LANESHI_WEAPON_TRAINING" />
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 13</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="strength" value="1" requirements="!(ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI||ID_INTERNAL_GRANTS_BACKGROUND_ASI)" />
+			<select type="Ability Score Improvement" name="Custom Ability Score Improvement +1 (Laneshi Warrior)" supports="Custom Ability Score Increase 1" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI,!ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<grant type="Racial Trait" id="ID_GHPG_RACIAL_TRAIT_LANESHI_WARRIOR_SKIRMISH_TACTICS" />
+			<grant type="Racial Trait" id="ID_GHPG_RACIAL_TRAIT_LANESHI_WARRIOR_LANESHI_WEAPON_TRAINING" />
+		</rules>
+	</element>
+
+	<element name="Skirmish Tactics" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_RACIAL_TRAIT_LANESHI_WARRIOR_SKIRMISH_TACTICS">
+		<description>
+			<p>On a turn when you hit a hostile creature with a weapon attack, you can Disengage as a bonus action before that turn ends.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 13</i></p>
+		</description>
+		<sheet action="Bonus Action">
+			<description>After you hit a hostile creature with a weapon attack this turn, take the Disengage action. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Laneshi Weapon Training" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_RACIAL_TRAIT_LANESHI_WARRIOR_LANESHI_WEAPON_TRAINING">
+		<description>
+			<p>You are proficient with spears, tridents, javelins and light armor, and in the Animal Handling skill.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 13</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_WEAPON_PROFICIENCY_SPEAR" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_PROFICIENCY" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_WEAPON_PROFICIENCY_TRIDENT" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_PROFICIENCY" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_WEAPON_PROFICIENCY_JAVELIN" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_PROFICIENCY" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_ARMOR_PROFICIENCY_LIGHT_ARMOR" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_PROFICIENCY" />
+			<select type="Proficiency" name="Weapon or Tool (Laneshi Weapon Training)" supports="Weapon||Tool" number="4" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_PROFICIENCY" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_ANIMALHANDLING" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_PROFICIENCY" />
+			<select type="Proficiency" name="Skill Proficiency (Laneshi Weapon Training)" supports="Skill" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_PROFICIENCY" />
+		</rules>
+	</element>
+
+	<element name="Laneshi Mystic" type="Sub Race" source="Grim Hollow: The Players Guide" id="ID_GHPG_SUB_RACE_LANESHI_MYSTIC">
+		<supports>Laneshi</supports>
+		<description>
+			<p>You were born first of a pair, and your sacrificed twin’s soul lives on inside your body.</p>
+			<p class="indent"><b><i>Ability Score Increase.</i></b> A further +1 Wisdom (+2 in total).</p>
+			<div element="ID_GHPG_RACIAL_TRAIT_LANESHI_MYSTIC_DUALITY_OF_SPIRIT" />
+			<div element="ID_GHPG_RACIAL_TRAIT_LANESHI_MYSTIC_LANESHI_MAGIC" />
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 13</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="wisdom" value="1" requirements="!(ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI||ID_INTERNAL_GRANTS_BACKGROUND_ASI)" />
+			<select type="Ability Score Improvement" name="Custom Ability Score Improvement +1 (Laneshi Mystic)" supports="Custom Ability Score Increase 1" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI,!ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<grant type="Racial Trait" id="ID_GHPG_RACIAL_TRAIT_LANESHI_MYSTIC_DUALITY_OF_SPIRIT" />
+			<grant type="Racial Trait" id="ID_GHPG_RACIAL_TRAIT_LANESHI_MYSTIC_LANESHI_MAGIC" />
+		</rules>
+	</element>
+
+	<element name="Duality of Spirit" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_RACIAL_TRAIT_LANESHI_MYSTIC_DUALITY_OF_SPIRIT">
+		<description>
+			<p>You have resistance to psychic damage and advantage on Intelligence, Wisdom and Charisma saves against magic.</p>
+			<p class="indent">The first time this trait comes into play after each long rest, make a DC 12 Wisdom save. If you fail, your twin struggles for control and you are stunned until the end of your next turn.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 13</i></p>
+		</description>
+		<sheet>
+			<description>Advantage on Intelligence, Wisdom and Charisma saves against magic. First time this trait applies after a long rest: DC 12 Wisdom save or be stunned until the end of your next turn. [GHPG]</description>
+		</sheet>
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_PSYCHIC" />
+		</rules>
+	</element>
+
+	<element name="Laneshi Magic" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_RACIAL_TRAIT_LANESHI_MYSTIC_LANESHI_MAGIC">
+		<description>
+			<p>You know one necromancy cantrip of your choice, and a second from 5th level. You cast them with Wisdom.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 13</i></p>
+		</description>
+		<sheet>
+			<description>Wisdom is your spellcasting ability for your Laneshi Magic cantrips. [GHPG]</description>
+		</sheet>
+		<rules>
+			<select type="Spell" name="Necromancy Cantrip (Laneshi Magic)" supports="0,Necromancy" />
+			<select type="Spell" name="Necromancy Cantrip, 5th Level (Laneshi Magic)" supports="0,Necromancy" level="5" />
+		</rules>
+	</element>
+</elements>

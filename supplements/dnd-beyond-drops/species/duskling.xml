@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Duskling</name>
+		<description>Personal-use content for D&amp;D Beyond Drops. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Duskling" type="Race" source="D&amp;D Beyond Drops" id="ID_DROPS_RACE_DUSKLING">
+		<description>
+			<p>Fey folk who left the Feywild for the forests of other planes and still carry its magic inside them. Many travel in herding bands, and their young learn to use their gift through daring games.</p>
+			<p class="indent"><b><i>Creature Type:</i></b> Fey</p>
+			<p class="indent"><b><i>Size:</i></b> Medium (about 5–6 feet tall)</p>
+			<p class="indent"><b><i>Speed:</i></b> 30 feet</p>
+			<div element="ID_DROPS_RACIAL_TRAIT_DUSKLING_DARKVISION" />
+			<div element="ID_DROPS_RACIAL_TRAIT_DUSKLING_ENHANCED_JUMP" />
+			<div element="ID_DROPS_RACIAL_TRAIT_DUSKLING_INNER_MAGIC" />
+			<p><i>Source: D&amp;D Beyond Drops, D&amp;D Beyond page</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Improvement Option (Duskling)" supports="Custom Ability Score Improvement Option" requirements="!ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<grant type="Size" id="ID_SIZE_MEDIUM" />
+			<stat name="innate speed" value="30" bonus="base" />
+			<grant type="Language" id="ID_LANGUAGE_COMMON" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<select type="Language" name="Language (Duskling)" supports="Standard" number="2" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<select type="Language" name="Customized Language (Duskling)" supports="Custom Race Language" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" number="3" />
+			<grant type="Racial Trait" id="ID_INTERNAL_RACIAL_TRAIT_TYPE_FEY" />
+			<grant type="Racial Trait" id="ID_DROPS_RACIAL_TRAIT_DUSKLING_DARKVISION" />
+			<grant type="Racial Trait" id="ID_DROPS_RACIAL_TRAIT_DUSKLING_ENHANCED_JUMP" />
+			<grant type="Racial Trait" id="ID_DROPS_RACIAL_TRAIT_DUSKLING_INNER_MAGIC" />
+		</rules>
+	</element>
+
+	<element name="Darkvision" type="Racial Trait" source="D&amp;D Beyond Drops" id="ID_DROPS_RACIAL_TRAIT_DUSKLING_DARKVISION">
+		<description>
+			<p>You have Darkvision out to 60 feet.</p>
+			<p><i>Source: D&amp;D Beyond Drops, D&amp;D Beyond page</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Vision" id="ID_VISION_DARKVISION" />
+		</rules>
+	</element>
+
+	<element name="Enhanced Jump" type="Racial Trait" source="D&amp;D Beyond Drops" id="ID_DROPS_RACIAL_TRAIT_DUSKLING_ENHANCED_JUMP">
+		<description>
+			<p>With a running start, your High Jump is 2 feet higher and your Long Jump 10 feet longer.</p>
+			<p><i>Source: D&amp;D Beyond Drops, D&amp;D Beyond page</i></p>
+		</description>
+		<sheet>
+			<description>Running High Jumps are 2 ft. higher and running Long Jumps 10 ft. longer. [DROPS]</description>
+		</sheet>
+	</element>
+
+	<element name="Inner Magic" type="Racial Trait" source="D&amp;D Beyond Drops" id="ID_DROPS_RACIAL_TRAIT_DUSKLING_INNER_MAGIC">
+		<description>
+			<p>When you finish a Long Rest, choose one of these benefits. It lasts until you choose another. As a Bonus Action you can switch to a different one, a number of times equal to your Proficiency Bonus per Long Rest.</p>
+			<p class="indent"><b><i>Ardor.</i></b> You have Advantage on Charisma checks and on saves to avoid or end the Frightened condition.</p>
+			<p class="indent"><b><i>Mobility.</i></b> Your Speed is 10 feet faster, and climbing and swimming cost you no extra movement.</p>
+			<p class="indent"><b><i>Vigor.</i></b> You gain Temporary Hit Points equal to your Proficiency Bonus, and you have Advantage on Strength (Athletics) and Dexterity (Acrobatics) checks.</p>
+			<p><i>Source: D&amp;D Beyond Drops, D&amp;D Beyond page</i></p>
+		</description>
+		<sheet action="Bonus Action" usage="{{proficiency}}/Long Rest">
+			<description>Switch your Inner Magic to a different benefit. After a Long Rest you can choose freely. [DROPS]</description>
+		</sheet>
+		<rules>
+			<select type="Racial Trait" name="Inner Magic" supports="ID_DROPS_RACIAL_TRAIT_DUSKLING_INNER_MAGIC_ARDOR|ID_DROPS_RACIAL_TRAIT_DUSKLING_INNER_MAGIC_MOBILITY|ID_DROPS_RACIAL_TRAIT_DUSKLING_INNER_MAGIC_VIGOR" />
+		</rules>
+	</element>
+
+	<element name="Ardor" type="Racial Trait" source="D&amp;D Beyond Drops" id="ID_DROPS_RACIAL_TRAIT_DUSKLING_INNER_MAGIC_ARDOR">
+		<compendium display="false" />
+		<description>
+			<p>You have Advantage on Charisma checks and on saves to avoid or end the Frightened condition.</p>
+			<p><i>Source: D&amp;D Beyond Drops, D&amp;D Beyond page</i></p>
+		</description>
+		<sheet alt="Inner Magic: Ardor">
+			<description>You have Advantage on Charisma checks and on saves to avoid or end the Frightened condition. [DROPS]</description>
+		</sheet>
+	</element>
+
+	<element name="Mobility" type="Racial Trait" source="D&amp;D Beyond Drops" id="ID_DROPS_RACIAL_TRAIT_DUSKLING_INNER_MAGIC_MOBILITY">
+		<compendium display="false" />
+		<description>
+			<p>Your Speed is 10 feet faster, and climbing and swimming cost you no extra movement.</p>
+			<p><i>Source: D&amp;D Beyond Drops, D&amp;D Beyond page</i></p>
+		</description>
+		<sheet alt="Inner Magic: Mobility">
+			<description>Your Speed is 10 feet faster, and climbing and swimming cost you no extra movement. [DROPS]</description>
+		</sheet>
+		<rules>
+			<stat name="speed" value="10" />
+		</rules>
+	</element>
+
+	<element name="Vigor" type="Racial Trait" source="D&amp;D Beyond Drops" id="ID_DROPS_RACIAL_TRAIT_DUSKLING_INNER_MAGIC_VIGOR">
+		<compendium display="false" />
+		<description>
+			<p>When you choose this, you gain Temporary Hit Points equal to your Proficiency Bonus. You have Advantage on Strength (Athletics) and Dexterity (Acrobatics) checks.</p>
+			<p><i>Source: D&amp;D Beyond Drops, D&amp;D Beyond page</i></p>
+		</description>
+		<sheet alt="Inner Magic: Vigor">
+			<description>When you choose this, you gain Temporary Hit Points equal to your Proficiency Bonus. You have Advantage on Strength (Athletics) and Dexterity (Acrobatics) checks. [DROPS]</description>
+		</sheet>
+	</element>
+</elements>

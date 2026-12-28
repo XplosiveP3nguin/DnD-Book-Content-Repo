@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Companions</name>
+		<description>Personal-use content for Unearthed Arcana 2025: Subclasses Update. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Zombie" type="Companion" source="Unearthed Arcana 2025: Subclasses Update" id="ID_UA25SUB_COMPANION_ZOMBIE">
+		<compendium display="false" />
+		<description>
+			<p><i>Source: Unearthed Arcana 2025: Subclasses Update, PDF p. 5</i></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">Undead</set>
+			<set name="alignment">Neutral Evil</set>
+			<set name="ac">8</set>
+			<set name="hp">15 (2d8 + 6)</set>
+			<set name="speed">20 ft.</set>
+			<set name="strength">13</set>
+			<set name="dexterity">6</set>
+			<set name="constitution">16</set>
+			<set name="intelligence">3</set>
+			<set name="wisdom">6</set>
+			<set name="charisma">5</set>
+			<set name="immunities">Poison</set>
+			<set name="conditionImmunities">Exhaustion, Poisoned</set>
+			<set name="senses">Darkvision 60 ft.; Passive Perception 8</set>
+			<set name="languages">Understands Common plus one other language but can’t speak</set>
+			<set name="challenge">1/4</set>
+			<set name="traits">ID_UA25SUB_COMPANION_TRAIT_ZOMBIE_UNDEAD_FORTITUDE</set>
+			<set name="actions">ID_UA25SUB_COMPANION_ACTION_ZOMBIE_SLAM</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="8" bonus="base" />
+			<stat name="companion:hp:max" value="15" bonus="base" />
+			<stat name="companion:speed" value="20" bonus="base" />
+			<grant type="Companion Trait" id="ID_UA25SUB_COMPANION_TRAIT_ZOMBIE_UNDEAD_FORTITUDE" />
+		</rules>
+	</element>
+
+	<element name="Undead Fortitude" type="Companion Trait" source="Unearthed Arcana 2025: Subclasses Update" id="ID_UA25SUB_COMPANION_TRAIT_ZOMBIE_UNDEAD_FORTITUDE">
+		<compendium display="false" />
+		<description>
+			<p>When damage would drop it to 0 Hit Points, it makes a Constitution save (DC 5 + the damage taken), dropping to 1 Hit Point instead on a success. Radiant damage and Critical Hits don’t allow this save.</p>
+			<p><i>Source: Unearthed Arcana 2025: Subclasses Update, PDF p. 5</i></p>
+		</description>
+		<sheet>
+			<description>When damage would drop it to 0 Hit Points, it makes a Constitution save (DC 5 + the damage taken), dropping to 1 Hit Point instead on a success. Radiant damage and Critical Hits don’t allow this save. [UA25SUB]</description>
+		</sheet>
+	</element>
+
+	<element name="Slam" type="Companion Action" source="Unearthed Arcana 2025: Subclasses Update" id="ID_UA25SUB_COMPANION_ACTION_ZOMBIE_SLAM">
+		<compendium display="false" />
+		<description>
+			<p>Melee Attack Roll: +3, reach 5 ft. Hit: 5 (1d8 + 1) Bludgeoning damage.</p>
+			<p><i>Source: Unearthed Arcana 2025: Subclasses Update, PDF p. 5</i></p>
+		</description>
+		<sheet>
+			<description>Melee Attack Roll: +3, reach 5 ft. Hit: 5 (1d8 + 1) Bludgeoning damage. [UA25SUB]</description>
+		</sheet>
+	</element>
+</elements>

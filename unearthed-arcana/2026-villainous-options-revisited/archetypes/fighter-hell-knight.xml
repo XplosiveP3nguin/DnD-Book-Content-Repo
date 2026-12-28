@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Hell Knight</name>
+		<description>Personal-use content for Unearthed Arcana 2026: Villainous Options Revisited. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Hell Knight" type="Archetype" source="Unearthed Arcana 2026: Villainous Options Revisited" id="ID_UA26VOR_ARCHETYPE_FIGHTER_HELL_KNIGHT">
+		<supports>Fighter Subclass</supports>
+		<description>
+			<p class="flavor">Inflict Hellish Wounds and Damn Enemies</p>
+			<p class="indent">You fight with hellfire and the methods of the Nine Hells, in service to an archdevil, night hag or other fiend. Both sides expect to profit from the deal.</p>
+			<div element="ID_UA26VOR_ARCHETYPE_FEATURE_FIGHTER_HELL_KNIGHT_DIABOLICAL_GIFT" />
+			<div element="ID_UA26VOR_ARCHETYPE_FEATURE_FIGHTER_HELL_KNIGHT_HELL_FORGED_WEAPON" />
+			<div element="ID_UA26VOR_ARCHETYPE_FEATURE_FIGHTER_HELL_KNIGHT_INFERNAL_WOUND" />
+			<div element="ID_UA26VOR_ARCHETYPE_FEATURE_FIGHTER_HELL_KNIGHT_ADVANCED_WOUNDS" />
+			<div element="ID_UA26VOR_ARCHETYPE_FEATURE_FIGHTER_HELL_KNIGHT_INFERNAL_EQUIPMENT" />
+			<div element="ID_UA26VOR_ARCHETYPE_FEATURE_FIGHTER_HELL_KNIGHT_HELLFIRE_SURGE" />
+			<div element="ID_UA26VOR_ARCHETYPE_FEATURE_FIGHTER_HELL_KNIGHT_DEVILS_MISFORTUNE" />
+			<div element="ID_UA26VOR_ARCHETYPE_FEATURE_FIGHTER_HELL_KNIGHT_INFERNAL_BARGAIN" />
+			<p><i>Source: Unearthed Arcana 2026: Villainous Options Revisited, PDF p. 4</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_UA26VOR_ARCHETYPE_FEATURE_FIGHTER_HELL_KNIGHT_DIABOLICAL_GIFT" level="3" />
+			<grant type="Archetype Feature" id="ID_UA26VOR_ARCHETYPE_FEATURE_FIGHTER_HELL_KNIGHT_HELL_FORGED_WEAPON" level="3" />
+			<grant type="Archetype Feature" id="ID_UA26VOR_ARCHETYPE_FEATURE_FIGHTER_HELL_KNIGHT_INFERNAL_WOUND" level="3" />
+			<grant type="Archetype Feature" id="ID_UA26VOR_ARCHETYPE_FEATURE_FIGHTER_HELL_KNIGHT_ADVANCED_WOUNDS" level="7" />
+			<grant type="Archetype Feature" id="ID_UA26VOR_ARCHETYPE_FEATURE_FIGHTER_HELL_KNIGHT_INFERNAL_EQUIPMENT" level="7" />
+			<grant type="Archetype Feature" id="ID_UA26VOR_ARCHETYPE_FEATURE_FIGHTER_HELL_KNIGHT_HELLFIRE_SURGE" level="10" />
+			<grant type="Archetype Feature" id="ID_UA26VOR_ARCHETYPE_FEATURE_FIGHTER_HELL_KNIGHT_DEVILS_MISFORTUNE" level="15" />
+			<grant type="Archetype Feature" id="ID_UA26VOR_ARCHETYPE_FEATURE_FIGHTER_HELL_KNIGHT_INFERNAL_BARGAIN" level="18" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Diabolical Gift" type="Archetype Feature" source="Unearthed Arcana 2026: Villainous Options Revisited" id="ID_UA26VOR_ARCHETYPE_FEATURE_FIGHTER_HELL_KNIGHT_DIABOLICAL_GIFT">
+		<description>
+			<p>You gain these benefits.</p>
+			<p class="indent"><b><i>Devil’s Sight.</i></b> Out to 120 feet, you see normally in Dim Light and in Darkness, magical or not.</p>
+			<p class="indent"><b><i>Devil’s Talents.</i></b> You know Infernal, or one other language of your choice if you already know it. You are also proficient in one of these skills of your choice: Deception, Performance, or Sleight of Hand.</p>
+			<p><i>Source: Unearthed Arcana 2026: Villainous Options Revisited, PDF p. 4</i></p>
+		</description>
+		<sheet alt="Diabolical Gift">
+			<description>You see normally in Dim Light and Darkness, magical or not, within 120 ft. [UA26VOR]</description>
+		</sheet>
+		<rules>
+			<grant type="Language" id="ID_LANGUAGE_INFERNAL" />
+			<select type="Language" name="Language (Diabolical Gift, if you already know Infernal)" supports="Standard||Exotic" optional="true" />
+			<select type="Proficiency" name="Skill (Diabolical Gift)" supports="ID_PROFICIENCY_SKILL_DECEPTION|ID_PROFICIENCY_SKILL_PERFORMANCE|ID_PROFICIENCY_SKILL_SLEIGHTOFHAND" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Hell-Forged Weapon" type="Archetype Feature" source="Unearthed Arcana 2026: Villainous Options Revisited" id="ID_UA26VOR_ARCHETYPE_FEATURE_FIGHTER_HELL_KNIGHT_HELL_FORGED_WEAPON">
+		<description>
+			<p>When you take the Attack action, you can wreathe each weapon you hold in hellfire, turning it into a Hell-Forged Weapon. Choose Cold, Fire, or Necrotic as you do so. While you wield it, it sheds Dim Light in a 5-foot radius, and its damage can be of the chosen type or its normal type.</p>
+			<p class="indent">A weapon stays Hell-Forged until you use this feature again, you fall Unconscious, it spends 1 minute or more over 5 feet away from you, or you end the effect (no action).</p>
+			<p><i>Source: Unearthed Arcana 2026: Villainous Options Revisited, PDF p. 4</i></p>
+		</description>
+		<sheet alt="Hell-Forged Weapon">
+			<description>When you take the Attack action, turn each weapon you hold into a Hell-Forged Weapon. It sheds Dim Light 5 ft. and can deal Cold, Fire, or Necrotic damage (choose when imbuing) instead of its normal type. It lasts until you reuse this, fall Unconscious, end it, or the weapon is over 5 ft. away for 1 minute. [UA26VOR]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 3: Infernal Wound" type="Archetype Feature" source="Unearthed Arcana 2026: Villainous Options Revisited" id="ID_UA26VOR_ARCHETYPE_FEATURE_FIGHTER_HELL_KNIGHT_INFERNAL_WOUND">
+		<description>
+			<p>Your Hell-Forged Weapon can leave infernal wounds, using your Infernal Wound Die, a d6.</p>
+			<p class="indent">When you hit a creature with the weapon, you can roll the die and deal that much extra damage of the type you chose when imbuing the weapon. The creature also gains an infernal wound if it has none.</p>
+			<p class="indent">A wounded creature takes damage of that type equal to one roll of your Infernal Wound Die at the start of each of its turns. The wound closes after 1 minute, when the creature regains Hit Points, or when the creature or someone within 5 feet of it takes an action to stanch it.</p>
+			<p class="indent">You can do this a number of times equal to your Constitution modifier (minimum once) per Short or Long Rest.</p>
+			<p><i>Source: Unearthed Arcana 2026: Villainous Options Revisited, PDF p. 4</i></p>
+		</description>
+		<sheet alt="Infernal Wound" usage="{{infernal wound:uses}}/Short Rest">
+			<description>When you hit with a Hell-Forged Weapon, deal +1d{{infernal wound:die}} damage of its imbued type and give an infernal wound: 1d{{infernal wound:die}} damage of that type at the start of each of the target’s turns. Lasts 1 minute, until it regains HP, or until it or a creature within 5 ft. takes an action to stanch it. [UA26VOR]</description>
+		</sheet>
+		<rules>
+			<stat name="infernal wound:die" value="6" bonus="base" />
+			<stat name="infernal wound:uses" value="1" bonus="base" />
+			<stat name="infernal wound:uses" value="constitution:modifier" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Level 7: Advanced Wounds" type="Archetype Feature" source="Unearthed Arcana 2026: Villainous Options Revisited" id="ID_UA26VOR_ARCHETYPE_FEATURE_FIGHTER_HELL_KNIGHT_ADVANCED_WOUNDS">
+		<description>
+			<p>When you roll your Infernal Wound Die, you can also apply one of these effects, then not again until your next turn starts. On a 6, the effect gains its Devil’s Luck addition.</p>
+			<p class="indent"><b><i>Purulence of Minauros.</i></b> Acidic pus bursts from the wound. The target is Poisoned until its next turn ends, and each enemy in a 5-foot Emanation from it takes Acid damage equal to your Constitution modifier. <i>Devil’s Luck:</i> creatures that take this damage also have a −1 penalty to AC until your next turn ends.</p>
+			<p class="indent"><b><i>Rupture of Cania.</i></b> Arcane energy tears the wound open. The target takes Force damage equal to your Constitution modifier. <i>Devil’s Luck:</i> it also subtracts 1d6 from the next save it makes before your next turn ends.</p>
+			<p class="indent"><b><i>Stygian Gangrene.</i></b> Infernal frost creeps out of the wound. The target takes Cold damage equal to your Constitution modifier and can’t take Reactions until its next turn starts. <i>Devil’s Luck:</i> its Speed is also halved until its next turn ends.</p>
+			<p><i>Source: Unearthed Arcana 2026: Villainous Options Revisited, PDF p. 4</i></p>
+		</description>
+		<sheet alt="Advanced Wounds" usage="1/Turn">
+			<description>When you roll your Infernal Wound Die, apply one effect (parts in brackets only on a 6). Purulence: enemies in a 5-ft. Emanation from the target take {{constitution:modifier}} Acid damage and the target is Poisoned until the end of its next turn [damaged creatures: −1 AC until the end of your next turn]. Rupture: {{constitution:modifier}} Force damage [−1d6 on its next save before the end of your next turn]. Gangrene: {{constitution:modifier}} Cold damage and no Reactions until the start of its next turn [Speed halved until the end of its next turn]. Recharges at the start of your next turn. [UA26VOR]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 7: Infernal Equipment" type="Archetype Feature" source="Unearthed Arcana 2026: Villainous Options Revisited" id="ID_UA26VOR_ARCHETYPE_FEATURE_FIGHTER_HELL_KNIGHT_INFERNAL_EQUIPMENT">
+		<description>
+			<p>Your gear takes on the nature of arms forged in Avernus.</p>
+			<p class="indent"><b><i>Infernal Resilience.</i></b> When you finish a Short or Long Rest, choose Cold, Fire, or Necrotic. You have Resistance to that damage type while you wear Heavy armor or wield a Shield, until you choose again.</p>
+			<p class="indent"><b><i>Unholy Power.</i></b> You can treat a 1 on your Infernal Wound Die as a 6.</p>
+			<p><i>Source: Unearthed Arcana 2026: Villainous Options Revisited, PDF p. 5</i></p>
+		</description>
+		<sheet alt="Infernal Equipment">
+			<description>After a Short or Long Rest, choose Cold, Fire, or Necrotic: you resist it while wearing Heavy armor or wielding a Shield. Treat a 1 on your Infernal Wound Die as a 6. [UA26VOR]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 10: Hellfire Surge" type="Archetype Feature" source="Unearthed Arcana 2026: Villainous Options Revisited" id="ID_UA26VOR_ARCHETYPE_FEATURE_FIGHTER_HELL_KNIGHT_HELLFIRE_SURGE">
+		<description>
+			<p>Using Action Surge while you hold a Hell-Forged Weapon makes hellfire erupt around you in a 20-foot Emanation until your next turn ends. A creature with an infernal wound that starts its turn there takes damage equal to two rolls of your Infernal Wound Die, not one.</p>
+			<p><i>Source: Unearthed Arcana 2026: Villainous Options Revisited, PDF p. 5</i></p>
+		</description>
+		<sheet alt="Hellfire Surge">
+			<description>When you use Action Surge while holding a Hell-Forged Weapon, a 20-ft. Emanation of hellfire lasts until the end of your next turn. Creatures that start their turn there take two rolls of infernal wound damage instead of one. [UA26VOR]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 15: Devil’s Misfortune" type="Archetype Feature" source="Unearthed Arcana 2026: Villainous Options Revisited" id="ID_UA26VOR_ARCHETYPE_FEATURE_FIGHTER_HELL_KNIGHT_DEVILS_MISFORTUNE">
+		<description>
+			<p>You can take a Reaction when an attack roll by a creature with an infernal wound hits you. Roll your Infernal Wound Die and subtract the result from the damage. Each time you roll a 6, roll again and add it, up to three rolls in total.</p>
+			<p class="indent">If the attack is a Critical Hit, it also becomes a normal hit.</p>
+			<p><i>Source: Unearthed Arcana 2026: Villainous Options Revisited, PDF p. 5</i></p>
+		</description>
+		<sheet alt="Devil’s Misfortune" action="Reaction">
+			<description>When a creature with an infernal wound hits you, reduce the damage by 1d{{infernal wound:die}}. On a 6, roll again and add it (maximum three rolls). A Critical Hit becomes a normal hit. [UA26VOR]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 18: Infernal Bargain" type="Archetype Feature" source="Unearthed Arcana 2026: Villainous Options Revisited" id="ID_UA26VOR_ARCHETYPE_FEATURE_FIGHTER_HELL_KNIGHT_INFERNAL_BARGAIN">
+		<description>
+			<p>If you roll a 6 on your Infernal Wound Die three or more times before your next turn starts, you gain Heroic Inspiration. You can also spend Heroic Inspiration in a new way.</p>
+			<p class="indent"><b><i>Infernal Inspiration.</i></b> When a creature you can see within 120 feet rolls a d20 for a D20 Test, you can expend your Heroic Inspiration to make it reroll that d20. If the new roll makes it succeed, you regain one use of Indomitable or Second Wind (your choice). If the new roll makes it fail, you lose Hit Points equal to 3d6 + your Fighter level.</p>
+			<p><i>Source: Unearthed Arcana 2026: Villainous Options Revisited, PDF p. 5</i></p>
+		</description>
+		<sheet alt="Infernal Bargain">
+			<description>Rolling three or more 6s on your Infernal Wound Die before the start of your next turn gives you Heroic Inspiration. Expend Heroic Inspiration to make a creature you can see within 120 ft. reroll the d20 of a D20 Test: if it then succeeds, regain a use of Indomitable or Second Wind; if it then fails, lose 3d6+{{level:fighter}} HP. [UA26VOR]</description>
+		</sheet>
+	</element>
+</elements>

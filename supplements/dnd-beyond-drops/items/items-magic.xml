@@ -196,4 +196,54 @@
 			<set name="charges">4</set>
 		</setters>
 	</element>
+
+	<element name="Foiling Wedge" type="Magic Item" source="D&amp;D Beyond Drops" id="ID_DROPS_MAGIC_ITEM_FOILING_WEDGE">
+		<description>
+			<p>A coin-sized, paper-thin wedge of very hard wood. As a Magic action, you slip it into the seam of an unlocked chest, door, window or similar. If that object is later locked, normally or by <i>Arcane Lock</i>, you can pull the wedge out to cast <i>Knock</i> on it. Removing the wedge destroys it.</p>
+			<p><i>Source: D&amp;D Beyond Drops, D&amp;D Beyond page</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_ARCANE_LOCK" /><div element="ID_WOTC_PHB24_SPELL_KNOCK" /></div>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Common</set>
+			<set name="cost" currency="gp">100</set>
+			<set name="slot">misc</set>
+		</setters>
+	</element>
+
+	<element name="Portable Window" type="Magic Item" source="D&amp;D Beyond Drops" id="ID_DROPS_MAGIC_ITEM_PORTABLE_WINDOW">
+		<description>
+			<p>As a Magic action, you fix this flat 5-inch disc to a flat surface, where it vanishes. For 8 hours, up to 5 feet of the material behind it lets air, gas and sound through, but not liquids or solids. Nobody can notice the opening or see through it.</p>
+			<p><i>Source: D&amp;D Beyond Drops, D&amp;D Beyond page</i></p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Common</set>
+			<set name="cost" currency="gp">100</set>
+			<set name="slot">misc</set>
+		</setters>
+	</element>
+
+	<element name="Salting Stick" type="Magic Item" source="D&amp;D Beyond Drops" id="ID_DROPS_MAGIC_ITEM_SALTING_STICK">
+		<description>
+			<p>This walking stick gives you these benefits while you hold it.</p>
+			<p class="indent"><b><i>Spellcasting Focus.</i></b> You can use it as a Druidic Focus.</p>
+			<p class="indent"><b><i>Thirst Quencher.</i></b> You need only one-eighth of a gallon of water a day to avoid Exhaustion from dehydration.</p>
+			<p class="indent"><b><i>Wounding Salt.</i></b> The stick has 6 charges and regains 1d6 + 1 daily at dawn. As a Magic action, expend 1 charge to spray salt in a 15-foot Cone. Each creature in it makes a DC 15 Dexterity save, taking 4d8 Acid damage on a failure or half as much on a success.</p>
+			<p class="indent">If you expend the last charge, roll 1d20. On a 1, the stick crumbles to salt and is destroyed.</p>
+			<p><i>Source: D&amp;D Beyond Drops, D&amp;D Beyond page</i></p>
+		</description>
+		<setters>
+			<set name="keywords">charges, recharge, dawn, acid, druidic focus</set>
+			<set name="category">Magic Weapons</set>
+			<set name="type" addition="Staff">Weapon</set>
+			<set name="weapon">Quarterstaff</set>
+			<set name="rarity">Rare</set>
+			<set name="attunement" addition="by a Druid or Ranger">true</set>
+			<set name="cost" currency="gp">4000</set>
+			<set name="charges">6</set>
+		</setters>
+	</element>
 </elements>

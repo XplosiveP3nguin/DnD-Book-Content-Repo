@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Lich Transformation</name>
+		<description>Personal-use content for Grim Hollow: The Players Guide. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Phylactery Bond" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_TRANSFORMATION_LICH_PHYLACTERY_BOND">
+		<supports>GHPG Lich Boon 2</supports>
+		<description>
+			<p>You can make your phylactery as an amulet, ring, brooch or other jewelry. When you finish a short or long rest while wearing it, choose a damage type other than radiant. You are immune to that type for as long as you wear the phylactery.</p>
+			<p class="indent">The phylactery’s AC becomes 20 and its hit points increase to 120. Its nature isn’t obvious: identifying it takes an Intelligence (Arcana) check against your Transformation Save DC.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 84</i></p>
+		</description>
+		<sheet>
+			<description>When you finish a short or long rest wearing your phylactery, choose a damage type other than radiant. You are immune to it while you wear the phylactery (AC 20, 120 HP). [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Enhanced Phylactery" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_TRANSFORMATION_LICH_ENHANCED_PHYLACTERY">
+		<supports>GHPG Lich Boon 3</supports>
+		<requirements>ID_GHPG_TRANSFORMATION_LICH_PHYLACTERY_BOND</requirements>
+		<description>
+			<p><b><i>Prerequisite.</i></b> Phylactery Bond</p>
+			<ul><li>While you aren’t wearing armor, your base AC is 15 + your Dexterity modifier. Your phylactery also gains +2 AC.</li><li>You have +2 to your spell attack bonus and your spell save DC.</li><li>Both you and the phylactery have advantage on saves against spells and other magical effects.</li></ul>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 84</i></p>
+		</description>
+		<sheet>
+			<description>You and your phylactery have advantage on saves against spells and other magical effects. Its AC increases by 2. [GHPG]</description>
+		</sheet>
+		<rules>
+			<stat name="spellcasting:dc" value="2" />
+			<stat name="spellcasting:attack" value="2" />
+			<stat name="ac:enhanced phylactery" value="15" bonus="base" />
+			<stat name="ac:enhanced phylactery" value="dexterity:modifier" bonus="dexterity" />
+			<stat name="ac:calculation" value="ac:enhanced phylactery" bonus="calculation" equipped="[armor:none]" alt="Enhanced Phylactery" />
+		</rules>
+	</element>
+
+	<element name="Soul Reflection" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_TRANSFORMATION_LICH_SOUL_REFLECTION">
+		<supports>GHPG Lich Boon 4</supports>
+		<requirements>ID_GHPG_TRANSFORMATION_LICH_ENHANCED_PHYLACTERY</requirements>
+		<description>
+			<p><b><i>Prerequisite.</i></b> Enhanced Phylactery</p>
+			<p class="indent">While you wear your phylactery and a spell targets only you, you can use your reaction and spend phylactery charges equal to the spell’s level. The spell is turned aside onto an appropriate target of your choice within its range, as if you had cast it. Cantrips count as 1st-level spells for this.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 84</i></p>
+		</description>
+		<sheet action="Reaction">
+			<description>When a spell targets only you while you wear your phylactery, spend charges equal to its level (cantrips count as 1st) to redirect it to an appropriate target of your choice in its range, as if you cast it. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Lich Transformation" type="Item" source="Grim Hollow: The Players Guide" id="ID_GHPG_ITEM_LICH_TRANSFORMATION">
+		<description>
+			<p><i>Equip this item to pick these boons. It stays hidden from the inventory on the character sheet.</i></p>
+			<p class="indent">New boons for the Lich transformation. The rest of it (its prerequisites, save DC, level 1 boons, flaws and other boons) is in <i>Grim Hollow: The Campaign Guide</i>, so track those by hand.</p>
+			<p class="indent">When you reach a transformation level, you can take the new boon of that level or a lower one in place of a Campaign Guide boon, if you meet its prerequisite. Leave the choice empty if you took a different boon.</p>
+			<div element="ID_GHPG_TRANSFORMATION_LICH_PHYLACTERY_BOND" />
+			<div element="ID_GHPG_TRANSFORMATION_LICH_ENHANCED_PHYLACTERY" />
+			<div element="ID_GHPG_TRANSFORMATION_LICH_SOUL_REFLECTION" />
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 84</i></p>
+		</description>
+		<setters>
+			<set name="keywords">Grim Hollow, transformation, lich</set>
+			<set name="category">Additional Feature</set>
+			<set name="slot">misc</set>
+			<set name="inventory-hidden">true</set>
+		</setters>
+		<rules>
+			<select type="Racial Trait" name="Transformation Boon, Level 2 (Lich)" supports="GHPG Lich Boon 2" optional="true" />
+			<select type="Racial Trait" name="Transformation Boon, Level 3 (Lich)" supports="GHPG Lich Boon 2||GHPG Lich Boon 3" optional="true" />
+			<select type="Racial Trait" name="Transformation Boon, Level 4 (Lich)" supports="GHPG Lich Boon 2||GHPG Lich Boon 3||GHPG Lich Boon 4" optional="true" />
+		</rules>
+	</element>
+</elements>

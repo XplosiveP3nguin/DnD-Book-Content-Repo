@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Sorcerer-King Patron</name>
+		<description>Personal-use content for Unearthed Arcana 2025: Apocalyptic Subclasses. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Sorcerer-King Patron" type="Archetype" source="Unearthed Arcana 2025: Apocalyptic Subclasses" id="ID_UA25APO_ARCHETYPE_WARLOCK_SORCERER_KING_PATRON">
+		<supports>Warlock Subclass</supports>
+		<description>
+			<p class="flavor">Herald Tyrannical Might of Monstrous Rulers</p>
+			<p class="indent">You speak for a tyrant whose magic rivals a god’s. When you give an order, some of that weight comes with it.</p>
+			<div element="ID_UA25APO_ARCHETYPE_FEATURE_WARLOCK_SORCERER_KING_PATRON_SORCERER_KING_SPELLS" />
+			<div element="ID_UA25APO_ARCHETYPE_FEATURE_WARLOCK_SORCERER_KING_PATRON_TYRANTS_HERALD" />
+			<div element="ID_UA25APO_ARCHETYPE_FEATURE_WARLOCK_SORCERER_KING_PATRON_DECISIVE_EDICT" />
+			<div element="ID_UA25APO_ARCHETYPE_FEATURE_WARLOCK_SORCERER_KING_PATRON_VINDICTIVE_REBUKE" />
+			<div element="ID_UA25APO_ARCHETYPE_FEATURE_WARLOCK_SORCERER_KING_PATRON_ABSOLUTE_TYRANNY" />
+			<p><i>Source: Unearthed Arcana 2025: Apocalyptic Subclasses, PDF p. 5</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_UA25APO_ARCHETYPE_FEATURE_WARLOCK_SORCERER_KING_PATRON_SORCERER_KING_SPELLS" level="3" />
+			<grant type="Archetype Feature" id="ID_UA25APO_ARCHETYPE_FEATURE_WARLOCK_SORCERER_KING_PATRON_TYRANTS_HERALD" level="3" />
+			<grant type="Archetype Feature" id="ID_UA25APO_ARCHETYPE_FEATURE_WARLOCK_SORCERER_KING_PATRON_DECISIVE_EDICT" level="6" />
+			<grant type="Archetype Feature" id="ID_UA25APO_ARCHETYPE_FEATURE_WARLOCK_SORCERER_KING_PATRON_VINDICTIVE_REBUKE" level="10" />
+			<grant type="Archetype Feature" id="ID_UA25APO_ARCHETYPE_FEATURE_WARLOCK_SORCERER_KING_PATRON_ABSOLUTE_TYRANNY" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Sorcerer-King Spells" type="Archetype Feature" source="Unearthed Arcana 2025: Apocalyptic Subclasses" id="ID_UA25APO_ARCHETYPE_FEATURE_WARLOCK_SORCERER_KING_PATRON_SORCERER_KING_SPELLS">
+		<description>
+			<p>These spells are always prepared for you from the listed Warlock level.</p>
+			<table><thead><tr><td>Warlock Level</td><td>Spells</td></tr></thead><tr><td>3</td><td><i>Command, Compelled Duel, Hold Person, Mind Spike, Wrathful Smite</i></td></tr><tr><td>5</td><td><i>Fear, Sending</i></td></tr><tr><td>7</td><td><i>Compulsion, Staggering Smite</i></td></tr><tr><td>9</td><td><i>Dominate Person, Synaptic Static</i></td></tr></table>
+			<p class="indent"><b><i>Psionic Casting.</i></b> You can cast the spells in this table with no Verbal or Material components, other than materials that are consumed or have a listed cost.</p>
+			<p><i>Source: Unearthed Arcana 2025: Apocalyptic Subclasses, PDF p. 5</i></p>
+		</description>
+		<sheet alt="Sorcerer-King Spells">
+			<description>Cast your Sorcerer-King spells without Verbal or Material components, except materials that are consumed or have a cost. [UA25APO]</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_COMMAND" level="3" spellcasting="Warlock" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_COMPELLED_DUEL" level="3" spellcasting="Warlock" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_HOLD_PERSON" level="3" spellcasting="Warlock" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_MIND_SPIKE" level="3" spellcasting="Warlock" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_WRATHFUL_SMITE" level="3" spellcasting="Warlock" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_FEAR" level="5" spellcasting="Warlock" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SENDING" level="5" spellcasting="Warlock" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_COMPULSION" level="7" spellcasting="Warlock" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_STAGGERING_SMITE" level="7" spellcasting="Warlock" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_DOMINATE_PERSON" level="9" spellcasting="Warlock" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SYNAPTIC_STATIC" level="9" spellcasting="Warlock" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Tyrant’s Herald" type="Archetype Feature" source="Unearthed Arcana 2025: Apocalyptic Subclasses" id="ID_UA25APO_ARCHETYPE_FEATURE_WARLOCK_SORCERER_KING_PATRON_TYRANTS_HERALD">
+		<description>
+			<p><b><i>Intimidating Presence.</i></b> You have proficiency and Expertise in Intimidation.</p>
+			<p class="indent"><b><i>Voice of Tyranny.</i></b> You can cast <i>Command</i> as a Bonus Action with no spell slot, a number of times equal to your Charisma modifier (minimum once) per Long Rest.</p>
+			<p><i>Source: Unearthed Arcana 2025: Apocalyptic Subclasses, PDF p. 5</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_COMMAND" /></div>
+		</description>
+		<sheet alt="Tyrant’s Herald" action="Bonus Action" usage="{{voice of tyranny:uses}}/Long Rest">
+			<description>Cast Command without a spell slot. [UA25APO]</description>
+			<description level="14">Cast Command without a spell slot. Command can target one extra creature, and creatures Frightened by you automatically fail the save. [UA25APO]</description>
+		</sheet>
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_INTIMIDATION" />
+			<grant type="Proficiency" id="ID_INTERNAL_PROFICIENCY_SKILL_EXPERTISE_INTIMIDATION" />
+			<stat name="voice of tyranny:uses" value="1" bonus="base" />
+			<stat name="voice of tyranny:uses" value="charisma:modifier" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Level 6: Decisive Edict" type="Archetype Feature" source="Unearthed Arcana 2025: Apocalyptic Subclasses" id="ID_UA25APO_ARCHETYPE_FEATURE_WARLOCK_SORCERER_KING_PATRON_DECISIVE_EDICT">
+		<description>
+			<p>When you cast a spell with a Pact Magic slot, profane power can burst out in a 30-foot Emanation from you. For each creature you can see in it, choose one effect.</p>
+			<p class="indent"><b><i>Marshal.</i></b> It has Advantage on attack rolls until its next turn ends.</p>
+			<p class="indent"><b><i>Oppress.</i></b> It must succeed on a Wisdom save against your spell save DC or be Frightened until its next turn ends.</p>
+			<p class="indent">This recharges on a Short or Long Rest, or when you use Magical Cunning.</p>
+			<p><i>Source: Unearthed Arcana 2025: Apocalyptic Subclasses, PDF p. 5</i></p>
+		</description>
+		<sheet alt="Decisive Edict" usage="1/Short Rest">
+			<description>When you cast a spell with a Pact Magic slot, choose for each creature you can see within 30 ft.: Advantage on attack rolls until the end of its next turn, or a DC {{warlock:spellcasting:dc}} Wisdom save or Frightened until the end of its next turn. Magical Cunning also restores the use. [UA25APO]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 10: Vindictive Rebuke" type="Archetype Feature" source="Unearthed Arcana 2025: Apocalyptic Subclasses" id="ID_UA25APO_ARCHETYPE_FEATURE_WARLOCK_SORCERER_KING_PATRON_VINDICTIVE_REBUKE">
+		<description>
+			<p>When an enemy’s attack roll hits you, you can take a Reaction to make it reroll the d20 and use the new roll. If the attack then misses, the enemy takes Psychic damage equal to your Warlock level.</p>
+			<p class="indent">You can do this a number of times equal to your Charisma modifier (minimum once) per Long Rest.</p>
+			<p><i>Source: Unearthed Arcana 2025: Apocalyptic Subclasses, PDF p. 5</i></p>
+		</description>
+		<sheet alt="Vindictive Rebuke" action="Reaction" usage="{{vindictive rebuke:uses}}/Long Rest">
+			<description>When an enemy hits you with an attack roll, it rerolls the d20 and uses the new roll. If it now misses, it takes {{level:warlock}} Psychic damage. [UA25APO]</description>
+		</sheet>
+		<rules>
+			<stat name="vindictive rebuke:uses" value="1" bonus="base" />
+			<stat name="vindictive rebuke:uses" value="charisma:modifier" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Level 14: Absolute Tyranny" type="Archetype Feature" source="Unearthed Arcana 2025: Apocalyptic Subclasses" id="ID_UA25APO_ARCHETYPE_FEATURE_WARLOCK_SORCERER_KING_PATRON_ABSOLUTE_TYRANNY">
+		<description>
+			<p>Your <i>Command</i> can target one more creature in range, and a creature Frightened by you automatically fails its save against it.</p>
+			<p><i>Source: Unearthed Arcana 2025: Apocalyptic Subclasses, PDF p. 5</i></p>
+		</description>
+		<sheet display="false" />
+	</element>
+</elements>

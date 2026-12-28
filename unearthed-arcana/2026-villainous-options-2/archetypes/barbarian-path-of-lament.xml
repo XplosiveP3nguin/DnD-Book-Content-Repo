@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Path of Lament</name>
+		<description>Personal-use content for Unearthed Arcana 2026: Villainous Options 2. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Path of Lament" type="Archetype" source="Unearthed Arcana 2026: Villainous Options 2" id="ID_UA26VO2_ARCHETYPE_BARBARIAN_PATH_OF_LAMENT">
+		<supports>Barbarian Subclass</supports>
+		<description>
+			<p class="flavor">Transform Bitter Anguish into Supernatural Rage</p>
+			<p class="indent">Your rage grows from a loss you never recovered from: slain kin, a doomed voyage, a home that cast you out. The dead lend their strength to your grief.</p>
+			<div element="ID_UA26VO2_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_LAMENT_BANSHEES_WAIL" />
+			<div element="ID_UA26VO2_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_LAMENT_COMMUNE_WITH_THE_DEAD" />
+			<div element="ID_UA26VO2_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_LAMENT_HORRIFYING_STRIKE" />
+			<div element="ID_UA26VO2_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_LAMENT_OTHERWORLDLY_ANGUISH" />
+			<div element="ID_UA26VO2_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_LAMENT_SORROW_FORM" />
+			<p><i>Source: Unearthed Arcana 2026: Villainous Options 2, PDF p. 1</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_UA26VO2_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_LAMENT_BANSHEES_WAIL" level="3" />
+			<grant type="Archetype Feature" id="ID_UA26VO2_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_LAMENT_COMMUNE_WITH_THE_DEAD" level="6" />
+			<grant type="Archetype Feature" id="ID_UA26VO2_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_LAMENT_HORRIFYING_STRIKE" level="6" />
+			<grant type="Archetype Feature" id="ID_UA26VO2_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_LAMENT_OTHERWORLDLY_ANGUISH" level="10" />
+			<grant type="Archetype Feature" id="ID_UA26VO2_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_LAMENT_SORROW_FORM" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Banshee’s Wail" type="Archetype Feature" source="Unearthed Arcana 2026: Villainous Options 2" id="ID_UA26VO2_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_LAMENT_BANSHEES_WAIL">
+		<description>
+			<p>When you activate your Rage, or as a Bonus Action while it is active, you can wail. Each creature of your choice in a 30-foot Emanation makes a Constitution save (DC 8 + your Constitution modifier + your Proficiency Bonus). On a failure, it takes Psychic damage equal to a number of d12s that matches your Rage Damage bonus and is Deafened for 1 minute. On a success, it only takes half the damage.</p>
+			<p class="indent">You can do this a number of times equal to your Constitution modifier (minimum once) per Long Rest. Expending a use of your Rage (no action) also restores all uses.</p>
+			<p><i>Source: Unearthed Arcana 2026: Villainous Options 2, PDF p. 1</i></p>
+		</description>
+		<sheet alt="Banshee’s Wail" action="Bonus Action" usage="{{banshees wail:uses}}/Long Rest">
+			<description>When you activate your Rage, or as a Bonus Action while raging: chosen creatures in a 30-ft. Emanation make a DC {{path of lament:dc}} Constitution save, taking {{barbarian rage:damage}}d12 Psychic damage and being Deafened for 1 minute, or half damage on a success. Expend a use of your Rage (no action) to regain all uses. [UA26VO2]</description>
+			<description level="10">When you activate your Rage, or as a Bonus Action while raging: chosen creatures in a 30-ft. Emanation make a DC {{path of lament:dc}} Constitution save, taking {{barbarian rage:damage}}d12 Psychic damage and being Deafened for 1 minute, or half damage on a success. A target that fails and has {{deathly wail:hp}} HP or fewer drops to 0 HP instead of taking damage. Expend a use of your Rage (no action) to regain all uses. [UA26VO2]</description>
+		</sheet>
+		<rules>
+			<stat name="banshees wail:uses" value="1" bonus="base" />
+			<stat name="banshees wail:uses" value="constitution:modifier" bonus="base" />
+			<stat name="path of lament:dc" value="8" bonus="base" />
+			<stat name="path of lament:dc" value="proficiency" bonus="proficiency" />
+			<stat name="path of lament:dc" value="constitution:modifier" bonus="ability" />
+		</rules>
+	</element>
+
+	<element name="Level 6: Commune with the Dead" type="Archetype Feature" source="Unearthed Arcana 2026: Villainous Options 2" id="ID_UA26VO2_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_LAMENT_COMMUNE_WITH_THE_DEAD">
+		<description>
+			<p>You can cast <i>Speak with Dead</i>, but only as a Ritual. Wisdom is your spellcasting ability for it.</p>
+			<p><i>Source: Unearthed Arcana 2026: Villainous Options 2, PDF p. 1</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_SPEAK_WITH_DEAD" /></div>
+		</description>
+		<sheet alt="Commune with the Dead">
+			<description>Cast Speak with Dead, only as a Ritual (Wisdom). [UA26VO2]</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SPEAK_WITH_DEAD" />
+		</rules>
+	</element>
+
+	<element name="Level 6: Horrifying Strike" type="Archetype Feature" source="Unearthed Arcana 2026: Villainous Options 2" id="ID_UA26VO2_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_LAMENT_HORRIFYING_STRIKE">
+		<description>
+			<p>Once per turn while raging, when you hit a creature with a Strength-based attack roll, you can try to horrify it. It must succeed on a Wisdom save (DC 8 + your Constitution modifier + your Proficiency Bonus) or be Frightened until your next turn starts.</p>
+			<p><i>Source: Unearthed Arcana 2026: Villainous Options 2, PDF p. 2</i></p>
+		</description>
+		<sheet alt="Horrifying Strike" usage="1/Turn">
+			<description>While raging, when you hit with a Strength-based attack roll, the target makes a DC {{path of lament:dc}} Wisdom save or is Frightened until the start of your next turn. [UA26VO2]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 10: Otherworldly Anguish" type="Archetype Feature" source="Unearthed Arcana 2026: Villainous Options 2" id="ID_UA26VO2_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_LAMENT_OTHERWORLDLY_ANGUISH">
+		<description>
+			<p>You gain these benefits.</p>
+			<p class="indent"><b><i>Deathly Wail.</i></b> A target that fails its save against Banshee’s Wail drops to 0 Hit Points, instead of taking damage, if it has no more Hit Points than twice your Barbarian level.</p>
+			<p class="indent"><b><i>Impenetrable Sorrow.</i></b> You can’t be possessed.</p>
+			<p class="indent"><b><i>Resistance.</i></b> While raging, you have Resistance to Cold and Necrotic damage.</p>
+			<p><i>Source: Unearthed Arcana 2026: Villainous Options 2, PDF p. 2</i></p>
+		</description>
+		<sheet alt="Otherworldly Anguish">
+			<description>While raging, you have Resistance to Cold and Necrotic damage. You can’t be possessed. [UA26VO2]</description>
+		</sheet>
+		<rules>
+			<stat name="deathly wail:hp" value="level:barbarian" />
+			<stat name="deathly wail:hp" value="level:barbarian" />
+		</rules>
+	</element>
+
+	<element name="Level 14: Sorrow Form" type="Archetype Feature" source="Unearthed Arcana 2026: Villainous Options 2" id="ID_UA26VO2_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_LAMENT_SORROW_FORM">
+		<description>
+			<p>When you activate your Rage, you can fill yourself with undeath for 1 minute or until you drop to 0 Hit Points. This recharges on a Long Rest. Meanwhile, you gain these benefits.</p>
+			<p class="indent"><b><i>Immunities.</i></b> You are immune to the Charmed and Frightened conditions, and transforming ends either one on you. You also can’t gain Exhaustion levels.</p>
+			<p class="indent"><b><i>Life-Draining Strike.</i></b> A creature that fails its save against Horrifying Strike takes 2d10 Necrotic damage, and you regain that many Hit Points.</p>
+			<p class="indent"><b><i>Undead.</i></b> You are Undead.</p>
+			<p><i>Source: Unearthed Arcana 2026: Villainous Options 2, PDF p. 2</i></p>
+		</description>
+		<sheet alt="Sorrow Form" usage="1/Long Rest">
+			<description>When you activate your Rage, for 1 minute or until you drop to 0 HP: you are Undead, immune to Charmed and Frightened (both end on you), and can’t gain Exhaustion. A creature that fails its save against Horrifying Strike takes 2d10 Necrotic damage, and you regain HP equal to the damage dealt. [UA26VO2]</description>
+		</sheet>
+	</element>
+</elements>

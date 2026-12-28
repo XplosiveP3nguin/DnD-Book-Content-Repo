@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Way of Pride</name>
+		<description>Personal-use content for Grim Hollow: The Players Guide. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Way of Pride" type="Archetype" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_MONK_WAY_OF_PRIDE">
+		<supports>Monastic Tradition</supports>
+		<description>
+			<p class="flavor">You are magnificent. A beating only gives you a chance to prove it.</p>
+			<div element="ID_GHPG_ARCHETYPE_FEATURE_MONK_WAY_OF_PRIDE_TALL_TALES" />
+			<div element="ID_GHPG_ARCHETYPE_FEATURE_MONK_WAY_OF_PRIDE_BRUISED_EGO" />
+			<div element="ID_GHPG_ARCHETYPE_FEATURE_MONK_WAY_OF_PRIDE_ASSERTIVE_ATTACKER" />
+			<div element="ID_GHPG_ARCHETYPE_FEATURE_MONK_WAY_OF_PRIDE_IRRATIONAL_RETALIATION" />
+			<div element="ID_GHPG_ARCHETYPE_FEATURE_MONK_WAY_OF_PRIDE_REDOUBLED_EFFORTS" />
+			<div element="ID_GHPG_ARCHETYPE_FEATURE_MONK_WAY_OF_PRIDE_EVER_PRIDEFUL" />
+			<div element="ID_GHPG_ARCHETYPE_FEATURE_MONK_WAY_OF_PRIDE_EGOTISTICAL" />
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 57</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_GHPG_ARCHETYPE_FEATURE_MONK_WAY_OF_PRIDE_TALL_TALES" level="3" />
+			<grant type="Archetype Feature" id="ID_GHPG_ARCHETYPE_FEATURE_MONK_WAY_OF_PRIDE_BRUISED_EGO" level="3" />
+			<grant type="Archetype Feature" id="ID_GHPG_ARCHETYPE_FEATURE_MONK_WAY_OF_PRIDE_ASSERTIVE_ATTACKER" level="3" />
+			<grant type="Archetype Feature" id="ID_GHPG_ARCHETYPE_FEATURE_MONK_WAY_OF_PRIDE_IRRATIONAL_RETALIATION" level="6" />
+			<grant type="Archetype Feature" id="ID_GHPG_ARCHETYPE_FEATURE_MONK_WAY_OF_PRIDE_REDOUBLED_EFFORTS" level="6" />
+			<grant type="Archetype Feature" id="ID_GHPG_ARCHETYPE_FEATURE_MONK_WAY_OF_PRIDE_EVER_PRIDEFUL" level="11" />
+			<grant type="Archetype Feature" id="ID_GHPG_ARCHETYPE_FEATURE_MONK_WAY_OF_PRIDE_EGOTISTICAL" level="17" />
+		</rules>
+	</element>
+
+	<element name="Tall Tales" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_MONK_WAY_OF_PRIDE_TALL_TALES">
+		<description>
+			<p>You gain proficiency in one of these skills: Deception, Intimidation, Performance or Persuasion.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 57</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Proficiency" name="Skill Proficiency (Tall Tales)" supports="ID_PROFICIENCY_SKILL_DECEPTION|ID_PROFICIENCY_SKILL_INTIMIDATION|ID_PROFICIENCY_SKILL_PERFORMANCE|ID_PROFICIENCY_SKILL_PERSUASION" />
+		</rules>
+	</element>
+
+	<element name="Bruised Ego" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_MONK_WAY_OF_PRIDE_BRUISED_EGO">
+		<description>
+			<p>Whenever you spend a ki point, you can also gain temporary hit points equal to your proficiency bonus. If you are at half your hit point maximum or lower, add your Wisdom modifier to the amount.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 57</i></p>
+		</description>
+		<sheet>
+			<description>When you spend ki, gain {{proficiency}} temporary HP, +{{wisdom:modifier}} if at half HP or lower. [GHPG]</description>
+			<description level="17">When you spend ki, gain {{proficiency}} temporary HP, +{{wisdom:modifier}} if at half HP or lower (or merely below maximum, if a hostile creature damaged you in the past minute). [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Assertive Attacker" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_MONK_WAY_OF_PRIDE_ASSERTIVE_ATTACKER">
+		<description>
+			<p>While you are at half your hit point maximum or lower, your Martial Arts die is one size larger. At 6th level, for example, a d6 becomes a d8, and from 17th level a d10 becomes a d12.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 57</i></p>
+		</description>
+		<sheet>
+			<description>At half HP or lower, your Martial Arts die is d6. [GHPG]</description>
+			<description level="5">At half HP or lower, your Martial Arts die is d8. [GHPG]</description>
+			<description level="11">At half HP or lower, your Martial Arts die is d10. [GHPG]</description>
+			<description level="17">At half HP or lower (or merely below maximum, if a hostile creature damaged you in the past minute), your Martial Arts die is d12. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Irrational Retaliation" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_MONK_WAY_OF_PRIDE_IRRATIONAL_RETALIATION">
+		<description>
+			<p>When a creature damages you, you can use your reaction and spend 2 ki points to focus on it. You have advantage on all attacks against it until the end of your next turn.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 57</i></p>
+		</description>
+		<sheet action="Reaction" usage="2 Ki">
+			<description>When a creature damages you, gain advantage on all attacks against it until the end of your next turn. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Redoubled Efforts" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_MONK_WAY_OF_PRIDE_REDOUBLED_EFFORTS">
+		<description>
+			<p>While you are at half your hit point maximum or lower, your critical hits roll one additional Martial Arts die of extra damage.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 57</i></p>
+		</description>
+		<sheet>
+			<description>At half HP or lower, roll one extra Martial Arts die on critical hits. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Ever Prideful" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_MONK_WAY_OF_PRIDE_EVER_PRIDEFUL">
+		<description>
+			<p>Dropping to 0 hit points doesn’t knock you unconscious. You still make death saves and suffer the usual effects of taking damage at 0 hit points. At the start of each of your turns in this state, you must spend 1 ki point to stay up, or suffer all the normal effects of being at 0 hit points. Meanwhile:</p>
+			<ul><li>you can’t speak;</li><li>you can’t cast spells or concentrate on them;</li><li>a critical hit against you counts as one failed death save, not two.</li></ul>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 57</i></p>
+		</description>
+		<sheet usage="1 Ki">
+			<description>At 0 HP you stay conscious if you spend 1 ki at the start of each of your turns. You still make death saves. You can’t speak, cast or concentrate. Critical hits cause one failed death save, not two. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Egotistical" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_MONK_WAY_OF_PRIDE_EGOTISTICAL">
+		<description>
+			<p>Your features from this tradition that need you to be at half your hit points or lower now work whenever you are below your maximum, as long as a hostile creature has damaged you in the past minute.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 57</i></p>
+		</description>
+		<sheet>
+			<description>Your “half HP or lower” features work whenever you are below maximum, if a hostile creature damaged you in the past minute. [GHPG]</description>
+		</sheet>
+	</element>
+</elements>

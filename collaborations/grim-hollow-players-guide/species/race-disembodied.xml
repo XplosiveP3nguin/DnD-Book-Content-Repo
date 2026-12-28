@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Disembodied</name>
+		<description>Personal-use content for Grim Hollow: The Players Guide. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Disembodied" type="Race" source="Grim Hollow: The Players Guide" id="ID_GHPG_RACE_DISEMBODIED">
+		<description>
+			<p class="flavor">You lived in Ulmyr’s Gate the night its mages tore it out of the world. You came back only partway.</p>
+			<p class="indent"><b><i>Origin.</i></b> Choose the race you appear to be. It sets things like your height and size, but gives you none of its racial features unless a trait says so.</p>
+			<p class="indent"><b><i>Ability Score Increase.</i></b> +2 Intelligence, +1 Dexterity.</p>
+			<p class="indent"><b><i>Age.</i></b> You mature far more slowly than your original race. No disembodied has yet died of old age.</p>
+			<p class="indent"><b><i>Alignment.</i></b> No particular tendency.</p>
+			<p class="indent"><b><i>Size.</i></b> The height and size of your former self, at a quarter of the weight.</p>
+			<p class="indent"><b><i>Speed.</i></b> 30 feet walking.</p>
+			<p class="indent"><b><i>Languages.</i></b> Two languages you choose.</p>
+			<div element="ID_GHPG_RACIAL_TRAIT_DISEMBODIED_FADE_AWAY" />
+			<div element="ID_GHPG_RACIAL_TRAIT_DISEMBODIED_PLANAR_OUTCAST" />
+			<div element="ID_GHPG_RACIAL_TRAIT_DISEMBODIED_ARCANE_ORIGINS" />
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 17</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="intelligence" value="2" requirements="!(ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI||ID_INTERNAL_GRANTS_BACKGROUND_ASI)" />
+			<stat name="dexterity" value="1" requirements="!(ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI||ID_INTERNAL_GRANTS_BACKGROUND_ASI)" />
+			<select type="Ability Score Improvement" name="Custom Ability Score Improvement +2 (Disembodied)" supports="Custom Ability Score Increase 2" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI,!ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<select type="Ability Score Improvement" name="Custom Ability Score Improvement +1 (Disembodied)" supports="Custom Ability Score Increase 1" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI,!ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<stat name="innate speed" value="30" bonus="base" />
+			<select type="Racial Trait" name="Size (Disembodied)" supports="ID_INTERNAL_RACIAL_TRAIT_SMALL|ID_INTERNAL_RACIAL_TRAIT_MEDIUM" />
+			<select type="Language" name="Language (Disembodied)" supports="Standard||Exotic" number="2" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<select type="Language" name="Customized Language (Disembodied)" supports="Custom Race Language" number="2" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<grant type="Racial Trait" id="ID_GHPG_RACIAL_TRAIT_DISEMBODIED_FADE_AWAY" />
+			<grant type="Racial Trait" id="ID_GHPG_RACIAL_TRAIT_DISEMBODIED_PLANAR_OUTCAST" />
+			<grant type="Racial Trait" id="ID_GHPG_RACIAL_TRAIT_DISEMBODIED_ARCANE_ORIGINS" />
+		</rules>
+	</element>
+
+	<element name="Fade Away" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_RACIAL_TRAIT_DISEMBODIED_FADE_AWAY">
+		<description>
+			<p>As an action on your turn, you slip into the Ethereal Plane for 1 minute, or until you end it as a bonus action. You can move, hear, and see in shades of grey, but nothing on the Material Plane can affect you, spells and creatures included, and you can’t affect it.</p>
+			<p class="indent">When it ends, you return in the unoccupied space closest to where you vanished. You can’t do this again until you finish a long rest.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 17</i></p>
+		</description>
+		<sheet action="Action" usage="1/Long Rest">
+			<description>Slip into the Ethereal Plane for 1 minute, or until you end it as a bonus action. You and the Material Plane can’t affect each other. You return in the unoccupied space nearest to where you left. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Planar Outcast" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_RACIAL_TRAIT_DISEMBODIED_PLANAR_OUTCAST">
+		<description>
+			<p>You can cast <i>feather fall</i> once per day, on yourself only. From 3rd level you can also cast <i>blur</i> once per day, and from 5th level <i>blink</i> once per day. Your spellcasting ability for them is Intelligence.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 17</i></p>
+			<div class="reference"><div element="ID_PHB_SPELL_FEATHER_FALL" /><div element="ID_PHB_SPELL_BLUR" /><div element="ID_PHB_SPELL_BLINK" /></div>
+		</description>
+		<sheet usage="1/Day">
+			<description>Cast feather fall on yourself only (Intelligence). [GHPG]</description>
+			<description level="3">Cast feather fall (yourself only) and blur, once per day each (Intelligence). [GHPG]</description>
+			<description level="5">Cast feather fall (yourself only), blur and blink, once per day each (Intelligence). [GHPG]</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_PHB_SPELL_FEATHER_FALL" />
+			<grant type="Spell" id="ID_PHB_SPELL_BLUR" level="3" />
+			<grant type="Spell" id="ID_PHB_SPELL_BLINK" level="5" />
+		</rules>
+	</element>
+
+	<element name="Arcane Origins" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_RACIAL_TRAIT_DISEMBODIED_ARCANE_ORIGINS">
+		<description>
+			<p>You are proficient in Arcana.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 17</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_ARCANA" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_PROFICIENCY" />
+			<select type="Proficiency" name="Skill Proficiency (Arcane Origins)" supports="Skill" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_PROFICIENCY" />
+		</rules>
+	</element>
+</elements>

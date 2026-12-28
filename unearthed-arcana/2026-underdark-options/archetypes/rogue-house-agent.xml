@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>House Agent</name>
+		<description>Personal-use content for Unearthed Arcana 2026: Underdark Options. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="House Agent" type="Archetype" source="Unearthed Arcana 2026: Underdark Options" id="ID_UA26UD1_ARCHETYPE_ROGUE_HOUSE_AGENT">
+		<supports>Rogue Subclass</supports>
+		<description>
+			<p class="flavor">Outwit Your Foes with Charm and Subterfuge</p>
+			<p class="indent">You are the trusted instrument of a powerful sponsor, usually a drow house of Menzoberranzan. You worm your way into a target’s life and strike once they turn their back.</p>
+			<div element="ID_UA26UD1_ARCHETYPE_FEATURE_ROGUE_HOUSE_AGENT_HOUSE_INSIGNIA" />
+			<div element="ID_UA26UD1_ARCHETYPE_FEATURE_ROGUE_HOUSE_AGENT_CHARMING_PRESENCE" />
+			<div element="ID_UA26UD1_ARCHETYPE_FEATURE_ROGUE_HOUSE_AGENT_BACKSTAB" />
+			<div element="ID_UA26UD1_ARCHETYPE_FEATURE_ROGUE_HOUSE_AGENT_INFILTRATION_PARTNER" />
+			<div element="ID_UA26UD1_ARCHETYPE_FEATURE_ROGUE_HOUSE_AGENT_SILVER_TONGUE" />
+			<div element="ID_UA26UD1_ARCHETYPE_FEATURE_ROGUE_HOUSE_AGENT_SUBTLE_MANIPULATOR" />
+			<p><i>Source: Unearthed Arcana 2026: Underdark Options, PDF p. 2</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_UA26UD1_ARCHETYPE_FEATURE_ROGUE_HOUSE_AGENT_HOUSE_INSIGNIA" level="3" />
+			<grant type="Archetype Feature" id="ID_UA26UD1_ARCHETYPE_FEATURE_ROGUE_HOUSE_AGENT_CHARMING_PRESENCE" level="3" />
+			<grant type="Archetype Feature" id="ID_UA26UD1_ARCHETYPE_FEATURE_ROGUE_HOUSE_AGENT_BACKSTAB" level="9" />
+			<grant type="Archetype Feature" id="ID_UA26UD1_ARCHETYPE_FEATURE_ROGUE_HOUSE_AGENT_INFILTRATION_PARTNER" level="13" />
+			<grant type="Archetype Feature" id="ID_UA26UD1_ARCHETYPE_FEATURE_ROGUE_HOUSE_AGENT_SILVER_TONGUE" level="13" />
+			<grant type="Archetype Feature" id="ID_UA26UD1_ARCHETYPE_FEATURE_ROGUE_HOUSE_AGENT_SUBTLE_MANIPULATOR" level="17" />
+		</rules>
+	</element>
+
+	<element name="Level 3: House Insignia" type="Archetype Feature" source="Unearthed Arcana 2026: Underdark Options" id="ID_UA26UD1_ARCHETYPE_FEATURE_ROGUE_HOUSE_AGENT_HOUSE_INSIGNIA">
+		<description>
+			<p>Your sponsor gives you a magical brooch or coin bearing their heraldry. While you have it, you can cast the following spells, with Charisma as your spellcasting ability. If you lose it, your house gets a new one to you by the time you finish a Long Rest.</p>
+			<p class="indent"><b><i>Cantrips.</i></b> You know <i>Friends</i>.</p>
+			<p class="indent"><b><i>Find Familiar.</i></b> You can cast <i>Find Familiar</i>, but only as a Ritual, and your familiar must take the Spider form. Your sponsor pays for the Material component of the first casting.</p>
+			<p class="indent"><b><i>Insignia Spells.</i></b> You learn <i>Charm Person</i> at Rogue level 3, <i>Suggestion</i> at level 5, and <i>Hypnotic Pattern</i> at level 9. You can cast each once per Long Rest with your insignia.</p>
+			<p><i>Source: Unearthed Arcana 2026: Underdark Options, PDF p. 3</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_FRIENDS" /><div element="ID_WOTC_PHB24_SPELL_FIND_FAMILIAR" /><div element="ID_WOTC_PHB24_SPELL_CHARM_PERSON" /><div element="ID_WOTC_PHB24_SPELL_SUGGESTION" /><div element="ID_WOTC_PHB24_SPELL_HYPNOTIC_PATTERN" /></div>
+		</description>
+		<sheet alt="House Insignia">
+			<description>You know Friends. Cast Find Familiar as a Ritual (Spider form only). Cast Charm Person once per Long Rest. Charisma is your spellcasting ability for these spells (save DC {{spellcasting:dc:cha}}). [UA26UD1]</description>
+			<description level="5">You know Friends. Cast Find Familiar as a Ritual (Spider form only). Cast Charm Person and Suggestion once each per Long Rest. Charisma is your spellcasting ability for these spells (save DC {{spellcasting:dc:cha}}). [UA26UD1]</description>
+			<description level="9">You know Friends. Cast Find Familiar as a Ritual (Spider form only). Cast Charm Person, Suggestion, and Hypnotic Pattern once each per Long Rest. Charisma is your spellcasting ability for these spells (save DC {{spellcasting:dc:cha}}). [UA26UD1]</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_FRIENDS" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_FIND_FAMILIAR" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_CHARM_PERSON" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SUGGESTION" level="5" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_HYPNOTIC_PATTERN" level="9" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Charming Presence" type="Archetype Feature" source="Unearthed Arcana 2026: Underdark Options" id="ID_UA26UD1_ARCHETYPE_FEATURE_ROGUE_HOUSE_AGENT_CHARMING_PRESENCE">
+		<description>
+			<p>You can Influence as a Bonus Action. You are also proficient in one of these skills of your choice: Deception, Intimidation, Performance, or Persuasion.</p>
+			<p><i>Source: Unearthed Arcana 2026: Underdark Options, PDF p. 3</i></p>
+		</description>
+		<sheet alt="Charming Presence" action="Bonus Action">
+			<description>Take the Influence action. [UA26UD1]</description>
+		</sheet>
+		<rules>
+			<select type="Proficiency" name="Skill (Charming Presence)" supports="ID_PROFICIENCY_SKILL_DECEPTION|ID_PROFICIENCY_SKILL_INTIMIDATION|ID_PROFICIENCY_SKILL_PERFORMANCE|ID_PROFICIENCY_SKILL_PERSUASION" />
+		</rules>
+	</element>
+
+	<element name="Level 9: Backstab" type="Archetype Feature" source="Unearthed Arcana 2026: Underdark Options" id="ID_UA26UD1_ARCHETYPE_FEATURE_ROGUE_HOUSE_AGENT_BACKSTAB">
+		<description>
+			<p>Creatures within 5 feet of you that are Friendly to you or Charmed give you Advantage on attack rolls against them. You also gain a Cunning Strike option.</p>
+			<p class="indent"><b><i>Stunning Betrayal (Cost: 4d6).</i></b> If the target was Friendly to you or Charmed when you hit it, it is Stunned until your next turn starts.</p>
+			<p><i>Source: Unearthed Arcana 2026: Underdark Options, PDF p. 3</i></p>
+		</description>
+		<sheet alt="Backstab">
+			<description>You have Advantage on attack rolls against creatures within 5 ft. that are Friendly to you or Charmed. Stunning Betrayal (4d6): a target that was Friendly to you or Charmed when hit is Stunned until the start of your next turn. [UA26UD1]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 13: Infiltration Partner" type="Archetype Feature" source="Unearthed Arcana 2026: Underdark Options" id="ID_UA26UD1_ARCHETYPE_FEATURE_ROGUE_HOUSE_AGENT_INFILTRATION_PARTNER">
+		<description>
+			<p>Your <i>Find Familiar</i> familiar has Darkvision out to 120 feet and Truesight out to 30 feet.</p>
+			<p class="indent">When you cast <i>Find Familiar</i>, or finish a Short or Long Rest while you have a familiar, you can give it Temporary Hit Points equal to your Rogue level.</p>
+			<p><i>Source: Unearthed Arcana 2026: Underdark Options, PDF p. 3</i></p>
+		</description>
+		<sheet alt="Infiltration Partner">
+			<description>Your familiar has Darkvision 120 ft. and Truesight 30 ft. When you cast Find Familiar or finish a Short or Long Rest, it can gain {{level:rogue}} Temporary HP. [UA26UD1]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 13: Silver Tongue" type="Archetype Feature" source="Unearthed Arcana 2026: Underdark Options" id="ID_UA26UD1_ARCHETYPE_FEATURE_ROGUE_HOUSE_AGENT_SILVER_TONGUE">
+		<description>
+			<p>Hostile creatures don’t impose Disadvantage on your Charisma checks to influence them.</p>
+			<p><i>Source: Unearthed Arcana 2026: Underdark Options, PDF p. 3</i></p>
+		</description>
+		<sheet alt="Silver Tongue">
+			<description>A creature being Hostile doesn’t give you Disadvantage on Charisma checks to influence it. [UA26UD1]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 17: Subtle Manipulator" type="Archetype Feature" source="Unearthed Arcana 2026: Underdark Options" id="ID_UA26UD1_ARCHETYPE_FEATURE_ROGUE_HOUSE_AGENT_SUBTLE_MANIPULATOR">
+		<description>
+			<p>You gain a Cunning Strike option and better charms.</p>
+			<p class="indent"><b><i>Confound (Cost: 5d6).</i></b> The target must succeed on a Wisdom save against your spell save DC or be Charmed for 1 minute. It repeats the save whenever it takes damage, ending the effect on a success.</p>
+			<p class="indent"><b><i>Friends.</i></b> You can cast <i>Friends</i> as a Bonus Action, and targets no longer succeed automatically for not being Humanoid or because you are fighting them.</p>
+			<p class="indent"><b><i>Unnoticed.</i></b> When a spell of yours that Charmed a target ends, the target doesn’t realize you Charmed it.</p>
+			<p><i>Source: Unearthed Arcana 2026: Underdark Options, PDF p. 3</i></p>
+		</description>
+		<sheet alt="Subtle Manipulator">
+			<description>Confound (5d6): the target makes a DC {{spellcasting:dc:cha}} Wisdom save or is Charmed for 1 minute, repeating the save when it takes damage. Cast Friends as a Bonus Action, with no automatic success for non-Humanoids or creatures you’re fighting. Targets don’t know your spells Charmed them. [UA26UD1]</description>
+		</sheet>
+	</element>
+</elements>

@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Psionic Disciplines</name>
+		<description>Personal-use content for Unearthed Arcana 2025: Psion. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Biofeedback" type="Class Feature" source="Unearthed Arcana 2025: Psion" id="ID_UA25PSI_CLASS_FEATURE_PSIONIC_DISCIPLINE_BIOFEEDBACK">
+		<supports>UA25PSI Psionic Discipline</supports>
+		<description>
+			<p>When you cast a Necromancy or Transmutation Psion spell, you can spend Psionic Energy Dice, up to your Intelligence modifier. You gain Temporary Hit Points equal to their total + your Intelligence modifier (minimum 1).</p>
+			<p><i>Source: Unearthed Arcana 2025: Psion, PDF p. 4</i></p>
+		</description>
+		<sheet usage="Psionic Energy Die">
+			<description>When you cast a Necromancy or Transmutation Psion spell, spend up to {{intelligence:modifier}} dice (1d{{psion:psionic power:dice size}} each) to gain Temporary HP equal to the total + {{intelligence:modifier}} (minimum 1). [UA25PSI]</description>
+		</sheet>
+	</element>
+
+	<element name="Bolstering Precognition" type="Class Feature" source="Unearthed Arcana 2025: Psion" id="ID_UA25PSI_CLASS_FEATURE_PSIONIC_DISCIPLINE_BOLSTERING_PRECOGNITION">
+		<supports>UA25PSI Psionic Discipline</supports>
+		<description>
+			<p>When you cast an Abjuration or Divination Psion spell, you can spend one Psionic Energy Die on a creature within 60 feet that you can see, or on yourself. It adds the roll to the next D20 Test it makes before your next turn ends.</p>
+			<p><i>Source: Unearthed Arcana 2025: Psion, PDF p. 4</i></p>
+		</description>
+		<sheet usage="Psionic Energy Die">
+			<description>When you cast an Abjuration or Divination Psion spell, you or a creature you can see within 60 ft. adds 1d{{psion:psionic power:dice size}} to its next D20 Test before the end of your next turn. [UA25PSI]</description>
+		</sheet>
+	</element>
+
+	<element name="Destructive Thoughts" type="Class Feature" source="Unearthed Arcana 2025: Psion" id="ID_UA25PSI_CLASS_FEATURE_PSIONIC_DISCIPLINE_DESTRUCTIVE_THOUGHTS">
+		<supports>UA25PSI Psionic Discipline</supports>
+		<description>
+			<p>When you cast a Conjuration or Evocation Psion spell that makes a creature you can see roll a save, you can spend Psionic Energy Dice, up to your Intelligence modifier. Whether or not it saves, that creature takes Psychic damage equal to their total + your Intelligence modifier (minimum 1).</p>
+			<p><i>Source: Unearthed Arcana 2025: Psion, PDF p. 4</i></p>
+		</description>
+		<sheet usage="Psionic Energy Die">
+			<description>When your Conjuration or Evocation Psion spell makes a creature you can see roll a save, spend up to {{intelligence:modifier}} dice (1d{{psion:psionic power:dice size}} each). It takes that total + {{intelligence:modifier}} Psychic damage (minimum 1), save or not. [UA25PSI]</description>
+		</sheet>
+	</element>
+
+	<element name="Devilish Tongue" type="Class Feature" source="Unearthed Arcana 2025: Psion" id="ID_UA25PSI_CLASS_FEATURE_PSIONIC_DISCIPLINE_DEVILISH_TONGUE">
+		<supports>UA25PSI Psionic Discipline</supports>
+		<description>
+			<p>When you take the Influence action, you can roll one Psionic Energy Die and add it to the ability check. You spend the die only if that turns the check into a success.</p>
+			<p><i>Source: Unearthed Arcana 2025: Psion, PDF p. 4</i></p>
+		</description>
+		<sheet usage="Psionic Energy Die">
+			<description>When you take the Influence action, add 1d{{psion:psionic power:dice size}} to the ability check. The die is spent only if this makes the check succeed. [UA25PSI]</description>
+		</sheet>
+	</element>
+
+	<element name="Expanded Awareness" type="Class Feature" source="Unearthed Arcana 2025: Psion" id="ID_UA25PSI_CLASS_FEATURE_PSIONIC_DISCIPLINE_EXPANDED_AWARENESS">
+		<supports>UA25PSI Psionic Discipline</supports>
+		<description>
+			<p>When you take the Search action, you can roll one Psionic Energy Die and add it to the ability check. You spend the die only if that turns the check into a success.</p>
+			<p><i>Source: Unearthed Arcana 2025: Psion, PDF p. 4</i></p>
+		</description>
+		<sheet usage="Psionic Energy Die">
+			<description>When you take the Search action, add 1d{{psion:psionic power:dice size}} to the ability check. The die is spent only if this makes the check succeed. [UA25PSI]</description>
+		</sheet>
+	</element>
+
+	<element name="Id Insinuation" type="Class Feature" source="Unearthed Arcana 2025: Psion" id="ID_UA25PSI_CLASS_FEATURE_PSIONIC_DISCIPLINE_ID_INSINUATION">
+		<supports>UA25PSI Psionic Discipline</supports>
+		<description>
+			<p>When you cast an Enchantment or Illusion Psion spell that forces a save, you can spend one Psionic Energy Die. One target you can see subtracts half the roll (round up) from its save.</p>
+			<p><i>Source: Unearthed Arcana 2025: Psion, PDF p. 4</i></p>
+		</description>
+		<sheet usage="Psionic Energy Die">
+			<description>When your Enchantment or Illusion Psion spell forces a save, one target you can see subtracts half of 1d{{psion:psionic power:dice size}} (round up) from it. [UA25PSI]</description>
+		</sheet>
+	</element>
+
+	<element name="Inerrant Aim" type="Class Feature" source="Unearthed Arcana 2025: Psion" id="ID_UA25PSI_CLASS_FEATURE_PSIONIC_DISCIPLINE_INERRANT_AIM">
+		<supports>UA25PSI Psionic Discipline</supports>
+		<description>
+			<p>When your attack roll against a creature misses, you can roll one Psionic Energy Die and add it to the attack roll. You spend the die only if the attack then hits.</p>
+			<p><i>Source: Unearthed Arcana 2025: Psion, PDF p. 5</i></p>
+		</description>
+		<sheet usage="Psionic Energy Die">
+			<description>When your attack roll against a creature misses, add 1d{{psion:psionic power:dice size}} to it. The die is spent only if the attack then hits. [UA25PSI]</description>
+		</sheet>
+	</element>
+
+	<element name="Observant Mind" type="Class Feature" source="Unearthed Arcana 2025: Psion" id="ID_UA25PSI_CLASS_FEATURE_PSIONIC_DISCIPLINE_OBSERVANT_MIND">
+		<supports>UA25PSI Psionic Discipline</supports>
+		<description>
+			<p>When you take the Study action, you can roll one Psionic Energy Die and add it to the ability check. You spend the die only if that turns the check into a success.</p>
+			<p><i>Source: Unearthed Arcana 2025: Psion, PDF p. 5</i></p>
+		</description>
+		<sheet usage="Psionic Energy Die">
+			<description>When you take the Study action, add 1d{{psion:psionic power:dice size}} to the ability check. The die is spent only if this makes the check succeed. [UA25PSI]</description>
+		</sheet>
+	</element>
+
+	<element name="Psionic Backlash" type="Class Feature" source="Unearthed Arcana 2025: Psion" id="ID_UA25PSI_CLASS_FEATURE_PSIONIC_DISCIPLINE_PSIONIC_BACKLASH">
+		<supports>UA25PSI Psionic Discipline</supports>
+		<description>
+			<p>Right after an attack roll hits you, if you can see the attacker, you can take a Reaction to spend one Psionic Energy Die. You reduce the attack’s damage to you by twice the roll + your Intelligence modifier (minimum 2).</p>
+			<p class="indent">You can also make the attacker roll a Wisdom save. On a failure, it takes Psychic damage equal to the amount you reduced.</p>
+			<p><i>Source: Unearthed Arcana 2025: Psion, PDF p. 5</i></p>
+		</description>
+		<sheet action="Reaction" usage="Psionic Energy Die">
+			<description>When an attacker you can see hits you, reduce the damage by 2 x 1d{{psion:psionic power:dice size}} + {{intelligence:modifier}} (minimum 2). You can also force a DC {{psion:spellcasting:dc}} Wisdom save; on a failure, the attacker takes Psychic damage equal to the reduction. [UA25PSI]</description>
+		</sheet>
+	</element>
+
+	<element name="Psionic Guards" type="Class Feature" source="Unearthed Arcana 2025: Psion" id="ID_UA25PSI_CLASS_FEATURE_PSIONIC_DISCIPLINE_PSIONIC_GUARDS">
+		<supports>UA25PSI Psionic Discipline</supports>
+		<description>
+			<p>As your turn starts, you can spend one Psionic Energy Die. Until your next turn starts, you have Advantage on Intelligence saves and are immune to the Charmed and Frightened conditions. If you have either one, it ends.</p>
+			<p class="indent">You can use a second, different Discipline on the same turn.</p>
+			<p><i>Source: Unearthed Arcana 2025: Psion, PDF p. 5</i></p>
+		</description>
+		<sheet usage="Psionic Energy Die">
+			<description>At the start of your turn: until the start of your next turn, Immunity to Charmed and Frightened (ending them on you) and Advantage on Intelligence saves. You can also use a different Discipline this turn. [UA25PSI]</description>
+		</sheet>
+	</element>
+
+	<element name="Sharpened Mind" type="Class Feature" source="Unearthed Arcana 2025: Psion" id="ID_UA25PSI_CLASS_FEATURE_PSIONIC_DISCIPLINE_SHARPENED_MIND">
+		<supports>UA25PSI Psionic Discipline</supports>
+		<description>
+			<p>As your turn starts, you can spend one Psionic Energy Die and note the number rolled. For 1 minute, or until you are Incapacitated, you gain these benefits.</p>
+			<p class="indent"><b><i>Bypassing Psionics.</i></b> Psychic damage from your weapon attacks, Psion spells, and Psion features ignores Resistance.</p>
+			<p class="indent"><b><i>Attack Mode.</i></b> Once per turn when you deal Psychic damage, you can swap the result of one damage die for the number you noted.</p>
+			<p class="indent">You can use a second, different Discipline on the same turn.</p>
+			<p><i>Source: Unearthed Arcana 2025: Psion, PDF p. 5</i></p>
+		</description>
+		<sheet usage="Psionic Energy Die">
+			<description>At the start of your turn, roll 1d{{psion:psionic power:dice size}} and record it. For 1 minute or until Incapacitated: your weapon attacks, Psion spells and Psion features ignore Resistance to Psychic damage, and once per turn when you deal Psychic damage you can replace one damage die’s roll with the recorded number. You can also use a different Discipline this turn. [UA25PSI]</description>
+		</sheet>
+	</element>
+</elements>

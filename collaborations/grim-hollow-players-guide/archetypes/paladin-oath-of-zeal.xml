@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Oath of Zeal</name>
+		<description>Personal-use content for Grim Hollow: The Players Guide. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Oath of Zeal" type="Archetype" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_PALADIN_OATH_OF_ZEAL">
+		<supports>Sacred Oath</supports>
+		<description>
+			<p class="flavor">You gave up mercy and honour a while ago. They were slowing down the hunt.</p>
+			<div element="ID_GHPG_ARCHETYPE_FEATURE_PALADIN_OATH_OF_ZEAL_TENETS" />
+			<div element="ID_GHPG_ARCHETYPE_FEATURE_PALADIN_OATH_OF_ZEAL_OATH_SPELLS" />
+			<div element="ID_GHPG_ARCHETYPE_FEATURE_PALADIN_OATH_OF_ZEAL_CHANNEL_DIVINITY_MARK_OF_THE_HERETIC" />
+			<div element="ID_GHPG_ARCHETYPE_FEATURE_PALADIN_OATH_OF_ZEAL_CHANNEL_DIVINITY_INQUISITORS_EYE" />
+			<div element="ID_GHPG_ARCHETYPE_FEATURE_PALADIN_OATH_OF_ZEAL_AURA_OF_CLARITY" />
+			<div element="ID_GHPG_ARCHETYPE_FEATURE_PALADIN_OATH_OF_ZEAL_COMPEL_CONFESSION" />
+			<div element="ID_GHPG_ARCHETYPE_FEATURE_PALADIN_OATH_OF_ZEAL_APOCALYPTIC_REVELATION" />
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 60</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_GHPG_ARCHETYPE_FEATURE_PALADIN_OATH_OF_ZEAL_TENETS" level="3" />
+			<grant type="Archetype Feature" id="ID_GHPG_ARCHETYPE_FEATURE_PALADIN_OATH_OF_ZEAL_OATH_SPELLS" level="3" />
+			<grant type="Archetype Feature" id="ID_GHPG_ARCHETYPE_FEATURE_PALADIN_OATH_OF_ZEAL_CHANNEL_DIVINITY_MARK_OF_THE_HERETIC" level="3" />
+			<grant type="Archetype Feature" id="ID_GHPG_ARCHETYPE_FEATURE_PALADIN_OATH_OF_ZEAL_CHANNEL_DIVINITY_INQUISITORS_EYE" level="3" />
+			<grant type="Archetype Feature" id="ID_GHPG_ARCHETYPE_FEATURE_PALADIN_OATH_OF_ZEAL_AURA_OF_CLARITY" level="7" />
+			<grant type="Archetype Feature" id="ID_GHPG_ARCHETYPE_FEATURE_PALADIN_OATH_OF_ZEAL_COMPEL_CONFESSION" level="15" />
+			<grant type="Archetype Feature" id="ID_GHPG_ARCHETYPE_FEATURE_PALADIN_OATH_OF_ZEAL_APOCALYPTIC_REVELATION" level="20" />
+		</rules>
+	</element>
+
+	<element name="Tenets" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_PALADIN_OATH_OF_ZEAL_TENETS">
+		<description>
+			<p>Your oath holds you to these ideals.</p>
+			<p class="indent"><b><i>Uncover Corruption.</i></b> Evil has to be exposed before it can be destroyed.</p>
+			<p class="indent"><b><i>Purge the Heretics.</i></b> Heresy spreads. Cut it out where it begins.</p>
+			<p class="indent"><b><i>No Mercy.</i></b> Righteousness takes conviction that never bends.</p>
+			<p class="indent"><b><i>By Any Means Necessary.</i></b> No price is too high to see the wicked beaten.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 60</i></p>
+		</description>
+		<sheet display="false" />
+	</element>
+
+	<element name="Oath Spells" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_PALADIN_OATH_OF_ZEAL_OATH_SPELLS">
+		<description>
+			<p>You always have these spells prepared once you reach the paladin level shown. They don’t count against the number you can prepare, and they are paladin spells for you.</p>
+			<table><thead><tr><td>Paladin Level</td><td>Spells</td></tr></thead><tr><td>3</td><td><i>Detect Evil and Good, Hunter’s Mark</i></td></tr><tr><td>5</td><td><i>Detect Thoughts, Knock</i></td></tr><tr><td>9</td><td><i>Fear, Tongues</i></td></tr><tr><td>13</td><td><i>Divination, Locate Creature</i></td></tr><tr><td>17</td><td><i>Insect Plague, Scrying</i></td></tr></table>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 60</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Spell" id="ID_PHB_SPELL_DETECT_EVIL_AND_GOOD" level="3" spellcasting="Paladin" prepared="true" />
+			<grant type="Spell" id="ID_PHB_SPELL_HUNTERS_MARK" level="3" spellcasting="Paladin" prepared="true" />
+			<grant type="Spell" id="ID_PHB_SPELL_DETECT_THOUGHTS" level="5" spellcasting="Paladin" prepared="true" />
+			<grant type="Spell" id="ID_PHB_SPELL_KNOCK" level="5" spellcasting="Paladin" prepared="true" />
+			<grant type="Spell" id="ID_PHB_SPELL_FEAR" level="9" spellcasting="Paladin" prepared="true" />
+			<grant type="Spell" id="ID_PHB_SPELL_TONGUES" level="9" spellcasting="Paladin" prepared="true" />
+			<grant type="Spell" id="ID_PHB_SPELL_DIVINATION" level="13" spellcasting="Paladin" prepared="true" />
+			<grant type="Spell" id="ID_PHB_SPELL_LOCATE_CREATURE" level="13" spellcasting="Paladin" prepared="true" />
+			<grant type="Spell" id="ID_PHB_SPELL_INSECT_PLAGUE" level="17" spellcasting="Paladin" prepared="true" />
+			<grant type="Spell" id="ID_PHB_SPELL_SCRYING" level="17" spellcasting="Paladin" prepared="true" />
+		</rules>
+	</element>
+
+	<element name="Channel Divinity: Mark of the Heretic" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_PALADIN_OATH_OF_ZEAL_CHANNEL_DIVINITY_MARK_OF_THE_HERETIC">
+		<description>
+			<p>As a bonus action, use your Channel Divinity to brand a creature you can see within 30 feet with a weeping symbol for 1 minute. Your weapon attacks against it are critical hits on a 19 or 20, and at the start of each of its turns you can use your reaction to make one weapon attack against it.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 60</i></p>
+		</description>
+		<sheet alt="Mark of the Heretic" action="Bonus Action" usage="Channel Divinity">
+			<description>Mark a creature you can see within 30 ft. for 1 minute. Your weapon attacks crit it on 19–20, and you can use your reaction to attack it at the start of each of its turns. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Channel Divinity: Inquisitor’s Eye" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_PALADIN_OATH_OF_ZEAL_CHANNEL_DIVINITY_INQUISITORS_EYE">
+		<description>
+			<p>As a bonus action, use your Channel Divinity to gain advantage on Intelligence (Investigation), Wisdom (Insight) and Wisdom (Perception) checks for 10 minutes. You can’t be surprised in that time.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 60</i></p>
+		</description>
+		<sheet alt="Inquisitor’s Eye" action="Bonus Action" usage="Channel Divinity">
+			<description>For 10 minutes, you have advantage on Investigation, Insight and Perception checks and can’t be surprised. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Aura of Clarity" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_PALADIN_OATH_OF_ZEAL_AURA_OF_CLARITY">
+		<description>
+			<p>While you are conscious, you and friendly creatures within 10 feet of you can’t be blinded. Creatures and objects you choose in that range also gain no benefit from being invisible. The range becomes 30 feet at 18th level.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 60</i></p>
+		</description>
+		<sheet>
+			<description>While you are conscious, you and friendly creatures within 10 ft. can’t be blinded. Creatures and objects you choose there gain no benefit from invisibility. [GHPG]</description>
+			<description level="18">While you are conscious, you and friendly creatures within 30 ft. can’t be blinded. Creatures and objects you choose there gain no benefit from invisibility. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Compel Confession" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_PALADIN_OATH_OF_ZEAL_COMPEL_CONFESSION">
+		<description>
+			<p>You can cast <i>zone of truth</i> without a spell slot. When you do, creatures that succeed on their save take 1d4 psychic damage at the start of each of their turns while in the area.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 60</i></p>
+			<div class="reference"><div element="ID_PHB_SPELL_ZONE_OF_TRUTH" /></div>
+		</description>
+		<sheet>
+			<description>Cast zone of truth without a slot. Creatures that succeed on the save take 1d4 psychic damage at the start of each turn they are in the area. [GHPG]</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_PHB_SPELL_ZONE_OF_TRUTH" spellcasting="Paladin" prepared="true" />
+		</rules>
+	</element>
+
+	<element name="Apocalyptic Revelation" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_PALADIN_OATH_OF_ZEAL_APOCALYPTIC_REVELATION">
+		<description>
+			<p>As an action, you lay your enemies bare for 1 minute, gaining these benefits:</p>
+			<ul><li>You have truesight out to 120 feet.</li><li>A creature that starts its turn within 5 feet of you, or moves there, must succeed on a Constitution save against your paladin spell save DC or be blinded until its next turn starts.</li><li>As a bonus action on each of your turns, choose a creature within 60 feet. Attacks against it have advantage until the start of your next turn.</li></ul>
+			<p class="indent">You can’t use this again until you finish a long rest.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 60</i></p>
+		</description>
+		<sheet action="Action" usage="1/Long Rest">
+			<description>For 1 minute: truesight 120 ft.; creatures that start their turn or move within 5 ft. make a DC {{paladin:spellcasting:dc}} Constitution save or are blinded until their next turn starts; bonus action: attacks against a creature within 60 ft. have advantage until your next turn starts. [GHPG]</description>
+		</sheet>
+	</element>
+</elements>

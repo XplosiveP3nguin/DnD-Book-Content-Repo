@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Path of the Storm Herald</name>
+		<description>Personal-use content for Unearthed Arcana 2025: Subclasses Update. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Path of the Storm Herald" type="Archetype" source="Unearthed Arcana 2025: Subclasses Update" id="ID_UA25SUB_ARCHETYPE_BARBARIAN_PATH_OF_THE_STORM_HERALD">
+		<supports>Barbarian Subclass</supports>
+		<description>
+			<p class="flavor">Wield the Fury of the Storm</p>
+			<p class="indent">Your Rage has its own weather. Whether it blows in from desert, sea, or tundra, everyone near you feels it.</p>
+			<div element="ID_UA25SUB_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_STORM_HERALD_STORM_AURA" />
+			<div element="ID_UA25SUB_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_STORM_HERALD_STORM_SOUL" />
+			<div element="ID_UA25SUB_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_STORM_HERALD_SHIELDING_STORM" />
+			<div element="ID_UA25SUB_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_STORM_HERALD_RAGING_STORM" />
+			<p><i>Source: Unearthed Arcana 2025: Subclasses Update, PDF p. 2</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_UA25SUB_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_STORM_HERALD_STORM_AURA" level="3" />
+			<grant type="Archetype Feature" id="ID_UA25SUB_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_STORM_HERALD_STORM_SOUL" level="6" />
+			<grant type="Archetype Feature" id="ID_UA25SUB_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_STORM_HERALD_SHIELDING_STORM" level="10" />
+			<grant type="Archetype Feature" id="ID_UA25SUB_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_STORM_HERALD_RAGING_STORM" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Storm Aura" type="Archetype Feature" source="Unearthed Arcana 2025: Subclasses Update" id="ID_UA25SUB_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_STORM_HERALD_STORM_AURA">
+		<description>
+			<p>When you enter your Rage, choose Desert, Sea, or Tundra. An aura fills a 10-foot Emanation from you until the Rage ends. Its effect goes off as you enter the Rage, and you can set it off again as a Bonus Action on each of your turns.</p>
+			<p class="indent">Each effect rolls a number of dice equal to your Rage Damage bonus. Any save is against DC 8 + your Proficiency Bonus + your Constitution modifier.</p>
+			<p class="indent"><b><i>Desert.</i></b> Each creature in the aura must succeed on a Dexterity save or take Fire damage equal to that many d4s. One creature you can see in the aura, picked by you, succeeds automatically.</p>
+			<p class="indent"><b><i>Sea.</i></b> Lightning strikes one other creature you can see in the aura. It makes a Dexterity save, taking Lightning damage equal to that many d6s on a failure or half as much on a success.</p>
+			<p class="indent"><b><i>Tundra.</i></b> Icy spirits harry one other creature you can see in the aura. It must succeed on a Strength save or subtract that many d4s from its next damage roll before your next turn starts.</p>
+			<p><i>Source: Unearthed Arcana 2025: Subclasses Update, PDF p. 2</i></p>
+		</description>
+		<sheet alt="Storm Aura" action="Bonus Action">
+			<description>When you Rage and as a Bonus Action on your turns, trigger your 10-ft. aura (DC {{storm aura:dc}}). Desert: each creature, Dex save or {{barbarian rage:damage}}d4 Fire; one you can see auto-succeeds. Sea: one other creature you can see, Dex save, {{barbarian rage:damage}}d6 Lightning or half. Tundra: one other creature you can see, Str save or subtract {{barbarian rage:damage}}d4 from its next damage roll before the start of your next turn. [UA25SUB]</description>
+		</sheet>
+		<rules>
+			<stat name="storm aura:dc" value="8" bonus="base" />
+			<stat name="storm aura:dc" value="proficiency" bonus="proficiency" />
+			<stat name="storm aura:dc" value="constitution:modifier" bonus="ability" />
+		</rules>
+	</element>
+
+	<element name="Level 6: Storm Soul" type="Archetype Feature" source="Unearthed Arcana 2025: Subclasses Update" id="ID_UA25SUB_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_STORM_HERALD_STORM_SOUL">
+		<description>
+			<p>You gain lasting benefits, even without your aura, from the environment you chose the last time you entered your Rage.</p>
+			<p class="indent"><b><i>Desert.</i></b> You have Resistance to Fire damage. As a Magic action, you can touch a flammable object nobody else is wearing or carrying and set it burning.</p>
+			<p class="indent"><b><i>Sea.</i></b> You have Resistance to Lightning damage, can breathe underwater, and have a Swim Speed equal to your Speed.</p>
+			<p class="indent"><b><i>Tundra.</i></b> You have Resistance to Cold damage. As a Magic action, you can touch water and freeze a 5-foot Cube of it for 1 minute. This fails if a creature is in the Cube.</p>
+			<p><i>Source: Unearthed Arcana 2025: Subclasses Update, PDF p. 2</i></p>
+		</description>
+		<sheet alt="Storm Soul">
+			<description>Based on your last Storm Aura choice. Desert: Fire Resistance; Magic action, ignite a flammable object you touch. Sea: Lightning Resistance, breathe underwater, Swim Speed {{speed}} ft. Tundra: Cold Resistance; Magic action, touch water to freeze a 5-ft. Cube for 1 minute. [UA25SUB]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 10: Shielding Storm" type="Archetype Feature" source="Unearthed Arcana 2025: Subclasses Update" id="ID_UA25SUB_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_STORM_HERALD_SHIELDING_STORM">
+		<description>
+			<p>Creatures you choose have your Storm Soul damage Resistance while they are in your Storm Aura.</p>
+			<p><i>Source: Unearthed Arcana 2025: Subclasses Update, PDF p. 3</i></p>
+		</description>
+		<sheet alt="Shielding Storm">
+			<description>Creatures of your choice in your Storm Aura share your Storm Soul damage Resistance. [UA25SUB]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: Raging Storm" type="Archetype Feature" source="Unearthed Arcana 2025: Subclasses Update" id="ID_UA25SUB_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_STORM_HERALD_RAGING_STORM">
+		<description>
+			<p>Your Storm Aura gains another effect, set by its environment.</p>
+			<p class="indent"><b><i>Desert.</i></b> Once per turn when a creature you can see fails its save against the aura, you can set it burning for 1 minute or until your Rage ends. The burning deals 1d4 more Fire damage than usual, for 2d4 in total, at the start of each of its turns.</p>
+			<p class="indent"><b><i>Sea.</i></b> Whether or not the target saves, the lightning leaps from it to another target of your choice within 30 feet of it. The new target makes the same Dexterity save.</p>
+			<p class="indent"><b><i>Tundra.</i></b> Once per turn when a creature you can see fails its save against the aura, you can deal 2d4 Cold damage to it and halve its Speed until its next turn ends.</p>
+			<p><i>Source: Unearthed Arcana 2025: Subclasses Update, PDF p. 3</i></p>
+		</description>
+		<sheet alt="Raging Storm">
+			<description>Adds to your Storm Aura. Desert (1/turn): a creature you can see that fails burns for 1 minute or until your Rage ends, taking 2d4 Fire at the start of each of its turns. Sea: save or not, the bolt leaps to a second target within 30 ft. of the first (same save). Tundra (1/turn): a creature you can see that fails takes 2d4 Cold and its Speed is halved until the end of its next turn. [UA25SUB]</description>
+		</sheet>
+	</element>
+</elements>

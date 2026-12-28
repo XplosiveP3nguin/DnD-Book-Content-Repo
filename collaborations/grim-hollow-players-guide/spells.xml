@@ -1,0 +1,1023 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Spells</name>
+		<description>Personal-use content for Grim Hollow: The Players Guide. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Arboreal Curse" type="Spell" source="Grim Hollow: The Players Guide" id="ID_GHPG_SPELL_ARBOREAL_CURSE">
+		<supports>Druid, Spell Saving Throw</supports>
+		<description>
+			<p>One creature you can see in range that is made of flesh makes a Constitution save. On a failure its skin starts turning to bark and it is restrained; on a success nothing happens.</p>
+			<p class="indent">The restrained creature saves again at the end of each of its turns. Three successes end the spell. Three failures turn it into a tree, petrified for the duration. The successes and failures needn’t be in a row.</p>
+			<p class="indent">Burning, felling or otherwise destroying the tree kills the creature.</p>
+			<p class="indent"><i>Remove Curse</i>, <i>Wish</i> or similar magic can undo the change within one year. After a year and a day as a tree, it is permanent and nothing reverses it.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 120</i></p>
+			<div class="reference"><div element="ID_PHB_SPELL_REMOVE_CURSE" /><div element="ID_PHB_SPELL_WISH" /></div>
+		</description>
+		<setters>
+			<set name="keywords"></set>
+			<set name="level">7</set>
+			<set name="school">Transmutation</set>
+			<set name="time">1 action</set>
+			<set name="duration">Until dispelled</set>
+			<set name="range">60 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a cup of sap</set>
+			<set name="isConcentration">false</set>
+			<set name="isRitual">false</set>
+		</setters>
+	</element>
+
+	<element name="Blood Bond" type="Spell" source="Grim Hollow: The Players Guide" id="ID_GHPG_SPELL_BLOOD_BOND">
+		<supports>Druid, Sangromancy</supports>
+		<description>
+			<p><b><i>Sangromancy.</i></b> You must expend three Hit Dice as part of casting this spell, or it fails.</p>
+			<p class="indent">Roll the expended Hit Dice; the creature you touch gains that many temporary hit points.</p>
+			<p class="indent">For the duration you always know its direction and distance, the two of you can talk telepathically (if its Intelligence is 3 or higher), and you can target it with your spells that have a range of Self or Touch. None of this works while you are on different planes.</p>
+			<p class="indent">The creature can end the spell at any time. If it does, it loses whatever is left of these temporary hit points and takes that much necrotic damage.</p>
+			<p class="indent"><b><i>At Higher Levels.</i></b> With a 5th- or 6th-level slot the spell lasts 8 hours; with a 7th- or 8th-level slot, 24 hours; with a 9th-level slot, 7 days.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 120</i></p>
+		</description>
+		<setters>
+			<set name="keywords">sangromancy, hit dice</set>
+			<set name="level">3</set>
+			<set name="school">Enchantment</set>
+			<set name="time">1 action</set>
+			<set name="duration">1 hour</set>
+			<set name="range">Touch</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a rag soaked in your own blood</set>
+			<set name="isConcentration">false</set>
+			<set name="isRitual">false</set>
+		</setters>
+	</element>
+
+	<element name="Bloodletter" type="Spell" source="Grim Hollow: The Players Guide" id="ID_GHPG_SPELL_BLOODLETTER">
+		<supports>Cleric, Paladin, Ranger, Spell Saving Throw</supports>
+		<description>
+			<p>Touch a nonmagical weapon. The next creature it hits before the spell ends must succeed on a Constitution save or suffer a festering wound, taking 2d6 necrotic damage at the start of each of its turns until the spell ends. A creature can have only one festering wound at a time.</p>
+			<p class="indent">Any magical healing of 1 hit point or more closes the wound and stops the damage.</p>
+			<p class="indent"><b><i>At Higher Levels.</i></b> The wound’s damage grows by 1d6 for each slot level above 2nd.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 121</i></p>
+		</description>
+		<setters>
+			<set name="keywords"></set>
+			<set name="level">2</set>
+			<set name="school">Necromancy</set>
+			<set name="time">1 bonus action</set>
+			<set name="duration">Concentration, up to 1 minute</set>
+			<set name="range">Touch</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">false</set>
+			<set name="materialComponent"></set>
+			<set name="isConcentration">true</set>
+			<set name="isRitual">false</set>
+		</setters>
+	</element>
+
+	<element name="Blood Rush" type="Spell" source="Grim Hollow: The Players Guide" id="ID_GHPG_SPELL_BLOOD_RUSH">
+		<supports>Druid, Ranger, Sangromancy</supports>
+		<description>
+			<p><b><i>Sangromancy.</i></b> You must expend one Hit Die as part of casting this spell, or it fails.</p>
+			<p class="indent">Roll the expended Hit Die and regain hit points equal to the result + your spellcasting ability modifier.</p>
+			<p class="indent"><b><i>At Higher Levels.</i></b> You can expend and roll one more Hit Die for each slot level above 1st.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 121</i></p>
+		</description>
+		<setters>
+			<set name="keywords">sangromancy, hit dice</set>
+			<set name="level">1</set>
+			<set name="school">Transmutation</set>
+			<set name="time">1 bonus action</set>
+			<set name="duration">Instantaneous</set>
+			<set name="range">Self</set>
+			<set name="hasVerbalComponent">false</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">false</set>
+			<set name="materialComponent"></set>
+			<set name="isConcentration">false</set>
+			<set name="isRitual">false</set>
+		</setters>
+	</element>
+
+	<element name="Calling Card" type="Spell" source="Grim Hollow: The Players Guide" id="ID_GHPG_SPELL_CALLING_CARD">
+		<supports>Bard, Ranger, Sorcerer, Warlock, Wizard</supports>
+		<description>
+			<p>You leave a magical mark on a corpse you touch. It is either visible, as a rune or word on the skin, or invisible.</p>
+			<p class="indent">Anyone who examines the corpse specifically looking for a calling card finds it automatically, visible or not.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 121</i></p>
+		</description>
+		<setters>
+			<set name="keywords"></set>
+			<set name="level">0</set>
+			<set name="school">Illusion</set>
+			<set name="time">1 action</set>
+			<set name="duration">Until dispelled</set>
+			<set name="range">Touch</set>
+			<set name="hasVerbalComponent">false</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a stamp carved like the mark left by your calling card</set>
+			<set name="isConcentration">false</set>
+			<set name="isRitual">false</set>
+		</setters>
+	</element>
+
+	<element name="Circle of Scarlet" type="Spell" source="Grim Hollow: The Players Guide" id="ID_GHPG_SPELL_CIRCLE_OF_SCARLET">
+		<supports>Sorcerer, Warlock, Sangromancy, Spell Saving Throw</supports>
+		<description>
+			<p><b><i>Sangromancy.</i></b> You must expend four Hit Dice as part of casting this spell, or it fails.</p>
+			<p class="indent">Choose a point on the ground in range and roll the expended Hit Dice. A pillar of blood erupts there, filling a cylinder with a 15-foot radius and a height of 100 feet. Each creature inside takes necrotic damage equal to the total and makes a Constitution save. On a failure, it must also expend and roll four of its own Hit Dice and takes that much more necrotic damage.</p>
+			<p class="indent">You gain 5 temporary hit points for each creature that fails the save.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 121</i></p>
+		</description>
+		<setters>
+			<set name="keywords">sangromancy, hit dice</set>
+			<set name="level">4</set>
+			<set name="school">Evocation</set>
+			<set name="time">1 action</set>
+			<set name="duration">Instantaneous</set>
+			<set name="range">120 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a piece of parchment with a circle drawn in humanoid blood</set>
+			<set name="isConcentration">false</set>
+			<set name="isRitual">false</set>
+		</setters>
+	</element>
+
+	<element name="Consume Mind" type="Spell" source="Grim Hollow: The Players Guide" id="ID_GHPG_SPELL_CONSUME_MIND">
+		<supports>Cleric, Warlock, Wizard</supports>
+		<description>
+			<p>You eat part of a corpse’s brain and take on what it knew. The corpse must have a brain, can’t be undead, and must have been dead no more than three days unless it was preserved.</p>
+			<p class="indent">For the duration you can try to recall any important fact the creature knew, such as family history, recent events, the layout of a building, a password or how it died. Each fact needs an ability check with your spellcasting modifier against a DC equal to the corpse’s Intelligence score. You get one attempt per fact.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 121</i></p>
+		</description>
+		<setters>
+			<set name="keywords"></set>
+			<set name="level">4</set>
+			<set name="school">Necromancy</set>
+			<set name="time">1 action</set>
+			<set name="duration">1 hour</set>
+			<set name="range">Self</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a 1-ounce fresh or magically preserved portion of another creature’s brain</set>
+			<set name="isConcentration">false</set>
+			<set name="isRitual">false</set>
+		</setters>
+	</element>
+
+	<element name="Consumption" type="Spell" source="Grim Hollow: The Players Guide" id="ID_GHPG_SPELL_CONSUMPTION">
+		<supports>Druid, Sorcerer, Wizard, Sangromancy, Spell Saving Throw</supports>
+		<description>
+			<p><b><i>Sangromancy.</i></b> You must expend one Hit Die as part of casting this spell, or it fails.</p>
+			<p class="indent">Choose a creature in range and roll the expended Hit Die. The creature loses that many hit points.</p>
+			<p class="indent">At the end of each of its turns, the creature makes a Constitution save. On a failure, roll the same Hit Die again and it loses that many hit points. On a success, the effect ends for it.</p>
+			<p class="indent"><b><i>At Higher Levels.</i></b> You can choose one more target for each slot level above 1st.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 121</i></p>
+		</description>
+		<setters>
+			<set name="keywords">sangromancy, hit dice</set>
+			<set name="level">1</set>
+			<set name="school">Evocation</set>
+			<set name="time">1 bonus action</set>
+			<set name="duration">Concentration, up to 1 minute</set>
+			<set name="range">60 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a malnourished leech</set>
+			<set name="isConcentration">true</set>
+			<set name="isRitual">false</set>
+		</setters>
+	</element>
+
+	<element name="Creeping Death" type="Spell" source="Grim Hollow: The Players Guide" id="ID_GHPG_SPELL_CREEPING_DEATH">
+		<supports>Warlock, Wizard, Sangromancy, Spell Saving Throw</supports>
+		<description>
+			<p><b><i>Sangromancy.</i></b> You must expend eight Hit Dice as part of casting this spell, or it fails.</p>
+			<p class="indent">Choose a creature in range and roll the eight expended Hit Dice. The total is its creeping death threshold. If its current hit points are ever equal to or below the threshold while the spell lasts, it dies at once.</p>
+			<p class="indent">On each of your turns you can use a bonus action to make the target roll a Constitution save. Roll 2d6 and add the result to the threshold on a failure, or half of it on a success. Three successes, in a row or not, end the spell.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 122</i></p>
+		</description>
+		<setters>
+			<set name="keywords">sangromancy, hit dice</set>
+			<set name="level">8</set>
+			<set name="school">Necromancy</set>
+			<set name="time">1 action</set>
+			<set name="duration">Concentration, up to 1 minute</set>
+			<set name="range">60 feet</set>
+			<set name="hasVerbalComponent">false</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">false</set>
+			<set name="materialComponent"></set>
+			<set name="isConcentration">true</set>
+			<set name="isRitual">false</set>
+		</setters>
+	</element>
+
+	<element name="Creeping Touch" type="Spell" source="Grim Hollow: The Players Guide" id="ID_GHPG_SPELL_CREEPING_TOUCH">
+		<supports>Bard, Sorcerer, Warlock, Wizard</supports>
+		<description>
+			<p>Your hand drops off at the wrist and becomes a spider. While it is within 100 feet you can communicate with it telepathically, and as an action you can see and hear through it until the start of your next turn. You are blind and deaf to your own surroundings during that time.</p>
+			<p class="indent">If the spider dies or can’t get back to you, your hand is restored but you take 1d6 psychic damage. If you order it to return, it crawls back onto your wrist and the spell ends.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 122</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB_COMPANION_SPIDER" /></div>
+		</description>
+		<setters>
+			<set name="keywords"></set>
+			<set name="level">1</set>
+			<set name="school">Transmutation</set>
+			<set name="time">1 action</set>
+			<set name="duration">Concentration, up to 10 minutes</set>
+			<set name="range">Self</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">false</set>
+			<set name="materialComponent"></set>
+			<set name="isConcentration">true</set>
+			<set name="isRitual">false</set>
+		</setters>
+	</element>
+
+	<element name="Crimson Lash" type="Spell" source="Grim Hollow: The Players Guide" id="ID_GHPG_SPELL_CRIMSON_LASH">
+		<supports>Warlock, Wizard, Sangromancy</supports>
+		<description>
+			<p><b><i>Sangromancy.</i></b> You must expend one Hit Die as part of casting this spell, or it fails.</p>
+			<p class="indent">A lash of congealed blood springs from your hand and lasts until the spell ends. It is a magic simple weapon with the light, finesse and reach properties, and you are proficient with it. You can use your spellcasting modifier for its attack and damage rolls in place of Strength or Dexterity.</p>
+			<p class="indent">It deals necrotic damage, using the same die as the Hit Die you expended. Whenever a creature takes damage from it, its hit point maximum drops by the same amount.</p>
+			<p class="indent"><b><i>At Higher Levels.</i></b> With a 3rd- or 4th-level slot, you can make two attacks when you take the Attack action, if both are with the lash. With a 5th-level or higher slot, you can make three, if all are with the lash.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 122</i></p>
+		</description>
+		<setters>
+			<set name="keywords">sangromancy, hit dice</set>
+			<set name="level">1</set>
+			<set name="school">Conjuration</set>
+			<set name="time">1 bonus action</set>
+			<set name="duration">10 minutes</set>
+			<set name="range">Self</set>
+			<set name="hasVerbalComponent">false</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">false</set>
+			<set name="materialComponent"></set>
+			<set name="isConcentration">false</set>
+			<set name="isRitual">false</set>
+		</setters>
+	</element>
+
+	<element name="Crown of Radiance" type="Spell" source="Grim Hollow: The Players Guide" id="ID_GHPG_SPELL_CROWN_OF_RADIANCE">
+		<supports>Bard, Cleric, Druid</supports>
+		<description>
+			<p>A burning crown of holy light sits on your head. Any fiend, fey or undead takes 2d8 radiant damage when it moves within 20 feet of you or starts its turn there.</p>
+			<p class="indent">The crown sheds bright light for 30 feet and dim light for 30 feet more.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 122</i></p>
+		</description>
+		<setters>
+			<set name="keywords"></set>
+			<set name="level">6</set>
+			<set name="school">Evocation</set>
+			<set name="time">1 action</set>
+			<set name="duration">10 minutes</set>
+			<set name="range">Self</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">false</set>
+			<set name="materialComponent"></set>
+			<set name="isConcentration">false</set>
+			<set name="isRitual">false</set>
+		</setters>
+	</element>
+
+	<element name="Dark Sacrament" type="Spell" source="Grim Hollow: The Players Guide" id="ID_GHPG_SPELL_DARK_SACRAMENT">
+		<supports>Warlock, Wizard, Sangromancy, Spell Attack</supports>
+		<description>
+			<p><b><i>Sangromancy.</i></b> You must expend four Hit Dice as part of casting this spell, or it fails.</p>
+			<p class="indent">Make a melee spell attack with the dagger against a creature within 5 feet. On a hit, roll the expended Hit Dice plus 4d8 and deal that much necrotic damage. If this drops the creature to 0 hit points, it dies and you gain one dark blessing of your choice:</p>
+			<p class="indent"><b><i>Unassailable.</i></b> You have advantage on all saving throws.</p>
+			<p class="indent"><b><i>Unbreakable.</i></b> You grow by one size category, gain temporary hit points equal to your Constitution modifier (minimum 1) at the start of each of your turns, and deal an extra 1d4 damage with weapon attacks.</p>
+			<p class="indent"><b><i>Unerring.</i></b> Your proficiency bonus goes up by 2.</p>
+			<p class="indent">The blessing lasts 10 minutes or until you drop to 0 hit points. While you have it, you take an extra 1d4 damage whenever you take radiant damage.</p>
+			<p class="indent"><b><i>At Higher Levels.</i></b> The attack’s damage grows by 1d8 for each slot level above 4th.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 122</i></p>
+		</description>
+		<setters>
+			<set name="keywords">sangromancy, hit dice</set>
+			<set name="level">4</set>
+			<set name="school">Evocation</set>
+			<set name="time">1 action</set>
+			<set name="duration">Instantaneous</set>
+			<set name="range">Self</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a dagger encrusted in jewels worth at least 100 gp</set>
+			<set name="isConcentration">false</set>
+			<set name="isRitual">false</set>
+		</setters>
+	</element>
+
+	<element name="Earth Worm" type="Spell" source="Grim Hollow: The Players Guide" id="ID_GHPG_SPELL_EARTH_WORM">
+		<supports>Druid, Wizard, Spell Attack, Spell Saving Throw</supports>
+		<description>
+			<p>The ground at an unoccupied point in range becomes a wormlike maw. It can strike at once: make a melee spell attack against a creature within 5 feet of the maw. A hit deals 3d8 + your spellcasting ability modifier piercing damage, and a Large or smaller target must succeed on a Dexterity save or be swallowed.</p>
+			<p class="indent">A swallowed creature is blinded and restrained, has total cover against everything outside the worm, and takes 6d6 bludgeoning damage at the start of each of your turns. On its turn it can use an action to repeat the save; on a success it is spat out, landing prone within 10 feet of the worm.</p>
+			<p class="indent">As a bonus action on your turn, you can move the worm up to 20 feet and repeat the attack against a creature within 5 feet of it.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 123</i></p>
+		</description>
+		<setters>
+			<set name="keywords"></set>
+			<set name="level">6</set>
+			<set name="school">Transmutation</set>
+			<set name="time">1 action</set>
+			<set name="duration">Concentration, up to 1 minute</set>
+			<set name="range">60 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">false</set>
+			<set name="materialComponent"></set>
+			<set name="isConcentration">true</set>
+			<set name="isRitual">false</set>
+		</setters>
+	</element>
+
+	<element name="Fiend Flesh" type="Spell" source="Grim Hollow: The Players Guide" id="ID_GHPG_SPELL_FIEND_FLESH">
+		<supports>Bard, Cleric, Sorcerer, Warlock, Wizard</supports>
+		<description>
+			<p>A willing creature you touch grows red, scaly skin. For the duration it has resistance to cold, fire and lightning damage and immunity to poison damage.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 123</i></p>
+		</description>
+		<setters>
+			<set name="keywords"></set>
+			<set name="level">2</set>
+			<set name="school">Transmutation</set>
+			<set name="time">1 action</set>
+			<set name="duration">Concentration, up to 1 hour</set>
+			<set name="range">Touch</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a handful of sulfur</set>
+			<set name="isConcentration">true</set>
+			<set name="isRitual">false</set>
+		</setters>
+	</element>
+
+	<element name="Flash Fever" type="Spell" source="Grim Hollow: The Players Guide" id="ID_GHPG_SPELL_FLASH_FEVER">
+		<supports>Druid, Warlock, Spell Saving Throw</supports>
+		<description>
+			<p>A living creature you choose in range breaks into a cold sweat and makes a Constitution save. On a success the spell ends. On a failure it becomes feverish and takes 1d6 fire damage at the start of its next turn.</p>
+			<p class="indent">While the spell lasts, you can use your reaction at the start of the creature’s turn to deal the fire damage again, with 1d6 more each time. The creature can use its action to cool down and repeat the save, ending the spell on a success.</p>
+			<p class="indent"><b><i>At Higher Levels.</i></b> The initial damage grows by 1d6 for each slot level above 3rd.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 123</i></p>
+		</description>
+		<setters>
+			<set name="keywords"></set>
+			<set name="level">3</set>
+			<set name="school">Necromancy</set>
+			<set name="time">1 action</set>
+			<set name="duration">Concentration, up to 1 minute</set>
+			<set name="range">60 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">flint and steel</set>
+			<set name="isConcentration">true</set>
+			<set name="isRitual">false</set>
+		</setters>
+	</element>
+
+	<element name="Flense" type="Spell" source="Grim Hollow: The Players Guide" id="ID_GHPG_SPELL_FLENSE">
+		<supports>Cleric, Wizard, Spell Attack, Spell Saving Throw</supports>
+		<description>
+			<p>Necromantic force peels the skin from a creature you can see in range. Make a ranged spell attack against it. The target makes a Constitution save, taking 8d6 necrotic damage on a failure or half as much on a success.</p>
+			<p class="indent">On each of your turns while the spell lasts, you can use your action to make the same target save again and take the damage again. The spell ends early if the target leaves the spell’s range, drops to 0 hit points or has total cover from you.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 123</i></p>
+		</description>
+		<setters>
+			<set name="keywords"></set>
+			<set name="level">8</set>
+			<set name="school">Necromancy</set>
+			<set name="time">1 action</set>
+			<set name="duration">Concentration, up to 1 minute</set>
+			<set name="range">60 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a scalpel</set>
+			<set name="isConcentration">true</set>
+			<set name="isRitual">false</set>
+		</setters>
+	</element>
+
+	<element name="Ghost Light" type="Spell" source="Grim Hollow: The Players Guide" id="ID_GHPG_SPELL_GHOST_LIGHT">
+		<supports>Bard, Cleric, Sorcerer, Wizard</supports>
+		<description>
+			<p>Touch an object no larger than 10 feet in any dimension and name any number of creatures you can see within 10 feet. The object sheds silvery bright light for 20 feet and dim light for 20 feet more, but only the creatures you named can see it. Everyone else sees the area as it normally looks.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 123</i></p>
+		</description>
+		<setters>
+			<set name="keywords"></set>
+			<set name="level">1</set>
+			<set name="school">Evocation</set>
+			<set name="time">1 action</set>
+			<set name="duration">1 hour</set>
+			<set name="range">Touch</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a clear marble</set>
+			<set name="isConcentration">false</set>
+			<set name="isRitual">false</set>
+		</setters>
+	</element>
+
+	<element name="Heartseeker" type="Spell" source="Grim Hollow: The Players Guide" id="ID_GHPG_SPELL_HEARTSEEKER">
+		<supports>Sorcerer, Wizard, Sangromancy, Spell Attack, Spell Saving Throw</supports>
+		<description>
+			<p><b><i>Sangromancy.</i></b> You must expend six Hit Dice as part of casting this spell, or it fails.</p>
+			<p class="indent">Your blood hardens into a barbed arrow and flies at a creature you choose in range. Make a ranged spell attack. On a hit, roll the expended Hit Dice and deal that much piercing damage, and the arrow starts digging toward the heart.</p>
+			<p class="indent">At the start of its next turn, the creature makes a Constitution save. On a failure, attacks against it are critical hits on a roll of 19 or 20. It repeats the save at the start of each later turn, and each failure widens the critical range by 1 more.</p>
+			<p class="indent">Three successes, in a row or not, end the spell. The wider critical range lasts only as long as the spell.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 123</i></p>
+		</description>
+		<setters>
+			<set name="keywords">sangromancy, hit dice</set>
+			<set name="level">6</set>
+			<set name="school">Evocation</set>
+			<set name="time">1 action</set>
+			<set name="duration">Concentration, up to 1 minute</set>
+			<set name="range">300 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a ruby worth at least 100 gp</set>
+			<set name="isConcentration">true</set>
+			<set name="isRitual">false</set>
+		</setters>
+	</element>
+
+	<element name="Hunter Sense" type="Spell" source="Grim Hollow: The Players Guide" id="ID_GHPG_SPELL_HUNTER_SENSE">
+		<supports>Druid, Ranger</supports>
+		<description>
+			<p>Touch one willing creature. For the duration, it treats a d20 roll of 9 or lower on a Wisdom (Perception) check as a 10.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 124</i></p>
+		</description>
+		<setters>
+			<set name="keywords"></set>
+			<set name="level">0</set>
+			<set name="school">Divination</set>
+			<set name="time">1 action</set>
+			<set name="duration">Concentration, up to 1 minute</set>
+			<set name="range">Touch</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">false</set>
+			<set name="materialComponent"></set>
+			<set name="isConcentration">true</set>
+			<set name="isRitual">false</set>
+		</setters>
+	</element>
+
+	<element name="Incite Riot" type="Spell" source="Grim Hollow: The Players Guide" id="ID_GHPG_SPELL_INCITE_RIOT">
+		<supports>Bard, Sorcerer, Warlock, Wizard, Spell Saving Throw</supports>
+		<description>
+			<p>You wave the red handkerchief at any number of creatures of your choice in range that can see you. A target that fails a Wisdom save is charmed by you for the duration, unless you or your allies do anything harmful to it.</p>
+			<p class="indent">A creature charmed this way must spend its turn making unarmed strikes against the nearest creature other than you, or moving toward the nearest target. It repeats the save at the end of each of its turns, ending the effect on itself on a success.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 124</i></p>
+		</description>
+		<setters>
+			<set name="keywords"></set>
+			<set name="level">5</set>
+			<set name="school">Enchantment</set>
+			<set name="time">1 action</set>
+			<set name="duration">Concentration, up to 1 minute</set>
+			<set name="range">30 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a red handkerchief</set>
+			<set name="isConcentration">true</set>
+			<set name="isRitual">false</set>
+		</setters>
+	</element>
+
+	<element name="Investiture of Venom" type="Spell" source="Grim Hollow: The Players Guide" id="ID_GHPG_SPELL_INVESTITURE_OF_VENOM">
+		<supports>Druid, Ranger, Spell Saving Throw</supports>
+		<description>
+			<p>Your veins swell and turn green, and your eyes weep poison. Until the spell ends:</p>
+			<ul><li>Poison damage and the poisoned condition can’t affect you.</li><li>Look at a creature within 30 feet and you know whether it resists or is immune to poison damage and whether it is immune to the poisoned condition.</li><li>As a bonus action, you can make a creature within 30 feet roll a Constitution save. On a failure, it loses any resistance or immunity to poison damage or the poisoned condition until the end of your next turn.</li><li>As an action, you can spray toxins in a line 15 feet long and 5 feet wide. Each creature in it makes a Constitution save, taking 4d6 poison damage on a failure or half as much on a success. A creature that fails is also poisoned until the end of your next turn.</li></ul>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 124</i></p>
+		</description>
+		<setters>
+			<set name="keywords"></set>
+			<set name="level">5</set>
+			<set name="school">Transmutation</set>
+			<set name="time">1 action</set>
+			<set name="duration">Concentration, up to 10 minutes</set>
+			<set name="range">Self</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">false</set>
+			<set name="materialComponent"></set>
+			<set name="isConcentration">true</set>
+			<set name="isRitual">false</set>
+		</setters>
+	</element>
+
+	<element name="Little Death" type="Spell" source="Grim Hollow: The Players Guide" id="ID_GHPG_SPELL_LITTLE_DEATH">
+		<supports>Warlock</supports>
+		<description>
+			<p>You die, dropping to 0 hit points, and when your next turn starts you become a <i>ghost</i> in your corpse’s space. You use the ghost’s statistics and can use only its abilities, but you keep your alignment and personality, and you add your proficiency bonus to your attack rolls and to the save DCs of your ghost abilities.</p>
+			<p class="indent">The DM secretly rolls 1d8 when you cast the spell, and it ends after that many hours. It ends early if you drop to 0 hit points as a ghost, or if you use an action to end it. If the material component is still on your corpse, you return to life with half your maximum hit points. If it isn’t, you make death saving throws as normal.</p>
+			<p class="indent">If your body is destroyed or too damaged to survive while the spell is active, you stay a ghost indefinitely: until you drop to 0 hit points, another effect destroys you, or your body is targeted by magic that restores the dead, such as <i>Raise Dead</i> or <i>Resurrection</i>.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 124</i></p>
+			<div class="reference"><div element="ID_PHB_SPELL_RAISE_DEAD" /><div element="ID_PHB_SPELL_RESURRECTION" /></div>
+		</description>
+		<setters>
+			<set name="keywords"></set>
+			<set name="level">5</set>
+			<set name="school">Necromancy</set>
+			<set name="time">1 action</set>
+			<set name="duration">Up to 8 hours</set>
+			<set name="range">Self</set>
+			<set name="hasVerbalComponent">false</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">an item of personal sentimental value worth at least 1 sp</set>
+			<set name="isConcentration">false</set>
+			<set name="isRitual">false</set>
+		</setters>
+	</element>
+
+	<element name="Magic Mirror" type="Spell" source="Grim Hollow: The Players Guide" id="ID_GHPG_SPELL_MAGIC_MIRROR">
+		<supports>Sorcerer</supports>
+		<description>
+			<p>A shimmering bubble turns the triggering spell toward another creature you can see within 60 feet. If the spell is 5th level or lower, that creature becomes its target instead of you.</p>
+			<p class="indent">If it is 6th level or higher, make an ability check with your spellcasting ability against DC 10 + the spell’s level. The spell is redirected only if you succeed; otherwise you are still its target.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 124</i></p>
+		</description>
+		<setters>
+			<set name="keywords"></set>
+			<set name="level">5</set>
+			<set name="school">Abjuration</set>
+			<set name="time">1 reaction, which you take when you are targeted by a spell</set>
+			<set name="duration">Instantaneous</set>
+			<set name="range">Self</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a polished silver marble</set>
+			<set name="isConcentration">false</set>
+			<set name="isRitual">false</set>
+		</setters>
+	</element>
+
+	<element name="Mortality" type="Spell" source="Grim Hollow: The Players Guide" id="ID_GHPG_SPELL_MORTALITY">
+		<supports>Sorcerer, Sangromancy, Spell Saving Throw</supports>
+		<description>
+			<p><b><i>Sangromancy.</i></b> You must expend five Hit Dice as part of casting this spell, or it fails.</p>
+			<p class="indent">Choose an aberration, celestial, elemental, fey or fiend in range and roll the expended Hit Dice. The creature must succeed on a Charisma save or have its current and maximum hit points reduced by the total.</p>
+			<p class="indent">If it fails, then for the duration it also loses all damage resistances and immunities, its creature type becomes humanoid, and it takes an extra 1d4 necrotic damage whenever it takes damage.</p>
+			<p class="indent">If the creature drops to 0 hit points while affected, it dies and the changes are permanent. They can be undone only by restoring it to life and then using <i>Remove Curse</i> or similar magic on it.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 125</i></p>
+			<div class="reference"><div element="ID_PHB_SPELL_REMOVE_CURSE" /></div>
+		</description>
+		<setters>
+			<set name="keywords">sangromancy, hit dice</set>
+			<set name="level">5</set>
+			<set name="school">Transmutation</set>
+			<set name="time">1 action</set>
+			<set name="duration">Concentration, up to 1 minute</set>
+			<set name="range">120 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">the skull of a humanoid encrusted in gems worth at least 200 gp</set>
+			<set name="isConcentration">true</set>
+			<set name="isRitual">false</set>
+		</setters>
+	</element>
+
+	<element name="Neutralize Aura" type="Spell" source="Grim Hollow: The Players Guide" id="ID_GHPG_SPELL_NEUTRALIZE_AURA">
+		<supports>Bard, Cleric, Paladin</supports>
+		<description>
+			<p>Fey, fiends, celestials and undead can’t perceive a willing creature you touch by magical means.</p>
+			<p class="indent">The spell ends if the creature attacks, casts a spell, deals or takes damage, or moves within 5 feet of a creature of one of those types.</p>
+			<p class="indent"><b><i>At Higher Levels.</i></b> You can target one more creature for each slot level above 1st.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 125</i></p>
+		</description>
+		<setters>
+			<set name="keywords"></set>
+			<set name="level">1</set>
+			<set name="school">Abjuration</set>
+			<set name="time">1 minute</set>
+			<set name="duration">Concentration, up to 1 hour</set>
+			<set name="range">Touch</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a sprig of sage</set>
+			<set name="isConcentration">true</set>
+			<set name="isRitual">false</set>
+		</setters>
+	</element>
+
+	<element name="Phoenix Flames" type="Spell" source="Grim Hollow: The Players Guide" id="ID_GHPG_SPELL_PHOENIX_FLAMES">
+		<supports>Cleric, Druid, Sorcerer, Spell Saving Throw</supports>
+		<description>
+			<p>You burn yourself away in a burst of holy fire. Each creature within 20 feet of you makes a Constitution save, taking 30d6 radiant damage and one level of exhaustion on a failure, or half the damage and no exhaustion on a success. A creature killed by this damage is burned to ash.</p>
+			<p class="indent">After 10 minutes you rise from the ashes where you cast the spell, fully restored to life as if by <i>True Resurrection</i>.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 125</i></p>
+			<div class="reference"><div element="ID_PHB_SPELL_TRUE_RESURRECTION" /></div>
+		</description>
+		<setters>
+			<set name="keywords"></set>
+			<set name="level">9</set>
+			<set name="school">Evocation</set>
+			<set name="time">1 action</set>
+			<set name="duration">Instantaneous</set>
+			<set name="range">Self</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">false</set>
+			<set name="materialComponent"></set>
+			<set name="isConcentration">false</set>
+			<set name="isRitual">false</set>
+		</setters>
+	</element>
+
+	<element name="Reanimate" type="Spell" source="Grim Hollow: The Players Guide" id="ID_GHPG_SPELL_REANIMATE">
+		<supports>Druid, Sangromancy</supports>
+		<description>
+			<p><b><i>Sangromancy.</i></b> You must expend three Hit Dice as part of casting this spell, or it fails.</p>
+			<p class="indent">Touch a creature that died within the last 10 minutes. It returns to life with 1 hit point. Roll the expended Hit Dice; it also gains that many temporary hit points.</p>
+			<p class="indent">It loses 1 of these temporary hit points at the start of each of its turns. While any remain, it has a +2 bonus to ability checks, attack rolls and saving throws. When the last one is gone, it gains one level of exhaustion.</p>
+			<p class="indent">The spell can’t bring back a creature that died of old age, and it doesn’t restore missing body parts.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 125</i></p>
+		</description>
+		<setters>
+			<set name="keywords">sangromancy, hit dice</set>
+			<set name="level">3</set>
+			<set name="school">Evocation</set>
+			<set name="time">1 action</set>
+			<set name="duration">Instantaneous</set>
+			<set name="range">Touch</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a melange of wilted daisies and other herbal powders worth at least 300 gp, which this spell consumes</set>
+			<set name="isConcentration">false</set>
+			<set name="isRitual">false</set>
+		</setters>
+	</element>
+
+	<element name="Red Rain" type="Spell" source="Grim Hollow: The Players Guide" id="ID_GHPG_SPELL_RED_RAIN">
+		<supports>Cleric, Warlock, Sangromancy, Spell Saving Throw</supports>
+		<description>
+			<p><b><i>Sangromancy.</i></b> You must expend eight Hit Dice as part of casting this spell, or it fails.</p>
+			<p class="indent">Over the next 1d6 × 5 minutes the sky darkens, and thick drops of blood begin to fall everywhere within 5 miles of you.</p>
+			<p class="indent">Creatures in the area gain one level of exhaustion for every 10 minutes they are directly exposed. Each time one does, it takes 2d10 necrotic damage, and its hit point maximum is reduced by the same amount until it is no longer exhausted. While it has any exhaustion from this spell, it automatically fails saves against being poisoned or diseased.</p>
+			<p class="indent">Beasts and plant creatures in the area must succeed on a Wisdom save or be frightened until they have spent at least 1 minute outside it. Mundane plants wither and die after 10 minutes of exposure.</p>
+			<p class="indent">When the spell ends, roll one of the expended Hit Dice for each hour you concentrated. The total is the number of days before beasts will willingly return to the area and plants can regrow there.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 126</i></p>
+		</description>
+		<setters>
+			<set name="keywords">sangromancy, hit dice</set>
+			<set name="level">8</set>
+			<set name="school">Conjuration</set>
+			<set name="time">10 minutes</set>
+			<set name="duration">Concentration, up to 8 hours</set>
+			<set name="range">Self</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a sponge soaked in blood</set>
+			<set name="isConcentration">true</set>
+			<set name="isRitual">false</set>
+		</setters>
+	</element>
+
+	<element name="Ride the Lightning" type="Spell" source="Grim Hollow: The Players Guide" id="ID_GHPG_SPELL_RIDE_THE_LIGHTNING">
+		<supports>Druid, Sorcerer, Wizard</supports>
+		<description>
+			<p>As living lightning, you teleport to an unoccupied space you can see up to 60 feet away. Each creature within 5 feet of the line between where you started and where you arrive takes 4d6 lightning damage.</p>
+			<p class="indent"><b><i>At Higher Levels.</i></b> For each slot level above 4th, the damage grows by 1d6 and you can teleport 10 feet farther.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 126</i></p>
+		</description>
+		<setters>
+			<set name="keywords"></set>
+			<set name="level">4</set>
+			<set name="school">Conjuration</set>
+			<set name="time">1 action</set>
+			<set name="duration">Instantaneous</set>
+			<set name="range">Self</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a length of copper wire</set>
+			<set name="isConcentration">false</set>
+			<set name="isRitual">false</set>
+		</setters>
+	</element>
+
+	<element name="Sanguine Poppet" type="Spell" source="Grim Hollow: The Players Guide" id="ID_GHPG_SPELL_SANGUINE_POPPET">
+		<supports>Bard, Warlock, Sangromancy, Spell Saving Throw</supports>
+		<description>
+			<p><b><i>Sangromancy.</i></b> You must expend three Hit Dice as part of casting this spell, or it fails.</p>
+			<p class="indent">You smear the component with your blood and it comes alive as a poppet under your control. It has 30 hit points and an AC of 10 + your proficiency bonus + your spellcasting ability modifier. The spell ends at once if it drops to 0 hit points or is more than a mile from you.</p>
+			<p class="indent">As a bonus action on your turn, the poppet can walk or climb up to 30 feet, and you see and hear through it until the start of your next turn.</p>
+			<p class="indent">As an action, you can make the poppet burst, which ends the spell. Roll the expended Hit Dice. Each creature within 30 feet of it makes a Constitution save, taking that much necrotic damage on a failure or half as much on a success.</p>
+			<p class="indent"><b><i>At Higher Levels.</i></b> For each slot level above 3rd, you can expend one more Hit Die and the duration is one hour longer.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 126</i></p>
+		</description>
+		<setters>
+			<set name="keywords">sangromancy, hit dice</set>
+			<set name="level">3</set>
+			<set name="school">Transmutation</set>
+			<set name="time">1 minute</set>
+			<set name="duration">Concentration, up to 1 hour</set>
+			<set name="range">Touch</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">an object shaped like a creature worth 1 cp or more</set>
+			<set name="isConcentration">true</set>
+			<set name="isRitual">false</set>
+		</setters>
+	</element>
+
+	<element name="Sanguine Shield" type="Spell" source="Grim Hollow: The Players Guide" id="ID_GHPG_SPELL_SANGUINE_SHIELD">
+		<supports>Sorcerer, Wizard, Sangromancy</supports>
+		<description>
+			<p><b><i>Sangromancy.</i></b> You must expend two Hit Dice as part of casting this spell, or it fails.</p>
+			<p class="indent">You pull a whirling shield of blood from the wounded around you. You gain 5 temporary hit points for each creature within 30 feet, including you, that is below its hit point maximum, up to 15.</p>
+			<p class="indent">While you have these temporary hit points, you count as having half cover against ranged attacks. Any that are left vanish when the spell ends.</p>
+			<p class="indent"><b><i>At Higher Levels.</i></b> When you use a slot of 4th level or higher, the maximum temporary hit points increase by 5 for each two slot levels above 2nd.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 126</i></p>
+		</description>
+		<setters>
+			<set name="keywords">sangromancy, hit dice</set>
+			<set name="level">2</set>
+			<set name="school">Abjuration</set>
+			<set name="time">1 action</set>
+			<set name="duration">Concentration, up to 1 minute</set>
+			<set name="range">Self</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">false</set>
+			<set name="materialComponent"></set>
+			<set name="isConcentration">true</set>
+			<set name="isRitual">false</set>
+		</setters>
+	</element>
+
+	<element name="Sense Lifeblood" type="Spell" source="Grim Hollow: The Players Guide" id="ID_GHPG_SPELL_SENSE_LIFEBLOOD">
+		<supports>Druid, Ranger, Sorcerer, Sangromancy</supports>
+		<description>
+			<p><b><i>Sangromancy.</i></b> You must expend two Hit Dice as part of casting this spell, or it fails.</p>
+			<p class="indent">You sense the blood in creatures you can see. You can tell whether two or more of them are biologically related, and how, and whether a creature is at or below half its hit point maximum.</p>
+			<p class="indent">When you deal damage to a creature at or below half, roll two extra dice and add them to the damage. These are the same size as the two Hit Dice you expended.</p>
+			<p class="indent"><b><i>At Higher Levels.</i></b> You can concentrate on the spell for up to 1 hour with a 4th- or 5th-level slot, or up to 8 hours with a slot of 6th level or higher.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 127</i></p>
+		</description>
+		<setters>
+			<set name="keywords">sangromancy, hit dice</set>
+			<set name="level">2</set>
+			<set name="school">Divination</set>
+			<set name="time">1 bonus action</set>
+			<set name="duration">Concentration, up to 1 minute</set>
+			<set name="range">Self</set>
+			<set name="hasVerbalComponent">false</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">false</set>
+			<set name="materialComponent"></set>
+			<set name="isConcentration">true</set>
+			<set name="isRitual">false</set>
+		</setters>
+	</element>
+
+	<element name="Serpent Tongue" type="Spell" source="Grim Hollow: The Players Guide" id="ID_GHPG_SPELL_SERPENT_TONGUE">
+		<supports>Warlock, Wizard, Spell Attack, Spell Saving Throw</supports>
+		<description>
+			<p>Your tongue becomes a venomous snake that can bite at once: make a melee spell attack against a creature within 5 feet. On a hit, it takes 1d8 piercing damage and must succeed on a Constitution save or be poisoned. It repeats the save at the end of each turn, ending the condition on a success.</p>
+			<p class="indent">As a bonus action on your turn, you can repeat the attack against a creature within 5 feet.</p>
+			<p class="indent"><b><i>At Higher Levels.</i></b> The damage grows by 1d8 for each slot level above 3rd.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 127</i></p>
+		</description>
+		<setters>
+			<set name="keywords"></set>
+			<set name="level">3</set>
+			<set name="school">Transmutation</set>
+			<set name="time">1 bonus action</set>
+			<set name="duration">1 minute</set>
+			<set name="range">Self</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">false</set>
+			<set name="materialComponent"></set>
+			<set name="isConcentration">false</set>
+			<set name="isRitual">false</set>
+		</setters>
+	</element>
+
+	<element name="Spirit Swarm" type="Spell" source="Grim Hollow: The Players Guide" id="ID_GHPG_SPELL_SPIRIT_SWARM">
+		<supports>Cleric, Wizard, Spell Saving Throw</supports>
+		<description>
+			<p>You call vengeful spirits down on a creature you can see in range, which makes a Charisma save. On a failure, it takes 8d8 psychic damage and is frightened of you until the spell ends. On a success, it takes half the damage and isn’t frightened.</p>
+			<p class="indent">A creature with a Charisma score of 2 or lower is unaffected.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 128</i></p>
+		</description>
+		<setters>
+			<set name="keywords"></set>
+			<set name="level">5</set>
+			<set name="school">Necromancy</set>
+			<set name="time">1 action</set>
+			<set name="duration">Concentration, up to 1 minute</set>
+			<set name="range">120 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">false</set>
+			<set name="materialComponent"></set>
+			<set name="isConcentration">true</set>
+			<set name="isRitual">false</set>
+		</setters>
+	</element>
+
+	<element name="Steal Immortality" type="Spell" source="Grim Hollow: The Players Guide" id="ID_GHPG_SPELL_STEAL_IMMORTALITY">
+		<supports>Warlock, Sangromancy</supports>
+		<description>
+			<p><b><i>Sangromancy.</i></b> You must expend nine Hit Dice as part of casting this spell, or it fails.</p>
+			<p class="indent">The total rolled on the expended Hit Dice is your mortal hit points, so write it down. The triggering creature dies at once; if it would normally go back to its home plane at 0 hit points, it is destroyed instead. Your creature type becomes the same as the dead creature’s.</p>
+			<p class="indent">While changed, you are immune to poison and disease, don’t need to eat, drink or breathe, and have resistance to nonmagical damage. You also gain a benefit from your new type:</p>
+			<p class="indent"><b><i>Celestial.</i></b> Resistance to radiant and necrotic damage and a fly speed of 60 feet.</p>
+			<p class="indent"><b><i>Elemental.</i></b> Resistance to acid, cold, fire, lightning and thunder damage.</p>
+			<p class="indent"><b><i>Fey.</i></b> As a bonus action on each of your turns, you can turn invisible until the start of your next turn or teleport up to 60 feet in any direction.</p>
+			<p class="indent"><b><i>Fiend.</i></b> Resistance to cold and fire damage and a fly speed of 60 feet.</p>
+			<p class="indent"><b><i>Undead.</i></b> Immunity to necrotic damage and to being charmed or frightened.</p>
+			<p class="indent">The change lasts until you cast this spell again or damage drops you to 0 hit points. In the second case, your type returns to normal and your hit points become your mortal hit points.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 128</i></p>
+		</description>
+		<setters>
+			<set name="keywords">sangromancy, hit dice</set>
+			<set name="level">9</set>
+			<set name="school">Transmutation</set>
+			<set name="time">1 reaction, which you take when a celestial, elemental, fey, fiend, or undead within range that you can see is reduced to 0 hit points</set>
+			<set name="duration">Instantaneous</set>
+			<set name="range">300 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">the skull of a humanoid encrusted in gems worth at least 1,000 gp, which the spell consumes</set>
+			<set name="isConcentration">false</set>
+			<set name="isRitual">false</set>
+		</setters>
+	</element>
+
+	<element name="Suffocate" type="Spell" source="Grim Hollow: The Players Guide" id="ID_GHPG_SPELL_SUFFOCATE">
+		<supports>Bard, Sorcerer, Warlock, Wizard, Spell Attack</supports>
+		<description>
+			<p>Unseen hands grab at the throat of one creature you can see in range. Make a spell attack. On a hit, the creature is restrained and, if it needs air, starts to suffocate.</p>
+			<p class="indent">It can last a number of rounds equal to 1 + its Constitution modifier (minimum of 1). At the start of its next turn after that, it falls unconscious, and it can’t regain hit points until it can breathe again.</p>
+			<p class="indent">While conscious, the creature can use its action to make a Strength or Dexterity check (its choice) against your spell save DC, ending the spell on a success.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 129</i></p>
+		</description>
+		<setters>
+			<set name="keywords"></set>
+			<set name="level">3</set>
+			<set name="school">Conjuration</set>
+			<set name="time">1 action</set>
+			<set name="duration">Concentration, up to 1 minute</set>
+			<set name="range">60 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a leather glove</set>
+			<set name="isConcentration">true</set>
+			<set name="isRitual">false</set>
+		</setters>
+	</element>
+
+	<element name="Supernal Smite" type="Spell" source="Grim Hollow: The Players Guide" id="ID_GHPG_SPELL_SUPERNAL_SMITE">
+		<supports>Paladin</supports>
+		<description>
+			<p>The next time you hit a creature with a melee weapon attack before the spell ends, the hit deals an extra 4d6 force damage and breaks the creature’s concentration on any spell.</p>
+			<p class="indent">It also ends every spell of 3rd level or lower on the target. For each spell of 4th level or higher on it, make an ability check with your spellcasting ability against DC 10 + that spell’s level, ending the spell on a success.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 129</i></p>
+		</description>
+		<setters>
+			<set name="keywords"></set>
+			<set name="level">4</set>
+			<set name="school">Evocation</set>
+			<set name="time">1 bonus action</set>
+			<set name="duration">Concentration, up to 1 minute</set>
+			<set name="range">Self</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">false</set>
+			<set name="hasMaterialComponent">false</set>
+			<set name="materialComponent"></set>
+			<set name="isConcentration">true</set>
+			<set name="isRitual">false</set>
+		</setters>
+	</element>
+
+	<element name="Theft of Vitae" type="Spell" source="Grim Hollow: The Players Guide" id="ID_GHPG_SPELL_THEFT_OF_VITAE">
+		<supports>Druid, Wizard, Sangromancy</supports>
+		<description>
+			<p><b><i>Sangromancy.</i></b> You must expend two Hit Dice as part of casting this spell, or it fails.</p>
+			<p class="indent">Roll the expended Hit Dice. The triggering creature takes that much necrotic damage, and you gain temporary hit points equal to the triggering damage plus this necrotic damage, up to 25.</p>
+			<p class="indent"><b><i>At Higher Levels.</i></b> The maximum temporary hit points increase by 10 for each slot level above 2nd.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 129</i></p>
+		</description>
+		<setters>
+			<set name="keywords">sangromancy, hit dice</set>
+			<set name="level">2</set>
+			<set name="school">Transmutation</set>
+			<set name="time">1 reaction, which you take when a creature you can see within 30 feet takes damage</set>
+			<set name="duration">Instantaneous</set>
+			<set name="range">Self</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">false</set>
+			<set name="materialComponent"></set>
+			<set name="isConcentration">false</set>
+			<set name="isRitual">false</set>
+		</setters>
+	</element>
+
+	<element name="Wall of Gloom" type="Spell" source="Grim Hollow: The Players Guide" id="ID_GHPG_SPELL_WALL_OF_GLOOM">
+		<supports>Bard, Wizard, Spell Saving Throw</supports>
+		<description>
+			<p>You raise a wall of churning grey sorrow on a solid surface in range. It is either a straight wall up to 60 feet long, 10 feet high and 5 feet thick, or a ring 20 feet across, up to 20 feet high and 5 feet thick. It blocks line of sight and sheds dim light out to 100 feet.</p>
+			<p class="indent">You and creatures you name when you cast the spell can approach and pass through it unharmed. Any other creature that moves within 20 feet of the wall or starts its turn there must succeed on a Charisma save or be incapacitated for one round.</p>
+			<p class="indent">A creature can walk through the wall, but the first time it enters the wall on a turn, or if it ends its turn inside, it makes a Charisma save and gains one level of exhaustion on a failure.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 129</i></p>
+		</description>
+		<setters>
+			<set name="keywords"></set>
+			<set name="level">8</set>
+			<set name="school">Conjuration</set>
+			<set name="time">1 action</set>
+			<set name="duration">10 minutes</set>
+			<set name="range">120 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a vial of tears</set>
+			<set name="isConcentration">false</set>
+			<set name="isRitual">false</set>
+		</setters>
+	</element>
+
+	<element name="Wilting Smite" type="Spell" source="Grim Hollow: The Players Guide" id="ID_GHPG_SPELL_WILTING_SMITE">
+		<supports>Paladin, Sangromancy</supports>
+		<description>
+			<p><b><i>Sangromancy.</i></b> You must expend two Hit Dice as part of casting this spell, or it fails.</p>
+			<p class="indent">The next time you hit a creature with a melee weapon attack before the spell ends, your blood runs over the weapon and dries into black spores. Roll the expended Hit Dice and deal that much extra necrotic damage. The target also loses all its damage resistances until the start of your next turn.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 129</i></p>
+		</description>
+		<setters>
+			<set name="keywords">sangromancy, hit dice</set>
+			<set name="level">2</set>
+			<set name="school">Transmutation</set>
+			<set name="time">1 bonus action</set>
+			<set name="duration">Concentration, up to 1 minute</set>
+			<set name="range">Self</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">false</set>
+			<set name="hasMaterialComponent">false</set>
+			<set name="materialComponent"></set>
+			<set name="isConcentration">true</set>
+			<set name="isRitual">false</set>
+		</setters>
+	</element>
+
+	<element name="Wrack" type="Spell" source="Grim Hollow: The Players Guide" id="ID_GHPG_SPELL_WRACK">
+		<supports>Cleric, Spell Saving Throw</supports>
+		<description>
+			<p>Choose a creature you can see in range. It must succeed on a Constitution save or be seized by agonizing spasms for the duration, halving its speed and giving it disadvantage on attack rolls. At the end of each of its turns, it can make a Wisdom save, ending the spell on itself on a success.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 129</i></p>
+		</description>
+		<setters>
+			<set name="keywords"></set>
+			<set name="level">2</set>
+			<set name="school">Necromancy</set>
+			<set name="time">1 action</set>
+			<set name="duration">Concentration, up to 1 minute</set>
+			<set name="range">30 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a frayed piece of cord</set>
+			<set name="isConcentration">true</set>
+			<set name="isRitual">false</set>
+		</setters>
+	</element>
+</elements>

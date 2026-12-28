@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Freedom Domain</name>
+		<description>Personal-use content for Unearthed Arcana 2026: Underdark Options 3. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Freedom Domain" type="Archetype" source="Unearthed Arcana 2026: Underdark Options 3" id="ID_UA26UD3_ARCHETYPE_CLERIC_FREEDOM_DOMAIN">
+		<supports>Cleric Subclass</supports>
+		<description>
+			<p class="flavor">Spread Liberty and Break Chains</p>
+			<p class="indent">You serve a god of liberty and free will, such as Eilistraee, Sehanine Moonbow, Ilmater or Meilikki. Locked doors, shackles and tyrants are your calling.</p>
+			<div element="ID_UA26UD3_ARCHETYPE_FEATURE_CLERIC_FREEDOM_DOMAIN_FREEDOM_DOMAIN_SPELLS" />
+			<div element="ID_UA26UD3_ARCHETYPE_FEATURE_CLERIC_FREEDOM_DOMAIN_INVOKE_LIBERTY" />
+			<div element="ID_UA26UD3_ARCHETYPE_FEATURE_CLERIC_FREEDOM_DOMAIN_UNENCUMBERED_GRACE" />
+			<div element="ID_UA26UD3_ARCHETYPE_FEATURE_CLERIC_FREEDOM_DOMAIN_UNSTOPPABLE" />
+			<div element="ID_UA26UD3_ARCHETYPE_FEATURE_CLERIC_FREEDOM_DOMAIN_WORD_OF_FREEDOM" />
+			<p><i>Source: Unearthed Arcana 2026: Underdark Options 3, PDF p. 2</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_UA26UD3_ARCHETYPE_FEATURE_CLERIC_FREEDOM_DOMAIN_FREEDOM_DOMAIN_SPELLS" level="3" />
+			<grant type="Archetype Feature" id="ID_UA26UD3_ARCHETYPE_FEATURE_CLERIC_FREEDOM_DOMAIN_INVOKE_LIBERTY" level="3" />
+			<grant type="Archetype Feature" id="ID_UA26UD3_ARCHETYPE_FEATURE_CLERIC_FREEDOM_DOMAIN_UNENCUMBERED_GRACE" level="3" />
+			<grant type="Archetype Feature" id="ID_UA26UD3_ARCHETYPE_FEATURE_CLERIC_FREEDOM_DOMAIN_UNSTOPPABLE" level="6" />
+			<grant type="Archetype Feature" id="ID_UA26UD3_ARCHETYPE_FEATURE_CLERIC_FREEDOM_DOMAIN_WORD_OF_FREEDOM" level="17" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Freedom Domain Spells" type="Archetype Feature" source="Unearthed Arcana 2026: Underdark Options 3" id="ID_UA26UD3_ARCHETYPE_FEATURE_CLERIC_FREEDOM_DOMAIN_FREEDOM_DOMAIN_SPELLS">
+		<description>
+			<p>You always have these spells prepared from the listed Cleric level.</p>
+			<table><thead><tr><td>Cleric Level</td><td>Spells</td></tr></thead><tr><td>3</td><td><i>Feather Fall, Jump, Knock, Misty Step</i></td></tr><tr><td>5</td><td><i>Fly, Gaseous Form</i></td></tr><tr><td>7</td><td><i>Dimension Door, Freedom of Movement</i></td></tr><tr><td>9</td><td><i>Greater Restoration, Passwall</i></td></tr></table>
+			<p><i>Source: Unearthed Arcana 2026: Underdark Options 3, PDF p. 3</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_FEATHER_FALL" level="3" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_JUMP" level="3" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_KNOCK" level="3" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_MISTY_STEP" level="3" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_FLY" level="5" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_GASEOUS_FORM" level="5" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_DIMENSION_DOOR" level="7" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_FREEDOM_OF_MOVEMENT" level="7" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_GREATER_RESTORATION" level="9" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_PASSWALL" level="9" spellcasting="Cleric" prepared="true" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Invoke Liberty" type="Archetype Feature" source="Unearthed Arcana 2026: Underdark Options 3" id="ID_UA26UD3_ARCHETYPE_FEATURE_CLERIC_FREEDOM_DOMAIN_INVOKE_LIBERTY">
+		<description>
+			<p>As a Magic action, present your Holy Symbol and expend a use of Channel Divinity. Each ally in a 30-foot Emanation from you can shake off one condition of its choice: Charmed, Frightened, Grappled, or Restrained. It can then use its Reaction to move up to its Speed, provoking no Opportunity Attacks.</p>
+			<p class="indent">From Cleric level 9, Paralyzed, Petrified, and Stunned are options too.</p>
+			<p><i>Source: Unearthed Arcana 2026: Underdark Options 3, PDF p. 3</i></p>
+		</description>
+		<sheet alt="Invoke Liberty" action="Magic Action" usage="Channel Divinity">
+			<description>Each allied creature in a 30-ft. Emanation can end one of these on itself: Charmed, Frightened, Grappled, or Restrained. It can then move up to its Speed as a Reaction, without provoking Opportunity Attacks. [UA26UD3]</description>
+			<description level="9">Each allied creature in a 30-ft. Emanation can end one of these on itself: Charmed, Frightened, Grappled, Paralyzed, Petrified, Restrained, or Stunned. It can then move up to its Speed as a Reaction, without provoking Opportunity Attacks. [UA26UD3]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 3: Unencumbered Grace" type="Archetype Feature" source="Unearthed Arcana 2026: Underdark Options 3" id="ID_UA26UD3_ARCHETYPE_FEATURE_CLERIC_FREEDOM_DOMAIN_UNENCUMBERED_GRACE">
+		<description>
+			<p>While you wear no armor, your base AC is 10 + your Dexterity modifier + your Wisdom modifier. A Shield still adds to it.</p>
+			<p class="indent">You are proficient in Acrobatics, or gain Expertise in it if you already were.</p>
+			<p><i>Source: Unearthed Arcana 2026: Underdark Options 3, PDF p. 3</i></p>
+		</description>
+		<sheet alt="Unencumbered Grace">
+			<description>While you wear no armor, your base AC is {{ac:unencumbered grace}}. You can still use a Shield. [UA26UD3]</description>
+		</sheet>
+		<rules>
+			<stat name="ac:unencumbered grace" value="10" bonus="base" />
+			<stat name="ac:unencumbered grace" value="dexterity:modifier" bonus="primary ability" />
+			<stat name="ac:unencumbered grace" value="wisdom:modifier" bonus="secondary ability" />
+			<stat name="ac:calculation" value="ac:unencumbered grace" bonus="calculation" equipped="[armor:none]" alt="Unencumbered Grace (Cleric)" />
+			<grant type="Grants" id="ID_INTERNAL_GRANTS_PROFICIENCY_SKILL_OR_DOUBLE_ACROBATICS" />
+		</rules>
+	</element>
+
+	<element name="Level 6: Unstoppable" type="Archetype Feature" source="Unearthed Arcana 2026: Underdark Options 3" id="ID_UA26UD3_ARCHETYPE_FEATURE_CLERIC_FREEDOM_DOMAIN_UNSTOPPABLE">
+		<description>
+			<p>As a Bonus Action, you can cast a cantrip and move up to your Speed. This movement provokes no Opportunity Attacks. It recharges on a Short or Long Rest.</p>
+			<p class="indent">You are also proficient in Dexterity saves. If you already were, pick another save you aren’t proficient in.</p>
+			<p><i>Source: Unearthed Arcana 2026: Underdark Options 3, PDF p. 3</i></p>
+		</description>
+		<sheet alt="Unstoppable" action="Bonus Action" usage="1/Short Rest">
+			<description>Cast a cantrip and move up to your Speed without provoking Opportunity Attacks. [UA26UD3]</description>
+		</sheet>
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_SAVINGTHROW_DEXTERITY" />
+			<select type="Proficiency" name="Saving Throw (Unstoppable, if you already had Dexterity)" supports="ID_PROFICIENCY_SAVINGTHROW_STRENGTH|ID_PROFICIENCY_SAVINGTHROW_CONSTITUTION|ID_PROFICIENCY_SAVINGTHROW_INTELLIGENCE|ID_PROFICIENCY_SAVINGTHROW_WISDOM|ID_PROFICIENCY_SAVINGTHROW_CHARISMA" optional="true" />
+		</rules>
+	</element>
+
+	<element name="Level 17: Word of Freedom" type="Archetype Feature" source="Unearthed Arcana 2026: Underdark Options 3" id="ID_UA26UD3_ARCHETYPE_FEATURE_CLERIC_FREEDOM_DOMAIN_WORD_OF_FREEDOM">
+		<description>
+			<p>As a Magic action, you speak a holy word and cast <i>Freedom of Movement</i> without a spell slot, targeting every ally within 30 feet of you. For the spell’s duration, each target’s Speed is also 30 feet higher. This recharges on a Long Rest.</p>
+			<p><i>Source: Unearthed Arcana 2026: Underdark Options 3, PDF p. 3</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_FREEDOM_OF_MOVEMENT" /></div>
+		</description>
+		<sheet alt="Word of Freedom" action="Magic Action" usage="1/Long Rest">
+			<description>Cast Freedom of Movement without a slot on all allies within 30 ft. of you. Their Speed also increases by 30 ft. for the duration. [UA26UD3]</description>
+		</sheet>
+	</element>
+</elements>

@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Kuo-toa</name>
+		<description>Personal-use content for Unearthed Arcana 2026: Underdark Options 2. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Kuo-toa" type="Race" source="Unearthed Arcana 2026: Underdark Options 2" id="ID_UA26UD2_RACE_KUO_TOA">
+		<description>
+			<p>Slimy, fishlike folk whose scales change color with strong feelings. They hold that they once ruled land and sea, resent whatever ended that, and build strange idols that sometimes answer back. They live about 60 years.</p>
+			<p class="indent"><b><i>Creature Type:</i></b> Humanoid</p>
+			<p class="indent"><b><i>Size:</i></b> Medium (about 5–6 feet tall)</p>
+			<p class="indent"><b><i>Speed:</i></b> 30 feet</p>
+			<div element="ID_UA26UD2_RACIAL_TRAIT_KUO_TOA_AMPHIBIOUS" />
+			<div element="ID_UA26UD2_RACIAL_TRAIT_KUO_TOA_SLIPPERY" />
+			<div element="ID_UA26UD2_RACIAL_TRAIT_KUO_TOA_DEIFIC_MANIFESTATION" />
+			<p><i>Source: Unearthed Arcana 2026: Underdark Options 2, PDF p. 7</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Improvement Option (Kuo-toa)" supports="Custom Ability Score Improvement Option" requirements="!ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<grant type="Size" id="ID_SIZE_MEDIUM" />
+			<stat name="innate speed" value="30" bonus="base" />
+			<grant type="Language" id="ID_LANGUAGE_COMMON" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<select type="Language" name="Language (Kuo-toa)" supports="Standard" number="2" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<select type="Language" name="Customized Language (Kuo-toa)" supports="Custom Race Language" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" number="3" />
+			<grant type="Racial Trait" id="ID_UA26UD2_RACIAL_TRAIT_KUO_TOA_AMPHIBIOUS" />
+			<grant type="Racial Trait" id="ID_UA26UD2_RACIAL_TRAIT_KUO_TOA_SLIPPERY" />
+			<grant type="Racial Trait" id="ID_UA26UD2_RACIAL_TRAIT_KUO_TOA_DEIFIC_MANIFESTATION" />
+		</rules>
+	</element>
+
+	<element name="Amphibious" type="Racial Trait" source="Unearthed Arcana 2026: Underdark Options 2" id="ID_UA26UD2_RACIAL_TRAIT_KUO_TOA_AMPHIBIOUS">
+		<description>
+			<p>You can breathe air and water, and you have a Swim Speed equal to your Speed.</p>
+			<p><i>Source: Unearthed Arcana 2026: Underdark Options 2, PDF p. 7</i></p>
+		</description>
+		<sheet>
+			<description>You can breathe air and water. [UA26UD2]</description>
+		</sheet>
+		<rules>
+			<stat name="innate speed:swim" value="innate speed" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Slippery" type="Racial Trait" source="Unearthed Arcana 2026: Underdark Options 2" id="ID_UA26UD2_RACIAL_TRAIT_KUO_TOA_SLIPPERY">
+		<description>
+			<p>You have Advantage on saves to avoid or end the Grappled and Restrained conditions.</p>
+			<p><i>Source: Unearthed Arcana 2026: Underdark Options 2, PDF p. 7</i></p>
+		</description>
+		<sheet>
+			<description>You have Advantage on saves to avoid or end the Grappled and Restrained conditions. [UA26UD2]</description>
+		</sheet>
+	</element>
+
+	<element name="Deific Manifestation" type="Racial Trait" source="Unearthed Arcana 2026: Underdark Options 2" id="ID_UA26UD2_RACIAL_TRAIT_KUO_TOA_DEIFIC_MANIFESTATION">
+		<description>
+			<p><i>Find Familiar</i> is always prepared, and you never need its Material components. You can cast it once per Long Rest without a spell slot.</p>
+			<p class="indent">Your familiar is a Celestial. It takes one of the spell’s normal forms, or one of two special forms: Homunculus or Myconid Sprout. Each time you cast the spell, also choose a second form from those options. The familiar gains one action, Reaction, or trait from it.</p>
+			<p><i>Source: Unearthed Arcana 2026: Underdark Options 2, PDF p. 7</i></p>
+		</description>
+		<sheet usage="1/Long Rest">
+			<description>Cast Find Familiar without a slot; you never need its Material components. The familiar is a Celestial, can also be a Homunculus or Myconid Sprout, and gains one action, Reaction, or trait from a second form you choose. [UA26UD2]</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_FIND_FAMILIAR" />
+		</rules>
+	</element>
+</elements>

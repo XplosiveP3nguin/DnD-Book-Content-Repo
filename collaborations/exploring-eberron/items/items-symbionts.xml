@@ -1,0 +1,261 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Magic Items</name>
+		<description>Personal-use content for Exploring Eberron. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Crawling Gauntlet" type="Magic Item" source="Exploring Eberron" id="ID_EXE_MAGIC_ITEM_CRAWLING_GAUNTLET">
+		<description>
+			<p>The forearm of some monstrous humanoid, made by the daelkyr. When you attune to it, it closes over your hand and forearm and fuses to your flesh.</p>
+			<p class="indent">When you make an unarmed strike, you can use its talons, dealing 1d6 + your Strength modifier slashing damage in place of the strike’s normal damage.</p>
+			<p class="indent">It can also project a ghostly copy of itself: while wearing it, you can use an action to cast <i>mage hand</i>.</p>
+			<p class="indent"><b><i>Symbiotic Nature.</i></b> While you’re attuned to the gauntlet, it can’t be removed from you and you can’t voluntarily end your attunement. If a spell that ends a curse targets you, the attunement ends and you can remove it.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 231</i></p>
+			<div class="reference"><div element="ID_PHB_SPELL_MAGE_HAND" /></div>
+		</description>
+		<sheet>
+			<description>Your unarmed strikes can deal 1d6+{{strength:modifier}} slashing damage. You can cast mage hand. Symbiotic Nature. [EXE]</description>
+		</sheet>
+		<setters>
+			<set name="keywords">symbiont</set>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+			<set name="attunement">true</set>
+			<set name="slot">hands</set>
+		</setters>
+		<rules>
+			<grant type="Spell" id="ID_PHB_SPELL_MAGE_HAND" />
+		</rules>
+	</element>
+
+	<element name="Coat of Many Eyes (Uncommon)" type="Magic Item" source="Exploring Eberron" id="ID_EXE_MAGIC_ITEM_COAT_OF_MANY_EYES_UNCOMMON">
+		<description>
+			<p>Warm, leathery armor covered in the eyes of many creatures, made by the daelkyr Belashyrra. When you attune to it, it bonds with your flesh and grants you the following benefits:</p>
+			<ul><li>You see in all directions at once and have advantage on sight-based Wisdom (Perception) checks.</li><li>You have darkvision with a range of 120 feet.</li></ul>
+			<p class="indent"><b><i>Gifts of the All-Seer.</i></b> While wearing the coat, you may get flashes of things Belashyrra wants to see through you. If you follow them up, the armor can evolve from uncommon to rare and then very rare, gaining more powers.</p>
+			<p class="indent"><b><i>Symbiotic Nature.</i></b> While you’re attuned to the armor, it can’t be removed from you and you can’t voluntarily end your attunement. If a spell that ends a curse targets you, the attunement ends and you can remove it.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 231</i></p>
+		</description>
+		<sheet>
+			<description>You see in all directions, with advantage on Perception checks that rely on sight. Symbiotic Nature. [EXE]</description>
+		</sheet>
+		<setters>
+			<set name="keywords">symbiont, studded leather</set>
+			<set name="category">Magic Armor</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="type" addition="studded leather">Armor</set>
+			<set name="armor">Studded Leather</set>
+			<set name="rarity">Uncommon</set>
+			<set name="attunement">true</set>
+			<set name="slot">body</set>
+			<set name="name-format">Coat of Many Eyes</set>
+		</setters>
+		<rules>
+			<grant type="Vision" id="ID_VISION_DARKVISION" />
+			<stat name="darkvision:range" value="120" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Coat of Many Eyes (Rare)" type="Magic Item" source="Exploring Eberron" id="ID_EXE_MAGIC_ITEM_COAT_OF_MANY_EYES_RARE">
+		<description>
+			<p>Warm, leathery armor covered in the eyes of many creatures, made by the daelkyr Belashyrra. When you attune to it, it bonds with your flesh and grants you the following benefits:</p>
+			<ul><li>You see in all directions at once and have advantage on sight-based Wisdom (Perception) checks.</li><li>You have darkvision with a range of 120 feet.</li><li>You have a +1 bonus to AC, and you can see invisible creatures and objects within 120 feet.</li></ul>
+			<p class="indent"><b><i>Gifts of the All-Seer.</i></b> While wearing the coat, you may get flashes of things Belashyrra wants to see through you. If you follow them up, the armor can evolve from uncommon to rare and then very rare, gaining more powers.</p>
+			<p class="indent"><b><i>Symbiotic Nature.</i></b> While you’re attuned to the armor, it can’t be removed from you and you can’t voluntarily end your attunement. If a spell that ends a curse targets you, the attunement ends and you can remove it.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 231</i></p>
+		</description>
+		<sheet>
+			<description>You see in all directions, with advantage on Perception checks that rely on sight. You see invisible creatures and objects within 120 ft. Symbiotic Nature. [EXE]</description>
+		</sheet>
+		<setters>
+			<set name="keywords">symbiont, studded leather</set>
+			<set name="category">Magic Armor</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="type" addition="studded leather">Armor</set>
+			<set name="armor">Studded Leather</set>
+			<set name="rarity">Rare</set>
+			<set name="attunement">true</set>
+			<set name="enhancement">1</set>
+			<set name="slot">body</set>
+			<set name="name-format">Coat of Many Eyes</set>
+		</setters>
+		<rules>
+			<grant type="Vision" id="ID_VISION_DARKVISION" />
+			<stat name="darkvision:range" value="120" bonus="base" />
+			<stat name="ac:armored:enhancement" value="1" bonus="enhancement" />
+		</rules>
+	</element>
+
+	<element name="Coat of Many Eyes (Very Rare)" type="Magic Item" source="Exploring Eberron" id="ID_EXE_MAGIC_ITEM_COAT_OF_MANY_EYES_VERY_RARE">
+		<description>
+			<p>Warm, leathery armor covered in the eyes of many creatures, made by the daelkyr Belashyrra. When you attune to it, it bonds with your flesh and grants you the following benefits:</p>
+			<ul><li>You see in all directions at once and have advantage on sight-based Wisdom (Perception) checks.</li><li>You have darkvision with a range of 120 feet.</li><li>You have a +1 bonus to AC, and you can see invisible creatures and objects within 120 feet.</li><li>You can use an action to cast <i>arcane eye</i> with the armor. Once you do so, you must finish a long rest before you can do so again.</li></ul>
+			<p class="indent"><b><i>Gifts of the All-Seer.</i></b> While wearing the coat, you may get flashes of things Belashyrra wants to see through you. If you follow them up, the armor can evolve from uncommon to rare and then very rare, gaining more powers.</p>
+			<p class="indent"><b><i>Symbiotic Nature.</i></b> While you’re attuned to the armor, it can’t be removed from you and you can’t voluntarily end your attunement. If a spell that ends a curse targets you, the attunement ends and you can remove it.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 231</i></p>
+			<div class="reference"><div element="ID_PHB_SPELL_ARCANE_EYE" /></div>
+		</description>
+		<sheet usage="1/Long Rest">
+			<description>Action: cast arcane eye. You see in all directions, with advantage on Perception checks that rely on sight. You see invisible creatures and objects within 120 ft. Symbiotic Nature. [EXE]</description>
+		</sheet>
+		<setters>
+			<set name="keywords">symbiont, studded leather</set>
+			<set name="category">Magic Armor</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="type" addition="studded leather">Armor</set>
+			<set name="armor">Studded Leather</set>
+			<set name="rarity">Very Rare</set>
+			<set name="attunement">true</set>
+			<set name="enhancement">1</set>
+			<set name="slot">body</set>
+			<set name="name-format">Coat of Many Eyes</set>
+		</setters>
+		<rules>
+			<grant type="Vision" id="ID_VISION_DARKVISION" />
+			<stat name="darkvision:range" value="120" bonus="base" />
+			<stat name="ac:armored:enhancement" value="1" bonus="enhancement" />
+		</rules>
+	</element>
+
+	<element name="Hungry Weapon" type="Magic Item" source="Exploring Eberron" id="ID_EXE_MAGIC_ITEM_HUNGRY_WEAPON">
+		<description>
+			<p>A daelkyr weapon of muscle and bone that moans, growls or wails, and squirms if it dislikes you. A creature that isn’t attuned to it has disadvantage on attack rolls with it. If you’re attuned to it and another creature tries to wield it, thorns from the hilt deal 1d4 piercing damage to that creature each turn.</p>
+			<p class="indent">While attuned to it and wielding it, you can use a bonus action to bond with it, as its tendrils burrow into your flesh. While bonded, you gain these benefits:</p>
+			<ul><li>The weapon is bound to your hand and can’t be removed, by your choice or otherwise. If it is two-handed, only one of your hands is bound.</li><li>When you hit a creature with it, you can spend one Hit Die. Roll the die and add your Constitution modifier: the attack deals that much extra necrotic damage, and you regain the same number of hit points.</li></ul>
+			<p class="indent">You can use an action to end the bond and release the weapon. You can stay attuned to it whether or not you’re bonded.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 231</i></p>
+		</description>
+		<sheet action="Bonus Action">
+			<description>Bond with the weapon (action to end). While bonded, it can’t leave your hand, and on a hit you can spend a Hit Die: deal extra necrotic damage equal to the roll + {{constitution:modifier}} and regain that many hit points. [EXE]</description>
+		</sheet>
+		<setters>
+			<set name="keywords">symbiont</set>
+			<set name="category">Magic Weapons</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="type" addition="any melee weapon">Weapon</set>
+			<set name="weapon">ID_INTERNAL_WEAPON_CATEGORY_SIMPLE_MELEE||ID_INTERNAL_WEAPON_CATEGORY_MARTIAL_MELEE</set>
+			<set name="rarity">Uncommon</set>
+			<set name="attunement">true</set>
+			<set name="name-format">Hungry {{parent}}</set>
+		</setters>
+	</element>
+
+	<element name="Shadow Sibling" type="Magic Item" source="Exploring Eberron" id="ID_EXE_MAGIC_ITEM_SHADOW_SIBLING">
+		<description>
+			<p>A black jewel made by Dyrrn the Corruptor. When you attune to it, it fuses to the center of your forehead.</p>
+			<p class="indent">As a bonus action, you can have it surround you with an ectoplasmic shadow, or draw the shadow back in. While the shadow is active, Wisdom (Perception) checks to see you have disadvantage, and you have advantage on Dexterity (Stealth) checks to hide.</p>
+			<p class="indent">When you are hit by an attack, you can also use your reaction to spend one Hit Die. Roll it and add the result to your AC until the end of your next turn, including against that attack.</p>
+			<p class="indent"><b><i>Symbiotic Nature.</i></b> While you’re attuned to the shadow sibling, it can’t be removed from you and you can’t voluntarily end your attunement. If a spell that ends a curse targets you, the attunement ends and you can remove it.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 232</i></p>
+		</description>
+		<sheet action="Bonus Action">
+			<description>Raise or drop the shadow: Perception checks to see you have disadvantage, and you have advantage on Stealth checks to hide. Reaction when hit by an attack: spend a Hit Die and add the roll to your AC until the end of your next turn, including against that attack. Symbiotic Nature. [EXE]</description>
+		</sheet>
+		<setters>
+			<set name="keywords">symbiont</set>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Rare</set>
+			<set name="attunement">true</set>
+			<set name="slot">head</set>
+		</setters>
+	</element>
+
+	<element name="Spellburrow" type="Magic Item" source="Exploring Eberron" id="ID_EXE_MAGIC_ITEM_SPELLBURROW">
+		<description>
+			<p>An iridescent scarab bred by the daelkyr Valaara. When you attune to it, it burrows into your skull and links with your mind. It has an alien awareness that responds to your wishes.</p>
+			<p class="indent">It knows one cantrip of the DM’s choice from the sorcerer or warlock spell list, and you can cast it as if you knew it.</p>
+			<p class="indent">It also knows one 1st-level and one 2nd-level spell from the same list. If you have the Spellcasting or Pact Magic feature, you can cast these as if you had prepared or learned them, and they don’t count against your spells prepared or known. For these spells, you can use Intelligence or a spellcasting ability you have from another source.</p>
+			<p class="indent"><b><i>Symbiotic Nature.</i></b> While you’re attuned to the spellburrow, it can’t be removed from you and you can’t voluntarily end your attunement. If a spell that ends a curse targets you, the attunement ends and you can remove it.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 232</i></p>
+		</description>
+		<sheet>
+			<description>You can cast its cantrip. With Spellcasting or Pact Magic, you can also cast its 1st- and 2nd-level spells as if prepared or known. Use Intelligence or a spellcasting ability you already have. All three are from one list (sorcerer or warlock), chosen by the DM. Symbiotic Nature. [EXE]</description>
+		</sheet>
+		<setters>
+			<set name="keywords">symbiont</set>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+			<set name="attunement">true</set>
+			<set name="slot">head</set>
+		</setters>
+		<rules>
+			<select type="Spell" name="Cantrip (Spellburrow)" supports="0,(Sorcerer||Warlock)" optional="true" />
+			<select type="Spell" name="1st-Level Spell (Spellburrow)" supports="1,(Sorcerer||Warlock)" optional="true" />
+			<select type="Spell" name="2nd-Level Spell (Spellburrow)" supports="2,(Sorcerer||Warlock)" optional="true" />
+		</rules>
+	</element>
+
+	<element name="Throwing Scarab" type="Magic Item" source="Exploring Eberron" id="ID_EXE_MAGIC_ITEM_THROWING_SCARAB">
+		<description>
+			<p>Bred by the daelkyr Valaara, this symbiont burrows into one of your palms when you attune to it, and shows only as an iridescent patch of chitin.</p>
+			<p class="indent">For each attack you make as part of the Attack action on your turn, you can grow a razor-sharp shard into your empty hand and attack with it. The shard is a magical simple melee weapon that you’re proficient with. It has the finesse, light and thrown (range 20/60) properties, and deals 1d4 piercing damage plus 1d4 acid damage on a hit. It dissolves once it hits or misses.</p>
+			<p class="indent"><b><i>Symbiotic Nature.</i></b> While you’re attuned to the scarab, it can’t be removed from you and you can’t voluntarily end your attunement. If a spell that ends a curse targets you, the attunement ends and you can remove it.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 232</i></p>
+		</description>
+		<sheet>
+			<description>For each attack of your Attack action, you can grow a shard in your empty hand: finesse, light, thrown (20/60), 1d4 piercing plus 1d4 acid damage. It dissolves after the attack. Symbiotic Nature. [EXE]</description>
+		</sheet>
+		<setters>
+			<set name="keywords">symbiont, thrown, finesse, light, acid</set>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="type">Wondrous Item</set>
+			<set name="weapon">Dagger</set>
+			<set name="rarity">Uncommon</set>
+			<set name="attunement">true</set>
+			<set name="slot">onehand</set>
+			<set name="name-format">Throwing Scarab</set>
+		</setters>
+	</element>
+
+	<element name="Tongueworm" type="Magic Item" source="Exploring Eberron" id="ID_EXE_MAGIC_ITEM_TONGUEWORM">
+		<description>
+			<p>A coil of muscle with a sharp barb. When you attune to it, it attaches to your throat and rests beneath your tongue.</p>
+			<p class="indent">As a bonus action, you can make an unarmed strike with it, using Strength or Dexterity (your choice) for the attack. On a hit, it deals 1d4 + your Strength or Dexterity modifier (your choice) piercing damage instead of the normal bludgeoning damage, and the target makes a DC 13 Constitution saving throw. On a failure, it is poisoned until the start of your next turn.</p>
+			<p class="indent"><b><i>Symbiotic Nature.</i></b> While you’re attuned to the tongueworm, it can’t be removed from you and you can’t voluntarily end your attunement. If a spell that ends a curse targets you, the attunement ends and you can remove it.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 232</i></p>
+		</description>
+		<sheet action="Bonus Action">
+			<description>Unarmed strike (Strength or Dexterity): 1d4 + that modifier piercing damage, and the target must succeed on a DC 13 Constitution save or be poisoned until the start of your next turn. Symbiotic Nature. [EXE]</description>
+		</sheet>
+		<setters>
+			<set name="keywords">symbiont</set>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+			<set name="attunement">true</set>
+			<set name="slot">misc</set>
+		</setters>
+	</element>
+
+	<element name="Wandering Eye" type="Magic Item" source="Exploring Eberron" id="ID_EXE_MAGIC_ITEM_WANDERING_EYE">
+		<description>
+			<p>A leathery tentacle with a bulbous eye at one end and a barb at the other. When you attune to it, it burrows into one of your shoulders and rises to look around. The DM may have it take an interest in something nearby and draw your attention to it. Its benefits work only while it is uncovered.</p>
+			<p class="indent"><b><i>Third Eye.</i></b> When you make a Wisdom (Perception) or Intelligence (Investigation) check involving sight, you can add 1d4 to it.</p>
+			<p class="indent"><b><i>Periscopic Vision.</i></b> The eye can stretch up to 18 inches to look around corners or over cover. While extended this way, it has an AC of 20 and 6 hit points, and uses your statistics for ability checks and saving throws. If it drops to 0 hit points, you lose all of its benefits until you finish a short or long rest, when it regains all lost hit points.</p>
+			<p class="indent"><b><i>Always Vigilant.</i></b> The eye keeps watch while you sleep. During a long rest, you can use your passive Wisdom (Perception) score to notice threats even while asleep, and if it spots danger, a nightmare wakes you at once.</p>
+			<p class="indent"><b><i>Symbiotic Nature.</i></b> While you’re attuned to the eye, it can’t be removed from you and you can’t voluntarily end your attunement. If a spell that ends a curse targets you, the attunement ends and you can remove it.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 232</i></p>
+		</description>
+		<sheet>
+			<description>While uncovered: add 1d4 to sight-based Perception and Investigation checks; look around corners or over cover (18 in.; AC 20, 6 HP); and use your passive Perception while asleep, waking at once if it spots danger. Symbiotic Nature. [EXE]</description>
+		</sheet>
+		<setters>
+			<set name="keywords">symbiont</set>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+			<set name="attunement">true</set>
+			<set name="slot">shoulders</set>
+		</setters>
+	</element>
+</elements>

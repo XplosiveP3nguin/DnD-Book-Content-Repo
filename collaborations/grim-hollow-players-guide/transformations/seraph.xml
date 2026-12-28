@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Seraph Transformation</name>
+		<description>Personal-use content for Grim Hollow: The Players Guide. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Divine Protection" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_TRANSFORMATION_SERAPH_DIVINE_PROTECTION">
+		<supports>GHPG Seraph Boon 2</supports>
+		<description>
+			<p>When you, or an ally you can see within 30 feet, are targeted by an attack, you can use your reaction to give the target +4 AC against that attack. You can do this a number of times equal to your Wisdom modifier (minimum of 1), and you regain all uses when you finish a long rest.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 86</i></p>
+		</description>
+		<sheet action="Reaction" usage="{{divine protection:uses}}/Long Rest">
+			<description>When you or an ally you can see within 30 ft. is targeted by an attack, the target gains +4 AC against it. [GHPG]</description>
+		</sheet>
+		<rules>
+			<stat name="divine protection:uses" value="wisdom:modifier" bonus="base" />
+			<stat name="divine protection:uses" value="1" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Stand Against the Infernal" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_TRANSFORMATION_SERAPH_HOLY_BULWARK_STAND_AGAINST_THE_INFERNAL">
+		<compendium display="false" />
+		<description>
+			<p>You have resistance to fire damage.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 86</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_FIRE" />
+		</rules>
+	</element>
+
+	<element name="Cleanse the Undead" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_TRANSFORMATION_SERAPH_HOLY_BULWARK_CLEANSE_THE_UNDEAD">
+		<compendium display="false" />
+		<description>
+			<p>You have resistance to necrotic damage.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 86</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_NECROTIC" />
+		</rules>
+	</element>
+
+	<element name="Ignore Fey Trickery" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_TRANSFORMATION_SERAPH_HOLY_BULWARK_IGNORE_FEY_TRICKERY">
+		<compendium display="false" />
+		<description>
+			<p>You are immune to the charmed and frightened conditions.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 86</i></p>
+		</description>
+		<sheet display="false" />
+	</element>
+
+	<element name="Holy Bulwark" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_TRANSFORMATION_SERAPH_HOLY_BULWARK">
+		<supports>GHPG Seraph Boon 3</supports>
+		<description>
+			<p>As an action, you steel yourself against one kind of foe and gain one of these benefits, which lasts until you use this feature again:</p>
+			<p class="indent"><b><i>Stand Against the Infernal.</i></b> You have resistance to fire damage.</p>
+			<p class="indent"><b><i>Cleanse the Undead.</i></b> You have resistance to necrotic damage.</p>
+			<p class="indent"><b><i>Ignore Fey Trickery.</i></b> You are immune to the charmed and frightened conditions.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 86</i></p>
+		</description>
+		<sheet action="Action">
+			<description>Until you use this again, gain one benefit: resistance to fire damage, resistance to necrotic damage, or immunity to the charmed and frightened conditions. [GHPG]</description>
+		</sheet>
+		<rules>
+			<select type="Racial Trait" name="Holy Bulwark, current benefit" supports="ID_GHPG_TRANSFORMATION_SERAPH_HOLY_BULWARK_STAND_AGAINST_THE_INFERNAL|ID_GHPG_TRANSFORMATION_SERAPH_HOLY_BULWARK_CLEANSE_THE_UNDEAD|ID_GHPG_TRANSFORMATION_SERAPH_HOLY_BULWARK_IGNORE_FEY_TRICKERY" optional="true" />
+		</rules>
+	</element>
+
+	<element name="Aura of Celestial Resilience" type="Racial Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_TRANSFORMATION_SERAPH_AURA_OF_CELESTIAL_RESILIENCE">
+		<supports>GHPG Seraph Boon 4</supports>
+		<description>
+			<p>While you are conscious, you give off an aura that reaches 20 feet. When you or an ally in it fails a saving throw, that creature can choose to succeed instead. It can’t benefit again until it finishes a long rest.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 86</i></p>
+		</description>
+		<sheet>
+			<description>While you are conscious, when you or an ally within 20 ft. fails a save, that creature can succeed instead (once per creature per long rest). [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Seraph Transformation" type="Item" source="Grim Hollow: The Players Guide" id="ID_GHPG_ITEM_SERAPH_TRANSFORMATION">
+		<description>
+			<p><i>Equip this item to pick these boons. It stays hidden from the inventory on the character sheet.</i></p>
+			<p class="indent">New boons for the Seraph transformation. The rest of it (its prerequisites, save DC, level 1 boons, flaws and other boons) is in <i>Grim Hollow: The Campaign Guide</i>, so track those by hand.</p>
+			<p class="indent">When you reach a transformation level, you can take the new boon of that level or a lower one in place of a Campaign Guide boon, if you meet its prerequisite. Leave the choice empty if you took a different boon.</p>
+			<div element="ID_GHPG_TRANSFORMATION_SERAPH_DIVINE_PROTECTION" />
+			<div element="ID_GHPG_TRANSFORMATION_SERAPH_HOLY_BULWARK" />
+			<div element="ID_GHPG_TRANSFORMATION_SERAPH_AURA_OF_CELESTIAL_RESILIENCE" />
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 86</i></p>
+		</description>
+		<setters>
+			<set name="keywords">Grim Hollow, transformation, seraph</set>
+			<set name="category">Additional Feature</set>
+			<set name="slot">misc</set>
+			<set name="inventory-hidden">true</set>
+		</setters>
+		<rules>
+			<select type="Racial Trait" name="Transformation Boon, Level 2 (Seraph)" supports="GHPG Seraph Boon 2" optional="true" />
+			<select type="Racial Trait" name="Transformation Boon, Level 3 (Seraph)" supports="GHPG Seraph Boon 2||GHPG Seraph Boon 3" optional="true" />
+			<select type="Racial Trait" name="Transformation Boon, Level 4 (Seraph)" supports="GHPG Seraph Boon 2||GHPG Seraph Boon 3||GHPG Seraph Boon 4" optional="true" />
+		</rules>
+	</element>
+</elements>

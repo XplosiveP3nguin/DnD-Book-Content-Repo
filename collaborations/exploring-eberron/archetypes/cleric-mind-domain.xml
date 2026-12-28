@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Mind Domain</name>
+		<description>Personal-use content for Exploring Eberron. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Mind Domain" type="Archetype" source="Exploring Eberron" id="ID_EXE_ARCHETYPE_CLERIC_MIND_DOMAIN">
+		<supports>Divine Domain</supports>
+		<description>
+			<p class="flavor">The mind is the finest tool and the mightiest weapon in creation.</p>
+			<p class="indent">Clerics of this domain turn mental power to the defense of the faithful. In Eberron, most follow the Path of Light or the Path of Inspiration, though some cults of the Dragon Below find it through madness.</p>
+			<div element="ID_EXE_ARCHETYPE_FEATURE_CLERIC_MIND_DOMAIN_DOMAIN_SPELLS" />
+			<div element="ID_EXE_ARCHETYPE_FEATURE_CLERIC_MIND_DOMAIN_FLASH_OF_INSIGHT" />
+			<div element="ID_EXE_ARCHETYPE_FEATURE_CLERIC_MIND_DOMAIN_PSYCHIC_FORCE" />
+			<div element="ID_EXE_ARCHETYPE_FEATURE_CLERIC_MIND_DOMAIN_CHANNEL_DIVINITY_PSYCHIC_FEEDBACK" />
+			<div element="ID_EXE_ARCHETYPE_FEATURE_CLERIC_MIND_DOMAIN_GESTALT_ANCHOR" />
+			<div element="ID_EXE_ARCHETYPE_FEATURE_CLERIC_MIND_DOMAIN_POTENT_SPELLCASTING" />
+			<div element="ID_EXE_ARCHETYPE_FEATURE_CLERIC_MIND_DOMAIN_BEND_REALITY" />
+			<p><i>Source: Exploring Eberron, PDF p. 218</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_EXE_ARCHETYPE_FEATURE_CLERIC_MIND_DOMAIN_DOMAIN_SPELLS" level="1" />
+			<grant type="Archetype Feature" id="ID_EXE_ARCHETYPE_FEATURE_CLERIC_MIND_DOMAIN_FLASH_OF_INSIGHT" level="1" />
+			<grant type="Archetype Feature" id="ID_EXE_ARCHETYPE_FEATURE_CLERIC_MIND_DOMAIN_PSYCHIC_FORCE" level="1" />
+			<grant type="Archetype Feature" id="ID_EXE_ARCHETYPE_FEATURE_CLERIC_MIND_DOMAIN_CHANNEL_DIVINITY_PSYCHIC_FEEDBACK" level="2" />
+			<grant type="Archetype Feature" id="ID_EXE_ARCHETYPE_FEATURE_CLERIC_MIND_DOMAIN_GESTALT_ANCHOR" level="6" />
+			<grant type="Archetype Feature" id="ID_EXE_ARCHETYPE_FEATURE_CLERIC_MIND_DOMAIN_POTENT_SPELLCASTING" level="8" />
+			<grant type="Archetype Feature" id="ID_EXE_ARCHETYPE_FEATURE_CLERIC_MIND_DOMAIN_BEND_REALITY" level="17" />
+		</rules>
+	</element>
+
+	<element name="Domain Spells" type="Archetype Feature" source="Exploring Eberron" id="ID_EXE_ARCHETYPE_FEATURE_CLERIC_MIND_DOMAIN_DOMAIN_SPELLS">
+		<description>
+			<p>You gain domain spells at the cleric levels listed below. They are always prepared and don’t count against the number of spells you prepare.</p>
+			<table><thead><tr><td>Cleric Level</td><td>Spells</td></tr></thead><tr><td>1st</td><td><i>command, dissonant whispers</i></td></tr><tr><td>3rd</td><td><i>detect thoughts, phantasmal force</i></td></tr><tr><td>5th</td><td><i>enemies abound, fear</i></td></tr><tr><td>7th</td><td><i>confusion, phantasmal killer</i></td></tr><tr><td>9th</td><td><i>dominate person, telekinesis</i></td></tr></table>
+			<p><i>Source: Exploring Eberron, PDF p. 218</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Spell" id="ID_PHB_SPELL_COMMAND" level="1" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_PHB_SPELL_DISSONANT_WHISPERS" level="1" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_PHB_SPELL_DETECT_THOUGHTS" level="3" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_PHB_SPELL_PHANTASMAL_FORCE" level="3" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_XGTE_SPELL_ENEMIES_ABOUND" level="5" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_PHB_SPELL_FEAR" level="5" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_PHB_SPELL_CONFUSION" level="7" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_PHB_SPELL_PHANTASMAL_KILLER" level="7" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_PHB_SPELL_DOMINATE_PERSON" level="9" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_PHB_SPELL_TELEKINESIS" level="9" spellcasting="Cleric" prepared="true" />
+		</rules>
+	</element>
+
+	<element name="Flash of Insight" type="Archetype Feature" source="Exploring Eberron" id="ID_EXE_ARCHETYPE_FEATURE_CLERIC_MIND_DOMAIN_FLASH_OF_INSIGHT">
+		<description>
+			<p>From 1st level, when you make an ability check, you can reroll it after you see the result but before you know whether it succeeds. The reroll has a bonus equal to half your cleric level (minimum of 1).</p>
+			<p class="indent">You can do this twice, and you regain expended uses when you finish a short or long rest.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 218</i></p>
+		</description>
+		<sheet usage="2/Short Rest">
+			<description>Reroll an ability check with a +{{flash of insight:bonus}} bonus, after seeing the roll but before knowing whether it succeeds. [EXE]</description>
+		</sheet>
+		<rules>
+			<stat name="flash of insight:bonus" value="1" bonus="base" />
+			<stat name="flash of insight:bonus" value="level:cleric:half" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Psychic Force" type="Archetype Feature" source="Exploring Eberron" id="ID_EXE_ARCHETYPE_FEATURE_CLERIC_MIND_DOMAIN_PSYCHIC_FORCE">
+		<description>
+			<p>From 1st level, when you cast a cleric spell or cantrip that deals radiant damage, you can have it deal psychic damage instead.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 218</i></p>
+		</description>
+		<sheet>
+			<description>When you cast a cleric spell or cantrip that deals radiant damage, you can have it deal psychic damage instead. [EXE]</description>
+		</sheet>
+	</element>
+
+	<element name="Channel Divinity: Psychic Feedback" type="Archetype Feature" source="Exploring Eberron" id="ID_EXE_ARCHETYPE_FEATURE_CLERIC_MIND_DOMAIN_CHANNEL_DIVINITY_PSYCHIC_FEEDBACK">
+		<description>
+			<p>From 2nd level, you can use your reaction and your Channel Divinity to give a creature within 30 feet disadvantage on a Wisdom saving throw it has to make. You must do so before you know the outcome.</p>
+			<p class="indent">If the save isn’t caused by a spell you cast, you can also deal psychic damage to the creature equal to half your cleric level, immediately before it makes the save.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 218</i></p>
+		</description>
+		<sheet alt="Psychic Feedback" action="Reaction" usage="Channel Divinity">
+			<description>When a creature within 30 ft. has to make a Wisdom save, give it disadvantage (before the outcome is known). If the save isn’t from a spell you cast, you can also deal {{level:cleric:half}} psychic damage to it just before the save. [EXE]</description>
+		</sheet>
+	</element>
+
+	<element name="Gestalt Anchor" type="Archetype Feature" source="Exploring Eberron" id="ID_EXE_ARCHETYPE_FEATURE_CLERIC_MIND_DOMAIN_GESTALT_ANCHOR">
+		<description>
+			<p>From 6th level, while you are conscious, you and friendly creatures within 10 feet of you have a +2 bonus to Intelligence, Wisdom and Charisma saving throws.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 218</i></p>
+		</description>
+		<sheet>
+			<description>While you are conscious, you and friendly creatures within 10 ft. have +2 to Intelligence, Wisdom and Charisma saves (included in yours). [EXE]</description>
+		</sheet>
+		<rules>
+			<stat name="intelligence:save:misc" value="2" />
+			<stat name="wisdom:save:misc" value="2" />
+			<stat name="charisma:save:misc" value="2" />
+		</rules>
+	</element>
+
+	<element name="Potent Spellcasting" type="Archetype Feature" source="Exploring Eberron" id="ID_EXE_ARCHETYPE_FEATURE_CLERIC_MIND_DOMAIN_POTENT_SPELLCASTING">
+		<requirements>!ID_INTERNAL_FEATURE_REPLACEMENT_CLERIC_DIVINE_STRIKE_OR_POTENT_SPELLCASTING</requirements>
+		<description>
+			<p>From 8th level, you add your Wisdom modifier to the damage of your cleric cantrips.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 218</i></p>
+		</description>
+		<sheet>
+			<description>Add {{wisdom:modifier}} to damage dealt with a cleric cantrip. [EXE]</description>
+		</sheet>
+	</element>
+
+	<element name="Bend Reality" type="Archetype Feature" source="Exploring Eberron" id="ID_EXE_ARCHETYPE_FEATURE_CLERIC_MIND_DOMAIN_BEND_REALITY">
+		<description>
+			<p>From 17th level, you can turn an ally’s failed saving throw into a roll of 20, which might change the outcome. You must see the ally, within 30 feet of you. Once you use this feature, you must finish a short or long rest before you can use it again.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 218</i></p>
+		</description>
+		<sheet usage="1/Short Rest">
+			<description>When you see an ally within 30 ft. fail a saving throw, replace the roll with a 20. [EXE]</description>
+		</sheet>
+	</element>
+</elements>

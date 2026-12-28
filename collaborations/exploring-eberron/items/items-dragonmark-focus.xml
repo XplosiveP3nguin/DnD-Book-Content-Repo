@@ -1,0 +1,552 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Magic Items</name>
+		<description>Personal-use content for Exploring Eberron. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Channeling Wand" type="Magic Item" source="Exploring Eberron" id="ID_EXE_MAGIC_ITEM_CHANNELING_WAND">
+		<description>
+			<p>A short metal wand tipped with a Siberys dragonshard and tied to one dragonmark. It has 7 charges and regains 1d6+1 expended charges daily at dawn. If you expend its last charge, roll a d20. On a 1, it crumbles to ash and is destroyed.</p>
+			<p class="indent"><b><i>Draw Power.</i></b> With the wand in hand, you can expend charges equal to a spell’s level to cast it, if it is on your racial Spells of the Mark list. You use the same spellcasting ability as for your mark’s once-per-long-rest spells.</p>
+			<p class="indent"><b><i>Channel Magic.</i></b> As part of casting any spell on your Spells of the Mark list, you can expend charges for one of these effects:</p>
+			<ul><li>1 charge: the spell’s range is doubled, or becomes 30 feet if it is touch.</li><li>1 charge: the spell’s duration is doubled, to a maximum of 24 hours.</li><li>2 charges: a spell with a casting time of 1 action can be cast as a bonus action.</li></ul>
+			<p><i>Source: Exploring Eberron, PDF p. 225</i></p>
+		</description>
+		<setters>
+			<set name="keywords">dragonmark, charges</set>
+			<set name="category">Wands</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="weight" lb="1">1 lb.</set>
+			<set name="type">Wand</set>
+			<set name="rarity">Rare</set>
+			<set name="attunement" addition="by a creature with a specific dragonmark">true</set>
+			<set name="slot">onehand</set>
+			<set name="charges">7</set>
+		</setters>
+	</element>
+
+	<element name="Dragonmark Channel" type="Magic Item" source="Exploring Eberron" id="ID_EXE_MAGIC_ITEM_DRAGONMARK_CHANNEL">
+		<description>
+			<p>A brooch set with a small Siberys dragonshard and tied to one dragonmark. While wearing it, you can cast any 1st-level spell on your racial Spells of the Mark list. Once used, it can’t be used again until you finish a long rest.</p>
+			<p class="indent">You use the same spellcasting ability as for your mark’s once-per-long-rest spells.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 226</i></p>
+		</description>
+		<setters>
+			<set name="keywords">dragonmark</set>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Common</set>
+			<set name="attunement" addition="by a creature with a specific dragonmark">true</set>
+			<set name="slot">misc</set>
+		</setters>
+	</element>
+
+	<element name="Dragonmark Reservoir" type="Magic Item" source="Exploring Eberron" id="ID_EXE_MAGIC_ITEM_DRAGONMARK_RESERVOIR">
+		<description>
+			<p>Usually an amulet or bracelet with a house crest and a Siberys dragonshard, tied to one dragonmark. It has 7 charges and regains 1d6+1 expended charges daily at dawn.</p>
+			<p class="indent">While wearing it, you can cast any spell on your racial Spells of the Mark list at 1st or 2nd level by expending charges equal to the spell’s level. You use the same spellcasting ability as for your mark’s once-per-long-rest spells.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 226</i></p>
+		</description>
+		<setters>
+			<set name="keywords">dragonmark, charges</set>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+			<set name="attunement" addition="by a creature with a specific dragonmark">true</set>
+			<set name="slot">neck</set>
+			<set name="charges">7</set>
+		</setters>
+	</element>
+
+	<element name="Ghallanda Cauldron" type="Magic Item" source="Exploring Eberron" id="ID_EXE_MAGIC_ITEM_GHALLANDA_CAULDRON">
+		<description>
+			<p>You supply the raw ingredients; the cauldron heats, chills or flavors them with precise control, even copying spices and herbs you don’t have. Cooking in it can take 90% less time, and you have advantage on ability checks made with cook’s utensils.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 226</i></p>
+		</description>
+		<setters>
+			<set name="keywords">dragonmark</set>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Common</set>
+			<set name="attunement" addition="by a creature with the Mark of Hospitality">true</set>
+			<set name="slot">misc</set>
+		</setters>
+	</element>
+
+	<element name="Cannith’s Marvelous Miniatures" type="Magic Item" source="Exploring Eberron" id="ID_EXE_MAGIC_ITEM_CANNITHS_MARVELOUS_MINIATURES">
+		<description>
+			<p>A dragonmark focus item that works like <i>Quaal’s feather tokens</i>. Only a creature with the Mark of Making can use it.</p>
+			<p class="indent">A single-use token whose effect depends on its type: anchor, bird, fan, swan boat, tree or whip. See the original for each effect.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 226</i></p>
+			<div class="reference"><div element="ID_WOTC_DMG_MAGIC_ITEM_QUAALS_FEATHER_TOKEN" /></div>
+		</description>
+		<setters>
+			<set name="keywords">dragonmark</set>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="type" addition="Mark of Making only">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+		</setters>
+	</element>
+
+	<element name="Cloak of Passage" type="Magic Item" source="Exploring Eberron" id="ID_EXE_MAGIC_ITEM_CLOAK_OF_PASSAGE">
+		<description>
+			<p>A dragonmark focus item that works like a <i>cape of the mountebank</i>. Only a creature with the Mark of Passage can use it.</p>
+			<p class="indent">While wearing it, you can use an action to cast <i>dimension door</i>. This can’t be done again until the next dawn. Smoke lightly obscures the spaces you leave and arrive in until the end of your next turn.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 226</i></p>
+			<div class="reference"><div element="ID_WOTC_DMG_MAGIC_ITEM_CAPE_OF_THE_MOUNTEBANK" /><div element="ID_PHB_SPELL_DIMENSION_DOOR" /></div>
+		</description>
+		<setters>
+			<set name="keywords">dragonmark</set>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="type" addition="Mark of Passage only">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+			<set name="slot">shoulders</set>
+		</setters>
+	</element>
+
+	<element name="Cloak of Shadows" type="Magic Item" source="Exploring Eberron" id="ID_EXE_MAGIC_ITEM_CLOAK_OF_SHADOWS">
+		<description>
+			<p>A dragonmark focus item that works like a <i>cloak of elvenkind</i>.</p>
+			<p class="indent">While its hood is up, Wisdom (Perception) checks to see you have disadvantage, and you have advantage on Dexterity (Stealth) checks to hide. Raising or lowering the hood takes an action.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 226</i></p>
+			<div class="reference"><div element="ID_WOTC_DMG_MAGIC_ITEM_CLOAK_OF_ELVENKIND" /></div>
+		</description>
+		<sheet>
+			<description>Hood up: Perception checks to see you have disadvantage, and you have advantage on Stealth checks to hide. [EXE]</description>
+		</sheet>
+		<setters>
+			<set name="keywords">dragonmark</set>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Common</set>
+			<set name="attunement" addition="by a creature with the Mark of Shadow">true</set>
+			<set name="slot">shoulders</set>
+		</setters>
+	</element>
+
+	<element name="Ghallan Jug" type="Magic Item" source="Exploring Eberron" id="ID_EXE_MAGIC_ITEM_GHALLAN_JUG">
+		<description>
+			<p>A dragonmark focus item that works like an <i>alchemy jug</i>. Only a creature with the Mark of Hospitality can use it.</p>
+			<p class="indent">You can use an action to name one liquid from the original’s list, such as acid, beer, honey, oil, water or wine, and the jug fills with it. It can’t make a different liquid until the next dawn.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 226</i></p>
+			<div class="reference"><div element="ID_WOTC_DMG_MAGIC_ITEM_ALCHEMY_JUG" /></div>
+		</description>
+		<setters>
+			<set name="keywords">dragonmark</set>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="weight" lb="12">12 lb.</set>
+			<set name="type" addition="Mark of Hospitality only">Wondrous Item</set>
+			<set name="rarity">Common</set>
+			<set name="slot">misc</set>
+		</setters>
+	</element>
+
+	<element name="Deni Shield" type="Magic Item" source="Exploring Eberron" id="ID_EXE_MAGIC_ITEM_DENI_SHIELD">
+		<description>
+			<p>A dragonmark focus item that works like a <i>sentinel shield</i>. Only a creature with the Mark of Sentinel can use it.</p>
+			<p class="indent">While holding it, you have advantage on initiative rolls and Wisdom (Perception) checks.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 226</i></p>
+			<div class="reference"><div element="ID_WOTC_DMG_MAGIC_ITEM_SENTINEL_SHIELD" /></div>
+		</description>
+		<sheet>
+			<description>You have advantage on initiative rolls and Perception checks. [EXE]</description>
+		</sheet>
+		<setters>
+			<set name="keywords">dragonmark</set>
+			<set name="category">Magic Armor</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="type" addition="shield; Mark of Sentinel only">Armor</set>
+			<set name="armor">ID_INTERNAL_ARMOR_GROUP_SHIELD</set>
+			<set name="rarity">Common</set>
+			<set name="name-format">Deni Shield</set>
+		</setters>
+		<rules>
+			<grant type="Grants" id="ID_INTERNAL_GRANTS_INITIATIVE_ADVANTAGE" />
+			<stat name="perception:passive" value="5" bonus="advantage" />
+		</rules>
+	</element>
+
+	<element name="Eyes of the Dragonne" type="Magic Item" source="Exploring Eberron" id="ID_EXE_MAGIC_ITEM_EYES_OF_THE_DRAGONNE">
+		<description>
+			<p>A dragonmark focus item that works like <i>eyes of the eagle</i>.</p>
+			<p class="indent">While wearing these lenses, you have advantage on Wisdom (Perception) checks that rely on sight. In clear conditions, you can make out details of very distant creatures and objects as small as 2 feet across.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 226</i></p>
+			<div class="reference"><div element="ID_WOTC_DMG_MAGIC_ITEM_EYES_OF_THE_EAGLE" /></div>
+		</description>
+		<sheet>
+			<description>You have advantage on Perception checks that rely on sight. [EXE]</description>
+		</sheet>
+		<setters>
+			<set name="keywords">dragonmark</set>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Common</set>
+			<set name="attunement" addition="by a creature with the Mark of Finding">true</set>
+			<set name="slot">head</set>
+		</setters>
+	</element>
+
+	<element name="Kundar Chains" type="Magic Item" source="Exploring Eberron" id="ID_EXE_MAGIC_ITEM_KUNDAR_CHAINS">
+		<description>
+			<p>A dragonmark focus item that works like <i>dimensional shackles</i>. Only a creature with the Mark of Warding can use it.</p>
+			<p class="indent">You can use an action to put them on an incapacitated creature of Small to Large size. They work as manacles and stop the wearer from teleporting, changing planes or using other extradimensional movement. See the original for removing and breaking them.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 226</i></p>
+			<div class="reference"><div element="ID_WOTC_DMG_MAGIC_ITEM_DIMENSIONAL_SHACKLES" /></div>
+		</description>
+		<setters>
+			<set name="keywords">dragonmark</set>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="type" addition="Mark of Warding only">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+			<set name="slot">misc</set>
+		</setters>
+	</element>
+
+	<element name="Jora Charm" type="Magic Item" source="Exploring Eberron" id="ID_EXE_MAGIC_ITEM_JORA_CHARM">
+		<description>
+			<p>A dragonmark focus item that works like a <i>periapt of wound closure</i>.</p>
+			<p class="indent">While wearing it, you stabilize whenever you’re dying at the start of your turn. When you roll a Hit Die to regain hit points, it restores twice as many.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 226</i></p>
+			<div class="reference"><div element="ID_WOTC_DMG_MAGIC_ITEM_PERIAPT_OF_WOUND_CLOSURE" /></div>
+		</description>
+		<sheet>
+			<description>You stabilize if you are dying at the start of your turn. Hit Dice restore twice as many hit points. [EXE]</description>
+		</sheet>
+		<setters>
+			<set name="keywords">dragonmark</set>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Common</set>
+			<set name="attunement" addition="by a creature with the Mark of Healing">true</set>
+			<set name="slot">neck</set>
+		</setters>
+	</element>
+
+	<element name="Medani Dowser" type="Magic Item" source="Exploring Eberron" id="ID_EXE_MAGIC_ITEM_MEDANI_DOWSER">
+		<description>
+			<p>A dragonmark focus item that works like a <i>wand of secrets</i>. Only a creature with the Mark of Detection can use it.</p>
+			<p class="indent">The wand has 3 charges and regains 1d3 expended charges daily at dawn. While holding it, you can use an action to expend 1 charge. If a secret door or trap is within 30 feet of you, the wand pulses and points to the nearest one.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 226</i></p>
+			<div class="reference"><div element="ID_WOTC_DMG_MAGIC_ITEM_WAND_OF_SECRETS" /></div>
+		</description>
+		<setters>
+			<set name="keywords">dragonmark</set>
+			<set name="category">Wands</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="weight" lb="1">1 lb.</set>
+			<set name="type" addition="Mark of Detection only">Wand</set>
+			<set name="rarity">Common</set>
+			<set name="slot">onehand</set>
+			<set name="charges">3</set>
+		</setters>
+	</element>
+
+	<element name="Medi Spectacles" type="Magic Item" source="Exploring Eberron" id="ID_EXE_MAGIC_ITEM_MEDI_SPECTACLES">
+		<description>
+			<p>A dragonmark focus item that works like <i>eyes of minute seeing</i>. Only a creature with the Mark of Detection can use it.</p>
+			<p class="indent">While wearing them, you see much better than normal out to 1 foot. Within that range, you have advantage on Intelligence (Investigation) checks that rely on sight to search or study something.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 226</i></p>
+			<div class="reference"><div element="ID_WOTC_DMG_MAGIC_ITEM_EYES_OF_MINUTE_SEEING" /></div>
+		</description>
+		<sheet>
+			<description>Advantage on Investigation checks that rely on sight within 1 ft. [EXE]</description>
+		</sheet>
+		<setters>
+			<set name="keywords">dragonmark</set>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="type" addition="Mark of Detection only">Wondrous Item</set>
+			<set name="rarity">Common</set>
+			<set name="slot">head</set>
+		</setters>
+	</element>
+
+	<element name="Ori Boots" type="Magic Item" source="Exploring Eberron" id="ID_EXE_MAGIC_ITEM_ORI_BOOTS">
+		<description>
+			<p>A dragonmark focus item that works like <i>boots of speed</i>.</p>
+			<p class="indent">While wearing them, you can use a bonus action to click the heels, starting or ending the effect. While it is active, your walking speed is doubled, and opportunity attacks against you have disadvantage. After 10 minutes of use in total, the magic stops until you finish a long rest.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 226</i></p>
+			<div class="reference"><div element="ID_WOTC_DMG_MAGIC_ITEM_BOOTS_OF_SPEED" /></div>
+		</description>
+		<sheet action="Bonus Action" usage="10 min/Long Rest">
+			<description>Start or end: your walking speed is doubled, and opportunity attacks against you have disadvantage. [EXE]</description>
+		</sheet>
+		<setters>
+			<set name="keywords">dragonmark</set>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+			<set name="attunement" addition="by a creature with the Mark of Passage">true</set>
+			<set name="slot">feet</set>
+		</setters>
+	</element>
+
+	<element name="Serpentine Mirror" type="Magic Item" source="Exploring Eberron" id="ID_EXE_MAGIC_ITEM_SERPENTINE_MIRROR">
+		<description>
+			<p>A dragonmark focus item that works like a <i>crystal ball</i>.</p>
+			<p class="indent">A flat mirror. While touching it, you can cast <i>scrying</i> (save DC 17) with it.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 226</i></p>
+			<div class="reference"><div element="ID_WOTC_DMG_MAGIC_ITEM_CRYSTAL_BALL" /><div element="ID_PHB_SPELL_SCRYING" /></div>
+		</description>
+		<setters>
+			<set name="keywords">dragonmark</set>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Rare</set>
+			<set name="attunement" addition="by a creature with the Mark of Shadow">true</set>
+			<set name="slot">misc</set>
+		</setters>
+	</element>
+
+	<element name="Storm’s Embrace" type="Magic Item" source="Exploring Eberron" id="ID_EXE_MAGIC_ITEM_STORMS_EMBRACE">
+		<description>
+			<p>A dragonmark focus item that works like a <i>ring of feather falling</i>.</p>
+			<p class="indent">When you fall while wearing it, you descend 60 feet per round and take no falling damage.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 226</i></p>
+			<div class="reference"><div element="ID_WOTC_DMG_MAGIC_ITEM_RING_OF_FEATHER_FALLING" /></div>
+		</description>
+		<sheet>
+			<description>When you fall, you descend 60 ft. per round and take no falling damage. [EXE]</description>
+		</sheet>
+		<setters>
+			<set name="keywords">dragonmark</set>
+			<set name="category">Rings</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="type">Ring</set>
+			<set name="rarity">Uncommon</set>
+			<set name="attunement" addition="by a creature with the Mark of Storm">true</set>
+			<set name="slot">ring</set>
+		</setters>
+	</element>
+
+	<element name="Thuranni Cloak" type="Magic Item" source="Exploring Eberron" id="ID_EXE_MAGIC_ITEM_THURANNI_CLOAK">
+		<description>
+			<p>A dragonmark focus item that works like a <i>cloak of displacement</i>.</p>
+			<p class="indent">While you wear it, attack rolls against you have disadvantage. If you take damage, this stops until the start of your next turn. It is also suppressed while you are incapacitated, restrained or otherwise unable to move.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 226</i></p>
+			<div class="reference"><div element="ID_WOTC_DMG_MAGIC_ITEM_CLOAK_OF_DISPLACEMENT" /></div>
+		</description>
+		<sheet>
+			<description>Attack rolls against you have disadvantage. Stops until the start of your next turn when you take damage, and while you’re incapacitated, restrained or unable to move. [EXE]</description>
+		</sheet>
+		<setters>
+			<set name="keywords">dragonmark</set>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+			<set name="attunement" addition="by a creature with the Mark of Shadow">true</set>
+			<set name="slot">shoulders</set>
+		</setters>
+	</element>
+
+	<element name="Vadalis Band" type="Magic Item" source="Exploring Eberron" id="ID_EXE_MAGIC_ITEM_VADALIS_BAND">
+		<description>
+			<p>A dragonmark focus item that works like a <i>ring of animal influence</i>. Only a creature with the Mark of Handling can use it.</p>
+			<p class="indent">The ring has 3 charges and regains 1d3 expended charges daily at dawn. While wearing it, you can use an action to expend 1 charge and cast <i>animal friendship</i> (save DC 13), <i>speak with animals</i>, or <i>fear</i> (save DC 13, only beasts with an Intelligence of 3 or lower).</p>
+			<p><i>Source: Exploring Eberron, PDF p. 226</i></p>
+			<div class="reference"><div element="ID_WOTC_DMG_MAGIC_ITEM_RING_OF_ANIMAL_INFLUENCE" /><div element="ID_PHB_SPELL_ANIMAL_FRIENDSHIP" /><div element="ID_PHB_SPELL_FEAR" /><div element="ID_PHB_SPELL_SPEAK_WITH_ANIMALS" /></div>
+		</description>
+		<setters>
+			<set name="keywords">dragonmark</set>
+			<set name="category">Rings</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="type" addition="Mark of Handling only">Ring</set>
+			<set name="rarity">Uncommon</set>
+			<set name="slot">ring</set>
+			<set name="charges">3</set>
+		</setters>
+	</element>
+
+	<element name="Warding Brooch" type="Magic Item" source="Exploring Eberron" id="ID_EXE_MAGIC_ITEM_WARDING_BROOCH">
+		<description>
+			<p>A dragonmark focus item that works like a <i>brooch of shielding</i>.</p>
+			<p class="indent">While wearing it, you have resistance to force damage and immunity to damage from <i>magic missile</i>.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 226</i></p>
+			<div class="reference"><div element="ID_WOTC_DMG_MAGIC_ITEM_BROOCH_OF_SHIELDING" /></div>
+		</description>
+		<sheet>
+			<description>Resistance to force damage and immunity to damage from magic missile. [EXE]</description>
+		</sheet>
+		<setters>
+			<set name="keywords">dragonmark</set>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Common</set>
+			<set name="attunement" addition="by a creature with the Mark of Warding">true</set>
+			<set name="slot">neck</set>
+		</setters>
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_FORCE" />
+		</rules>
+	</element>
+
+	<element name="Wind Stones" type="Magic Item" source="Exploring Eberron" id="ID_EXE_MAGIC_ITEM_WIND_STONES">
+		<description>
+			<p>A dragonmark focus item that works like <i>sending stones</i>. Only a creature with the Mark of Scribing can use it.</p>
+			<p class="indent">A matched pair. While touching one, you can use an action to cast <i>sending</i> from it to the bearer of the other. The pair can’t be used again until the next dawn. If one stone is destroyed, the other loses its magic.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 226</i></p>
+			<div class="reference"><div element="ID_WOTC_DMG_MAGIC_ITEM_SENDING_STONES" /><div element="ID_PHB_SPELL_SENDING" /></div>
+		</description>
+		<setters>
+			<set name="keywords">dragonmark</set>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="type" addition="Mark of Scribing only">Wondrous Item</set>
+			<set name="rarity">Common</set>
+			<set name="slot">misc</set>
+		</setters>
+	</element>
+
+	<element name="Helm of the Sentinel" type="Magic Item" source="Exploring Eberron" id="ID_EXE_MAGIC_ITEM_HELM_OF_THE_SENTINEL">
+		<description>
+			<p>This helm has 3 charges and regains all expended charges daily at dawn. Each property costs 1 charge.</p>
+			<p class="indent"><b><i>Counterspell.</i></b> As an action, you set a contingent <i>counterspell</i>. The next time you can see an unfriendly creature within 60 feet of you cast a spell that targets you or makes you roll a saving throw, <i>counterspell</i> takes effect at once, whether you want it to or not, as if you had cast it with your reaction. Wisdom is your spellcasting ability for it. The ward ends when this happens or at dawn.</p>
+			<p class="indent"><b><i>Protection.</i></b> As an action, you cast <i>protection from energy</i> on yourself.</p>
+			<p class="indent"><b><i>Deflection Field.</i></b> As a bonus action, you cast <i>shield of faith</i> on yourself.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 227</i></p>
+			<div class="reference"><div element="ID_PHB_SPELL_COUNTERSPELL" /><div element="ID_PHB_SPELL_PROTECTION_FROM_ENERGY" /><div element="ID_PHB_SPELL_SHIELD_OF_FAITH" /></div>
+		</description>
+		<setters>
+			<set name="keywords">dragonmark, charges</set>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Rare</set>
+			<set name="attunement" addition="by a creature with the Mark of Sentinel">true</set>
+			<set name="slot">head</set>
+			<set name="charges">3</set>
+		</setters>
+	</element>
+
+	<element name="Houseward (Uncommon)" type="Magic Item" source="Exploring Eberron" id="ID_EXE_MAGIC_ITEM_HOUSEWARD_UNCOMMON">
+		<description>
+			<p>A block of engraved lead, about 1 cubic foot, that holds a Siberys dragonshard. It is usually built into the floor of the building it guards.</p>
+			<p class="indent">A creature with the Mark of Warding that spends 10 minutes touching the houseward can cast <i>guards and wards</i> with it, without material components. This version protects 2,500 square feet.</p>
+			<p class="indent">The spell lasts for 24 days. It ends early if the houseward casts it again, if it is taken out of the area, or if a creature with the Mark of Warding spends 10 minutes touching it to end the effect. After casting the spell, it can’t do so again until dawn the next day.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 227</i></p>
+			<div class="reference"><div element="ID_PHB_SPELL_GUARDS_AND_WARDS" /></div>
+		</description>
+		<setters>
+			<set name="keywords">dragonmark</set>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="type" addition="Mark of Warding only">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+			<set name="slot">misc</set>
+		</setters>
+	</element>
+
+	<element name="Houseward (Rare)" type="Magic Item" source="Exploring Eberron" id="ID_EXE_MAGIC_ITEM_HOUSEWARD_RARE">
+		<description>
+			<p>A block of engraved lead, about 1 cubic foot, that holds a Siberys dragonshard. It is usually built into the floor of the building it guards.</p>
+			<p class="indent">A creature with the Mark of Warding that spends 10 minutes touching the houseward can cast <i>guards and wards</i> with it, without material components. This version protects 5,000 square feet.</p>
+			<p class="indent">The spell lasts for 24 days. It ends early if the houseward casts it again, if it is taken out of the area, or if a creature with the Mark of Warding spends 10 minutes touching it to end the effect. After casting the spell, it can’t do so again until dawn the next day.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 227</i></p>
+			<div class="reference"><div element="ID_PHB_SPELL_GUARDS_AND_WARDS" /></div>
+		</description>
+		<setters>
+			<set name="keywords">dragonmark</set>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="type" addition="Mark of Warding only">Wondrous Item</set>
+			<set name="rarity">Rare</set>
+			<set name="slot">misc</set>
+		</setters>
+	</element>
+
+	<element name="Houseward (Legendary)" type="Magic Item" source="Exploring Eberron" id="ID_EXE_MAGIC_ITEM_HOUSEWARD_LEGENDARY">
+		<description>
+			<p>A block of engraved lead, about 1 cubic foot, that holds a Siberys dragonshard. It is usually built into the floor of the building it guards.</p>
+			<p class="indent">A creature with the Mark of Warding that spends 10 minutes touching the houseward can cast <i>guards and wards</i> with it, without material components. This version protects 10,000 square feet.</p>
+			<p class="indent">The spell lasts for 24 days. It ends early if the houseward casts it again, if it is taken out of the area, or if a creature with the Mark of Warding spends 10 minutes touching it to end the effect. After casting the spell, it can’t do so again until dawn the next day.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 227</i></p>
+			<div class="reference"><div element="ID_PHB_SPELL_GUARDS_AND_WARDS" /></div>
+		</description>
+		<setters>
+			<set name="keywords">dragonmark</set>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="type" addition="Mark of Warding only">Wondrous Item</set>
+			<set name="rarity">Legendary</set>
+			<set name="slot">misc</set>
+		</setters>
+	</element>
+
+	<element name="Manor Key" type="Magic Item" source="Exploring Eberron" id="ID_EXE_MAGIC_ITEM_MANOR_KEY">
+		<description>
+			<p>A long key studded with tiny Siberys dragonshards, usable only by a creature with the Mark of Hospitality.</p>
+			<p class="indent">You can use an action to trace a door in the air with it and cast <i>Mordenkainen’s magnificent mansion</i> without material components. The spell ends after 24 hours, or when you lock the door with the key to dismiss it. Creatures inside are then moved to an open space near the entrance. The key can’t be used again until the next dawn.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 227</i></p>
+			<div class="reference"><div element="ID_PHB_SPELL_MORDENKAINENS_MAGNIFICENT_MANSION" /></div>
+		</description>
+		<setters>
+			<set name="keywords">dragonmark</set>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="type" addition="Mark of Hospitality only">Wondrous Item</set>
+			<set name="rarity">Rare</set>
+			<set name="slot">misc</set>
+		</setters>
+	</element>
+
+	<element name="Prospector’s Wand" type="Magic Item" source="Exploring Eberron" id="ID_EXE_MAGIC_ITEM_PROSPECTORS_WAND">
+		<description>
+			<p>A Y-shaped wand with the emblem of the Mark of Finding. It has 5 charges and regains 1d4+1 expended charges daily at dawn. If you expend its last charge, roll a d20. On a 1, it crumbles to ash and is destroyed. While holding it, you can use an action to use one of these properties:</p>
+			<p class="indent"><b><i>Finding.</i></b> 2 charges: cast <i>locate creature</i>.</p>
+			<p class="indent"><b><i>Location.</i></b> 1 charge: cast <i>locate object</i>.</p>
+			<p class="indent"><b><i>Prospecting.</i></b> 1 charge: cast <i>locate animals or plants</i>. Whenever you cast that spell while holding the wand, you can name or describe a kind of mineral to locate instead of a beast or plant. You can also set a minimum quantity to find within a 30-foot-radius sphere, such as “at least five deer”, and you learn the direction and distance to the closest concentration, if there is one.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 227</i></p>
+			<div class="reference"><div element="ID_PHB_SPELL_LOCATE_CREATURE" /><div element="ID_PHB_SPELL_LOCATE_OBJECT" /><div element="ID_PHB_SPELL_LOCATE_ANIMALS_OR_PLANTS" /></div>
+		</description>
+		<setters>
+			<set name="keywords">dragonmark, charges</set>
+			<set name="category">Wands</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="weight" lb="1">1 lb.</set>
+			<set name="type">Wand</set>
+			<set name="rarity">Uncommon</set>
+			<set name="attunement" addition="by a creature with the Mark of Finding">true</set>
+			<set name="slot">onehand</set>
+			<set name="charges">5</set>
+		</setters>
+	</element>
+
+	<element name="Rod of Wild Dominion" type="Magic Item" source="Exploring Eberron" id="ID_EXE_MAGIC_ITEM_ROD_OF_WILD_DOMINION">
+		<description>
+			<p>A rod of varnished oak with a Siberys dragonshard at each end.</p>
+			<p class="indent"><b><i>Dominion.</i></b> While holding it, you can use an action to cast <i>dominate beast</i>, with a duration of up to 1 hour. Wisdom is your spellcasting ability for it. Once used, this property can’t be used again until the next dawn.</p>
+			<p class="indent"><b><i>Handling.</i></b> While holding it, you have advantage on Wisdom (Animal Handling) and Wisdom (Survival) checks.</p>
+			<p class="indent"><b><i>Wild Speech.</i></b> While holding it, you can use an action to cast <i>speak with animals</i>.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 227</i></p>
+			<div class="reference"><div element="ID_PHB_SPELL_DOMINATE_BEAST" /><div element="ID_PHB_SPELL_SPEAK_WITH_ANIMALS" /></div>
+		</description>
+		<sheet>
+			<description>You have advantage on Animal Handling and Survival checks. Cast speak with animals at will, and dominate beast (up to 1 hour, Wisdom) once until the next dawn. [EXE]</description>
+		</sheet>
+		<setters>
+			<set name="keywords">dragonmark</set>
+			<set name="category">Rods</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="weight" lb="2">2 lb.</set>
+			<set name="type">Rod</set>
+			<set name="rarity">Rare</set>
+			<set name="attunement" addition="by a creature with the Mark of Handling">true</set>
+			<set name="slot">onehand</set>
+		</setters>
+	</element>
+</elements>

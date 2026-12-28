@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Circle of Preservation</name>
+		<description>Personal-use content for Unearthed Arcana 2025: Apocalyptic Subclasses. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Circle of Preservation" type="Archetype" source="Unearthed Arcana 2025: Apocalyptic Subclasses" id="ID_UA25APO_ARCHETYPE_DRUID_CIRCLE_OF_PRESERVATION">
+		<supports>Druid Subclass</supports>
+		<description>
+			<p class="flavor">Safeguard Nature and Heal the World</p>
+			<p class="indent">You mend what greed has stripped bare. Where you walk, dead ground remembers how to grow.</p>
+			<div element="ID_UA25APO_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_PRESERVATION_CIRCLE_OF_PRESERVATION_SPELLS" />
+			<div element="ID_UA25APO_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_PRESERVATION_PRESERVED_LAND" />
+			<div element="ID_UA25APO_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_PRESERVATION_STUDENT_OF_PRESERVATION" />
+			<div element="ID_UA25APO_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_PRESERVATION_IMPROVED_PRESERVATION" />
+			<div element="ID_UA25APO_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_PRESERVATION_FACILITATED_RESTORATION" />
+			<div element="ID_UA25APO_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_PRESERVATION_SACROSANCT_LAND" />
+			<p><i>Source: Unearthed Arcana 2025: Apocalyptic Subclasses, PDF p. 2</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_UA25APO_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_PRESERVATION_CIRCLE_OF_PRESERVATION_SPELLS" level="3" />
+			<grant type="Archetype Feature" id="ID_UA25APO_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_PRESERVATION_PRESERVED_LAND" level="3" />
+			<grant type="Archetype Feature" id="ID_UA25APO_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_PRESERVATION_STUDENT_OF_PRESERVATION" level="3" />
+			<grant type="Archetype Feature" id="ID_UA25APO_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_PRESERVATION_IMPROVED_PRESERVATION" level="6" />
+			<grant type="Archetype Feature" id="ID_UA25APO_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_PRESERVATION_FACILITATED_RESTORATION" level="10" />
+			<grant type="Archetype Feature" id="ID_UA25APO_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_PRESERVATION_SACROSANCT_LAND" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Circle of Preservation Spells" type="Archetype Feature" source="Unearthed Arcana 2025: Apocalyptic Subclasses" id="ID_UA25APO_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_PRESERVATION_CIRCLE_OF_PRESERVATION_SPELLS">
+		<description>
+			<p>These spells are always prepared for you from the listed Druid level.</p>
+			<table><thead><tr><td>Druid Level</td><td>Spells</td></tr></thead><tr><td>3</td><td><i>Bless, Lesser Restoration, Protection from Poison, Sanctuary</i></td></tr><tr><td>5</td><td><i>Beacon of Hope, Plant Growth</i></td></tr><tr><td>7</td><td><i>Aura of Life, Death Ward</i></td></tr><tr><td>9</td><td><i>Greater Restoration, Hallow</i></td></tr></table>
+			<p><i>Source: Unearthed Arcana 2025: Apocalyptic Subclasses, PDF p. 2</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_BLESS" level="3" spellcasting="Druid" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_LESSER_RESTORATION" level="3" spellcasting="Druid" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_PROTECTION_FROM_POISON" level="3" spellcasting="Druid" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SANCTUARY" level="3" spellcasting="Druid" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_BEACON_OF_HOPE" level="5" spellcasting="Druid" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_PLANT_GROWTH" level="5" spellcasting="Druid" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_AURA_OF_LIFE" level="7" spellcasting="Druid" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_DEATH_WARD" level="7" spellcasting="Druid" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_GREATER_RESTORATION" level="9" spellcasting="Druid" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_HALLOW" level="9" spellcasting="Druid" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Preserved Land" type="Archetype Feature" source="Unearthed Arcana 2025: Apocalyptic Subclasses" id="ID_UA25APO_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_PRESERVATION_PRESERVED_LAND">
+		<description>
+			<p>As a Bonus Action, you can spend a use of Wild Shape to fill a 15-foot Cube with healing energy. It starts from a point on the ground within 120 feet that you can see. It lasts 1 minute, ending early if you die, are Incapacitated, or are more than 120 feet from it. Native plants sprout inside it for the duration.</p>
+			<p class="indent">When any creature, including you, ends its turn in the Cube, you can grant it one of these benefits.</p>
+			<p class="indent"><b><i>Bolster.</i></b> It gains Temporary Hit Points equal to 1d4 + your Druid level.</p>
+			<p class="indent"><b><i>Purify.</i></b> You end one effect making it Frightened or Poisoned.</p>
+			<p class="indent">On later turns, you can take a Bonus Action to move the Cube up to 30 feet to other ground within 120 feet of you.</p>
+			<p><i>Source: Unearthed Arcana 2025: Apocalyptic Subclasses, PDF p. 2</i></p>
+		</description>
+		<sheet alt="Preserved Land" action="Bonus Action" usage="Wild Shape">
+			<description>Fill a 15-ft. Cube on the ground within 120 ft. for 1 minute. A creature that ends its turn there gains 1d4+{{level:druid}} Temporary HP, or you end one effect making it Frightened or Poisoned. Bonus Action on later turns: move the Cube 30 ft. [UA25APO]</description>
+			<description level="14">Fill a 30-ft. Cube on the ground within 120 ft. for 1 minute. A creature that ends its turn there gains 1d4+{{level:druid}} Temporary HP, or you end one effect making it Frightened or Poisoned. Bonus Action on later turns: move the Cube 30 ft. [UA25APO]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 3: Student of Preservation" type="Archetype Feature" source="Unearthed Arcana 2025: Apocalyptic Subclasses" id="ID_UA25APO_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_PRESERVATION_STUDENT_OF_PRESERVATION">
+		<description>
+			<p><b><i>Frugal Casting.</i></b> Your Druid spells need no Material components unless the spell consumes them or lists a cost. When a Druid spell would consume a Material component, there is a 10 percent chance that it doesn’t.</p>
+			<p class="indent"><b><i>Tool Proficiency.</i></b> You are proficient with one kind of Artisan’s Tools.</p>
+			<p><i>Source: Unearthed Arcana 2025: Apocalyptic Subclasses, PDF p. 2</i></p>
+		</description>
+		<sheet alt="Student of Preservation">
+			<description>Cast Druid spells without Material components, except those consumed or with a cost. A component your Druid spell would consume has a 10% chance not to be. [UA25APO]</description>
+		</sheet>
+		<rules>
+			<select type="Proficiency" name="Artisan’s Tools (Student of Preservation)" supports="Tool, Artisan tools" />
+		</rules>
+	</element>
+
+	<element name="Level 6: Improved Preservation" type="Archetype Feature" source="Unearthed Arcana 2025: Apocalyptic Subclasses" id="ID_UA25APO_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_PRESERVATION_IMPROVED_PRESERVATION">
+		<description>
+			<p><b><i>Fortify Protectors.</i></b> While in your Preserved Land’s Cube, you and your allies add your Wisdom modifier (minimum +1) to Constitution saves.</p>
+			<p class="indent"><b><i>Reject Desecrators.</i></b> An enemy makes a Wisdom save against your spell save DC when the Cube moves into its space, when it enters the Cube, and when it ends its turn there, but only once per turn. On a failure, it takes 2d10 Radiant damage and its Speed is halved until its next turn ends. On a success, it takes only half the damage.</p>
+			<p><i>Source: Unearthed Arcana 2025: Apocalyptic Subclasses, PDF p. 2</i></p>
+		</description>
+		<sheet alt="Improved Preservation">
+			<description>In your Preserved Land, you and allies add {{wisdom:modifier}} (minimum +1) to Constitution saves. An enemy the Cube moves onto, or that enters or ends its turn in it, makes a DC {{druid:spellcasting:dc}} Wisdom save (once per turn): 2d10 Radiant and Speed halved until the end of its next turn, or half damage only. [UA25APO]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 10: Facilitated Restoration" type="Archetype Feature" source="Unearthed Arcana 2025: Apocalyptic Subclasses" id="ID_UA25APO_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_PRESERVATION_FACILITATED_RESTORATION">
+		<description>
+			<p>You can cast <i>Lesser Restoration</i> or <i>Greater Restoration</i> with no spell slot and no components. You can do so a number of times equal to your Wisdom modifier (minimum once) per Long Rest.</p>
+			<p><i>Source: Unearthed Arcana 2025: Apocalyptic Subclasses, PDF p. 2</i></p>
+		</description>
+		<sheet alt="Facilitated Restoration" usage="{{facilitated restoration:uses}}/Long Rest">
+			<description>Cast Lesser Restoration or Greater Restoration without a spell slot or components. [UA25APO]</description>
+		</sheet>
+		<rules>
+			<stat name="facilitated restoration:uses" value="1" bonus="base" />
+			<stat name="facilitated restoration:uses" value="wisdom:modifier" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Level 14: Sacrosanct Land" type="Archetype Feature" source="Unearthed Arcana 2025: Apocalyptic Subclasses" id="ID_UA25APO_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_PRESERVATION_SACROSANCT_LAND">
+		<description>
+			<p>Your Preserved Land’s Cube is now 30 feet on a side.</p>
+			<p class="indent">When an attack roll hits a creature you can see in that area, you can take a Reaction to halve the attack’s damage to it.</p>
+			<p><i>Source: Unearthed Arcana 2025: Apocalyptic Subclasses, PDF p. 2</i></p>
+		</description>
+		<sheet alt="Sacrosanct Land" action="Reaction">
+			<description>When a creature you can see in your Preserved Land is hit by an attack roll, halve the damage. The Cube is 30 ft. [UA25APO]</description>
+		</sheet>
+	</element>
+</elements>

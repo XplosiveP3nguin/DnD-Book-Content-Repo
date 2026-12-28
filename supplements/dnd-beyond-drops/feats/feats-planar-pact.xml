@@ -7,7 +7,7 @@
 
 	<element name="Fey Pact" type="Feat" source="D&amp;D Beyond Drops" id="ID_DROPS_FEAT_FEY_PACT">
 		<supports>Planar Pact, Origin</supports>
-		<requirements>!ID_DROPS_FEAT_INFERNAL_PACT||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<requirements>!(ID_DROPS_FEAT_INFERNAL_PACT||ID_DROPS_FEAT_SHADOW_PACT||ID_DROPS_FEAT_UPPER_PLANES_PACT)||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
 		<prerequisite>Can’t Have Another Planar Pact Feat</prerequisite>
 		<description>
 			<p class="flavor">Planar Pact Feat (Prerequisite: Can’t Have Another Planar Pact Feat)</p>
@@ -64,7 +64,7 @@
 
 	<element name="Infernal Pact" type="Feat" source="D&amp;D Beyond Drops" id="ID_DROPS_FEAT_INFERNAL_PACT">
 		<supports>Planar Pact, Origin</supports>
-		<requirements>!ID_DROPS_FEAT_FEY_PACT||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<requirements>!(ID_DROPS_FEAT_FEY_PACT||ID_DROPS_FEAT_SHADOW_PACT||ID_DROPS_FEAT_UPPER_PLANES_PACT)||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
 		<prerequisite>Can’t Have Another Planar Pact Feat</prerequisite>
 		<description>
 			<p class="flavor">Planar Pact Feat (Prerequisite: Can’t Have Another Planar Pact Feat)</p>
@@ -107,5 +107,104 @@
 		<rules>
 			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_POISON" />
 		</rules>
+	</element>
+
+	<element name="Shadow Pact" type="Feat" source="D&amp;D Beyond Drops" id="ID_DROPS_FEAT_SHADOW_PACT">
+		<supports>Planar Pact, Origin</supports>
+		<requirements>!(ID_DROPS_FEAT_FEY_PACT||ID_DROPS_FEAT_INFERNAL_PACT||ID_DROPS_FEAT_UPPER_PLANES_PACT)||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Can’t Have Another Planar Pact Feat</prerequisite>
+		<description>
+			<p class="flavor">Planar Pact Feat (Prerequisite: Can’t Have Another Planar Pact Feat)</p>
+			<p class="indent">You gain the following benefits.</p>
+			<p class="indent"><b><i>Darkvision.</i></b> You gain Darkvision out to 60 feet, or 30 feet more if you already have it.</p>
+			<p class="indent"><b><i>Shadow Blood.</i></b> While you’re entirely within Dim Light or Darkness, you can reroll any 1 on a die rolled to decide how many Hit Points you regain. You must use the new roll.</p>
+			<p class="indent"><b><i>Shroud of Shadows.</i></b> As a Bonus Action, you give off Dim Light in a 5-foot Emanation for 1 minute. It ends early if you dismiss it (no action) or are Incapacitated. You can do this a number of times equal to your Proficiency Bonus per Long Rest.</p>
+			<p><i>Source: D&amp;D Beyond Drops, D&amp;D Beyond page</i></p>
+		</description>
+		<sheet action="Bonus Action" usage="{{proficiency}}/Long Rest">
+			<description>Give off a 5-ft. Emanation of Dim Light for 1 minute. While you’re entirely in Dim Light or Darkness, you can reroll 1s on dice that restore your HP. [DROPS]</description>
+		</sheet>
+		<rules>
+			<select type="Feat Feature" name="Darkvision (Shadow Pact)" supports="ID_DROPS_FEAT_FEATURE_SHADOW_PACT_GAIN_DARKVISION|ID_DROPS_FEAT_FEATURE_SHADOW_PACT_EXTEND_DARKVISION" />
+		</rules>
+	</element>
+
+	<element name="Gain Darkvision" type="Feat Feature" source="D&amp;D Beyond Drops" id="ID_DROPS_FEAT_FEATURE_SHADOW_PACT_GAIN_DARKVISION">
+		<compendium display="false" />
+		<description>
+			<p>Pick this if you have no Darkvision. You gain it out to 60 feet.</p>
+			<p><i>Source: D&amp;D Beyond Drops, D&amp;D Beyond page</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Vision" id="ID_VISION_DARKVISION" />
+		</rules>
+	</element>
+
+	<element name="Extend Darkvision" type="Feat Feature" source="D&amp;D Beyond Drops" id="ID_DROPS_FEAT_FEATURE_SHADOW_PACT_EXTEND_DARKVISION">
+		<compendium display="false" />
+		<description>
+			<p>Pick this if you already have Darkvision. Its range grows by 30 feet.</p>
+			<p><i>Source: D&amp;D Beyond Drops, D&amp;D Beyond page</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="darkvision:range" value="30" />
+		</rules>
+	</element>
+
+	<element name="Upper Planes Pact" type="Feat" source="D&amp;D Beyond Drops" id="ID_DROPS_FEAT_UPPER_PLANES_PACT">
+		<supports>Planar Pact, Origin</supports>
+		<requirements>!(ID_DROPS_FEAT_FEY_PACT||ID_DROPS_FEAT_INFERNAL_PACT||ID_DROPS_FEAT_SHADOW_PACT)||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Can’t Have Another Planar Pact Feat</prerequisite>
+		<description>
+			<p class="flavor">Planar Pact Feat (Prerequisite: Can’t Have Another Planar Pact Feat)</p>
+			<p class="indent">You gain the following benefits.</p>
+			<p class="indent"><b><i>Celestial Lore.</i></b> You gain proficiency in Religion.</p>
+			<p class="indent"><b><i>Celestial Resistance.</i></b> You have Resistance to Radiant damage.</p>
+			<p class="indent"><b><i>Detect Evil and Good.</i></b> You always have <i>Detect Evil and Good</i> prepared. You can cast it without a spell slot once per Short or Long Rest, as well as with slots you have. Choose Intelligence, Wisdom, or Charisma as your spellcasting ability for it.</p>
+			<p><i>Source: D&amp;D Beyond Drops, D&amp;D Beyond page</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_DETECT_EVIL_AND_GOOD" /></div>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Feat Feature" name="Spellcasting Ability (Upper Planes Pact)" supports="ID_DROPS_FEAT_FEATURE_UPPER_PLANES_PACT_INTELLIGENCE|ID_DROPS_FEAT_FEATURE_UPPER_PLANES_PACT_WISDOM|ID_DROPS_FEAT_FEATURE_UPPER_PLANES_PACT_CHARISMA" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_RELIGION" />
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_RADIANT" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_DETECT_EVIL_AND_GOOD" />
+		</rules>
+	</element>
+
+	<element name="Intelligence" type="Feat Feature" source="D&amp;D Beyond Drops" id="ID_DROPS_FEAT_FEATURE_UPPER_PLANES_PACT_INTELLIGENCE">
+		<compendium display="false" />
+		<description>
+			<p>Intelligence is your spellcasting ability for this feat’s spell.</p>
+			<p><i>Source: D&amp;D Beyond Drops, D&amp;D Beyond page</i></p>
+		</description>
+		<sheet alt="Upper Planes Pact" usage="1/Short Rest">
+			<description>Cast Detect Evil and Good without a spell slot (Intelligence). [DROPS]</description>
+		</sheet>
+	</element>
+
+	<element name="Wisdom" type="Feat Feature" source="D&amp;D Beyond Drops" id="ID_DROPS_FEAT_FEATURE_UPPER_PLANES_PACT_WISDOM">
+		<compendium display="false" />
+		<description>
+			<p>Wisdom is your spellcasting ability for this feat’s spell.</p>
+			<p><i>Source: D&amp;D Beyond Drops, D&amp;D Beyond page</i></p>
+		</description>
+		<sheet alt="Upper Planes Pact" usage="1/Short Rest">
+			<description>Cast Detect Evil and Good without a spell slot (Wisdom). [DROPS]</description>
+		</sheet>
+	</element>
+
+	<element name="Charisma" type="Feat Feature" source="D&amp;D Beyond Drops" id="ID_DROPS_FEAT_FEATURE_UPPER_PLANES_PACT_CHARISMA">
+		<compendium display="false" />
+		<description>
+			<p>Charisma is your spellcasting ability for this feat’s spell.</p>
+			<p><i>Source: D&amp;D Beyond Drops, D&amp;D Beyond page</i></p>
+		</description>
+		<sheet alt="Upper Planes Pact" usage="1/Short Rest">
+			<description>Cast Detect Evil and Good without a spell slot (Charisma). [DROPS]</description>
+		</sheet>
 	</element>
 </elements>

@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Warrior of Venom</name>
+		<description>Personal-use content for Unearthed Arcana 2026: Villainous Options 2. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Warrior of Venom" type="Archetype" source="Unearthed Arcana 2026: Villainous Options 2" id="ID_UA26VO2_ARCHETYPE_MONK_WARRIOR_OF_VENOM">
+		<supports>Monk Subclass</supports>
+		<description>
+			<p class="flavor">Channel the Cauldron of Your Own Toxicity</p>
+			<p class="indent">Years of study and careful dosing have turned your own body into a poison. Your blood, your touch and even your breath are weapons.</p>
+			<div element="ID_UA26VO2_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_VENOM_ENVENOM_WEAPON" />
+			<div element="ID_UA26VO2_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_VENOM_POTENT_ARSENAL" />
+			<div element="ID_UA26VO2_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_VENOM_TOXIC_TOUCH" />
+			<div element="ID_UA26VO2_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_VENOM_TOXIN_REFINER" />
+			<div element="ID_UA26VO2_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_VENOM_TOXIC_BLOOD" />
+			<div element="ID_UA26VO2_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_VENOM_HALLUCINOGENIC_BREATH" />
+			<p><i>Source: Unearthed Arcana 2026: Villainous Options 2, PDF p. 3</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_UA26VO2_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_VENOM_ENVENOM_WEAPON" level="3" />
+			<grant type="Archetype Feature" id="ID_UA26VO2_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_VENOM_POTENT_ARSENAL" level="3" />
+			<grant type="Archetype Feature" id="ID_UA26VO2_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_VENOM_TOXIC_TOUCH" level="6" />
+			<grant type="Archetype Feature" id="ID_UA26VO2_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_VENOM_TOXIN_REFINER" level="11" />
+			<grant type="Archetype Feature" id="ID_UA26VO2_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_VENOM_TOXIC_BLOOD" level="11" />
+			<grant type="Archetype Feature" id="ID_UA26VO2_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_VENOM_HALLUCINOGENIC_BREATH" level="17" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Envenom Weapon" type="Archetype Feature" source="Unearthed Arcana 2026: Villainous Options 2" id="ID_UA26VO2_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_VENOM_ENVENOM_WEAPON">
+		<description>
+			<p>At the start of your turn, you can expend 1 Focus Point to coat one Monk weapon you hold with a toxin from your own blood. The toxin lasts for 1 minute or until a creature takes damage from the weapon. That creature suffers one effect, chosen when you apply the toxin.</p>
+			<p class="indent"><b><i>Slowing Toxin.</i></b> Until your next turn starts, its Speed is halved, it can’t take Reactions, and on its turn it can take an action or a Bonus Action but not both.</p>
+			<p class="indent"><b><i>Venom.</i></b> It takes Poison damage equal to two rolls of your Martial Arts die.</p>
+			<p><i>Source: Unearthed Arcana 2026: Villainous Options 2, PDF p. 3</i></p>
+		</description>
+		<sheet alt="Envenom Weapon" usage="Focus Point">
+			<description>At the start of your turn, coat a Monk weapon you hold for 1 minute or until a creature takes damage from it. Choose one effect on that creature. Slowing Toxin: until the start of your next turn, its Speed is halved, it can’t take Reactions, and it can take an action or a Bonus Action, not both. Venom: 2d{{martial arts:dice}} Poison damage. [UA26VO2]</description>
+			<description level="11">At the start of your turn, coat a Monk weapon you hold for 1 minute or until a creature takes damage from it. Choose one effect on that creature. Slowing Toxin: until the start of your next turn, its Speed is halved, it can’t take Reactions, and it can take an action or a Bonus Action, not both. Venom: 2d{{martial arts:dice}} Poison damage. If you were subjected to Poison damage (see Toxin Refiner), each option deals +1d{{martial arts:dice}} Poison damage. [UA26VO2]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 3: Potent Arsenal" type="Archetype Feature" source="Unearthed Arcana 2026: Villainous Options 2" id="ID_UA26VO2_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_VENOM_POTENT_ARSENAL">
+		<description>
+			<p>You gain a Poisoner’s Kit and proficiency with it. You can make a Basic Poison over 1 day (8 hours of work).</p>
+			<p class="indent">When a Monk feature or Monk weapon of yours deals Poison damage, you can make it Acid damage instead.</p>
+			<p><i>Source: Unearthed Arcana 2026: Villainous Options 2, PDF p. 3</i></p>
+		</description>
+		<sheet alt="Potent Arsenal">
+			<description>You have a Poisoner’s Kit and can make a Basic Poison with 1 day (8 hours) of work. Poison damage from your Monk features and Monk weapons can be Acid instead. [UA26VO2]</description>
+		</sheet>
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_TOOL_PROFICIENCY_POISONERS_KIT" />
+		</rules>
+	</element>
+
+	<element name="Level 6: Toxic Touch" type="Archetype Feature" source="Unearthed Arcana 2026: Villainous Options 2" id="ID_UA26VO2_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_VENOM_TOXIC_TOUCH">
+		<description>
+			<p>As a Magic action, you can expend 1 Focus Point to spread a strong toxin to a creature you touch. It makes a Constitution save. On a failure, it is Poisoned for 1 minute, and while Poisoned it suffers one of these effects of your choice.</p>
+			<p class="indent"><b><i>Intoxicant.</i></b> It is Charmed for the duration, or until you or your allies damage it.</p>
+			<p class="indent"><b><i>Sedative.</i></b> It falls asleep and is Unconscious for the duration. Another creature can take an action to shake it awake.</p>
+			<p class="indent"><b><i>Truth Serum.</i></b> It can’t knowingly communicate a lie for the duration.</p>
+			<p><i>Source: Unearthed Arcana 2026: Villainous Options 2, PDF p. 3</i></p>
+		</description>
+		<sheet alt="Toxic Touch" action="Magic Action" usage="Focus Point">
+			<description>A creature you touch makes a DC {{monks focus:dc}} Constitution save or is Poisoned for 1 minute with one effect. Intoxicant: Charmed until you or your allies damage it. Sedative: Unconscious until another creature uses an action to shake it awake. Truth Serum: it can’t knowingly lie. [UA26VO2]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 11: Toxin Refiner" type="Archetype Feature" source="Unearthed Arcana 2026: Villainous Options 2" id="ID_UA26VO2_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_VENOM_TOXIN_REFINER">
+		<description>
+			<p>You have Immunity to Poison damage. When you are subjected to Poison damage, each of your Envenom Weapon options deals extra Poison damage equal to one roll of your Martial Arts die. You can’t gain this benefit again until your next turn ends.</p>
+			<p class="indent">When you ingest a poison, you also regain Hit Points equal to one roll of your Martial Arts die.</p>
+			<p><i>Source: Unearthed Arcana 2026: Villainous Options 2, PDF p. 3</i></p>
+		</description>
+		<sheet alt="Toxin Refiner">
+			<description>When you are subjected to Poison damage, your Envenom Weapon options deal +1d{{martial arts:dice}} Poison damage (not again until the end of your next turn). When you ingest a poison, regain 1d{{martial arts:dice}} HP. [UA26VO2]</description>
+		</sheet>
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_IMMUNITY_POISON" />
+		</rules>
+	</element>
+
+	<element name="Level 11: Toxic Blood" type="Archetype Feature" source="Unearthed Arcana 2026: Villainous Options 2" id="ID_UA26VO2_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_VENOM_TOXIC_BLOOD">
+		<description>
+			<p>A creature that hits you with a melee attack roll takes 1d6 Poison damage. While you are Bloodied, it takes Poison damage equal to one roll of your Martial Arts die instead.</p>
+			<p><i>Source: Unearthed Arcana 2026: Villainous Options 2, PDF p. 3</i></p>
+		</description>
+		<sheet alt="Toxic Blood">
+			<description>A creature that hits you with a melee attack roll takes 1d6 Poison damage, or 1d{{martial arts:dice}} while you are Bloodied. [UA26VO2]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 17: Hallucinogenic Breath" type="Archetype Feature" source="Unearthed Arcana 2026: Villainous Options 2" id="ID_UA26VO2_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_VENOM_HALLUCINOGENIC_BREATH">
+		<description>
+			<p>When you take the Attack action on your turn, you can expend 2 Focus Points and give up one of the attacks to breathe hallucinogenic vapor at one creature you can see within 30 feet. It makes a Constitution save. On a success, it only takes half the damage below.</p>
+			<p class="indent">On a failure, it takes Poison damage equal to three rolls of your Martial Arts die and is Frightened for 1 minute or until it takes damage. While Frightened, it must spend each of its turns taking the Dash action and moving away from you by the safest route, unless it has nowhere to go.</p>
+			<p><i>Source: Unearthed Arcana 2026: Villainous Options 2, PDF p. 3</i></p>
+		</description>
+		<sheet alt="Hallucinogenic Breath" usage="2 Focus Points">
+			<description>Replace one attack of your Attack action: a creature you can see within 30 ft. makes a DC {{monks focus:dc}} Constitution save, taking 3d{{martial arts:dice}} Poison damage or half. On a failure it is also Frightened for 1 minute or until it takes damage, and on its turns it Dashes away from you by the safest route. [UA26VO2]</description>
+		</sheet>
+	</element>
+</elements>

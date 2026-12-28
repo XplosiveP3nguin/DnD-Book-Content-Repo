@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Psykinetic</name>
+		<description>Personal-use content for Unearthed Arcana 2025: Psion. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Psykinetic" type="Archetype" source="Unearthed Arcana 2025: Psion" id="ID_UA25PSI_ARCHETYPE_PSION_PSYKINETIC">
+		<supports>Psion Subclass</supports>
+		<description>
+			<p class="flavor">Mold Psionic Force for Creation and Destruction</p>
+			<p class="indent">Your will has weight. You press it into walls that stop arrows, or swing it like a hammer.</p>
+			<div element="ID_UA25PSI_ARCHETYPE_FEATURE_PSION_PSYKINETIC_PSYKINETIC_SPELLS" />
+			<div element="ID_UA25PSI_ARCHETYPE_FEATURE_PSION_PSYKINETIC_STRONGER_TELEKINESIS" />
+			<div element="ID_UA25PSI_ARCHETYPE_FEATURE_PSION_PSYKINETIC_TELEKINETIC_TECHNIQUES" />
+			<div element="ID_UA25PSI_ARCHETYPE_FEATURE_PSION_PSYKINETIC_DESTRUCTIVE_TRANCE" />
+			<div element="ID_UA25PSI_ARCHETYPE_FEATURE_PSION_PSYKINETIC_REBOUNDING_FIELD" />
+			<div element="ID_UA25PSI_ARCHETYPE_FEATURE_PSION_PSYKINETIC_ENHANCED_TELEKINETIC_CRUSH" />
+			<div element="ID_UA25PSI_ARCHETYPE_FEATURE_PSION_PSYKINETIC_HEIGHTENED_TELEKINESIS" />
+			<p><i>Source: Unearthed Arcana 2025: Psion, PDF p. 9</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_UA25PSI_ARCHETYPE_FEATURE_PSION_PSYKINETIC_PSYKINETIC_SPELLS" level="3" />
+			<grant type="Archetype Feature" id="ID_UA25PSI_ARCHETYPE_FEATURE_PSION_PSYKINETIC_STRONGER_TELEKINESIS" level="3" />
+			<grant type="Archetype Feature" id="ID_UA25PSI_ARCHETYPE_FEATURE_PSION_PSYKINETIC_TELEKINETIC_TECHNIQUES" level="3" />
+			<grant type="Archetype Feature" id="ID_UA25PSI_ARCHETYPE_FEATURE_PSION_PSYKINETIC_DESTRUCTIVE_TRANCE" level="6" />
+			<grant type="Archetype Feature" id="ID_UA25PSI_ARCHETYPE_FEATURE_PSION_PSYKINETIC_REBOUNDING_FIELD" level="6" />
+			<grant type="Archetype Feature" id="ID_UA25PSI_ARCHETYPE_FEATURE_PSION_PSYKINETIC_ENHANCED_TELEKINETIC_CRUSH" level="10" />
+			<grant type="Archetype Feature" id="ID_UA25PSI_ARCHETYPE_FEATURE_PSION_PSYKINETIC_HEIGHTENED_TELEKINESIS" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Psykinetic Spells" type="Archetype Feature" source="Unearthed Arcana 2025: Psion" id="ID_UA25PSI_ARCHETYPE_FEATURE_PSION_PSYKINETIC_PSYKINETIC_SPELLS">
+		<description>
+			<p>These spells are always prepared for you from the listed Psion level.</p>
+			<table><thead><tr><td>Psion Level</td><td>Spells</td></tr></thead><tr><td>3</td><td><i>Cloud of Daggers, Levitate, Shield, Thunderwave</i></td></tr><tr><td>5</td><td><i>Slow, Telekinetic Crush</i></td></tr><tr><td>7</td><td><i>Otiluke’s Resilient Sphere, Stone Shape</i></td></tr><tr><td>9</td><td><i>Telekinesis, Wall of Force</i></td></tr></table>
+			<p><i>Source: Unearthed Arcana 2025: Psion, PDF p. 9</i></p>
+			<div class="reference"><div element="ID_UA25PSI_SPELL_TELEKINETIC_CRUSH" /></div>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_CLOUD_OF_DAGGERS" level="3" spellcasting="Psion" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_LEVITATE" level="3" spellcasting="Psion" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SHIELD" level="3" spellcasting="Psion" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_THUNDERWAVE" level="3" spellcasting="Psion" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SLOW" level="5" spellcasting="Psion" />
+			<grant type="Spell" id="ID_UA25PSI_SPELL_TELEKINETIC_CRUSH" level="5" spellcasting="Psion" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_OTILUKES_RESILIENT_SPHERE" level="7" spellcasting="Psion" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_STONE_SHAPE" level="7" spellcasting="Psion" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_TELEKINESIS" level="9" spellcasting="Psion" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_WALL_OF_FORCE" level="9" spellcasting="Psion" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Stronger Telekinesis" type="Archetype Feature" source="Unearthed Arcana 2025: Psion" id="ID_UA25PSI_ARCHETYPE_FEATURE_PSION_PSYKINETIC_STRONGER_TELEKINESIS">
+		<description>
+			<p>Your <i>Mage Hand</i> has 30 feet more range, and the hand can carry as much as 20 pounds.</p>
+			<p><i>Source: Unearthed Arcana 2025: Psion, PDF p. 9</i></p>
+		</description>
+		<sheet alt="Stronger Telekinesis">
+			<description>Your Mage Hand has +30 ft. range and can carry up to 20 lb. [UA25PSI]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 3: Telekinetic Techniques" type="Archetype Feature" source="Unearthed Arcana 2025: Psion" id="ID_UA25PSI_ARCHETYPE_FEATURE_PSION_PSYKINETIC_TELEKINETIC_TECHNIQUES">
+		<description>
+			<p>When you use Telekinetic Propel, you can roll 1d4 and use that number rather than spend a Psionic Energy Die.</p>
+			<p class="indent">When a target fails its save against Telekinetic Propel, you can also give it one of these effects.</p>
+			<p class="indent"><b><i>Boost.</i></b> Its Speed rises by 10 feet until your next turn starts.</p>
+			<p class="indent"><b><i>Disorient.</i></b> It can’t make Opportunity Attacks until its next turn starts.</p>
+			<p class="indent"><b><i>Telekinetic Bolt.</i></b> It takes Force damage equal to the Psionic Energy Die’s roll.</p>
+			<p><i>Source: Unearthed Arcana 2025: Psion, PDF p. 9</i></p>
+		</description>
+		<sheet alt="Telekinetic Techniques">
+			<description>With Telekinetic Propel, you can roll 1d4 in place of spending a Psionic Energy Die. If the target fails its save, pick one. Boost: +10 ft. Speed until the start of your next turn. Disorient: no Opportunity Attacks until the start of its next turn. Telekinetic Bolt: Force damage equal to the number rolled. [UA25PSI]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 6: Destructive Trance" type="Archetype Feature" source="Unearthed Arcana 2025: Psion" id="ID_UA25PSI_ARCHETYPE_FEATURE_PSION_PSYKINETIC_DESTRUCTIVE_TRANCE">
+		<description>
+			<p>As your turn starts, you can spend one Psionic Energy Die to enter a trance for 10 minutes. You have a Fly Speed of 20 feet and can hover. When you cast a Psion spell with a slot, you can also roll your Psionic Energy Die, without spending it, and add it to one of the spell’s damage rolls.</p>
+			<p><i>Source: Unearthed Arcana 2025: Psion, PDF p. 9</i></p>
+		</description>
+		<sheet alt="Destructive Trance" usage="Psionic Energy Die">
+			<description>At the start of your turn, for 10 minutes: Fly Speed 20 ft. (hover), and when you cast a Psion spell with a slot, add 1d{{psion:psionic power:dice size}} to one of its damage rolls (die not spent). [UA25PSI]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 6: Rebounding Field" type="Archetype Feature" source="Unearthed Arcana 2025: Psion" id="ID_UA25PSI_ARCHETYPE_FEATURE_PSION_PSYKINETIC_REBOUNDING_FIELD">
+		<description>
+			<p>When you cast <i>Shield</i> because an attack roll hit you and the attack then misses, you can spend one Psionic Energy Die to hurl the force back. The attacker makes a Dexterity save, taking Force damage equal to the roll + your Intelligence modifier on a failure or half as much on a success.</p>
+			<p class="indent">Either way, you gain Temporary Hit Points equal to the damage dealt.</p>
+			<p><i>Source: Unearthed Arcana 2025: Psion, PDF p. 9</i></p>
+		</description>
+		<sheet alt="Rebounding Field" usage="Psionic Energy Die">
+			<description>When your Shield spell makes an attack that hit you miss, the attacker makes a DC {{psion:spellcasting:dc}} Dexterity save, taking 1d{{psion:psionic power:dice size}}+{{intelligence:modifier}} Force damage or half on a success. You gain Temporary HP equal to the damage dealt. [UA25PSI]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 10: Enhanced Telekinetic Crush" type="Archetype Feature" source="Unearthed Arcana 2025: Psion" id="ID_UA25PSI_ARCHETYPE_FEATURE_PSION_PSYKINETIC_ENHANCED_TELEKINETIC_CRUSH">
+		<description>
+			<p>When you cast <i>Telekinetic Crush</i>, you can spend one Psionic Energy Die. Each creature that rolls a save against the spell then has its Speed halved until your next turn starts, pass or fail, and you can add the die’s roll to one of the spell’s damage rolls.</p>
+			<p><i>Source: Unearthed Arcana 2025: Psion, PDF p. 9</i></p>
+			<div class="reference"><div element="ID_UA25PSI_SPELL_TELEKINETIC_CRUSH" /></div>
+		</description>
+		<sheet alt="Enhanced Telekinetic Crush" usage="Psionic Energy Die">
+			<description>When you cast Telekinetic Crush, creatures that make the save have their Speed halved until the start of your next turn, pass or fail. You can add 1d{{psion:psionic power:dice size}} to one damage roll of the spell. [UA25PSI]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: Heightened Telekinesis" type="Archetype Feature" source="Unearthed Arcana 2025: Psion" id="ID_UA25PSI_ARCHETYPE_FEATURE_PSION_PSYKINETIC_HEIGHTENED_TELEKINESIS">
+		<description>
+			<p>You can spend four Psionic Energy Dice, rather than a slot, to cast <i>Telekinesis</i>.</p>
+			<p class="indent">A casting made this way can also forgo Concentration. If so, it lasts 1 minute and can target Gargantuan creatures and objects.</p>
+			<p><i>Source: Unearthed Arcana 2025: Psion, PDF p. 9</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_TELEKINESIS" /></div>
+		</description>
+		<sheet alt="Heightened Telekinesis" usage="4 Psionic Energy Die">
+			<description>Cast Telekinesis without a spell slot. You can make that casting last 1 minute without Concentration and able to target Gargantuan creatures and objects. [UA25PSI]</description>
+		</sheet>
+	</element>
+</elements>

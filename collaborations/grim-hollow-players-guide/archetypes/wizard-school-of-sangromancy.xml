@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>School of Sangromancy</name>
+		<description>Personal-use content for Grim Hollow: The Players Guide. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="School of Sangromancy" type="Archetype" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_WIZARD_SCHOOL_OF_SANGROMANCY">
+		<supports>Arcane Tradition</supports>
+		<description>
+			<p class="flavor">Other wizards spend ink and gold. You spend something warmer.</p>
+			<div element="ID_GHPG_ARCHETYPE_FEATURE_WIZARD_SCHOOL_OF_SANGROMANCY_SANGROMANCY_SAVANT" />
+			<div element="ID_GHPG_ARCHETYPE_FEATURE_WIZARD_SCHOOL_OF_SANGROMANCY_FULL_BLOODED" />
+			<div element="ID_GHPG_ARCHETYPE_FEATURE_WIZARD_SCHOOL_OF_SANGROMANCY_SANGUINE_VIGOR" />
+			<div element="ID_GHPG_ARCHETYPE_FEATURE_WIZARD_SCHOOL_OF_SANGROMANCY_BLOOD_FOR_BLOOD" />
+			<div element="ID_GHPG_ARCHETYPE_FEATURE_WIZARD_SCHOOL_OF_SANGROMANCY_RED_RENEWAL" />
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 79</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_GHPG_ARCHETYPE_FEATURE_WIZARD_SCHOOL_OF_SANGROMANCY_SANGROMANCY_SAVANT" level="2" />
+			<grant type="Archetype Feature" id="ID_GHPG_ARCHETYPE_FEATURE_WIZARD_SCHOOL_OF_SANGROMANCY_FULL_BLOODED" level="2" />
+			<grant type="Archetype Feature" id="ID_GHPG_ARCHETYPE_FEATURE_WIZARD_SCHOOL_OF_SANGROMANCY_SANGUINE_VIGOR" level="6" />
+			<grant type="Archetype Feature" id="ID_GHPG_ARCHETYPE_FEATURE_WIZARD_SCHOOL_OF_SANGROMANCY_BLOOD_FOR_BLOOD" level="10" />
+			<grant type="Archetype Feature" id="ID_GHPG_ARCHETYPE_FEATURE_WIZARD_SCHOOL_OF_SANGROMANCY_RED_RENEWAL" level="14" />
+		</rules>
+	</element>
+
+	<element name="Sangromancy Savant" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_WIZARD_SCHOOL_OF_SANGROMANCY_SANGROMANCY_SAVANT">
+		<description>
+			<p>All sangromancy spells are on the wizard spell list for you, and copying one into your spellbook costs half the usual gold and time. This book has these sangromancy spells:</p>
+			<table><thead><tr><td>Spell Level</td><td>Sangromancy Spells</td></tr></thead><tr><td>1st</td><td><i>Blood Rush, Consumption, Crimson Lash</i></td></tr><tr><td>2nd</td><td><i>Sanguine Shield, Sense Lifeblood, Theft of Vitae, Wilting Smite</i></td></tr><tr><td>3rd</td><td><i>Blood Bond, Reanimate, Sanguine Poppet</i></td></tr><tr><td>4th</td><td><i>Circle of Scarlet, Dark Sacrament</i></td></tr><tr><td>5th</td><td><i>Mortality</i></td></tr><tr><td>6th</td><td><i>Heartseeker</i></td></tr><tr><td>8th</td><td><i>Creeping Death, Red Rain</i></td></tr></table>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 79</i></p>
+		</description>
+		<sheet>
+			<description>Copying a sangromancy spell into your spellbook takes half the gold and time. [GHPG]</description>
+		</sheet>
+		<spellcasting name="Wizard" extend="true">
+			<extend>ID_GHPG_SPELL_BLOOD_RUSH</extend>
+			<extend>ID_GHPG_SPELL_CONSUMPTION</extend>
+			<extend>ID_GHPG_SPELL_CRIMSON_LASH</extend>
+			<extend>ID_GHPG_SPELL_SANGUINE_SHIELD</extend>
+			<extend>ID_GHPG_SPELL_SENSE_LIFEBLOOD</extend>
+			<extend>ID_GHPG_SPELL_THEFT_OF_VITAE</extend>
+			<extend>ID_GHPG_SPELL_WILTING_SMITE</extend>
+			<extend>ID_GHPG_SPELL_BLOOD_BOND</extend>
+			<extend>ID_GHPG_SPELL_REANIMATE</extend>
+			<extend>ID_GHPG_SPELL_SANGUINE_POPPET</extend>
+			<extend>ID_GHPG_SPELL_CIRCLE_OF_SCARLET</extend>
+			<extend>ID_GHPG_SPELL_DARK_SACRAMENT</extend>
+			<extend>ID_GHPG_SPELL_MORTALITY</extend>
+			<extend>ID_GHPG_SPELL_HEARTSEEKER</extend>
+			<extend>ID_GHPG_SPELL_CREEPING_DEATH</extend>
+			<extend>ID_GHPG_SPELL_RED_RAIN</extend>
+		</spellcasting>
+	</element>
+
+	<element name="Full-Blooded" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_WIZARD_SCHOOL_OF_SANGROMANCY_FULL_BLOODED">
+		<description>
+			<p>You have a pool of d12s, equal in number to your wizard level + 1, that you can spend in place of hit dice when you cast sangromancy spells. The pool refills when you finish a long rest.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 79</i></p>
+		</description>
+		<sheet usage="{{full-blooded:dice}}d12/Long Rest">
+			<description>Spend these d12s in place of hit dice when you cast sangromancy spells. [GHPG]</description>
+			<description level="10">Spend these d12s in place of hit dice when you cast sangromancy spells, or on Blood for Blood. [GHPG]</description>
+		</sheet>
+		<rules>
+			<stat name="full-blooded:dice" value="1" bonus="base" />
+			<stat name="full-blooded:dice" value="level:wizard" />
+		</rules>
+	</element>
+
+	<element name="Sanguine Vigor" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_WIZARD_SCHOOL_OF_SANGROMANCY_SANGUINE_VIGOR">
+		<description>
+			<p>Your hit point maximum increases by 6, and by 1 more each time you gain a wizard level after this. When you cast a sangromancy spell, you regain hit points equal to its level.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 79</i></p>
+		</description>
+		<sheet>
+			<description>When you cast a sangromancy spell, regain HP equal to its level. [GHPG]</description>
+		</sheet>
+		<rules>
+			<stat name="hp" value="level:wizard" />
+		</rules>
+	</element>
+
+	<element name="Blood for Blood" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_WIZARD_SCHOOL_OF_SANGROMANCY_BLOOD_FOR_BLOOD">
+		<description>
+			<p>When a spell you cast damages a creature, you can spend and roll a hit die, or a d12 from Full-Blooded, to add the result to the damage dealt to that creature.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 79</i></p>
+		</description>
+		<sheet>
+			<description>When your spell damages a creature, spend a hit die or a Full-Blooded d12 to add it to that damage. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Red Renewal" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_WIZARD_SCHOOL_OF_SANGROMANCY_RED_RENEWAL">
+		<description>
+			<p>When you finish a short rest, you can regain spent hit dice equal to half your wizard level, along with the same number of dice for your Full-Blooded pool. You can’t do this again until you finish a long rest.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 79</i></p>
+		</description>
+		<sheet usage="1/Long Rest">
+			<description>After a short rest, regain {{level:wizard:half}} hit dice and as many Full-Blooded dice. [GHPG]</description>
+		</sheet>
+	</element>
+</elements>

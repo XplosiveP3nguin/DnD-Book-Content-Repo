@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Imaskarcanist</name>
+		<description>Personal-use content for Unearthed Arcana 2026: Underdark Options 3. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Imaskarcanist" type="Archetype" source="Unearthed Arcana 2026: Underdark Options 3" id="ID_UA26UD3_ARCHETYPE_WIZARD_IMASKARCANIST">
+		<supports>Wizard Subclass</supports>
+		<description>
+			<p class="flavor">Master the Toxic Power of Irradiance</p>
+			<p class="indent">You study the lost arts of Deep Imaskar, handed down by sentient Artifacts called the Imaskarcana, and turn the toxic light known as Irradiance to your own ends.</p>
+			<div element="ID_UA26UD3_ARCHETYPE_FEATURE_WIZARD_IMASKARCANIST_IRRADIANCE_ADEPT" />
+			<div element="ID_UA26UD3_ARCHETYPE_FEATURE_WIZARD_IMASKARCANIST_IRRADIANCE_INVIGORATION" />
+			<div element="ID_UA26UD3_ARCHETYPE_FEATURE_WIZARD_IMASKARCANIST_EXPLOSIVE_IRRADIANCE" />
+			<div element="ID_UA26UD3_ARCHETYPE_FEATURE_WIZARD_IMASKARCANIST_SECRETS_OF_DEEP_IMASKAR" />
+			<div element="ID_UA26UD3_ARCHETYPE_FEATURE_WIZARD_IMASKARCANIST_DOOM_OF_IRRADIANCE" />
+			<p><i>Source: Unearthed Arcana 2026: Underdark Options 3, PDF p. 5</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_UA26UD3_ARCHETYPE_FEATURE_WIZARD_IMASKARCANIST_IRRADIANCE_ADEPT" level="3" />
+			<grant type="Archetype Feature" id="ID_UA26UD3_ARCHETYPE_FEATURE_WIZARD_IMASKARCANIST_IRRADIANCE_INVIGORATION" level="3" />
+			<grant type="Archetype Feature" id="ID_UA26UD3_ARCHETYPE_FEATURE_WIZARD_IMASKARCANIST_EXPLOSIVE_IRRADIANCE" level="6" />
+			<grant type="Archetype Feature" id="ID_UA26UD3_ARCHETYPE_FEATURE_WIZARD_IMASKARCANIST_SECRETS_OF_DEEP_IMASKAR" level="10" />
+			<grant type="Archetype Feature" id="ID_UA26UD3_ARCHETYPE_FEATURE_WIZARD_IMASKARCANIST_DOOM_OF_IRRADIANCE" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Irradiance Adept" type="Archetype Feature" source="Unearthed Arcana 2026: Underdark Options 3" id="ID_UA26UD3_ARCHETYPE_FEATURE_WIZARD_IMASKARCANIST_IRRADIANCE_ADEPT">
+		<description>
+			<p>Whenever a spell you cast would deal Acid, Cold, Fire, Lightning, Poison, or Thunder damage, you can make it Radiant instead.</p>
+			<p class="indent">Dim Light made by your spells is Bright Light instead.</p>
+			<p><i>Source: Unearthed Arcana 2026: Underdark Options 3, PDF p. 5</i></p>
+		</description>
+		<sheet alt="Irradiance Adept">
+			<description>Your spells that deal Acid, Cold, Fire, Lightning, Poison, or Thunder damage can deal Radiant damage instead (choose as you cast). Dim Light made by your spells is Bright Light instead. [UA26UD3]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 3: Irradiance Invigoration" type="Archetype Feature" source="Unearthed Arcana 2026: Underdark Options 3" id="ID_UA26UD3_ARCHETYPE_FEATURE_WIZARD_IMASKARCANIST_IRRADIANCE_INVIGORATION">
+		<description>
+			<p>A willing creature you can see within 30 feet is flooded with Irradiance as a Bonus Action. It gains Temporary Hit Points equal to 3d6 + your Intelligence modifier. While it has any Temporary Hit Points, it sheds Bright Light in a 10-foot radius, and once per turn its Strength-based attacks deal extra Radiant damage on a hit equal to your Intelligence modifier.</p>
+			<p class="indent">You can do this a number of times equal to your Proficiency Bonus per Long Rest.</p>
+			<p><i>Source: Unearthed Arcana 2026: Underdark Options 3, PDF p. 5</i></p>
+		</description>
+		<sheet alt="Irradiance Invigoration" action="Bonus Action" usage="{{proficiency}}/Long Rest">
+			<description>A willing creature you can see within 30 ft. gains 3d6+{{intelligence:modifier}} Temporary HP. While it has Temporary HP, it sheds Bright Light 10 ft., and once per turn when it hits with a Strength-based attack it deals +{{intelligence:modifier}} Radiant damage. [UA26UD3]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 6: Explosive Irradiance" type="Archetype Feature" source="Unearthed Arcana 2026: Underdark Options 3" id="ID_UA26UD3_ARCHETYPE_FEATURE_WIZARD_IMASKARCANIST_EXPLOSIVE_IRRADIANCE">
+		<description>
+			<p>When a creature you can see within 60 feet drops to 0 Hit Points, you can take a Reaction to detonate it. Roll a number of d6s equal to half your Wizard level. Each creature in a 10-foot Emanation from the target must succeed on a Constitution save against your spell save DC or take that total as Radiant damage. This recharges on a Short or Long Rest.</p>
+			<p><i>Source: Unearthed Arcana 2026: Underdark Options 3, PDF p. 6</i></p>
+		</description>
+		<sheet alt="Explosive Irradiance" action="Reaction" usage="1/Short Rest">
+			<description>When a creature you can see within 60 ft. drops to 0 HP, creatures in a 10-ft. Emanation from it make a DC {{wizard:spellcasting:dc}} Constitution save or take {{level:wizard:half}}d6 Radiant damage. [UA26UD3]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 10: Secrets of Deep Imaskar" type="Archetype Feature" source="Unearthed Arcana 2026: Underdark Options 3" id="ID_UA26UD3_ARCHETYPE_FEATURE_WIZARD_IMASKARCANIST_SECRETS_OF_DEEP_IMASKAR">
+		<description>
+			<p>The lore of the Imaskarcana gives you these benefits.</p>
+			<p class="indent"><b><i>Imaskar Seals.</i></b> <i>Glyph of Warding</i> is always prepared, and once per Long Rest you can cast it without a spell slot or Material components, at the level of your highest Wizard spell slot. Doing so breaks any earlier glyph you made this way, ending its spell without triggering it.</p>
+			<p class="indent"><b><i>Imaskarcana Lore.</i></b> Once per Long Rest, you can attune to a magic item as a Magic action.</p>
+			<p class="indent"><b><i>Irradiance Mastery.</i></b> You have Resistance to Radiant damage, and your spells ignore Resistance to it.</p>
+			<p><i>Source: Unearthed Arcana 2026: Underdark Options 3, PDF p. 6</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_GLYPH_OF_WARDING" /></div>
+		</description>
+		<sheet alt="Secrets of Deep Imaskar">
+			<description>Cast Glyph of Warding without a slot or Material components, at your highest Wizard slot level (your last glyph made this way breaks), once per Long Rest. Your spells ignore Resistance to Radiant damage. [UA26UD3]</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_GLYPH_OF_WARDING" spellcasting="Wizard" prepared="true" />
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_RADIANT" />
+			<grant type="Archetype Feature" id="ID_UA26UD3_ARCHETYPE_FEATURE_WIZARD_IMASKARCANIST_IMASKARCANA_LORE" />
+		</rules>
+	</element>
+
+	<element name="Imaskarcana Lore" type="Archetype Feature" source="Unearthed Arcana 2026: Underdark Options 3" id="ID_UA26UD3_ARCHETYPE_FEATURE_WIZARD_IMASKARCANIST_IMASKARCANA_LORE">
+		<compendium display="false" />
+		<description>
+			<p>Once per Long Rest, you can attune to a magic item as a Magic action.</p>
+			<p><i>Source: Unearthed Arcana 2026: Underdark Options 3, PDF p. 6</i></p>
+		</description>
+		<sheet action="Magic Action" usage="1/Long Rest">
+			<description>Attune to a magic item as a Magic action. [UA26UD3]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: Doom of Irradiance" type="Archetype Feature" source="Unearthed Arcana 2026: Underdark Options 3" id="ID_UA26UD3_ARCHETYPE_FEATURE_WIZARD_IMASKARCANIST_DOOM_OF_IRRADIANCE">
+		<description>
+			<p>You can take a Reaction to curse a creature when one of your spells deals Radiant damage to it. It makes a Constitution save against your spell save DC. If it succeeds, your use isn’t spent. If it fails, it is cursed, and repeats the save at the end of each of its turns, ending the curse on a success. While cursed:</p>
+			<ul><li>It is Poisoned.</li><li>Attack rolls against it have Advantage.</li><li>It sheds Bright Light in a 20-foot radius and gets no benefit from the Invisible condition.</li><li>It takes Radiant damage equal to your Wizard level at the start of each of its turns.</li></ul>
+			<p class="indent">Once a creature has been cursed, you can’t do this again until you finish a Long Rest or expend a level 6+ spell slot (no action).</p>
+			<p><i>Source: Unearthed Arcana 2026: Underdark Options 3, PDF p. 6</i></p>
+		</description>
+		<sheet alt="Doom of Irradiance" action="Reaction" usage="1/Long Rest">
+			<description>When your spell deals Radiant damage to a creature, it makes a DC {{wizard:spellcasting:dc}} Constitution save (use not spent on a success) or is cursed: Poisoned, attacks against it have Advantage, it sheds Bright Light 20 ft., can’t benefit from Invisible, and takes {{level:wizard}} Radiant damage at the start of each of its turns. It repeats the save at the end of each of its turns. Restore the use with a level 6+ slot (no action). [UA26UD3]</description>
+		</sheet>
+	</element>
+</elements>

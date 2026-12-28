@@ -1,0 +1,208 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Aasimar</name>
+		<description>Personal-use content for Exploring Eberron. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Guidance From the Past" type="Racial Trait" source="Exploring Eberron" id="ID_EXE_RACIAL_TRAIT_COURT_AASIMAR_GUIDANCE_FROM_THE_PAST">
+		<description>
+			<p>Starting at 3rd level, you can use an action to call on your ancestors, whose misty forms whisper counsel only you hear. It lasts for 1 minute, and you can end it early as a bonus action. Until then, you have advantage on all Wisdom checks and Wisdom saving throws.</p>
+			<p class="indent">Once you use this trait, you must finish a long rest before you can use it again.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 209</i></p>
+		</description>
+		<sheet action="Action" usage="1/Long Rest">
+			<description>For 1 minute (bonus action to end), you have advantage on Wisdom checks and Wisdom saving throws. [EXE]</description>
+		</sheet>
+	</element>
+
+	<element name="Court Aasimar" type="Sub Race" source="Exploring Eberron" id="ID_EXE_SUB_RACE_COURT_AASIMAR">
+		<supports>Aasimar</supports>
+		<description>
+			<p>Elf-born aasimar who join a celestial spark to fey blood and an elf’s long life. They can live up to 1,000 years.</p>
+			<p class="indent">Builds on the aasimar race in <i>Volo’s Guide to Monsters</i>.</p>
+			<p class="indent"><b><i>Ability Score Increase.</i></b> Your Dexterity score increases by 1.</p>
+			<p class="indent"><b><i>Fey Ancestry.</i></b> You have advantage on saving throws against being charmed, and magic can’t put you to sleep.</p>
+			<p class="indent"><b><i>Trance.</i></b> Instead of sleeping, you meditate for 4 hours a day and gain the benefit a human gets from 8 hours of sleep.</p>
+			<p class="indent"><b><i>Extra Language.</i></b> You can speak, read and write Elvish.</p>
+			<div element="ID_EXE_RACIAL_TRAIT_COURT_AASIMAR_GUIDANCE_FROM_THE_PAST" />
+			<p><i>Source: Exploring Eberron, PDF p. 209</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="dexterity" value="1" requirements="!(ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI||ID_INTERNAL_GRANTS_BACKGROUND_ASI)" />
+			<select type="Ability Score Improvement" name="Custom Ability Score Improvement +1 (Court Aasimar)" supports="Custom Ability Score Increase 1" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI,!ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<grant type="Racial Trait" id="ID_RACIAL_TRAIT_FEY_ANCESTRY" />
+			<grant type="Racial Trait" id="ID_RACIAL_TRAIT_TRANCE" />
+			<grant type="Language" id="ID_LANGUAGE_ELVISH" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<select type="Language" name="Customized Language (Court Aasimar)" supports="Custom Race Language" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<grant type="Racial Trait" id="ID_EXE_RACIAL_TRAIT_COURT_AASIMAR_GUIDANCE_FROM_THE_PAST" level="3" />
+		</rules>
+	</element>
+
+	<element name="Shroud of Life and Death" type="Racial Trait" source="Exploring Eberron" id="ID_EXE_RACIAL_TRAIT_SEEKER_AASIMAR_SHROUD_OF_LIFE_AND_DEATH">
+		<description>
+			<p>Starting at 3rd level, you can use your action to surround yourself with crimson energy. The transformation lasts for 1 minute, and you can end it early as a bonus action. Until then, you shed dim light in a 10-foot radius, and one creature within 30 feet takes necrotic damage equal to half your level (rounded up) at the end of each of your turns.</p>
+			<p class="indent">You can also use your reaction to save yourself or an ally within 30 feet from dropping to 0 hit points, unless killed outright. That creature drops to 1 hit point instead. Using this reaction ends the transformation.</p>
+			<p class="indent">Once you use this trait, you must finish a long rest before you can use it again.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 209</i></p>
+		</description>
+		<sheet action="Action" usage="1/Long Rest">
+			<description>For 1 minute (bonus action to end), you shed dim light 10 ft., and at the end of each of your turns one creature within 30 ft. takes {{level:half:up}} necrotic damage. Reaction when you or an ally within 30 ft. drops to 0 HP and isn’t killed outright: it drops to 1 HP instead, and the transformation ends. [EXE]</description>
+		</sheet>
+	</element>
+
+	<element name="Seeker Aasimar" type="Sub Race" source="Exploring Eberron" id="ID_EXE_SUB_RACE_SEEKER_AASIMAR">
+		<supports>Aasimar</supports>
+		<description>
+			<p>Aasimar of the Blood of Vol, whose own blood is their source of divinity. Their aura drains enemies and holds the dying back from death.</p>
+			<p class="indent">Builds on the aasimar race in <i>Volo’s Guide to Monsters</i>.</p>
+			<p class="indent"><b><i>Ability Score Increase.</i></b> Your Constitution score increases by 1.</p>
+			<div element="ID_EXE_RACIAL_TRAIT_SEEKER_AASIMAR_SHROUD_OF_LIFE_AND_DEATH" />
+			<p><i>Source: Exploring Eberron, PDF p. 209</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="constitution" value="1" requirements="!(ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI||ID_INTERNAL_GRANTS_BACKGROUND_ASI)" />
+			<select type="Ability Score Improvement" name="Custom Ability Score Improvement +1 (Seeker Aasimar)" supports="Custom Ability Score Increase 1" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI,!ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<grant type="Racial Trait" id="ID_EXE_RACIAL_TRAIT_SEEKER_AASIMAR_SHROUD_OF_LIFE_AND_DEATH" level="3" />
+		</rules>
+	</element>
+
+	<element name="Fernian Resistance" type="Racial Trait" source="Exploring Eberron" id="ID_EXE_RACIAL_TRAIT_FERNIAN_AASIMAR_FERNIAN_RESISTANCE">
+		<description>
+			<p>You have resistance to fire damage and necrotic damage.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 210</i></p>
+		</description>
+		<sheet>
+			<description>You have resistance to fire damage and necrotic damage. [EXE]</description>
+		</sheet>
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_FIRE" />
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_NECROTIC" />
+		</rules>
+	</element>
+
+	<element name="Shroud of Flame" type="Racial Trait" source="Exploring Eberron" id="ID_EXE_RACIAL_TRAIT_FERNIAN_AASIMAR_SHROUD_OF_FLAME">
+		<description>
+			<p>Your Radiant Consumption trait deals fire damage instead of radiant damage.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 210</i></p>
+		</description>
+		<sheet>
+			<description>Your Radiant Consumption deals fire damage instead of radiant damage. [EXE]</description>
+		</sheet>
+	</element>
+
+	<element name="Spirit of Fire" type="Racial Trait" source="Exploring Eberron" id="ID_EXE_RACIAL_TRAIT_FERNIAN_AASIMAR_SPIRIT_OF_FIRE">
+		<description>
+			<p>You know the <i>produce flame</i> cantrip. Charisma is your spellcasting ability for it.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 210</i></p>
+		</description>
+		<sheet>
+			<description>You know the produce flame cantrip. (Spellcasting: Charisma) [EXE]</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_PHB_SPELL_PRODUCE_FLAME" />
+		</rules>
+	</element>
+
+	<element name="Fernian Aasimar" type="Race" source="Exploring Eberron" id="ID_EXE_RACE_FERNIAN_AASIMAR">
+		<description>
+			<p>Aasimar whose power flows from Fernia, the Sea of Flame. This is the scourge aasimar from <i>Volo’s Guide to Monsters</i> without Celestial Resistance and Light Bearer, and with the Fernian traits in their place.</p>
+			<p class="indent"><b><i>Ability Score Increase.</i></b> Your Charisma score increases by 2, and your Constitution score increases by 1.</p>
+			<p class="indent"><b><i>Age.</i></b> Aasimar mature like humans but can live up to 160 years.</p>
+			<p class="indent"><b><i>Size.</i></b> You are Medium, with a human’s range of height and weight.</p>
+			<p class="indent"><b><i>Speed.</i></b> 30 feet.</p>
+			<p class="indent"><b><i>Darkvision.</i></b> 60 feet: dim light counts as bright light for you, and darkness as dim light, though darkness shows you only shades of gray.</p>
+			<p class="indent"><b><i>Languages.</i></b> You can speak, read and write Common and Celestial.</p>
+			<div element="ID_WOTC_VGTM_RACIAL_TRAIT_AASIMAR_HEALING_HANDS" />
+			<div element="ID_RACIAL_TRAIT_AASIMAR_RADIANT_CONSUMPTION" />
+			<div element="ID_EXE_RACIAL_TRAIT_FERNIAN_AASIMAR_FERNIAN_RESISTANCE" />
+			<div element="ID_EXE_RACIAL_TRAIT_FERNIAN_AASIMAR_SHROUD_OF_FLAME" />
+			<div element="ID_EXE_RACIAL_TRAIT_FERNIAN_AASIMAR_SPIRIT_OF_FIRE" />
+			<p><i>Source: Exploring Eberron, PDF p. 210</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="charisma" value="2" requirements="!(ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI||ID_INTERNAL_GRANTS_BACKGROUND_ASI)" />
+			<stat name="constitution" value="1" requirements="!(ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI||ID_INTERNAL_GRANTS_BACKGROUND_ASI)" />
+			<select type="Ability Score Improvement" name="Custom Ability Score Improvement +2 (Fernian Aasimar)" supports="Custom Ability Score Increase 2" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI,!ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<select type="Ability Score Improvement" name="Custom Ability Score Improvement +1 (Fernian Aasimar)" supports="Custom Ability Score Increase 1" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI,!ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<stat name="innate speed" value="30" bonus="base" />
+			<grant type="Size" id="ID_SIZE_MEDIUM" />
+			<grant type="Vision" id="ID_VISION_DARKVISION" />
+			<grant type="Language" id="ID_LANGUAGE_COMMON" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<grant type="Language" id="ID_LANGUAGE_CELESTIAL" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<select type="Language" name="Customized Language (Fernian Aasimar)" supports="Custom Race Language" number="2" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<grant type="Grants" id="ID_INTERNAL_GRANT_RACE_AASIMAR" />
+			<grant type="Racial Trait" id="ID_WOTC_VGTM_RACIAL_TRAIT_AASIMAR_HEALING_HANDS" />
+			<grant type="Racial Trait" id="ID_RACIAL_TRAIT_AASIMAR_RADIANT_CONSUMPTION" level="3" />
+			<grant type="Racial Trait" id="ID_EXE_RACIAL_TRAIT_FERNIAN_AASIMAR_FERNIAN_RESISTANCE" />
+			<grant type="Racial Trait" id="ID_EXE_RACIAL_TRAIT_FERNIAN_AASIMAR_SHROUD_OF_FLAME" level="3" />
+			<grant type="Racial Trait" id="ID_EXE_RACIAL_TRAIT_FERNIAN_AASIMAR_SPIRIT_OF_FIRE" />
+		</rules>
+	</element>
+
+	<element name="Consuming Touch" type="Racial Trait" source="Exploring Eberron" id="ID_EXE_RACIAL_TRAIT_MABARAN_AASIMAR_CONSUMING_TOUCH">
+		<description>
+			<p>As an action, make a melee spell attack against a creature within your reach, with Charisma as your spellcasting ability. A hit deals necrotic damage equal to your level, and you regain half as many hit points as the damage dealt (rounded up).</p>
+			<p class="indent">Once you use this trait, you must finish a long rest before you can use it again.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 210</i></p>
+		</description>
+		<sheet action="Action" usage="1/Long Rest">
+			<description>Melee spell attack, +{{consuming touch:attack}} to hit, one creature within your reach. Hit: {{level}} necrotic damage, and you regain half the damage dealt (rounded up). [EXE]</description>
+		</sheet>
+		<rules>
+			<stat name="consuming touch:attack" value="proficiency" bonus="proficiency" />
+			<stat name="consuming touch:attack" value="charisma:modifier" bonus="ability" />
+		</rules>
+	</element>
+
+	<element name="Herald of Doom" type="Racial Trait" source="Exploring Eberron" id="ID_EXE_RACIAL_TRAIT_MABARAN_AASIMAR_HERALD_OF_DOOM">
+		<description>
+			<p>You know the <i>toll the dead</i> cantrip. Charisma is your spellcasting ability for it.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 210</i></p>
+		</description>
+		<sheet>
+			<description>You know the toll the dead cantrip. (Spellcasting: Charisma) [EXE]</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_XGTE_SPELL_TOLL_THE_DEAD" />
+		</rules>
+	</element>
+
+	<element name="Mabaran Aasimar" type="Race" source="Exploring Eberron" id="ID_EXE_RACE_MABARAN_AASIMAR">
+		<description>
+			<p>Aasimar whose power flows from Mabar, the Endless Night. This is the fallen aasimar from <i>Volo’s Guide to Monsters</i> without Healing Hands and Light Bearer, and with the Mabaran traits in their place.</p>
+			<p class="indent"><b><i>Ability Score Increase.</i></b> Your Charisma score increases by 2, and your Strength score increases by 1.</p>
+			<p class="indent"><b><i>Age.</i></b> Aasimar mature like humans but can live up to 160 years.</p>
+			<p class="indent"><b><i>Size.</i></b> You are Medium, with a human’s range of height and weight.</p>
+			<p class="indent"><b><i>Speed.</i></b> 30 feet.</p>
+			<p class="indent"><b><i>Darkvision.</i></b> 60 feet: dim light counts as bright light for you, and darkness as dim light, though darkness shows you only shades of gray.</p>
+			<p class="indent"><b><i>Languages.</i></b> You can speak, read and write Common and Celestial.</p>
+			<div element="ID_WOTC_VGTM_RACIAL_TRAIT_AASIMAR_CELESTIAL_RESISTANCE" />
+			<div element="ID_RACIAL_TRAIT_AASIMAR_NECROTIC_SHROUD" />
+			<div element="ID_EXE_RACIAL_TRAIT_MABARAN_AASIMAR_CONSUMING_TOUCH" />
+			<div element="ID_EXE_RACIAL_TRAIT_MABARAN_AASIMAR_HERALD_OF_DOOM" />
+			<p><i>Source: Exploring Eberron, PDF p. 210</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="charisma" value="2" requirements="!(ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI||ID_INTERNAL_GRANTS_BACKGROUND_ASI)" />
+			<stat name="strength" value="1" requirements="!(ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI||ID_INTERNAL_GRANTS_BACKGROUND_ASI)" />
+			<select type="Ability Score Improvement" name="Custom Ability Score Improvement +2 (Mabaran Aasimar)" supports="Custom Ability Score Increase 2" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI,!ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<select type="Ability Score Improvement" name="Custom Ability Score Improvement +1 (Mabaran Aasimar)" supports="Custom Ability Score Increase 1" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI,!ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<stat name="innate speed" value="30" bonus="base" />
+			<grant type="Size" id="ID_SIZE_MEDIUM" />
+			<grant type="Vision" id="ID_VISION_DARKVISION" />
+			<grant type="Language" id="ID_LANGUAGE_COMMON" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<grant type="Language" id="ID_LANGUAGE_CELESTIAL" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<select type="Language" name="Customized Language (Mabaran Aasimar)" supports="Custom Race Language" number="2" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<grant type="Grants" id="ID_INTERNAL_GRANT_RACE_AASIMAR" />
+			<grant type="Racial Trait" id="ID_WOTC_VGTM_RACIAL_TRAIT_AASIMAR_CELESTIAL_RESISTANCE" />
+			<grant type="Racial Trait" id="ID_RACIAL_TRAIT_AASIMAR_NECROTIC_SHROUD" level="3" />
+			<grant type="Racial Trait" id="ID_EXE_RACIAL_TRAIT_MABARAN_AASIMAR_CONSUMING_TOUCH" />
+			<grant type="Racial Trait" id="ID_EXE_RACIAL_TRAIT_MABARAN_AASIMAR_HERALD_OF_DOOM" />
+		</rules>
+	</element>
+</elements>

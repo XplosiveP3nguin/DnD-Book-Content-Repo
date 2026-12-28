@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Circle of Spores</name>
+		<description>Personal-use content for Unearthed Arcana 2026: Underdark Options 3. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Circle of Spores" type="Archetype" source="Unearthed Arcana 2026: Underdark Options 3" id="ID_UA26UD3_ARCHETYPE_DRUID_CIRCLE_OF_SPORES">
+		<supports>Druid Subclass</supports>
+		<description>
+			<p class="flavor">Steward the Cycle of Life, Death, and Decay</p>
+			<p class="indent">You share your body with a colony of strange fungal spores: you help them spread, and they guard you and feed your magic.</p>
+			<div element="ID_UA26UD3_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_SPORES_CIRCLE_SPELLS" />
+			<div element="ID_UA26UD3_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_SPORES_HALO_OF_SPORES" />
+			<div element="ID_UA26UD3_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_SPORES_SYMBIOTIC_ENTITY" />
+			<div element="ID_UA26UD3_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_SPORES_FUNGAL_INFESTATION" />
+			<div element="ID_UA26UD3_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_SPORES_IMPROVED_HALO_OF_SPORES" />
+			<div element="ID_UA26UD3_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_SPORES_FUNGAL_BODY" />
+			<p><i>Source: Unearthed Arcana 2026: Underdark Options 3, PDF p. 3</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_UA26UD3_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_SPORES_CIRCLE_SPELLS" level="3" />
+			<grant type="Archetype Feature" id="ID_UA26UD3_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_SPORES_HALO_OF_SPORES" level="3" />
+			<grant type="Archetype Feature" id="ID_UA26UD3_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_SPORES_SYMBIOTIC_ENTITY" level="3" />
+			<grant type="Archetype Feature" id="ID_UA26UD3_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_SPORES_FUNGAL_INFESTATION" level="6" />
+			<grant type="Archetype Feature" id="ID_UA26UD3_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_SPORES_IMPROVED_HALO_OF_SPORES" level="10" />
+			<grant type="Archetype Feature" id="ID_UA26UD3_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_SPORES_FUNGAL_BODY" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Circle Spells" type="Archetype Feature" source="Unearthed Arcana 2026: Underdark Options 3" id="ID_UA26UD3_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_SPORES_CIRCLE_SPELLS">
+		<description>
+			<p>You always have these spells prepared from the listed Druid level.</p>
+			<table><thead><tr><td>Druid Level</td><td>Spells</td></tr></thead><tr><td>3</td><td><i>Blindness/Deafness, Charm Person, Chill Touch, Gentle Repose</i></td></tr><tr><td>5</td><td><i>Animate Dead, Gaseous Form</i></td></tr><tr><td>7</td><td><i>Blight, Confusion</i></td></tr><tr><td>9</td><td><i>Cloudkill, Contagion</i></td></tr></table>
+			<p><i>Source: Unearthed Arcana 2026: Underdark Options 3, PDF p. 4</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_BLINDNESS_DEAFNESS" level="3" spellcasting="Druid" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_CHARM_PERSON" level="3" spellcasting="Druid" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_CHILL_TOUCH" level="3" spellcasting="Druid" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_GENTLE_REPOSE" level="3" spellcasting="Druid" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_ANIMATE_DEAD" level="5" spellcasting="Druid" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_GASEOUS_FORM" level="5" spellcasting="Druid" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_BLIGHT" level="7" spellcasting="Druid" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_CONFUSION" level="7" spellcasting="Druid" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_CLOUDKILL" level="9" spellcasting="Druid" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_CONTAGION" level="9" spellcasting="Druid" prepared="true" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Halo of Spores" type="Archetype Feature" source="Unearthed Arcana 2026: Underdark Options 3" id="ID_UA26UD3_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_SPORES_HALO_OF_SPORES">
+		<description>
+			<p>Unseen spores surround you in a 10-foot Emanation.</p>
+			<p class="indent"><b><i>Mycelial Grasp.</i></b> Your Touch-range spells instead have a range equal to your Halo of Spores.</p>
+			<p class="indent"><b><i>Rapport Spores.</i></b> You have telepathy as far as your Halo of Spores reaches. If you already have telepathy, it reaches 10 feet farther instead.</p>
+			<p><i>Source: Unearthed Arcana 2026: Underdark Options 3, PDF p. 4</i></p>
+		</description>
+		<sheet alt="Halo of Spores">
+			<description>Your spells with a range of Touch have a range of {{halo of spores:range}} ft. You have telepathy out to {{halo of spores:range}} ft. (or +10 ft. if you already had telepathy). [UA26UD3]</description>
+		</sheet>
+		<rules>
+			<stat name="halo of spores:range" value="10" bonus="base" />
+			<stat name="halo of spores:range" value="20" level="10" bonus="base" />
+			<stat name="telepathy:range" value="10" bonus="halo of spores" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Symbiotic Entity" type="Archetype Feature" source="Unearthed Arcana 2026: Underdark Options 3" id="ID_UA26UD3_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_SPORES_SYMBIOTIC_ENTITY">
+		<description>
+			<p>As a Bonus Action, you can expend a use of Wild Shape to rouse your spores instead of changing shape. You gain Temporary Hit Points equal to four times your Druid level.</p>
+			<p class="indent">The spores stay awake for 10 minutes. This ends early if you dismiss it (no action), become Incapacitated, or use this feature again. While it lasts, you gain these benefits.</p>
+			<p class="indent"><b><i>Deadly Halo.</i></b> When a creature you can see enters your Halo of Spores or starts its turn in it, you can take a Reaction to infect it. It makes a Constitution save against your spell save DC, taking 2d4 Necrotic damage on a failure. The damage becomes 2d6 at level 6, 2d8 at level 10, and 2d10 at level 14.</p>
+			<p class="indent"><b><i>Accelerated Decay.</i></b> Once per turn, a target you hit with a melee attack roll (spell, weapon, or Unarmed Strike) takes an extra 1d6 Necrotic damage.</p>
+			<p><i>Source: Unearthed Arcana 2026: Underdark Options 3, PDF p. 4</i></p>
+		</description>
+		<sheet alt="Symbiotic Entity" action="Bonus Action" usage="Wild Shape">
+			<description>For 10 minutes (ends if you dismiss it, are Incapacitated, or reuse it): gain {{symbiotic entity:thp}} Temporary HP. Once per turn, deal +1d6 Necrotic damage when you hit with a melee attack roll (spell, weapon, or Unarmed Strike). Reaction, when a creature you can see enters your Halo of Spores or starts its turn there: DC {{druid:spellcasting:dc}} Constitution save or 2d4 Necrotic damage. [UA26UD3]</description>
+			<description level="6">For 10 minutes (ends if you dismiss it, are Incapacitated, or reuse it): gain {{symbiotic entity:thp}} Temporary HP. Once per turn, deal +1d6 Necrotic damage when you hit with a melee attack roll (spell, weapon, or Unarmed Strike). Reaction, when a creature you can see enters your Halo of Spores or starts its turn there: DC {{druid:spellcasting:dc}} Constitution save or 2d6 Necrotic damage. [UA26UD3]</description>
+			<description level="10">For 10 minutes (ends if you dismiss it, are Incapacitated, or reuse it): gain {{symbiotic entity:thp}} Temporary HP. Once per turn, deal +1d6 Necrotic damage when you hit with a melee attack roll (spell, weapon, or Unarmed Strike). Reaction, when a creature you can see enters your Halo of Spores or starts its turn there: DC {{druid:spellcasting:dc}} Constitution save or 2d8 Necrotic damage. [UA26UD3]</description>
+			<description level="14">For 10 minutes (ends if you dismiss it, are Incapacitated, or reuse it): gain {{symbiotic entity:thp}} Temporary HP. Once per turn, deal +1d6 Necrotic damage when you hit with a melee attack roll (spell, weapon, or Unarmed Strike). Reaction, when a creature you can see enters your Halo of Spores or starts its turn there: DC {{druid:spellcasting:dc}} Constitution save or 2d10 Necrotic damage. [UA26UD3]</description>
+		</sheet>
+		<rules>
+			<stat name="symbiotic entity:thp" value="level:druid" />
+			<stat name="symbiotic entity:thp" value="level:druid" />
+			<stat name="symbiotic entity:thp" value="level:druid" />
+			<stat name="symbiotic entity:thp" value="level:druid" />
+		</rules>
+	</element>
+
+	<element name="Level 6: Fungal Infestation" type="Archetype Feature" source="Unearthed Arcana 2026: Underdark Options 3" id="ID_UA26UD3_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_SPORES_FUNGAL_INFESTATION">
+		<description>
+			<p>When a Small or Medium creature other than a Construct dies within 30 feet of you, your spores can put its corpse to use at once (no action). Choose one option. You can do this a number of times equal to your Wisdom modifier (minimum once) per Long Rest.</p>
+			<p class="indent"><b><i>Grasping Mycelia.</i></b> Fungal strands whip out of the corpse. Each creature of your choice within 15 feet of it makes a Strength save against your spell save DC. On a failure, it takes 1d6 Necrotic damage (1d10 from level 14) and is dragged up to 5 feet toward the corpse.</p>
+			<p class="indent"><b><i>Network Extension.</i></b> For 1 minute, the corpse has a second Halo of Spores, a 10-foot Emanation. You can use any Halo of Spores or Symbiotic Entity ability there as if that Emanation were yours.</p>
+			<p class="indent"><b><i>Rapid Decomposition.</i></b> The corpse rots away to nothing. You, or another creature you can see within 30 feet of it, regain Hit Points equal to 4 times your Druid level.</p>
+			<p><i>Source: Unearthed Arcana 2026: Underdark Options 3, PDF p. 4</i></p>
+		</description>
+		<sheet alt="Fungal Infestation" usage="{{fungal infestation:uses}}/Long Rest">
+			<description>When a Small or Medium non-Construct dies within 30 ft. (no action), pick one. Grasping Mycelia: chosen creatures within 15 ft. of the corpse make a DC {{druid:spellcasting:dc}} Strength save or take 1d6 Necrotic damage and are pulled 5 ft. toward it. Network Extension: the corpse has its own 10-ft. Halo of Spores for 1 minute. Rapid Decomposition: destroy the corpse; you or a creature you can see within 30 ft. of it regains {{symbiotic entity:thp}} HP. [UA26UD3]</description>
+			<description level="14">When a Small or Medium non-Construct dies within 30 ft. (no action), pick one. Grasping Mycelia: chosen creatures within 15 ft. of the corpse make a DC {{druid:spellcasting:dc}} Strength save or take 1d10 Necrotic damage and are pulled 5 ft. toward it. Network Extension: the corpse has its own 10-ft. Halo of Spores for 1 minute. Rapid Decomposition: destroy the corpse; you or a creature you can see within 30 ft. of it regains {{symbiotic entity:thp}} HP. [UA26UD3]</description>
+		</sheet>
+		<rules>
+			<stat name="fungal infestation:uses" value="1" bonus="base" />
+			<stat name="fungal infestation:uses" value="wisdom:modifier" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Level 10: Improved Halo of Spores" type="Archetype Feature" source="Unearthed Arcana 2026: Underdark Options 3" id="ID_UA26UD3_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_SPORES_IMPROVED_HALO_OF_SPORES">
+		<description>
+			<p>Your Halo of Spores grows to a 20-foot Emanation. Symbiotic Entity also gains a benefit.</p>
+			<p class="indent"><b><i>Obfuscating Spores.</i></b> Whenever Deadly Halo damages a creature, it is also Blinded until its next turn ends.</p>
+			<p><i>Source: Unearthed Arcana 2026: Underdark Options 3, PDF p. 4</i></p>
+		</description>
+		<sheet alt="Improved Halo of Spores">
+			<description>A creature damaged by Deadly Halo is also Blinded until the end of its next turn. [UA26UD3]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: Fungal Body" type="Archetype Feature" source="Unearthed Arcana 2026: Underdark Options 3" id="ID_UA26UD3_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_SPORES_FUNGAL_BODY">
+		<description>
+			<p>You are immune to the Blinded, Deafened, Frightened, and Poisoned conditions. Critical Hits against you count as normal hits unless you are Incapacitated.</p>
+			<p class="indent">If you fall Unconscious, your spores walk you out of danger: the condition doesn’t drop your Speed to 0, and on your turn the spores move you away from enemies along the safest route.</p>
+			<p><i>Source: Unearthed Arcana 2026: Underdark Options 3, PDF p. 4</i></p>
+		</description>
+		<sheet alt="Fungal Body">
+			<description>Immune to Blinded, Deafened, Frightened, and Poisoned. Critical Hits against you are normal hits unless you’re Incapacitated. While Unconscious, you keep your Speed, and your spores move you away from enemies on your turn by the safest route. [UA26UD3]</description>
+		</sheet>
+	</element>
+</elements>

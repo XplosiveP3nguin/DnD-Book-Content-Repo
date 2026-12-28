@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>College of the Dirge Singer</name>
+		<description>Personal-use content for Exploring Eberron. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="College of the Dirge Singer" type="Archetype" source="Exploring Eberron" id="ID_EXE_ARCHETYPE_BARD_COLLEGE_OF_THE_DIRGE_SINGER">
+		<supports>Bard College</supports>
+		<description>
+			<p class="flavor">The duur’kala are the historians, envoys and spiritual guides of the Heirs of Dhakaan.</p>
+			<p class="indent">Dirge singers lift whole units with tales of past glory and direct their allies to strike where the enemy is weak.</p>
+			<div element="ID_EXE_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_THE_DIRGE_SINGER_BROAD_INSPIRATION" />
+			<div element="ID_EXE_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_THE_DIRGE_SINGER_KEEPER_OF_HISTORY" />
+			<div element="ID_EXE_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_THE_DIRGE_SINGER_COMMANDING_VOICE" />
+			<div element="ID_EXE_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_THE_DIRGE_SINGER_MASTER_COMMANDER" />
+			<p><i>Source: Exploring Eberron, PDF p. 217</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_EXE_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_THE_DIRGE_SINGER_BROAD_INSPIRATION" level="3" />
+			<grant type="Archetype Feature" id="ID_EXE_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_THE_DIRGE_SINGER_KEEPER_OF_HISTORY" level="3" />
+			<grant type="Archetype Feature" id="ID_EXE_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_THE_DIRGE_SINGER_COMMANDING_VOICE" level="6" />
+			<grant type="Archetype Feature" id="ID_EXE_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_THE_DIRGE_SINGER_MASTER_COMMANDER" level="14" />
+		</rules>
+	</element>
+
+	<element name="Broad Inspiration" type="Archetype Feature" source="Exploring Eberron" id="ID_EXE_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_THE_DIRGE_SINGER_BROAD_INSPIRATION">
+		<description>
+			<p>When you join this college at 3rd level, you learn the <i>guidance</i> cantrip. It is a bard spell for you and doesn’t count against your cantrips known.</p>
+			<p class="indent">As a bonus action, you can expend one use of Bardic Inspiration to choose two creatures within 60 feet of you that can hear you. Each gains one Bardic Inspiration die.</p>
+			<p class="indent">Your Bardic Inspiration die stays a d6 at 5th level. It becomes a d8 at 10th level and a d10 at 15th level.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 217</i></p>
+		</description>
+		<sheet action="Bonus Action" usage="Bardic Inspiration">
+			<description>Expend one use to give a Bardic Inspiration die (d{{bardic-inspiration:dice}}) to each of two creatures within 60 ft. that can hear you. [EXE]</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_PHB_SPELL_GUIDANCE" spellcasting="Bard" />
+			<stat name="bardic-inspiration:dice" value="-2" level="5" bonus="broad inspiration" />
+		</rules>
+	</element>
+
+	<element name="Keeper of History" type="Archetype Feature" source="Exploring Eberron" id="ID_EXE_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_THE_DIRGE_SINGER_KEEPER_OF_HISTORY">
+		<description>
+			<p>At 3rd level, you gain proficiency in History or Performance. If you already have both, choose Arcana, Intimidation or Persuasion instead.</p>
+			<p class="indent">Also choose History or Performance. Your proficiency bonus is doubled for ability checks you make with it.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 217</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Proficiency" name="Skill Proficiency (Keeper of History)" supports="ID_PROFICIENCY_SKILL_HISTORY|ID_PROFICIENCY_SKILL_PERFORMANCE" />
+			<select type="Proficiency" name="Skill Proficiency (Keeper of History, if you already have both)" supports="ID_PROFICIENCY_SKILL_ARCANA|ID_PROFICIENCY_SKILL_INTIMIDATION|ID_PROFICIENCY_SKILL_PERSUASION" optional="true" />
+			<select type="Class Feature" name="Expertise (Keeper of History)" supports="ID_EXPERTISE_SKILL_HISTORY|ID_EXPERTISE_SKILL_PERFORMANCE" />
+		</rules>
+	</element>
+
+	<element name="Commanding Voice" type="Archetype Feature" source="Exploring Eberron" id="ID_EXE_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_THE_DIRGE_SINGER_COMMANDING_VOICE">
+		<description>
+			<p>From 6th level, you can use your reaction when a creature holding one of your Bardic Inspiration dice takes the Attack action on its turn. It can make one additional weapon attack. It rolls the Bardic Inspiration die and adds it to that attack’s damage roll.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 217</i></p>
+		</description>
+		<sheet action="Reaction">
+			<description>When a creature with your Bardic Inspiration takes the Attack action on its turn, it can make one more weapon attack, rolling the die (d{{bardic-inspiration:dice}}) and adding it to the damage. [EXE]</description>
+		</sheet>
+	</element>
+
+	<element name="Master Commander" type="Archetype Feature" source="Exploring Eberron" id="ID_EXE_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_THE_DIRGE_SINGER_MASTER_COMMANDER">
+		<description>
+			<p>From 14th level, you can use Countercharm as a bonus action on your turn. When you start the performance, any creature that gains its benefit and is currently charmed or frightened can immediately make another saving throw against the effect.</p>
+			<p class="indent">While a creature has the benefit of your Countercharm, it can roll a d4 and add it to any ability check or saving throw it makes.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 217</i></p>
+		</description>
+		<sheet action="Bonus Action">
+			<description>Use Countercharm. As it starts, creatures it benefits that are charmed or frightened can immediately repeat the save. Creatures it benefits add 1d4 to ability checks and saving throws. [EXE]</description>
+		</sheet>
+	</element>
+</elements>

@@ -1,0 +1,687 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Siberys Dragonmarks</name>
+		<description>Personal-use content for Exploring Eberron. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Siberys Dragonmark of Detection" type="Racial Trait" source="Exploring Eberron" id="ID_EXE_RACIAL_TRAIT_SIBERYS_DRAGONMARK_OF_DETECTION">
+		<requirements>ID_WOTC_ERLW_DRAGONMARK_MARK_OF_DETECTION</requirements>
+		<compendium display="false" />
+		<description>
+			<p>You have advantage on Intelligence (Investigation) checks.</p>
+			<p class="indent">You can cast <i>true seeing</i> without a spell slot or material components. Once you cast the spell this way, you must finish a long rest before you can do so again. Intelligence is your spellcasting ability for this spell.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 228</i></p>
+			<div class="reference"><div element="ID_PHB_SPELL_TRUE_SEEING" /></div>
+		</description>
+		<sheet usage="1/Long Rest">
+			<description>Cast true seeing without a spell slot or material components (Intelligence). You have advantage on Intelligence (Investigation) checks. [EXE]</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_PHB_SPELL_TRUE_SEEING" />
+			<stat name="investigation:passive" value="5" bonus="advantage" />
+		</rules>
+	</element>
+
+	<element name="Siberys Dragonmark of Detection" type="Magic Item" source="Exploring Eberron" id="ID_EXE_MAGIC_ITEM_SIBERYS_DRAGONMARK_OF_DETECTION">
+		<description>
+			<p>A supernatural gift for a character who already has the Mark of Detection: your dragonmark has grown into a Siberys mark. You can only develop the Siberys version of the mark you already bear.</p>
+			<div element="ID_EXE_RACIAL_TRAIT_SIBERYS_DRAGONMARK_OF_DETECTION" />
+			<p><i>Source: Exploring Eberron, PDF p. 228</i></p>
+		</description>
+		<setters>
+			<set name="keywords">dragonmark, siberys</set>
+			<set name="category">Supernatural Gifts</set>
+			<set name="type">Supernatural Gift</set>
+			<set name="slot">gift</set>
+		</setters>
+		<rules>
+			<grant type="Racial Trait" id="ID_EXE_RACIAL_TRAIT_SIBERYS_DRAGONMARK_OF_DETECTION" />
+		</rules>
+	</element>
+
+	<element name="Siberys Dragonmark of Detection (Unmarked Character)" type="Magic Item" source="Exploring Eberron" id="ID_EXE_MAGIC_ITEM_SIBERYS_DRAGONMARK_OF_DETECTION_UNMARKED">
+		<description>
+			<p>A supernatural gift for a character who had no dragonmark: a Siberys Mark of Detection appears on you without warning. You must share a race with the mark’s other bearers (half-elf), unless the DM decides otherwise.</p>
+			<div element="ID_EXE_RACIAL_TRAIT_SIBERYS_DRAGONMARK_OF_DETECTION" />
+			<p class="indent"><b><i>Dragonmark Focus Items.</i></b> You can attune to and use magic items that require the Mark of Detection.</p>
+			<p class="indent"><b><i>Spells of the Mark.</i></b> If you have the Spellcasting or Pact Magic feature, the spells on the Mark of Detection Spells table in <i>Eberron: Rising from the Last War</i> are added to your class’s spell list. You gain none of the marked race’s other traits.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 229</i></p>
+		</description>
+		<setters>
+			<set name="keywords">dragonmark, siberys</set>
+			<set name="category">Supernatural Gifts</set>
+			<set name="type">Supernatural Gift</set>
+			<set name="slot">gift</set>
+		</setters>
+		<rules>
+			<grant type="Dragonmark" id="ID_WOTC_ERLW_DRAGONMARK_MARK_OF_DETECTION" />
+			<grant type="Racial Trait" id="ID_WOTC_ERLW_RACIAL_TRAIT_MARK_OF_DETECTION_SPELLS_OF_THE_MARK" />
+			<grant type="Racial Trait" id="ID_EXE_RACIAL_TRAIT_SIBERYS_DRAGONMARK_OF_DETECTION" />
+		</rules>
+	</element>
+
+	<element name="Siberys Dragonmark of Finding" type="Racial Trait" source="Exploring Eberron" id="ID_EXE_RACIAL_TRAIT_SIBERYS_DRAGONMARK_OF_FINDING">
+		<requirements>ID_WOTC_ERLW_DRAGONMARK_MARK_OF_FINDING</requirements>
+		<compendium display="false" />
+		<description>
+			<p>You have advantage on Wisdom (Perception) checks.</p>
+			<p class="indent">You can cast <i>commune with nature</i> or <i>find the path</i> without a spell slot or material components. Once you cast either spell this way, you must finish a long rest before you can do so again. Wisdom is your spellcasting ability for these spells.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 228</i></p>
+			<div class="reference"><div element="ID_PHB_SPELL_COMMUNE_WITH_NATURE" /><div element="ID_PHB_SPELL_FIND_THE_PATH" /></div>
+		</description>
+		<sheet usage="1/Long Rest">
+			<description>Cast commune with nature or find the path without a spell slot or material components (Wisdom). You have advantage on Wisdom (Perception) checks. [EXE]</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_PHB_SPELL_COMMUNE_WITH_NATURE" />
+			<grant type="Spell" id="ID_PHB_SPELL_FIND_THE_PATH" />
+			<stat name="perception:passive" value="5" bonus="advantage" />
+		</rules>
+	</element>
+
+	<element name="Siberys Dragonmark of Finding" type="Magic Item" source="Exploring Eberron" id="ID_EXE_MAGIC_ITEM_SIBERYS_DRAGONMARK_OF_FINDING">
+		<description>
+			<p>A supernatural gift for a character who already has the Mark of Finding: your dragonmark has grown into a Siberys mark. You can only develop the Siberys version of the mark you already bear.</p>
+			<div element="ID_EXE_RACIAL_TRAIT_SIBERYS_DRAGONMARK_OF_FINDING" />
+			<p><i>Source: Exploring Eberron, PDF p. 228</i></p>
+		</description>
+		<setters>
+			<set name="keywords">dragonmark, siberys</set>
+			<set name="category">Supernatural Gifts</set>
+			<set name="type">Supernatural Gift</set>
+			<set name="slot">gift</set>
+		</setters>
+		<rules>
+			<grant type="Racial Trait" id="ID_EXE_RACIAL_TRAIT_SIBERYS_DRAGONMARK_OF_FINDING" />
+		</rules>
+	</element>
+
+	<element name="Siberys Dragonmark of Finding (Unmarked Character)" type="Magic Item" source="Exploring Eberron" id="ID_EXE_MAGIC_ITEM_SIBERYS_DRAGONMARK_OF_FINDING_UNMARKED">
+		<description>
+			<p>A supernatural gift for a character who had no dragonmark: a Siberys Mark of Finding appears on you without warning. You must share a race with the mark’s other bearers (human or half-orc), unless the DM decides otherwise.</p>
+			<div element="ID_EXE_RACIAL_TRAIT_SIBERYS_DRAGONMARK_OF_FINDING" />
+			<p class="indent"><b><i>Dragonmark Focus Items.</i></b> You can attune to and use magic items that require the Mark of Finding.</p>
+			<p class="indent"><b><i>Spells of the Mark.</i></b> If you have the Spellcasting or Pact Magic feature, the spells on the Mark of Finding Spells table in <i>Eberron: Rising from the Last War</i> are added to your class’s spell list. You gain none of the marked race’s other traits.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 229</i></p>
+		</description>
+		<setters>
+			<set name="keywords">dragonmark, siberys</set>
+			<set name="category">Supernatural Gifts</set>
+			<set name="type">Supernatural Gift</set>
+			<set name="slot">gift</set>
+		</setters>
+		<rules>
+			<grant type="Dragonmark" id="ID_WOTC_ERLW_DRAGONMARK_MARK_OF_FINDING" />
+			<grant type="Racial Trait" id="ID_WOTC_ERLW_RACIAL_TRAIT_MARK_OF_FINDING_SPELLS_OF_THE_MARK" />
+			<grant type="Racial Trait" id="ID_EXE_RACIAL_TRAIT_SIBERYS_DRAGONMARK_OF_FINDING" />
+		</rules>
+	</element>
+
+	<element name="Siberys Dragonmark of Handling" type="Racial Trait" source="Exploring Eberron" id="ID_EXE_RACIAL_TRAIT_SIBERYS_DRAGONMARK_OF_HANDLING">
+		<requirements>ID_WOTC_ERLW_DRAGONMARK_MARK_OF_HANDLING</requirements>
+		<compendium display="false" />
+		<description>
+			<p>You have advantage on Wisdom (Animal Handling) checks.</p>
+			<p class="indent">You can cast <i>dominate beast</i> as a 6th-level spell without a spell slot. Once you cast the spell this way, you must finish a long rest before you can do so again. Wisdom is your spellcasting ability for this spell.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 228</i></p>
+			<div class="reference"><div element="ID_PHB_SPELL_DOMINATE_BEAST" /></div>
+		</description>
+		<sheet usage="1/Long Rest">
+			<description>Cast dominate beast as a 6th-level spell without a spell slot (Wisdom, save DC {{siberys handling:dc}}). You have advantage on Wisdom (Animal Handling) checks. [EXE]</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_PHB_SPELL_DOMINATE_BEAST" />
+			<stat name="siberys handling:dc" value="8" bonus="base" />
+			<stat name="siberys handling:dc" value="proficiency" bonus="proficiency" />
+			<stat name="siberys handling:dc" value="wisdom:modifier" bonus="ability" />
+		</rules>
+	</element>
+
+	<element name="Siberys Dragonmark of Handling" type="Magic Item" source="Exploring Eberron" id="ID_EXE_MAGIC_ITEM_SIBERYS_DRAGONMARK_OF_HANDLING">
+		<description>
+			<p>A supernatural gift for a character who already has the Mark of Handling: your dragonmark has grown into a Siberys mark. You can only develop the Siberys version of the mark you already bear.</p>
+			<div element="ID_EXE_RACIAL_TRAIT_SIBERYS_DRAGONMARK_OF_HANDLING" />
+			<p><i>Source: Exploring Eberron, PDF p. 228</i></p>
+		</description>
+		<setters>
+			<set name="keywords">dragonmark, siberys</set>
+			<set name="category">Supernatural Gifts</set>
+			<set name="type">Supernatural Gift</set>
+			<set name="slot">gift</set>
+		</setters>
+		<rules>
+			<grant type="Racial Trait" id="ID_EXE_RACIAL_TRAIT_SIBERYS_DRAGONMARK_OF_HANDLING" />
+		</rules>
+	</element>
+
+	<element name="Siberys Dragonmark of Handling (Unmarked Character)" type="Magic Item" source="Exploring Eberron" id="ID_EXE_MAGIC_ITEM_SIBERYS_DRAGONMARK_OF_HANDLING_UNMARKED">
+		<description>
+			<p>A supernatural gift for a character who had no dragonmark: a Siberys Mark of Handling appears on you without warning. You must share a race with the mark’s other bearers (human), unless the DM decides otherwise.</p>
+			<div element="ID_EXE_RACIAL_TRAIT_SIBERYS_DRAGONMARK_OF_HANDLING" />
+			<p class="indent"><b><i>Dragonmark Focus Items.</i></b> You can attune to and use magic items that require the Mark of Handling.</p>
+			<p class="indent"><b><i>Spells of the Mark.</i></b> If you have the Spellcasting or Pact Magic feature, the spells on the Mark of Handling Spells table in <i>Eberron: Rising from the Last War</i> are added to your class’s spell list. You gain none of the marked race’s other traits.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 229</i></p>
+		</description>
+		<setters>
+			<set name="keywords">dragonmark, siberys</set>
+			<set name="category">Supernatural Gifts</set>
+			<set name="type">Supernatural Gift</set>
+			<set name="slot">gift</set>
+		</setters>
+		<rules>
+			<grant type="Dragonmark" id="ID_WOTC_ERLW_DRAGONMARK_MARK_OF_HANDLING" />
+			<grant type="Racial Trait" id="ID_WOTC_ERLW_RACIAL_TRAIT_MARK_OF_HANDLING_SPELLS_OF_THE_MARK" />
+			<grant type="Racial Trait" id="ID_EXE_RACIAL_TRAIT_SIBERYS_DRAGONMARK_OF_HANDLING" />
+		</rules>
+	</element>
+
+	<element name="Siberys Dragonmark of Healing" type="Racial Trait" source="Exploring Eberron" id="ID_EXE_RACIAL_TRAIT_SIBERYS_DRAGONMARK_OF_HEALING">
+		<requirements>ID_WOTC_ERLW_DRAGONMARK_MARK_OF_HEALING</requirements>
+		<compendium display="false" />
+		<description>
+			<p>You have advantage on Wisdom (Medicine) checks.</p>
+			<p class="indent">You can cast <i>mass cure wounds</i> as a 6th-level spell without a spell slot. Once you cast the spell this way, you must finish a long rest before you can do so again. Wisdom is your spellcasting ability for this spell.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 228</i></p>
+			<div class="reference"><div element="ID_PHB_SPELL_MASS_CURE_WOUNDS" /></div>
+		</description>
+		<sheet usage="1/Long Rest">
+			<description>Cast mass cure wounds as a 6th-level spell without a spell slot (Wisdom). You have advantage on Wisdom (Medicine) checks. [EXE]</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_PHB_SPELL_MASS_CURE_WOUNDS" />
+		</rules>
+	</element>
+
+	<element name="Siberys Dragonmark of Healing" type="Magic Item" source="Exploring Eberron" id="ID_EXE_MAGIC_ITEM_SIBERYS_DRAGONMARK_OF_HEALING">
+		<description>
+			<p>A supernatural gift for a character who already has the Mark of Healing: your dragonmark has grown into a Siberys mark. You can only develop the Siberys version of the mark you already bear.</p>
+			<div element="ID_EXE_RACIAL_TRAIT_SIBERYS_DRAGONMARK_OF_HEALING" />
+			<p><i>Source: Exploring Eberron, PDF p. 228</i></p>
+		</description>
+		<setters>
+			<set name="keywords">dragonmark, siberys</set>
+			<set name="category">Supernatural Gifts</set>
+			<set name="type">Supernatural Gift</set>
+			<set name="slot">gift</set>
+		</setters>
+		<rules>
+			<grant type="Racial Trait" id="ID_EXE_RACIAL_TRAIT_SIBERYS_DRAGONMARK_OF_HEALING" />
+		</rules>
+	</element>
+
+	<element name="Siberys Dragonmark of Healing (Unmarked Character)" type="Magic Item" source="Exploring Eberron" id="ID_EXE_MAGIC_ITEM_SIBERYS_DRAGONMARK_OF_HEALING_UNMARKED">
+		<description>
+			<p>A supernatural gift for a character who had no dragonmark: a Siberys Mark of Healing appears on you without warning. You must share a race with the mark’s other bearers (halfling), unless the DM decides otherwise.</p>
+			<div element="ID_EXE_RACIAL_TRAIT_SIBERYS_DRAGONMARK_OF_HEALING" />
+			<p class="indent"><b><i>Dragonmark Focus Items.</i></b> You can attune to and use magic items that require the Mark of Healing.</p>
+			<p class="indent"><b><i>Spells of the Mark.</i></b> If you have the Spellcasting or Pact Magic feature, the spells on the Mark of Healing Spells table in <i>Eberron: Rising from the Last War</i> are added to your class’s spell list. You gain none of the marked race’s other traits.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 229</i></p>
+		</description>
+		<setters>
+			<set name="keywords">dragonmark, siberys</set>
+			<set name="category">Supernatural Gifts</set>
+			<set name="type">Supernatural Gift</set>
+			<set name="slot">gift</set>
+		</setters>
+		<rules>
+			<grant type="Dragonmark" id="ID_WOTC_ERLW_DRAGONMARK_MARK_OF_HEALING" />
+			<grant type="Racial Trait" id="ID_WOTC_ERLW_RACIAL_TRAIT_MARK_OF_HEALING_SPELLS_OF_THE_MARK" />
+			<grant type="Racial Trait" id="ID_EXE_RACIAL_TRAIT_SIBERYS_DRAGONMARK_OF_HEALING" />
+		</rules>
+	</element>
+
+	<element name="Siberys Dragonmark of Hospitality" type="Racial Trait" source="Exploring Eberron" id="ID_EXE_RACIAL_TRAIT_SIBERYS_DRAGONMARK_OF_HOSPITALITY">
+		<requirements>ID_WOTC_ERLW_DRAGONMARK_MARK_OF_HOSPITALITY</requirements>
+		<compendium display="false" />
+		<description>
+			<p>You have advantage on Charisma (Persuasion) checks.</p>
+			<p class="indent">You can cast <i>Mordenkainen’s magnificent mansion</i> without a spell slot or material components. Once you cast the spell this way, you must finish a long rest before you can do so again. Charisma is your spellcasting ability for this spell.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 229</i></p>
+			<div class="reference"><div element="ID_PHB_SPELL_MORDENKAINENS_MAGNIFICENT_MANSION" /></div>
+		</description>
+		<sheet usage="1/Long Rest">
+			<description>Cast Mordenkainen’s magnificent mansion without a spell slot or material components (Charisma). You have advantage on Charisma (Persuasion) checks. [EXE]</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_PHB_SPELL_MORDENKAINENS_MAGNIFICENT_MANSION" />
+		</rules>
+	</element>
+
+	<element name="Siberys Dragonmark of Hospitality" type="Magic Item" source="Exploring Eberron" id="ID_EXE_MAGIC_ITEM_SIBERYS_DRAGONMARK_OF_HOSPITALITY">
+		<description>
+			<p>A supernatural gift for a character who already has the Mark of Hospitality: your dragonmark has grown into a Siberys mark. You can only develop the Siberys version of the mark you already bear.</p>
+			<div element="ID_EXE_RACIAL_TRAIT_SIBERYS_DRAGONMARK_OF_HOSPITALITY" />
+			<p><i>Source: Exploring Eberron, PDF p. 229</i></p>
+		</description>
+		<setters>
+			<set name="keywords">dragonmark, siberys</set>
+			<set name="category">Supernatural Gifts</set>
+			<set name="type">Supernatural Gift</set>
+			<set name="slot">gift</set>
+		</setters>
+		<rules>
+			<grant type="Racial Trait" id="ID_EXE_RACIAL_TRAIT_SIBERYS_DRAGONMARK_OF_HOSPITALITY" />
+		</rules>
+	</element>
+
+	<element name="Siberys Dragonmark of Hospitality (Unmarked Character)" type="Magic Item" source="Exploring Eberron" id="ID_EXE_MAGIC_ITEM_SIBERYS_DRAGONMARK_OF_HOSPITALITY_UNMARKED">
+		<description>
+			<p>A supernatural gift for a character who had no dragonmark: a Siberys Mark of Hospitality appears on you without warning. You must share a race with the mark’s other bearers (halfling), unless the DM decides otherwise.</p>
+			<div element="ID_EXE_RACIAL_TRAIT_SIBERYS_DRAGONMARK_OF_HOSPITALITY" />
+			<p class="indent"><b><i>Dragonmark Focus Items.</i></b> You can attune to and use magic items that require the Mark of Hospitality.</p>
+			<p class="indent"><b><i>Spells of the Mark.</i></b> If you have the Spellcasting or Pact Magic feature, the spells on the Mark of Hospitality Spells table in <i>Eberron: Rising from the Last War</i> are added to your class’s spell list. You gain none of the marked race’s other traits.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 229</i></p>
+		</description>
+		<setters>
+			<set name="keywords">dragonmark, siberys</set>
+			<set name="category">Supernatural Gifts</set>
+			<set name="type">Supernatural Gift</set>
+			<set name="slot">gift</set>
+		</setters>
+		<rules>
+			<grant type="Dragonmark" id="ID_WOTC_ERLW_DRAGONMARK_MARK_OF_HOSPITALITY" />
+			<grant type="Racial Trait" id="ID_WOTC_ERLW_RACIAL_TRAIT_MARK_OF_HOSPITALITY_SPELLS_OF_THE_MARK" />
+			<grant type="Racial Trait" id="ID_EXE_RACIAL_TRAIT_SIBERYS_DRAGONMARK_OF_HOSPITALITY" />
+		</rules>
+	</element>
+
+	<element name="Siberys Dragonmark of Making" type="Racial Trait" source="Exploring Eberron" id="ID_EXE_RACIAL_TRAIT_SIBERYS_DRAGONMARK_OF_MAKING">
+		<requirements>ID_WOTC_ERLW_DRAGONMARK_MARK_OF_MAKING</requirements>
+		<compendium display="false" />
+		<description>
+			<p>You have advantage on ability checks made with artisan’s tools.</p>
+			<p class="indent">You can cast <i>fabricate</i> or <i>creation</i> without a spell slot or material components. Once you cast either spell this way, you must finish a long rest before you can do so again. Intelligence is your spellcasting ability for these spells.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 229</i></p>
+			<div class="reference"><div element="ID_PHB_SPELL_FABRICATE" /><div element="ID_PHB_SPELL_CREATION" /></div>
+		</description>
+		<sheet usage="1/Long Rest">
+			<description>Cast fabricate or creation without a spell slot or material components (Intelligence). You have advantage on ability checks made with artisan’s tools. [EXE]</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_PHB_SPELL_FABRICATE" />
+			<grant type="Spell" id="ID_PHB_SPELL_CREATION" />
+		</rules>
+	</element>
+
+	<element name="Siberys Dragonmark of Making" type="Magic Item" source="Exploring Eberron" id="ID_EXE_MAGIC_ITEM_SIBERYS_DRAGONMARK_OF_MAKING">
+		<description>
+			<p>A supernatural gift for a character who already has the Mark of Making: your dragonmark has grown into a Siberys mark. You can only develop the Siberys version of the mark you already bear.</p>
+			<div element="ID_EXE_RACIAL_TRAIT_SIBERYS_DRAGONMARK_OF_MAKING" />
+			<p><i>Source: Exploring Eberron, PDF p. 229</i></p>
+		</description>
+		<setters>
+			<set name="keywords">dragonmark, siberys</set>
+			<set name="category">Supernatural Gifts</set>
+			<set name="type">Supernatural Gift</set>
+			<set name="slot">gift</set>
+		</setters>
+		<rules>
+			<grant type="Racial Trait" id="ID_EXE_RACIAL_TRAIT_SIBERYS_DRAGONMARK_OF_MAKING" />
+		</rules>
+	</element>
+
+	<element name="Siberys Dragonmark of Making (Unmarked Character)" type="Magic Item" source="Exploring Eberron" id="ID_EXE_MAGIC_ITEM_SIBERYS_DRAGONMARK_OF_MAKING_UNMARKED">
+		<description>
+			<p>A supernatural gift for a character who had no dragonmark: a Siberys Mark of Making appears on you without warning. You must share a race with the mark’s other bearers (human), unless the DM decides otherwise.</p>
+			<div element="ID_EXE_RACIAL_TRAIT_SIBERYS_DRAGONMARK_OF_MAKING" />
+			<p class="indent"><b><i>Dragonmark Focus Items.</i></b> You can attune to and use magic items that require the Mark of Making.</p>
+			<p class="indent"><b><i>Spells of the Mark.</i></b> If you have the Spellcasting or Pact Magic feature, the spells on the Mark of Making Spells table in <i>Eberron: Rising from the Last War</i> are added to your class’s spell list. You gain none of the marked race’s other traits.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 229</i></p>
+		</description>
+		<setters>
+			<set name="keywords">dragonmark, siberys</set>
+			<set name="category">Supernatural Gifts</set>
+			<set name="type">Supernatural Gift</set>
+			<set name="slot">gift</set>
+		</setters>
+		<rules>
+			<grant type="Dragonmark" id="ID_WOTC_ERLW_DRAGONMARK_MARK_OF_MAKING" />
+			<grant type="Racial Trait" id="ID_WOTC_ERLW_RACIAL_TRAIT_MARK_OF_MAKING_SPELLS_OF_THE_MARK" />
+			<grant type="Racial Trait" id="ID_EXE_RACIAL_TRAIT_SIBERYS_DRAGONMARK_OF_MAKING" />
+		</rules>
+	</element>
+
+	<element name="Siberys Dragonmark of Passage" type="Racial Trait" source="Exploring Eberron" id="ID_EXE_RACIAL_TRAIT_SIBERYS_DRAGONMARK_OF_PASSAGE">
+		<requirements>ID_WOTC_ERLW_DRAGONMARK_MARK_OF_PASSAGE</requirements>
+		<compendium display="false" />
+		<description>
+			<p>You have advantage on Dexterity (Acrobatics) checks.</p>
+			<p class="indent">You can cast <i>dimension door</i> or <i>teleportation circle</i> without a spell slot or material components. Once you cast either spell this way, you must finish a long rest before you can do so again. Dexterity is your spellcasting ability for these spells. Most major House Orien enclaves have a permanent teleportation circle, and the house may let you learn its sigils.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 229</i></p>
+			<div class="reference"><div element="ID_PHB_SPELL_DIMENSION_DOOR" /><div element="ID_PHB_SPELL_TELEPORTATION_CIRCLE" /></div>
+		</description>
+		<sheet usage="1/Long Rest">
+			<description>Cast dimension door or teleportation circle without a spell slot or material components (Dexterity). Most major House Orien enclaves have a permanent teleportation circle, and the house may let you learn its sigils. You have advantage on Dexterity (Acrobatics) checks. [EXE]</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_PHB_SPELL_DIMENSION_DOOR" />
+			<grant type="Spell" id="ID_PHB_SPELL_TELEPORTATION_CIRCLE" />
+		</rules>
+	</element>
+
+	<element name="Siberys Dragonmark of Passage" type="Magic Item" source="Exploring Eberron" id="ID_EXE_MAGIC_ITEM_SIBERYS_DRAGONMARK_OF_PASSAGE">
+		<description>
+			<p>A supernatural gift for a character who already has the Mark of Passage: your dragonmark has grown into a Siberys mark. You can only develop the Siberys version of the mark you already bear.</p>
+			<div element="ID_EXE_RACIAL_TRAIT_SIBERYS_DRAGONMARK_OF_PASSAGE" />
+			<p><i>Source: Exploring Eberron, PDF p. 229</i></p>
+		</description>
+		<setters>
+			<set name="keywords">dragonmark, siberys</set>
+			<set name="category">Supernatural Gifts</set>
+			<set name="type">Supernatural Gift</set>
+			<set name="slot">gift</set>
+		</setters>
+		<rules>
+			<grant type="Racial Trait" id="ID_EXE_RACIAL_TRAIT_SIBERYS_DRAGONMARK_OF_PASSAGE" />
+		</rules>
+	</element>
+
+	<element name="Siberys Dragonmark of Passage (Unmarked Character)" type="Magic Item" source="Exploring Eberron" id="ID_EXE_MAGIC_ITEM_SIBERYS_DRAGONMARK_OF_PASSAGE_UNMARKED">
+		<description>
+			<p>A supernatural gift for a character who had no dragonmark: a Siberys Mark of Passage appears on you without warning. You must share a race with the mark’s other bearers (human), unless the DM decides otherwise.</p>
+			<div element="ID_EXE_RACIAL_TRAIT_SIBERYS_DRAGONMARK_OF_PASSAGE" />
+			<p class="indent"><b><i>Dragonmark Focus Items.</i></b> You can attune to and use magic items that require the Mark of Passage.</p>
+			<p class="indent"><b><i>Spells of the Mark.</i></b> If you have the Spellcasting or Pact Magic feature, the spells on the Mark of Passage Spells table in <i>Eberron: Rising from the Last War</i> are added to your class’s spell list. You gain none of the marked race’s other traits.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 229</i></p>
+		</description>
+		<setters>
+			<set name="keywords">dragonmark, siberys</set>
+			<set name="category">Supernatural Gifts</set>
+			<set name="type">Supernatural Gift</set>
+			<set name="slot">gift</set>
+		</setters>
+		<rules>
+			<grant type="Dragonmark" id="ID_WOTC_ERLW_DRAGONMARK_MARK_OF_PASSAGE" />
+			<grant type="Racial Trait" id="ID_WOTC_ERLW_RACIAL_TRAIT_MARK_OF_PASSAGE_SPELLS_OF_THE_MARK" />
+			<grant type="Racial Trait" id="ID_EXE_RACIAL_TRAIT_SIBERYS_DRAGONMARK_OF_PASSAGE" />
+		</rules>
+	</element>
+
+	<element name="Siberys Dragonmark of Scribing" type="Racial Trait" source="Exploring Eberron" id="ID_EXE_RACIAL_TRAIT_SIBERYS_DRAGONMARK_OF_SCRIBING">
+		<requirements>ID_WOTC_ERLW_DRAGONMARK_MARK_OF_SCRIBING</requirements>
+		<compendium display="false" />
+		<description>
+			<p>You have advantage on Wisdom (Insight) checks, ability checks made with calligrapher’s supplies, cartographer’s tools or forgery kits, and ability checks to recognize a forgery.</p>
+			<p class="indent">You can cast <i>Rary’s telepathic bond</i> without a spell slot or material components. Once you cast the spell this way, you must finish a long rest before you can do so again. Intelligence is your spellcasting ability for this spell. Cast this way, the spell lasts for 8 hours.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 229</i></p>
+			<div class="reference"><div element="ID_PHB_SPELL_RARYS_TELEPATHIC_BOND" /></div>
+		</description>
+		<sheet usage="1/Long Rest">
+			<description>Cast Rary’s telepathic bond without a spell slot or material components (Intelligence). Cast this way, the spell lasts for 8 hours. You have advantage on Wisdom (Insight) checks, ability checks made with calligrapher’s supplies, cartographer’s tools or forgery kits, and ability checks to recognize a forgery. [EXE]</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_PHB_SPELL_RARYS_TELEPATHIC_BOND" />
+		</rules>
+	</element>
+
+	<element name="Siberys Dragonmark of Scribing" type="Magic Item" source="Exploring Eberron" id="ID_EXE_MAGIC_ITEM_SIBERYS_DRAGONMARK_OF_SCRIBING">
+		<description>
+			<p>A supernatural gift for a character who already has the Mark of Scribing: your dragonmark has grown into a Siberys mark. You can only develop the Siberys version of the mark you already bear.</p>
+			<div element="ID_EXE_RACIAL_TRAIT_SIBERYS_DRAGONMARK_OF_SCRIBING" />
+			<p><i>Source: Exploring Eberron, PDF p. 229</i></p>
+		</description>
+		<setters>
+			<set name="keywords">dragonmark, siberys</set>
+			<set name="category">Supernatural Gifts</set>
+			<set name="type">Supernatural Gift</set>
+			<set name="slot">gift</set>
+		</setters>
+		<rules>
+			<grant type="Racial Trait" id="ID_EXE_RACIAL_TRAIT_SIBERYS_DRAGONMARK_OF_SCRIBING" />
+		</rules>
+	</element>
+
+	<element name="Siberys Dragonmark of Scribing (Unmarked Character)" type="Magic Item" source="Exploring Eberron" id="ID_EXE_MAGIC_ITEM_SIBERYS_DRAGONMARK_OF_SCRIBING_UNMARKED">
+		<description>
+			<p>A supernatural gift for a character who had no dragonmark: a Siberys Mark of Scribing appears on you without warning. You must share a race with the mark’s other bearers (gnome), unless the DM decides otherwise.</p>
+			<div element="ID_EXE_RACIAL_TRAIT_SIBERYS_DRAGONMARK_OF_SCRIBING" />
+			<p class="indent"><b><i>Dragonmark Focus Items.</i></b> You can attune to and use magic items that require the Mark of Scribing.</p>
+			<p class="indent"><b><i>Spells of the Mark.</i></b> If you have the Spellcasting or Pact Magic feature, the spells on the Mark of Scribing Spells table in <i>Eberron: Rising from the Last War</i> are added to your class’s spell list. You gain none of the marked race’s other traits.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 229</i></p>
+		</description>
+		<setters>
+			<set name="keywords">dragonmark, siberys</set>
+			<set name="category">Supernatural Gifts</set>
+			<set name="type">Supernatural Gift</set>
+			<set name="slot">gift</set>
+		</setters>
+		<rules>
+			<grant type="Dragonmark" id="ID_WOTC_ERLW_DRAGONMARK_MARK_OF_SCRIBING" />
+			<grant type="Racial Trait" id="ID_WOTC_ERLW_RACIAL_TRAIT_MARK_OF_SCRIBING_SPELLS_OF_THE_MARK" />
+			<grant type="Racial Trait" id="ID_EXE_RACIAL_TRAIT_SIBERYS_DRAGONMARK_OF_SCRIBING" />
+		</rules>
+	</element>
+
+	<element name="Siberys Dragonmark of Sentinel" type="Racial Trait" source="Exploring Eberron" id="ID_EXE_RACIAL_TRAIT_SIBERYS_DRAGONMARK_OF_SENTINEL">
+		<requirements>ID_WOTC_ERLW_DRAGONMARK_MARK_OF_SENTINEL</requirements>
+		<compendium display="false" />
+		<description>
+			<p>You have advantage on Wisdom (Perception) checks.</p>
+			<p class="indent">You can cast <i>death ward</i> or <i>circle of power</i> without a spell slot. Once you cast either spell this way, you must finish a long rest before you can do so again. Wisdom is your spellcasting ability for these spells.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 229</i></p>
+			<div class="reference"><div element="ID_PHB_SPELL_DEATH_WARD" /><div element="ID_PHB_SPELL_CIRCLE_OF_POWER" /></div>
+		</description>
+		<sheet usage="1/Long Rest">
+			<description>Cast death ward or circle of power without a spell slot (Wisdom). You have advantage on Wisdom (Perception) checks. [EXE]</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_PHB_SPELL_DEATH_WARD" />
+			<grant type="Spell" id="ID_PHB_SPELL_CIRCLE_OF_POWER" />
+			<stat name="perception:passive" value="5" bonus="advantage" />
+		</rules>
+	</element>
+
+	<element name="Siberys Dragonmark of Sentinel" type="Magic Item" source="Exploring Eberron" id="ID_EXE_MAGIC_ITEM_SIBERYS_DRAGONMARK_OF_SENTINEL">
+		<description>
+			<p>A supernatural gift for a character who already has the Mark of Sentinel: your dragonmark has grown into a Siberys mark. You can only develop the Siberys version of the mark you already bear.</p>
+			<div element="ID_EXE_RACIAL_TRAIT_SIBERYS_DRAGONMARK_OF_SENTINEL" />
+			<p><i>Source: Exploring Eberron, PDF p. 229</i></p>
+		</description>
+		<setters>
+			<set name="keywords">dragonmark, siberys</set>
+			<set name="category">Supernatural Gifts</set>
+			<set name="type">Supernatural Gift</set>
+			<set name="slot">gift</set>
+		</setters>
+		<rules>
+			<grant type="Racial Trait" id="ID_EXE_RACIAL_TRAIT_SIBERYS_DRAGONMARK_OF_SENTINEL" />
+		</rules>
+	</element>
+
+	<element name="Siberys Dragonmark of Sentinel (Unmarked Character)" type="Magic Item" source="Exploring Eberron" id="ID_EXE_MAGIC_ITEM_SIBERYS_DRAGONMARK_OF_SENTINEL_UNMARKED">
+		<description>
+			<p>A supernatural gift for a character who had no dragonmark: a Siberys Mark of Sentinel appears on you without warning. You must share a race with the mark’s other bearers (human), unless the DM decides otherwise.</p>
+			<div element="ID_EXE_RACIAL_TRAIT_SIBERYS_DRAGONMARK_OF_SENTINEL" />
+			<p class="indent"><b><i>Dragonmark Focus Items.</i></b> You can attune to and use magic items that require the Mark of Sentinel.</p>
+			<p class="indent"><b><i>Spells of the Mark.</i></b> If you have the Spellcasting or Pact Magic feature, the spells on the Mark of Sentinel Spells table in <i>Eberron: Rising from the Last War</i> are added to your class’s spell list. You gain none of the marked race’s other traits.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 229</i></p>
+		</description>
+		<setters>
+			<set name="keywords">dragonmark, siberys</set>
+			<set name="category">Supernatural Gifts</set>
+			<set name="type">Supernatural Gift</set>
+			<set name="slot">gift</set>
+		</setters>
+		<rules>
+			<grant type="Dragonmark" id="ID_WOTC_ERLW_DRAGONMARK_MARK_OF_SENTINEL" />
+			<grant type="Racial Trait" id="ID_WOTC_ERLW_RACIAL_TRAIT_MARK_OF_SENTINEL_SPELLS_OF_THE_MARK" />
+			<grant type="Racial Trait" id="ID_EXE_RACIAL_TRAIT_SIBERYS_DRAGONMARK_OF_SENTINEL" />
+		</rules>
+	</element>
+
+	<element name="Siberys Dragonmark of Shadow" type="Racial Trait" source="Exploring Eberron" id="ID_EXE_RACIAL_TRAIT_SIBERYS_DRAGONMARK_OF_SHADOW">
+		<requirements>ID_WOTC_ERLW_DRAGONMARK_MARK_OF_SHADOW</requirements>
+		<compendium display="false" />
+		<description>
+			<p>You have advantage on Dexterity (Stealth) checks.</p>
+			<p class="indent">You can cast <i>mislead</i> or <i>scrying</i> without a spell slot or material components. Once you cast either spell this way, you must finish a long rest before you can do so again. Charisma is your spellcasting ability for these spells.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 229</i></p>
+			<div class="reference"><div element="ID_PHB_SPELL_MISLEAD" /><div element="ID_PHB_SPELL_SCRYING" /></div>
+		</description>
+		<sheet usage="1/Long Rest">
+			<description>Cast mislead or scrying without a spell slot or material components (Charisma, save DC {{siberys shadow:dc}}). You have advantage on Dexterity (Stealth) checks. [EXE]</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_PHB_SPELL_MISLEAD" />
+			<grant type="Spell" id="ID_PHB_SPELL_SCRYING" />
+			<stat name="siberys shadow:dc" value="8" bonus="base" />
+			<stat name="siberys shadow:dc" value="proficiency" bonus="proficiency" />
+			<stat name="siberys shadow:dc" value="charisma:modifier" bonus="ability" />
+		</rules>
+	</element>
+
+	<element name="Siberys Dragonmark of Shadow" type="Magic Item" source="Exploring Eberron" id="ID_EXE_MAGIC_ITEM_SIBERYS_DRAGONMARK_OF_SHADOW">
+		<description>
+			<p>A supernatural gift for a character who already has the Mark of Shadow: your dragonmark has grown into a Siberys mark. You can only develop the Siberys version of the mark you already bear.</p>
+			<div element="ID_EXE_RACIAL_TRAIT_SIBERYS_DRAGONMARK_OF_SHADOW" />
+			<p><i>Source: Exploring Eberron, PDF p. 229</i></p>
+		</description>
+		<setters>
+			<set name="keywords">dragonmark, siberys</set>
+			<set name="category">Supernatural Gifts</set>
+			<set name="type">Supernatural Gift</set>
+			<set name="slot">gift</set>
+		</setters>
+		<rules>
+			<grant type="Racial Trait" id="ID_EXE_RACIAL_TRAIT_SIBERYS_DRAGONMARK_OF_SHADOW" />
+		</rules>
+	</element>
+
+	<element name="Siberys Dragonmark of Shadow (Unmarked Character)" type="Magic Item" source="Exploring Eberron" id="ID_EXE_MAGIC_ITEM_SIBERYS_DRAGONMARK_OF_SHADOW_UNMARKED">
+		<description>
+			<p>A supernatural gift for a character who had no dragonmark: a Siberys Mark of Shadow appears on you without warning. You must share a race with the mark’s other bearers (elf), unless the DM decides otherwise.</p>
+			<div element="ID_EXE_RACIAL_TRAIT_SIBERYS_DRAGONMARK_OF_SHADOW" />
+			<p class="indent"><b><i>Dragonmark Focus Items.</i></b> You can attune to and use magic items that require the Mark of Shadow.</p>
+			<p class="indent"><b><i>Spells of the Mark.</i></b> If you have the Spellcasting or Pact Magic feature, the spells on the Mark of Shadow Spells table in <i>Eberron: Rising from the Last War</i> are added to your class’s spell list. You gain none of the marked race’s other traits.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 229</i></p>
+		</description>
+		<setters>
+			<set name="keywords">dragonmark, siberys</set>
+			<set name="category">Supernatural Gifts</set>
+			<set name="type">Supernatural Gift</set>
+			<set name="slot">gift</set>
+		</setters>
+		<rules>
+			<grant type="Dragonmark" id="ID_WOTC_ERLW_DRAGONMARK_MARK_OF_SHADOW" />
+			<grant type="Racial Trait" id="ID_WOTC_ERLW_RACIAL_TRAIT_MARK_OF_SHADOW_SPELLS_OF_THE_MARK" />
+			<grant type="Racial Trait" id="ID_EXE_RACIAL_TRAIT_SIBERYS_DRAGONMARK_OF_SHADOW" />
+		</rules>
+	</element>
+
+	<element name="Siberys Dragonmark of Storm" type="Racial Trait" source="Exploring Eberron" id="ID_EXE_RACIAL_TRAIT_SIBERYS_DRAGONMARK_OF_STORM">
+		<requirements>ID_WOTC_ERLW_DRAGONMARK_MARK_OF_STORM</requirements>
+		<compendium display="false" />
+		<description>
+			<p>You have advantage on Dexterity (Acrobatics) checks.</p>
+			<p class="indent">You can cast <i>control water</i> or <i>control winds</i> without a spell slot or material components. Once you cast either spell this way, you must finish a long rest before you can do so again. Charisma is your spellcasting ability for these spells.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 229</i></p>
+			<div class="reference"><div element="ID_PHB_SPELL_CONTROL_WATER" /><div element="ID_XGTE_SPELL_CONTROL_WINDS" /></div>
+		</description>
+		<sheet usage="1/Long Rest">
+			<description>Cast control water or control winds without a spell slot or material components (Charisma, save DC {{siberys storm:dc}}). You have advantage on Dexterity (Acrobatics) checks. [EXE]</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_PHB_SPELL_CONTROL_WATER" />
+			<grant type="Spell" id="ID_XGTE_SPELL_CONTROL_WINDS" />
+			<stat name="siberys storm:dc" value="8" bonus="base" />
+			<stat name="siberys storm:dc" value="proficiency" bonus="proficiency" />
+			<stat name="siberys storm:dc" value="charisma:modifier" bonus="ability" />
+		</rules>
+	</element>
+
+	<element name="Siberys Dragonmark of Storm" type="Magic Item" source="Exploring Eberron" id="ID_EXE_MAGIC_ITEM_SIBERYS_DRAGONMARK_OF_STORM">
+		<description>
+			<p>A supernatural gift for a character who already has the Mark of Storm: your dragonmark has grown into a Siberys mark. You can only develop the Siberys version of the mark you already bear.</p>
+			<div element="ID_EXE_RACIAL_TRAIT_SIBERYS_DRAGONMARK_OF_STORM" />
+			<p><i>Source: Exploring Eberron, PDF p. 229</i></p>
+		</description>
+		<setters>
+			<set name="keywords">dragonmark, siberys</set>
+			<set name="category">Supernatural Gifts</set>
+			<set name="type">Supernatural Gift</set>
+			<set name="slot">gift</set>
+		</setters>
+		<rules>
+			<grant type="Racial Trait" id="ID_EXE_RACIAL_TRAIT_SIBERYS_DRAGONMARK_OF_STORM" />
+		</rules>
+	</element>
+
+	<element name="Siberys Dragonmark of Storm (Unmarked Character)" type="Magic Item" source="Exploring Eberron" id="ID_EXE_MAGIC_ITEM_SIBERYS_DRAGONMARK_OF_STORM_UNMARKED">
+		<description>
+			<p>A supernatural gift for a character who had no dragonmark: a Siberys Mark of Storm appears on you without warning. You must share a race with the mark’s other bearers (half-elf), unless the DM decides otherwise.</p>
+			<div element="ID_EXE_RACIAL_TRAIT_SIBERYS_DRAGONMARK_OF_STORM" />
+			<p class="indent"><b><i>Dragonmark Focus Items.</i></b> You can attune to and use magic items that require the Mark of Storm.</p>
+			<p class="indent"><b><i>Spells of the Mark.</i></b> If you have the Spellcasting or Pact Magic feature, the spells on the Mark of Storm Spells table in <i>Eberron: Rising from the Last War</i> are added to your class’s spell list. You gain none of the marked race’s other traits.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 229</i></p>
+		</description>
+		<setters>
+			<set name="keywords">dragonmark, siberys</set>
+			<set name="category">Supernatural Gifts</set>
+			<set name="type">Supernatural Gift</set>
+			<set name="slot">gift</set>
+		</setters>
+		<rules>
+			<grant type="Dragonmark" id="ID_WOTC_ERLW_DRAGONMARK_MARK_OF_STORM" />
+			<grant type="Racial Trait" id="ID_WOTC_ERLW_RACIAL_TRAIT_MARK_OF_STORM_SPELLS_OF_THE_MARK" />
+			<grant type="Racial Trait" id="ID_EXE_RACIAL_TRAIT_SIBERYS_DRAGONMARK_OF_STORM" />
+		</rules>
+	</element>
+
+	<element name="Siberys Dragonmark of Warding" type="Racial Trait" source="Exploring Eberron" id="ID_EXE_RACIAL_TRAIT_SIBERYS_DRAGONMARK_OF_WARDING">
+		<requirements>ID_WOTC_ERLW_DRAGONMARK_MARK_OF_WARDING</requirements>
+		<compendium display="false" />
+		<description>
+			<p>You have advantage on Intelligence (Investigation) checks and ability checks made with thieves’ tools.</p>
+			<p class="indent">You can cast <i>Mordenkainen’s private sanctum</i> or <i>forbiddance</i> without a spell slot or material components. Once you cast either spell this way, you must finish a long rest before you can do so again. Intelligence is your spellcasting ability for these spells. <i>Forbiddance</i> cast this way covers at most 900 square feet of floor and reaches 30 feet high.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 229</i></p>
+			<div class="reference"><div element="ID_PHB_SPELL_MORDENKAINENS_PRIVATE_SANCTUM" /><div element="ID_PHB_SPELL_FORBIDDANCE" /></div>
+		</description>
+		<sheet usage="1/Long Rest">
+			<description>Cast Mordenkainen’s private sanctum or forbiddance without a spell slot or material components (Intelligence). Forbiddance cast this way covers at most 900 square feet of floor and reaches 30 feet high. You have advantage on Intelligence (Investigation) checks and ability checks made with thieves’ tools. [EXE]</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_PHB_SPELL_MORDENKAINENS_PRIVATE_SANCTUM" />
+			<grant type="Spell" id="ID_PHB_SPELL_FORBIDDANCE" />
+			<stat name="investigation:passive" value="5" bonus="advantage" />
+		</rules>
+	</element>
+
+	<element name="Siberys Dragonmark of Warding" type="Magic Item" source="Exploring Eberron" id="ID_EXE_MAGIC_ITEM_SIBERYS_DRAGONMARK_OF_WARDING">
+		<description>
+			<p>A supernatural gift for a character who already has the Mark of Warding: your dragonmark has grown into a Siberys mark. You can only develop the Siberys version of the mark you already bear.</p>
+			<div element="ID_EXE_RACIAL_TRAIT_SIBERYS_DRAGONMARK_OF_WARDING" />
+			<p><i>Source: Exploring Eberron, PDF p. 229</i></p>
+		</description>
+		<setters>
+			<set name="keywords">dragonmark, siberys</set>
+			<set name="category">Supernatural Gifts</set>
+			<set name="type">Supernatural Gift</set>
+			<set name="slot">gift</set>
+		</setters>
+		<rules>
+			<grant type="Racial Trait" id="ID_EXE_RACIAL_TRAIT_SIBERYS_DRAGONMARK_OF_WARDING" />
+		</rules>
+	</element>
+
+	<element name="Siberys Dragonmark of Warding (Unmarked Character)" type="Magic Item" source="Exploring Eberron" id="ID_EXE_MAGIC_ITEM_SIBERYS_DRAGONMARK_OF_WARDING_UNMARKED">
+		<description>
+			<p>A supernatural gift for a character who had no dragonmark: a Siberys Mark of Warding appears on you without warning. You must share a race with the mark’s other bearers (dwarf), unless the DM decides otherwise.</p>
+			<div element="ID_EXE_RACIAL_TRAIT_SIBERYS_DRAGONMARK_OF_WARDING" />
+			<p class="indent"><b><i>Dragonmark Focus Items.</i></b> You can attune to and use magic items that require the Mark of Warding.</p>
+			<p class="indent"><b><i>Spells of the Mark.</i></b> If you have the Spellcasting or Pact Magic feature, the spells on the Mark of Warding Spells table in <i>Eberron: Rising from the Last War</i> are added to your class’s spell list. You gain none of the marked race’s other traits.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 229</i></p>
+		</description>
+		<setters>
+			<set name="keywords">dragonmark, siberys</set>
+			<set name="category">Supernatural Gifts</set>
+			<set name="type">Supernatural Gift</set>
+			<set name="slot">gift</set>
+		</setters>
+		<rules>
+			<grant type="Dragonmark" id="ID_WOTC_ERLW_DRAGONMARK_MARK_OF_WARDING" />
+			<grant type="Racial Trait" id="ID_WOTC_ERLW_RACIAL_TRAIT_MARK_OF_WARDING_SPELLS_OF_THE_MARK" />
+			<grant type="Racial Trait" id="ID_EXE_RACIAL_TRAIT_SIBERYS_DRAGONMARK_OF_WARDING" />
+		</rules>
+	</element>
+</elements>

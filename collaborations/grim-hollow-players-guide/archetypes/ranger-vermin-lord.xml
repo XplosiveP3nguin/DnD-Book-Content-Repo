@@ -1,0 +1,191 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Vermin Lord</name>
+		<description>Personal-use content for Grim Hollow: The Players Guide. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Vermin Lord" type="Archetype" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_RANGER_VERMIN_LORD">
+		<supports>Ranger Archetype, Ranger Conclave</supports>
+		<description>
+			<p class="flavor">People look away from the sewers and the slums. Your army lives there.</p>
+			<div element="ID_GHPG_ARCHETYPE_FEATURE_RANGER_VERMIN_LORD_VERMIN_LORD_MAGIC" />
+			<div element="ID_GHPG_ARCHETYPE_FEATURE_RANGER_VERMIN_LORD_VERMINKIN" />
+			<div element="ID_GHPG_ARCHETYPE_FEATURE_RANGER_VERMIN_LORD_SEPTIC_STRIKES" />
+			<div element="ID_GHPG_ARCHETYPE_FEATURE_RANGER_VERMIN_LORD_FILTH_AND_FORTITUDE" />
+			<div element="ID_GHPG_ARCHETYPE_FEATURE_RANGER_VERMIN_LORD_INFECTIOUS_SPREAD" />
+			<div element="ID_GHPG_ARCHETYPE_FEATURE_RANGER_VERMIN_LORD_STRENGTH_OF_THE_SWARM" />
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 64</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_GHPG_ARCHETYPE_FEATURE_RANGER_VERMIN_LORD_VERMIN_LORD_MAGIC" level="3" />
+			<grant type="Archetype Feature" id="ID_GHPG_ARCHETYPE_FEATURE_RANGER_VERMIN_LORD_VERMINKIN" level="3" />
+			<grant type="Archetype Feature" id="ID_GHPG_ARCHETYPE_FEATURE_RANGER_VERMIN_LORD_SEPTIC_STRIKES" level="3" />
+			<grant type="Archetype Feature" id="ID_GHPG_ARCHETYPE_FEATURE_RANGER_VERMIN_LORD_FILTH_AND_FORTITUDE" level="7" />
+			<grant type="Archetype Feature" id="ID_GHPG_ARCHETYPE_FEATURE_RANGER_VERMIN_LORD_INFECTIOUS_SPREAD" level="11" />
+			<grant type="Archetype Feature" id="ID_GHPG_ARCHETYPE_FEATURE_RANGER_VERMIN_LORD_STRENGTH_OF_THE_SWARM" level="15" />
+		</rules>
+	</element>
+
+	<element name="Vermin Lord Magic" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_RANGER_VERMIN_LORD_VERMIN_LORD_MAGIC">
+		<description>
+			<p>You learn these spells at the ranger levels shown. They are ranger spells for you and don’t count against your spells known.</p>
+			<table><thead><tr><td>Ranger Level</td><td>Spell</td></tr></thead><tr><td>3</td><td><i>Consumption</i></td></tr><tr><td>5</td><td><i>Animal Messenger</i></td></tr><tr><td>9</td><td><i>Flash Fever</i></td></tr><tr><td>13</td><td><i>Freedom of Movement</i></td></tr><tr><td>17</td><td><i>Contagion</i></td></tr></table>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 64</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Spell" id="ID_GHPG_SPELL_CONSUMPTION" level="3" spellcasting="Ranger" />
+			<grant type="Spell" id="ID_PHB_SPELL_ANIMAL_MESSENGER" level="5" spellcasting="Ranger" />
+			<grant type="Spell" id="ID_GHPG_SPELL_FLASH_FEVER" level="9" spellcasting="Ranger" />
+			<grant type="Spell" id="ID_PHB_SPELL_FREEDOM_OF_MOVEMENT" level="13" spellcasting="Ranger" />
+			<grant type="Spell" id="ID_PHB_SPELL_CONTAGION" level="17" spellcasting="Ranger" />
+		</rules>
+	</element>
+
+	<element name="Verminkin" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_RANGER_VERMIN_LORD_VERMINKIN">
+		<description>
+			<p>You can understand and speak with vermin: mice, rats and other rodents, as the DM decides.</p>
+			<p class="indent">As an action, you can spend a spell slot to summon <i>swarms of vermin</i>, two per level of the slot, each in a space you can see within 30 feet. From your next turn, they act on your initiative. They obey your spoken commands (no action) and Dodge if given none. They scatter after 10 minutes, or when you use this feature to summon more.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 65</i></p>
+		</description>
+		<sheet action="Action">
+			<description>Spend a spell slot to summon two swarms of vermin per slot level within 30 ft. for 10 minutes. They act on your initiative from your next turn, obey your spoken commands (no action), and otherwise Dodge. You can talk with rodents. [GHPG]</description>
+		</sheet>
+		<rules>
+			<select type="Companion" name="Swarm of Vermin" supports="ID_GHPG_COMPANION_SWARM_OF_VERMIN" optional="true" />
+		</rules>
+	</element>
+
+	<element name="Septic Strikes" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_RANGER_VERMIN_LORD_SEPTIC_STRIKES">
+		<description>
+			<p>As a bonus action, choose any number of creatures within 60 feet of you that a weapon attack from you or your swarms has damaged this turn. Each takes 1d4 necrotic damage.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 65</i></p>
+		</description>
+		<sheet action="Bonus Action">
+			<description>Any number of creatures within 60 ft. that you or your swarms damaged with a weapon attack this turn take 1d4 necrotic damage. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Filth and Fortitude" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_RANGER_VERMIN_LORD_FILTH_AND_FORTITUDE">
+		<description>
+			<p>You are immune to disease, and you gain proficiency in Constitution saving throws.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 65</i></p>
+		</description>
+		<sheet>
+			<description>You are immune to disease. [GHPG]</description>
+		</sheet>
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_SAVINGTHROW_CONSTITUTION" />
+		</rules>
+	</element>
+
+	<element name="Infectious Spread" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_RANGER_VERMIN_LORD_INFECTIOUS_SPREAD">
+		<description>
+			<p>When you use Septic Strikes, each creature that takes its damage must succeed on a Constitution save against your ranger spell save DC or be poisoned until the start of your next turn. You can do this a number of times equal to your Wisdom modifier (at least once), regaining all uses after a long rest.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 65</i></p>
+		</description>
+		<sheet usage="{{infectious spread:uses}}/Long Rest">
+			<description>Creatures damaged by Septic Strikes make a DC {{ranger:spellcasting:dc}} Constitution save or are poisoned until the start of your next turn. [GHPG]</description>
+		</sheet>
+		<rules>
+			<stat name="infectious spread:uses" value="1" bonus="base" />
+			<stat name="infectious spread:uses" value="wisdom:modifier" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Strength of the Swarm" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_RANGER_VERMIN_LORD_STRENGTH_OF_THE_SWARM">
+		<description>
+			<p>When you take damage with one or more of your summoned swarms within 5 feet, you can use your reaction to have one of them take the damage instead.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 65</i></p>
+		</description>
+		<sheet action="Reaction">
+			<description>When you take damage, one of your swarms within 5 ft. takes it instead. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Swarm of Vermin" type="Companion" source="Grim Hollow: The Players Guide" id="ID_GHPG_COMPANION_SWARM_OF_VERMIN">
+		<compendium display="false" />
+		<description>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 65</i></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">swarm of Tiny beasts</set>
+			<set name="alignment">unaligned</set>
+			<set name="ac">9 + PB (natural armor)</set>
+			<set name="hp">9 + five times your ranger level</set>
+			<set name="speed">30 ft., climb 30 ft.</set>
+			<set name="strength">9</set>
+			<set name="dexterity">13</set>
+			<set name="constitution">12</set>
+			<set name="intelligence">2</set>
+			<set name="wisdom">10</set>
+			<set name="charisma">5</set>
+			<set name="saves">Dex +1 plus PB, Con +1 plus PB</set>
+			<set name="skills">Acrobatics +1 plus PB, Perception +0 plus PB, Stealth +1 plus PB</set>
+			<set name="resistances">bludgeoning, piercing, slashing</set>
+			<set name="conditionImmunities">charmed, frightened, grappled, paralyzed, petrified, prone, restrained, stunned</set>
+			<set name="senses">darkvision 30 ft., passive Perception 10 + PB</set>
+			<set name="languages">—</set>
+			<set name="challenge">—</set>
+			<set name="traits">ID_GHPG_COMPANION_TRAIT_SWARM_OF_VERMIN_KEEN_SMELL,ID_GHPG_COMPANION_TRAIT_SWARM_OF_VERMIN_SWARM</set>
+			<set name="actions">ID_GHPG_COMPANION_ACTION_SWARM_OF_VERMIN_BITES</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="9" />
+			<stat name="companion:ac" value="proficiency" />
+			<stat name="companion:hp:max" value="9" bonus="base" />
+			<stat name="companion:hp:max" value="level:ranger" />
+			<stat name="companion:hp:max" value="level:ranger" />
+			<stat name="companion:hp:max" value="level:ranger" />
+			<stat name="companion:hp:max" value="level:ranger" />
+			<stat name="companion:hp:max" value="level:ranger" />
+			<stat name="companion:speed" value="30" bonus="base" />
+			<stat name="companion:speed:climb" value="30" bonus="base" />
+			<stat name="companion:proficiency" value="proficiency" bonus="base" />
+			<stat name="companion:proficiency" value="-2" bonus="base companion PB removal" />
+			<stat name="companion:dexterity:save:proficiency" value="companion:proficiency" bonus="base" />
+			<stat name="companion:constitution:save:proficiency" value="companion:proficiency" bonus="base" />
+			<stat name="companion:acrobatics:proficiency" value="companion:proficiency" bonus="base" />
+			<stat name="companion:perception:proficiency" value="companion:proficiency" bonus="base" />
+			<stat name="companion:stealth:proficiency" value="companion:proficiency" bonus="base" />
+			<grant type="Companion Trait" id="ID_GHPG_COMPANION_TRAIT_SWARM_OF_VERMIN_KEEN_SMELL" />
+			<grant type="Companion Trait" id="ID_GHPG_COMPANION_TRAIT_SWARM_OF_VERMIN_SWARM" />
+		</rules>
+	</element>
+
+	<element name="Keen Smell" type="Companion Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_COMPANION_TRAIT_SWARM_OF_VERMIN_KEEN_SMELL">
+		<compendium display="false" />
+		<description>
+			<p>The swarm has advantage on Wisdom (Perception) checks that rely on smell.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 65</i></p>
+		</description>
+		<sheet>
+			<description>The swarm has advantage on Wisdom (Perception) checks that rely on smell. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Swarm" type="Companion Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_COMPANION_TRAIT_SWARM_OF_VERMIN_SWARM">
+		<compendium display="false" />
+		<description>
+			<p>The swarm can share a space with other creatures, and it can pass through any gap big enough for a Tiny beast.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 65</i></p>
+		</description>
+		<sheet>
+			<description>The swarm can share a space with other creatures, and it can pass through any gap big enough for a Tiny beast. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Bites" type="Companion Action" source="Grim Hollow: The Players Guide" id="ID_GHPG_COMPANION_ACTION_SWARM_OF_VERMIN_BITES">
+		<compendium display="false" />
+		<description>
+			<p>Melee Weapon Attack: your spell attack modifier to hit, reach 0 ft., one target in the swarm’s space. Hit: 2d6 + 1 piercing damage.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 65</i></p>
+		</description>
+		<sheet>
+			<description>Melee Weapon Attack: your spell attack modifier to hit, reach 0 ft., one target in the swarm’s space. Hit: 2d6 + 1 piercing damage. [GHPG]</description>
+		</sheet>
+	</element>
+</elements>

@@ -1,0 +1,560 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Wild Talent Feats</name>
+		<description>Personal-use content for Unearthed Arcana 2025: Psion. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Atmokinesis" type="Feat" source="Unearthed Arcana 2025: Psion" id="ID_UA25PSI_FEAT_ATMOKINESIS">
+		<supports>Wild Talent</supports>
+		<requirements>!(ID_UA25PSI_FEAT_BIOKINESIS||ID_UA25PSI_FEAT_CLAIRSENTIENCE||ID_UA25PSI_FEAT_CRYOKINESIS||ID_UA25PSI_FEAT_EMPATH||ID_UA25PSI_FEAT_FLESH_MORPHER||ID_UA25PSI_FEAT_MIND_WHISPERER||ID_UA25PSI_FEAT_PSI_TRICKSTER||ID_UA25PSI_FEAT_PSYKINETICIST||ID_UA25PSI_FEAT_PYROKINESIS)||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Can’t Have Another Wild Talent Feat</prerequisite>
+		<description>
+			<p class="flavor">Wild Talent Feat (Prerequisite: Can’t Have Another Wild Talent Feat)</p>
+			<p class="indent">You gain the following benefits.</p>
+			<p class="indent"><b><i>Lightning Jolt.</i></b> Once per turn when you deal Bludgeoning, Piercing, Slashing, or Psychic damage with a spell you cast or an attack roll that hits, you can make it Lightning damage instead.</p>
+			<p class="indent"><b><i>Psionic Talent.</i></b> You know <i>Shocking Grasp</i>. You always have <i>Fog Cloud</i> prepared and can cast it once per Long Rest without a slot, as well as with slots you have. From character level 3, the same goes for <i>Gust of Wind</i>. You cast these spells without Verbal or Material components. Choose Intelligence, Wisdom, or Charisma as your spellcasting ability for them.</p>
+			<p><i>Source: Unearthed Arcana 2025: Psion, “The Psion” (first draft, May 2025), PDF p. 11</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_SHOCKING_GRASP" /><div element="ID_WOTC_PHB24_SPELL_FOG_CLOUD" /><div element="ID_WOTC_PHB24_SPELL_GUST_OF_WIND" /></div>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Feat Feature" name="Spellcasting Ability (Atmokinesis)" supports="ID_UA25PSI_FEAT_FEATURE_ATMOKINESIS_INTELLIGENCE|ID_UA25PSI_FEAT_FEATURE_ATMOKINESIS_WISDOM|ID_UA25PSI_FEAT_FEATURE_ATMOKINESIS_CHARISMA" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SHOCKING_GRASP" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_FOG_CLOUD" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_GUST_OF_WIND" requirements="[character:3]" />
+		</rules>
+	</element>
+
+	<element name="Intelligence" type="Feat Feature" source="Unearthed Arcana 2025: Psion" id="ID_UA25PSI_FEAT_FEATURE_ATMOKINESIS_INTELLIGENCE">
+		<compendium display="false" />
+		<description>
+			<p>Intelligence is your spellcasting ability for this feat’s spells.</p>
+			<p><i>Source: Unearthed Arcana 2025: Psion, “The Psion” (first draft, May 2025), PDF p. 11</i></p>
+		</description>
+		<sheet alt="Atmokinesis">
+			<description>Once per turn, turn Bludgeoning, Piercing, Slashing, or Psychic damage from your spell or attack into Lightning. Cast Fog Cloud once per Long Rest without a slot. This feat’s spells use Intelligence and need no Verbal or Material components. [UA25PSI]</description>
+			<description level="3">Once per turn, turn Bludgeoning, Piercing, Slashing, or Psychic damage from your spell or attack into Lightning. Cast Fog Cloud and Gust of Wind once each per Long Rest without a slot. This feat’s spells use Intelligence and need no Verbal or Material components. [UA25PSI]</description>
+		</sheet>
+	</element>
+
+	<element name="Wisdom" type="Feat Feature" source="Unearthed Arcana 2025: Psion" id="ID_UA25PSI_FEAT_FEATURE_ATMOKINESIS_WISDOM">
+		<compendium display="false" />
+		<description>
+			<p>Wisdom is your spellcasting ability for this feat’s spells.</p>
+			<p><i>Source: Unearthed Arcana 2025: Psion, “The Psion” (first draft, May 2025), PDF p. 11</i></p>
+		</description>
+		<sheet alt="Atmokinesis">
+			<description>Once per turn, turn Bludgeoning, Piercing, Slashing, or Psychic damage from your spell or attack into Lightning. Cast Fog Cloud once per Long Rest without a slot. This feat’s spells use Wisdom and need no Verbal or Material components. [UA25PSI]</description>
+			<description level="3">Once per turn, turn Bludgeoning, Piercing, Slashing, or Psychic damage from your spell or attack into Lightning. Cast Fog Cloud and Gust of Wind once each per Long Rest without a slot. This feat’s spells use Wisdom and need no Verbal or Material components. [UA25PSI]</description>
+		</sheet>
+	</element>
+
+	<element name="Charisma" type="Feat Feature" source="Unearthed Arcana 2025: Psion" id="ID_UA25PSI_FEAT_FEATURE_ATMOKINESIS_CHARISMA">
+		<compendium display="false" />
+		<description>
+			<p>Charisma is your spellcasting ability for this feat’s spells.</p>
+			<p><i>Source: Unearthed Arcana 2025: Psion, “The Psion” (first draft, May 2025), PDF p. 11</i></p>
+		</description>
+		<sheet alt="Atmokinesis">
+			<description>Once per turn, turn Bludgeoning, Piercing, Slashing, or Psychic damage from your spell or attack into Lightning. Cast Fog Cloud once per Long Rest without a slot. This feat’s spells use Charisma and need no Verbal or Material components. [UA25PSI]</description>
+			<description level="3">Once per turn, turn Bludgeoning, Piercing, Slashing, or Psychic damage from your spell or attack into Lightning. Cast Fog Cloud and Gust of Wind once each per Long Rest without a slot. This feat’s spells use Charisma and need no Verbal or Material components. [UA25PSI]</description>
+		</sheet>
+	</element>
+
+	<element name="Biokinesis" type="Feat" source="Unearthed Arcana 2025: Psion" id="ID_UA25PSI_FEAT_BIOKINESIS">
+		<supports>Wild Talent</supports>
+		<requirements>!(ID_UA25PSI_FEAT_ATMOKINESIS||ID_UA25PSI_FEAT_CLAIRSENTIENCE||ID_UA25PSI_FEAT_CRYOKINESIS||ID_UA25PSI_FEAT_EMPATH||ID_UA25PSI_FEAT_FLESH_MORPHER||ID_UA25PSI_FEAT_MIND_WHISPERER||ID_UA25PSI_FEAT_PSI_TRICKSTER||ID_UA25PSI_FEAT_PSYKINETICIST||ID_UA25PSI_FEAT_PYROKINESIS)||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Can’t Have Another Wild Talent Feat</prerequisite>
+		<description>
+			<p class="flavor">Wild Talent Feat (Prerequisite: Can’t Have Another Wild Talent Feat)</p>
+			<p class="indent">You gain the following benefits.</p>
+			<p class="indent"><b><i>Bend Life Energy.</i></b> When a spell you cast restores Hit Points to a creature, you can add 1d4 to the total. You can do this a number of times equal to your Proficiency Bonus per Long Rest.</p>
+			<p class="indent"><b><i>Psionic Talent.</i></b> You know <i>Spare the Dying</i>. You always have <i>Healing Word</i> prepared and can cast it once per Long Rest without a slot, as well as with slots you have. From character level 3, the same goes for <i>Arcane Vigor</i>. You cast these spells without Verbal or Material components. Choose Intelligence, Wisdom, or Charisma as your spellcasting ability for them.</p>
+			<p><i>Source: Unearthed Arcana 2025: Psion, “The Psion” (first draft, May 2025), PDF p. 12</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_SPARE_THE_DYING" /><div element="ID_WOTC_PHB24_SPELL_HEALING_WORD" /><div element="ID_WOTC_PHB24_SPELL_ARCANE_VIGOR" /></div>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Feat Feature" name="Spellcasting Ability (Biokinesis)" supports="ID_UA25PSI_FEAT_FEATURE_BIOKINESIS_INTELLIGENCE|ID_UA25PSI_FEAT_FEATURE_BIOKINESIS_WISDOM|ID_UA25PSI_FEAT_FEATURE_BIOKINESIS_CHARISMA" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SPARE_THE_DYING" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_HEALING_WORD" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_ARCANE_VIGOR" requirements="[character:3]" />
+		</rules>
+	</element>
+
+	<element name="Intelligence" type="Feat Feature" source="Unearthed Arcana 2025: Psion" id="ID_UA25PSI_FEAT_FEATURE_BIOKINESIS_INTELLIGENCE">
+		<compendium display="false" />
+		<description>
+			<p>Intelligence is your spellcasting ability for this feat’s spells.</p>
+			<p><i>Source: Unearthed Arcana 2025: Psion, “The Psion” (first draft, May 2025), PDF p. 12</i></p>
+		</description>
+		<sheet alt="Biokinesis" usage="{{proficiency}}/Long Rest">
+			<description>When a spell you cast restores HP to a creature, add 1d4. Cast Healing Word once per Long Rest without a slot. This feat’s spells use Intelligence and need no Verbal or Material components. [UA25PSI]</description>
+			<description level="3">When a spell you cast restores HP to a creature, add 1d4. Cast Healing Word and Arcane Vigor once each per Long Rest without a slot. This feat’s spells use Intelligence and need no Verbal or Material components. [UA25PSI]</description>
+		</sheet>
+	</element>
+
+	<element name="Wisdom" type="Feat Feature" source="Unearthed Arcana 2025: Psion" id="ID_UA25PSI_FEAT_FEATURE_BIOKINESIS_WISDOM">
+		<compendium display="false" />
+		<description>
+			<p>Wisdom is your spellcasting ability for this feat’s spells.</p>
+			<p><i>Source: Unearthed Arcana 2025: Psion, “The Psion” (first draft, May 2025), PDF p. 12</i></p>
+		</description>
+		<sheet alt="Biokinesis" usage="{{proficiency}}/Long Rest">
+			<description>When a spell you cast restores HP to a creature, add 1d4. Cast Healing Word once per Long Rest without a slot. This feat’s spells use Wisdom and need no Verbal or Material components. [UA25PSI]</description>
+			<description level="3">When a spell you cast restores HP to a creature, add 1d4. Cast Healing Word and Arcane Vigor once each per Long Rest without a slot. This feat’s spells use Wisdom and need no Verbal or Material components. [UA25PSI]</description>
+		</sheet>
+	</element>
+
+	<element name="Charisma" type="Feat Feature" source="Unearthed Arcana 2025: Psion" id="ID_UA25PSI_FEAT_FEATURE_BIOKINESIS_CHARISMA">
+		<compendium display="false" />
+		<description>
+			<p>Charisma is your spellcasting ability for this feat’s spells.</p>
+			<p><i>Source: Unearthed Arcana 2025: Psion, “The Psion” (first draft, May 2025), PDF p. 12</i></p>
+		</description>
+		<sheet alt="Biokinesis" usage="{{proficiency}}/Long Rest">
+			<description>When a spell you cast restores HP to a creature, add 1d4. Cast Healing Word once per Long Rest without a slot. This feat’s spells use Charisma and need no Verbal or Material components. [UA25PSI]</description>
+			<description level="3">When a spell you cast restores HP to a creature, add 1d4. Cast Healing Word and Arcane Vigor once each per Long Rest without a slot. This feat’s spells use Charisma and need no Verbal or Material components. [UA25PSI]</description>
+		</sheet>
+	</element>
+
+	<element name="Clairsentience" type="Feat" source="Unearthed Arcana 2025: Psion" id="ID_UA25PSI_FEAT_CLAIRSENTIENCE">
+		<supports>Wild Talent</supports>
+		<requirements>!(ID_UA25PSI_FEAT_ATMOKINESIS||ID_UA25PSI_FEAT_BIOKINESIS||ID_UA25PSI_FEAT_CRYOKINESIS||ID_UA25PSI_FEAT_EMPATH||ID_UA25PSI_FEAT_FLESH_MORPHER||ID_UA25PSI_FEAT_MIND_WHISPERER||ID_UA25PSI_FEAT_PSI_TRICKSTER||ID_UA25PSI_FEAT_PSYKINETICIST||ID_UA25PSI_FEAT_PYROKINESIS)||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Can’t Have Another Wild Talent Feat</prerequisite>
+		<description>
+			<p class="flavor">Wild Talent Feat (Prerequisite: Can’t Have Another Wild Talent Feat)</p>
+			<p class="indent">You gain the following benefits.</p>
+			<p class="indent"><b><i>Minor Foreknowledge.</i></b> When you take the Search action, you can give yourself Advantage on its ability check. You can do this a number of times equal to your Proficiency Bonus per Long Rest.</p>
+			<p class="indent"><b><i>Psionic Talent.</i></b> You know <i>Guidance</i>. You always have <i>Detect Evil and Good</i> prepared and can cast it once per Long Rest without a slot, as well as with slots you have. From character level 3, the same goes for <i>See Invisibility</i>. You cast these spells without Verbal or Material components. Choose Intelligence, Wisdom, or Charisma as your spellcasting ability for them.</p>
+			<p><i>Source: Unearthed Arcana 2025: Psion, “The Psion” (first draft, May 2025), PDF p. 12</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_GUIDANCE" /><div element="ID_WOTC_PHB24_SPELL_DETECT_EVIL_AND_GOOD" /><div element="ID_WOTC_PHB24_SPELL_SEE_INVISIBILITY" /></div>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Feat Feature" name="Spellcasting Ability (Clairsentience)" supports="ID_UA25PSI_FEAT_FEATURE_CLAIRSENTIENCE_INTELLIGENCE|ID_UA25PSI_FEAT_FEATURE_CLAIRSENTIENCE_WISDOM|ID_UA25PSI_FEAT_FEATURE_CLAIRSENTIENCE_CHARISMA" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_GUIDANCE" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_DETECT_EVIL_AND_GOOD" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SEE_INVISIBILITY" requirements="[character:3]" />
+		</rules>
+	</element>
+
+	<element name="Intelligence" type="Feat Feature" source="Unearthed Arcana 2025: Psion" id="ID_UA25PSI_FEAT_FEATURE_CLAIRSENTIENCE_INTELLIGENCE">
+		<compendium display="false" />
+		<description>
+			<p>Intelligence is your spellcasting ability for this feat’s spells.</p>
+			<p><i>Source: Unearthed Arcana 2025: Psion, “The Psion” (first draft, May 2025), PDF p. 12</i></p>
+		</description>
+		<sheet alt="Clairsentience" usage="{{proficiency}}/Long Rest">
+			<description>Give yourself Advantage on an ability check made as part of the Search action. Cast Detect Evil and Good once per Long Rest without a slot. This feat’s spells use Intelligence and need no Verbal or Material components. [UA25PSI]</description>
+			<description level="3">Give yourself Advantage on an ability check made as part of the Search action. Cast Detect Evil and Good and See Invisibility once each per Long Rest without a slot. This feat’s spells use Intelligence and need no Verbal or Material components. [UA25PSI]</description>
+		</sheet>
+	</element>
+
+	<element name="Wisdom" type="Feat Feature" source="Unearthed Arcana 2025: Psion" id="ID_UA25PSI_FEAT_FEATURE_CLAIRSENTIENCE_WISDOM">
+		<compendium display="false" />
+		<description>
+			<p>Wisdom is your spellcasting ability for this feat’s spells.</p>
+			<p><i>Source: Unearthed Arcana 2025: Psion, “The Psion” (first draft, May 2025), PDF p. 12</i></p>
+		</description>
+		<sheet alt="Clairsentience" usage="{{proficiency}}/Long Rest">
+			<description>Give yourself Advantage on an ability check made as part of the Search action. Cast Detect Evil and Good once per Long Rest without a slot. This feat’s spells use Wisdom and need no Verbal or Material components. [UA25PSI]</description>
+			<description level="3">Give yourself Advantage on an ability check made as part of the Search action. Cast Detect Evil and Good and See Invisibility once each per Long Rest without a slot. This feat’s spells use Wisdom and need no Verbal or Material components. [UA25PSI]</description>
+		</sheet>
+	</element>
+
+	<element name="Charisma" type="Feat Feature" source="Unearthed Arcana 2025: Psion" id="ID_UA25PSI_FEAT_FEATURE_CLAIRSENTIENCE_CHARISMA">
+		<compendium display="false" />
+		<description>
+			<p>Charisma is your spellcasting ability for this feat’s spells.</p>
+			<p><i>Source: Unearthed Arcana 2025: Psion, “The Psion” (first draft, May 2025), PDF p. 12</i></p>
+		</description>
+		<sheet alt="Clairsentience" usage="{{proficiency}}/Long Rest">
+			<description>Give yourself Advantage on an ability check made as part of the Search action. Cast Detect Evil and Good once per Long Rest without a slot. This feat’s spells use Charisma and need no Verbal or Material components. [UA25PSI]</description>
+			<description level="3">Give yourself Advantage on an ability check made as part of the Search action. Cast Detect Evil and Good and See Invisibility once each per Long Rest without a slot. This feat’s spells use Charisma and need no Verbal or Material components. [UA25PSI]</description>
+		</sheet>
+	</element>
+
+	<element name="Cryokinesis" type="Feat" source="Unearthed Arcana 2025: Psion" id="ID_UA25PSI_FEAT_CRYOKINESIS">
+		<supports>Wild Talent</supports>
+		<requirements>!(ID_UA25PSI_FEAT_ATMOKINESIS||ID_UA25PSI_FEAT_BIOKINESIS||ID_UA25PSI_FEAT_CLAIRSENTIENCE||ID_UA25PSI_FEAT_EMPATH||ID_UA25PSI_FEAT_FLESH_MORPHER||ID_UA25PSI_FEAT_MIND_WHISPERER||ID_UA25PSI_FEAT_PSI_TRICKSTER||ID_UA25PSI_FEAT_PSYKINETICIST||ID_UA25PSI_FEAT_PYROKINESIS)||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Can’t Have Another Wild Talent Feat</prerequisite>
+		<description>
+			<p class="flavor">Wild Talent Feat (Prerequisite: Can’t Have Another Wild Talent Feat)</p>
+			<p class="indent">You gain the following benefits.</p>
+			<p class="indent"><b><i>Ice Manipulation.</i></b> Once per turn when you deal Bludgeoning, Piercing, Slashing, or Psychic damage with a spell you cast or an attack roll that hits, you can make it Cold damage instead.</p>
+			<p class="indent"><b><i>Psionic Talent.</i></b> You know <i>Ray of Frost</i>. You always have <i>Armor of Agathys</i> and <i>Ice Knife</i> prepared and can cast each once per Long Rest without a slot, as well as with slots you have. You cast these spells without Verbal or Material components. Choose Intelligence, Wisdom, or Charisma as your spellcasting ability for them.</p>
+			<p><i>Source: Unearthed Arcana 2025: Psion, “The Psion” (first draft, May 2025), PDF p. 12</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_RAY_OF_FROST" /><div element="ID_WOTC_PHB24_SPELL_ARMOR_OF_AGATHYS" /><div element="ID_WOTC_PHB24_SPELL_ICE_KNIFE" /></div>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Feat Feature" name="Spellcasting Ability (Cryokinesis)" supports="ID_UA25PSI_FEAT_FEATURE_CRYOKINESIS_INTELLIGENCE|ID_UA25PSI_FEAT_FEATURE_CRYOKINESIS_WISDOM|ID_UA25PSI_FEAT_FEATURE_CRYOKINESIS_CHARISMA" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_RAY_OF_FROST" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_ARMOR_OF_AGATHYS" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_ICE_KNIFE" />
+		</rules>
+	</element>
+
+	<element name="Intelligence" type="Feat Feature" source="Unearthed Arcana 2025: Psion" id="ID_UA25PSI_FEAT_FEATURE_CRYOKINESIS_INTELLIGENCE">
+		<compendium display="false" />
+		<description>
+			<p>Intelligence is your spellcasting ability for this feat’s spells.</p>
+			<p><i>Source: Unearthed Arcana 2025: Psion, “The Psion” (first draft, May 2025), PDF p. 12</i></p>
+		</description>
+		<sheet alt="Cryokinesis">
+			<description>Once per turn, turn Bludgeoning, Piercing, Slashing, or Psychic damage from your spell or attack into Cold. Cast Armor of Agathys and Ice Knife once each per Long Rest without a slot. This feat’s spells use Intelligence and need no Verbal or Material components. [UA25PSI]</description>
+		</sheet>
+	</element>
+
+	<element name="Wisdom" type="Feat Feature" source="Unearthed Arcana 2025: Psion" id="ID_UA25PSI_FEAT_FEATURE_CRYOKINESIS_WISDOM">
+		<compendium display="false" />
+		<description>
+			<p>Wisdom is your spellcasting ability for this feat’s spells.</p>
+			<p><i>Source: Unearthed Arcana 2025: Psion, “The Psion” (first draft, May 2025), PDF p. 12</i></p>
+		</description>
+		<sheet alt="Cryokinesis">
+			<description>Once per turn, turn Bludgeoning, Piercing, Slashing, or Psychic damage from your spell or attack into Cold. Cast Armor of Agathys and Ice Knife once each per Long Rest without a slot. This feat’s spells use Wisdom and need no Verbal or Material components. [UA25PSI]</description>
+		</sheet>
+	</element>
+
+	<element name="Charisma" type="Feat Feature" source="Unearthed Arcana 2025: Psion" id="ID_UA25PSI_FEAT_FEATURE_CRYOKINESIS_CHARISMA">
+		<compendium display="false" />
+		<description>
+			<p>Charisma is your spellcasting ability for this feat’s spells.</p>
+			<p><i>Source: Unearthed Arcana 2025: Psion, “The Psion” (first draft, May 2025), PDF p. 12</i></p>
+		</description>
+		<sheet alt="Cryokinesis">
+			<description>Once per turn, turn Bludgeoning, Piercing, Slashing, or Psychic damage from your spell or attack into Cold. Cast Armor of Agathys and Ice Knife once each per Long Rest without a slot. This feat’s spells use Charisma and need no Verbal or Material components. [UA25PSI]</description>
+		</sheet>
+	</element>
+
+	<element name="Empath" type="Feat" source="Unearthed Arcana 2025: Psion" id="ID_UA25PSI_FEAT_EMPATH">
+		<supports>Wild Talent</supports>
+		<requirements>!(ID_UA25PSI_FEAT_ATMOKINESIS||ID_UA25PSI_FEAT_BIOKINESIS||ID_UA25PSI_FEAT_CLAIRSENTIENCE||ID_UA25PSI_FEAT_CRYOKINESIS||ID_UA25PSI_FEAT_FLESH_MORPHER||ID_UA25PSI_FEAT_MIND_WHISPERER||ID_UA25PSI_FEAT_PSI_TRICKSTER||ID_UA25PSI_FEAT_PSYKINETICIST||ID_UA25PSI_FEAT_PYROKINESIS)||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Can’t Have Another Wild Talent Feat</prerequisite>
+		<description>
+			<p class="flavor">Wild Talent Feat (Prerequisite: Can’t Have Another Wild Talent Feat)</p>
+			<p class="indent">You gain the following benefits.</p>
+			<p class="indent"><b><i>Emotional Sense.</i></b> When you take the Influence action, you can give yourself Advantage on its ability check. You can do this a number of times equal to your Proficiency Bonus per Long Rest.</p>
+			<p class="indent"><b><i>Psionic Talent.</i></b> You always have <i>Charm Person</i> prepared and can cast it once per Long Rest without a slot, as well as with slots you have. From character level 3, the same goes for <i>Calm Emotions</i>. You cast these spells without Verbal components. Choose Intelligence, Wisdom, or Charisma as your spellcasting ability for them.</p>
+			<p><i>Source: Unearthed Arcana 2025: Psion, “The Psion” (first draft, May 2025), PDF p. 12</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_CHARM_PERSON" /><div element="ID_WOTC_PHB24_SPELL_CALM_EMOTIONS" /></div>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Feat Feature" name="Spellcasting Ability (Empath)" supports="ID_UA25PSI_FEAT_FEATURE_EMPATH_INTELLIGENCE|ID_UA25PSI_FEAT_FEATURE_EMPATH_WISDOM|ID_UA25PSI_FEAT_FEATURE_EMPATH_CHARISMA" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_CHARM_PERSON" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_CALM_EMOTIONS" requirements="[character:3]" />
+		</rules>
+	</element>
+
+	<element name="Intelligence" type="Feat Feature" source="Unearthed Arcana 2025: Psion" id="ID_UA25PSI_FEAT_FEATURE_EMPATH_INTELLIGENCE">
+		<compendium display="false" />
+		<description>
+			<p>Intelligence is your spellcasting ability for this feat’s spells.</p>
+			<p><i>Source: Unearthed Arcana 2025: Psion, “The Psion” (first draft, May 2025), PDF p. 12</i></p>
+		</description>
+		<sheet alt="Empath" usage="{{proficiency}}/Long Rest">
+			<description>Give yourself Advantage on an ability check made as part of the Influence action. Cast Charm Person once per Long Rest without a slot. This feat’s spells use Intelligence and need no Verbal components. [UA25PSI]</description>
+			<description level="3">Give yourself Advantage on an ability check made as part of the Influence action. Cast Charm Person and Calm Emotions once each per Long Rest without a slot. This feat’s spells use Intelligence and need no Verbal components. [UA25PSI]</description>
+		</sheet>
+	</element>
+
+	<element name="Wisdom" type="Feat Feature" source="Unearthed Arcana 2025: Psion" id="ID_UA25PSI_FEAT_FEATURE_EMPATH_WISDOM">
+		<compendium display="false" />
+		<description>
+			<p>Wisdom is your spellcasting ability for this feat’s spells.</p>
+			<p><i>Source: Unearthed Arcana 2025: Psion, “The Psion” (first draft, May 2025), PDF p. 12</i></p>
+		</description>
+		<sheet alt="Empath" usage="{{proficiency}}/Long Rest">
+			<description>Give yourself Advantage on an ability check made as part of the Influence action. Cast Charm Person once per Long Rest without a slot. This feat’s spells use Wisdom and need no Verbal components. [UA25PSI]</description>
+			<description level="3">Give yourself Advantage on an ability check made as part of the Influence action. Cast Charm Person and Calm Emotions once each per Long Rest without a slot. This feat’s spells use Wisdom and need no Verbal components. [UA25PSI]</description>
+		</sheet>
+	</element>
+
+	<element name="Charisma" type="Feat Feature" source="Unearthed Arcana 2025: Psion" id="ID_UA25PSI_FEAT_FEATURE_EMPATH_CHARISMA">
+		<compendium display="false" />
+		<description>
+			<p>Charisma is your spellcasting ability for this feat’s spells.</p>
+			<p><i>Source: Unearthed Arcana 2025: Psion, “The Psion” (first draft, May 2025), PDF p. 12</i></p>
+		</description>
+		<sheet alt="Empath" usage="{{proficiency}}/Long Rest">
+			<description>Give yourself Advantage on an ability check made as part of the Influence action. Cast Charm Person once per Long Rest without a slot. This feat’s spells use Charisma and need no Verbal components. [UA25PSI]</description>
+			<description level="3">Give yourself Advantage on an ability check made as part of the Influence action. Cast Charm Person and Calm Emotions once each per Long Rest without a slot. This feat’s spells use Charisma and need no Verbal components. [UA25PSI]</description>
+		</sheet>
+	</element>
+
+	<element name="Flesh Morpher" type="Feat" source="Unearthed Arcana 2025: Psion" id="ID_UA25PSI_FEAT_FLESH_MORPHER">
+		<supports>Wild Talent</supports>
+		<requirements>!(ID_UA25PSI_FEAT_ATMOKINESIS||ID_UA25PSI_FEAT_BIOKINESIS||ID_UA25PSI_FEAT_CLAIRSENTIENCE||ID_UA25PSI_FEAT_CRYOKINESIS||ID_UA25PSI_FEAT_EMPATH||ID_UA25PSI_FEAT_MIND_WHISPERER||ID_UA25PSI_FEAT_PSI_TRICKSTER||ID_UA25PSI_FEAT_PSYKINETICIST||ID_UA25PSI_FEAT_PYROKINESIS)||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Can’t Have Another Wild Talent Feat</prerequisite>
+		<description>
+			<p class="flavor">Wild Talent Feat (Prerequisite: Can’t Have Another Wild Talent Feat)</p>
+			<p class="indent">You gain the following benefits.</p>
+			<p class="indent"><b><i>Flexible Flesh.</i></b> When you make a Dexterity (Acrobatics or Sleight of Hand) check, you can add your Intelligence modifier (minimum +1). You can do this a number of times equal to your Proficiency Bonus per Long Rest.</p>
+			<p class="indent"><b><i>Psionic Talent.</i></b> You always have <i>Longstrider</i> prepared and can cast it once per Long Rest without a slot, as well as with slots you have. From character level 3, the same goes for <i>Alter Self</i>. You cast these spells without Verbal components. Choose Intelligence, Wisdom, or Charisma as your spellcasting ability for them.</p>
+			<p><i>Source: Unearthed Arcana 2025: Psion, “The Psion” (first draft, May 2025), PDF p. 13</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_LONGSTRIDER" /><div element="ID_WOTC_PHB24_SPELL_ALTER_SELF" /></div>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Feat Feature" name="Spellcasting Ability (Flesh Morpher)" supports="ID_UA25PSI_FEAT_FEATURE_FLESH_MORPHER_INTELLIGENCE|ID_UA25PSI_FEAT_FEATURE_FLESH_MORPHER_WISDOM|ID_UA25PSI_FEAT_FEATURE_FLESH_MORPHER_CHARISMA" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_LONGSTRIDER" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_ALTER_SELF" requirements="[character:3]" />
+		</rules>
+	</element>
+
+	<element name="Intelligence" type="Feat Feature" source="Unearthed Arcana 2025: Psion" id="ID_UA25PSI_FEAT_FEATURE_FLESH_MORPHER_INTELLIGENCE">
+		<compendium display="false" />
+		<description>
+			<p>Intelligence is your spellcasting ability for this feat’s spells.</p>
+			<p><i>Source: Unearthed Arcana 2025: Psion, “The Psion” (first draft, May 2025), PDF p. 13</i></p>
+		</description>
+		<sheet alt="Flesh Morpher" usage="{{proficiency}}/Long Rest">
+			<description>Add {{intelligence:modifier}} (minimum +1) to a Dexterity (Acrobatics or Sleight of Hand) check. Cast Longstrider once per Long Rest without a slot. This feat’s spells use Intelligence and need no Verbal components. [UA25PSI]</description>
+			<description level="3">Add {{intelligence:modifier}} (minimum +1) to a Dexterity (Acrobatics or Sleight of Hand) check. Cast Longstrider and Alter Self once each per Long Rest without a slot. This feat’s spells use Intelligence and need no Verbal components. [UA25PSI]</description>
+		</sheet>
+	</element>
+
+	<element name="Wisdom" type="Feat Feature" source="Unearthed Arcana 2025: Psion" id="ID_UA25PSI_FEAT_FEATURE_FLESH_MORPHER_WISDOM">
+		<compendium display="false" />
+		<description>
+			<p>Wisdom is your spellcasting ability for this feat’s spells.</p>
+			<p><i>Source: Unearthed Arcana 2025: Psion, “The Psion” (first draft, May 2025), PDF p. 13</i></p>
+		</description>
+		<sheet alt="Flesh Morpher" usage="{{proficiency}}/Long Rest">
+			<description>Add {{intelligence:modifier}} (minimum +1) to a Dexterity (Acrobatics or Sleight of Hand) check. Cast Longstrider once per Long Rest without a slot. This feat’s spells use Wisdom and need no Verbal components. [UA25PSI]</description>
+			<description level="3">Add {{intelligence:modifier}} (minimum +1) to a Dexterity (Acrobatics or Sleight of Hand) check. Cast Longstrider and Alter Self once each per Long Rest without a slot. This feat’s spells use Wisdom and need no Verbal components. [UA25PSI]</description>
+		</sheet>
+	</element>
+
+	<element name="Charisma" type="Feat Feature" source="Unearthed Arcana 2025: Psion" id="ID_UA25PSI_FEAT_FEATURE_FLESH_MORPHER_CHARISMA">
+		<compendium display="false" />
+		<description>
+			<p>Charisma is your spellcasting ability for this feat’s spells.</p>
+			<p><i>Source: Unearthed Arcana 2025: Psion, “The Psion” (first draft, May 2025), PDF p. 13</i></p>
+		</description>
+		<sheet alt="Flesh Morpher" usage="{{proficiency}}/Long Rest">
+			<description>Add {{intelligence:modifier}} (minimum +1) to a Dexterity (Acrobatics or Sleight of Hand) check. Cast Longstrider once per Long Rest without a slot. This feat’s spells use Charisma and need no Verbal components. [UA25PSI]</description>
+			<description level="3">Add {{intelligence:modifier}} (minimum +1) to a Dexterity (Acrobatics or Sleight of Hand) check. Cast Longstrider and Alter Self once each per Long Rest without a slot. This feat’s spells use Charisma and need no Verbal components. [UA25PSI]</description>
+		</sheet>
+	</element>
+
+	<element name="Mind Whisperer" type="Feat" source="Unearthed Arcana 2025: Psion" id="ID_UA25PSI_FEAT_MIND_WHISPERER">
+		<supports>Wild Talent</supports>
+		<requirements>!(ID_UA25PSI_FEAT_ATMOKINESIS||ID_UA25PSI_FEAT_BIOKINESIS||ID_UA25PSI_FEAT_CLAIRSENTIENCE||ID_UA25PSI_FEAT_CRYOKINESIS||ID_UA25PSI_FEAT_EMPATH||ID_UA25PSI_FEAT_FLESH_MORPHER||ID_UA25PSI_FEAT_PSI_TRICKSTER||ID_UA25PSI_FEAT_PSYKINETICIST||ID_UA25PSI_FEAT_PYROKINESIS)||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Can’t Have Another Wild Talent Feat</prerequisite>
+		<description>
+			<p class="flavor">Wild Talent Feat (Prerequisite: Can’t Have Another Wild Talent Feat)</p>
+			<p class="indent">You gain the following benefits.</p>
+			<p class="indent"><b><i>Limited Telepathy.</i></b> As a Magic action, you link minds with one creature you can see within 120 feet. For 1 hour, the two of you can speak telepathically while within 120 feet of each other, as long as each uses a language the other knows. This recharges on a Short or Long Rest.</p>
+			<p class="indent"><b><i>Psionic Talent.</i></b> You know <i>Mind Sliver</i>. You always have <i>Dissonant Whispers</i> prepared and can cast it once per Long Rest without a slot, as well as with slots you have. You cast these spells without Verbal or Material components. Choose Intelligence, Wisdom, or Charisma as your spellcasting ability for them.</p>
+			<p><i>Source: Unearthed Arcana 2025: Psion, “The Psion” (first draft, May 2025), PDF p. 13</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_MIND_SLIVER" /><div element="ID_WOTC_PHB24_SPELL_DISSONANT_WHISPERS" /></div>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Feat Feature" name="Spellcasting Ability (Mind Whisperer)" supports="ID_UA25PSI_FEAT_FEATURE_MIND_WHISPERER_INTELLIGENCE|ID_UA25PSI_FEAT_FEATURE_MIND_WHISPERER_WISDOM|ID_UA25PSI_FEAT_FEATURE_MIND_WHISPERER_CHARISMA" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_MIND_SLIVER" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_DISSONANT_WHISPERS" />
+		</rules>
+	</element>
+
+	<element name="Intelligence" type="Feat Feature" source="Unearthed Arcana 2025: Psion" id="ID_UA25PSI_FEAT_FEATURE_MIND_WHISPERER_INTELLIGENCE">
+		<compendium display="false" />
+		<description>
+			<p>Intelligence is your spellcasting ability for this feat’s spells.</p>
+			<p><i>Source: Unearthed Arcana 2025: Psion, “The Psion” (first draft, May 2025), PDF p. 13</i></p>
+		</description>
+		<sheet alt="Mind Whisperer" usage="1/Short Rest">
+			<description>Magic action (once per Short or Long Rest): share telepathy with one creature you can see within 120 ft. for 1 hour, while within 120 ft. of each other. Cast Dissonant Whispers once per Long Rest without a slot. This feat’s spells use Intelligence and need no Verbal or Material components. [UA25PSI]</description>
+		</sheet>
+	</element>
+
+	<element name="Wisdom" type="Feat Feature" source="Unearthed Arcana 2025: Psion" id="ID_UA25PSI_FEAT_FEATURE_MIND_WHISPERER_WISDOM">
+		<compendium display="false" />
+		<description>
+			<p>Wisdom is your spellcasting ability for this feat’s spells.</p>
+			<p><i>Source: Unearthed Arcana 2025: Psion, “The Psion” (first draft, May 2025), PDF p. 13</i></p>
+		</description>
+		<sheet alt="Mind Whisperer" usage="1/Short Rest">
+			<description>Magic action (once per Short or Long Rest): share telepathy with one creature you can see within 120 ft. for 1 hour, while within 120 ft. of each other. Cast Dissonant Whispers once per Long Rest without a slot. This feat’s spells use Wisdom and need no Verbal or Material components. [UA25PSI]</description>
+		</sheet>
+	</element>
+
+	<element name="Charisma" type="Feat Feature" source="Unearthed Arcana 2025: Psion" id="ID_UA25PSI_FEAT_FEATURE_MIND_WHISPERER_CHARISMA">
+		<compendium display="false" />
+		<description>
+			<p>Charisma is your spellcasting ability for this feat’s spells.</p>
+			<p><i>Source: Unearthed Arcana 2025: Psion, “The Psion” (first draft, May 2025), PDF p. 13</i></p>
+		</description>
+		<sheet alt="Mind Whisperer" usage="1/Short Rest">
+			<description>Magic action (once per Short or Long Rest): share telepathy with one creature you can see within 120 ft. for 1 hour, while within 120 ft. of each other. Cast Dissonant Whispers once per Long Rest without a slot. This feat’s spells use Charisma and need no Verbal or Material components. [UA25PSI]</description>
+		</sheet>
+	</element>
+
+	<element name="Psi Trickster" type="Feat" source="Unearthed Arcana 2025: Psion" id="ID_UA25PSI_FEAT_PSI_TRICKSTER">
+		<supports>Wild Talent</supports>
+		<requirements>!(ID_UA25PSI_FEAT_ATMOKINESIS||ID_UA25PSI_FEAT_BIOKINESIS||ID_UA25PSI_FEAT_CLAIRSENTIENCE||ID_UA25PSI_FEAT_CRYOKINESIS||ID_UA25PSI_FEAT_EMPATH||ID_UA25PSI_FEAT_FLESH_MORPHER||ID_UA25PSI_FEAT_MIND_WHISPERER||ID_UA25PSI_FEAT_PSYKINETICIST||ID_UA25PSI_FEAT_PYROKINESIS)||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Can’t Have Another Wild Talent Feat</prerequisite>
+		<description>
+			<p class="flavor">Wild Talent Feat (Prerequisite: Can’t Have Another Wild Talent Feat)</p>
+			<p class="indent">You gain the following benefits.</p>
+			<p class="indent"><b><i>Cunning Mind.</i></b> When you make a Charisma (Deception or Persuasion) check, you can add your Intelligence modifier (minimum +1). You can do this a number of times equal to your Proficiency Bonus per Long Rest.</p>
+			<p class="indent"><b><i>Psionic Talent.</i></b> You know <i>Minor Illusion</i>. You always have <i>Disguise Self</i> prepared and can cast it once per Long Rest without a slot, as well as with slots you have. You cast these spells without Verbal or Material components. Choose Intelligence, Wisdom, or Charisma as your spellcasting ability for them.</p>
+			<p><i>Source: Unearthed Arcana 2025: Psion, “The Psion” (first draft, May 2025), PDF p. 13</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_MINOR_ILLUSION" /><div element="ID_WOTC_PHB24_SPELL_DISGUISE_SELF" /></div>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Feat Feature" name="Spellcasting Ability (Psi Trickster)" supports="ID_UA25PSI_FEAT_FEATURE_PSI_TRICKSTER_INTELLIGENCE|ID_UA25PSI_FEAT_FEATURE_PSI_TRICKSTER_WISDOM|ID_UA25PSI_FEAT_FEATURE_PSI_TRICKSTER_CHARISMA" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_MINOR_ILLUSION" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_DISGUISE_SELF" />
+		</rules>
+	</element>
+
+	<element name="Intelligence" type="Feat Feature" source="Unearthed Arcana 2025: Psion" id="ID_UA25PSI_FEAT_FEATURE_PSI_TRICKSTER_INTELLIGENCE">
+		<compendium display="false" />
+		<description>
+			<p>Intelligence is your spellcasting ability for this feat’s spells.</p>
+			<p><i>Source: Unearthed Arcana 2025: Psion, “The Psion” (first draft, May 2025), PDF p. 13</i></p>
+		</description>
+		<sheet alt="Psi Trickster" usage="{{proficiency}}/Long Rest">
+			<description>Add {{intelligence:modifier}} (minimum +1) to a Charisma (Deception or Persuasion) check. Cast Disguise Self once per Long Rest without a slot. This feat’s spells use Intelligence and need no Verbal or Material components. [UA25PSI]</description>
+		</sheet>
+	</element>
+
+	<element name="Wisdom" type="Feat Feature" source="Unearthed Arcana 2025: Psion" id="ID_UA25PSI_FEAT_FEATURE_PSI_TRICKSTER_WISDOM">
+		<compendium display="false" />
+		<description>
+			<p>Wisdom is your spellcasting ability for this feat’s spells.</p>
+			<p><i>Source: Unearthed Arcana 2025: Psion, “The Psion” (first draft, May 2025), PDF p. 13</i></p>
+		</description>
+		<sheet alt="Psi Trickster" usage="{{proficiency}}/Long Rest">
+			<description>Add {{intelligence:modifier}} (minimum +1) to a Charisma (Deception or Persuasion) check. Cast Disguise Self once per Long Rest without a slot. This feat’s spells use Wisdom and need no Verbal or Material components. [UA25PSI]</description>
+		</sheet>
+	</element>
+
+	<element name="Charisma" type="Feat Feature" source="Unearthed Arcana 2025: Psion" id="ID_UA25PSI_FEAT_FEATURE_PSI_TRICKSTER_CHARISMA">
+		<compendium display="false" />
+		<description>
+			<p>Charisma is your spellcasting ability for this feat’s spells.</p>
+			<p><i>Source: Unearthed Arcana 2025: Psion, “The Psion” (first draft, May 2025), PDF p. 13</i></p>
+		</description>
+		<sheet alt="Psi Trickster" usage="{{proficiency}}/Long Rest">
+			<description>Add {{intelligence:modifier}} (minimum +1) to a Charisma (Deception or Persuasion) check. Cast Disguise Self once per Long Rest without a slot. This feat’s spells use Charisma and need no Verbal or Material components. [UA25PSI]</description>
+		</sheet>
+	</element>
+
+	<element name="Psykineticist" type="Feat" source="Unearthed Arcana 2025: Psion" id="ID_UA25PSI_FEAT_PSYKINETICIST">
+		<supports>Wild Talent</supports>
+		<requirements>!(ID_UA25PSI_FEAT_ATMOKINESIS||ID_UA25PSI_FEAT_BIOKINESIS||ID_UA25PSI_FEAT_CLAIRSENTIENCE||ID_UA25PSI_FEAT_CRYOKINESIS||ID_UA25PSI_FEAT_EMPATH||ID_UA25PSI_FEAT_FLESH_MORPHER||ID_UA25PSI_FEAT_MIND_WHISPERER||ID_UA25PSI_FEAT_PSI_TRICKSTER||ID_UA25PSI_FEAT_PYROKINESIS)||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Can’t Have Another Wild Talent Feat</prerequisite>
+		<description>
+			<p class="flavor">Wild Talent Feat (Prerequisite: Can’t Have Another Wild Talent Feat)</p>
+			<p class="indent">You gain the following benefits.</p>
+			<p class="indent"><b><i>Psi Boost.</i></b> When you Dash, you can raise your Speed by 10 feet until your next turn starts. You can do this a number of times equal to your Proficiency Bonus per Long Rest.</p>
+			<p class="indent"><b><i>Psionic Talent.</i></b> You know <i>Telekinetic Fling</i>. You always have <i>Thunderwave</i> prepared and can cast it once per Long Rest without a slot, as well as with slots you have. You cast these spells without Verbal components. Choose Intelligence, Wisdom, or Charisma as your spellcasting ability for them.</p>
+			<p><i>Source: Unearthed Arcana 2025: Psion, “The Psion” (first draft, May 2025), PDF p. 13</i></p>
+			<div class="reference"><div element="ID_UA25PSI_SPELL_TELEKINETIC_FLING" /><div element="ID_WOTC_PHB24_SPELL_THUNDERWAVE" /></div>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Feat Feature" name="Spellcasting Ability (Psykineticist)" supports="ID_UA25PSI_FEAT_FEATURE_PSYKINETICIST_INTELLIGENCE|ID_UA25PSI_FEAT_FEATURE_PSYKINETICIST_WISDOM|ID_UA25PSI_FEAT_FEATURE_PSYKINETICIST_CHARISMA" />
+			<grant type="Spell" id="ID_UA25PSI_SPELL_TELEKINETIC_FLING" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_THUNDERWAVE" />
+		</rules>
+	</element>
+
+	<element name="Intelligence" type="Feat Feature" source="Unearthed Arcana 2025: Psion" id="ID_UA25PSI_FEAT_FEATURE_PSYKINETICIST_INTELLIGENCE">
+		<compendium display="false" />
+		<description>
+			<p>Intelligence is your spellcasting ability for this feat’s spells.</p>
+			<p><i>Source: Unearthed Arcana 2025: Psion, “The Psion” (first draft, May 2025), PDF p. 13</i></p>
+		</description>
+		<sheet alt="Psykineticist" usage="{{proficiency}}/Long Rest">
+			<description>When you take the Dash action, gain +10 ft. Speed until the start of your next turn. Cast Thunderwave once per Long Rest without a slot. This feat’s spells use Intelligence and need no Verbal components. [UA25PSI]</description>
+		</sheet>
+	</element>
+
+	<element name="Wisdom" type="Feat Feature" source="Unearthed Arcana 2025: Psion" id="ID_UA25PSI_FEAT_FEATURE_PSYKINETICIST_WISDOM">
+		<compendium display="false" />
+		<description>
+			<p>Wisdom is your spellcasting ability for this feat’s spells.</p>
+			<p><i>Source: Unearthed Arcana 2025: Psion, “The Psion” (first draft, May 2025), PDF p. 13</i></p>
+		</description>
+		<sheet alt="Psykineticist" usage="{{proficiency}}/Long Rest">
+			<description>When you take the Dash action, gain +10 ft. Speed until the start of your next turn. Cast Thunderwave once per Long Rest without a slot. This feat’s spells use Wisdom and need no Verbal components. [UA25PSI]</description>
+		</sheet>
+	</element>
+
+	<element name="Charisma" type="Feat Feature" source="Unearthed Arcana 2025: Psion" id="ID_UA25PSI_FEAT_FEATURE_PSYKINETICIST_CHARISMA">
+		<compendium display="false" />
+		<description>
+			<p>Charisma is your spellcasting ability for this feat’s spells.</p>
+			<p><i>Source: Unearthed Arcana 2025: Psion, “The Psion” (first draft, May 2025), PDF p. 13</i></p>
+		</description>
+		<sheet alt="Psykineticist" usage="{{proficiency}}/Long Rest">
+			<description>When you take the Dash action, gain +10 ft. Speed until the start of your next turn. Cast Thunderwave once per Long Rest without a slot. This feat’s spells use Charisma and need no Verbal components. [UA25PSI]</description>
+		</sheet>
+	</element>
+
+	<element name="Pyrokinesis" type="Feat" source="Unearthed Arcana 2025: Psion" id="ID_UA25PSI_FEAT_PYROKINESIS">
+		<supports>Wild Talent</supports>
+		<requirements>!(ID_UA25PSI_FEAT_ATMOKINESIS||ID_UA25PSI_FEAT_BIOKINESIS||ID_UA25PSI_FEAT_CLAIRSENTIENCE||ID_UA25PSI_FEAT_CRYOKINESIS||ID_UA25PSI_FEAT_EMPATH||ID_UA25PSI_FEAT_FLESH_MORPHER||ID_UA25PSI_FEAT_MIND_WHISPERER||ID_UA25PSI_FEAT_PSI_TRICKSTER||ID_UA25PSI_FEAT_PSYKINETICIST)||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Can’t Have Another Wild Talent Feat</prerequisite>
+		<description>
+			<p class="flavor">Wild Talent Feat (Prerequisite: Can’t Have Another Wild Talent Feat)</p>
+			<p class="indent">You gain the following benefits.</p>
+			<p class="indent"><b><i>Firestarter.</i></b> Once per turn when you deal Bludgeoning, Piercing, Slashing, or Psychic damage with a spell you cast or an attack roll that hits, you can make it Fire damage instead.</p>
+			<p class="indent"><b><i>Psionic Talent.</i></b> You know <i>Produce Flame</i>. You always have <i>Burning Hands</i> prepared and can cast it once per Long Rest without a slot, as well as with slots you have. From character level 3, the same goes for <i>Scorching Ray</i>. You cast these spells without Verbal or Material components. Choose Intelligence, Wisdom, or Charisma as your spellcasting ability for them.</p>
+			<p><i>Source: Unearthed Arcana 2025: Psion, “The Psion” (first draft, May 2025), PDF p. 13</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_PRODUCE_FLAME" /><div element="ID_WOTC_PHB24_SPELL_BURNING_HANDS" /><div element="ID_WOTC_PHB24_SPELL_SCORCHING_RAY" /></div>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Feat Feature" name="Spellcasting Ability (Pyrokinesis)" supports="ID_UA25PSI_FEAT_FEATURE_PYROKINESIS_INTELLIGENCE|ID_UA25PSI_FEAT_FEATURE_PYROKINESIS_WISDOM|ID_UA25PSI_FEAT_FEATURE_PYROKINESIS_CHARISMA" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_PRODUCE_FLAME" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_BURNING_HANDS" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SCORCHING_RAY" requirements="[character:3]" />
+		</rules>
+	</element>
+
+	<element name="Intelligence" type="Feat Feature" source="Unearthed Arcana 2025: Psion" id="ID_UA25PSI_FEAT_FEATURE_PYROKINESIS_INTELLIGENCE">
+		<compendium display="false" />
+		<description>
+			<p>Intelligence is your spellcasting ability for this feat’s spells.</p>
+			<p><i>Source: Unearthed Arcana 2025: Psion, “The Psion” (first draft, May 2025), PDF p. 13</i></p>
+		</description>
+		<sheet alt="Pyrokinesis">
+			<description>Once per turn, turn Bludgeoning, Piercing, Slashing, or Psychic damage from your spell or attack into Fire. Cast Burning Hands once per Long Rest without a slot. This feat’s spells use Intelligence and need no Verbal or Material components. [UA25PSI]</description>
+			<description level="3">Once per turn, turn Bludgeoning, Piercing, Slashing, or Psychic damage from your spell or attack into Fire. Cast Burning Hands and Scorching Ray once each per Long Rest without a slot. This feat’s spells use Intelligence and need no Verbal or Material components. [UA25PSI]</description>
+		</sheet>
+	</element>
+
+	<element name="Wisdom" type="Feat Feature" source="Unearthed Arcana 2025: Psion" id="ID_UA25PSI_FEAT_FEATURE_PYROKINESIS_WISDOM">
+		<compendium display="false" />
+		<description>
+			<p>Wisdom is your spellcasting ability for this feat’s spells.</p>
+			<p><i>Source: Unearthed Arcana 2025: Psion, “The Psion” (first draft, May 2025), PDF p. 13</i></p>
+		</description>
+		<sheet alt="Pyrokinesis">
+			<description>Once per turn, turn Bludgeoning, Piercing, Slashing, or Psychic damage from your spell or attack into Fire. Cast Burning Hands once per Long Rest without a slot. This feat’s spells use Wisdom and need no Verbal or Material components. [UA25PSI]</description>
+			<description level="3">Once per turn, turn Bludgeoning, Piercing, Slashing, or Psychic damage from your spell or attack into Fire. Cast Burning Hands and Scorching Ray once each per Long Rest without a slot. This feat’s spells use Wisdom and need no Verbal or Material components. [UA25PSI]</description>
+		</sheet>
+	</element>
+
+	<element name="Charisma" type="Feat Feature" source="Unearthed Arcana 2025: Psion" id="ID_UA25PSI_FEAT_FEATURE_PYROKINESIS_CHARISMA">
+		<compendium display="false" />
+		<description>
+			<p>Charisma is your spellcasting ability for this feat’s spells.</p>
+			<p><i>Source: Unearthed Arcana 2025: Psion, “The Psion” (first draft, May 2025), PDF p. 13</i></p>
+		</description>
+		<sheet alt="Pyrokinesis">
+			<description>Once per turn, turn Bludgeoning, Piercing, Slashing, or Psychic damage from your spell or attack into Fire. Cast Burning Hands once per Long Rest without a slot. This feat’s spells use Charisma and need no Verbal or Material components. [UA25PSI]</description>
+			<description level="3">Once per turn, turn Bludgeoning, Piercing, Slashing, or Psychic damage from your spell or attack into Fire. Cast Burning Hands and Scorching Ray once each per Long Rest without a slot. This feat’s spells use Charisma and need no Verbal or Material components. [UA25PSI]</description>
+		</sheet>
+	</element>
+</elements>

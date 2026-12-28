@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Aereni Elf</name>
+		<description>Personal-use content for Exploring Eberron. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Aereni Expertise" type="Racial Trait" source="Exploring Eberron" id="ID_EXE_RACIAL_TRAIT_AERENI_ELF_AERENI_EXPERTISE">
+		<description>
+			<p>Choose one skill or tool proficiency you have from your race, class or background. Your proficiency bonus is doubled for ability checks you make with it.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 210</i></p>
+		</description>
+		<sheet>
+			<description>Your proficiency bonus is doubled for checks with one skill or tool proficiency from your race, class or background. (If you chose a tool other than thieves’ tools, add this yourself.) [EXE]</description>
+		</sheet>
+		<rules>
+			<select type="Class Feature" name="Aereni Expertise" supports="Expertise" optional="true" />
+		</rules>
+	</element>
+
+	<element name="Cantrip" type="Racial Trait" source="Exploring Eberron" id="ID_EXE_RACIAL_TRAIT_AERENI_ELF_CANTRIP">
+		<description>
+			<p>You know one cantrip of your choice from the cleric or wizard spell list. Its spellcasting ability is Wisdom for a cleric cantrip or Intelligence for a wizard cantrip.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 210</i></p>
+		</description>
+		<sheet>
+			<description>You know one extra cantrip. (Spellcasting: Wisdom if cleric, Intelligence if wizard) [EXE]</description>
+		</sheet>
+		<rules>
+			<select type="Spell" name="Cantrip (Aereni Elf)" supports="0,(Cleric||Wizard)" />
+		</rules>
+	</element>
+
+	<element name="Aereni Elf" type="Sub Race" source="Exploring Eberron" id="ID_EXE_SUB_RACE_AERENI_ELF">
+		<supports>Elf</supports>
+		<description>
+			<p>An elf of Aerenal, raised among ancient magic and ancestor worship, who has spent a long youth perfecting one skill.</p>
+			<p class="indent">Uses the elf traits from the <i>Player’s Handbook</i>, plus the traits below.</p>
+			<p class="indent"><b><i>Ability Score Increase.</i></b> Your Intelligence or Wisdom score increases by 1 (your choice).</p>
+			<div element="ID_EXE_RACIAL_TRAIT_AERENI_ELF_AERENI_EXPERTISE" />
+			<div element="ID_EXE_RACIAL_TRAIT_AERENI_ELF_CANTRIP" />
+			<p><i>Source: Exploring Eberron, PDF p. 210</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Increase (Aereni Elf)" supports="ID_INTERNAL_ASI_INTELLIGENCE|ID_INTERNAL_ASI_WISDOM" requirements="!(ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI||ID_INTERNAL_GRANTS_BACKGROUND_ASI)" />
+			<select type="Ability Score Improvement" name="Custom Ability Score Improvement +1 (Aereni Elf)" supports="Custom Ability Score Increase 1" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI,!ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<grant type="Racial Trait" id="ID_EXE_RACIAL_TRAIT_AERENI_ELF_AERENI_EXPERTISE" />
+			<grant type="Racial Trait" id="ID_EXE_RACIAL_TRAIT_AERENI_ELF_CANTRIP" />
+		</rules>
+	</element>
+</elements>

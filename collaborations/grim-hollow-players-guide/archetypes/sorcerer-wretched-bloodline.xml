@@ -1,0 +1,803 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Wretched Bloodline</name>
+		<description>Personal-use content for Grim Hollow: The Players Guide. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Wretched Bloodline" type="Archetype" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_SORCERER_WRETCHED_BLOODLINE">
+		<supports>Sorcerous Origin</supports>
+		<description>
+			<p class="flavor">Your great-grandmother broke a promise to something immortal. You inherited the bill, and learned to charge others for it.</p>
+			<div element="ID_GHPG_ARCHETYPE_FEATURE_SORCERER_WRETCHED_BLOODLINE_BAD_LUCK_CHARM" />
+			<div element="ID_GHPG_ARCHETYPE_FEATURE_SORCERER_WRETCHED_BLOODLINE_BLOOD_TIES" />
+			<div element="ID_GHPG_ARCHETYPE_FEATURE_SORCERER_WRETCHED_BLOODLINE_WRETCHED_CURSE" />
+			<div element="ID_GHPG_ARCHETYPE_FEATURE_SORCERER_WRETCHED_BLOODLINE_SHARE_THE_BURDEN" />
+			<div element="ID_GHPG_ARCHETYPE_FEATURE_SORCERER_WRETCHED_BLOODLINE_TERRIFYING_VISAGE" />
+			<div element="ID_GHPG_ARCHETYPE_FEATURE_SORCERER_WRETCHED_BLOODLINE_VENGEFUL_SUMMONS" />
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 72</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_GHPG_ARCHETYPE_FEATURE_SORCERER_WRETCHED_BLOODLINE_BAD_LUCK_CHARM" level="1" />
+			<grant type="Archetype Feature" id="ID_GHPG_ARCHETYPE_FEATURE_SORCERER_WRETCHED_BLOODLINE_BLOOD_TIES" level="1" />
+			<grant type="Archetype Feature" id="ID_GHPG_ARCHETYPE_FEATURE_SORCERER_WRETCHED_BLOODLINE_WRETCHED_CURSE" level="1" />
+			<grant type="Archetype Feature" id="ID_GHPG_ARCHETYPE_FEATURE_SORCERER_WRETCHED_BLOODLINE_SHARE_THE_BURDEN" level="6" />
+			<grant type="Archetype Feature" id="ID_GHPG_ARCHETYPE_FEATURE_SORCERER_WRETCHED_BLOODLINE_TERRIFYING_VISAGE" level="14" />
+			<grant type="Archetype Feature" id="ID_GHPG_ARCHETYPE_FEATURE_SORCERER_WRETCHED_BLOODLINE_VENGEFUL_SUMMONS" level="18" />
+		</rules>
+	</element>
+
+	<element name="Bad Luck Charm" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_SORCERER_WRETCHED_BLOODLINE_BAD_LUCK_CHARM">
+		<description>
+			<p>As a bonus action, choose a creature you can see within 30 feet. It has disadvantage on the next ability check, attack roll or saving throw it makes. You can do this once per short or long rest, or again by spending 1 sorcery point.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 72</i></p>
+		</description>
+		<sheet action="Bonus Action" usage="1/Short Rest">
+			<description>A creature you can see within 30 ft. has disadvantage on its next ability check, attack roll or save. Spend 1 sorcery point to use this again. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Blood Ties" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_SORCERER_WRETCHED_BLOODLINE_BLOOD_TIES">
+		<description>
+			<p>You know <i>detect evil and good</i>, which is a sorcerer spell for you and doesn’t count against your spells known. You can cast it without a spell slot once per short or long rest.</p>
+			<p class="indent">Choose which kind of being cursed your ancestor: fey, fiend or undead. While you concentrate on <i>detect evil and good</i>, creatures of that type have disadvantage on attack rolls against you and can’t charm, frighten or possess you.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 72</i></p>
+			<div class="reference"><div element="ID_PHB_SPELL_DETECT_EVIL_AND_GOOD" /></div>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Spell" id="ID_PHB_SPELL_DETECT_EVIL_AND_GOOD" spellcasting="Sorcerer" />
+			<select type="Archetype Feature" name="Creature Type (Blood Ties)" supports="ID_GHPG_ARCHETYPE_FEATURE_SORCERER_WRETCHED_BLOODLINE_BLOOD_TIES_FEY|ID_GHPG_ARCHETYPE_FEATURE_SORCERER_WRETCHED_BLOODLINE_BLOOD_TIES_FIEND|ID_GHPG_ARCHETYPE_FEATURE_SORCERER_WRETCHED_BLOODLINE_BLOOD_TIES_UNDEAD" />
+		</rules>
+	</element>
+
+	<element name="Wretched Curse" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_SORCERER_WRETCHED_BLOODLINE_WRETCHED_CURSE">
+		<description>
+			<p>You bear the curse your ancestor earned by breaking a bargain. Choose Hulking, Nocturnal or Plaguebearer.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 73</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Archetype Feature" name="Wretched Curse" supports="ID_GHPG_ARCHETYPE_FEATURE_SORCERER_WRETCHED_BLOODLINE_CURSE_HULKING|ID_GHPG_ARCHETYPE_FEATURE_SORCERER_WRETCHED_BLOODLINE_CURSE_NOCTURNAL|ID_GHPG_ARCHETYPE_FEATURE_SORCERER_WRETCHED_BLOODLINE_CURSE_PLAGUEBEARER" />
+		</rules>
+	</element>
+
+	<element name="Share the Burden" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_SORCERER_WRETCHED_BLOODLINE_SHARE_THE_BURDEN">
+		<description>
+			<p>You learn <i>bestow curse</i>, which is a sorcerer spell for you and doesn’t count against your spells known. You can cast it for 3 sorcery points instead of a spell slot. If you do, its range is 60 feet and damage can’t break your concentration on it.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 73</i></p>
+			<div class="reference"><div element="ID_PHB_SPELL_BESTOW_CURSE" /></div>
+		</description>
+		<sheet usage="3 Sorcery Points">
+			<description>Cast bestow curse with a range of 60 ft. Taking damage can’t break your concentration on it. [GHPG]</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_PHB_SPELL_BESTOW_CURSE" spellcasting="Sorcerer" />
+		</rules>
+	</element>
+
+	<element name="Terrifying Visage" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_SORCERER_WRETCHED_BLOODLINE_TERRIFYING_VISAGE">
+		<description>
+			<p>As a bonus action, you take on the face of the being that cursed your line for 10 minutes. During that time, you can use an action on each of your turns to make each creature within 30 feet that can see you roll a Wisdom save against your sorcerer spell save DC. Those that fail are frightened of you until the end of your next turn.</p>
+			<p class="indent">You also gain a benefit based on your Blood Ties choice while the visage lasts:</p>
+			<ul><li><b><i>Fey.</i></b> You can teleport up to 30 feet in any direction as a bonus action.</li><li><b><i>Fiend.</i></b> You have resistance to cold and fire damage.</li><li><b><i>Undead.</i></b> When you take damage that isn’t radiant, you can use your reaction to reduce it by half your sorcerer level.</li></ul>
+			<p class="indent">You can’t use this again until you finish a long rest.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 73</i></p>
+		</description>
+		<sheet action="Bonus Action" usage="1/Long Rest">
+			<description>For 10 minutes, you can use an action each turn to make creatures within 30 ft. that can see you roll a DC {{sorcerer:spellcasting:dc}} Wisdom save or be frightened until the end of your next turn. You also gain your Blood Ties visage benefit. [GHPG]</description>
+		</sheet>
+		<rules>
+			<grant type="Archetype Feature" id="ID_GHPG_ARCHETYPE_FEATURE_SORCERER_WRETCHED_BLOODLINE_VISAGE_FEY_VISAGE" requirements="ID_GHPG_ARCHETYPE_FEATURE_SORCERER_WRETCHED_BLOODLINE_BLOOD_TIES_FEY" />
+			<grant type="Archetype Feature" id="ID_GHPG_ARCHETYPE_FEATURE_SORCERER_WRETCHED_BLOODLINE_VISAGE_FIEND_VISAGE" requirements="ID_GHPG_ARCHETYPE_FEATURE_SORCERER_WRETCHED_BLOODLINE_BLOOD_TIES_FIEND" />
+			<grant type="Archetype Feature" id="ID_GHPG_ARCHETYPE_FEATURE_SORCERER_WRETCHED_BLOODLINE_VISAGE_UNDEAD_VISAGE" requirements="ID_GHPG_ARCHETYPE_FEATURE_SORCERER_WRETCHED_BLOODLINE_BLOOD_TIES_UNDEAD" />
+		</rules>
+	</element>
+
+	<element name="Vengeful Summons" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_SORCERER_WRETCHED_BLOODLINE_VENGEFUL_SUMMONS">
+		<description>
+			<p>You can call a servant of your family’s tormentor. The choice depends on your Blood Ties: a lamia or troll (fey), a barbed devil or incubus/succubus (fiend), or a ghost or wraith (undead).</p>
+			<p class="indent">As an action, spend 5 sorcery points to summon it in an unoccupied space you can see within 60 feet. It vanishes after 10 minutes, when it drops to 0 hit points, or when you summon another.</p>
+			<p class="indent">It rolls its own initiative and takes its own turns. When you summon it and on each of your turns, you can tell it aloud what to do on its next turn (no action). Without a command, it attacks any creature within reach.</p>
+			<p class="indent">This creature isn’t printed in the book. Its statistics come from the System Reference Document 5.1 (CC BY 4.0).</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 73</i></p>
+		</description>
+		<sheet action="Action" usage="5 Sorcery Points">
+			<description>Summon your chosen servant in a space you can see within 60 ft. for 10 minutes. It rolls its own initiative. Command it aloud on each of your turns (no action); otherwise it attacks any creature in reach. [GHPG]</description>
+		</sheet>
+		<rules>
+			<select type="Companion" name="Vengeful Summons (Fey)" supports="ID_GHPG_COMPANION_VENGEFUL_LAMIA|ID_GHPG_COMPANION_VENGEFUL_TROLL" optional="true" requirements="ID_GHPG_ARCHETYPE_FEATURE_SORCERER_WRETCHED_BLOODLINE_BLOOD_TIES_FEY" />
+			<select type="Companion" name="Vengeful Summons (Fiend)" supports="ID_GHPG_COMPANION_VENGEFUL_BARBED_DEVIL|ID_GHPG_COMPANION_VENGEFUL_INCUBUS_SUCCUBUS" optional="true" requirements="ID_GHPG_ARCHETYPE_FEATURE_SORCERER_WRETCHED_BLOODLINE_BLOOD_TIES_FIEND" />
+			<select type="Companion" name="Vengeful Summons (Undead)" supports="ID_GHPG_COMPANION_VENGEFUL_GHOST|ID_GHPG_COMPANION_VENGEFUL_WRAITH" optional="true" requirements="ID_GHPG_ARCHETYPE_FEATURE_SORCERER_WRETCHED_BLOODLINE_BLOOD_TIES_UNDEAD" />
+		</rules>
+	</element>
+
+	<element name="Fey" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_SORCERER_WRETCHED_BLOODLINE_BLOOD_TIES_FEY">
+		<compendium display="false" />
+		<description>
+			<p>Fey cursed your ancestor. While you concentrate on <i>detect evil and good</i>, fey have disadvantage on attack rolls against you and can’t charm, frighten or possess you.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 72</i></p>
+		</description>
+		<sheet alt="Blood Ties (Fey)" usage="1/Short Rest">
+			<description>Cast detect evil and good without a slot. While you concentrate on it, fey have disadvantage on attacks against you and can’t charm, frighten or possess you. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Fiend" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_SORCERER_WRETCHED_BLOODLINE_BLOOD_TIES_FIEND">
+		<compendium display="false" />
+		<description>
+			<p>Fiends cursed your ancestor. While you concentrate on <i>detect evil and good</i>, fiends have disadvantage on attack rolls against you and can’t charm, frighten or possess you.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 72</i></p>
+		</description>
+		<sheet alt="Blood Ties (Fiend)" usage="1/Short Rest">
+			<description>Cast detect evil and good without a slot. While you concentrate on it, fiends have disadvantage on attacks against you and can’t charm, frighten or possess you. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Undead" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_SORCERER_WRETCHED_BLOODLINE_BLOOD_TIES_UNDEAD">
+		<compendium display="false" />
+		<description>
+			<p>Undead cursed your ancestor. While you concentrate on <i>detect evil and good</i>, undead have disadvantage on attack rolls against you and can’t charm, frighten or possess you.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 72</i></p>
+		</description>
+		<sheet alt="Blood Ties (Undead)" usage="1/Short Rest">
+			<description>Cast detect evil and good without a slot. While you concentrate on it, undead have disadvantage on attacks against you and can’t charm, frighten or possess you. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Hulking" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_SORCERER_WRETCHED_BLOODLINE_CURSE_HULKING">
+		<compendium display="false" />
+		<description>
+			<p>Your frame is massive. Your hit point maximum increases by 1, and by 1 more with each sorcerer level. You count as one size larger for carrying capacity and for what you can push, drag or lift. You have disadvantage on Dexterity (Stealth) checks to move quietly.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 73</i></p>
+		</description>
+		<sheet>
+			<description>Disadvantage on Dexterity (Stealth) checks to move quietly. You count as one size larger for carrying, pushing, dragging and lifting. [GHPG]</description>
+		</sheet>
+		<rules>
+			<stat name="hp" value="level:sorcerer" />
+			<grant type="Grants" id="ID_INTERNAL_GRANTS_WEIGHT_CAPACITY_COUNTS_AS_LARGER" />
+		</rules>
+	</element>
+
+	<element name="Nocturnal" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_SORCERER_WRETCHED_BLOODLINE_CURSE_NOCTURNAL">
+		<compendium display="false" />
+		<description>
+			<p>Daylight hates you. You have darkvision out to 120 feet and can see through magical darkness in that range. In sunlight, you have disadvantage on Wisdom (Perception) checks made to see.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 73</i></p>
+		</description>
+		<sheet>
+			<description>You see through magical darkness within your 120 ft. of darkvision. In sunlight, disadvantage on Wisdom (Perception) checks to see. [GHPG]</description>
+		</sheet>
+		<rules>
+			<grant type="Vision" id="ID_VISION_SUPERIORDARKVISION" />
+		</rules>
+	</element>
+
+	<element name="Plaguebearer" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_SORCERER_WRETCHED_BLOODLINE_CURSE_PLAGUEBEARER">
+		<compendium display="false" />
+		<description>
+			<p>You look like a walking plague. You are immune to disease and have resistance to necrotic damage. You have disadvantage on Charisma (Persuasion) checks against humanoids that aren’t blinded.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 73</i></p>
+		</description>
+		<sheet>
+			<description>Immune to disease. Disadvantage on Charisma (Persuasion) checks against humanoids that aren’t blinded. [GHPG]</description>
+		</sheet>
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_NECROTIC" />
+		</rules>
+	</element>
+
+	<element name="Fey Visage" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_SORCERER_WRETCHED_BLOODLINE_VISAGE_FEY_VISAGE">
+		<compendium display="false" />
+		<description>
+			<p>While your terrifying visage lasts, you can teleport up to 30 feet in any direction as a bonus action.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 73</i></p>
+		</description>
+		<sheet action="Bonus Action">
+			<description>While your visage lasts, teleport up to 30 ft. in any direction. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Fiend Visage" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_SORCERER_WRETCHED_BLOODLINE_VISAGE_FIEND_VISAGE">
+		<compendium display="false" />
+		<description>
+			<p>While your terrifying visage lasts, you have resistance to cold and fire damage.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 73</i></p>
+		</description>
+		<sheet>
+			<description>While your visage lasts, you have resistance to cold and fire damage. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Undead Visage" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_SORCERER_WRETCHED_BLOODLINE_VISAGE_UNDEAD_VISAGE">
+		<compendium display="false" />
+		<description>
+			<p>While your terrifying visage lasts, you can use your reaction when you take damage that isn’t radiant to reduce it by half your sorcerer level.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 73</i></p>
+		</description>
+		<sheet action="Reaction">
+			<description>While your visage lasts, reduce non-radiant damage you take by {{level:sorcerer:half}}. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Vengeful Lamia" type="Companion" source="Grim Hollow: The Players Guide" id="ID_GHPG_COMPANION_VENGEFUL_LAMIA">
+		<compendium display="false" />
+		<description>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 73</i></p>
+		</description>
+		<setters>
+			<set name="size">Large</set>
+			<set name="type">Monstrosity</set>
+			<set name="alignment">chaotic evil</set>
+			<set name="ac">13 (natural armor)</set>
+			<set name="hp">97 (13d10 + 26)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">16</set>
+			<set name="dexterity">13</set>
+			<set name="constitution">15</set>
+			<set name="intelligence">14</set>
+			<set name="wisdom">15</set>
+			<set name="charisma">16</set>
+			<set name="skills">Deception +7, Insight +4, Stealth +3</set>
+			<set name="senses">darkvision 60 ft., passive Perception 12</set>
+			<set name="languages">Abyssal, Common</set>
+			<set name="challenge">4</set>
+			<set name="traits">ID_GHPG_COMPANION_TRAIT_VENGEFUL_LAMIA_INNATE_SPELLCASTING</set>
+			<set name="actions">ID_GHPG_COMPANION_ACTION_VENGEFUL_LAMIA_MULTIATTACK,ID_GHPG_COMPANION_ACTION_VENGEFUL_LAMIA_CLAWS,ID_GHPG_COMPANION_ACTION_VENGEFUL_LAMIA_DAGGER,ID_GHPG_COMPANION_ACTION_VENGEFUL_LAMIA_INTOXICATING_TOUCH</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="13" bonus="base" />
+			<stat name="companion:hp:max" value="97" bonus="base" />
+			<stat name="companion:speed" value="30" bonus="base" />
+			<grant type="Companion Trait" id="ID_GHPG_COMPANION_TRAIT_VENGEFUL_LAMIA_INNATE_SPELLCASTING" />
+		</rules>
+	</element>
+
+	<element name="Innate Spellcasting" type="Companion Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_COMPANION_TRAIT_VENGEFUL_LAMIA_INNATE_SPELLCASTING">
+		<compendium display="false" />
+		<description>
+			<p>Charisma (save DC 13), no material components. At will: <i>disguise self</i> (any humanoid form), <i>major image</i>. 3/day each: <i>charm person</i>, <i>mirror image</i>, <i>scrying</i>, <i>suggestion</i>. 1/day: <i>geas</i>.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 73</i></p>
+		</description>
+		<sheet>
+			<description>Charisma (save DC 13), no material components. At will: disguise self (any humanoid form), major image. 3/day each: charm person, mirror image, scrying, suggestion. 1/day: geas. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Multiattack" type="Companion Action" source="Grim Hollow: The Players Guide" id="ID_GHPG_COMPANION_ACTION_VENGEFUL_LAMIA_MULTIATTACK">
+		<compendium display="false" />
+		<description>
+			<p>It makes two attacks: one with its claws and one with its dagger or Intoxicating Touch.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 73</i></p>
+		</description>
+		<sheet>
+			<description>It makes two attacks: one with its claws and one with its dagger or Intoxicating Touch. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Claws" type="Companion Action" source="Grim Hollow: The Players Guide" id="ID_GHPG_COMPANION_ACTION_VENGEFUL_LAMIA_CLAWS">
+		<compendium display="false" />
+		<description>
+			<p>Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 14 (2d10 + 3) slashing damage.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 73</i></p>
+		</description>
+		<sheet>
+			<description>Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 14 (2d10 + 3) slashing damage. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Dagger" type="Companion Action" source="Grim Hollow: The Players Guide" id="ID_GHPG_COMPANION_ACTION_VENGEFUL_LAMIA_DAGGER">
+		<compendium display="false" />
+		<description>
+			<p>Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 5 (1d4 + 3) piercing damage.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 73</i></p>
+		</description>
+		<sheet>
+			<description>Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 5 (1d4 + 3) piercing damage. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Intoxicating Touch" type="Companion Action" source="Grim Hollow: The Players Guide" id="ID_GHPG_COMPANION_ACTION_VENGEFUL_LAMIA_INTOXICATING_TOUCH">
+		<compendium display="false" />
+		<description>
+			<p>Melee Spell Attack: +5 to hit, reach 5 ft., one creature. Hit: the target is cursed for 1 hour, with disadvantage on Wisdom saves and all ability checks.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 73</i></p>
+		</description>
+		<sheet>
+			<description>Melee Spell Attack: +5 to hit, reach 5 ft., one creature. Hit: the target is cursed for 1 hour, with disadvantage on Wisdom saves and all ability checks. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Vengeful Troll" type="Companion" source="Grim Hollow: The Players Guide" id="ID_GHPG_COMPANION_VENGEFUL_TROLL">
+		<compendium display="false" />
+		<description>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 73</i></p>
+		</description>
+		<setters>
+			<set name="size">Large</set>
+			<set name="type">Giant</set>
+			<set name="alignment">chaotic evil</set>
+			<set name="ac">15 (natural armor)</set>
+			<set name="hp">84 (8d10 + 40)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">18</set>
+			<set name="dexterity">13</set>
+			<set name="constitution">20</set>
+			<set name="intelligence">7</set>
+			<set name="wisdom">9</set>
+			<set name="charisma">7</set>
+			<set name="skills">Perception +2</set>
+			<set name="senses">darkvision 60 ft., passive Perception 12</set>
+			<set name="languages">Giant</set>
+			<set name="challenge">5</set>
+			<set name="traits">ID_GHPG_COMPANION_TRAIT_VENGEFUL_TROLL_KEEN_SMELL,ID_GHPG_COMPANION_TRAIT_VENGEFUL_TROLL_REGENERATION</set>
+			<set name="actions">ID_GHPG_COMPANION_ACTION_VENGEFUL_TROLL_MULTIATTACK,ID_GHPG_COMPANION_ACTION_VENGEFUL_TROLL_BITE,ID_GHPG_COMPANION_ACTION_VENGEFUL_TROLL_CLAW</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="15" bonus="base" />
+			<stat name="companion:hp:max" value="84" bonus="base" />
+			<stat name="companion:speed" value="30" bonus="base" />
+			<grant type="Companion Trait" id="ID_GHPG_COMPANION_TRAIT_VENGEFUL_TROLL_KEEN_SMELL" />
+			<grant type="Companion Trait" id="ID_GHPG_COMPANION_TRAIT_VENGEFUL_TROLL_REGENERATION" />
+		</rules>
+	</element>
+
+	<element name="Keen Smell" type="Companion Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_COMPANION_TRAIT_VENGEFUL_TROLL_KEEN_SMELL">
+		<compendium display="false" />
+		<description>
+			<p>It has advantage on Wisdom (Perception) checks that rely on smell.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 73</i></p>
+		</description>
+		<sheet>
+			<description>It has advantage on Wisdom (Perception) checks that rely on smell. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Regeneration" type="Companion Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_COMPANION_TRAIT_VENGEFUL_TROLL_REGENERATION">
+		<compendium display="false" />
+		<description>
+			<p>It regains 10 hit points at the start of its turn. Taking acid or fire damage stops this at the start of its next turn. It dies only if it starts its turn at 0 hit points and doesn’t regenerate.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 73</i></p>
+		</description>
+		<sheet>
+			<description>It regains 10 hit points at the start of its turn. Taking acid or fire damage stops this at the start of its next turn. It dies only if it starts its turn at 0 hit points and doesn’t regenerate. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Multiattack" type="Companion Action" source="Grim Hollow: The Players Guide" id="ID_GHPG_COMPANION_ACTION_VENGEFUL_TROLL_MULTIATTACK">
+		<compendium display="false" />
+		<description>
+			<p>It makes three attacks: one bite and two claws.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 73</i></p>
+		</description>
+		<sheet>
+			<description>It makes three attacks: one bite and two claws. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Bite" type="Companion Action" source="Grim Hollow: The Players Guide" id="ID_GHPG_COMPANION_ACTION_VENGEFUL_TROLL_BITE">
+		<compendium display="false" />
+		<description>
+			<p>Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 7 (1d6 + 4) piercing damage.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 73</i></p>
+		</description>
+		<sheet>
+			<description>Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 7 (1d6 + 4) piercing damage. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Claw" type="Companion Action" source="Grim Hollow: The Players Guide" id="ID_GHPG_COMPANION_ACTION_VENGEFUL_TROLL_CLAW">
+		<compendium display="false" />
+		<description>
+			<p>Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 11 (2d6 + 4) slashing damage.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 73</i></p>
+		</description>
+		<sheet>
+			<description>Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 11 (2d6 + 4) slashing damage. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Vengeful Barbed Devil" type="Companion" source="Grim Hollow: The Players Guide" id="ID_GHPG_COMPANION_VENGEFUL_BARBED_DEVIL">
+		<compendium display="false" />
+		<description>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 73</i></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">Fiend (devil)</set>
+			<set name="alignment">lawful evil</set>
+			<set name="ac">15 (natural armor)</set>
+			<set name="hp">110 (13d8 + 52)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">16</set>
+			<set name="dexterity">17</set>
+			<set name="constitution">18</set>
+			<set name="intelligence">12</set>
+			<set name="wisdom">14</set>
+			<set name="charisma">14</set>
+			<set name="saves">Str +6, Con +7, Wis +5, Cha +5</set>
+			<set name="skills">Deception +5, Insight +5, Perception +8</set>
+			<set name="resistances">cold; bludgeoning, piercing and slashing from nonmagical weapons that aren’t silvered</set>
+			<set name="immunities">fire, poison</set>
+			<set name="conditionImmunities">poisoned</set>
+			<set name="senses">darkvision 120 ft., passive Perception 18</set>
+			<set name="languages">Infernal, telepathy 120 ft.</set>
+			<set name="challenge">5</set>
+			<set name="traits">ID_GHPG_COMPANION_TRAIT_VENGEFUL_BARBED_DEVIL_BARBED_HIDE,ID_GHPG_COMPANION_TRAIT_VENGEFUL_BARBED_DEVIL_DEVILS_SIGHT,ID_GHPG_COMPANION_TRAIT_VENGEFUL_BARBED_DEVIL_MAGIC_RESISTANCE</set>
+			<set name="actions">ID_GHPG_COMPANION_ACTION_VENGEFUL_BARBED_DEVIL_MULTIATTACK,ID_GHPG_COMPANION_ACTION_VENGEFUL_BARBED_DEVIL_CLAW,ID_GHPG_COMPANION_ACTION_VENGEFUL_BARBED_DEVIL_TAIL,ID_GHPG_COMPANION_ACTION_VENGEFUL_BARBED_DEVIL_HURL_FLAME</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="15" bonus="base" />
+			<stat name="companion:hp:max" value="110" bonus="base" />
+			<stat name="companion:speed" value="30" bonus="base" />
+			<grant type="Companion Trait" id="ID_GHPG_COMPANION_TRAIT_VENGEFUL_BARBED_DEVIL_BARBED_HIDE" />
+			<grant type="Companion Trait" id="ID_GHPG_COMPANION_TRAIT_VENGEFUL_BARBED_DEVIL_DEVILS_SIGHT" />
+			<grant type="Companion Trait" id="ID_GHPG_COMPANION_TRAIT_VENGEFUL_BARBED_DEVIL_MAGIC_RESISTANCE" />
+		</rules>
+	</element>
+
+	<element name="Barbed Hide" type="Companion Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_COMPANION_TRAIT_VENGEFUL_BARBED_DEVIL_BARBED_HIDE">
+		<compendium display="false" />
+		<description>
+			<p>At the start of its turn, it deals 5 (1d10) piercing damage to any creature grappling it.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 73</i></p>
+		</description>
+		<sheet>
+			<description>At the start of its turn, it deals 5 (1d10) piercing damage to any creature grappling it. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Devil’s Sight" type="Companion Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_COMPANION_TRAIT_VENGEFUL_BARBED_DEVIL_DEVILS_SIGHT">
+		<compendium display="false" />
+		<description>
+			<p>Magical darkness doesn’t impede its darkvision.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 73</i></p>
+		</description>
+		<sheet>
+			<description>Magical darkness doesn’t impede its darkvision. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Magic Resistance" type="Companion Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_COMPANION_TRAIT_VENGEFUL_BARBED_DEVIL_MAGIC_RESISTANCE">
+		<compendium display="false" />
+		<description>
+			<p>It has advantage on saves against spells and other magical effects.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 73</i></p>
+		</description>
+		<sheet>
+			<description>It has advantage on saves against spells and other magical effects. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Multiattack" type="Companion Action" source="Grim Hollow: The Players Guide" id="ID_GHPG_COMPANION_ACTION_VENGEFUL_BARBED_DEVIL_MULTIATTACK">
+		<compendium display="false" />
+		<description>
+			<p>It makes three melee attacks (one tail, two claws), or uses Hurl Flame twice.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 73</i></p>
+		</description>
+		<sheet>
+			<description>It makes three melee attacks (one tail, two claws), or uses Hurl Flame twice. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Claw" type="Companion Action" source="Grim Hollow: The Players Guide" id="ID_GHPG_COMPANION_ACTION_VENGEFUL_BARBED_DEVIL_CLAW">
+		<compendium display="false" />
+		<description>
+			<p>Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 6 (1d6 + 3) piercing damage.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 73</i></p>
+		</description>
+		<sheet>
+			<description>Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 6 (1d6 + 3) piercing damage. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Tail" type="Companion Action" source="Grim Hollow: The Players Guide" id="ID_GHPG_COMPANION_ACTION_VENGEFUL_BARBED_DEVIL_TAIL">
+		<compendium display="false" />
+		<description>
+			<p>Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 10 (2d6 + 3) piercing damage.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 73</i></p>
+		</description>
+		<sheet>
+			<description>Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 10 (2d6 + 3) piercing damage. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Hurl Flame" type="Companion Action" source="Grim Hollow: The Players Guide" id="ID_GHPG_COMPANION_ACTION_VENGEFUL_BARBED_DEVIL_HURL_FLAME">
+		<compendium display="false" />
+		<description>
+			<p>Ranged Spell Attack: +5 to hit, range 150 ft., one target. Hit: 10 (3d6) fire damage, and an unattended flammable object catches fire.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 73</i></p>
+		</description>
+		<sheet>
+			<description>Ranged Spell Attack: +5 to hit, range 150 ft., one target. Hit: 10 (3d6) fire damage, and an unattended flammable object catches fire. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Vengeful Incubus/Succubus" type="Companion" source="Grim Hollow: The Players Guide" id="ID_GHPG_COMPANION_VENGEFUL_INCUBUS_SUCCUBUS">
+		<compendium display="false" />
+		<description>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 73</i></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">Fiend (shapechanger)</set>
+			<set name="alignment">neutral evil</set>
+			<set name="ac">15 (natural armor)</set>
+			<set name="hp">66 (12d8 + 12)</set>
+			<set name="speed">30 ft., fly 60 ft.</set>
+			<set name="strength">8</set>
+			<set name="dexterity">17</set>
+			<set name="constitution">13</set>
+			<set name="intelligence">15</set>
+			<set name="wisdom">12</set>
+			<set name="charisma">20</set>
+			<set name="skills">Deception +9, Insight +5, Perception +5, Persuasion +9, Stealth +7</set>
+			<set name="resistances">cold, fire, lightning, poison; bludgeoning, piercing and slashing from nonmagical weapons</set>
+			<set name="senses">darkvision 60 ft., passive Perception 15</set>
+			<set name="languages">Abyssal, Common, Infernal, telepathy 60 ft.</set>
+			<set name="challenge">4</set>
+			<set name="traits">ID_GHPG_COMPANION_TRAIT_VENGEFUL_INCUBUS_SUCCUBUS_TELEPATHIC_BOND,ID_GHPG_COMPANION_TRAIT_VENGEFUL_INCUBUS_SUCCUBUS_SHAPECHANGER</set>
+			<set name="actions">ID_GHPG_COMPANION_ACTION_VENGEFUL_INCUBUS_SUCCUBUS_CLAW_FIEND_FORM_ONLY,ID_GHPG_COMPANION_ACTION_VENGEFUL_INCUBUS_SUCCUBUS_CHARM,ID_GHPG_COMPANION_ACTION_VENGEFUL_INCUBUS_SUCCUBUS_DRAINING_KISS,ID_GHPG_COMPANION_ACTION_VENGEFUL_INCUBUS_SUCCUBUS_ETHEREALNESS</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="15" bonus="base" />
+			<stat name="companion:hp:max" value="66" bonus="base" />
+			<stat name="companion:speed" value="30" bonus="base" />
+			<stat name="companion:speed:fly" value="60" bonus="base" />
+			<grant type="Companion Trait" id="ID_GHPG_COMPANION_TRAIT_VENGEFUL_INCUBUS_SUCCUBUS_TELEPATHIC_BOND" />
+			<grant type="Companion Trait" id="ID_GHPG_COMPANION_TRAIT_VENGEFUL_INCUBUS_SUCCUBUS_SHAPECHANGER" />
+		</rules>
+	</element>
+
+	<element name="Telepathic Bond" type="Companion Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_COMPANION_TRAIT_VENGEFUL_INCUBUS_SUCCUBUS_TELEPATHIC_BOND">
+		<compendium display="false" />
+		<description>
+			<p>It can speak telepathically with a creature it has charmed at any distance, even across planes.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 73</i></p>
+		</description>
+		<sheet>
+			<description>It can speak telepathically with a creature it has charmed at any distance, even across planes. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Shapechanger" type="Companion Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_COMPANION_TRAIT_VENGEFUL_INCUBUS_SUCCUBUS_SHAPECHANGER">
+		<compendium display="false" />
+		<description>
+			<p>It can use its action to become a Small or Medium humanoid, or to return to its true form. Without wings, it can’t fly. It reverts when it dies.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 73</i></p>
+		</description>
+		<sheet>
+			<description>It can use its action to become a Small or Medium humanoid, or to return to its true form. Without wings, it can’t fly. It reverts when it dies. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Claw (Fiend Form Only)" type="Companion Action" source="Grim Hollow: The Players Guide" id="ID_GHPG_COMPANION_ACTION_VENGEFUL_INCUBUS_SUCCUBUS_CLAW_FIEND_FORM_ONLY">
+		<compendium display="false" />
+		<description>
+			<p>Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 6 (1d6 + 3) slashing damage.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 73</i></p>
+		</description>
+		<sheet>
+			<description>Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 6 (1d6 + 3) slashing damage. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Charm" type="Companion Action" source="Grim Hollow: The Players Guide" id="ID_GHPG_COMPANION_ACTION_VENGEFUL_INCUBUS_SUCCUBUS_CHARM">
+		<compendium display="false" />
+		<description>
+			<p>One humanoid it can see within 30 feet must succeed on a DC 15 Wisdom save or be charmed for 1 day, obeying its commands. The target repeats the save if harmed or given a suicidal command. After a success, or once the charm ends, it is immune to this for 24 hours. Only one target at a time.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 73</i></p>
+		</description>
+		<sheet>
+			<description>One humanoid it can see within 30 feet must succeed on a DC 15 Wisdom save or be charmed for 1 day, obeying its commands. The target repeats the save if harmed or given a suicidal command. After a success, or once the charm ends, it is immune to this for 24 hours. Only one target at a time. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Draining Kiss" type="Companion Action" source="Grim Hollow: The Players Guide" id="ID_GHPG_COMPANION_ACTION_VENGEFUL_INCUBUS_SUCCUBUS_DRAINING_KISS">
+		<compendium display="false" />
+		<description>
+			<p>A willing creature, or one charmed by it, makes a DC 15 Constitution save, taking 32 (5d10 + 5) psychic damage on a failure or half on a success. Its hit point maximum drops by the damage taken until it finishes a long rest. It dies if this brings its maximum to 0.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 73</i></p>
+		</description>
+		<sheet>
+			<description>A willing creature, or one charmed by it, makes a DC 15 Constitution save, taking 32 (5d10 + 5) psychic damage on a failure or half on a success. Its hit point maximum drops by the damage taken until it finishes a long rest. It dies if this brings its maximum to 0. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Etherealness" type="Companion Action" source="Grim Hollow: The Players Guide" id="ID_GHPG_COMPANION_ACTION_VENGEFUL_INCUBUS_SUCCUBUS_ETHEREALNESS">
+		<compendium display="false" />
+		<description>
+			<p>It moves from the Material Plane to the Ethereal Plane, or back.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 73</i></p>
+		</description>
+		<sheet>
+			<description>It moves from the Material Plane to the Ethereal Plane, or back. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Vengeful Ghost" type="Companion" source="Grim Hollow: The Players Guide" id="ID_GHPG_COMPANION_VENGEFUL_GHOST">
+		<compendium display="false" />
+		<description>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 73</i></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">Undead</set>
+			<set name="alignment">any alignment</set>
+			<set name="ac">11</set>
+			<set name="hp">45 (10d8)</set>
+			<set name="speed">0 ft., fly 40 ft. (hover)</set>
+			<set name="strength">7</set>
+			<set name="dexterity">13</set>
+			<set name="constitution">10</set>
+			<set name="intelligence">10</set>
+			<set name="wisdom">12</set>
+			<set name="charisma">17</set>
+			<set name="resistances">acid, fire, lightning, thunder; bludgeoning, piercing and slashing from nonmagical weapons</set>
+			<set name="immunities">cold, necrotic, poison</set>
+			<set name="conditionImmunities">charmed, exhaustion, frightened, grappled, paralyzed, petrified, poisoned, prone, restrained</set>
+			<set name="senses">darkvision 60 ft., passive Perception 11</set>
+			<set name="languages">any it knew in life</set>
+			<set name="challenge">4</set>
+			<set name="traits">ID_GHPG_COMPANION_TRAIT_VENGEFUL_GHOST_ETHEREAL_SIGHT,ID_GHPG_COMPANION_TRAIT_VENGEFUL_GHOST_INCORPOREAL_MOVEMENT</set>
+			<set name="actions">ID_GHPG_COMPANION_ACTION_VENGEFUL_GHOST_WITHERING_TOUCH,ID_GHPG_COMPANION_ACTION_VENGEFUL_GHOST_ETHEREALNESS,ID_GHPG_COMPANION_ACTION_VENGEFUL_GHOST_HORRIFYING_VISAGE,ID_GHPG_COMPANION_ACTION_VENGEFUL_GHOST_POSSESSION_RECHARGE_6</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="11" bonus="base" />
+			<stat name="companion:hp:max" value="45" bonus="base" />
+			<stat name="companion:speed" value="0" bonus="base" />
+			<stat name="companion:speed:fly" value="40" bonus="base" />
+			<grant type="Companion Trait" id="ID_GHPG_COMPANION_TRAIT_VENGEFUL_GHOST_ETHEREAL_SIGHT" />
+			<grant type="Companion Trait" id="ID_GHPG_COMPANION_TRAIT_VENGEFUL_GHOST_INCORPOREAL_MOVEMENT" />
+		</rules>
+	</element>
+
+	<element name="Ethereal Sight" type="Companion Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_COMPANION_TRAIT_VENGEFUL_GHOST_ETHEREAL_SIGHT">
+		<compendium display="false" />
+		<description>
+			<p>It can see 60 feet into the Ethereal Plane from the Material Plane, and the reverse.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 73</i></p>
+		</description>
+		<sheet>
+			<description>It can see 60 feet into the Ethereal Plane from the Material Plane, and the reverse. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Incorporeal Movement" type="Companion Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_COMPANION_TRAIT_VENGEFUL_GHOST_INCORPOREAL_MOVEMENT">
+		<compendium display="false" />
+		<description>
+			<p>It can move through creatures and objects as if they were difficult terrain. It takes 5 (1d10) force damage if it ends its turn inside an object.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 73</i></p>
+		</description>
+		<sheet>
+			<description>It can move through creatures and objects as if they were difficult terrain. It takes 5 (1d10) force damage if it ends its turn inside an object. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Withering Touch" type="Companion Action" source="Grim Hollow: The Players Guide" id="ID_GHPG_COMPANION_ACTION_VENGEFUL_GHOST_WITHERING_TOUCH">
+		<compendium display="false" />
+		<description>
+			<p>Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 17 (4d6 + 3) necrotic damage.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 73</i></p>
+		</description>
+		<sheet>
+			<description>Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 17 (4d6 + 3) necrotic damage. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Etherealness" type="Companion Action" source="Grim Hollow: The Players Guide" id="ID_GHPG_COMPANION_ACTION_VENGEFUL_GHOST_ETHEREALNESS">
+		<compendium display="false" />
+		<description>
+			<p>It moves between the Material and Ethereal Planes. It is visible on the Material Plane while in the Border Ethereal, but can’t affect or be affected by the other plane.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 73</i></p>
+		</description>
+		<sheet>
+			<description>It moves between the Material and Ethereal Planes. It is visible on the Material Plane while in the Border Ethereal, but can’t affect or be affected by the other plane. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Horrifying Visage" type="Companion Action" source="Grim Hollow: The Players Guide" id="ID_GHPG_COMPANION_ACTION_VENGEFUL_GHOST_HORRIFYING_VISAGE">
+		<compendium display="false" />
+		<description>
+			<p>Each creature within 60 feet that isn’t undead and can see it must succeed on a DC 13 Wisdom save or be frightened for 1 minute, repeating the save at the end of each of its turns. Failing by 5 or more also ages the target 1d4 × 10 years, which <i>greater restoration</i> can reverse within 24 hours. After a success, or once the effect ends, a creature is immune for 24 hours.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 73</i></p>
+		</description>
+		<sheet>
+			<description>Each creature within 60 feet that isn’t undead and can see it must succeed on a DC 13 Wisdom save or be frightened for 1 minute, repeating the save at the end of each of its turns. Failing by 5 or more also ages the target 1d4 × 10 years, which greater restoration can reverse within 24 hours. After a success, or once the effect ends, a creature is immune for 24 hours. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Possession (Recharge 6)" type="Companion Action" source="Grim Hollow: The Players Guide" id="ID_GHPG_COMPANION_ACTION_VENGEFUL_GHOST_POSSESSION_RECHARGE_6">
+		<compendium display="false" />
+		<description>
+			<p>One humanoid it can see within 5 feet must succeed on a DC 13 Charisma save or be possessed: the ghost vanishes into it, and the target is incapacitated and loses control of its body. The ghost can’t be targeted except by effects that turn undead. It keeps its alignment, mental scores and immunities to being charmed and frightened, and otherwise uses the target’s statistics, but not its knowledge, class features or proficiencies. This ends if the body drops to 0 hit points, if the ghost ends it as a bonus action, or if it is turned or driven out. The target is then immune for 24 hours, as it is after a successful save.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 73</i></p>
+		</description>
+		<sheet>
+			<description>One humanoid it can see within 5 feet must succeed on a DC 13 Charisma save or be possessed: the ghost vanishes into it, and the target is incapacitated and loses control of its body. The ghost can’t be targeted except by effects that turn undead. It keeps its alignment, mental scores and immunities to being charmed and frightened, and otherwise uses the target’s statistics, but not its knowledge, class features or proficiencies. This ends if the body drops to 0 hit points, if the ghost ends it as a bonus action, or if it is turned or driven out. The target is then immune for 24 hours, as it is after a successful save. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Vengeful Wraith" type="Companion" source="Grim Hollow: The Players Guide" id="ID_GHPG_COMPANION_VENGEFUL_WRAITH">
+		<compendium display="false" />
+		<description>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 73</i></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">Undead</set>
+			<set name="alignment">neutral evil</set>
+			<set name="ac">13</set>
+			<set name="hp">67 (9d8 + 27)</set>
+			<set name="speed">0 ft., fly 60 ft. (hover)</set>
+			<set name="strength">6</set>
+			<set name="dexterity">16</set>
+			<set name="constitution">16</set>
+			<set name="intelligence">12</set>
+			<set name="wisdom">14</set>
+			<set name="charisma">15</set>
+			<set name="resistances">acid, cold, fire, lightning, thunder; bludgeoning, piercing and slashing from nonmagical weapons that aren’t silvered</set>
+			<set name="immunities">necrotic, poison</set>
+			<set name="conditionImmunities">charmed, exhaustion, grappled, paralyzed, petrified, poisoned, prone, restrained</set>
+			<set name="senses">darkvision 60 ft., passive Perception 12</set>
+			<set name="languages">those it knew in life</set>
+			<set name="challenge">5</set>
+			<set name="traits">ID_GHPG_COMPANION_TRAIT_VENGEFUL_WRAITH_INCORPOREAL_MOVEMENT,ID_GHPG_COMPANION_TRAIT_VENGEFUL_WRAITH_SUNLIGHT_SENSITIVITY</set>
+			<set name="actions">ID_GHPG_COMPANION_ACTION_VENGEFUL_WRAITH_LIFE_DRAIN,ID_GHPG_COMPANION_ACTION_VENGEFUL_WRAITH_CREATE_SPECTER</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="13" bonus="base" />
+			<stat name="companion:hp:max" value="67" bonus="base" />
+			<stat name="companion:speed" value="0" bonus="base" />
+			<stat name="companion:speed:fly" value="60" bonus="base" />
+			<grant type="Companion Trait" id="ID_GHPG_COMPANION_TRAIT_VENGEFUL_WRAITH_INCORPOREAL_MOVEMENT" />
+			<grant type="Companion Trait" id="ID_GHPG_COMPANION_TRAIT_VENGEFUL_WRAITH_SUNLIGHT_SENSITIVITY" />
+		</rules>
+	</element>
+
+	<element name="Incorporeal Movement" type="Companion Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_COMPANION_TRAIT_VENGEFUL_WRAITH_INCORPOREAL_MOVEMENT">
+		<compendium display="false" />
+		<description>
+			<p>It can move through creatures and objects as if they were difficult terrain. It takes 5 (1d10) force damage if it ends its turn inside an object.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 73</i></p>
+		</description>
+		<sheet>
+			<description>It can move through creatures and objects as if they were difficult terrain. It takes 5 (1d10) force damage if it ends its turn inside an object. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Sunlight Sensitivity" type="Companion Trait" source="Grim Hollow: The Players Guide" id="ID_GHPG_COMPANION_TRAIT_VENGEFUL_WRAITH_SUNLIGHT_SENSITIVITY">
+		<compendium display="false" />
+		<description>
+			<p>In sunlight, it has disadvantage on attack rolls and on Wisdom (Perception) checks that rely on sight.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 73</i></p>
+		</description>
+		<sheet>
+			<description>In sunlight, it has disadvantage on attack rolls and on Wisdom (Perception) checks that rely on sight. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Life Drain" type="Companion Action" source="Grim Hollow: The Players Guide" id="ID_GHPG_COMPANION_ACTION_VENGEFUL_WRAITH_LIFE_DRAIN">
+		<compendium display="false" />
+		<description>
+			<p>Melee Weapon Attack: +6 to hit, reach 5 ft., one creature. Hit: 21 (4d8 + 3) necrotic damage, and the target must succeed on a DC 14 Constitution save or its hit point maximum drops by the damage taken until it finishes a long rest. It dies if this brings its maximum to 0.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 73</i></p>
+		</description>
+		<sheet>
+			<description>Melee Weapon Attack: +6 to hit, reach 5 ft., one creature. Hit: 21 (4d8 + 3) necrotic damage, and the target must succeed on a DC 14 Constitution save or its hit point maximum drops by the damage taken until it finishes a long rest. It dies if this brings its maximum to 0. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Create Specter" type="Companion Action" source="Grim Hollow: The Players Guide" id="ID_GHPG_COMPANION_ACTION_VENGEFUL_WRAITH_CREATE_SPECTER">
+		<compendium display="false" />
+		<description>
+			<p>It targets a humanoid within 10 feet that died violently no more than 1 minute ago. The spirit rises as a specter under its control. It can control up to seven specters.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 73</i></p>
+		</description>
+		<sheet>
+			<description>It targets a humanoid within 10 feet that died violently no more than 1 minute ago. The spirit rises as a specter under its control. It can control up to seven specters. [GHPG]</description>
+		</sheet>
+	</element>
+</elements>

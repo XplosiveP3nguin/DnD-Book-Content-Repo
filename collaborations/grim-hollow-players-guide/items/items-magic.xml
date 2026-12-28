@@ -1,0 +1,802 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Magic Items</name>
+		<description>Personal-use content for Grim Hollow: The Players Guide. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Fin Symbiote" type="Magic Item" source="Grim Hollow: The Players Guide" id="ID_GHPG_MAGIC_ITEM_FIN_SYMBIOTE">
+		<description>
+			<p>A tendril cut from a living aboleth. To attune, you stitch it to your skin and leave it there while it burrows in and joins with your muscles.</p>
+			<p class="indent">While attuned, you have +2 to your Transformation Save DC.</p>
+			<p class="indent">You can’t remove the fin or choose to end your attunement to it. If it is cut off, it grows back in 1d4 hours.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 135</i></p>
+		</description>
+		<sheet>
+			<description>Your Transformation Save DC increases by 2. [GHPG]</description>
+		</sheet>
+		<setters>
+			<set name="keywords"></set>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">misc</set>
+			<set name="type">Wondrous Item</set>
+			<set name="attunement" addition="by an aberrant horror">true</set>
+			<set name="rarity">Rare</set>
+		</setters>
+	</element>
+
+	<element name="Stalk Symbiote" type="Magic Item" source="Grim Hollow: The Players Guide" id="ID_GHPG_MAGIC_ITEM_STALK_SYMBIOTE">
+		<description>
+			<p>A tendril cut from a living aberration. To attune, you stitch it to your scalp and leave it there while it burrows in and joins with your brain.</p>
+			<p class="indent">While attuned, you have advantage on Wisdom (Perception) checks. Neither you nor allies within 30 feet can be surprised unless incapacitated by something other than nonmagical sleep.</p>
+			<p class="indent">You can’t remove the stalk or choose to end your attunement to it. If it is cut off, it grows back in 1d4 hours.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 135</i></p>
+		</description>
+		<sheet>
+			<description>You have advantage on Wisdom (Perception) checks. You and allies within 30 ft. can’t be surprised unless incapacitated by something other than nonmagical sleep. [GHPG]</description>
+		</sheet>
+		<setters>
+			<set name="keywords"></set>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">head</set>
+			<set name="type">Wondrous Item</set>
+			<set name="attunement" addition="by an aberrant horror">true</set>
+			<set name="rarity">Uncommon</set>
+		</setters>
+	</element>
+
+	<element name="Straitjacket" type="Magic Item" source="Grim Hollow: The Players Guide" id="ID_GHPG_MAGIC_ITEM_STRAITJACKET">
+		<description>
+			<p>A stained grey jacket covered in straps, with sleeves that reach the floor. While an aberrant horror wears it, they roll twice on the Unstable Mutations table and choose which result occurs.</p>
+			<p class="indent">It takes 10 minutes to don or doff, and its wearer has disadvantage on attack rolls.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 135</i></p>
+		</description>
+		<setters>
+			<set name="keywords"></set>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">body</set>
+			<set name="type">Wondrous Item</set>
+			<set name="attunement" addition="by an aberrant horror">true</set>
+			<set name="rarity">Uncommon</set>
+		</setters>
+	</element>
+
+	<element name="Star Metal Ring" type="Magic Item" source="Grim Hollow: The Players Guide" id="ID_GHPG_MAGIC_ITEM_STAR_METAL_RING">
+		<description>
+			<p>This heavy steel ring holds a chunk of glittering star metal, which crusts your limbs while you wear it. While you are attuned to it, your unarmed strikes deal magical damage.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 135</i></p>
+		</description>
+		<sheet>
+			<description>Your unarmed strikes deal magical damage. [GHPG]</description>
+		</sheet>
+		<setters>
+			<set name="keywords"></set>
+			<set name="category">Rings</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">ring</set>
+			<set name="type">Ring</set>
+			<set name="attunement" addition="by an aberrant horror">true</set>
+			<set name="rarity">Rare</set>
+		</setters>
+	</element>
+
+	<element name="Queen’s Token" type="Magic Item" source="Grim Hollow: The Players Guide" id="ID_GHPG_MAGIC_ITEM_QUEENS_TOKEN">
+		<description>
+			<p>A plain acorn, and one of the greatest gifts a faerie queen can give. While holding it, a creature can use an action to cast <i>Wish</i>. The acorn then teleports back to the queen who gave it.</p>
+			<p class="indent">If the queen would see the wish as a threat to herself or her realm, it fails and turns the wisher into an oak tree instead. Only a <i>Wish</i> cast with the queen’s token can turn them back.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 135</i></p>
+			<div class="reference"><div element="ID_PHB_SPELL_WISH" /></div>
+		</description>
+		<setters>
+			<set name="keywords">fey</set>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">misc</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Legendary</set>
+		</setters>
+	</element>
+
+	<element name="Iridescent Armor" type="Magic Item" source="Grim Hollow: The Players Guide" id="ID_GHPG_MAGIC_ITEM_IRIDESCENT_ARMOR">
+		<description>
+			<p>A breastplate made from a giant dragonfly’s shell, with a gossamer cape. You have +1 AC while wearing it.</p>
+			<p class="indent">As an action, you can turn the cape into dragonfly wings that give you a flying speed of 60 feet for one hour. This can’t be used again until the following dawn.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 135</i></p>
+		</description>
+		<sheet action="Action" usage="1/Day">
+			<description>Gain a flying speed of 60 ft. for one hour. Recharges at dawn. [GHPG]</description>
+		</sheet>
+		<setters>
+			<set name="keywords">fey, flying</set>
+			<set name="category">Magic Armor</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">body</set>
+			<set name="armor">Breastplate</set>
+			<set name="type" addition="breastplate">Armor</set>
+			<set name="rarity">Rare</set>
+			<set name="enhancement">1</set>
+		</setters>
+		<rules>
+			<stat name="ac:armored:enhancement" value="1" bonus="enhancement" />
+		</rules>
+	</element>
+
+	<element name="Faerie Crown" type="Magic Item" source="Grim Hollow: The Players Guide" id="ID_GHPG_MAGIC_ITEM_FAERIE_CROWN">
+		<description>
+			<p>A crown of scented flowers with 1d6 + 3 butterflies hovering around it. When a weapon attack would hit you, you can use your reaction to release a butterfly, which takes the hit instead of you and is destroyed.</p>
+			<p class="indent">Once every butterfly is gone, the crown withers and is destroyed.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 136</i></p>
+		</description>
+		<sheet action="Reaction">
+			<description>When a weapon attack would hit you, release a butterfly to take the hit instead (1d6 + 3 butterflies in total). [GHPG]</description>
+		</sheet>
+		<setters>
+			<set name="keywords">fey</set>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">head</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Very Rare</set>
+		</setters>
+	</element>
+
+	<element name="Toadstool Toddy" type="Magic Item" source="Grim Hollow: The Players Guide" id="ID_GHPG_MAGIC_ITEM_TOADSTOOL_TODDY">
+		<description>
+			<p>A fizzy, bright fuchsia drink that tastes of autumn rain. A fey who drinks it can spend 3 more days in an urban environment without exhaustion or penalties to rest.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 136</i></p>
+		</description>
+		<setters>
+			<set name="keywords">fey</set>
+			<set name="category">Potions</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="type">Potion</set>
+			<set name="rarity">Uncommon</set>
+			<set name="stackable">true</set>
+		</setters>
+	</element>
+
+	<element name="Ring of Hidden Desire" type="Magic Item" source="Grim Hollow: The Players Guide" id="ID_GHPG_MAGIC_ITEM_RING_OF_HIDDEN_DESIRE">
+		<description>
+			<p>A rose gold band with a heart-shaped obsidian. While wearing it, you can use an action to make a creature you can see roll a DC 13 Wisdom save. On a failure, you learn its darkest desire. On a success, you learn nothing and the creature is immune to the ring for 24 hours. A creature with an Intelligence of 3 or lower is unaffected.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 136</i></p>
+		</description>
+		<sheet action="Action">
+			<description>A creature you can see makes a DC 13 Wisdom save or you learn its darkest desire. On a success, it is immune to the ring for 24 hours. [GHPG]</description>
+		</sheet>
+		<setters>
+			<set name="keywords"></set>
+			<set name="category">Rings</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">ring</set>
+			<set name="type">Ring</set>
+			<set name="attunement" addition="by a fiend">true</set>
+			<set name="rarity">Uncommon</set>
+		</setters>
+	</element>
+
+	<element name="Profane Charm" type="Magic Item" source="Grim Hollow: The Players Guide" id="ID_GHPG_MAGIC_ITEM_PROFANE_CHARM">
+		<description>
+			<p>A fallen angel’s charred feather, bound in silver wire. While wearing it, you can enter hallowed ground without your hideous appearance showing, and neither <i>Detect Evil and Good</i> nor a paladin’s Divine Sense can detect you as a fiend.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 136</i></p>
+			<div class="reference"><div element="ID_PHB_SPELL_DETECT_EVIL_AND_GOOD" /></div>
+		</description>
+		<setters>
+			<set name="keywords"></set>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">neck</set>
+			<set name="type">Wondrous Item</set>
+			<set name="attunement" addition="by a fiend">true</set>
+			<set name="rarity">Uncommon</set>
+		</setters>
+	</element>
+
+	<element name="Cinder Coat" type="Magic Item" source="Grim Hollow: The Players Guide" id="ID_GHPG_MAGIC_ITEM_CINDER_COAT">
+		<description>
+			<p>A floor-length leather duster the color of dying embers. You have +1 AC while wearing it.</p>
+			<p class="indent">The coat has 3 charges and regains 1d3 daily at dawn. When you hit a creature that isn’t at its hit point maximum, you can expend 1 charge to deal an extra 1d10 fire damage.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 136</i></p>
+		</description>
+		<sheet>
+			<description>When you hit a creature that isn’t at maximum HP, expend 1 charge to deal an extra 1d10 fire damage. Regains 1d3 charges at dawn. [GHPG]</description>
+		</sheet>
+		<setters>
+			<set name="keywords">fire, charges</set>
+			<set name="category">Magic Armor</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">body</set>
+			<set name="armor">Leather</set>
+			<set name="type" addition="leather">Armor</set>
+			<set name="attunement" addition="by a fiend">true</set>
+			<set name="rarity">Very Rare</set>
+			<set name="enhancement">1</set>
+			<set name="charges">3</set>
+		</setters>
+		<rules>
+			<stat name="ac:armored:enhancement" value="1" bonus="enhancement" />
+		</rules>
+	</element>
+
+	<element name="Ardor" type="Magic Item" source="Grim Hollow: The Players Guide" id="ID_GHPG_MAGIC_ITEM_ARDOR">
+		<description>
+			<p>Forged after a vision sent by the fates, who gave its twin, Zeal, to the other side.</p>
+			<p class="indent"><b><i>Axe of Hell.</i></b> This magic battleaxe gives +3 to attack and damage rolls and deals an extra 3d10 necrotic damage on a hit.</p>
+			<p class="indent"><b><i>Champion of Evil.</i></b> You can’t be charmed, frightened, paralyzed, poisoned or stunned while holding it.</p>
+			<p class="indent"><b><i>Ardor’s Pursuit.</i></b> As a bonus action, you can release it to hover in an unoccupied space within 5 feet of you. While you can see it, you can use a bonus action to send it up to 50 feet and have it either make one attack against a target or return to your hands. You count as holding it if an effect targets it while it hovers. It falls if the attuned user dies.</p>
+			<p class="indent"><b><i>Spells.</i></b> While it is on your person, you can use an action to cast one of these spells from it (save DC 18): <i>Bane</i>, <i>Banishment</i>, <i>Bestow Curse</i>, <i>Branding Smite</i>, <i>Incendiary Cloud</i>. Each can’t be cast from it again until the next dawn.</p>
+			<p class="indent"><b><i>Destroying the Axe.</i></b> Only a creature wielding Zeal can damage it, by choosing to attack it. It has AC 21 and 300 hit points.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 136</i></p>
+			<div class="reference"><div element="ID_PHB_SPELL_BANE" /><div element="ID_PHB_SPELL_BANISHMENT" /><div element="ID_PHB_SPELL_BESTOW_CURSE" /><div element="ID_PHB_SPELL_BRANDING_SMITE" /><div element="ID_PHB_SPELL_INCENDIARY_CLOUD" /></div>
+		</description>
+		<sheet action="Bonus Action">
+			<description>Release Ardor to hover within 5 ft., or send it up to 50 ft. to make one attack or return to you. Its hits deal an extra 3d10 necrotic. While holding it, you are immune to being charmed, frightened, paralyzed, poisoned or stunned. Action, each once per dawn (DC 18): Bane, Banishment, Bestow Curse, Branding Smite, Incendiary Cloud. [GHPG]</description>
+		</sheet>
+		<setters>
+			<set name="keywords">necrotic</set>
+			<set name="category">Magic Weapons</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="weapon">Battleaxe</set>
+			<set name="type" addition="battleaxe">Weapon</set>
+			<set name="attunement" addition="by a fiend">true</set>
+			<set name="rarity">Artifact</set>
+			<set name="enhancement">3</set>
+		</setters>
+	</element>
+
+	<element name="Funeral Mask" type="Magic Item" source="Grim Hollow: The Players Guide" id="ID_GHPG_MAGIC_ITEM_FUNERAL_MASK">
+		<description>
+			<p>A thin copper mask that molds to your face. While wearing it, you can use an action to change your appearance for one hour, choosing your height, weight, face, voice, hair, coloring and distinguishing features. You can look like another race, but your statistics, size and basic shape stay the same.</p>
+			<p class="indent">You can use your action to change your look again during that hour. Your hideous appearance is hidden while you are altered. The mask can’t be used again until the following dawn.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 136</i></p>
+		</description>
+		<sheet action="Action" usage="1/Day">
+			<description>Change your appearance for one hour (same size and basic shape), hiding your hideous appearance. You can change it again with an action. Recharges at dawn. [GHPG]</description>
+		</sheet>
+		<setters>
+			<set name="keywords"></set>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">head</set>
+			<set name="type">Wondrous Item</set>
+			<set name="attunement" addition="by a lich">true</set>
+			<set name="rarity">Uncommon</set>
+		</setters>
+	</element>
+
+	<element name="Staff of the Sorcerer King" type="Magic Item" source="Grim Hollow: The Players Guide" id="ID_GHPG_MAGIC_ITEM_STAFF_OF_THE_SORCERER_KING">
+		<description>
+			<p>An ebony staff tipped with a bronze spearhead and blades shaped like a winged scarab. You can wield it as a magic spear with +2 to attack and damage rolls, and you are proficient with it while attuned. While you hold it, you have +2 to spell attack rolls.</p>
+			<p class="indent"><b><i>Cull Subjects.</i></b> While you are attuned, humanoids have disadvantage on saves against your spells.</p>
+			<p class="indent"><b><i>Spell Shield.</i></b> While you are attuned, you have advantage on saves against any spell that targets only you.</p>
+			<p class="indent"><b><i>Cursed.</i></b> Attuning to the staff curses you until <i>Remove Curse</i> or similar magic breaks the curse. You are unwilling to part with it and keep it within reach, and you have disadvantage on attack rolls with other weapons. Each day at midnight, you must succeed on a DC 17 Constitution save or your hit point maximum drops by 10, unless you are undead. Only <i>Wish</i> can restore these hit points. If this reduces your maximum to 0, you die and rise at once as a wight.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 137</i></p>
+			<div class="reference"><div element="ID_PHB_SPELL_REMOVE_CURSE" /><div element="ID_PHB_SPELL_WISH" /></div>
+		</description>
+		<sheet>
+			<description>Humanoids have disadvantage on saves against your spells. You have advantage on saves against spells that target only you. Curse: disadvantage on attacks with other weapons, and at midnight a DC 17 Constitution save or lose 10 maximum HP (not if undead). [GHPG]</description>
+		</sheet>
+		<setters>
+			<set name="keywords">spear, spell attack</set>
+			<set name="category">Staffs</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">onehand</set>
+			<set name="weapon">Spear</set>
+			<set name="type" addition="weapon">Staff</set>
+			<set name="attunement" addition="by a spellcaster">true</set>
+			<set name="rarity">Legendary</set>
+			<set name="cursed">true</set>
+			<set name="enhancement">2</set>
+		</setters>
+		<rules>
+			<stat name="spellcasting:attack" value="2" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_WEAPON_PROFICIENCY_SPEAR" />
+		</rules>
+	</element>
+
+	<element name="Rod of Ruin" type="Magic Item" source="Grim Hollow: The Players Guide" id="ID_GHPG_MAGIC_ITEM_ROD_OF_RUIN">
+		<description>
+			<p>A stack of crystal spheres filled with smoke. It has 3 charges and regains them all daily at dusk.</p>
+			<p class="indent">When a creature you can see within 60 feet damages you while you hold the rod, you can use your reaction and 1 charge to make it roll a DC 15 Constitution save. On a failure, it ages 2d10 years and gains one level of exhaustion.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 137</i></p>
+		</description>
+		<sheet action="Reaction">
+			<description>When a creature you can see within 60 ft. damages you, it makes a DC 15 Constitution save or ages 2d10 years and gains one level of exhaustion. Recharges at dusk. [GHPG]</description>
+		</sheet>
+		<setters>
+			<set name="keywords"></set>
+			<set name="category">Rods</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">onehand</set>
+			<set name="type">Rod</set>
+			<set name="attunement" addition="by a lich">true</set>
+			<set name="rarity">Rare</set>
+			<set name="charges">3</set>
+		</setters>
+	</element>
+
+	<element name="Armor of Zombie Flesh" type="Magic Item" source="Grim Hollow: The Players Guide" id="ID_GHPG_MAGIC_ITEM_ARMOR_OF_ZOMBIE_FLESH">
+		<description>
+			<p>Hide armor made from the tanned flesh of an animated zombie. While you wear it, your AC is 16 + your Dexterity modifier. You are proficient with it even if you aren’t proficient with hide armor.</p>
+			<p class="indent">In the app, take off any other armor so that this AC applies.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 138</i></p>
+		</description>
+		<setters>
+			<set name="keywords"></set>
+			<set name="category">Magic Armor</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">body</set>
+			<set name="type" addition="hide">Armor</set>
+			<set name="attunement" addition="by a lich">true</set>
+			<set name="rarity">Rare</set>
+		</setters>
+		<rules>
+			<stat name="ac:zombie flesh" value="16" bonus="base" />
+			<stat name="ac:zombie flesh" value="dexterity:modifier" bonus="dexterity" />
+			<stat name="ac:calculation" value="ac:zombie flesh" bonus="calculation" alt="Armor of Zombie Flesh" />
+		</rules>
+	</element>
+
+	<element name="Second Skin" type="Magic Item" source="Grim Hollow: The Players Guide" id="ID_GHPG_MAGIC_ITEM_SECOND_SKIN">
+		<description>
+			<p>A harness woven from the hides of slain lycanthropes. In your hybrid form it bonds to you like a second pelt and gives you an AC of 18 in place of your usual Transformation AC.</p>
+			<p class="indent">While you wear it, you have disadvantage on Charisma checks to interact with other lycanthropes.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 138</i></p>
+		</description>
+		<sheet>
+			<description>In hybrid form, your AC is 18. You have disadvantage on Charisma checks to interact with other lycanthropes. [GHPG]</description>
+		</sheet>
+		<setters>
+			<set name="keywords"></set>
+			<set name="category">Magic Armor</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">body</set>
+			<set name="armor">Hide</set>
+			<set name="type" addition="hide">Armor</set>
+			<set name="attunement" addition="by a lycanthrope">true</set>
+			<set name="rarity">Rare</set>
+		</setters>
+	</element>
+
+	<element name="Crimson Mist" type="Magic Item" source="Grim Hollow: The Players Guide" id="ID_GHPG_MAGIC_ITEM_CRIMSON_MIST">
+		<description>
+			<p>A tiny bottle holding one spray of prey pheromones. As an action, you can spray a target within 5 feet; the effect lasts 24 hours.</p>
+			<p class="indent">A lycanthrope that fails its Lust for the Hunt save must go after a target marked with crimson mist before any other.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 138</i></p>
+		</description>
+		<setters>
+			<set name="keywords">lycanthrope, consumable</set>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+			<set name="stackable">true</set>
+		</setters>
+	</element>
+
+	<element name="Rod of the Pack Master" type="Magic Item" source="Grim Hollow: The Players Guide" id="ID_GHPG_MAGIC_ITEM_ROD_OF_THE_PACK_MASTER">
+		<description>
+			<p>This rod looks like driftwood carved with wolves and bears. It can be held in the teeth and used in hybrid or kindred form. While holding it, you can turn any number of willing creatures you can see within 30 feet into <i>wolves</i> or <i>bears</i>, depending on your lycanthrope heritage. It can’t be used again until the following dawn.</p>
+			<p class="indent">Each target stays changed for 24 hours, until you end the effect, or until it drops to 0 hit points or dies. It uses the beast’s statistics and hit points but keeps its alignment, Intelligence, Wisdom and Charisma. It can do only what its new form allows, and can’t speak or cast spells. Its gear melds into the form and can’t be used.</p>
+			<p class="indent">When it changes back, it returns to the hit points it had before. If it changed back because it dropped to 0, any excess damage carries over, and it isn’t knocked unconscious unless that damage reduces its normal form to 0.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 138</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB_COMPANION_WOLF" /><div element="ID_WOTC_PHB_COMPANION_BLACK_BEAR" /></div>
+		</description>
+		<sheet usage="1/Day">
+			<description>Turn any number of willing creatures you can see within 30 ft. into wolves or bears (by your heritage) for 24 hours. Recharges at dawn. [GHPG]</description>
+		</sheet>
+		<setters>
+			<set name="keywords"></set>
+			<set name="category">Rods</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">onehand</set>
+			<set name="type">Rod</set>
+			<set name="attunement" addition="by a lycanthrope">true</set>
+			<set name="rarity">Very Rare</set>
+		</setters>
+	</element>
+
+	<element name="Iron Fangs" type="Magic Item" source="Grim Hollow: The Players Guide" id="ID_GHPG_MAGIC_ITEM_IRON_FANGS">
+		<description>
+			<p>Iron tooth caps etched with runes. When you take hybrid or kindred form while wearing them, the metal spreads to cover your teeth and your bite attacks count as magical. While you wear them, your bite can’t pass on the curse of lycanthropy.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 138</i></p>
+		</description>
+		<sheet>
+			<description>In hybrid or kindred form, your bite attacks count as magical. Your bite can’t transmit lycanthropy. [GHPG]</description>
+		</sheet>
+		<setters>
+			<set name="keywords"></set>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">misc</set>
+			<set name="type">Wondrous Item</set>
+			<set name="attunement" addition="by a lycanthrope">true</set>
+			<set name="rarity">Rare</set>
+		</setters>
+	</element>
+
+	<element name="Bow of Four" type="Magic Item" source="Grim Hollow: The Players Guide" id="ID_GHPG_MAGIC_ITEM_BOW_OF_FOUR">
+		<description>
+			<p>A white wooden bow set with a ruby, an emerald, a sapphire and a diamond. While you hold it, you can summon a magic arrow made of one element, with no action needed. An arrow that isn’t fired within 1 minute dissolves. What it deals on a hit depends on the element:</p>
+			<ul><li><b>Arrow of Air:</b> 2d8 lightning damage.</li><li><b>Arrow of Earth:</b> 2d8 magical bludgeoning damage.</li><li><b>Arrow of Fire:</b> 3d8 fire damage.</li><li><b>Arrow of Water:</b> 2d8 cold damage.</li></ul>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 138</i></p>
+		</description>
+		<sheet>
+			<description>Summon a magic arrow (no action) that deals one of these on a hit: 2d8 lightning, 2d8 magical bludgeoning, 3d8 fire or 2d8 cold. [GHPG]</description>
+		</sheet>
+		<setters>
+			<set name="keywords">longbow, lightning, fire, cold, bludgeoning</set>
+			<set name="category">Magic Weapons</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="weapon">Longbow</set>
+			<set name="type" addition="longbow">Weapon</set>
+			<set name="attunement" addition="by a primordial">true</set>
+			<set name="rarity">Very Rare</set>
+		</setters>
+	</element>
+
+	<element name="Lodestone Armor" type="Magic Item" source="Grim Hollow: The Players Guide" id="ID_GHPG_MAGIC_ITEM_LODESTONE_ARMOR">
+		<description>
+			<p>Plate armor lined with lodestone from the plane of elemental earth. While wearing it, you can use a bonus action to draw loose stone, soil and minerals onto it, giving you +1 AC but reducing your speed by 5 feet. You can do this again each round, up to +5 AC and a 25-foot reduction.</p>
+			<p class="indent">If 1 minute passes without you using it, the material falls away and both changes end.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 139</i></p>
+		</description>
+		<sheet action="Bonus Action">
+			<description>Gain +1 AC and lose 5 ft. of speed, cumulative up to +5 AC and −25 ft. Both end if you go 1 minute without doing this. [GHPG]</description>
+		</sheet>
+		<setters>
+			<set name="keywords"></set>
+			<set name="category">Magic Armor</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">body</set>
+			<set name="armor">Plate</set>
+			<set name="type" addition="plate">Armor</set>
+			<set name="attunement" addition="by a primordial">true</set>
+			<set name="rarity">Rare</set>
+		</setters>
+	</element>
+
+	<element name="Ring of Radiation" type="Magic Item" source="Grim Hollow: The Players Guide" id="ID_GHPG_MAGIC_ITEM_RING_OF_RADIATION">
+		<description>
+			<p>A ring of braided copper wire that supercharges your elemental energy. While you wear it, your reach with unarmed strikes increases by 5 feet.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 139</i></p>
+		</description>
+		<sheet>
+			<description>Your reach with unarmed strikes increases by 5 ft. [GHPG]</description>
+		</sheet>
+		<setters>
+			<set name="keywords"></set>
+			<set name="category">Rings</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">ring</set>
+			<set name="type">Ring</set>
+			<set name="attunement" addition="by a primordial">true</set>
+			<set name="rarity">Uncommon</set>
+		</setters>
+	</element>
+
+	<element name="Rod of Elemental Stasis" type="Magic Item" source="Grim Hollow: The Players Guide" id="ID_GHPG_MAGIC_ITEM_ROD_OF_ELEMENTAL_STASIS">
+		<description>
+			<p>A wooden rod set with four glass spheres. When an <i>air</i>, <i>earth</i>, <i>fire</i> or <i>water elemental</i> is slain within 60 feet of you while you hold the rod, it is drawn into an empty sphere. If all four are full, it dies as normal.</p>
+			<p class="indent">As an action, you can free one of these elementals. It appears within 5 feet, friendly to you and your allies, and rolls initiative and takes its own turns. It obeys your spoken commands, which take no action. Without commands, it only defends itself.</p>
+			<p class="indent">It stays for 10 minutes, until you dismiss it or until it is slain, and then goes back to its home plane.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 139</i></p>
+		</description>
+		<sheet action="Action">
+			<description>Free an elemental stored in the rod (it holds up to 4). It appears within 5 ft. and obeys your commands for 10 minutes. [GHPG]</description>
+		</sheet>
+		<setters>
+			<set name="keywords"></set>
+			<set name="category">Rods</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">onehand</set>
+			<set name="type">Rod</set>
+			<set name="attunement" addition="by a primordial">true</set>
+			<set name="rarity">Rare</set>
+		</setters>
+	</element>
+
+	<element name="Heaven’s Herald" type="Magic Item" source="Grim Hollow: The Players Guide" id="ID_GHPG_MAGIC_ITEM_HEAVENS_HERALD">
+		<description>
+			<p>A golden trumpet that never tarnishes. As an action, a good-aligned creature can blow it, sounding a battle song that carries 600 feet. The user picks up to 12 allies in that area. For 24 hours, each is immune to being frightened, has advantage on Wisdom saves, and has its hit point maximum increased by 2d10, gaining the same number of hit points. The trumpet can’t be used again until dawn.</p>
+			<p class="indent">For a neutral creature, the trumpet makes no sound. An evil creature that tries to use it calls down divine fire and makes a DC 15 Dexterity save, taking 8d6 radiant damage on a failure or half as much on a success.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 139</i></p>
+		</description>
+		<sheet action="Action" usage="1/Day">
+			<description>If you are good-aligned, up to 12 allies within 600 ft. can’t be frightened, have advantage on Wisdom saves and gain 2d10 maximum and current HP for 24 hours. Recharges at dawn. [GHPG]</description>
+		</sheet>
+		<setters>
+			<set name="keywords">seraph</set>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">misc</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Very Rare</set>
+		</setters>
+	</element>
+
+	<element name="Zeal" type="Magic Item" source="Grim Hollow: The Players Guide" id="ID_GHPG_MAGIC_ITEM_ZEAL">
+		<description>
+			<p>Forged after a vision sent by the fates, who gave its twin, Ardor, to the other side.</p>
+			<p class="indent"><b><i>Hammer of Heaven.</i></b> This magic warhammer gives +3 to attack and damage rolls and deals an extra 3d10 radiant damage on a hit.</p>
+			<p class="indent"><b><i>Champion of Good.</i></b> You can’t be charmed, frightened, paralyzed, poisoned or stunned while holding it.</p>
+			<p class="indent"><b><i>Zealous Pursuit.</i></b> As a bonus action, you can release it to hover in an unoccupied space within 5 feet of you. While you can see it, you can use a bonus action to send it up to 50 feet and have it either make one attack against a target or return to your hands. You count as holding it if an effect targets it while it hovers. It falls if the attuned user dies.</p>
+			<p class="indent"><b><i>Spells.</i></b> While it is on your person, you can use an action to cast one of these spells from it (save DC 18): <i>Banishment</i>, <i>Beacon of Hope</i>, <i>Branding Smite</i>, <i>Earthquake</i>, <i>Heroism</i>. Each can’t be cast from it again until the next dawn.</p>
+			<p class="indent"><b><i>Destroying the Hammer.</i></b> Only a creature wielding Ardor can damage it, by choosing to attack it. It has AC 21 and 300 hit points.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 139</i></p>
+			<div class="reference"><div element="ID_PHB_SPELL_BANISHMENT" /><div element="ID_PHB_SPELL_BEACON_OF_HOPE" /><div element="ID_PHB_SPELL_BRANDING_SMITE" /><div element="ID_PHB_SPELL_EARTHQUAKE" /><div element="ID_PHB_SPELL_HEROISM" /></div>
+		</description>
+		<sheet action="Bonus Action">
+			<description>Release Zeal to hover within 5 ft., or send it up to 50 ft. to make one attack or return to you. Its hits deal an extra 3d10 radiant. While holding it, you are immune to being charmed, frightened, paralyzed, poisoned or stunned. Action, each once per dawn (DC 18): Banishment, Beacon of Hope, Branding Smite, Earthquake, Heroism. [GHPG]</description>
+		</sheet>
+		<setters>
+			<set name="keywords">radiant</set>
+			<set name="category">Magic Weapons</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="weapon">Warhammer</set>
+			<set name="type" addition="warhammer">Weapon</set>
+			<set name="attunement" addition="by a seraph">true</set>
+			<set name="rarity">Artifact</set>
+			<set name="enhancement">3</set>
+		</setters>
+	</element>
+
+	<element name="Ring of Truth" type="Magic Item" source="Grim Hollow: The Players Guide" id="ID_GHPG_MAGIC_ITEM_RING_OF_TRUTH">
+		<description>
+			<p>A golden band stamped with smiling faces. While you are attuned to it, you constantly give off an aura that works like <i>Zone of Truth</i>, in a 15-foot-radius sphere centered on you.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 140</i></p>
+			<div class="reference"><div element="ID_PHB_SPELL_ZONE_OF_TRUTH" /></div>
+		</description>
+		<sheet>
+			<description>You constantly emit the effect of Zone of Truth in a 15-ft. radius. [GHPG]</description>
+		</sheet>
+		<setters>
+			<set name="keywords"></set>
+			<set name="category">Rings</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">ring</set>
+			<set name="type">Ring</set>
+			<set name="attunement">true</set>
+			<set name="rarity">Uncommon</set>
+		</setters>
+	</element>
+
+	<element name="Humble Frock" type="Magic Item" source="Grim Hollow: The Players Guide" id="ID_GHPG_MAGIC_ITEM_HUMBLE_FROCK">
+		<description>
+			<p>A rough, worn frock full of holes. A seraph who wears it with no other armor or clothing automatically succeeds on checks to hide their divine appearance.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 140</i></p>
+		</description>
+		<setters>
+			<set name="keywords"></set>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">body</set>
+			<set name="type">Wondrous Item</set>
+			<set name="attunement" addition="by a seraph">true</set>
+			<set name="rarity">Uncommon</set>
+		</setters>
+	</element>
+
+	<element name="Ectoplasmic Whip" type="Magic Item" source="Grim Hollow: The Players Guide" id="ID_GHPG_MAGIC_ITEM_ECTOPLASMIC_WHIP">
+		<description>
+			<p>A whip of silver plasma that flickers in and out of reality. You have +1 to attack and damage rolls with it.</p>
+			<p class="indent">Creatures that aren’t undead can’t see it. You have advantage on attacks with it against creatures that can’t perceive it.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 140</i></p>
+		</description>
+		<sheet>
+			<description>You have advantage on attacks with this whip against creatures that can’t perceive it. It is invisible to creatures that aren’t undead. [GHPG]</description>
+		</sheet>
+		<setters>
+			<set name="keywords"></set>
+			<set name="category">Magic Weapons</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="weapon">Whip</set>
+			<set name="type" addition="whip">Weapon</set>
+			<set name="attunement" addition="by a spectre">true</set>
+			<set name="rarity">Rare</set>
+			<set name="enhancement">1</set>
+		</setters>
+	</element>
+
+	<element name="Banshee Box" type="Magic Item" source="Grim Hollow: The Players Guide" id="ID_GHPG_MAGIC_ITEM_BANSHEE_BOX">
+		<description>
+			<p>An ivory music box inlaid with tiny silver scenes of violence. When you open the lid while attuned, you can mentally choose any sound or soundscape, from ghostly piano to a lively party to endless screams. It plays until the box is closed; close and reopen it to change the sound.</p>
+			<p class="indent">When you open it, choose whether the sound can be heard within 5, 30 or 120 feet. If you go more than 300 feet away, the lid shuts and the sound stops.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 140</i></p>
+		</description>
+		<setters>
+			<set name="keywords"></set>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">misc</set>
+			<set name="type">Wondrous Item</set>
+			<set name="attunement" addition="by a spectre">true</set>
+			<set name="rarity">Uncommon</set>
+		</setters>
+	</element>
+
+	<element name="Wand of the Poltergeist" type="Magic Item" source="Grim Hollow: The Players Guide" id="ID_GHPG_MAGIC_ITEM_WAND_OF_THE_POLTERGEIST">
+		<description>
+			<p>This wand of swirled dark and white wood ends in a screaming skull. It has 7 charges and regains 1d6 + 1 each day at dusk. While holding it, you can use an action to cast one of these spells from it without components, using your Transformation Save DC: <i>Shatter</i> (1 charge), <i>Major Image</i> (3 charges) or <i>Animate Objects</i> (4 charges).</p>
+			<p class="indent">If you expend the last charge, roll a d20. On a 20, the wand explodes into splinters and is destroyed.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 140</i></p>
+			<div class="reference"><div element="ID_PHB_SPELL_SHATTER" /><div element="ID_PHB_SPELL_MAJOR_IMAGE" /><div element="ID_PHB_SPELL_ANIMATE_OBJECTS" /></div>
+		</description>
+		<sheet action="Action">
+			<description>Cast Shatter (1), Major Image (3) or Animate Objects (4) with your Transformation Save DC. Regains 1d6 + 1 at dusk. [GHPG]</description>
+		</sheet>
+		<setters>
+			<set name="keywords">charges</set>
+			<set name="category">Wands</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">onehand</set>
+			<set name="type">Wand</set>
+			<set name="attunement" addition="by a spectre">true</set>
+			<set name="rarity">Very Rare</set>
+			<set name="charges">7</set>
+		</setters>
+	</element>
+
+	<element name="Mortal Coil" type="Magic Item" source="Grim Hollow: The Players Guide" id="ID_GHPG_MAGIC_ITEM_MORTAL_COIL">
+		<description>
+			<p>A ring of hundreds of woven rose gold wires. While wearing it, a spectre can use a bonus action to become fully corporeal. They then don’t register as undead to magical effects and interact with the world like any humanoid, but they lose all the benefits of their transformation. They can return to their true form with another bonus action.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 140</i></p>
+		</description>
+		<sheet action="Bonus Action">
+			<description>Become corporeal, or return to your true form. While corporeal, you don’t register as undead to magic, but you lose all benefits of your transformation. [GHPG]</description>
+		</sheet>
+		<setters>
+			<set name="keywords"></set>
+			<set name="category">Rings</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">ring</set>
+			<set name="type">Ring</set>
+			<set name="attunement" addition="by a spectre">true</set>
+			<set name="rarity">Uncommon</set>
+		</setters>
+	</element>
+
+	<element name="Sun Shades" type="Magic Item" source="Grim Hollow: The Players Guide" id="ID_GHPG_MAGIC_ITEM_SUN_SHADES">
+		<description>
+			<p>Black leather goggles with clouded lenses. While wearing them, you don’t have disadvantage on attack rolls and ability checks made in sunlight, but you can’t see in complete darkness, even with darkvision.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 141</i></p>
+		</description>
+		<sheet>
+			<description>You don’t have disadvantage on attack rolls and ability checks in sunlight. You can’t see in complete darkness, even with darkvision. [GHPG]</description>
+		</sheet>
+		<setters>
+			<set name="keywords">vampire, sunlight</set>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">head</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+		</setters>
+	</element>
+
+	<element name="Blood Capsule" type="Magic Item" source="Grim Hollow: The Players Guide" id="ID_GHPG_MAGIC_ITEM_BLOOD_CAPSULE">
+		<description>
+			<p>A cylindrical flask etched with necrotic runes. It holds enough humanoid blood to sustain a vampire for one day and keeps it fresh for up to one year.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 141</i></p>
+		</description>
+		<setters>
+			<set name="keywords">vampire</set>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">misc</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+		</setters>
+	</element>
+
+	<element name="Light Drinker" type="Magic Item" source="Grim Hollow: The Players Guide" id="ID_GHPG_MAGIC_ITEM_LIGHT_DRINKER">
+		<description>
+			<p>A sword made from one piece of black metal that seems to swallow light. You have +2 to attack and damage rolls with it, and it deals cold damage instead of slashing. While attuned, you have darkvision out to 60 feet and can see in magical darkness.</p>
+			<p class="indent">As a bonus action, you can make the sword give off magical darkness in a 15-foot radius, with dim light for 15 feet more. While it is active, you can use an action to grow or shrink both radii by 5 feet each, to no more than 30 feet or less than 10 feet each. Only an <i>Antimagic Field</i> can suppress this darkness.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 141</i></p>
+			<div class="reference"><div element="ID_PHB_SPELL_ANTIMAGIC_FIELD" /></div>
+		</description>
+		<sheet action="Bonus Action">
+			<description>Emit magical darkness in a 15-ft. radius and dim light for 15 ft. more. Action: change both by 5 ft. (10 to 30 ft. each). The sword deals cold damage instead of slashing, and you can see in magical darkness. [GHPG]</description>
+		</sheet>
+		<setters>
+			<set name="keywords">cold, darkness, vampire</set>
+			<set name="category">Magic Weapons</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="weapon">Longsword</set>
+			<set name="type" addition="longsword">Weapon</set>
+			<set name="attunement">true</set>
+			<set name="rarity">Very Rare</set>
+			<set name="enhancement">2</set>
+		</setters>
+		<rules>
+			<grant type="Vision" id="ID_VISION_DARKVISION" />
+		</rules>
+	</element>
+
+	<element name="Angelskin Armor" type="Magic Item" source="Grim Hollow: The Players Guide" id="ID_GHPG_MAGIC_ITEM_ANGELSKIN_ARMOR">
+		<description>
+			<p>Leather armor made from the flayed skin of angels. While wearing it, you are immune to bludgeoning, piercing and slashing damage from nonmagical attacks, including those with nonmagical wooden or silvered weapons.</p>
+			<p class="indent">Any celestial that sees the armor at once becomes hostile to you.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 141</i></p>
+		</description>
+		<sheet>
+			<description>You are immune to bludgeoning, piercing and slashing damage from nonmagical attacks, including wooden or silvered weapons. Celestials that see the armor become hostile. [GHPG]</description>
+		</sheet>
+		<setters>
+			<set name="keywords">vampire, immunity</set>
+			<set name="category">Magic Armor</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">body</set>
+			<set name="armor">Leather</set>
+			<set name="type" addition="leather">Armor</set>
+			<set name="rarity">Rare</set>
+		</setters>
+	</element>
+
+	<element name="Watcher’s Candle" type="Magic Item" source="Grim Hollow: The Players Guide" id="ID_GHPG_MAGIC_ITEM_WATCHERS_CANDLE">
+		<description>
+			<p>You can’t light this tapered black candle. It lights itself with a purple flame when a celestial, fey, fiend or undead comes within 120 feet, burns for one hour, and can’t be used again.</p>
+			<p class="indent">It doesn’t work while wrapped up or stowed in a container.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 142</i></p>
+		</description>
+		<setters>
+			<set name="keywords"></set>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">misc</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+			<set name="stackable">true</set>
+		</setters>
+	</element>
+
+	<element name="Seeing Glass" type="Magic Item" source="Grim Hollow: The Players Guide" id="ID_GHPG_MAGIC_ITEM_SEEING_GLASS">
+		<description>
+			<p>An ornate silver hand mirror with a motif of withered roses. It shows the true form of any creature reflected in it, as if seen with truesight, including invisible creatures, shapechangers and creatures hiding a hideous appearance.</p>
+			<p class="indent">If it is turned on a vampire, it shatters and is destroyed.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 142</i></p>
+		</description>
+		<setters>
+			<set name="keywords"></set>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">onehand</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Very Rare</set>
+		</setters>
+	</element>
+
+	<element name="Stitching Needle" type="Magic Item" source="Grim Hollow: The Players Guide" id="ID_GHPG_MAGIC_ITEM_STITCHING_NEEDLE">
+		<description>
+			<p>A black iron needle that pierces skin with ease. A creature whose mouth is sewn shut with it can’t speak or cast spells with verbal components, but gains telepathy out to 60 feet. The creature it speaks to must understand at least one language, though not a shared one. A listener without telepathy can reply but can’t start a conversation.</p>
+			<p class="indent">It takes 10 minutes to stitch a creature’s mouth, and it must be willing, unconscious or incapacitated. The stitches come out in 1 minute.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 142</i></p>
+		</description>
+		<setters>
+			<set name="keywords"></set>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">misc</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Rare</set>
+		</setters>
+	</element>
+
+	<element name="Hunter’s Mutagen" type="Magic Item" source="Grim Hollow: The Players Guide" id="ID_GHPG_MAGIC_ITEM_HUNTERS_MUTAGEN">
+		<description>
+			<p>A glowing green liquid. For one hour after you drink it, you are immune to poison and disease and can’t contract curses such as lycanthropy or mummy rot. At the end of the hour, you gain one level of exhaustion.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 142</i></p>
+		</description>
+		<setters>
+			<set name="keywords"></set>
+			<set name="category">Potions</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="type">Potion</set>
+			<set name="rarity">Rare</set>
+			<set name="stackable">true</set>
+		</setters>
+	</element>
+</elements>

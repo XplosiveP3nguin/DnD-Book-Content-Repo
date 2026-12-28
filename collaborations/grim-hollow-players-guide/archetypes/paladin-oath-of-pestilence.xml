@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Oath of Pestilence</name>
+		<description>Personal-use content for Grim Hollow: The Players Guide. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Oath of Pestilence" type="Archetype" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_PALADIN_OATH_OF_PESTILENCE">
+		<supports>Sacred Oath</supports>
+		<description>
+			<p class="flavor">You carry the sickness gladly. The strong will outlive it, and the rest were always going to die.</p>
+			<div element="ID_GHPG_ARCHETYPE_FEATURE_PALADIN_OATH_OF_PESTILENCE_TENETS" />
+			<div element="ID_GHPG_ARCHETYPE_FEATURE_PALADIN_OATH_OF_PESTILENCE_OATH_SPELLS" />
+			<div element="ID_GHPG_ARCHETYPE_FEATURE_PALADIN_OATH_OF_PESTILENCE_CHANNEL_DIVINITY_DEBILITATING_FEVER" />
+			<div element="ID_GHPG_ARCHETYPE_FEATURE_PALADIN_OATH_OF_PESTILENCE_CHANNEL_DIVINITY_ENTROPIC_INFECTION" />
+			<div element="ID_GHPG_ARCHETYPE_FEATURE_PALADIN_OATH_OF_PESTILENCE_AURA_OF_RAMPANT_SICKNESS" />
+			<div element="ID_GHPG_ARCHETYPE_FEATURE_PALADIN_OATH_OF_PESTILENCE_DISGUSTING_RESILIENCE" />
+			<div element="ID_GHPG_ARCHETYPE_FEATURE_PALADIN_OATH_OF_PESTILENCE_PLAGUEBRINGER" />
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 58</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_GHPG_ARCHETYPE_FEATURE_PALADIN_OATH_OF_PESTILENCE_TENETS" level="3" />
+			<grant type="Archetype Feature" id="ID_GHPG_ARCHETYPE_FEATURE_PALADIN_OATH_OF_PESTILENCE_OATH_SPELLS" level="3" />
+			<grant type="Archetype Feature" id="ID_GHPG_ARCHETYPE_FEATURE_PALADIN_OATH_OF_PESTILENCE_CHANNEL_DIVINITY_DEBILITATING_FEVER" level="3" />
+			<grant type="Archetype Feature" id="ID_GHPG_ARCHETYPE_FEATURE_PALADIN_OATH_OF_PESTILENCE_CHANNEL_DIVINITY_ENTROPIC_INFECTION" level="3" />
+			<grant type="Archetype Feature" id="ID_GHPG_ARCHETYPE_FEATURE_PALADIN_OATH_OF_PESTILENCE_AURA_OF_RAMPANT_SICKNESS" level="7" />
+			<grant type="Archetype Feature" id="ID_GHPG_ARCHETYPE_FEATURE_PALADIN_OATH_OF_PESTILENCE_DISGUSTING_RESILIENCE" level="15" />
+			<grant type="Archetype Feature" id="ID_GHPG_ARCHETYPE_FEATURE_PALADIN_OATH_OF_PESTILENCE_PLAGUEBRINGER" level="20" />
+		</rules>
+	</element>
+
+	<element name="Tenets" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_PALADIN_OATH_OF_PESTILENCE_TENETS">
+		<description>
+			<p>Your oath holds you to these ideals.</p>
+			<p class="indent"><b><i>Strength in Resilience.</i></b> What you survive makes you stronger. Spread hardship and plague, and strength will grow.</p>
+			<p class="indent"><b><i>All Things Must Pass.</i></b> Life ends in death, and nothing about that is unnatural or wrong.</p>
+			<p class="indent"><b><i>Might Makes Right.</i></b> Plague ignores mortal law and takes what it wants. Follow its example.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 58</i></p>
+		</description>
+		<sheet display="false" />
+	</element>
+
+	<element name="Oath Spells" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_PALADIN_OATH_OF_PESTILENCE_OATH_SPELLS">
+		<description>
+			<p>You always have these spells prepared once you reach the paladin level shown. They don’t count against the number you can prepare, and they are paladin spells for you.</p>
+			<table><thead><tr><td>Paladin Level</td><td>Spells</td></tr></thead><tr><td>3</td><td><i>Bane, Inflict Wounds</i></td></tr><tr><td>5</td><td><i>Acid Arrow, Ray of Enfeeblement</i></td></tr><tr><td>9</td><td><i>Flash Fever, Stinking Cloud</i></td></tr><tr><td>13</td><td><i>Blight, Confusion</i></td></tr><tr><td>17</td><td><i>Contagion, Insect Plague</i></td></tr></table>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 58</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Spell" id="ID_PHB_SPELL_BANE" level="3" spellcasting="Paladin" prepared="true" />
+			<grant type="Spell" id="ID_PHB_SPELL_INFLICT_WOUNDS" level="3" spellcasting="Paladin" prepared="true" />
+			<grant type="Spell" id="ID_PHB_SPELL_MELFS_ACID_ARROW" level="5" spellcasting="Paladin" prepared="true" />
+			<grant type="Spell" id="ID_PHB_SPELL_RAY_OF_ENFEEBLEMENT" level="5" spellcasting="Paladin" prepared="true" />
+			<grant type="Spell" id="ID_GHPG_SPELL_FLASH_FEVER" level="9" spellcasting="Paladin" prepared="true" />
+			<grant type="Spell" id="ID_PHB_SPELL_STINKING_CLOUD" level="9" spellcasting="Paladin" prepared="true" />
+			<grant type="Spell" id="ID_PHB_SPELL_BLIGHT" level="13" spellcasting="Paladin" prepared="true" />
+			<grant type="Spell" id="ID_PHB_SPELL_CONFUSION" level="13" spellcasting="Paladin" prepared="true" />
+			<grant type="Spell" id="ID_PHB_SPELL_CONTAGION" level="17" spellcasting="Paladin" prepared="true" />
+			<grant type="Spell" id="ID_PHB_SPELL_INSECT_PLAGUE" level="17" spellcasting="Paladin" prepared="true" />
+		</rules>
+	</element>
+
+	<element name="Channel Divinity: Debilitating Fever" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_PALADIN_OATH_OF_PESTILENCE_CHANNEL_DIVINITY_DEBILITATING_FEVER">
+		<description>
+			<p>Make a melee spell attack against a creature in your reach that isn’t a construct or undead. On a hit, it is diseased and incapacitated for 1 minute, and it can make a Constitution save at the end of each of its turns to end both. This is a natural disease, so anything that cures or eases disease works on it.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 59</i></p>
+		</description>
+		<sheet alt="Debilitating Fever" usage="Channel Divinity">
+			<description>Melee spell attack against a creature in reach (not a construct or undead). Hit: diseased and incapacitated for 1 minute; DC {{paladin:spellcasting:dc}} Constitution save at the end of each of its turns ends it. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Channel Divinity: Entropic Infection" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_PALADIN_OATH_OF_PESTILENCE_CHANNEL_DIVINITY_ENTROPIC_INFECTION">
+		<description>
+			<p>As an action, use your Channel Divinity on a creature you can see within 30 feet, which makes a Constitution save. If it fails, then for 1 minute it loses any resistance to necrotic damage and takes an extra 2d6 damage the first time it takes necrotic damage each turn.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 59</i></p>
+		</description>
+		<sheet alt="Entropic Infection" action="Action" usage="Channel Divinity">
+			<description>A creature you can see within 30 ft. makes a DC {{paladin:spellcasting:dc}} Constitution save. Failure: for 1 minute, it loses necrotic resistance and takes +2d6 damage the first time it takes necrotic damage each turn. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Aura of Rampant Sickness" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_PALADIN_OATH_OF_PESTILENCE_AURA_OF_RAMPANT_SICKNESS">
+		<description>
+			<p>When a creature within 10 feet of you makes an ability check, attack roll or saving throw, you can use your reaction to give the roll disadvantage. You can’t do so again until the start of your next turn. The aura’s range becomes 30 feet at 18th level.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 59</i></p>
+		</description>
+		<sheet action="Reaction">
+			<description>When a creature within 10 ft. makes an ability check, attack roll or save, impose disadvantage on the roll. [GHPG]</description>
+			<description level="18">When a creature within 30 ft. makes an ability check, attack roll or save, impose disadvantage on the roll. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Disgusting Resilience" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_PALADIN_OATH_OF_PESTILENCE_DISGUSTING_RESILIENCE">
+		<description>
+			<p>When damage would drop you to 0 hit points, you can spend any number of hit dice and subtract their total from it. If that brings it to 0, you take none.</p>
+			<p class="indent">If you are killed, your corpse bursts. Creatures within 20 feet that fail a Constitution save take 8d6 necrotic damage.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 59</i></p>
+		</description>
+		<sheet>
+			<description>When damage would drop you to 0 HP, spend any number of hit dice to reduce it by their total. If you die, creatures within 20 ft. make a Constitution save or take 8d6 necrotic damage. [GHPG]</description>
+		</sheet>
+	</element>
+
+	<element name="Plaguebringer" type="Archetype Feature" source="Grim Hollow: The Players Guide" id="ID_GHPG_ARCHETYPE_FEATURE_PALADIN_OATH_OF_PESTILENCE_PLAGUEBRINGER">
+		<description>
+			<p>You have resistance to necrotic damage and immunity to poison damage and the poisoned condition. Your hit point maximum can’t be reduced.</p>
+			<p class="indent">A creature of your choice that starts its turn within 5 feet of you, or moves there on its turn, takes necrotic damage equal to your Charisma modifier. It can’t take this damage again until its next turn starts.</p>
+			<p><i>Source: Grim Hollow: The Players Guide, PDF p. 59</i></p>
+		</description>
+		<sheet>
+			<description>Immune to the poisoned condition. Your HP maximum can’t be reduced. Creatures you choose that start their turn or move within 5 ft. of you take {{charisma:modifier}} necrotic damage, once per turn. [GHPG]</description>
+		</sheet>
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_NECROTIC" />
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_IMMUNITY_POISON" />
+		</rules>
+	</element>
+</elements>

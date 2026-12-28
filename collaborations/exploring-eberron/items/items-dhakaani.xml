@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Magic Items</name>
+		<description>Personal-use content for Exploring Eberron. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Breastplate of Kamvuul Norek" type="Magic Item" source="Exploring Eberron" id="ID_EXE_MAGIC_ITEM_BREASTPLATE_OF_KAMVUUL_NOREK">
+		<description>
+			<p>The adamantine breastplate of a hobgoblin hero famed for slaying aberrations.</p>
+			<p class="indent">While wearing it, you have a +2 bonus to AC, critical hits against you become normal hits, and you have advantage on saving throws against spells and other magical effects.</p>
+			<p class="indent">If you succeed on your save against the Mind Blast of a mind flayer or other aberration, you are unaffected, and the effect is reflected as if the cone came from you, with the aberration in its area.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 223</i></p>
+		</description>
+		<sheet>
+			<description>Critical hits against you become normal hits. You have advantage on saves against spells and other magical effects. If you save against an aberration’s Mind Blast, you are unaffected and it is reflected as a cone from you. [EXE]</description>
+		</sheet>
+		<setters>
+			<set name="keywords">breastplate, adamantine</set>
+			<set name="category">Magic Armor</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="type" addition="breastplate">Armor</set>
+			<set name="armor">Breastplate</set>
+			<set name="rarity">Legendary</set>
+			<set name="attunement">true</set>
+			<set name="slot">body</set>
+			<set name="name-format">Breastplate of Kamvuul Norek</set>
+		</setters>
+		<rules>
+			<stat name="ac:armored:enhancement" value="2" bonus="enhancement" />
+		</rules>
+	</element>
+
+	<element name="Ghaal’duur, the Mighty Dirge" type="Magic Item" source="Exploring Eberron" id="ID_EXE_MAGIC_ITEM_GHAALDUUR_THE_MIGHTY_DIRGE">
+		<description>
+			<p>A three-foot warhorn cut from a red dragon’s horn, banded in adamantine and covered in runes. It was made by Jhazaal Dhakaan, the dirge singer who united the warring clans, and every kech would fight to own it.</p>
+			<p class="indent"><b><i>Random Properties.</i></b> The horn has 2 minor beneficial properties and 1 minor detrimental property. A goblinoid attuned to it is immune to the detrimental one’s effects.</p>
+			<p class="indent"><b><i>Jhazaal’s Presence.</i></b> While you possess the horn and are attuned to it, your Charisma score increases by 4, to a maximum of 24.</p>
+			<p class="indent"><b><i>The Dragon’s Song.</i></b> Held in both hands, the horn is a spellcasting focus for your bard spells. Those cast through it gain these benefits:</p>
+			<ul><li>A duration of 1 minute or longer is doubled, to a maximum of 24 hours.</li><li>A range of 5 feet or greater is doubled.</li><li>A spell of 1st level or higher is cast as if with a slot 1 level higher than the one you expend.</li></ul>
+			<p class="indent"><b><i>The Sound of Victory.</i></b> While holding the horn in both hands, you can use an action to blow it. For the next 10 minutes, your allies within 600 feet that can hear you can add 1d4 to each attack roll and saving throw they make (2d4 for a goblinoid). Also, each enemy within 600 feet that can hear you must succeed on a Charisma saving throw against your bard spell save DC, or for the next 10 minutes it subtracts 1d4 from its attack rolls and saving throws (2d4 if it is a goblinoid). Once you use this property, you must finish a short or long rest before you can use it again.</p>
+			<p class="indent"><b><i>Destroying the Horn.</i></b> It is said that only the fire of Jharaashta, the dragon who gave up the horn, can destroy it. Most sages assume he died long ago.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 223</i></p>
+		</description>
+		<sheet action="Action" usage="1/Short Rest">
+			<description>Blow the horn (both hands): for 10 minutes, allies within 600 ft. that can hear it add 1d4 to attack rolls and saves (goblinoids 2d4), and enemies that fail a Charisma save (bard spell save DC) subtract 1d4 (goblinoids 2d4). As a bard focus: doubles spell durations of 1 minute or more (maximum 24 hours) and ranges of 5 ft. or more, and casts leveled spells one slot level higher. [EXE]</description>
+		</sheet>
+		<setters>
+			<set name="keywords">instrument, horn, bard</set>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Artifact</set>
+			<set name="attunement" addition="by a bard">true</set>
+			<set name="slot">twohand</set>
+		</setters>
+		<rules>
+			<stat name="charisma" value="4" />
+			<stat name="charisma:max:extra" value="4" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Grieving Tree" type="Magic Item" source="Exploring Eberron" id="ID_EXE_MAGIC_ITEM_GRIEVING_TREE">
+		<description>
+			<p>A giant skeletal tree of pure white marble, weighing thousands of pounds. The daashor Taruuzh built these prisons to keep victims alive in torment. The way to control one died with him, so attuning means rediscovering lost techniques. While attuned and within 120 feet of the tree, you can use its action and bonus action properties.</p>
+			<p class="indent"><b><i>Grab.</i></b> As an action, you target a creature within 20 feet of the tree. It must succeed on a DC 24 Dexterity saving throw, or it takes 6d6 magical piercing damage and is caught in the branches, stunned until released.</p>
+			<p class="indent"><b><i>Eviscerate.</i></b> As an action, you command the tree to drain its prisoners. Every creature stunned by the tree takes 8d6 magical piercing damage, and half of the total damage is added to the Lingering Life pool.</p>
+			<p class="indent"><b><i>Answering for Their Crimes.</i></b> As an action, you cast <i>speak with dead</i> on a corpse held by the tree, without a spell slot or material components. The corpse must answer truthfully.</p>
+			<p class="indent"><b><i>Prisoners of the Tree.</i></b> The tree can hold up to four creatures or corpses. When it is full, you must release one before it can take another.</p>
+			<p class="indent"><b><i>Lingering Life.</i></b> The tree has a pool of hit points that starts at 20, grows through Eviscerate, and holds at most 200. While the pool isn’t empty, a prisoner that drops to 0 hit points but is still alive is healed for 1d4+1 hit points, which come out of the pool.</p>
+			<p class="indent"><b><i>Freeing a Prisoner.</i></b> You can use a bonus action to have the tree release one prisoner. Another creature within 5 feet of a prisoner can also try to pull it free with a DC 20 Strength (Athletics) check. Both of them take 3d6 magical piercing damage whether it works or not.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 224</i></p>
+			<div class="reference"><div element="ID_PHB_SPELL_SPEAK_WITH_DEAD" /></div>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="type" addition="eldritch machine">Wondrous Item</set>
+			<set name="rarity">Eldritch Machine</set>
+			<set name="attunement" addition="using lost techniques">true</set>
+			<set name="slot">misc</set>
+		</setters>
+	</element>
+
+	<element name="Keeper’s Fang" type="Magic Item" source="Exploring Eberron" id="ID_EXE_MAGIC_ITEM_KEEPERS_FANG">
+		<description>
+			<p>An assassin’s dagger with a Khyber dragonshard in the pommel. Nobody agrees where it sends the souls it takes.</p>
+			<p class="indent">This magic weapon has a +1 bonus to attack and damage rolls. When you use it to reduce a creature to 0 hit points, the creature is slain and its soul is removed. Only a <i>wish</i> spell can restore it to life.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 224</i></p>
+			<div class="reference"><div element="ID_PHB_SPELL_WISH" /></div>
+		</description>
+		<setters>
+			<set name="keywords">dagger</set>
+			<set name="category">Magic Weapons</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="type" addition="dagger">Weapon</set>
+			<set name="weapon">Dagger</set>
+			<set name="rarity">Rare</set>
+			<set name="enhancement">1</set>
+			<set name="name-format">Keeper’s Fang</set>
+		</setters>
+	</element>
+
+	<element name="Byeshk Weapon" type="Magic Item" source="Exploring Eberron" id="ID_EXE_MAGIC_ITEM_BYESHK_WEAPON">
+		<description>
+			<p>Byeshk is a rare, heavy purple metal that harms the aberrations of the daelkyr. A melee weapon made of it or coated with it isn’t magical, but whenever you hit an aberration with it, the aberration takes an extra 1d6 damage of the weapon’s type and can’t regain hit points until the start of your next turn.</p>
+			<p class="indent">A byeshk weapon costs 400 gp more than the normal version.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 224</i></p>
+		</description>
+		<setters>
+			<set name="keywords">byeshk, aberration</set>
+			<set name="category">Weapons</set>
+			<set name="cost" currency="gp">400</set>
+			<set name="type" addition="any melee weapon">Weapon</set>
+			<set name="weapon">ID_INTERNAL_WEAPON_CATEGORY_SIMPLE_MELEE||ID_INTERNAL_WEAPON_CATEGORY_MARTIAL_MELEE</set>
+			<set name="name-format">Byeshk {{parent}}</set>
+		</setters>
+	</element>
+
+	<element name="Shaarat’doovol, the Blade of Truth" type="Magic Item" source="Exploring Eberron" id="ID_EXE_MAGIC_ITEM_SHAARATDOOVOL_THE_BLADE_OF_TRUTH">
+		<description>
+			<p>This longsword was forged below Sharn for a Dhakaani hero who died fighting the daelkyr Belashyrra. A silent sentience in the blade shares its emotions and desires with you while you’re attuned. Its purpose is to protect the innocent from the daelkyr.</p>
+			<p class="indent">This magic weapon has a +3 bonus to attack and damage rolls. When you hit an aberration with it, the aberration takes an extra 2d10 radiant damage.</p>
+			<p class="indent"><b><i>Unyielding Duty.</i></b> If you have the sword’s favor, it can choose to grant you these benefits while you wield it: truesight with a range of 90 feet, resistance to psychic damage, and immunity to being charmed or frightened.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 225</i></p>
+		</description>
+		<sheet>
+			<description>+2d10 radiant damage against aberrations. While you have its favor and wield it: truesight 90 ft., resistance to psychic damage, and you can’t be charmed or frightened. [EXE]</description>
+		</sheet>
+		<setters>
+			<set name="keywords">longsword, sentient, aberration</set>
+			<set name="category">Magic Weapons</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="type" addition="longsword">Weapon</set>
+			<set name="weapon">Longsword</set>
+			<set name="rarity">Legendary</set>
+			<set name="attunement">true</set>
+			<set name="enhancement">3</set>
+			<set name="name-format">Shaarat’doovol</set>
+		</setters>
+	</element>
+
+	<element name="Uul’kur (Dream Key)" type="Magic Item" source="Exploring Eberron" id="ID_EXE_MAGIC_ITEM_UULKUR_DREAM_KEY">
+		<description>
+			<p>An iron token, often worn as a brooch, set with a sliver of Siberys dragonshard. Only the chot’uul monks of the Heirs of Dhakaan know how to make it.</p>
+			<p class="indent">When you sleep with it on your person, you stay lucid in your dreams and remember them clearly when you wake.</p>
+			<p class="indent">If you understand how it works, you can bind it to your dreams as an action, until dawn the next day. While it is bound, any creature that sleeps with it on their person shares your dream instead of having their own, as long as you’re asleep at the same time.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 225</i></p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Common</set>
+			<set name="slot">misc</set>
+		</setters>
+	</element>
+
+	<element name="Vola’khesh" type="Magic Item" source="Exploring Eberron" id="ID_EXE_MAGIC_ITEM_VOLAKHESH">
+		<description>
+			<p>A small carved stone on a strap for the wrist or neck, made by the duur’kala for their elite units. The stones come in linked sets of up to ten, and a link can’t be changed once made.</p>
+			<p class="indent">While wearing one, you can use a bonus action to whisper a message that is heard by every creature within 120 feet wearing a linked vola’khesh. It is blocked by 3 feet of wood, 1 foot of stone, 1 inch of common metal or magical silence, but it can travel around corners and through openings.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 225</i></p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Common</set>
+			<set name="slot">neck</set>
+		</setters>
+	</element>
+
+	<element name="Kra’uul (Dreambound Item)" type="Magic Item" source="Exploring Eberron" id="ID_EXE_MAGIC_ITEM_KRAUUL_DREAMBOUND_ITEM">
+		<description>
+			<p>An object the chot’uul monks have bound to its owner’s dreams. While you dream, the object stays with your body, but its idea goes with you, and you can use it in Dal Quor.</p>
+			<p class="indent">A kra’uul made from a mundane object is a common magic item. One made from a magic item has the same rarity as the original.</p>
+			<p><i>Source: Exploring Eberron, PDF p. 225</i></p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="type" addition="any object">Wondrous Item</set>
+			<set name="rarity">Common</set>
+			<set name="slot">misc</set>
+		</setters>
+	</element>
+</elements>
