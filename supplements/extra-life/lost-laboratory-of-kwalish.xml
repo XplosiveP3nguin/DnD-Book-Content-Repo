@@ -209,13 +209,13 @@
 			<set name="charges">3</set>
 		</setters>
 	</element>
-	<element name="Gambler’s Blade, +1" type="Magic Item" source="Lost Laboratory of Kwalish" id="ID_LLOK_MAGIC_ITEM_GAMBLERS_BLADE_1">
+	<element name="Gambler’s Blade" type="Magic Item" source="Lost Laboratory of Kwalish" id="ID_LLOK_MAGIC_ITEM_GAMBLERS_BLADE">
 		<description>
 			<p>Choose a magical bonus of +1 to +3. This sword gains that bonus to its attack and damage rolls. For each point of bonus you choose for the sword, you take a corresponding penalty (−1 to −3) to your death saving throws. You can change this magical bonus each day at dawn.</p>
 			<p class="indent"><strong><em>Curse.</em></strong> This weapon is cursed, and becoming attuned to it extends the curse to you. Until the curse is broken with a <em>remove curse</em> spell or similar magic, you are unwilling to part with the weapon.</p>
 		</description>
 		<sheet>
-			<description>You take a −1 penalty to your death saving throws. You can change the blade’s bonus, and the penalty with it, each day at dawn.</description>
+			<description>The blade has a bonus of +1 to +3 to attack and damage rolls, and you take the same number off your death saving throws. You can change the bonus each day at dawn.</description>
 		</sheet>
 		<setters>
 			<set name="keywords">any sword, cursed, death saving throw</set>
@@ -227,50 +227,34 @@
 			<set name="cursed">true</set>
 			<set name="enhancement">1</set>
 			<set name="weapon">ID_INTERNAL_WEAPON_GROUP_SWORDS</set>
+			<set name="name-format">Gambler’s {{parent}}</set>
+		</setters>
+		<app><bonus most="3" death-saves="-1" /></app>
+	</element>
+	<!-- The blade was an item for each bonus. These aren't offered any more: they are for characters saved with one. -->
+	<element name="Gambler’s Blade, +1" type="Grants" source="Lost Laboratory of Kwalish" id="ID_LLOK_MAGIC_ITEM_GAMBLERS_BLADE_1">
+		<setters>
+			<set name="attunement">true</set>
+			<set name="enhancement">1</set>
 			<set name="name-format">Gambler’s {{parent}}, +1</set>
 		</setters>
+		<app><now item="ID_LLOK_MAGIC_ITEM_GAMBLERS_BLADE" bonus="1" /></app>
 	</element>
-	<element name="Gambler’s Blade, +2" type="Magic Item" source="Lost Laboratory of Kwalish" id="ID_LLOK_MAGIC_ITEM_GAMBLERS_BLADE_2">
-		<description>
-			<p>Choose a magical bonus of +1 to +3. This sword gains that bonus to its attack and damage rolls. For each point of bonus you choose for the sword, you take a corresponding penalty (−1 to −3) to your death saving throws. You can change this magical bonus each day at dawn.</p>
-			<p class="indent"><strong><em>Curse.</em></strong> This weapon is cursed, and becoming attuned to it extends the curse to you. Until the curse is broken with a <em>remove curse</em> spell or similar magic, you are unwilling to part with the weapon.</p>
-		</description>
-		<sheet>
-			<description>You take a −2 penalty to your death saving throws. You can change the blade’s bonus, and the penalty with it, each day at dawn.</description>
-		</sheet>
+	<element name="Gambler’s Blade, +2" type="Grants" source="Lost Laboratory of Kwalish" id="ID_LLOK_MAGIC_ITEM_GAMBLERS_BLADE_2">
 		<setters>
-			<set name="keywords">any sword, cursed, death saving throw</set>
-			<set name="category">Magic Weapons</set>
-			<set name="cost" currency="gp">0</set>
-			<set name="type" addition="any sword">Weapon</set>
 			<set name="attunement">true</set>
-			<set name="rarity">Rare</set>
-			<set name="cursed">true</set>
 			<set name="enhancement">2</set>
-			<set name="weapon">ID_INTERNAL_WEAPON_GROUP_SWORDS</set>
 			<set name="name-format">Gambler’s {{parent}}, +2</set>
 		</setters>
+		<app><now item="ID_LLOK_MAGIC_ITEM_GAMBLERS_BLADE" bonus="2" /></app>
 	</element>
-	<element name="Gambler’s Blade, +3" type="Magic Item" source="Lost Laboratory of Kwalish" id="ID_LLOK_MAGIC_ITEM_GAMBLERS_BLADE_3">
-		<description>
-			<p>Choose a magical bonus of +1 to +3. This sword gains that bonus to its attack and damage rolls. For each point of bonus you choose for the sword, you take a corresponding penalty (−1 to −3) to your death saving throws. You can change this magical bonus each day at dawn.</p>
-			<p class="indent"><strong><em>Curse.</em></strong> This weapon is cursed, and becoming attuned to it extends the curse to you. Until the curse is broken with a <em>remove curse</em> spell or similar magic, you are unwilling to part with the weapon.</p>
-		</description>
-		<sheet>
-			<description>You take a −3 penalty to your death saving throws. You can change the blade’s bonus, and the penalty with it, each day at dawn.</description>
-		</sheet>
+	<element name="Gambler’s Blade, +3" type="Grants" source="Lost Laboratory of Kwalish" id="ID_LLOK_MAGIC_ITEM_GAMBLERS_BLADE_3">
 		<setters>
-			<set name="keywords">any sword, cursed, death saving throw</set>
-			<set name="category">Magic Weapons</set>
-			<set name="cost" currency="gp">0</set>
-			<set name="type" addition="any sword">Weapon</set>
 			<set name="attunement">true</set>
-			<set name="rarity">Rare</set>
-			<set name="cursed">true</set>
 			<set name="enhancement">3</set>
-			<set name="weapon">ID_INTERNAL_WEAPON_GROUP_SWORDS</set>
 			<set name="name-format">Gambler’s {{parent}}, +3</set>
 		</setters>
+		<app><now item="ID_LLOK_MAGIC_ITEM_GAMBLERS_BLADE" bonus="3" /></app>
 	</element>
 	<element name="Heward’s Hireling Armor" type="Magic Item" source="Lost Laboratory of Kwalish" id="ID_LLOK_MAGIC_ITEM_HEWARDS_HIRELING_ARMOR">
 		<description>
