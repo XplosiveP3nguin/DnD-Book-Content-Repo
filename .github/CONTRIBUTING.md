@@ -6,7 +6,7 @@ Please report problems here, not to Aurora Legacy or the Aurora character builde
 
 ## Reporting a problem
 
-Open an [issue](https://github.com/XplosiveP3nguin/DnD-Build-Content-Repo/issues) and say:
+Open an [issue](https://github.com/XplosiveP3nguin/DnD-Book-Content-Repo/issues) and say:
 
 - the book, and the name of the thing that's wrong
 - what the app shows
@@ -26,7 +26,7 @@ Don't paste whole pages of a book, and don't attach scans or PDFs. A sentence in
 Every `<file url="...">` in an `<update>` or `<files>` block points to this repository:
 
 ```text
-https://raw.githubusercontent.com/XplosiveP3nguin/DnD-Build-Content-Repo/master/
+https://raw.githubusercontent.com/XplosiveP3nguin/DnD-Book-Content-Repo/master/
 ```
 
 The file's name must match the end of its link, and the file must be here.

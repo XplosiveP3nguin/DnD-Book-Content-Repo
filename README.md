@@ -1,4 +1,4 @@
-# DnD-Build-Content-Repo
+# DnD-Book-Content-Repo
 
 Rules content for our own D&D character app, which downloads it from here. This is an unofficial fan project for **personal use only**. It is **not for commercial use**: nothing here is sold, and nothing here may be used to make money.
 
@@ -41,7 +41,7 @@ These files are meant for use with books you already own. They are not a replace
 
 We claim no ownership of any of this material, and we grant no licence to it. This project is not affiliated with, endorsed by or sponsored by Wizards of the Coast, Blizzard Entertainment, Aurora Builder, Aurora Legacy or any other publisher.
 
-If you own the rights to something here and have a concern, please [open an issue](https://github.com/XplosiveP3nguin/DnD-Build-Content-Repo/issues) and we will look into it promptly.
+If you own the rights to something here and have a concern, please [open an issue](https://github.com/XplosiveP3nguin/DnD-Book-Content-Repo/issues) and we will look into it promptly.
 
 ## How the files are organised
 
