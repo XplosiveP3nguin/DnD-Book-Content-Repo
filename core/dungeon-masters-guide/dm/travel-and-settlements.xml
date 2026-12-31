@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Travel and Settlements</name>
+		<description>Weather, wilderness travel, ships and settlement tables from the Dungeon Master’s Guide (2014).</description>
+		<update version="0.0.1">
+			<file name="travel-and-settlements.xml" url="https://raw.githubusercontent.com/XplosiveP3nguin/DnD-Build-Content-Repo/master/core/dungeon-masters-guide/dm/travel-and-settlements.xml" />
+		</update>
+	</info>
+
+	<element name="Weather (2014)" type="Rule" source="Dungeon Master’s Guide" id="ID_WOTC_DMG_RULE_WEATHER_2014">
+		<supports>DM Rule, Travel</supports>
+		<description>
+			<table><thead><tr><td>1d20</td><td>Temperature</td></tr></thead><tr><td>1–14</td><td>Normal for the season</td></tr><tr><td>15–17</td><td>1d4 × 10°F colder</td></tr><tr><td>18–20</td><td>1d4 × 10°F hotter</td></tr></table>
+			<table><thead><tr><td>1d20</td><td>Wind</td></tr></thead><tr><td>1–12</td><td>None</td></tr><tr><td>13–17</td><td>Light</td></tr><tr><td>18–20</td><td>Strong</td></tr></table>
+			<table><thead><tr><td>1d20</td><td>Precipitation</td></tr></thead><tr><td>1–12</td><td>None</td></tr><tr><td>13–17</td><td>Light rain or snow</td></tr><tr><td>18–20</td><td>Heavy rain or snow</td></tr></table>
+			<p>At sea, strong wind with heavy rain makes a storm. The crew loses sight of all landmarks except bright ones such as a lighthouse, and checks to navigate have disadvantage.</p>
+			<p><i>Source: Dungeon Master’s Guide, p. 109, 118</i></p>
+		</description>
+	</element>
+
+	<element name="Weird Locales" type="Rule" source="Dungeon Master’s Guide" id="ID_WOTC_DMG_RULE_WEIRD_LOCALES">
+		<supports>DM Rule, Travel</supports>
+		<description>
+			<table><thead><tr><td>1d20</td><td>Locale</td></tr></thead><tr><td>1–2</td><td>Dead magic zone, like an <i>antimagic field</i></td></tr><tr><td>3</td><td>Wild magic zone (roll for a wild magic surge whenever a spell is cast)</td></tr><tr><td>4</td><td>Boulder with talking faces</td></tr><tr><td>5</td><td>Crystal cave that answers questions</td></tr><tr><td>6</td><td>Ancient tree with a spirit trapped inside</td></tr><tr><td>7–8</td><td>Battlefield whose fog sometimes takes humanoid shape</td></tr><tr><td>9–10</td><td>Permanent portal to another plane</td></tr><tr><td>11</td><td>Wishing well</td></tr><tr><td>12</td><td>Giant crystal shard in the ground</td></tr><tr><td>13</td><td>Shipwreck, perhaps far from water</td></tr><tr><td>14–15</td><td>Haunted hill or barrow</td></tr><tr><td>16</td><td>Ferry steered by a skeleton</td></tr><tr><td>17</td><td>Field of petrified creatures</td></tr><tr><td>18</td><td>Petrified or awakened forest</td></tr><tr><td>19</td><td>Dragon graveyard in a canyon</td></tr><tr><td>20</td><td>Tower on a floating rock</td></tr></table>
+			<p><i>Source: Dungeon Master’s Guide, p. 109</i></p>
+		</description>
+	</element>
+
+	<element name="Foraging (2014)" type="Rule" source="Dungeon Master’s Guide" id="ID_WOTC_DMG_RULE_FORAGING_2014">
+		<supports>DM Rule, Travel</supports>
+		<description>
+			<p>Possible at a normal or slow pace. Each forager makes a Wisdom (Survival) check. On a success, roll 1d6 + Wisdom modifier for pounds of food, then again for gallons of water.</p>
+			<table><thead><tr><td>Food and water</td><td>DC</td></tr></thead><tr><td>Abundant</td><td>10</td></tr><tr><td>Limited</td><td>15</td></tr><tr><td>Very little, if any</td><td>20</td></tr></table>
+			<p><b>Needs of creatures</b></p><table><thead><tr><td>Size</td><td>Food per day</td><td>Water per day</td></tr></thead><tr><td>Tiny</td><td>1/4 pound</td><td>1/4 gallon</td></tr><tr><td>Small or Medium</td><td>1 pound</td><td>1 gallon</td></tr><tr><td>Large</td><td>4 pounds</td><td>4 gallons</td></tr><tr><td>Huge</td><td>16 pounds</td><td>16 gallons</td></tr><tr><td>Gargantuan</td><td>64 pounds</td><td>64 gallons</td></tr></table>
+			<p>Water needs double in hot weather.</p>
+			<p><i>Source: Dungeon Master’s Guide, p. 111</i></p>
+		</description>
+	</element>
+
+	<element name="Becoming Lost" type="Rule" source="Dungeon Master’s Guide" id="ID_WOTC_DMG_RULE_BECOMING_LOST">
+		<supports>DM Rule, Travel</supports>
+		<description>
+			<p>Without a path to follow, the navigator makes a Wisdom (Survival) check when the DM calls for it. A slow pace gives +5 and a fast pace −5. An accurate map or a view of the sun or stars gives advantage.</p>
+			<table><thead><tr><td>Terrain</td><td>DC</td></tr></thead><tr><td>Forest, jungle, swamp, mountains, or open sea under clouds</td><td>15</td></tr><tr><td>Arctic, desert, hills, or open sea under clear skies</td><td>10</td></tr><tr><td>Grassland, meadow or farmland</td><td>5</td></tr></table>
+			<p>On a failure, the party goes the wrong way. The navigator can try again after 1d6 hours. Ships in sight of land can’t get lost.</p>
+			<p><i>Source: Dungeon Master’s Guide, p. 111–112</i></p>
+		</description>
+	</element>
+
+	<element name="Swimming and Underwater Travel" type="Rule" source="Dungeon Master’s Guide" id="ID_WOTC_DMG_RULE_SWIMMING_AND_UNDERWATER_TRAVEL">
+		<supports>DM Rule, Travel</supports>
+		<description>
+			<p>After each hour of swimming, a character without a swimming speed must succeed on a DC 10 Constitution save or gain one level of exhaustion, and can’t swim a full 8 hours. A creature with a swimming speed can swim all day.</p>
+			<p>Without a swimming speed, each hour deeper than 100 feet counts as 2 hours for exhaustion, and each hour deeper than 200 feet as 4.</p>
+			<table><thead><tr><td>Water</td><td>Encounter distance</td></tr></thead><tr><td>Clear, bright light</td><td>60 ft.</td></tr><tr><td>Clear, dim light</td><td>30 ft.</td></tr><tr><td>Murky or no light</td><td>10 ft.</td></tr></table>
+			<p><i>Source: Dungeon Master’s Guide, p. 116–117</i></p>
+		</description>
+	</element>
+
+	<element name="Flying Travel" type="Rule" source="Dungeon Master’s Guide" id="ID_WOTC_DMG_RULE_FLYING_TRAVEL">
+		<supports>DM Rule, Travel</supports>
+		<description>
+			<p>Flying mounts must rest 1 hour for every 3 hours of flight, and can’t fly for more than 9 hours a day. Mounts that don’t tire, such as constructs, ignore this.</p>
+			<p><i>Source: Dungeon Master’s Guide, p. 119</i></p>
+		</description>
+	</element>
+
+	<element name="Airborne and Waterborne Vehicles (2014)" type="Rule" source="Dungeon Master’s Guide" id="ID_WOTC_DMG_RULE_AIRBORNE_AND_WATERBORNE_VEHICLES_2014">
+		<supports>DM Rule, Travel</supports>
+		<description>
+			<table><thead><tr><td>Ship</td><td>Cost</td><td>Speed</td><td>Crew</td><td>Passengers</td><td>Cargo (tons)</td><td>AC</td><td>HP</td><td>Damage threshold</td></tr></thead><tr><td>Airship</td><td>20,000 gp</td><td>8 mph</td><td>10</td><td>20</td><td>1</td><td>13</td><td>300</td><td>—</td></tr><tr><td>Galley</td><td>30,000 gp</td><td>4 mph</td><td>80</td><td>—</td><td>150</td><td>15</td><td>500</td><td>20</td></tr><tr><td>Keelboat</td><td>3,000 gp</td><td>1 mph</td><td>1</td><td>6</td><td>1/2</td><td>15</td><td>100</td><td>10</td></tr><tr><td>Longship</td><td>10,000 gp</td><td>3 mph</td><td>40</td><td>150</td><td>10</td><td>15</td><td>300</td><td>15</td></tr><tr><td>Rowboat</td><td>50 gp</td><td>1½ mph</td><td>1</td><td>3</td><td>—</td><td>11</td><td>50</td><td>—</td></tr><tr><td>Sailing ship</td><td>10,000 gp</td><td>2 mph</td><td>20</td><td>20</td><td>100</td><td>15</td><td>300</td><td>15</td></tr><tr><td>Warship</td><td>25,000 gp</td><td>2½ mph</td><td>60</td><td>60</td><td>200</td><td>15</td><td>500</td><td>20</td></tr></table>
+			<p><b><i>Crew.</i></b> The least number of skilled hirelings needed, at 2 gp or more a day each. If at least half are disloyal, they mutiny at sea or leave in port.</p>
+			<p><b><i>Passengers.</i></b> Small or Medium, in shared hammocks at about 5 sp a day. A private cabin costs about 2 gp a day, and a ship fitted with cabins carries a fifth as many.</p>
+			<p><b><i>Damage threshold.</i></b> Damage below the threshold does nothing. Damage equal to it or higher counts in full.</p>
+			<p><b><i>Repair.</i></b> In port, 1 hit point takes 1 day and 20 gp.</p>
+			<p><b><i>Wind and sight.</i></b> Without wind a sailing ship must be rowed, and against a strong wind it moves at half speed. From a crow’s nest, a lookout sees 10 miles in clear weather, or 5 under clouds.</p>
+			<p><i>Source: Dungeon Master’s Guide, p. 119</i></p>
+		</description>
+	</element>
+
+	<element name="Random Settlements (2014)" type="Rule" source="Dungeon Master’s Guide" id="ID_WOTC_DMG_RULE_RANDOM_SETTLEMENTS_2014">
+		<supports>DM Rule, Settlement</supports>
+		<description>
+			<p><b>Relations between peoples</b></p><table><thead><tr><td>1d20</td><td>Result</td></tr></thead><tr><td>1–10</td><td>Harmony</td></tr><tr><td>11–14</td><td>Tension or rivalry</td></tr><tr><td>15–16</td><td>The majority conquered the place</td></tr><tr><td>17</td><td>A minority rules</td></tr><tr><td>18</td><td>A minority are refugees</td></tr><tr><td>19</td><td>The majority oppresses a minority</td></tr><tr><td>20</td><td>A minority oppresses the majority</td></tr></table>
+			<p><b>Ruler’s status</b></p><table><thead><tr><td>1d20</td><td>Ruler</td></tr></thead><tr><td>1–5</td><td>Respected and fair</td></tr><tr><td>6–8</td><td>Feared tyrant</td></tr><tr><td>9</td><td>Weak and manipulated</td></tr><tr><td>10</td><td>Illegitimate, with civil war brewing</td></tr><tr><td>11</td><td>Controlled by a powerful monster</td></tr><tr><td>12</td><td>Secret cabal</td></tr><tr><td>13</td><td>Open fighting over who leads</td></tr><tr><td>14</td><td>A cabal that seized power openly</td></tr><tr><td>15</td><td>A fool</td></tr><tr><td>16</td><td>Dying, with rivals waiting</td></tr><tr><td>17–18</td><td>Strict but respected</td></tr><tr><td>19–20</td><td>Religious leader</td></tr></table>
+			<p><b>Notable trait</b></p><table><thead><tr><td>1d20</td><td>Trait</td></tr></thead><tr><td>1</td><td>Canals for streets</td></tr><tr><td>2</td><td>Huge statue or monument</td></tr><tr><td>3</td><td>Grand temple</td></tr><tr><td>4</td><td>Large fortress</td></tr><tr><td>5</td><td>Parks and orchards</td></tr><tr><td>6</td><td>Split by a river</td></tr><tr><td>7</td><td>Major trade center</td></tr><tr><td>8</td><td>Seat of a powerful family or guild</td></tr><tr><td>9</td><td>Mostly wealthy</td></tr><tr><td>10</td><td>Poor and run-down</td></tr><tr><td>11</td><td>Terrible smell</td></tr><tr><td>12</td><td>Trades in one particular good</td></tr><tr><td>13</td><td>Site of many battles</td></tr><tr><td>14</td><td>Site of a magical or legendary event</td></tr><tr><td>15</td><td>Important library or archive</td></tr><tr><td>16</td><td>All worship is banned</td></tr><tr><td>17</td><td>Sinister reputation</td></tr><tr><td>18</td><td>Famous library or academy</td></tr><tr><td>19</td><td>Important tomb or graveyard</td></tr><tr><td>20</td><td>Built on ancient ruins</td></tr></table>
+			<p><b>Known for</b></p><table><thead><tr><td>1d20</td><td>Feature</td></tr></thead><tr><td>1</td><td>Good food</td></tr><tr><td>2</td><td>Rudeness</td></tr><tr><td>3</td><td>Greedy merchants</td></tr><tr><td>4</td><td>Artists and writers</td></tr><tr><td>5</td><td>A great hero</td></tr><tr><td>6</td><td>Flowers</td></tr><tr><td>7</td><td>Beggars</td></tr><tr><td>8</td><td>Tough warriors</td></tr><tr><td>9</td><td>Dark magic</td></tr><tr><td>10</td><td>Decadence</td></tr><tr><td>11</td><td>Piety</td></tr><tr><td>12</td><td>Gambling</td></tr><tr><td>13</td><td>Godlessness</td></tr><tr><td>14</td><td>Education</td></tr><tr><td>15</td><td>Wine</td></tr><tr><td>16</td><td>High fashion</td></tr><tr><td>17</td><td>Political intrigue</td></tr><tr><td>18</td><td>Powerful guilds</td></tr><tr><td>19</td><td>Strong drink</td></tr><tr><td>20</td><td>Patriotism</td></tr></table>
+			<p><b>Current calamity</b></p><table><thead><tr><td>1d20</td><td>Calamity</td></tr></thead><tr><td>1</td><td>Suspected vampires</td></tr><tr><td>2</td><td>A new cult</td></tr><tr><td>3</td><td>The suspicious death of someone important</td></tr><tr><td>4</td><td>War between thieves’ guilds</td></tr><tr><td>5–6</td><td>Plague or famine, with riots</td></tr><tr><td>7</td><td>Corrupt officials</td></tr><tr><td>8–9</td><td>Marauding monsters</td></tr><tr><td>10</td><td>A powerful wizard moves in</td></tr><tr><td>11</td><td>Trade has collapsed</td></tr><tr><td>12</td><td>Flooding</td></tr><tr><td>13</td><td>Undead in the cemeteries</td></tr><tr><td>14</td><td>A prophecy of doom</td></tr><tr><td>15</td><td>War is close</td></tr><tr><td>16</td><td>Internal strife</td></tr><tr><td>17</td><td>Under siege</td></tr><tr><td>18</td><td>A scandal among powerful families</td></tr><tr><td>19</td><td>A dungeon is found and adventurers pour in</td></tr><tr><td>20</td><td>Religious sects compete</td></tr></table>
+			<p><i>Source: Dungeon Master’s Guide, p. 112</i></p>
+		</description>
+	</element>
+
+	<element name="Random Buildings (2014)" type="Rule" source="Dungeon Master’s Guide" id="ID_WOTC_DMG_RULE_RANDOM_BUILDINGS_2014">
+		<supports>DM Rule, Settlement</supports>
+		<description>
+			<p><b>Building type</b></p><table><thead><tr><td>1d20</td><td>Type</td></tr></thead><tr><td>1–10</td><td>Residence</td></tr><tr><td>11–12</td><td>Religious building</td></tr><tr><td>13–15</td><td>Tavern</td></tr><tr><td>16–17</td><td>Warehouse</td></tr><tr><td>18–20</td><td>Shop</td></tr></table>
+			<p><b>Residence</b></p><table><thead><tr><td>1d20</td><td>Type</td></tr></thead><tr><td>1–2</td><td>Abandoned squat</td></tr><tr><td>3–8</td><td>Middle-class home</td></tr><tr><td>9–10</td><td>Upper-class home</td></tr><tr><td>11–15</td><td>Crowded tenement</td></tr><tr><td>16–17</td><td>Orphanage</td></tr><tr><td>18</td><td>Hidden slavers’ den</td></tr><tr><td>19</td><td>Front for a cult</td></tr><tr><td>20</td><td>Lavish guarded mansion</td></tr></table>
+			<p><b>Religious building</b></p><table><thead><tr><td>1d20</td><td>Type</td></tr></thead><tr><td>1–10</td><td>Temple of a good or neutral deity</td></tr><tr><td>11–12</td><td>Temple of a false deity, run by charlatans</td></tr><tr><td>13</td><td>Home of ascetics</td></tr><tr><td>14–15</td><td>Abandoned shrine</td></tr><tr><td>16–17</td><td>Library of religious study</td></tr><tr><td>18–20</td><td>Hidden shrine to a fiend or evil deity</td></tr></table>
+			<p><b>Tavern</b></p><table><thead><tr><td>1d20</td><td>Type</td></tr></thead><tr><td>1–5</td><td>Quiet bar</td></tr><tr><td>6–9</td><td>Raucous dive</td></tr><tr><td>10</td><td>Thieves’ guild haunt</td></tr><tr><td>11</td><td>Secret society’s meeting place</td></tr><tr><td>12–13</td><td>Upper-class dining club</td></tr><tr><td>14–15</td><td>Gambling den</td></tr><tr><td>16–17</td><td>Caters to one race or guild</td></tr><tr><td>18</td><td>Members only</td></tr><tr><td>19–20</td><td>Brothel</td></tr></table>
+			<p><b>Warehouse</b></p><table><thead><tr><td>1d20</td><td>Type</td></tr></thead><tr><td>1–4</td><td>Empty or abandoned</td></tr><tr><td>5–6</td><td>Expensive goods, well guarded</td></tr><tr><td>7–10</td><td>Cheap goods</td></tr><tr><td>11–14</td><td>Bulk goods</td></tr><tr><td>15</td><td>Live animals</td></tr><tr><td>16–17</td><td>Weapons or armor</td></tr><tr><td>18–19</td><td>Goods from far away</td></tr><tr><td>20</td><td>Smugglers’ den</td></tr></table>
+			<p><b>Shop</b></p><table><thead><tr><td>1d20</td><td>Type</td></tr></thead><tr><td>1</td><td>Pawnshop</td></tr><tr><td>2</td><td>Herbs and incense</td></tr><tr><td>3</td><td>Fruit and vegetables</td></tr><tr><td>4</td><td>Dried meat</td></tr><tr><td>5</td><td>Pottery</td></tr><tr><td>6</td><td>Undertaker</td></tr><tr><td>7</td><td>Books</td></tr><tr><td>8</td><td>Moneylender</td></tr><tr><td>9</td><td>Weapons and armor</td></tr><tr><td>10</td><td>Chandler</td></tr><tr><td>11</td><td>Smith</td></tr><tr><td>12</td><td>Carpenter</td></tr><tr><td>13</td><td>Weaver</td></tr><tr><td>14</td><td>Jeweler</td></tr><tr><td>15</td><td>Baker</td></tr><tr><td>16</td><td>Mapmaker</td></tr><tr><td>17</td><td>Tailor</td></tr><tr><td>18</td><td>Ropemaker</td></tr><tr><td>19</td><td>Mason</td></tr><tr><td>20</td><td>Scribe</td></tr></table>
+			<p><i>Source: Dungeon Master’s Guide, p. 113–114</i></p>
+		</description>
+	</element>
+</elements>

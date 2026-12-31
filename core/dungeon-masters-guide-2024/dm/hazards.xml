@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Hazards</name>
+		<description>Hazards from the Dungeon Master’s Guide (2024), with scaling by level.</description>
+		<update version="0.0.1">
+			<file name="hazards.xml" url="https://raw.githubusercontent.com/XplosiveP3nguin/DnD-Build-Content-Repo/master/core/dungeon-masters-guide-2024/dm/hazards.xml" />
+		</update>
+	</info>
+
+	<element name="Brown Mold [Hazard]" type="Rule" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_RULE_HAZARD_BROWN_MOLD">
+		<supports>DM Rule, Hazard</supports>
+		<description>
+			<p><i>Deadly at levels 5–10, nuisance at levels 11–16</i></p>
+			<p>A patch covers a 10-foot square and keeps the air within 30 feet frigid. A creature that comes within 5 feet for the first time on a turn, or starts its turn there, makes a DC 12 Constitution save, taking 22 (4d10) Cold damage or half as much on a success.</p>
+			<p>It is immune to Fire damage. Fire within 5 feet makes a new 10-foot-square patch grow toward it at once. Any Cold damage destroys a patch.</p>
+			<p><i>Source: Dungeon Master’s Guide (2024), p. 76</i></p>
+		</description>
+	</element>
+
+	<element name="Fireball Fungus [Hazard]" type="Rule" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_RULE_HAZARD_FIREBALL_FUNGUS">
+		<supports>DM Rule, Hazard</supports>
+		<description>
+			<p><i>Deadly at levels 5–10</i></p>
+			<p>A Small mushroom with AC 10, 6 HP and immunity to Psychic damage. It sheds Bright Light for 15 feet and Dim Light for 15 more. At 0 HP it explodes like a <i>Fireball</i> centered on it (save DC 15), which sets off other fungi it catches.</p>
+			<p><b><i>Scaling.</i></b> Add one fungus at levels 11–16, or three at levels 17–20.</p>
+			<p><i>Source: Dungeon Master’s Guide (2024), p. 76</i></p>
+		</description>
+	</element>
+
+	<element name="Green Slime [Hazard]" type="Rule" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_RULE_HAZARD_GREEN_SLIME">
+		<supports>DM Rule, Hazard</supports>
+		<description>
+			<p><i>Nuisance at levels 1–4</i></p>
+			<p>A patch covers a 5-foot square, has Blindsight 30 feet, and drops on creatures moving below. A creature that knows it is there avoids it with a DC 10 Dexterity save.</p>
+			<p>Contact deals 5 (1d10) Acid damage, and again at the start of each turn until it is scraped off with an action or destroyed. It deals 11 (2d10) Acid damage a round to wood and metal, and destroys a nonmagical wood or metal item used to scrape it off. Sunlight or any Cold, Fire or Radiant damage destroys a patch.</p>
+			<p><i>Source: Dungeon Master’s Guide (2024), p. 76</i></p>
+		</description>
+	</element>
+
+	<element name="Inferno [Hazard]" type="Rule" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_RULE_HAZARD_INFERNO">
+		<supports>DM Rule, Hazard</supports>
+		<description>
+			<p><i>Deadly at levels 5–10, nuisance at levels 11–16</i></p>
+			<p>At least four adjoining 10-foot Cubes of fire. Ten gallons of water douse one Cube. Each minute of strong wind adds 1d4 Cubes, and without fuel it burns out in 1d10 minutes.</p>
+			<p>Vegetation and unattended objects take 22 (4d10) Fire damage at once and at the end of each minute. A creature that enters for the first time on a turn or starts its turn there takes 22 (4d10) Fire damage and starts burning.</p>
+			<p><i>Source: Dungeon Master’s Guide (2024), p. 76</i></p>
+		</description>
+	</element>
+
+	<element name="Poisonous Gas [Hazard]" type="Rule" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_RULE_HAZARD_POISONOUS_GAS">
+		<supports>DM Rule, Hazard</supports>
+		<description>
+			<p><i>Nuisance at levels 1–4</i></p>
+			<p>A transparent, foul-smelling gas that fills up to ten 10-foot Cubes and keeps being replenished. A strong wind clears it for 1 minute. A creature that enters for the first time on a turn or starts its turn there makes a Constitution save, taking Poison damage or half as much on a success. Creatures in it have Disadvantage on Death Saving Throws.</p>
+			<table><thead><tr><td>Levels</td><td>Poison damage</td><td>Save DC</td></tr></thead><tr><td>1–4</td><td>5 (1d10)</td><td>12</td></tr><tr><td>5–10</td><td>11 (2d10)</td><td>14</td></tr><tr><td>11–16</td><td>22 (4d10)</td><td>16</td></tr><tr><td>17–20</td><td>55 (10d10)</td><td>18</td></tr></table>
+			<p><i>Source: Dungeon Master’s Guide (2024), p. 77</i></p>
+		</description>
+	</element>
+
+	<element name="Quicksand Pit [Hazard]" type="Rule" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_RULE_HAZARD_QUICKSAND_PIT">
+		<supports>DM Rule, Hazard</supports>
+		<description>
+			<p><i>Nuisance at levels 1–4</i></p>
+			<p>A 10-foot-square pit. A creature that enters sinks 1d4 + 1 feet and is Restrained, then sinks more at the start of each of its turns. Unless fully submerged, it can escape with an action and a Strength (Athletics) check (DC 10 + feet sunk). Someone within reach can pull it out with an action and the same check (DC 5 + feet sunk). A submerged creature has Total Cover, is Blinded and risks suffocation.</p>
+			<table><thead><tr><td>Levels</td><td>Depth</td><td>Sinking per turn</td></tr></thead><tr><td>1–4</td><td>10 feet</td><td>1d4 feet</td></tr><tr><td>5–10</td><td>15 feet</td><td>1d6 feet</td></tr><tr><td>11–16</td><td>20 feet</td><td>1d8 feet</td></tr><tr><td>17–20</td><td>30 feet</td><td>1d10 feet</td></tr></table>
+			<p><i>Source: Dungeon Master’s Guide (2024), p. 77–78</i></p>
+		</description>
+	</element>
+
+	<element name="Razorvine [Hazard]" type="Rule" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_RULE_HAZARD_RAZORVINE">
+		<supports>DM Rule, Hazard</supports>
+		<description>
+			<p><i>Nuisance at levels 1–4</i></p>
+			<p>A hedge 10 feet high, 10 feet wide and 5 feet thick has AC 11, 25 HP and immunity to Bludgeoning, Piercing and Psychic damage. A creature that touches it for the first time on a turn makes a DC 10 Dexterity save or takes 5 (1d10) Slashing damage.</p>
+			<p><i>Source: Dungeon Master’s Guide (2024), p. 78</i></p>
+		</description>
+	</element>
+
+	<element name="River Styx [Hazard]" type="Rule" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_RULE_HAZARD_RIVER_STYX">
+		<supports>DM Rule, Hazard</supports>
+		<description>
+			<p><i>Nuisance at levels 11–16</i></p>
+			<p>A creature that drinks from the river, enters it or starts its turn in it makes a DC 20 Intelligence save. On a failure, it takes 19 (3d12) Psychic damage and can’t cast spells or take the Magic action for 30 days, though the water no longer affects it. Some Fiends are immune.</p>
+			<p><i>Greater Restoration</i>, <i>Heal</i> or <i>Wish</i> ends this. After 30 days it is permanent, the creature loses all its memories, and only <i>Wish</i> or divine intervention helps. Styx water becomes harmless after 24 hours away from the river.</p>
+			<p><i>Source: Dungeon Master’s Guide (2024), p. 78</i></p>
+		</description>
+	</element>
+
+	<element name="Rockslide [Hazard]" type="Rule" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_RULE_HAZARD_ROCKSLIDE">
+		<supports>DM Rule, Hazard</supports>
+		<description>
+			<p><i>Deadly at levels 1–4</i></p>
+			<p>Each creature in the path makes a DC 15 Dexterity save. On a failure, it takes the damage below, falls Prone and is carried along. On a success, it takes half damage only.</p>
+			<p>Where the slide stops becomes Difficult Terrain, and Prone creatures there are buried: Restrained, with Total Cover. A buried creature can use an action to make a DC 15 Strength (Athletics) check, ending up Prone on top on a success or gaining 1 Exhaustion level on a failure. Another creature that isn’t Incapacitated or Restrained can dig it out in 1 minute.</p>
+			<table><thead><tr><td>Levels</td><td>Bludgeoning damage</td></tr></thead><tr><td>1–4</td><td>11 (2d10)</td></tr><tr><td>5–10</td><td>22 (4d10)</td></tr><tr><td>11–16</td><td>55 (10d10)</td></tr><tr><td>17–20</td><td>99 (18d10)</td></tr></table>
+			<p><i>Source: Dungeon Master’s Guide (2024), p. 78</i></p>
+		</description>
+	</element>
+
+	<element name="Vicious Vine [Hazard]" type="Rule" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_RULE_HAZARD_VICIOUS_VINE">
+		<supports>DM Rule, Hazard</supports>
+		<description>
+			<p><i>Nuisance at levels 1–4</i></p>
+			<p>Looks like an ordinary vine until it moves. It has AC 11, 16 HP and immunity to Bludgeoning, Piercing and Psychic damage. A creature that comes within 5 feet for the first time on a turn or starts its turn there makes a Dexterity save or is Grappled, taking Necrotic damage at the start of each of its turns. The vine holds one creature at a time.</p>
+			<p>Under <i>Speak with Plants</i> or similar, a character can use the Influence action and a DC 10 Charisma (Persuasion) check to make it let go and leave that creature alone for 24 hours.</p>
+			<table><thead><tr><td>Levels</td><td>Necrotic damage</td><td>Save and escape DC</td></tr></thead><tr><td>1–4</td><td>5 (1d10)</td><td>12</td></tr><tr><td>5–10</td><td>11 (2d10)</td><td>14</td></tr><tr><td>11–16</td><td>22 (4d10)</td><td>16</td></tr><tr><td>17–20</td><td>55 (10d10)</td><td>18</td></tr></table>
+			<p><i>Source: Dungeon Master’s Guide (2024), p. 78</i></p>
+		</description>
+	</element>
+
+	<element name="Webs [Hazard]" type="Rule" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_RULE_HAZARD_WEBS">
+		<supports>DM Rule, Hazard</supports>
+		<description>
+			<p><i>Nuisance at levels 1–4</i></p>
+			<p>Web-filled areas are Difficult Terrain. A creature that enters for the first time on a turn or starts its turn there makes a DC 12 Dexterity save or is Restrained. It can escape with an action and a DC 12 Strength (Athletics) or Dexterity (Acrobatics) check. Each 10-foot Cube has AC 10, 15 HP, vulnerability to Fire damage, and immunity to Piercing, Poison and Psychic damage.</p>
+			<p><i>Source: Dungeon Master’s Guide (2024), p. 79</i></p>
+		</description>
+	</element>
+
+	<element name="Yellow Mold [Hazard]" type="Rule" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_RULE_HAZARD_YELLOW_MOLD">
+		<supports>DM Rule, Hazard</supports>
+		<description>
+			<p><i>Deadly at levels 1–4, nuisance at levels 5–10</i></p>
+			<p>A patch covers a 5-foot square. When touched, it fills a 10-foot Cube with spores. Each creature there makes a DC 15 Constitution save or takes 11 (2d10) Poison damage and is Poisoned for 1 minute, taking 5 (1d10) Poison damage at the start of each of its turns and repeating the save at the end of each. Sunlight or any Fire damage destroys a patch.</p>
+			<p><i>Source: Dungeon Master’s Guide (2024), p. 79</i></p>
+		</description>
+	</element>
+</elements>

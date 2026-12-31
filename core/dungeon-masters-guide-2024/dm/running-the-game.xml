@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Running the Game</name>
+		<description>Travel, chases, mobs, doors and improvised damage from the Dungeon Master’s Guide (2024).</description>
+		<update version="0.0.1">
+			<file name="running-the-game.xml" url="https://raw.githubusercontent.com/XplosiveP3nguin/DnD-Build-Content-Repo/master/core/dungeon-masters-guide-2024/dm/running-the-game.xml" />
+		</update>
+	</info>
+
+	<element name="Improvising Damage" type="Rule" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_RULE_IMPROVISING_DAMAGE">
+		<supports>DM Rule, Damage</supports>
+		<description>
+			<table><thead><tr><td>Damage</td><td>Examples</td></tr></thead><tr><td>1d10</td><td>Hot coals, a toppling bookcase, a poison needle</td></tr><tr><td>2d10</td><td>A lightning strike, falling into a firepit</td></tr><tr><td>4d10</td><td>A tunnel collapse, a vat of acid</td></tr><tr><td>10d10</td><td>Crushing walls, spinning blades, wading in lava</td></tr><tr><td>18d10</td><td>Being submerged in lava, a flying fortress crashing on you</td></tr><tr><td>24d10</td><td>A fire vortex on the Plane of Fire, the bite of a godlike or moon-sized creature</td></tr></table>
+			<p><i>Source: Dungeon Master’s Guide (2024), p. 30</i></p>
+		</description>
+	</element>
+
+	<element name="Audible Distance" type="Rule" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_RULE_AUDIBLE_DISTANCE">
+		<supports>DM Rule, Travel</supports>
+		<description>
+			<p>How far away creatures can notice each other by sound.</p>
+			<table><thead><tr><td>Noise</td><td>Distance</td></tr></thead><tr><td>Trying to be quiet</td><td>2d6 × 5 feet</td></tr><tr><td>Normal</td><td>2d6 × 10 feet</td></tr><tr><td>Very loud</td><td>2d6 × 50 feet</td></tr></table>
+			<p><i>Source: Dungeon Master’s Guide (2024), p. 36</i></p>
+		</description>
+	</element>
+
+	<element name="Visibility and Encounter Distance" type="Rule" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_RULE_VISIBILITY_AND_ENCOUNTER_DISTANCE">
+		<supports>DM Rule, Travel</supports>
+		<description>
+			<ul><li><b>Clear day:</b> 2 miles, or 40 miles from a mountain, tall hill or similar height.</li><li><b>Rain:</b> 1 mile at most. <b>Fog:</b> 100 to 300 feet.</li><li><b>From a crow’s nest at sea:</b> 10 miles in clear weather, half that when overcast.</li></ul>
+			<table><thead><tr><td>Underwater</td><td>Encounter distance</td></tr></thead><tr><td>Clear water, Bright Light</td><td>60 feet</td></tr><tr><td>Clear water, Dim Light</td><td>30 feet</td></tr><tr><td>Murky water or Darkness</td><td>10 feet</td></tr></table>
+			<p><i>Source: Dungeon Master’s Guide (2024), p. 36</i></p>
+		</description>
+	</element>
+
+	<element name="Travel Terrain" type="Rule" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_RULE_TRAVEL_TERRAIN">
+		<supports>DM Rule, Travel</supports>
+		<description>
+			<table><thead><tr><td>Terrain</td><td>Maximum pace</td><td>Encounter distance</td><td>Foraging DC</td><td>Navigation DC</td><td>Search DC</td></tr></thead><tr><td>Arctic</td><td>Fast (needs skis or similar)</td><td>6d6 × 10 feet</td><td>20</td><td>10</td><td>10</td></tr><tr><td>Coastal</td><td>Normal</td><td>2d10 × 10 feet</td><td>10</td><td>5</td><td>15</td></tr><tr><td>Desert</td><td>Normal</td><td>6d6 × 10 feet</td><td>20</td><td>10</td><td>10</td></tr><tr><td>Forest</td><td>Normal</td><td>2d8 × 10 feet</td><td>10</td><td>15</td><td>15</td></tr><tr><td>Grassland</td><td>Fast</td><td>6d6 × 10 feet</td><td>15</td><td>5</td><td>15</td></tr><tr><td>Hill</td><td>Normal</td><td>2d10 × 10 feet</td><td>15</td><td>10</td><td>15</td></tr><tr><td>Mountain</td><td>Slow</td><td>4d10 × 10 feet</td><td>20</td><td>15</td><td>20</td></tr><tr><td>Swamp</td><td>Slow</td><td>2d8 × 10 feet</td><td>10</td><td>15</td><td>20</td></tr><tr><td>Underdark</td><td>Normal</td><td>2d6 × 10 feet</td><td>20</td><td>10</td><td>20</td></tr><tr><td>Urban</td><td>Normal</td><td>2d6 × 10 feet</td><td>20</td><td>15</td><td>15</td></tr><tr><td>Waterborne</td><td>By vehicle</td><td>6d6 × 10 feet</td><td>15</td><td>10</td><td>15</td></tr></table>
+			<p><i>Source: Dungeon Master’s Guide (2024), p. 38</i></p>
+		</description>
+	</element>
+
+	<element name="Weather" type="Rule" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_RULE_WEATHER">
+		<supports>DM Rule, Travel</supports>
+		<description>
+			<p>Roll a d20 for each column, once per journey stage. Adjust for season and terrain.</p>
+			<table><thead><tr><td>d20</td><td>Temperature</td></tr></thead><tr><td>1–14</td><td>Normal for the season</td></tr><tr><td>15–17</td><td>1d4 × 10 °F colder</td></tr><tr><td>18–20</td><td>1d4 × 10 °F hotter</td></tr></table>
+			<table><thead><tr><td>d20</td><td>Wind</td><td>Precipitation</td></tr></thead><tr><td>1–12</td><td>None</td><td>None</td></tr><tr><td>13–17</td><td>Light</td><td>Light rain or snow</td></tr><tr><td>18–20</td><td>Strong</td><td>Heavy rain or snow</td></tr></table>
+			<p><i>Source: Dungeon Master’s Guide (2024), p. 38</i></p>
+		</description>
+	</element>
+
+	<element name="Travel Pace Adjustments" type="Rule" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_RULE_TRAVEL_PACE_ADJUSTMENTS">
+		<supports>DM Rule, Travel</supports>
+		<description>
+			<ul><li><b>Good road:</b> the group’s maximum pace rises one step.</li><li><b>Slow member:</b> the group moves at a Slow pace if anyone’s Speed is halved or worse.</li><li><b>More than 8 hours a day:</b> after each extra hour, each character makes a Constitution save (DC 10 + 1 per hour past 8) or gains 1 Exhaustion level.</li><li><b>Special movement</b> (such as <i>Wind Walk</i>): miles per hour = Speed ÷ 10. Miles per day at a Normal pace = that × hours travelled, usually 8. Fast is 1⅓ times that and Slow ⅔, both rounded down. Fliers and others who ignore Difficult Terrain can go Fast anywhere.</li><li><b>Vehicles</b> use their own speed and have no pace.</li></ul>
+			<p><i>Source: Dungeon Master’s Guide (2024), p. 38–39</i></p>
+		</description>
+	</element>
+
+	<element name="Journey Stages" type="Rule" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_RULE_JOURNEY_STAGES">
+		<supports>DM Rule, Travel</supports>
+		<description>
+			<p>Split a trip into stages of a few hours to about ten days. For each stage, in order:</p>
+			<ul><li>Choose a pace within the terrain’s maximum, and work out the time taken.</li><li>Describe the journey and resolve its challenges.</li><li>Use up food and water.</li><li>Record the party’s position and the time.</li></ul>
+			<p><b><i>Foraging.</i></b> Wisdom (Survival) against the Foraging DC, once per stage, or per day if a stage is shorter. A success finds 1d6 + the character’s Wisdom modifier in pounds of food per day of the stage, and the same roll again in gallons of water.</p>
+			<p><b><i>Navigation.</i></b> Without a path or landmark, one character makes a Wisdom (Survival) check against the Navigation DC. On a failure, the stage takes 1d6 × 10 percent longer.</p>
+			<p><b><i>Obstacles.</i></b> Failing to get past one can cost hours or days, or bring a fight, damage, Exhaustion levels or another condition.</p>
+			<p><b><i>Searching.</i></b> Wisdom (Perception) against the Search DC.</p>
+			<p><b><i>Tracking.</i></b> Wisdom (Survival), starting from the Search DC and adjusted for how fresh and clear the trail is. Check again after a rest, a change of weather or terrain, or a break in the trail. After a failure, finding it again takes 10 minutes in a confined area or 1 hour outdoors.</p>
+			<p><i>Source: Dungeon Master’s Guide (2024), p. 36–41</i></p>
+		</description>
+	</element>
+
+	<element name="Chases" type="Rule" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_RULE_CHASES">
+		<supports>DM Rule, Chase</supports>
+		<description>
+			<p><b><i>Start.</i></b> Roll Initiative, set the distance between quarry and pursuers, and note the nearest pursuer as the lead.</p>
+			<p><b><i>Dashing.</i></b> Each participant can Dash 3 + its Constitution modifier times (minimum of 1). After each Dash beyond that, it makes a DC 10 Constitution save at the end of its turn or gains 1 Exhaustion level. Anyone whose Speed is 0 drops out.</p>
+			<p><b><i>Attacks.</i></b> Participants can attack and cast spells, but don’t provoke Opportunity Attacks from each other. Bystanders can still make them.</p>
+			<p><b><i>Escaping.</i></b> On Initiative count 0, each quarry makes a Dexterity (Stealth) check, which fails if it was never out of the lead pursuer’s sight. It escapes if the total beats the highest Passive Perception among the pursuers.</p>
+			<table><thead><tr><td>Factor</td><td>Check has</td></tr></thead><tr><td>Plenty to hide behind, or a very crowded area</td><td>Advantage</td></tr><tr><td>Little to hide behind, or an uncrowded area</td><td>Disadvantage</td></tr></table>
+			<p><b><i>Complications.</i></b> Each participant rolls 1d12 at the end of its turn on a complications table. The result affects the next participant in Initiative order.</p>
+			<p><b><i>Splitting up.</i></b> Run each group as its own chase, in the same Initiative order.</p>
+			<p><b><i>End.</i></b> The chase ends when one side gives up, every quarry escapes, or the pursuers get close enough to catch it.</p>
+			<p><i>Source: Dungeon Master’s Guide (2024), p. 52–53</i></p>
+		</description>
+	</element>
+
+	<element name="Urban Chase Complications" type="Rule" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_RULE_URBAN_CHASE_COMPLICATIONS">
+		<supports>DM Rule, Chase</supports>
+		<description>
+			<table><thead><tr><td>1d12</td><td>Complication</td></tr></thead><tr><td>1</td><td>A cart or other large obstacle: DC 10 Dexterity save, or it counts as 10 feet of Difficult Terrain for you.</td></tr><tr><td>2</td><td>A crowd: DC 10 Strength, Dexterity or Charisma save (your choice), or it counts as 10 feet of Difficult Terrain for you.</td></tr><tr><td>3</td><td>A maze of barrels or crates: DC 10 Dexterity or Intelligence save (your choice), or it counts as 10 feet of Difficult Terrain for you.</td></tr><tr><td>4</td><td>Slippery ground: DC 10 Dexterity save or have the Prone condition.</td></tr><tr><td>5</td><td>A brawl: DC 15 Strength, Dexterity or Charisma save (your choice), or take 2d4 Bludgeoning damage and treat the brawlers as 10 feet of Difficult Terrain.</td></tr><tr><td>6</td><td>A sharp turn: DC 10 Dexterity save or hit something hard for 1d4 Bludgeoning damage.</td></tr><tr><td>7–12</td><td>No complication.</td></tr></table>
+			<p><i>Source: Dungeon Master’s Guide (2024), p. 54</i></p>
+		</description>
+	</element>
+
+	<element name="Wilderness Chase Complications" type="Rule" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_RULE_WILDERNESS_CHASE_COMPLICATIONS">
+		<supports>DM Rule, Chase</supports>
+		<description>
+			<table><thead><tr><td>1d12</td><td>Complication</td></tr></thead><tr><td>1</td><td>A Swarm of Insects uses one of its actions on you. The DM picks the kind.</td></tr><tr><td>2</td><td>A stream or ravine: DC 10 Strength or Dexterity save (your choice), or it counts as 10 feet of Difficult Terrain for you.</td></tr><tr><td>3</td><td>Blowing sand, dirt, ash, snow or pollen: DC 10 Constitution save, or have the Blinded condition and half your Speed until the end of your turn.</td></tr><tr><td>4</td><td>A sudden drop: DC 10 Dexterity save or fall 10 feet.</td></tr><tr><td>5</td><td>Razorvine: make a DC 15 Dexterity save or spend 10 feet of movement (your choice). On a failed save, take 1d10 Slashing damage.</td></tr><tr><td>6</td><td>A local creature notices you: DC 10 Wisdom or Charisma save (your choice), or it joins the chase with you as its quarry.</td></tr><tr><td>7–12</td><td>No complication.</td></tr></table>
+			<p><i>Source: Dungeon Master’s Guide (2024), p. 54</i></p>
+		</description>
+	</element>
+
+	<element name="Mob Results" type="Rule" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_RULE_MOB_RESULTS">
+		<supports>DM Rule, Mob</supports>
+		<description>
+			<p>For many identical monsters making the same D20 Test. Roll needed = target number − the monsters’ bonus. Find it in the column that fits, then read across for how many succeed. Mobs of five to eight work best, using average damage.</p>
+			<table><thead><tr><td>Roll needed</td><td>With Advantage</td><td>With Disadvantage</td><td>Out of 4</td><td>Out of 5</td><td>Out of 6</td><td>Out of 8</td><td>Out of 10</td></tr></thead><tr><td>1</td><td>1–4</td><td>1</td><td>4/4</td><td>5/5</td><td>6/6</td><td>8/8</td><td>10/10</td></tr><tr><td>2</td><td>5–6</td><td>—</td><td>4/4</td><td>5/5</td><td>6/6</td><td>8/8</td><td>10/10</td></tr><tr><td>3</td><td>7–8</td><td>2</td><td>4/4</td><td>5/5</td><td>5/6</td><td>7/8</td><td>9/10</td></tr><tr><td>4</td><td>9</td><td>—</td><td>3/4</td><td>4/5</td><td>5/6</td><td>7/8</td><td>9/10</td></tr><tr><td>5</td><td>10</td><td>3</td><td>3/4</td><td>4/5</td><td>5/6</td><td>6/8</td><td>8/10</td></tr><tr><td>6</td><td>11</td><td>—</td><td>3/4</td><td>4/5</td><td>5/6</td><td>6/8</td><td>8/10</td></tr><tr><td>7</td><td>12</td><td>4</td><td>3/4</td><td>4/5</td><td>4/6</td><td>6/8</td><td>7/10</td></tr><tr><td>8</td><td>13</td><td>5</td><td>3/4</td><td>3/5</td><td>4/6</td><td>5/8</td><td>7/10</td></tr><tr><td>9</td><td>14</td><td>—</td><td>2/4</td><td>3/5</td><td>4/6</td><td>5/8</td><td>6/10</td></tr><tr><td>10</td><td>—</td><td>6</td><td>2/4</td><td>3/5</td><td>3/6</td><td>4/8</td><td>6/10</td></tr><tr><td>11</td><td>15</td><td>7</td><td>2/4</td><td>3/5</td><td>3/6</td><td>4/8</td><td>5/10</td></tr><tr><td>12</td><td>16</td><td>—</td><td>2/4</td><td>2/5</td><td>3/6</td><td>4/8</td><td>5/10</td></tr><tr><td>13</td><td>—</td><td>8</td><td>2/4</td><td>2/5</td><td>2/6</td><td>3/8</td><td>4/10</td></tr><tr><td>14</td><td>17</td><td>9</td><td>1/4</td><td>2/5</td><td>2/6</td><td>3/8</td><td>4/10</td></tr><tr><td>15</td><td>18</td><td>10</td><td>1/4</td><td>2/5</td><td>2/6</td><td>2/8</td><td>3/10</td></tr><tr><td>16</td><td>—</td><td>11</td><td>1/4</td><td>1/5</td><td>2/6</td><td>2/8</td><td>3/10</td></tr><tr><td>17</td><td>19</td><td>12</td><td>1/4</td><td>1/5</td><td>1/6</td><td>2/8</td><td>2/10</td></tr><tr><td>18</td><td>—</td><td>13</td><td>1/4</td><td>1/5</td><td>1/6</td><td>1/8</td><td>2/10</td></tr><tr><td>19</td><td>20</td><td>14–15</td><td>0</td><td>1/5</td><td>1/6</td><td>1/8</td><td>1/10</td></tr><tr><td>20</td><td>—</td><td>16–17</td><td>0</td><td>0</td><td>0</td><td>0</td><td>1/10</td></tr></table>
+			<p><i>Source: Dungeon Master’s Guide (2024), p. 82–83</i></p>
+		</description>
+	</element>
+
+	<element name="Targets in Area of Effect" type="Rule" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_RULE_TARGETS_IN_AREA_OF_EFFECT">
+		<supports>DM Rule, Mob</supports>
+		<description>
+			<p>Roughly how many creatures an area catches without a grid. Take off 1d3 if they are spread out, or add 1d3 if bunched up.</p>
+			<table><thead><tr><td>Cone</td><td>Cube</td><td>Circular (Cylinder, Emanation by size, Sphere)</td><td>Line</td><td>Targets</td></tr></thead><tr><td>10 ft.</td><td>5–10 ft.</td><td>5-ft. radius</td><td>—</td><td>1</td></tr><tr><td>15–20 ft.</td><td>15 ft.</td><td>—</td><td>30 × 5 ft.</td><td>2</td></tr><tr><td>25 ft.</td><td>—</td><td>10-ft. radius</td><td>30 × 10 ft. or 60 × 5 ft.</td><td>3</td></tr><tr><td>—</td><td>20 ft.</td><td>—</td><td>90–100 × 5 ft.</td><td>4</td></tr><tr><td>30 ft.</td><td>—</td><td>—</td><td>60 × 10 ft. or 120 × 5 ft.</td><td>5</td></tr><tr><td>35 ft.</td><td>25 ft.</td><td>15-ft. radius</td><td>—</td><td>6</td></tr><tr><td>40 ft.</td><td>30 ft.</td><td>—</td><td>90–100 × 10 ft.</td><td>8</td></tr><tr><td>45 ft.</td><td>—</td><td>—</td><td>—</td><td>9</td></tr><tr><td>50 ft.</td><td>35 ft.</td><td>20-ft. radius</td><td>120 × 10 ft.</td><td>10</td></tr><tr><td>55 ft.</td><td>40 ft.</td><td>—</td><td>—</td><td>12</td></tr><tr><td>60 ft.</td><td>45 ft.</td><td>25-ft. radius</td><td>—</td><td>16</td></tr><tr><td>—</td><td>50 ft.</td><td>30-ft. radius</td><td>—</td><td>20</td></tr></table>
+			<p><i>Source: Dungeon Master’s Guide (2024), p. 83</i></p>
+		</description>
+	</element>
+
+	<element name="Doors" type="Rule" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_RULE_DOORS">
+		<supports>DM Rule, Dungeon</supports>
+		<description>
+			<p>Common doors are Medium objects. Forcing one takes the Utilize action and a Strength (Athletics) check. For bigger doors, double or triple the Hit Points and add 5 to the DC.</p>
+			<table><thead><tr><td>Door</td><td>AC</td><td>HP</td><td>DC to open</td></tr></thead><tr><td>Glass</td><td>13</td><td>4</td><td>10</td></tr><tr><td>Metal</td><td>19</td><td>72</td><td>25</td></tr><tr><td>Stone</td><td>17</td><td>40</td><td>20</td></tr><tr><td>Wooden</td><td>15</td><td>18</td><td>15</td></tr></table>
+			<p><b><i>Barred.</i></b> Anyone on the barred side can lift the bar with the Utilize action.</p>
+			<p><b><i>Locked.</i></b> Thieves’ Tools and a Dexterity (Sleight of Hand) check. A simple lock takes 1 action and a complex one 1 minute. The DC is 10 for an inferior lock, 15 for a good one and 20 for a superior one.</p>
+			<p><b><i>Secret.</i></b> The Search action and a Wisdom (Perception) check cover a 10-foot-square section of wall. The DC is 10 for a barely hidden door, 15 for a standard one and 20 for a well-hidden one. Use Intelligence (Investigation) to deduce one from clues.</p>
+			<p><i>Source: Dungeon Master’s Guide (2024), p. 64</i></p>
+		</description>
+	</element>
+
+	<element name="Portcullises" type="Rule" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_RULE_PORTCULLISES">
+		<supports>DM Rule, Dungeon</supports>
+		<description>
+			<p>A portcullis has the AC and HP of a metal or wooden door. Creatures within 5 feet can make ranged attacks and cast spells through it, and have Three-Quarters Cover from the other side. Winching it takes the Utilize action. Lifting it by hand also takes a Strength (Athletics) check.</p>
+			<table><thead><tr><td>Size</td><td>Iron DC</td><td>Wood DC</td></tr></thead><tr><td>Medium (8 ft. tall × 5 ft. wide)</td><td>20</td><td>15</td></tr><tr><td>Large (10 × 10 ft.)</td><td>25</td><td>20</td></tr><tr><td>Huge (20 ft. tall × 15 ft. wide)</td><td>30</td><td>25</td></tr></table>
+			<p><i>Source: Dungeon Master’s Guide (2024), p. 64</i></p>
+		</description>
+	</element>
+
+	<element name="States of Ruin" type="Rule" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_RULE_STATES_OF_RUIN">
+		<supports>DM Rule, Dungeon</supports>
+		<description>
+			<table><thead><tr><td>1d6</td><td>Condition</td></tr></thead><tr><td>1</td><td><b>Perilous.</b> Impacts, damage and areas of effect have a 50 percent chance to cause a collapse.</td></tr><tr><td>2</td><td><b>Crumbling.</b> Rubble has a 50 percent chance to be Difficult Terrain. Half Cover and hiding places are common.</td></tr><tr><td>3</td><td><b>Neglected.</b> One hazard, such as green slime or brown or yellow mold, is everywhere.</td></tr><tr><td>4</td><td><b>Abandoned.</b> Mostly empty. Dexterity (Stealth) checks have Disadvantage because any sound stands out.</td></tr><tr><td>5</td><td><b>Secure.</b> Checks to break doors, open locks and the like have Disadvantage.</td></tr><tr><td>6</td><td><b>Thriving.</b> Heavily populated. Loud noises draw nearby creatures.</td></tr></table>
+			<p><i>Source: Dungeon Master’s Guide (2024), p. 67</i></p>
+		</description>
+	</element>
+
+	<element name="Dungeon Quirks" type="Rule" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_RULE_DUNGEON_QUIRKS">
+		<supports>DM Rule, Dungeon</supports>
+		<description>
+			<table><thead><tr><td>1d100</td><td>Quirk</td></tr></thead><tr><td>01–02</td><td>Emptied by infighting</td></tr><tr><td>03–04</td><td>Left because a god or other power cursed it</td></tr><tr><td>05–06</td><td>Left when a plague spread through it</td></tr><tr><td>07–09</td><td>A perfectly preserved ancient city under ash, water or sand</td></tr><tr><td>10–12</td><td>A fortress guarding a mountain pass</td></tr><tr><td>13–15</td><td>A maze to protect treasure or hunt prisoners in</td></tr><tr><td>16–18</td><td>A stronghold abandoned after invaders took it</td></tr><tr><td>19–21</td><td>A vault for powerful magic items and riches</td></tr><tr><td>22–23</td><td>On top of a cloud</td></tr><tr><td>24–26</td><td>Catacombs or sewers under a city</td></tr><tr><td>27–29</td><td>Under or on top of one or more mesas</td></tr><tr><td>30–32</td><td>A temple tied to the energy of other planes</td></tr><tr><td>33–35</td><td>Dwarven work with huge carved faces, since defaced</td></tr><tr><td>36–38</td><td>Inside a volcano</td></tr><tr><td>39–40</td><td>In the branches of a tree</td></tr><tr><td>41–43</td><td>Built around a planar portal whose creatures or energy leaked out</td></tr><tr><td>44–46</td><td>Inside a meteorite</td></tr><tr><td>47–49</td><td>Cut into a sheer cliff</td></tr><tr><td>50–52</td><td>Bored out by a beholder’s ray, with smooth walls and vertical shafts</td></tr><tr><td>53–55</td><td>Still holds whatever destroyed its makers</td></tr><tr><td>56–58</td><td>A monster’s burrow, perhaps still in use</td></tr><tr><td>59–61</td><td>Entrance behind a waterfall</td></tr><tr><td>62–64</td><td>Floating at sea</td></tr><tr><td>65–66</td><td>A death trap, guarding treasure or harvesting souls</td></tr><tr><td>67–69</td><td>A tomb</td></tr><tr><td>70–72</td><td>Known for a great miracle or other blessed event</td></tr><tr><td>73–75</td><td>Made by amphibious creatures, with water protecting the inner areas</td></tr><tr><td>76–78</td><td>A powerful spellcaster’s research site</td></tr><tr><td>79–81</td><td>Built to giants’ scale</td></tr><tr><td>82–84</td><td>Natural caverns with striking crystal and rock</td></tr><tr><td>85–87</td><td>An island in an underground sea</td></tr><tr><td>88–90</td><td>On the back of a Gargantuan creature</td></tr><tr><td>91–93</td><td>A mine that broke into dangerous Underdark tunnels</td></tr><tr><td>94–96</td><td>In a demiplane or pocket dimension</td></tr><tr><td>97–98</td><td>Slowly emptied as its makers died or moved on</td></tr><tr><td>99–00</td><td>Reshaped by many disasters over centuries</td></tr></table>
+			<p><i>Source: Dungeon Master’s Guide (2024), p. 65</i></p>
+		</description>
+	</element>
+</elements>

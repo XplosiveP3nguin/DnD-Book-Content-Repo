@@ -1,0 +1,573 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Monsters</name>
+		<description>Stat blocks from Adventure with Muk.</description>
+		<update version="0.0.1">
+			<file name="adventure-with-muk-monsters.xml" url="https://raw.githubusercontent.com/XplosiveP3nguin/DnD-Build-Content-Repo/master/supplements/misc/adventure-with-muk-monsters.xml" />
+		</update>
+	</info>
+
+	<element name="Big Water Slurpent" type="Information" source="Adventure with Muk" id="ID_WOTC_AWM_INFORMATION_BIG_WATER_SLURPENT_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Large elemental, neutral</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 13</li>
+				<li><strong>Hit Points</strong> 58</li>
+				<li><strong>Speed</strong> 0 ft., swim 60 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>17 (+3)</td><td>16 (+3)</td><td>13 (+1)</td><td>11 (+0)</td><td>10 (+0)</td><td>10 (+0)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Senses</strong> passive Perception 10</li>
+				<li><strong>Languages</strong> —</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 3 (700 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Invisible in Water.</em></strong> The slurpent is invisible while fully immersed in water.</li>
+				<li><strong><em>Water Bound.</em></strong> The slurpent dies if it leaves the water to which it is bound or if that water is destroyed.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Constrict.</em></strong> <em>Melee Weapon Attack:</em> +5 to hit, reach 5 ft., one target. <em>Hit:</em> 13 (3d6 + 3) bludgeoning damage. A Medium or smaller target is grappled (escape DC 13) and pulled 5 feet toward the slurpent. Until this grapple ends, the target is restrained, the slurpent tries to drown it, and the slurpent can’t constrict another target.</li>
+			</ul>
+			<p><em>Source: Adventure with Muk, p. 29</em></p>
+		</description>
+		<setters>
+			<set name="size">Large</set>
+			<set name="type">elemental</set>
+			<set name="alignment">neutral</set>
+			<set name="ac">13</set>
+			<set name="hp">58</set>
+			<set name="speed">0 ft., swim 60 ft.</set>
+			<set name="strength">17</set>
+			<set name="dexterity">16</set>
+			<set name="constitution">13</set>
+			<set name="intelligence">11</set>
+			<set name="wisdom">10</set>
+			<set name="charisma">10</set>
+			<set name="senses">passive Perception 10</set>
+			<set name="languages">—</set>
+			<set name="challenge">3</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Birdsquirrel" type="Information" source="Adventure with Muk" id="ID_WOTC_AWM_INFORMATION_BIRDSQUIRREL_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Tiny beast, unaligned</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 13</li>
+				<li><strong>Hit Points</strong> 10</li>
+				<li><strong>Speed</strong> 20 ft., climb 20 ft., fly 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>6 (-2)</td><td>14 (+2)</td><td>13 (+1)</td><td>4 (-3)</td><td>12 (+1)</td><td>6 (-2)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Senses</strong> passive Perception 11</li>
+				<li><strong>Languages</strong> —</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 1/4 (50 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Pack Tactics.</em></strong> The birdsquirrel has advantage on an attack roll against a creature if at least one of the birdsquirrel’s allies is within 5 feet of the creature and the ally isn’t incapacitated.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> The birdsquirrel makes two attacks: one with its bite and one with its claws.</li>
+				<li><strong><em>Bite.</em></strong> <em>Melee Weapon Attack:</em> +4 to hit, reach 5 ft., one target. <em>Hit:</em> 5 (1d6 + 2) piercing damage.</li>
+				<li><strong><em>Claws.</em></strong> <em>Melee Weapon Attack:</em> +4 to hit, reach 5 ft., one target. <em>Hit:</em> 4 (1d4 + 2) slashing damage.</li>
+			</ul>
+			<p><em>Source: Adventure with Muk, p. 30</em></p>
+		</description>
+		<setters>
+			<set name="size">Tiny</set>
+			<set name="type">beast</set>
+			<set name="alignment">unaligned</set>
+			<set name="ac">13</set>
+			<set name="hp">10</set>
+			<set name="speed">20 ft., climb 20 ft., fly 30 ft.</set>
+			<set name="strength">6</set>
+			<set name="dexterity">14</set>
+			<set name="constitution">13</set>
+			<set name="intelligence">4</set>
+			<set name="wisdom">12</set>
+			<set name="charisma">6</set>
+			<set name="senses">passive Perception 11</set>
+			<set name="languages">—</set>
+			<set name="challenge">1/4</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Blorbo, Hill Giant" type="Information" source="Adventure with Muk" id="ID_WOTC_AWM_INFORMATION_BLORBO_HILL_GIANT_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Huge giant, chaotic evil</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 13</li>
+				<li><strong>Hit Points</strong> 105</li>
+				<li><strong>Speed</strong> 40 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>21 (+5)</td><td>8 (-1)</td><td>19 (+4)</td><td>5 (-3)</td><td>9 (-1)</td><td>6 (-2)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Senses</strong> passive Perception 9</li>
+				<li><strong>Languages</strong> —</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 4 (1,100 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> Blorbo makes two greatclub attacks.</li>
+				<li><strong><em>Greatclub.</em></strong> <em>Melee Weapon Attack:</em> +8 to hit, reach 10 ft., one target. <em>Hit:</em> 18 (3d8 + 5) bludgeoning damage.</li>
+				<li><strong><em>Rock.</em></strong> <em>Ranged Weapon Attack:</em> +8 to hit, range 60/240 ft., one target. <em>Hit:</em> 21 (3d10 + 5) bludgeoning damage.</li>
+			</ul>
+			<p><em>Source: Adventure with Muk, p. 34</em></p>
+		</description>
+		<setters>
+			<set name="size">Huge</set>
+			<set name="type">giant</set>
+			<set name="alignment">chaotic evil</set>
+			<set name="ac">13</set>
+			<set name="hp">105</set>
+			<set name="speed">40 ft.</set>
+			<set name="strength">21</set>
+			<set name="dexterity">8</set>
+			<set name="constitution">19</set>
+			<set name="intelligence">5</set>
+			<set name="wisdom">9</set>
+			<set name="charisma">6</set>
+			<set name="senses">passive Perception 9</set>
+			<set name="languages">—</set>
+			<set name="challenge">4</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Boontu Monkey" type="Information" source="Adventure with Muk" id="ID_WOTC_AWM_INFORMATION_BOONTU_MONKEY_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Tiny beast, unaligned</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 12</li>
+				<li><strong>Hit Points</strong> 3</li>
+				<li><strong>Speed</strong> 20 ft., climb 20 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>8 (-1)</td><td>14 (+2)</td><td>11 (+0)</td><td>5 (-3)</td><td>12 (+1)</td><td>6 (-2)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Senses</strong> passive Perception 11</li>
+				<li><strong>Languages</strong> —</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 0 (10 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Pack Tactics.</em></strong> The monkey has advantage on an attack roll against a creature if at least one of the monkey’s allies is within 5 feet of the creature and the ally isn’t incapacitated.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Bite.</em></strong> <em>Melee Weapon Attack:</em> +1 to hit, reach 5 ft., one target. <em>Hit:</em> 1 (1d4 - 1) piercing damage.</li>
+			</ul>
+			<p><em>Source: Adventure with Muk, p. 30</em></p>
+		</description>
+		<setters>
+			<set name="size">Tiny</set>
+			<set name="type">beast</set>
+			<set name="alignment">unaligned</set>
+			<set name="ac">12</set>
+			<set name="hp">3</set>
+			<set name="speed">20 ft., climb 20 ft.</set>
+			<set name="strength">8</set>
+			<set name="dexterity">14</set>
+			<set name="constitution">11</set>
+			<set name="intelligence">5</set>
+			<set name="wisdom">12</set>
+			<set name="charisma">6</set>
+			<set name="senses">passive Perception 11</set>
+			<set name="languages">—</set>
+			<set name="challenge">0</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Crystal Cave Merfolk" type="Information" source="Adventure with Muk" id="ID_WOTC_AWM_INFORMATION_CRYSTAL_CAVE_MERFOLK_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium humanoid (merfolk), neutral</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 11</li>
+				<li><strong>Hit Points</strong> 11</li>
+				<li><strong>Speed</strong> 10 ft., swim 40 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>10 (+0)</td><td>13 (+1)</td><td>12 (+1)</td><td>11 (+0)</td><td>11 (+0)</td><td>12 (+1)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Senses</strong> passive Perception 10</li>
+				<li><strong>Languages</strong> —</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 1/8 (25 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Amphibious.</em></strong> The merfolk can breathe air and water.</li>
+				<li><strong><em>Siren Song.</em></strong> While the merfolk sings, each humanoid or giant within 300 feet must succeed on a DC 11 Wisdom saving throw or be charmed until the song ends.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Spear.</em></strong> <em>Melee Weapon Attack:</em> +2 to hit, reach 5 ft., one target. <em>Hit:</em> 3 (1d6) piercing damage.</li>
+			</ul>
+			<p><em>Source: Adventure with Muk, p. 31</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">humanoid (merfolk)</set>
+			<set name="alignment">neutral</set>
+			<set name="ac">11</set>
+			<set name="hp">11</set>
+			<set name="speed">10 ft., swim 40 ft.</set>
+			<set name="strength">10</set>
+			<set name="dexterity">13</set>
+			<set name="constitution">12</set>
+			<set name="intelligence">11</set>
+			<set name="wisdom">11</set>
+			<set name="charisma">12</set>
+			<set name="senses">passive Perception 10</set>
+			<set name="languages">—</set>
+			<set name="challenge">1/8</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Dankwood Dwarf" type="Information" source="Adventure with Muk" id="ID_WOTC_AWM_INFORMATION_DANKWOOD_DWARF_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium humanoid (dwarf), lawful good</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 13</li>
+				<li><strong>Hit Points</strong> 30</li>
+				<li><strong>Speed</strong> 25 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>16 (+3)</td><td>13 (+1)</td><td>14 (+2)</td><td>11 (+0)</td><td>14 (+2)</td><td>10 (+0)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Damage Resistances</strong> poison</li>
+				<li><strong>Senses</strong> passive Perception 12</li>
+				<li><strong>Languages</strong> —</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 1/4 (50 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Dwarven Resilience.</em></strong> The dwarf has advantage on saving throws against poison.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Handaxe.</em></strong> <em>Melee Weapon Attack:</em> +3 to hit, reach 5 ft., one target. <em>Hit:</em> 4 (1d6 + 1) slashing damage.</li>
+			</ul>
+			<p><em>Source: Adventure with Muk, p. 32</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">humanoid (dwarf)</set>
+			<set name="alignment">lawful good</set>
+			<set name="ac">13</set>
+			<set name="hp">30</set>
+			<set name="speed">25 ft.</set>
+			<set name="strength">16</set>
+			<set name="dexterity">13</set>
+			<set name="constitution">14</set>
+			<set name="intelligence">11</set>
+			<set name="wisdom">14</set>
+			<set name="charisma">10</set>
+			<set name="resistances">poison</set>
+			<set name="senses">passive Perception 12</set>
+			<set name="languages">—</set>
+			<set name="challenge">1/4</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Dankwood Hag" type="Information" source="Adventure with Muk" id="ID_WOTC_AWM_INFORMATION_DANKWOOD_HAG_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium fey, neutral evil</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 17</li>
+				<li><strong>Hit Points</strong> 82</li>
+				<li><strong>Speed</strong> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>18 (+4)</td><td>12 (+1)</td><td>16 (+3)</td><td>13 (+1)</td><td>14 (+2)</td><td>14 (+2)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Senses</strong> passive Perception 12</li>
+				<li><strong>Languages</strong> —</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 3 (700 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Amphibious.</em></strong> The hag can breathe air and water.</li>
+				<li><strong><em>Innate Spellcasting.</em></strong> The hag’s spellcasting ability is Charisma (spell save DC 12). She can innately cast the following spells:</li>
+				<li style="margin-left:1em">At will: <em>dancing lights, minor illusion, vicious mockery</em></li>
+				<li><strong><em>Mimicry.</em></strong> The hag can mimic animal sounds and humanoid voices. A creature that hears the sounds can tell they are imitations with a successful DC 14 Wisdom (Insight) check.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Illusory Appearance.</em></strong> The hag uses magic to look like another creature of her general size and shape until she ends the illusion or dies. A successful DC 20 Intelligence (Investigation) check exposes the disguise.</li>
+				<li><strong><em>Invisible Passage.</em></strong> The hag magically turns invisible until she attacks, casts a spell, or loses concentration. While invisible, she leaves no physical evidence of her passage and can be tracked only by magic.</li>
+				<li><strong><em>Claws.</em></strong> <em>Melee Weapon Attack:</em> +6 to hit, reach 5 ft., one target. <em>Hit:</em> 13 (2d8 + 4) slashing damage.</li>
+			</ul>
+			<p><em>Source: Adventure with Muk, p. 31</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">fey</set>
+			<set name="alignment">neutral evil</set>
+			<set name="ac">17</set>
+			<set name="hp">82</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">18</set>
+			<set name="dexterity">12</set>
+			<set name="constitution">16</set>
+			<set name="intelligence">13</set>
+			<set name="wisdom">14</set>
+			<set name="charisma">14</set>
+			<set name="senses">passive Perception 12</set>
+			<set name="languages">—</set>
+			<set name="challenge">3</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Dum-Dum Goblin" type="Information" source="Adventure with Muk" id="ID_WOTC_AWM_INFORMATION_DUM_DUM_GOBLIN_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Small humanoid (goblinoid), neutral evil</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 15</li>
+				<li><strong>Hit Points</strong> 7</li>
+				<li><strong>Speed</strong> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>8 (-1)</td><td>14 (+2)</td><td>10 (+0)</td><td>10 (+0)</td><td>8 (-1)</td><td>8 (-1)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Senses</strong> passive Perception 9</li>
+				<li><strong>Languages</strong> —</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 1/4 (50 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Nimble Escape.</em></strong> The goblin can take the Disengage or Hide action as a bonus action on each of its turns.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Catch Me If You Can.</em></strong> The goblin prefers to run and hide. A creature must succeed on a DC 15 Dexterity check before it can attack the goblin.</li>
+				<li><strong><em>Scimitar.</em></strong> <em>Melee Weapon Attack:</em> +4 to hit, reach 5 ft., one target. <em>Hit:</em> 5 (1d6 + 2) slashing damage.</li>
+				<li><strong><em>Shortbow.</em></strong> <em>Ranged Weapon Attack:</em> +4 to hit, range 80/320 ft., one target. <em>Hit:</em> 5 (1d6 + 2) piercing damage.</li>
+			</ul>
+			<p><em>Source: Adventure with Muk, p. 32</em></p>
+		</description>
+		<setters>
+			<set name="size">Small</set>
+			<set name="type">humanoid (goblinoid)</set>
+			<set name="alignment">neutral evil</set>
+			<set name="ac">15</set>
+			<set name="hp">7</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">8</set>
+			<set name="dexterity">14</set>
+			<set name="constitution">10</set>
+			<set name="intelligence">10</set>
+			<set name="wisdom">8</set>
+			<set name="charisma">8</set>
+			<set name="senses">passive Perception 9</set>
+			<set name="languages">—</set>
+			<set name="challenge">1/4</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Great Kroom, Purple Worm" type="Information" source="Adventure with Muk" id="ID_WOTC_AWM_INFORMATION_GREAT_KROOM_PURPLE_WORM_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Gargantuan monstrosity, unaligned</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 18</li>
+				<li><strong>Hit Points</strong> 247</li>
+				<li><strong>Speed</strong> 50 ft., burrow 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>10 (+0)</td><td>13 (+1)</td><td>12 (+1)</td><td>11 (+0)</td><td>11 (+0)</td><td>12 (+1)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Senses</strong> passive Perception 10</li>
+				<li><strong>Languages</strong> —</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 15 (13,000 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +5</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Tunneler.</em></strong> The worm can burrow through solid rock at half its burrowing speed and leaves a 10-foot-diameter tunnel in its wake.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> The worm makes two attacks: one with its bite and one with its tail stinger.</li>
+				<li><strong><em>Bite.</em></strong> <em>Melee Weapon Attack:</em> +14 to hit, reach 10 ft., one target. <em>Hit:</em> 22 (3d8 + 9) piercing damage, and the target must succeed on a DC 19 Dexterity saving throw or be swallowed.</li>
+				<li><strong><em>Tail Stinger.</em></strong> <em>Melee Weapon Attack:</em> +14 to hit, reach 10 ft., one target. <em>Hit:</em> 19 (3d6 + 9) piercing damage, and the target must succeed on a DC 19 Constitution saving throw or take 42 (12d6) poison damage.</li>
+			</ul>
+			<p><em>Source: Adventure with Muk, p. 33</em></p>
+		</description>
+		<setters>
+			<set name="size">Gargantuan</set>
+			<set name="type">monstrosity</set>
+			<set name="alignment">unaligned</set>
+			<set name="ac">18</set>
+			<set name="hp">247</set>
+			<set name="speed">50 ft., burrow 30 ft.</set>
+			<set name="strength">10</set>
+			<set name="dexterity">13</set>
+			<set name="constitution">12</set>
+			<set name="intelligence">11</set>
+			<set name="wisdom">11</set>
+			<set name="charisma">12</set>
+			<set name="senses">passive Perception 10</set>
+			<set name="languages">—</set>
+			<set name="challenge">15</set>
+			<set name="proficiency">5</set>
+		</setters>
+	</element>
+
+	<element name="Hangry Otyugh" type="Information" source="Adventure with Muk" id="ID_WOTC_AWM_INFORMATION_HANGRY_OTYUGH_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Large aberration, neutral</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 14</li>
+				<li><strong>Hit Points</strong> 114</li>
+				<li><strong>Speed</strong> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>16 (+3)</td><td>11 (+0)</td><td>19 (+4)</td><td>6 (-2)</td><td>13 (+1)</td><td>6 (-2)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Senses</strong> passive Perception 11</li>
+				<li><strong>Languages</strong> —</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 5 (1,800 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +3</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Limited Telepathy.</em></strong> The otyugh can magically transmit simple messages and images to any creature within 120 feet that can understand a language.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> The otyugh makes three attacks.</li>
+				<li><strong><em>Bite.</em></strong> <em>Melee Weapon Attack:</em> +6 to hit, reach 5 ft., one target. <em>Hit:</em> 12 (2d8 + 3) piercing damage, and the target must succeed on a DC 15 Constitution saving throw or take 1d10 poison damage until cured.</li>
+				<li><strong><em>Tentacle.</em></strong> <em>Melee Weapon Attack:</em> +6 to hit, reach 10 ft., one target. <em>Hit:</em> 7 (1d8 + 3) bludgeoning damage, and the target must succeed on a DC 19 Constitution saving throw or take 42 (12d6) poison damage.</li>
+				<li><strong><em>Slam.</em></strong> The target must succeed on a DC 14 Constitution saving throw or be grappled.</li>
+			</ul>
+			<p><em>Source: Adventure with Muk, p. 33</em></p>
+		</description>
+		<setters>
+			<set name="size">Large</set>
+			<set name="type">aberration</set>
+			<set name="alignment">neutral</set>
+			<set name="ac">14</set>
+			<set name="hp">114</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">16</set>
+			<set name="dexterity">11</set>
+			<set name="constitution">19</set>
+			<set name="intelligence">6</set>
+			<set name="wisdom">13</set>
+			<set name="charisma">6</set>
+			<set name="senses">passive Perception 11</set>
+			<set name="languages">—</set>
+			<set name="challenge">5</set>
+			<set name="proficiency">3</set>
+		</setters>
+	</element>
+
+	<element name="Saleeth the Couatl" type="Information" source="Adventure with Muk" id="ID_WOTC_AWM_INFORMATION_SALEETH_THE_COUATL_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium celestial, lawful good</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 19</li>
+				<li><strong>Hit Points</strong> 97</li>
+				<li><strong>Speed</strong> 30 ft., fly 90 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>16 (+3)</td><td>20 (+5)</td><td>17 (+3)</td><td>18 (+4)</td><td>20 (+5)</td><td>18 (+4)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Senses</strong> passive Perception 15</li>
+				<li><strong>Languages</strong> —</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 4 (1,100 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Innate Spellcasting.</em></strong> Saleeth’s spellcasting ability is Charisma (spell save DC 14). She can innately cast the following spells:</li>
+				<li style="margin-left:1em">At will: <em>detect evil and good, detect magic, detect thoughts</em></li>
+				<li style="margin-left:1em">3/day each: <em>bless, create food and water, cure wounds, lesser restoration, protection from poison, sanctuary, shield</em></li>
+				<li style="margin-left:1em">1/day each: <em>dream, greater restoration, scrying</em></li>
+				<li><strong><em>Magic Weapons.</em></strong> Saleeth’s weapon attacks are magical.</li>
+				<li><strong><em>Shielded Mind.</em></strong> Saleeth is immune to scrying and to any effect that would sense her emotions, read her thoughts, or detect her location.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Change Shape.</em></strong> Saleeth magically polymorphs into a humanoid or beast with a challenge rating equal to or less than her own, or back into her true form. She reverts if she dies. Her equipment is absorbed or borne by the new form (her choice).</li>
+				<li><strong><em>Bite.</em></strong> <em>Melee Weapon Attack:</em> +8 to hit, reach 5 ft., one creature. <em>Hit:</em> 8 (1d6 + 5) piercing damage, and the target must succeed on a DC 13 Constitution saving throw or fall unconscious. Another creature can use an action to shake the target awake.</li>
+				<li><strong><em>Constrict.</em></strong> <em>Melee Weapon Attack:</em> +6 to hit, reach 10 ft., one target. <em>Hit:</em> 10 (2d6 + 3) bludgeoning damage, and the target is grappled (escape DC 15). Saleeth can constrict only one target at a time.</li>
+			</ul>
+			<p><em>Source: Adventure with Muk, p. 34</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">celestial</set>
+			<set name="alignment">lawful good</set>
+			<set name="ac">19</set>
+			<set name="hp">97</set>
+			<set name="speed">30 ft., fly 90 ft.</set>
+			<set name="strength">16</set>
+			<set name="dexterity">20</set>
+			<set name="constitution">17</set>
+			<set name="intelligence">18</set>
+			<set name="wisdom">20</set>
+			<set name="charisma">18</set>
+			<set name="senses">passive Perception 15</set>
+			<set name="languages">—</set>
+			<set name="challenge">4</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+</elements>

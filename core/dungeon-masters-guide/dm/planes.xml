@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Planes</name>
+		<description>Planar travel, effects and optional rules from the Dungeon Master’s Guide (2014).</description>
+		<update version="0.0.1">
+			<file name="planes.xml" url="https://raw.githubusercontent.com/XplosiveP3nguin/DnD-Build-Content-Repo/master/core/dungeon-masters-guide/dm/planes.xml" />
+		</update>
+	</info>
+
+	<element name="Astral Color Pools" type="Rule" source="Dungeon Master’s Guide" id="ID_WOTC_DMG_RULE_ASTRAL_COLOR_POOLS">
+		<supports>DM Rule, Plane</supports>
+		<description>
+			<p>Pools lead from the Astral Plane to other planes. Each is a circle 1d6 × 10 feet across.</p>
+			<table><thead><tr><td>1d20</td><td>Plane</td><td>Color</td></tr></thead><tr><td>1</td><td>Ysgard</td><td>Indigo</td></tr><tr><td>2</td><td>Limbo</td><td>Jet black</td></tr><tr><td>3</td><td>Pandemonium</td><td>Magenta</td></tr><tr><td>4</td><td>The Abyss</td><td>Amethyst</td></tr><tr><td>5</td><td>Carceri</td><td>Olive</td></tr><tr><td>6</td><td>Hades</td><td>Rust</td></tr><tr><td>7</td><td>Gehenna</td><td>Russet</td></tr><tr><td>8</td><td>The Nine Hells</td><td>Ruby</td></tr><tr><td>9</td><td>Acheron</td><td>Flame red</td></tr><tr><td>10</td><td>Mechanus</td><td>Diamond blue</td></tr><tr><td>11</td><td>Arcadia</td><td>Saffron</td></tr><tr><td>12</td><td>Mount Celestia</td><td>Gold</td></tr><tr><td>13</td><td>Bytopia</td><td>Amber</td></tr><tr><td>14</td><td>Elysium</td><td>Orange</td></tr><tr><td>15</td><td>The Beastlands</td><td>Emerald green</td></tr><tr><td>16</td><td>Arborea</td><td>Sapphire blue</td></tr><tr><td>17</td><td>The Outlands</td><td>Leather brown</td></tr><tr><td>18</td><td>Ethereal Plane</td><td>Spiraling white</td></tr><tr><td>19–20</td><td>Material Plane</td><td>Silver</td></tr></table>
+			<p><i>Source: Dungeon Master’s Guide, p. 47</i></p>
+		</description>
+	</element>
+
+	<element name="Psychic Wind" type="Rule" source="Dungeon Master’s Guide" id="ID_WOTC_DMG_RULE_PSYCHIC_WIND">
+		<supports>DM Rule, Plane</supports>
+		<description>
+			<p>A storm of thought on the Astral Plane. The group shares one location effect. Each traveler also makes a DC 15 Intelligence save and suffers a mental effect on a failure.</p>
+			<table><thead><tr><td>1d20</td><td>Location effect</td></tr></thead><tr><td>1–8</td><td>Diverted: 1d6 more hours of travel</td></tr><tr><td>9–12</td><td>Blown off course: 3d10 more hours</td></tr><tr><td>13–16</td><td>Lost: they arrive somewhere else</td></tr><tr><td>17–20</td><td>Sent through a color pool to a random plane</td></tr></table>
+			<table><thead><tr><td>1d20</td><td>Mental effect</td></tr></thead><tr><td>1–8</td><td>Stunned for 1 minute, repeating the save at the end of each of its turns</td></tr><tr><td>9–10</td><td>Short-term madness</td></tr><tr><td>11–12</td><td>11 (2d10) psychic damage</td></tr><tr><td>13–16</td><td>22 (4d10) psychic damage</td></tr><tr><td>17–18</td><td>Long-term madness</td></tr><tr><td>19–20</td><td>Unconscious for 5 (1d10) minutes, until it takes damage or someone uses an action to shake it awake</td></tr></table>
+			<p><i>Source: Dungeon Master’s Guide, p. 48</i></p>
+		</description>
+	</element>
+
+	<element name="Ethereal Plane Travel" type="Rule" source="Dungeon Master’s Guide" id="ID_WOTC_DMG_RULE_ETHEREAL_PLANE_TRAVEL">
+		<supports>DM Rule, Plane</supports>
+		<description>
+			<p><b><i>Border Ethereal.</i></b> Visibility is 60 feet there, and 30 feet into the plane it overlaps. Creatures on one normally can’t attack the other. Travelers there are invisible and silent to the other plane, pass through its solid objects but not through living things or magical force, and can move up and down as easily as walking.</p>
+			<p><b><i>Deep Ethereal.</i></b> Visibility is 30 feet. A trip between planes takes 1d10 × 10 hours. Colored curtains lead to the Border Ethereal of a plane:</p>
+			<table><thead><tr><td>1d8</td><td>Plane</td><td>Curtain</td></tr></thead><tr><td>1</td><td>Material Plane</td><td>Bright turquoise</td></tr><tr><td>2</td><td>Shadowfell</td><td>Dusky gray</td></tr><tr><td>3</td><td>Feywild</td><td>Opalescent white</td></tr><tr><td>4</td><td>Elemental Plane of Air</td><td>Pale blue</td></tr><tr><td>5</td><td>Elemental Plane of Earth</td><td>Reddish-brown</td></tr><tr><td>6</td><td>Elemental Plane of Fire</td><td>Orange</td></tr><tr><td>7</td><td>Elemental Plane of Water</td><td>Green</td></tr><tr><td>8</td><td>Elemental Chaos</td><td>Swirling mix</td></tr></table>
+			<p><i>Source: Dungeon Master’s Guide, p. 48–49</i></p>
+		</description>
+	</element>
+
+	<element name="Ether Cyclone" type="Rule" source="Dungeon Master’s Guide" id="ID_WOTC_DMG_RULE_ETHER_CYCLONE">
+		<supports>DM Rule, Plane</supports>
+		<description>
+			<table><thead><tr><td>1d20</td><td>Effect</td></tr></thead><tr><td>1–12</td><td>Longer journey. Each traveler makes a DC 15 Charisma save. If at least half succeed, the delay is 1d10 hours. Otherwise the travel time doubles</td></tr><tr><td>13–19</td><td>Blown into the Border Ethereal of a random plane (roll on the Ethereal curtains)</td></tr><tr><td>20</td><td>Hurled into the Astral Plane</td></tr></table>
+			<p><i>Source: Dungeon Master’s Guide, p. 49</i></p>
+		</description>
+	</element>
+
+	<element name="Feywild Memory Loss and Time Warp" type="Rule" source="Dungeon Master’s Guide" id="ID_WOTC_DMG_RULE_FEYWILD_MEMORY_LOSS_AND_TIME_WARP">
+		<supports>DM Rule, Plane</supports>
+		<description>
+			<p><b><i>Memory loss.</i></b> A creature that leaves the Feywild makes a DC 10 Wisdom save. Fey, and creatures with Fey Ancestry, succeed automatically. On a failure it forgets its whole visit. Any spell that ends a curse restores the memories.</p>
+			<p><b><i>Time warp.</i></b> After a day or more there, roll when a creature or group leaves. A <i>wish</i> spell can undo the result for up to ten creatures.</p>
+			<table><thead><tr><td>1d20</td><td>Result</td></tr></thead><tr><td>1–2</td><td>Days become minutes</td></tr><tr><td>3–6</td><td>Days become hours</td></tr><tr><td>7–13</td><td>No change</td></tr><tr><td>14–17</td><td>Days become weeks</td></tr><tr><td>18–19</td><td>Days become months</td></tr><tr><td>20</td><td>Days become years</td></tr></table>
+			<p><i>Source: Dungeon Master’s Guide, p. 50</i></p>
+		</description>
+	</element>
+
+	<element name="Shadowfell Despair" type="Rule" source="Dungeon Master’s Guide" id="ID_WOTC_DMG_RULE_SHADOWFELL_DESPAIR">
+		<supports>DM Rule, Plane</supports>
+		<description>
+			<p>At most about once a day, a character not native to the Shadowfell makes a DC 10 Wisdom save. On a failure, roll. A new effect replaces the old one.</p>
+			<table><thead><tr><td>1d6</td><td>Effect</td></tr></thead><tr><td>1–3</td><td><b>Apathy.</b> Disadvantage on death saves and on Dexterity checks for initiative, and a flaw: nothing I do matters</td></tr><tr><td>4–5</td><td><b>Dread.</b> Disadvantage on all saves, and a flaw: this place will kill me</td></tr><tr><td>6</td><td><b>Madness.</b> Disadvantage on Intelligence, Wisdom and Charisma checks and saves, and a flaw: I can’t tell what is real</td></tr></table>
+			<p>After a long rest, a DC 15 Wisdom save ends it. So do <i>calm emotions</i> and any magic that removes a curse.</p>
+			<p><i>Source: Dungeon Master’s Guide, p. 52</i></p>
+		</description>
+	</element>
+
+	<element name="River Styx (2014)" type="Rule" source="Dungeon Master’s Guide" id="ID_WOTC_DMG_RULE_RIVER_STYX_2014">
+		<supports>DM Rule, Plane</supports>
+		<description>
+			<p>Any creature other than a fiend that touches or tastes the water is affected as by <i>feeblemind</i>, with a DC 15 Intelligence save. The river flows through the top layers of Acheron, the Nine Hells, Gehenna, Hades, Carceri, the Abyss and Pandemonium.</p>
+			<p><i>Source: Dungeon Master’s Guide, p. 58</i></p>
+		</description>
+	</element>
+
+	<element name="Outer Plane Effects" type="Rule" source="Dungeon Master’s Guide" id="ID_WOTC_DMG_RULE_OUTER_PLANE_EFFECTS">
+		<supports>DM Rule, Plane</supports>
+		<description>
+			<p><b><i>Psychic dissonance (good on Lower Planes, evil on Upper Planes).</i></b> At the end of each long rest, a DC 10 Constitution save or one level of exhaustion. Not on Mechanus or Limbo.</p>
+			<p><b><i>Mount Celestia: Blessed Beneficence.</i></b> Good creatures have the benefit of <i>bless</i> while there, and of <i>lesser restoration</i> after each long rest.</p>
+			<p><b><i>Bytopia: Pervasive Goodwill.</i></b> At the end of each long rest there, a visitor that isn’t lawful good or neutral good makes a DC 10 Wisdom save. On a failure, its alignment becomes whichever of those is closer. The change is permanent if it doesn’t leave within 1d4 days. Otherwise it reverts after a day on another plane. <i>Dispel evil and good</i> also restores it.</p>
+			<p><b><i>Elysium: Overwhelming Joy.</i></b> At the end of each long rest, a DC 10 Wisdom save. On a failure, the creature won’t leave before another long rest. After three failures it never leaves willingly and tries to return if taken away. <i>Dispel evil and good</i> ends this.</p>
+			<p><b><i>The Beastlands: Hunter’s Paradise.</i></b> Advantage on Wisdom (Animal Handling, Perception and Survival) checks.</p>
+			<p><b><i>The Beastlands: Beast Transformation.</i></b> A visitor that kills a beast native to the plane must succeed on a DC 10 Charisma save or turn into that kind of beast, as <i>polymorph</i>, keeping its mind and speech. It repeats the save after each long rest. After three failures, only <i>remove curse</i> or similar magic ends it.</p>
+			<p><b><i>Arborea: Intense Yearning.</i></b> On leaving, a Charisma save, DC 5 + 1 per day spent there. On a failure, disadvantage on ability checks from longing to return. It repeats the save after each long rest. <i>Dispel evil and good</i> ends it.</p>
+			<p><b><i>Ysgard: Immortal Wrath.</i></b> Any creature killed there by an attack or spell, except constructs and undead, returns to life at the next dawn with all hit points and no conditions.</p>
+			<p><b><i>Limbo: Power of the Mind.</i></b> No gravity: creatures float, and move up to their walking speed by thought. As an action, an Intelligence check moves an object within 30 feet that the creature can see, by 5 feet plus 1 foot per point over the DC (Tiny 5, Small 10, Medium 15, Large 20, Huge or larger 25). Or it changes a nonmagical object that isn’t worn or carried into another nonliving thing of the same size (Tiny 10, Small 15, Medium 20, Large or larger 25).</p>
+			<p><b><i>Pandemonium: Mad Winds.</i></b> A DC 10 Wisdom save after each hour in the winds, or one level of exhaustion. At six levels, the creature doesn’t die but gains an indefinite madness. Long rests don’t reduce the exhaustion unless it can get away from the winds.</p>
+			<p><b><i>Carceri: Prison Plane.</i></b> No spell except <i>wish</i> can leave. Portals onto the plane only work one way.</p>
+			<p><b><i>Hades: Vile Transformation.</i></b> At the end of each long rest, a DC 10 Wisdom save or one level of exhaustion, which can’t be removed there. At six levels, the creature turns into a <b>larva</b> for good and loses the exhaustion. Shadowfell Despair can apply too.</p>
+			<p><b><i>The Nine Hells: Pervasive Evil.</i></b> At the end of each long rest there, a visitor that isn’t evil makes a DC 10 Wisdom save. On a failure, its alignment becomes lawful evil. The change is permanent if it doesn’t leave within 1d4 days. Otherwise it reverts after a day on another plane. <i>Dispel evil and good</i> also restores it.</p>
+			<p><b><i>Acheron: Bloodlust.</i></b> A creature that reduces a hostile creature to 0 hit points gains temporary hit points equal to half its own hit point maximum.</p>
+			<p><b><i>Mechanus: Law of Averages.</i></b> Attacks and spells always deal average damage.</p>
+			<p><b><i>Mechanus: Imposing Order.</i></b> At the end of each long rest there, a visitor that isn’t lawful neutral makes a DC 10 Wisdom save. On a failure, its alignment becomes lawful neutral. It reverts after a day on another plane. <i>Dispel evil and good</i> also restores it.</p>
+			<p><b><i>Arcadia: Planar Vitality.</i></b> Creatures can’t be frightened or poisoned, and are immune to disease and poison.</p>
+			<p><i>Source: Dungeon Master’s Guide, p. 59–67</i></p>
+		</description>
+	</element>
+
+	<element name="Abyssal Corruption" type="Rule" source="Dungeon Master’s Guide" id="ID_WOTC_DMG_RULE_ABYSSAL_CORRUPTION">
+		<supports>DM Rule, Plane</supports>
+		<description>
+			<p>A visitor that isn’t evil makes a DC 10 Charisma save after a long rest in the Abyss. On a failure, roll. If it stays longer than 1d4 + 2 days, its alignment becomes chaotic evil, until <i>dispel evil and good</i> restores it.</p>
+			<table><thead><tr><td>1d10</td><td>Result</td></tr></thead><tr><td>1–4</td><td><b>Treachery.</b> Flaw: I succeed only if my companions fail</td></tr><tr><td>5–7</td><td><b>Bloodlust.</b> Flaw: I enjoy killing and find it hard to stop</td></tr><tr><td>8–9</td><td><b>Mad ambition.</b> Flaw: I will rule the Abyss, and my companions are tools</td></tr><tr><td>10</td><td><b>Demonic possession.</b> Whenever the character rolls a 1 on an attack, check or save, a demon takes control. At the end of each of its turns, a DC 15 Charisma save regains control until the next 1</td></tr></table>
+			<p>After a long rest, a DC 15 Charisma save ends the effect, as does <i>dispel evil and good</i> or any magic that removes a curse.</p>
+			<p><i>Source: Dungeon Master’s Guide, p. 62</i></p>
+		</description>
+	</element>
+
+	<element name="Random Portals" type="Rule" source="Dungeon Master’s Guide" id="ID_WOTC_DMG_RULE_RANDOM_PORTALS">
+		<supports>DM Rule, Plane</supports>
+		<description>
+			<p>A portal that opens at random usually lets 1d6 + 6 travelers through, then shuts for 1d6 days. Others open at set times, in certain conditions, with a command word, or for whoever holds the right key.</p>
+			<p><i>Source: Dungeon Master’s Guide, p. 45</i></p>
+		</description>
+	</element>
+</elements>

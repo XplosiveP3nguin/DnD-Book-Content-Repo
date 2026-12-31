@@ -1,0 +1,289 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Monsters</name>
+		<description>Stat blocks from Lost Mine of Phandelver.</description>
+		<update version="0.0.1">
+			<file name="monsters.xml" url="https://raw.githubusercontent.com/XplosiveP3nguin/DnD-Build-Content-Repo/master/supplements/lost-mines-phandelver/dm/monsters.xml" />
+		</update>
+	</info>
+
+	<element name="Evil Mage" type="Information" source="Lost Mine of Phandelver" id="ID_WOTC_LMOP_INFORMATION_EVIL_MAGE_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium humanoid (human), lawful evil</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 12</li>
+				<li><strong>Hit Points</strong> 22 (5d8)</li>
+				<li><strong>Speed</strong> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>9 (-1)</td><td>14 (+2)</td><td>11 (+0)</td><td>17 (+3)</td><td>12 (+1)</td><td>11 (+0)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Saving Throws</strong> Int +5, Wis +3</li>
+				<li><strong>Skills</strong> Arcana +5, History +5</li>
+				<li><strong>Senses</strong> passive Perception 11</li>
+				<li><strong>Languages</strong> Common, Draconic, Dwarvish, Elvish</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 1 (200 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Spellcasting.</em></strong> The mage is a 4th-level spellcaster that uses Intelligence as its spellcasting ability (spell save DC 13; +5 to hit with spell attacks). It knows the following wizard spells:</li>
+				<li style="margin-left:1em">Cantrips (at will): <em>light, mage hand, shocking grasp</em></li>
+				<li style="margin-left:1em">1st level (4 slots): <em>charm person, magic missile</em></li>
+				<li style="margin-left:1em">2nd level (3 slots): <em>hold person, misty step</em></li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Quarterstaff.</em></strong> <em>Melee Weapon Attack:</em> +1 to hit, reach 5 ft., one target. <em>Hit:</em> 3 (1d8 - 1) bludgeoning damage.</li>
+			</ul>
+			<p><em>Source: Lost Mine of Phandelver, p. 57</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">humanoid (human)</set>
+			<set name="alignment">lawful evil</set>
+			<set name="ac">12</set>
+			<set name="hp">22 (5d8)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">9</set>
+			<set name="dexterity">14</set>
+			<set name="constitution">11</set>
+			<set name="intelligence">17</set>
+			<set name="wisdom">12</set>
+			<set name="charisma">11</set>
+			<set name="saves">Int +5, Wis +3</set>
+			<set name="skills">Arcana +5, History +5</set>
+			<set name="senses">passive Perception 11</set>
+			<set name="languages">Common, Draconic, Dwarvish, Elvish</set>
+			<set name="challenge">1</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Mormesk the Wraith" type="Information" source="Lost Mine of Phandelver" id="ID_WOTC_LMOP_INFORMATION_MORMESK_THE_WRAITH_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium undead, neutral evil</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 13</li>
+				<li><strong>Hit Points</strong> 45 (6d8 + 18)</li>
+				<li><strong>Speed</strong> 0 ft., fly 60 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>6 (-2)</td><td>16 (+3)</td><td>16 (+3)</td><td>12 (+1)</td><td>14 (+2)</td><td>15 (+2)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Damage Resistances</strong> acid, cold, fire, lightning, thunder; bludgeoning, piercing, and slashing from nonmagical weapons that aren’t silvered</li>
+				<li><strong>Damage Immunities</strong> necrotic, poison</li>
+				<li><strong>Condition Immunities</strong> charmed, grappled, paralyzed, petrified, poisoned, prone, restrained</li>
+				<li><strong>Senses</strong> darkvision 60 ft., passive Perception 12</li>
+				<li><strong>Languages</strong> Common, Infernal</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 3 (700 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Incorporeal Movement.</em></strong> Mormesk can move through an object or another creature but can’t stop there.</li>
+				<li><strong><em>Sunlight Sensitivity.</em></strong> While in sunlight, Mormesk has disadvantage on attack rolls and on Wisdom (Perception) checks that rely on sight.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Life Drain.</em></strong> <em>Melee Weapon Attack:</em> +5 to hit, reach 5 ft., one creature. <em>Hit:</em> 16 (3d8 + 3) necrotic damage. The target must succeed on a DC 13 Constitution saving throw, or its hit point maximum is reduced by the damage taken until it finishes a long rest. The target dies if its maximum drops to 0.</li>
+			</ul>
+			<p><em>Source: Lost Mine of Phandelver, p. 59</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">undead</set>
+			<set name="alignment">neutral evil</set>
+			<set name="ac">13</set>
+			<set name="hp">45 (6d8 + 18)</set>
+			<set name="speed">0 ft., fly 60 ft.</set>
+			<set name="strength">6</set>
+			<set name="dexterity">16</set>
+			<set name="constitution">16</set>
+			<set name="intelligence">12</set>
+			<set name="wisdom">14</set>
+			<set name="charisma">15</set>
+			<set name="resistances">acid, cold, fire, lightning, thunder; bludgeoning, piercing, and slashing from nonmagical weapons that aren’t silvered</set>
+			<set name="immunities">necrotic, poison</set>
+			<set name="conditionImmunities">charmed, grappled, paralyzed, petrified, poisoned, prone, restrained</set>
+			<set name="senses">darkvision 60 ft., passive Perception 12</set>
+			<set name="languages">Common, Infernal</set>
+			<set name="challenge">3</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Nezznar the Black Spider" type="Information" source="Lost Mine of Phandelver" id="ID_WOTC_LMOP_INFORMATION_NEZZNAR_THE_BLACK_SPIDER_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium humanoid (elf), neutral evil</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 11 (14 with mage armor)</li>
+				<li><strong>Hit Points</strong> 27 (6d8)</li>
+				<li><strong>Speed</strong> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>9 (-1)</td><td>13 (+1)</td><td>10 (+0)</td><td>16 (+3)</td><td>14 (+2)</td><td>13 (+1)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Saving Throws</strong> Int +5, Wis +4</li>
+				<li><strong>Skills</strong> Arcana +5, Perception +4, Stealth +3</li>
+				<li><strong>Senses</strong> darkvision 120 ft., passive Perception 14</li>
+				<li><strong>Languages</strong> Elvish, Undercommon</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 2 (450 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Special Equipment.</em></strong> Nezznar has a <em>spider staff</em>.</li>
+				<li><strong><em>Fey Ancestry.</em></strong> Nezznar has advantage on saving throws against being charmed, and magic can’t put him to sleep.</li>
+				<li><strong><em>Sunlight Sensitivity.</em></strong> Nezznar has disadvantage on attack rolls when he or his target is in sunlight.</li>
+				<li><strong><em>Innate Spellcasting.</em></strong> Nezznar can innately cast the following spells, requiring no material components:</li>
+				<li style="margin-left:1em">At will: <em>dancing lights</em></li>
+				<li style="margin-left:1em">1/day each: <em>darkness, faerie fire (save DC 12)</em></li>
+				<li><strong><em>Spellcasting.</em></strong> Nezznar is a 4th-level spellcaster that uses Intelligence as his spellcasting ability (spell save DC 13; +5 to hit with spell attacks). He has the following wizard spells prepared:</li>
+				<li style="margin-left:1em">Cantrips (at will): <em>mage hand, ray of frost, shocking grasp</em></li>
+				<li style="margin-left:1em">1st level (4 slots): <em>mage armor, magic missile, shield</em></li>
+				<li style="margin-left:1em">2nd level (3 slots): <em>invisibility, suggestion</em></li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Spider Staff.</em></strong> <em>Melee Weapon Attack:</em> +1 to hit, reach 5 ft., one target. <em>Hit:</em> 2 (1d6 - 1) bludgeoning damage plus 3 (1d6) poison damage.</li>
+			</ul>
+			<p><em>Source: Lost Mine of Phandelver, p. 59</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">humanoid (elf)</set>
+			<set name="alignment">neutral evil</set>
+			<set name="ac">11 (14 with mage armor)</set>
+			<set name="hp">27 (6d8)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">9</set>
+			<set name="dexterity">13</set>
+			<set name="constitution">10</set>
+			<set name="intelligence">16</set>
+			<set name="wisdom">14</set>
+			<set name="charisma">13</set>
+			<set name="saves">Int +5, Wis +4</set>
+			<set name="skills">Arcana +5, Perception +4, Stealth +3</set>
+			<set name="senses">darkvision 120 ft., passive Perception 14</set>
+			<set name="languages">Elvish, Undercommon</set>
+			<set name="challenge">2</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Redbrand Ruffian" type="Information" source="Lost Mine of Phandelver" id="ID_WOTC_LMOP_INFORMATION_REDBRAND_RUFFIAN_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium humanoid (human), neutral evil</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 14 (studded leather armor)</li>
+				<li><strong>Hit Points</strong> 16 (3d8 + 3)</li>
+				<li><strong>Speed</strong> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>11 (+0)</td><td>14 (+2)</td><td>12 (+1)</td><td>9 (-1)</td><td>9 (-1)</td><td>11 (+0)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Skills</strong> Intimidation +2</li>
+				<li><strong>Senses</strong> passive Perception 9</li>
+				<li><strong>Languages</strong> Common</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 1/2 (100 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> The ruffian makes two melee attacks.</li>
+				<li><strong><em>Shortsword.</em></strong> <em>Melee Weapon Attack:</em> +4 to hit, reach 5 ft., one target. <em>Hit:</em> 5 (1d6 + 2) piercing damage.</li>
+			</ul>
+			<p><em>Source: Lost Mine of Phandelver, p. 61</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">humanoid (human)</set>
+			<set name="alignment">neutral evil</set>
+			<set name="ac">14 (studded leather armor)</set>
+			<set name="hp">16 (3d8 + 3)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">11</set>
+			<set name="dexterity">14</set>
+			<set name="constitution">12</set>
+			<set name="intelligence">9</set>
+			<set name="wisdom">9</set>
+			<set name="charisma">11</set>
+			<set name="skills">Intimidation +2</set>
+			<set name="senses">passive Perception 9</set>
+			<set name="languages">Common</set>
+			<set name="challenge">1/2</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Sildar Hallwinter" type="Information" source="Lost Mine of Phandelver" id="ID_WOTC_LMOP_INFORMATION_SILDAR_HALLWINTER_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium humanoid (human), neutral good</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 16 (chain mail)</li>
+				<li><strong>Hit Points</strong> 27 (5d8 + 5)</li>
+				<li><strong>Speed</strong> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>13 (+1)</td><td>10 (+0)</td><td>12 (+1)</td><td>10 (+0)</td><td>11 (+0)</td><td>10 (+0)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Saving Throws</strong> Str +3, Con +3</li>
+				<li><strong>Skills</strong> Perception +2</li>
+				<li><strong>Senses</strong> passive Perception 12</li>
+				<li><strong>Languages</strong> Common</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 1 (200 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> Sildar makes two melee attacks.</li>
+				<li><strong><em>Longsword.</em></strong> <em>Melee Weapon Attack:</em> +3 to hit, reach 5 ft., one target. <em>Hit:</em> 5 (1d8 + 1) slashing damage.</li>
+				<li><strong><em>Heavy Crossbow.</em></strong> <em>Ranged Weapon Attack:</em> +2 to hit, range 100/400 ft., one target. <em>Hit:</em> 5 (1d10) piercing damage.</li>
+			</ul>
+			<h4 style="margin-top:10px">Reactions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Parry.</em></strong> When an attacker Sildar can see hits him with a melee attack, he can roll 1d6 and add the number to his AC against that attack, provided he is wielding a melee weapon.</li>
+			</ul>
+			<p><em>Source: Lost Mine of Phandelver, p. 61</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">humanoid (human)</set>
+			<set name="alignment">neutral good</set>
+			<set name="ac">16 (chain mail)</set>
+			<set name="hp">27 (5d8 + 5)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">13</set>
+			<set name="dexterity">10</set>
+			<set name="constitution">12</set>
+			<set name="intelligence">10</set>
+			<set name="wisdom">11</set>
+			<set name="charisma">10</set>
+			<set name="saves">Str +3, Con +3</set>
+			<set name="skills">Perception +2</set>
+			<set name="senses">passive Perception 12</set>
+			<set name="languages">Common</set>
+			<set name="challenge">1</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+</elements>

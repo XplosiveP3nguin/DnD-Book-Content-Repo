@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Monsters</name>
+		<description>Stat blocks from Tasha’s Cauldron of Everything.</description>
+		<update version="0.0.1">
+			<file name="monsters.xml" url="https://raw.githubusercontent.com/XplosiveP3nguin/DnD-Build-Content-Repo/master/supplements/tashas-cauldron-of-everything/dm/monsters.xml" />
+		</update>
+	</info>
+
+	<element name="Juvenile Mimic" type="Information" source="Tasha’s Cauldron of Everything" id="ID_WOTC_TCOE_INFORMATION_JUVENILE_MIMIC_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Tiny monstrosity (shapechanger), unaligned</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 11</li>
+				<li><strong>Hit Points</strong> 7 (2d4 + 2)</li>
+				<li><strong>Speed</strong> 10 ft., climb 10 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>1 (-5)</td><td>12 (+1)</td><td>13 (+1)</td><td>10 (+0)</td><td>13 (+1)</td><td>10 (+0)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Skills</strong> Stealth +3</li>
+				<li><strong>Damage Immunities</strong> acid</li>
+				<li><strong>Condition Immunities</strong> prone</li>
+				<li><strong>Senses</strong> darkvision 60 ft., passive Perception 11</li>
+				<li><strong>Languages</strong> Common, Undercommon, telepathy 120 ft.</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 0 (10 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>False Appearance (Object Form Only).</em></strong> While the mimic remains motionless, it is indistinguishable from an ordinary object.</li>
+				<li><strong><em>Spider Climb.</em></strong> The mimic can climb difficult surfaces, including upside down on ceilings, without needing to make an ability check.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Bite.</em></strong> <em>Melee Weapon Attack:</em> +3 to hit, reach 5 ft., one target. <em>Hit:</em> 1 piercing damage plus 2 (1d4) acid damage.</li>
+				<li><strong><em>Shape-Shift.</em></strong> The mimic polymorphs into an object or back into its true, amorphous form. Its statistics are the same in each form. Any equipment it is wearing or carrying isn’t transformed. It reverts to its true form if it dies.</li>
+			</ul>
+			<p><em>Source: Tasha’s Cauldron of Everything, p. 167</em></p>
+		</description>
+		<setters>
+			<set name="size">Tiny</set>
+			<set name="type">monstrosity (shapechanger)</set>
+			<set name="alignment">unaligned</set>
+			<set name="ac">11</set>
+			<set name="hp">7 (2d4 + 2)</set>
+			<set name="speed">10 ft., climb 10 ft.</set>
+			<set name="strength">1</set>
+			<set name="dexterity">12</set>
+			<set name="constitution">13</set>
+			<set name="intelligence">10</set>
+			<set name="wisdom">13</set>
+			<set name="charisma">10</set>
+			<set name="skills">Stealth +3</set>
+			<set name="immunities">acid</set>
+			<set name="conditionImmunities">prone</set>
+			<set name="senses">darkvision 60 ft., passive Perception 11</set>
+			<set name="languages">Common, Undercommon, telepathy 120 ft.</set>
+			<set name="challenge">0</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+</elements>

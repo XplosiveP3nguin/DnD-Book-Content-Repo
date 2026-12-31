@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Encounters</name>
+		<description>Encounter building and random encounter tables from the Dungeon Master’s Guide (2014).</description>
+		<update version="0.0.1">
+			<file name="encounters.xml" url="https://raw.githubusercontent.com/XplosiveP3nguin/DnD-Build-Content-Repo/master/core/dungeon-masters-guide/dm/encounters.xml" />
+		</update>
+	</info>
+
+	<element name="Encounter Difficulty (2014)" type="Rule" source="Dungeon Master’s Guide" id="ID_WOTC_DMG_RULE_ENCOUNTER_DIFFICULTY_2014">
+		<supports>DM Rule, Encounter</supports>
+		<description>
+			<p><b><i>Step 1.</i></b> Add up the XP thresholds of every character, for each difficulty.</p>
+			<table><thead><tr><td>Level</td><td>Easy</td><td>Medium</td><td>Hard</td><td>Deadly</td></tr></thead><tr><td>1st</td><td>25</td><td>50</td><td>75</td><td>100</td></tr><tr><td>2nd</td><td>50</td><td>100</td><td>150</td><td>200</td></tr><tr><td>3rd</td><td>75</td><td>150</td><td>225</td><td>400</td></tr><tr><td>4th</td><td>125</td><td>250</td><td>375</td><td>500</td></tr><tr><td>5th</td><td>250</td><td>500</td><td>750</td><td>1,100</td></tr><tr><td>6th</td><td>300</td><td>600</td><td>900</td><td>1,400</td></tr><tr><td>7th</td><td>350</td><td>750</td><td>1,100</td><td>1,700</td></tr><tr><td>8th</td><td>450</td><td>900</td><td>1,400</td><td>2,100</td></tr><tr><td>9th</td><td>550</td><td>1,100</td><td>1,600</td><td>2,400</td></tr><tr><td>10th</td><td>600</td><td>1,200</td><td>1,900</td><td>2,800</td></tr><tr><td>11th</td><td>800</td><td>1,600</td><td>2,400</td><td>3,600</td></tr><tr><td>12th</td><td>1,000</td><td>2,000</td><td>3,000</td><td>4,500</td></tr><tr><td>13th</td><td>1,100</td><td>2,200</td><td>3,400</td><td>5,100</td></tr><tr><td>14th</td><td>1,250</td><td>2,500</td><td>3,800</td><td>5,700</td></tr><tr><td>15th</td><td>1,400</td><td>2,800</td><td>4,300</td><td>6,400</td></tr><tr><td>16th</td><td>1,600</td><td>3,200</td><td>4,800</td><td>7,200</td></tr><tr><td>17th</td><td>2,000</td><td>3,900</td><td>5,900</td><td>8,800</td></tr><tr><td>18th</td><td>2,100</td><td>4,200</td><td>6,300</td><td>9,500</td></tr><tr><td>19th</td><td>2,400</td><td>4,900</td><td>7,300</td><td>10,900</td></tr><tr><td>20th</td><td>2,800</td><td>5,700</td><td>8,500</td><td>12,700</td></tr></table>
+			<p><b><i>Step 2.</i></b> Add up the monsters’ XP, then multiply it for their number. Leave out monsters far weaker than the rest unless they matter to the fight.</p>
+			<table><thead><tr><td>Monsters</td><td>Multiplier</td></tr></thead><tr><td>1</td><td>× 1</td></tr><tr><td>2</td><td>× 1.5</td></tr><tr><td>3–6</td><td>× 2</td></tr><tr><td>7–10</td><td>× 2.5</td></tr><tr><td>11–14</td><td>× 3</td></tr><tr><td>15 or more</td><td>× 4</td></tr></table>
+			<p><b><i>Party size.</i></b> With fewer than three characters, use the next multiplier up (× 5 for 15 or more monsters). With six or more, use the next one down (× 0.5 for a single monster).</p>
+			<p><b><i>Step 3.</i></b> The highest threshold that the adjusted XP reaches is the difficulty. The adjusted XP is only for judging difficulty and is not what the party earns.</p>
+			<p><b><i>Waves.</i></b> Judge each wave as its own encounter. If all of them together exceed a third of the party’s XP for the day, the fight is harder than its parts.</p>
+			<p><b><i>Situation.</i></b> Move the difficulty up a step if only the party has a drawback, and down a step if only the enemy does: surprise, no cover, being unable to see the foe, damage each round from the surroundings, or a position that badly limits movement.</p>
+			<p><i>Source: Dungeon Master’s Guide, p. 82–85</i></p>
+		</description>
+	</element>
+
+	<element name="Adventuring Day XP (2014)" type="Rule" source="Dungeon Master’s Guide" id="ID_WOTC_DMG_RULE_ADVENTURING_DAY_XP_2014">
+		<supports>DM Rule, Encounter</supports>
+		<description>
+			<p>Adjusted XP one character can handle before a long rest. Add up the party’s values. That is usually six to eight medium or hard encounters, with two short rests.</p>
+			<table><thead><tr><td>Level</td><td>Adjusted XP per character</td></tr></thead><tr><td>1st</td><td>300</td></tr><tr><td>2nd</td><td>600</td></tr><tr><td>3rd</td><td>1,200</td></tr><tr><td>4th</td><td>1,700</td></tr><tr><td>5th</td><td>3,500</td></tr><tr><td>6th</td><td>4,000</td></tr><tr><td>7th</td><td>5,000</td></tr><tr><td>8th</td><td>6,000</td></tr><tr><td>9th</td><td>7,500</td></tr><tr><td>10th</td><td>9,000</td></tr><tr><td>11th</td><td>10,500</td></tr><tr><td>12th</td><td>11,500</td></tr><tr><td>13th</td><td>13,500</td></tr><tr><td>14th</td><td>15,000</td></tr><tr><td>15th</td><td>18,000</td></tr><tr><td>16th</td><td>20,000</td></tr><tr><td>17th</td><td>25,000</td></tr><tr><td>18th</td><td>27,000</td></tr><tr><td>19th</td><td>30,000</td></tr><tr><td>20th</td><td>40,000</td></tr></table>
+			<p><i>Source: Dungeon Master’s Guide, p. 84</i></p>
+		</description>
+	</element>
+
+	<element name="Checking for Random Encounters (2014)" type="Rule" source="Dungeon Master’s Guide" id="ID_WOTC_DMG_RULE_CHECKING_FOR_RANDOM_ENCOUNTERS_2014">
+		<supports>DM Rule, Encounter</supports>
+		<description>
+			<p>Roll a d20 as often as suits the area: every hour, every 4 to 8 hours, or once a day and once per long rest. On 18 or higher, an encounter happens.</p>
+			<p>Tables that use 1d12 + 1d8 make results from 9 to 13 the most common, and 2 and 20 the rarest.</p>
+			<p><i>Source: Dungeon Master’s Guide, p. 86</i></p>
+		</description>
+	</element>
+
+	<element name="Random Urban Encounters" type="Rule" source="Dungeon Master’s Guide" id="ID_WOTC_DMG_RULE_RANDOM_URBAN_ENCOUNTERS">
+		<supports>DM Rule, Encounter</supports>
+		<description>
+			<p>Check at least once a day, and once at night if the characters are out.</p>
+			<table><thead><tr><td>1d12 + 1d8</td><td>Encounter</td></tr></thead><tr><td>2</td><td>Animals on the loose</td></tr><tr><td>3</td><td>A public announcement</td></tr><tr><td>4</td><td>A brawl breaks out nearby</td></tr><tr><td>5</td><td>1d4 + 2 bullies (<b>commoners</b>) harass a stranger. Each flees as soon as it takes damage</td></tr><tr><td>6</td><td>A friendly local takes an interest in the party, perhaps as a spy</td></tr><tr><td>7</td><td>A contest or a duel</td></tr><tr><td>8</td><td>A humanoid corpse</td></tr><tr><td>9</td><td>A member of the watch demands help, or a disguised criminal (<b>thug</b>) leads the party into an ambush</td></tr><tr><td>10</td><td>A drunk mistakes a character for someone else</td></tr><tr><td>11</td><td>A fire that can be stopped before it spreads</td></tr><tr><td>12</td><td>A random trinket</td></tr><tr><td>13</td><td>1d4 + 1 <b>guards</b> throw their weight around, and call for help if threatened</td></tr><tr><td>14</td><td>A pickpocket (<b>spy</b>) targets a random character. Anyone whose passive Perception equals or beats its Dexterity (Sleight of Hand) check notices</td></tr><tr><td>15</td><td>A procession, festive or funereal</td></tr><tr><td>16</td><td>A peaceful protest, watched by a few guards</td></tr><tr><td>17</td><td>A runaway cart. The owner is grateful if it is stopped</td></tr><tr><td>18</td><td>A shady deal between two cloaked figures</td></tr><tr><td>19</td><td>A public entertainment or spectacle</td></tr><tr><td>20</td><td>An urchin follows the party until scared off</td></tr></table>
+			<p><i>Source: Dungeon Master’s Guide, p. 114–116</i></p>
+		</description>
+	</element>
+
+	<element name="Random Undersea Encounters" type="Rule" source="Dungeon Master’s Guide" id="ID_WOTC_DMG_RULE_RANDOM_UNDERSEA_ENCOUNTERS">
+		<supports>DM Rule, Encounter</supports>
+		<description>
+			<table><thead><tr><td>1d12 + 1d8</td><td>Encounter</td></tr></thead><tr><td>2</td><td>Barnacled sunken ship (25% chance of treasure)</td></tr><tr><td>3</td><td>Sunken ship circled by <b>reef sharks</b> in shallows or <b>hunter sharks</b> in deep water (50% chance of treasure)</td></tr><tr><td>4</td><td>Giant oyster bed (1% chance per oyster of a giant pearl worth 5,000 gp)</td></tr><tr><td>5</td><td>Steam vent (25% chance it is a portal to the Elemental Plane of Fire)</td></tr><tr><td>6</td><td>Empty sunken ruin</td></tr><tr><td>7</td><td>Inhabited or haunted sunken ruin</td></tr><tr><td>8</td><td>Sunken statue or monolith</td></tr><tr><td>9</td><td>Friendly, curious <b>giant sea horse</b></td></tr><tr><td>10</td><td>Friendly <b>merfolk</b> patrol</td></tr><tr><td>11</td><td>Hostile patrol: <b>merrow</b> near the coast, <b>sahuagin</b> in deep water</td></tr><tr><td>12</td><td>Huge kelp bed (roll again for what it hides)</td></tr><tr><td>13</td><td>Empty undersea cave</td></tr><tr><td>14</td><td>Cave: <b>sea hag</b> lair</td></tr><tr><td>15</td><td>Cave: <b>merfolk</b> lair</td></tr><tr><td>16</td><td>Cave: <b>giant octopus</b> lair</td></tr><tr><td>17</td><td>Cave: <b>dragon turtle</b> lair</td></tr><tr><td>18</td><td><b>Bronze dragon</b> hunting for treasure</td></tr><tr><td>19</td><td><b>Storm giant</b> walking on the seabed</td></tr><tr><td>20</td><td>Sunken chest (25% chance of treasure)</td></tr></table>
+			<p><i>Source: Dungeon Master’s Guide, p. 116</i></p>
+		</description>
+	</element>
+
+	<element name="Random Encounters at Sea" type="Rule" source="Dungeon Master’s Guide" id="ID_WOTC_DMG_RULE_RANDOM_ENCOUNTERS_AT_SEA">
+		<supports>DM Rule, Encounter</supports>
+		<description>
+			<table><thead><tr><td>1d12 + 1d8</td><td>Encounter</td></tr></thead><tr><td>2</td><td>Ghost ship</td></tr><tr><td>3</td><td>Friendly, curious <b>bronze dragon</b></td></tr><tr><td>4</td><td>Whirlpool (25% chance it is a portal to the Elemental Plane of Water)</td></tr><tr><td>5</td><td><b>Merfolk</b> traders</td></tr><tr><td>6</td><td>Warship, friendly or hostile</td></tr><tr><td>7–8</td><td>Hostile pirate ship</td></tr><tr><td>9–10</td><td>Merchant galley or sailing ship</td></tr><tr><td>11–12</td><td><b>Killer whales</b></td></tr><tr><td>13–14</td><td>Floating debris</td></tr><tr><td>15</td><td>Longship of hostile <b>berserkers</b></td></tr><tr><td>16</td><td>Hostile <b>griffons</b> or <b>harpies</b></td></tr><tr><td>17</td><td>Iceberg, easy to avoid if seen early</td></tr><tr><td>18</td><td><b>Sahuagin</b> boarding party</td></tr><tr><td>19</td><td>NPC clinging to debris</td></tr><tr><td>20</td><td>Sea monster, such as a <b>dragon turtle</b> or <b>kraken</b></td></tr></table>
+			<p><i>Source: Dungeon Master’s Guide, p. 118</i></p>
+		</description>
+	</element>
+</elements>

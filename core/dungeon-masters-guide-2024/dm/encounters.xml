@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Encounter Building</name>
+		<description>Encounter budgets and monster behavior from the Dungeon Master’s Guide (2024).</description>
+		<update version="0.0.1">
+			<file name="encounters.xml" url="https://raw.githubusercontent.com/XplosiveP3nguin/DnD-Build-Content-Repo/master/core/dungeon-masters-guide-2024/dm/encounters.xml" />
+		</update>
+	</info>
+
+	<element name="Combat Encounter Difficulty" type="Rule" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_RULE_COMBAT_ENCOUNTER_DIFFICULTY">
+		<supports>DM Rule, Encounter</supports>
+		<description>
+			<ul><li><b>Low:</b> a scary moment or two, but the party should win without losses. One monster with a CR equal to the level of a party of four is about this hard.</li><li><b>Moderate:</b> could go badly without healing. Weaker characters may drop, and there is a small chance someone dies.</li><li><b>High:</b> could kill one or more characters.</li></ul>
+			<p>Multiply the number for the party’s level by the number of characters, then spend that XP on creatures without going over.</p>
+			<p><b>XP budget per character</b></p><table><thead><tr><td>Party level</td><td>Low</td><td>Moderate</td><td>High</td></tr></thead><tr><td>1</td><td>50</td><td>75</td><td>100</td></tr><tr><td>2</td><td>100</td><td>150</td><td>200</td></tr><tr><td>3</td><td>150</td><td>225</td><td>400</td></tr><tr><td>4</td><td>250</td><td>375</td><td>500</td></tr><tr><td>5</td><td>500</td><td>750</td><td>1,100</td></tr><tr><td>6</td><td>600</td><td>1,000</td><td>1,400</td></tr><tr><td>7</td><td>750</td><td>1,300</td><td>1,700</td></tr><tr><td>8</td><td>1,000</td><td>1,700</td><td>2,100</td></tr><tr><td>9</td><td>1,300</td><td>2,000</td><td>2,600</td></tr><tr><td>10</td><td>1,600</td><td>2,300</td><td>3,100</td></tr><tr><td>11</td><td>1,900</td><td>2,900</td><td>4,100</td></tr><tr><td>12</td><td>2,200</td><td>3,700</td><td>4,700</td></tr><tr><td>13</td><td>2,600</td><td>4,200</td><td>5,400</td></tr><tr><td>14</td><td>2,900</td><td>4,900</td><td>6,200</td></tr><tr><td>15</td><td>3,300</td><td>5,400</td><td>7,800</td></tr><tr><td>16</td><td>3,800</td><td>6,100</td><td>9,800</td></tr><tr><td>17</td><td>4,500</td><td>7,200</td><td>11,700</td></tr><tr><td>18</td><td>5,000</td><td>8,700</td><td>14,200</td></tr><tr><td>19</td><td>5,500</td><td>10,700</td><td>17,200</td></tr><tr><td>20</td><td>6,400</td><td>13,200</td><td>22,000</td></tr></table>
+			<p><b><i>Many creatures.</i></b> With more than two per character, include fragile ones, above all at levels 1 and 2.</p>
+			<p><b><i>Powerful creatures.</i></b> One with a CR above the party’s level may drop a character with a single action.</p>
+			<p><b><i>CR 0 creatures.</i></b> Use them sparingly. Swarms are better.</p>
+			<p><b><i>Stat blocks.</i></b> Two or three kinds in a fight is plenty.</p>
+			<p><i>Source: Dungeon Master’s Guide (2024), p. 114–116</i></p>
+		</description>
+	</element>
+
+	<element name="Initial Attitude" type="Rule" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_RULE_INITIAL_ATTITUDE">
+		<supports>DM Rule, Encounter</supports>
+		<description>
+			<table><thead><tr><td>1d12</td><td>Attitude</td></tr></thead><tr><td>4 or lower</td><td>Hostile</td></tr><tr><td>5–8</td><td>Indifferent</td></tr><tr><td>9 or higher</td><td>Friendly</td></tr></table>
+			<p>Change the die to shift the odds: 1d6 for predators, 1d6 + 3 for ordinary travelers, 1d6 + 6 for kind souls.</p>
+			<p><i>Source: Dungeon Master’s Guide (2024), p. 116</i></p>
+		</description>
+	</element>
+
+	<element name="Monster Personality" type="Rule" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_RULE_MONSTER_PERSONALITY">
+		<supports>DM Rule, Encounter</supports>
+		<description>
+			<table><thead><tr><td>1d8</td><td>Personality</td></tr></thead><tr><td>1</td><td>Cowardly; soon surrenders</td></tr><tr><td>2</td><td>Greedy; wants treasure</td></tr><tr><td>3</td><td>Boastful; talks bravely but runs from danger</td></tr><tr><td>4</td><td>Disorderly; badly trained and easily rattled</td></tr><tr><td>5</td><td>Fanatical; ready to die fighting</td></tr><tr><td>6</td><td>Brave; stands firm</td></tr><tr><td>7</td><td>Jocular; taunts enemies</td></tr><tr><td>8</td><td>Orderly; hard to rattle</td></tr></table>
+			<p><i>Source: Dungeon Master’s Guide (2024), p. 117</i></p>
+		</description>
+	</element>
+
+	<element name="Monster Relationships" type="Rule" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_RULE_MONSTER_RELATIONSHIPS">
+		<supports>DM Rule, Encounter</supports>
+		<description>
+			<table><thead><tr><td>1d6</td><td>Relationship</td></tr></thead><tr><td>1</td><td>Two are bitter rivals, and each wants the other to suffer.</td></tr><tr><td>2</td><td>One is bullied by the rest, hangs back, and flees when it can.</td></tr><tr><td>3</td><td>One is revered. The others will die for it.</td></tr><tr><td>4</td><td>One is popular. Its allies try to help or impress it.</td></tr><tr><td>5</td><td>One cares only about itself.</td></tr><tr><td>6</td><td>One bullies the others into danger. They want it beaten.</td></tr></table>
+			<p><i>Source: Dungeon Master’s Guide (2024), p. 117</i></p>
+		</description>
+	</element>
+
+	<element name="Reactive Tactics" type="Rule" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_RULE_REACTIVE_TACTICS">
+		<supports>DM Rule, Encounter</supports>
+		<description>
+			<p>When a location’s inhabitants learn of intruders, each group does one of these:</p>
+			<ul><li><b>Ambush:</b> move near the intruders and hide.</li><li><b>Fortify:</b> block doors (+3 to the DC to force them) and passages (Difficult Terrain), and take cover.</li><li><b>Hide or flee:</b> hide, or run to allies and alert them.</li><li><b>Investigate:</b> go to the noise, perhaps joining the fight or bringing an ally.</li></ul>
+			<p>If you can’t decide, its leader makes a DC 10 Wisdom save. On a success, it ambushes or investigates. On a failure, it hides or fortifies.</p>
+			<p><i>Source: Dungeon Master’s Guide (2024), p. 117</i></p>
+		</description>
+	</element>
+</elements>

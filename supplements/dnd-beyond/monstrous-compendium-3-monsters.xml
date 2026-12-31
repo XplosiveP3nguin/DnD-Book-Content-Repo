@@ -1,0 +1,293 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Monsters</name>
+		<description>Stat blocks from Monstrous Compendium Volume Three: Minecraft Creatures.</description>
+		<update version="0.0.1">
+			<file name="monstrous-compendium-3-monsters.xml" url="https://raw.githubusercontent.com/XplosiveP3nguin/DnD-Build-Content-Repo/master/supplements/dnd-beyond/monstrous-compendium-3-monsters.xml" />
+		</update>
+	</info>
+
+	<element name="Blaze" type="Information" source="Monstrous Compendium Volume Three: Minecraft Creatures" id="ID_WOTC_MCV3_INFORMATION_BLAZE_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium Elemental, Typically Neutral Evil</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 13</li>
+				<li><strong>Hit Points</strong> 75 (10d8 + 30)</li>
+				<li><strong>Speed</strong> 20 ft., fly 20 ft. (vertical movement only; hover)</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>16 (+3)</td><td>17 (+3)</td><td>16 (+3)</td><td>6 (-2)</td><td>10 (+0)</td><td>7 (-2)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Damage Resistances</strong> bludgeoning, piercing, and slashing from nonmagical attacks</li>
+				<li><strong>Damage Immunities</strong> fire</li>
+				<li><strong>Condition Immunities</strong> exhaustion, grappled, paralyzed, petrified, poisoned, prone, restrained</li>
+				<li><strong>Senses</strong> darkvision 60 ft., passive Perception 10</li>
+				<li><strong>Languages</strong> —</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 5 (1,800 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +3</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Blaze Rod.</em></strong> When the blaze drops to 0 hit points, it vanishes in smoke and has a 50 percent chance of leaving a glowing rod worth 100 gp that sheds dim light in a 5-foot radius. A creature can use an action to try to snap the rod with a successful DC 14 Strength check. Each creature in a 5-foot-radius sphere centered on the snapped rod makes a DC 14 Dexterity saving throw, taking 6 (1d12) fire damage on a failure, or half as much damage on a success.</li>
+				<li><strong><em>Heat Aura.</em></strong> A creature that starts its turn within 5 feet of the blaze takes 3 (1d6) fire damage.</li>
+				<li><strong><em>Illumination.</em></strong> The blaze sheds bright light in a 20-foot radius and dim light for an additional 20 feet.</li>
+				<li><strong><em>Water Susceptibility.</em></strong> The blaze takes 1 cold damage for every 5 feet it moves in water, for every gallon of water splashed on it, and whenever it starts its turn in the rain.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> The blaze makes three Fiery Doom attacks.</li>
+				<li><strong><em>Fiery Doom.</em></strong> <em>Melee or Ranged Spell Attack:</em> +6 to hit, reach 5 ft. or range 60 ft., one target. <em>Hit:</em> 8 (1d10 + 3) fire damage, and a creature or flammable object catches fire. Until a creature uses an action to put out the fire, the target takes 3 (1d6) fire damage at the end of each of its turns.</li>
+			</ul>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">Elemental</set>
+			<set name="alignment">Typically Neutral Evil</set>
+			<set name="ac">13</set>
+			<set name="hp">75 (10d8 + 30)</set>
+			<set name="speed">20 ft., fly 20 ft. (vertical movement only; hover)</set>
+			<set name="strength">16</set>
+			<set name="dexterity">17</set>
+			<set name="constitution">16</set>
+			<set name="intelligence">6</set>
+			<set name="wisdom">10</set>
+			<set name="charisma">7</set>
+			<set name="resistances">bludgeoning, piercing, and slashing from nonmagical attacks</set>
+			<set name="immunities">fire</set>
+			<set name="conditionImmunities">exhaustion, grappled, paralyzed, petrified, poisoned, prone, restrained</set>
+			<set name="senses">darkvision 60 ft., passive Perception 10</set>
+			<set name="languages">—</set>
+			<set name="challenge">5</set>
+			<set name="proficiency">3</set>
+		</setters>
+	</element>
+
+	<element name="Creeper" type="Information" source="Monstrous Compendium Volume Three: Minecraft Creatures" id="ID_WOTC_MCV3_INFORMATION_CREEPER_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium Monstrosity, Typically Neutral Evil</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 12 (natural armor)</li>
+				<li><strong>Hit Points</strong> 19 (3d8 + 6)</li>
+				<li><strong>Speed</strong> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>10 (+0)</td><td>11 (+0)</td><td>14 (+2)</td><td>6 (-2)</td><td>8 (-1)</td><td>3 (-4)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Skills</strong> Perception +3, Stealth +4</li>
+				<li><strong>Damage Immunities</strong> lightning</li>
+				<li><strong>Condition Immunities</strong> exhaustion</li>
+				<li><strong>Senses</strong> darkvision 60 ft., passive Perception 13</li>
+				<li><strong>Languages</strong> —</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 1/2 (100 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Bizarre Physiology.</em></strong> The creeper can’t take actions except Dash, Disengage, Hide, and Search, and it can’t take bonus actions or reactions.</li>
+				<li><strong><em>Creeper Head.</em></strong> When the creeper drops to 0 hit points from a charged creeper’s explosion (see Destruction), it dies and its head falls off. The hollow head can be worn as a mask with eye and mouth openings.</li>
+				<li><strong><em>Destruction.</em></strong> When the creeper ends its turn within 10 feet of a Humanoid it can see, it stops moving and hisses loudly enough to be heard within 30 feet. If it drops to 0 hit points before the start of its next turn, the hissing stops and it dies. Otherwise, at the start of that turn: <strong>No Humanoid within 10 feet</strong> It stops hissing and uses its movement to approach the nearest Humanoid it can see. <strong>One or more Humanoids within 10 feet</strong> It is destroyed in an explosion that fills a 20-foot-radius sphere and spreads around corners. Each other creature there makes a DC 12 Dexterity saving throw, taking 14 (4d6) force damage on a failure (plus 7 (2d6) if the creeper is charged), or half as much damage on a success. Objects there that aren’t being worn or carried take 14 (4d6) force damage, or 21 (6d6) force damage if the creeper is charged.</li>
+				<li><strong><em>Electrical Charge.</em></strong> When subjected to lightning damage, the creeper takes none and is charged for 1 minute, shedding dim blue light in a 5-foot radius.</li>
+				<li><strong><em>Fear of Felines.</em></strong> When the creeper starts its turn within 60 feet of a feline creature it can see, it is frightened until the start of its next turn.</li>
+			</ul>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">Monstrosity</set>
+			<set name="alignment">Typically Neutral Evil</set>
+			<set name="ac">12 (natural armor)</set>
+			<set name="hp">19 (3d8 + 6)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">10</set>
+			<set name="dexterity">11</set>
+			<set name="constitution">14</set>
+			<set name="intelligence">6</set>
+			<set name="wisdom">8</set>
+			<set name="charisma">3</set>
+			<set name="skills">Perception +3, Stealth +4</set>
+			<set name="immunities">lightning</set>
+			<set name="conditionImmunities">exhaustion</set>
+			<set name="senses">darkvision 60 ft., passive Perception 13</set>
+			<set name="languages">—</set>
+			<set name="challenge">1/2</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Ender Dragon" type="Information" source="Monstrous Compendium Volume Three: Minecraft Creatures" id="ID_WOTC_MCV3_INFORMATION_ENDER_DRAGON_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Gargantuan Dragon, Chaotic Evil</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 22 (natural armor)</li>
+				<li><strong>Hit Points</strong> 350 (20d20 + 140)</li>
+				<li><strong>Speed</strong> 30 ft., fly 120 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>27 (+8)</td><td>14 (+2)</td><td>25 (+7)</td><td>10 (+0)</td><td>15 (+2)</td><td>19 (+4)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Saving Throws</strong> Con +13, Int +6, Wis +8</li>
+				<li><strong>Skills</strong> Perception +14, Stealth +8</li>
+				<li><strong>Damage Resistances</strong> fire</li>
+				<li><strong>Damage Immunities</strong> necrotic</li>
+				<li><strong>Condition Immunities</strong> charmed, frightened</li>
+				<li><strong>Senses</strong> darkvision 240 ft., passive Perception 24</li>
+				<li><strong>Languages</strong> Draconic</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 19 (22,000 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +6</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Crystal Healing.</em></strong> When the dragon ends its turn within 60 feet of an End crystal, the crystal heals it for 20 hit points (once per turn). An End crystal is a Large object with AC 11, 30 hit points, vulnerability to bludgeoning and thunder damage, resistance to piercing and slashing damage, and immunity to poison and psychic damage. When one is destroyed, each creature in a 20-foot-radius sphere centered on it makes a DC 15 Dexterity saving throw, taking 21 (6d6) force damage on a failure, or half as much damage on a success.</li>
+				<li><strong><em>Dragon Egg.</em></strong> When the dragon drops to 0 hit points, it disappears in beams of purple light, leaving an inert black dragon egg worth 5,000 gp.</li>
+				<li><strong><em>Legendary Resistance (4/Day).</em></strong> If the dragon fails a saving throw, it can choose to succeed instead.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> The dragon makes one Bite attack and uses Beating Wings.</li>
+				<li><strong><em>Bite.</em></strong> <em>Melee Weapon Attack:</em> +14 to hit, reach 15 ft., one target. <em>Hit:</em> 18 (3d6 + 8) piercing damage plus 7 (2d6) necrotic damage.</li>
+				<li><strong><em>Beating Wings.</em></strong> Each creature within 15 feet must succeed on a DC 21 Dexterity saving throw or take 10 (1d4 + 8) bludgeoning damage, be pushed 10 feet away, and fall prone.</li>
+				<li><strong><em>Harmful Breath (Recharge 5–6).</em></strong> Each creature in a 60-foot cone makes a DC 21 Constitution saving throw, taking 52 (15d6) necrotic damage on a failure, or half as much damage on a success. Then the dragon chooses a point it can see where the cone touches the ground. Gas lingers there in a cylinder 10 feet high with a 10-foot radius until the start of the dragon’s next turn. A creature that starts its turn in the gas takes 10 (3d6) necrotic damage.</li>
+			</ul>
+		</description>
+		<setters>
+			<set name="size">Gargantuan</set>
+			<set name="type">Dragon</set>
+			<set name="alignment">Chaotic Evil</set>
+			<set name="ac">22 (natural armor)</set>
+			<set name="hp">350 (20d20 + 140)</set>
+			<set name="speed">30 ft., fly 120 ft.</set>
+			<set name="strength">27</set>
+			<set name="dexterity">14</set>
+			<set name="constitution">25</set>
+			<set name="intelligence">10</set>
+			<set name="wisdom">15</set>
+			<set name="charisma">19</set>
+			<set name="saves">Con +13, Int +6, Wis +8</set>
+			<set name="skills">Perception +14, Stealth +8</set>
+			<set name="resistances">fire</set>
+			<set name="immunities">necrotic</set>
+			<set name="conditionImmunities">charmed, frightened</set>
+			<set name="senses">darkvision 240 ft., passive Perception 24</set>
+			<set name="languages">Draconic</set>
+			<set name="challenge">19</set>
+			<set name="proficiency">6</set>
+		</setters>
+	</element>
+
+	<element name="Enderman" type="Information" source="Monstrous Compendium Volume Three: Minecraft Creatures" id="ID_WOTC_MCV3_INFORMATION_ENDERMAN_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium Aberration, Typically Chaotic Neutral</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 14</li>
+				<li><strong>Hit Points</strong> 78 (12d8 + 24)</li>
+				<li><strong>Speed</strong> 40 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>15 (+2)</td><td>18 (+4)</td><td>15 (+2)</td><td>10 (+0)</td><td>18 (+4)</td><td>11 (+0)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Saving Throws</strong> Str +5, Con +5</li>
+				<li><strong>Skills</strong> Perception +7, Stealth +7, Survival +7</li>
+				<li><strong>Damage Resistances</strong> necrotic</li>
+				<li><strong>Senses</strong> darkvision 60 ft., passive Perception 17</li>
+				<li><strong>Languages</strong> Endspeech</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 6 (2,300 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +3</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Evasive Teleportation.</em></strong> Whenever the Enderman takes damage or is the target of a ranged attack, it can teleport with anything it is wearing or carrying up to 20 feet to an unoccupied space it can see (no action required). If a ranged attack triggered this, the attack misses. The Enderman can’t do this while incapacitated.</li>
+				<li><strong><em>Implosion.</em></strong> When the Enderman drops to 0 hit points, its body implodes and it dies. Roll a d10. On a 10, it leaves an Ender pearl worth 500 gp. A creature can throw the pearl up to 60 feet. If it lands in an unoccupied space big enough for the thrower, the thrower teleports there with anything it is wearing or carrying, and the pearl disappears.</li>
+				<li><strong><em>Sunlight Sensitivity.</em></strong> While in sunlight, the Enderman has disadvantage on attack rolls.</li>
+				<li><strong><em>Water Susceptibility.</em></strong> The Enderman takes 1 cold damage for every 5 feet it moves in water, for every gallon of water splashed on it, and whenever it starts its turn in the rain.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> The Enderman makes two Slam attacks.</li>
+				<li><strong><em>Slam.</em></strong> <em>Melee Weapon Attack:</em> +7 to hit, reach 10 ft., one target. <em>Hit:</em> 8 (1d8 + 4) bludgeoning damage plus 9 (2d8) necrotic damage.</li>
+			</ul>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">Aberration</set>
+			<set name="alignment">Typically Chaotic Neutral</set>
+			<set name="ac">14</set>
+			<set name="hp">78 (12d8 + 24)</set>
+			<set name="speed">40 ft.</set>
+			<set name="strength">15</set>
+			<set name="dexterity">18</set>
+			<set name="constitution">15</set>
+			<set name="intelligence">10</set>
+			<set name="wisdom">18</set>
+			<set name="charisma">11</set>
+			<set name="saves">Str +5, Con +5</set>
+			<set name="skills">Perception +7, Stealth +7, Survival +7</set>
+			<set name="resistances">necrotic</set>
+			<set name="senses">darkvision 60 ft., passive Perception 17</set>
+			<set name="languages">Endspeech</set>
+			<set name="challenge">6</set>
+			<set name="proficiency">3</set>
+		</setters>
+	</element>
+
+	<element name="Wolf of the Overworld" type="Information" source="Monstrous Compendium Volume Three: Minecraft Creatures" id="ID_WOTC_MCV3_INFORMATION_WOLF_OF_THE_OVERWORLD_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium Beast, Unaligned</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 13 (natural armor)</li>
+				<li><strong>Hit Points</strong> 11 (2d8 + 2)</li>
+				<li><strong>Speed</strong> 40 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>12 (+1)</td><td>15 (+2)</td><td>12 (+1)</td><td>3 (-4)</td><td>12 (+1)</td><td>6 (-2)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Skills</strong> Perception +5, Stealth +4</li>
+				<li><strong>Senses</strong> passive Perception 15</li>
+				<li><strong>Languages</strong> —</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 1/4 (50 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Pack Tactics.</em></strong> The wolf has advantage on an attack roll against a creature if at least one of the wolf’s allies is within 5 feet of the creature and the ally isn’t incapacitated.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Bite.</em></strong> <em>Melee Weapon Attack:</em> +4 to hit, reach 5 ft., one target. <em>Hit:</em> 7 (2d4 + 2) piercing damage. If the target is a creature, it must succeed on a DC 11 Strength saving throw or fall prone.</li>
+			</ul>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">Beast</set>
+			<set name="alignment">Unaligned</set>
+			<set name="ac">13 (natural armor)</set>
+			<set name="hp">11 (2d8 + 2)</set>
+			<set name="speed">40 ft.</set>
+			<set name="strength">12</set>
+			<set name="dexterity">15</set>
+			<set name="constitution">12</set>
+			<set name="intelligence">3</set>
+			<set name="wisdom">12</set>
+			<set name="charisma">6</set>
+			<set name="skills">Perception +5, Stealth +4</set>
+			<set name="senses">passive Perception 15</set>
+			<set name="languages">—</set>
+			<set name="challenge">1/4</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+</elements>

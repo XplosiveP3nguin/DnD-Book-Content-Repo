@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Monsters</name>
+		<description>Stat blocks from Light of Xaryxis.</description>
+		<update version="0.0.1">
+			<file name="monsters.xml" url="https://raw.githubusercontent.com/XplosiveP3nguin/DnD-Build-Content-Repo/master/supplements/light-of-xaryxis/dm/monsters.xml" />
+		</update>
+	</info>
+
+	<element name="Astral Blight" type="Information" source="Light of Xaryxis" id="ID_WOTC_LOX_INFORMATION_ASTRAL_BLIGHT_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium Plant, Unaligned</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 12 (natural armor)</li>
+				<li><strong>Hit Points</strong> 26 (4d8 + 8)</li>
+				<li><strong>Speed</strong> 10 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>16 (+3)</td><td>8 (-1)</td><td>14 (+2)</td><td>6 (-2)</td><td>10 (+0)</td><td>3 (-4)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Damage Resistances</strong> cold, radiant</li>
+				<li><strong>Senses</strong> blindsight 60 ft. (blind beyond this radius), passive Perception 10</li>
+				<li><strong>Languages</strong> —</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 1 (200 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Illumination.</em></strong> While it has at least 1 hit point, the astral blight sheds dim light in a 10-foot radius.</li>
+				<li><strong><em>Unusual Nature.</em></strong> The blight doesn’t require air or sleep.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> The blight makes two Heat-Draining Vine attacks.</li>
+				<li><strong><em>Heat-Draining Vine.</em></strong> <em>Melee Weapon Attack:</em> +5 to hit, reach 10 ft., one target. <em>Hit:</em> 6 (1d6 + 3) radiant damage, and if the target is a Large or smaller creature, it is grappled (escape DC 13). Until this grapple ends, the target takes 3 (1d6) cold damage at the start of each of its turns. The blight has two vines, each of which can grapple one creature.</li>
+			</ul>
+			<p><em>Source: Light of Xaryxis, p. 11</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">Plant</set>
+			<set name="alignment">Unaligned</set>
+			<set name="ac">12 (natural armor)</set>
+			<set name="hp">26 (4d8 + 8)</set>
+			<set name="speed">10 ft.</set>
+			<set name="strength">16</set>
+			<set name="dexterity">8</set>
+			<set name="constitution">14</set>
+			<set name="intelligence">6</set>
+			<set name="wisdom">10</set>
+			<set name="charisma">3</set>
+			<set name="resistances">cold, radiant</set>
+			<set name="senses">blindsight 60 ft. (blind beyond this radius), passive Perception 10</set>
+			<set name="languages">—</set>
+			<set name="challenge">1</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+</elements>

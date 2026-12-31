@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Monsters</name>
+		<description>Stat blocks from Dungeon Master’s Guide.</description>
+		<update version="0.0.1">
+			<file name="monsters.xml" url="https://raw.githubusercontent.com/XplosiveP3nguin/DnD-Build-Content-Repo/master/core/dungeon-masters-guide/dm/monsters.xml" />
+		</update>
+	</info>
+
+	<element name="Larva" type="Information" source="Dungeon Master’s Guide" id="ID_WOTC_DMG_INFORMATION_LARVA_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium fiend, neutral evil</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 9</li>
+				<li><strong>Hit Points</strong> 9 (2d8)</li>
+				<li><strong>Speed</strong> 20 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>9 (-1)</td><td>9 (-1)</td><td>10 (+0)</td><td>6 (-2)</td><td>10 (+0)</td><td>2 (-4)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Senses</strong> passive Perception 10</li>
+				<li><strong>Languages</strong> understands the languages it knew in life but can’t speak</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 0 (10 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Bite.</em></strong> <em>Melee Weapon Attack:</em> +1 to hit, reach 5 ft., one target. <em>Hit:</em> 1 (1d4 - 1) piercing damage.</li>
+			</ul>
+			<p><em>Source: Dungeon Master’s Guide, p. 62</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">fiend</set>
+			<set name="alignment">neutral evil</set>
+			<set name="ac">9</set>
+			<set name="hp">9 (2d8)</set>
+			<set name="speed">20 ft.</set>
+			<set name="strength">9</set>
+			<set name="dexterity">9</set>
+			<set name="constitution">10</set>
+			<set name="intelligence">6</set>
+			<set name="wisdom">10</set>
+			<set name="charisma">2</set>
+			<set name="senses">passive Perception 10</set>
+			<set name="languages">understands the languages it knew in life but can’t speak</set>
+			<set name="challenge">0</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+</elements>

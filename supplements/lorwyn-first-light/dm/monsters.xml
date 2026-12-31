@@ -1,0 +1,433 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Monsters</name>
+		<description>Stat blocks from Lorwyn: First Light.</description>
+		<update version="0.0.1">
+			<file name="monsters.xml" url="https://raw.githubusercontent.com/XplosiveP3nguin/DnD-Build-Content-Repo/master/supplements/lorwyn-first-light/dm/monsters.xml" />
+		</update>
+	</info>
+
+	<element name="Lorwyn Giant" type="Information" source="Lorwyn: First Light" id="ID_LFL_INFORMATION_LORWYN_GIANT_STATBLOCK">
+		<description>
+			<h4 style="margin-top:0px" />
+			<p style="margin-bottom:5px"><i>Huge Giant, Chaotic Neutral</i></p>
+			<ul class="unstyled mb">
+				<li style="margin-bottom:-1em"><b>AC</b> 13</li>
+				<li style="text-align:right; margin-top:-1em"><b>Initiative</b> +1 (11)</li>
+				<li><b>HP</b> 115 (11d12 + 44)</li>
+				<li><b>Speed</b> 40 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:2px;margin-bottom:10px">
+				<tr style="font-size:8px"><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td></tr>
+				<tr><td><b>STR</b></td><td>21</td><td>+5</td><td>+5</td><td><b>DEX</b></td><td>13</td><td>+1</td><td>+1</td><td><b>CON</b></td><td>18</td><td>+4</td><td>+7</td></tr>
+				<tr><td><b>INT</b></td><td>9</td><td>−1</td><td>−1</td><td><b>WIS</b></td><td>16</td><td>+3</td><td>+6</td><td><b>CHA</b></td><td>8</td><td>−1</td><td>−1</td></tr>
+			</table>
+			<ul class="unstyled mb">
+				<li><b>Senses</b> Passive Perception 13</li>
+				<li><b>Languages</b> Common, Giant</li>
+				<li><b>CR</b> 6 (XP 2,300; PB +3)</li>
+			</ul>
+			<h4 style="margin-top:5px">Actions</h4>
+				<p><b><i>Multiattack.</i></b> The giant makes two attacks, using Stone Sword or Boulder in any combination.</p>
+				<p><b><i>Stone Sword.</i></b> <i>Melee Attack Roll:</i> +8, reach 15 ft. <i>Hit:</i> 21 (3d10 + 5) Slashing damage.</p>
+				<p><b><i>Boulder.</i></b> <i>Ranged Attack Roll:</i> +8, range 60/240 ft. <i>Hit:</i> 14 (2d8 + 5) Bludgeoning damage. If the target is a Large or smaller creature, it has the Prone condition.</p>
+			<h4 style="margin-top:5px">Bonus Actions</h4>
+				<p><b><i>Name Sleep (Recharge 5–6).</i></b> The giant falls into a deep sleep. It gains 20 Temporary Hit Points and has the Unconscious condition until it takes damage or until the end of its next turn. For 1 minute, it has Advantage on ability checks and saving throws.</p>
+			<p><i>Source: Lorwyn: First Light, p. 36</i></p>
+		</description>
+		<setters>
+			<set name="size">Huge</set>
+			<set name="type">Giant</set>
+			<set name="alignment">Chaotic Neutral</set>
+			<set name="ac">13</set>
+			<set name="initiative">+1</set>
+			<set name="hp">115 (11d12 + 44)</set>
+			<set name="speed">40 ft.</set>
+			<set name="strength">21</set>
+			<set name="dexterity">13</set>
+			<set name="constitution">18</set>
+			<set name="intelligence">9</set>
+			<set name="wisdom">16</set>
+			<set name="charisma">8</set>
+			<set name="saves">Con +7, Wis +6</set>
+			<set name="senses">Passive Perception 13</set>
+			<set name="languages">Common, Giant</set>
+			<set name="challenge">6</set>
+			<set name="proficiency">3</set>
+		</setters>
+	</element>
+
+	<element name="Shadowmoor Giant" type="Information" source="Lorwyn: First Light" id="ID_LFL_INFORMATION_SHADOWMOOR_GIANT_STATBLOCK">
+		<description>
+			<h4 style="margin-top:0px" />
+			<p style="margin-bottom:5px"><i>Huge Giant, Chaotic Evil</i></p>
+			<ul class="unstyled mb">
+				<li style="margin-bottom:-1em"><b>AC</b> 14</li>
+				<li style="text-align:right; margin-top:-1em"><b>Initiative</b> +2 (12)</li>
+				<li><b>HP</b> 172 (15d12 + 75)</li>
+				<li><b>Speed</b> 40 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:2px;margin-bottom:10px">
+				<tr style="font-size:8px"><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td></tr>
+				<tr><td><b>STR</b></td><td>22</td><td>+6</td><td>+6</td><td><b>DEX</b></td><td>14</td><td>+2</td><td>+2</td><td><b>CON</b></td><td>20</td><td>+5</td><td>+8</td></tr>
+				<tr><td><b>INT</b></td><td>7</td><td>−2</td><td>−2</td><td><b>WIS</b></td><td>19</td><td>+4</td><td>+7</td><td><b>CHA</b></td><td>8</td><td>−1</td><td>−1</td></tr>
+			</table>
+			<ul class="unstyled mb">
+				<li><b>Senses</b> Darkvision 120 ft.; Passive Perception 14</li>
+				<li><b>Languages</b> Giant</li>
+				<li><b>CR</b> 8 (XP 3,900; PB +3)</li>
+			</ul>
+			<h4 style="margin-top:5px">Actions</h4>
+				<p><b><i>Multiattack.</i></b> The giant makes three attacks, using Tree Club or Boulder in any combination.</p>
+				<p><b><i>Tree Club.</i></b> <i>Melee Attack Roll:</i> +9, reach 15 ft. <i>Hit:</i> 17 (2d10 + 6) Bludgeoning damage.</p>
+				<p><b><i>Boulder.</i></b> <i>Ranged Attack Roll:</i> +9, range 60/240 ft. <i>Hit:</i> 13 (2d6 + 6) Bludgeoning damage. If the target is a Large or smaller creature, it has the Prone condition.</p>
+				<p><b><i>Wild Magic Cataclysm (Recharge 5–6).</i></b> <i>Dexterity Saving Throw:</i> DC 15, each creature in a 20-foot-radius Sphere centered on a point within 120 feet. <i>Failure:</i> 28 (8d6) damage of a random type (1d4): 1, Acid; 2, Fire; 3, Lightning; 4, Thunder. <i>Success:</i> Half damage.</p>
+			<p><i>Source: Lorwyn: First Light, p. 37</i></p>
+		</description>
+		<setters>
+			<set name="size">Huge</set>
+			<set name="type">Giant</set>
+			<set name="alignment">Chaotic Evil</set>
+			<set name="ac">14</set>
+			<set name="initiative">+2</set>
+			<set name="hp">172 (15d12 + 75)</set>
+			<set name="speed">40 ft.</set>
+			<set name="strength">22</set>
+			<set name="dexterity">14</set>
+			<set name="constitution">20</set>
+			<set name="intelligence">7</set>
+			<set name="wisdom">19</set>
+			<set name="charisma">8</set>
+			<set name="saves">Con +8, Wis +7</set>
+			<set name="senses">Darkvision 120 ft.; Passive Perception 14</set>
+			<set name="languages">Giant</set>
+			<set name="challenge">8</set>
+			<set name="proficiency">3</set>
+		</setters>
+	</element>
+
+	<element name="Incarnation of Transience" type="Information" source="Lorwyn: First Light" id="ID_LFL_INFORMATION_INCARNATION_OF_TRANSIENCE_STATBLOCK">
+		<description>
+			<h4 style="margin-top:0px" />
+			<p style="margin-bottom:5px"><i>Huge Fey, Neutral</i></p>
+			<ul class="unstyled mb">
+				<li style="margin-bottom:-1em"><b>AC</b> 16</li>
+				<li style="text-align:right; margin-top:-1em"><b>Initiative</b> +8 (18)</li>
+				<li><b>HP</b> 142 (15d12 + 45)</li>
+				<li><b>Speed</b> 40 ft., Swim 40 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:2px;margin-bottom:10px">
+				<tr style="font-size:8px"><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td></tr>
+				<tr><td><b>STR</b></td><td>21</td><td>+5</td><td>+5</td><td><b>DEX</b></td><td>20</td><td>+5</td><td>+8</td><td><b>CON</b></td><td>17</td><td>+3</td><td>+6</td></tr>
+				<tr><td><b>INT</b></td><td>10</td><td>+0</td><td>+0</td><td><b>WIS</b></td><td>14</td><td>+2</td><td>+2</td><td><b>CHA</b></td><td>16</td><td>+3</td><td>+3</td></tr>
+			</table>
+			<ul class="unstyled mb">
+				<li><b>Immunities</b> Grappled, Paralyzed, Petrified, Prone, Restrained</li>
+				<li><b>Senses</b> Darkvision 60 ft.; Passive Perception 12</li>
+				<li><b>Languages</b> Sylvan; telepathy 120 ft.</li>
+				<li><b>CR</b> 7 (XP 2,900; PB +3)</li>
+			</ul>
+			<h4 style="margin-top:5px">Traits</h4>
+				<p><b><i>Ephemeral Movement.</i></b> The incarnation can move through creatures and objects as if they were Difficult Terrain, and its movement doesn’t provoke Opportunity Attacks. It takes 5 (1d10) Force damage if it ends its turn inside an object.</p>
+				<p><b><i>Magic Resistance.</i></b> The incarnation has Advantage on saving throws against spells and other magical effects.</p>
+			<h4 style="margin-top:5px">Actions</h4>
+				<p><b><i>Multiattack.</i></b> The incarnation makes three attacks, using Bite or Miasmic Globule in any combination.</p>
+				<p><b><i>Bite.</i></b> <i>Melee Attack Roll:</i> +8, reach 5 ft. <i>Hit:</i> 14 (2d8 + 5) Piercing damage.</p>
+				<p><b><i>Miasmic Globule.</i></b> <i>Ranged Attack Roll:</i> +8, range 60/120 ft. <i>Hit:</i> 15 (6d4) Acid damage, and the target’s Speed decreases by 10 feet until the end of the incarnation’s next turn.</p>
+				<p><b><i>Spectral Stampede.</i></b> The incarnation moves up to 80 feet in a straight line. Each creature whose space it enters is targeted once by the following effect. <i>Dexterity Saving Throw:</i> DC 16. <i>Failure:</i> 18 (4d8) Force damage. If the target is the incarnation’s size or smaller, it has the Prone condition. <i>Success:</i> Half damage only.</p>
+			<h4 style="margin-top:5px">Bonus Actions</h4>
+				<p><b><i>Shape-Shift.</i></b> The incarnation becomes Medium, Large, or Huge.</p>
+			<p><i>Source: Lorwyn: First Light, p. 38</i></p>
+		</description>
+		<setters>
+			<set name="size">Huge</set>
+			<set name="type">Fey</set>
+			<set name="alignment">Neutral</set>
+			<set name="ac">16</set>
+			<set name="initiative">+8</set>
+			<set name="hp">142 (15d12 + 45)</set>
+			<set name="speed">40 ft., Swim 40 ft.</set>
+			<set name="strength">21</set>
+			<set name="dexterity">20</set>
+			<set name="constitution">17</set>
+			<set name="intelligence">10</set>
+			<set name="wisdom">14</set>
+			<set name="charisma">16</set>
+			<set name="saves">Dex +8, Con +6</set>
+			<set name="immunities">Grappled, Paralyzed, Petrified, Prone, Restrained</set>
+			<set name="senses">Darkvision 60 ft.; Passive Perception 12</set>
+			<set name="languages">Sylvan; telepathy 120 ft.</set>
+			<set name="challenge">7</set>
+			<set name="proficiency">3</set>
+		</setters>
+	</element>
+
+	<element name="Incarnation of Vibrance" type="Information" source="Lorwyn: First Light" id="ID_LFL_INFORMATION_INCARNATION_OF_VIBRANCE_STATBLOCK">
+		<description>
+			<h4 style="margin-top:0px" />
+			<p style="margin-bottom:5px"><i>Huge Fey, Neutral</i></p>
+			<ul class="unstyled mb">
+				<li style="margin-bottom:-1em"><b>AC</b> 14</li>
+				<li style="text-align:right; margin-top:-1em"><b>Initiative</b> +7 (17)</li>
+				<li><b>HP</b> 230 (20d12 + 100)</li>
+				<li><b>Speed</b> 40 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:2px;margin-bottom:10px">
+				<tr style="font-size:8px"><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td></tr>
+				<tr><td><b>STR</b></td><td>20</td><td>+5</td><td>+5</td><td><b>DEX</b></td><td>17</td><td>+3</td><td>+3</td><td><b>CON</b></td><td>20</td><td>+5</td><td>+9</td></tr>
+				<tr><td><b>INT</b></td><td>10</td><td>+0</td><td>+0</td><td><b>WIS</b></td><td>16</td><td>+3</td><td>+3</td><td><b>CHA</b></td><td>21</td><td>+5</td><td>+9</td></tr>
+			</table>
+			<ul class="unstyled mb">
+				<li><b>Resistances</b> Radiant</li>
+				<li><b>Immunities</b> Blinded, Charmed, Deafened, Frightened</li>
+				<li><b>Senses</b> Darkvision 60 ft.; Passive Perception 13</li>
+				<li><b>Languages</b> Sylvan; telepathy 120 ft.</li>
+				<li><b>CR</b> 10 (XP 5,900; PB +4)</li>
+			</ul>
+			<h4 style="margin-top:5px">Traits</h4>
+				<p><b><i>Magic Resistance.</i></b> The incarnation has Advantage on saving throws against spells and other magical effects.</p>
+			<h4 style="margin-top:5px">Actions</h4>
+				<p><b><i>Multiattack.</i></b> The incarnation makes two Vine attacks and uses Radiant Blast. It can replace one Vine attack with a use of Spellcasting to cast <i>Blindness/Deafness</i> if available.</p>
+				<p><b><i>Vine.</i></b> <i>Melee Attack Roll:</i> +9, reach 20 ft. <i>Hit:</i> 18 (3d8 + 5) Bludgeoning damage. If the target is the incarnation’s size or smaller, it has the Grappled condition (escape DC 15) from one of two vines.</p>
+				<p><b><i>Radiant Blast.</i></b> <i>Constitution Saving Throw:</i> DC 17, each creature of the incarnation’s choice in a 20-foot Emanation originating from the incarnation. <i>Failure:</i> 14 (2d8 + 5) Radiant damage. <i>Success:</i> Half damage.</p>
+				<p><b><i>Spellcasting.</i></b> The incarnation casts one of the following spells, requiring no spell components and using Charisma as the spellcasting ability:</p>
+				<p style="text-indent: -1em; margin-left: 1em; margin-top: 0px; margin-bottom:-15px"><b>At Will: </b><i>Daylight, Druidcraft, Plant Growth</i></p>
+				<p style="text-indent: -1em; margin-left: 1em"><b>1/Day: </b><i>Blindness/Deafness</i></p>
+			<h4 style="margin-top:5px">Bonus Actions</h4>
+				<p><b><i>Shape-Shift.</i></b> The incarnation becomes Medium, Large, or Huge.</p>
+				<p><b><i>Teleport.</i></b> The incarnation teleports up to 60 feet to an unoccupied space it can see. It can’t do so while grappling a creature.</p>
+			<p><i>Source: Lorwyn: First Light, p. 40</i></p>
+		</description>
+		<setters>
+			<set name="size">Huge</set>
+			<set name="type">Fey</set>
+			<set name="alignment">Neutral</set>
+			<set name="ac">14</set>
+			<set name="initiative">+7</set>
+			<set name="hp">230 (20d12 + 100)</set>
+			<set name="speed">40 ft.</set>
+			<set name="strength">20</set>
+			<set name="dexterity">17</set>
+			<set name="constitution">20</set>
+			<set name="intelligence">10</set>
+			<set name="wisdom">16</set>
+			<set name="charisma">21</set>
+			<set name="saves">Con +9, Cha +9</set>
+			<set name="resistances">Radiant</set>
+			<set name="immunities">Blinded, Charmed, Deafened, Frightened</set>
+			<set name="senses">Darkvision 60 ft.; Passive Perception 13</set>
+			<set name="languages">Sylvan; telepathy 120 ft.</set>
+			<set name="challenge">10</set>
+			<set name="proficiency">4</set>
+		</setters>
+	</element>
+
+	<element name="Merrow Haranguer" type="Information" source="Lorwyn: First Light" id="ID_LFL_INFORMATION_MERROW_HARANGUER_STATBLOCK">
+		<description>
+			<h4 style="margin-top:0px" />
+			<p style="margin-bottom:5px"><i>Medium Monstrosity, Lawful Neutral</i></p>
+			<ul class="unstyled mb">
+				<li style="margin-bottom:-1em"><b>AC</b> 14</li>
+				<li style="text-align:right; margin-top:-1em"><b>Initiative</b> +4 (14)</li>
+				<li><b>HP</b> 90 (12d8 + 36)</li>
+				<li><b>Speed</b> 5 ft., Swim 40 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:2px;margin-bottom:10px">
+				<tr style="font-size:8px"><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td></tr>
+				<tr><td><b>STR</b></td><td>18</td><td>+4</td><td>+4</td><td><b>DEX</b></td><td>18</td><td>+4</td><td>+7</td><td><b>CON</b></td><td>16</td><td>+3</td><td>+3</td></tr>
+				<tr><td><b>INT</b></td><td>14</td><td>+2</td><td>+2</td><td><b>WIS</b></td><td>15</td><td>+2</td><td>+2</td><td><b>CHA</b></td><td>19</td><td>+4</td><td>+7</td></tr>
+			</table>
+			<ul class="unstyled mb">
+				<li><b>Skills</b> Performance +7, Persuasion +7</li>
+				<li><b>Senses</b> Passive Perception 12</li>
+				<li><b>Languages</b> Common, Primordial (Aquan)</li>
+				<li><b>CR</b> 5 (XP 1,800; PB +3)</li>
+			</ul>
+			<h4 style="margin-top:5px">Traits</h4>
+				<p><b><i>Amphibious.</i></b> The merrow can breathe air and water.</p>
+			<h4 style="margin-top:5px">Actions</h4>
+				<p><b><i>Multiattack.</i></b> The merrow makes three attacks, using Coral Scepter or Poisoned Longbow in any combination.</p>
+				<p><b><i>Coral Scepter.</i></b> <i>Melee Attack Roll:</i> +7, reach 5 ft. <i>Hit:</i> 15 (2d10 + 4) Bludgeoning damage.</p>
+				<p><b><i>Poisoned Longbow.</i></b> <i>Ranged Attack Roll:</i> +7, range 150/600 ft. <i>Hit:</i> 8 (1d8 + 4) Piercing damage plus 7 (2d6) Poison damage.</p>
+				<p><b><i>Invective.</i></b> <i>Wisdom Saving Throw:</i> DC 15, up to three creatures the merrow can see within 60 feet. <i>Failure:</i> 14 (4d6) Psychic damage, and the target has Disadvantage on its next attack roll before the end of the merrow’s next turn. <i>Success:</i> Half damage only.</p>
+			<p><i>Source: Lorwyn: First Light, p. 42</i></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">Monstrosity</set>
+			<set name="alignment">Lawful Neutral</set>
+			<set name="ac">14</set>
+			<set name="initiative">+4</set>
+			<set name="hp">90 (12d8 + 36)</set>
+			<set name="speed">5 ft., Swim 40 ft.</set>
+			<set name="strength">18</set>
+			<set name="dexterity">18</set>
+			<set name="constitution">16</set>
+			<set name="intelligence">14</set>
+			<set name="wisdom">15</set>
+			<set name="charisma">19</set>
+			<set name="saves">Dex +7, Cha +7</set>
+			<set name="skills">Performance +7, Persuasion +7</set>
+			<set name="senses">Passive Perception 12</set>
+			<set name="languages">Common, Primordial (Aquan)</set>
+			<set name="challenge">5</set>
+			<set name="proficiency">3</set>
+		</setters>
+	</element>
+
+	<element name="Merrow Doublespeaker" type="Information" source="Lorwyn: First Light" id="ID_LFL_INFORMATION_MERROW_DOUBLESPEAKER_STATBLOCK">
+		<description>
+			<h4 style="margin-top:0px" />
+			<p style="margin-bottom:5px"><i>Medium Monstrosity, Lawful Evil</i></p>
+			<ul class="unstyled mb">
+				<li style="margin-bottom:-1em"><b>AC</b> 14</li>
+				<li style="text-align:right; margin-top:-1em"><b>Initiative</b> +3 (13)</li>
+				<li><b>HP</b> 67 (9d8 + 27)</li>
+				<li><b>Speed</b> 20 ft., Swim 40 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:2px;margin-bottom:10px">
+				<tr style="font-size:8px"><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td></tr>
+				<tr><td><b>STR</b></td><td>18</td><td>+4</td><td>+4</td><td><b>DEX</b></td><td>17</td><td>+3</td><td>+5</td><td><b>CON</b></td><td>16</td><td>+3</td><td>+3</td></tr>
+				<tr><td><b>INT</b></td><td>12</td><td>+1</td><td>+1</td><td><b>WIS</b></td><td>13</td><td>+1</td><td>+1</td><td><b>CHA</b></td><td>16</td><td>+3</td><td>+5</td></tr>
+			</table>
+			<ul class="unstyled mb">
+				<li><b>Skills</b> Deception +5, Stealth +5</li>
+				<li><b>Senses</b> Darkvision 120 ft.; Passive Perception 11</li>
+				<li><b>Languages</b> Common, Primordial (Aquan)</li>
+				<li><b>CR</b> 4 (XP 1,100; PB +2)</li>
+			</ul>
+			<h4 style="margin-top:5px">Traits</h4>
+				<p><b><i>Amphibious.</i></b> The merrow can breathe air and water.</p>
+				<p><b><i>Mimicry.</i></b> The merrow can copy voices and animal sounds. A DC 15 Wisdom (Insight) check reveals the imitation.</p>
+			<h4 style="margin-top:5px">Actions</h4>
+				<p><b><i>Multiattack.</i></b> The merrow makes three Spined Tail attacks. It can replace one attack with a use of Spellcasting to cast <i>Command</i>.</p>
+				<p><b><i>Spined Tail.</i></b> <i>Melee or Ranged Attack Roll:</i> +6, reach 5 ft. or range 20/60 ft. <i>Hit:</i> 14 (3d6 + 4) Piercing damage.</p>
+				<p><b><i>Spellcasting.</i></b> The merrow casts one of the following spells, requiring no Material components and using Charisma as the spellcasting ability (spell save DC 13):</p>
+				<p style="text-indent: -1em; margin-left: 1em; margin-top: 0px"><b>At Will: </b><i>Command, Mage Hand, Minor Illusion</i></p>
+			<p><i>Source: Lorwyn: First Light, p. 43</i></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">Monstrosity</set>
+			<set name="alignment">Lawful Evil</set>
+			<set name="ac">14</set>
+			<set name="initiative">+3</set>
+			<set name="hp">67 (9d8 + 27)</set>
+			<set name="speed">20 ft., Swim 40 ft.</set>
+			<set name="strength">18</set>
+			<set name="dexterity">17</set>
+			<set name="constitution">16</set>
+			<set name="intelligence">12</set>
+			<set name="wisdom">13</set>
+			<set name="charisma">16</set>
+			<set name="saves">Dex +5, Cha +5</set>
+			<set name="skills">Deception +5, Stealth +5</set>
+			<set name="senses">Darkvision 120 ft.; Passive Perception 11</set>
+			<set name="languages">Common, Primordial (Aquan)</set>
+			<set name="challenge">4</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Noggle Ransacker" type="Information" source="Lorwyn: First Light" id="ID_LFL_INFORMATION_NOGGLE_RANSACKER_STATBLOCK">
+		<description>
+			<h4 style="margin-top:0px" />
+			<p style="margin-bottom:5px"><i>Small Fey, Chaotic Neutral</i></p>
+			<ul class="unstyled mb">
+				<li style="margin-bottom:-1em"><b>AC</b> 12</li>
+				<li style="text-align:right; margin-top:-1em"><b>Initiative</b> +2 (12)</li>
+				<li><b>HP</b> 13 (3d6 + 3)</li>
+				<li><b>Speed</b> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:2px;margin-bottom:10px">
+				<tr style="font-size:8px"><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td></tr>
+				<tr><td><b>STR</b></td><td>14</td><td>+2</td><td>+2</td><td><b>DEX</b></td><td>15</td><td>+2</td><td>+2</td><td><b>CON</b></td><td>13</td><td>+1</td><td>+1</td></tr>
+				<tr><td><b>INT</b></td><td>8</td><td>−1</td><td>−1</td><td><b>WIS</b></td><td>10</td><td>+0</td><td>+0</td><td><b>CHA</b></td><td>12</td><td>+1</td><td>+1</td></tr>
+			</table>
+			<ul class="unstyled mb">
+				<li><b>Skills</b> Stealth +4</li>
+				<li><b>Senses</b> Darkvision 60 ft.; Passive Perception 10</li>
+				<li><b>Languages</b> Common, Sylvan</li>
+				<li><b>CR</b> 1/4 (XP 50; PB +2)</li>
+			</ul>
+			<h4 style="margin-top:5px">Traits</h4>
+				<p><b><i>Siege Monster.</i></b> The noggle deals double damage to objects and structures.</p>
+			<h4 style="margin-top:5px">Actions</h4>
+				<p><b><i>Sabotaging Swipe.</i></b> <i>Melee Attack Roll:</i> +4, reach 5 ft. <i>Hit:</i> 6 (1d8 + 2) Slashing damage. If the target is wearing armor, it is subjected to the following effect. <i>Dexterity Saving Throw:</i> DC 12. <i>Failure:</i> The armor takes a −1 penalty to the AC it offers. The target can take an action to remove the penalty.</p>
+			<h4 style="margin-top:5px">Bonus Actions</h4>
+				<p><b><i>Nimble Escape.</i></b> The noggle takes the Disengage or Hide action.</p>
+			<p><i>Source: Lorwyn: First Light, p. 45</i></p>
+		</description>
+		<setters>
+			<set name="size">Small</set>
+			<set name="type">Fey</set>
+			<set name="alignment">Chaotic Neutral</set>
+			<set name="ac">12</set>
+			<set name="initiative">+2</set>
+			<set name="hp">13 (3d6 + 3)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">14</set>
+			<set name="dexterity">15</set>
+			<set name="constitution">13</set>
+			<set name="intelligence">8</set>
+			<set name="wisdom">10</set>
+			<set name="charisma">12</set>
+			<set name="skills">Stealth +4</set>
+			<set name="senses">Darkvision 60 ft.; Passive Perception 10</set>
+			<set name="languages">Common, Sylvan</set>
+			<set name="challenge">1/4</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Noggle Wild Mage" type="Information" source="Lorwyn: First Light" id="ID_LFL_INFORMATION_NOGGLE_WILD_MAGE_STATBLOCK">
+		<description>
+			<h4 style="margin-top:0px" />
+			<p style="margin-bottom:5px"><i>Small Fey, Chaotic Neutral</i></p>
+			<ul class="unstyled mb">
+				<li style="margin-bottom:-1em"><b>AC</b> 13</li>
+				<li style="text-align:right; margin-top:-1em"><b>Initiative</b> +3 (13)</li>
+				<li><b>HP</b> 22 (4d6 + 8)</li>
+				<li><b>Speed</b> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:2px;margin-bottom:10px">
+				<tr style="font-size:8px"><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td></tr>
+				<tr><td><b>STR</b></td><td>11</td><td>+0</td><td>+0</td><td><b>DEX</b></td><td>16</td><td>+3</td><td>+3</td><td><b>CON</b></td><td>14</td><td>+2</td><td>+4</td></tr>
+				<tr><td><b>INT</b></td><td>10</td><td>+0</td><td>+0</td><td><b>WIS</b></td><td>12</td><td>+1</td><td>+1</td><td><b>CHA</b></td><td>17</td><td>+3</td><td>+5</td></tr>
+			</table>
+			<ul class="unstyled mb">
+				<li><b>Senses</b> Darkvision 60 ft.; Passive Perception 11</li>
+				<li><b>Languages</b> Common, Sylvan</li>
+				<li><b>CR</b> 1 (XP 200; PB +2)</li>
+			</ul>
+			<h4 style="margin-top:5px">Traits</h4>
+				<p><b><i>Bloodied Wild Magic.</i></b> While Bloodied, the noggle has a Fly Speed of 30 feet and can make any damage it deals Force damage.</p>
+			<h4 style="margin-top:5px">Actions</h4>
+				<p><b><i>Multiattack.</i></b> The noggle makes two attacks, using Noggling Stick or Befuddling Ray in any combination.</p>
+				<p><b><i>Noggling Stick.</i></b> <i>Melee Attack Roll:</i> +5, reach 5 ft. <i>Hit:</i> 5 (1d4 + 3) Bludgeoning damage plus 2 (1d4) Psychic damage.</p>
+				<p><b><i>Befuddling Ray.</i></b> <i>Ranged Attack Roll:</i> +5, range 60 ft. <i>Hit:</i> 6 (1d6 + 3) Psychic damage, and the target subtracts 1d4 from the next saving throw it makes before the end of the noggle’s next turn.</p>
+			<p><i>Source: Lorwyn: First Light, p. 46</i></p>
+		</description>
+		<setters>
+			<set name="size">Small</set>
+			<set name="type">Fey</set>
+			<set name="alignment">Chaotic Neutral</set>
+			<set name="ac">13</set>
+			<set name="initiative">+3</set>
+			<set name="hp">22 (4d6 + 8)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">11</set>
+			<set name="dexterity">16</set>
+			<set name="constitution">14</set>
+			<set name="intelligence">10</set>
+			<set name="wisdom">12</set>
+			<set name="charisma">17</set>
+			<set name="saves">Con +4, Cha +5</set>
+			<set name="senses">Darkvision 60 ft.; Passive Perception 11</set>
+			<set name="languages">Common, Sylvan</set>
+			<set name="challenge">1</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+</elements>

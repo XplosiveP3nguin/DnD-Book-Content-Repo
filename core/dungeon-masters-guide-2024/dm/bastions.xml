@@ -1,0 +1,666 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Bastions</name>
+		<description>Bastion rules, special facilities and events from the Dungeon Master’s Guide (2024).</description>
+		<update version="0.0.1">
+			<file name="bastions.xml" url="https://raw.githubusercontent.com/XplosiveP3nguin/DnD-Build-Content-Repo/master/core/dungeon-masters-guide-2024/dm/bastions.xml" />
+		</update>
+	</info>
+
+	<element name="Bastions" type="Rule" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_RULE_BASTION_BASTIONS">
+		<supports>DM Rule, Bastion</supports>
+		<description>
+			<p>An optional home base for a character, gained at level 5. It holds basic facilities, which are for flavor, and special facilities, which carry out orders on Bastion turns.</p>
+			<p><b><i>Bastion turns.</i></b> One every 7 days of in-game time by default, whether or not the owner is there. The DM can make them rarer, such as once a month.</p>
+			<p><b><i>Starting facilities.</i></b> Two basic facilities, one Cramped and one Roomy, plus two special facilities the character qualifies for.</p>
+			<p><b><i>Combining Bastions.</i></b> Characters can join theirs into one structure. Each keeps its own special facilities, orders and hirelings. Losses of Bastion Defenders can be shared between them.</p>
+			<p><i>Source: Dungeon Master’s Guide (2024), p. 333–335</i></p>
+		</description>
+	</element>
+
+	<element name="Bastion Space and Map" type="Rule" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_RULE_BASTION_SPACE_AND_MAP">
+		<supports>DM Rule, Bastion</supports>
+		<description>
+			<table><thead><tr><td>Space</td><td>Maximum area</td></tr></thead><tr><td>Cramped</td><td>4 squares</td></tr><tr><td>Roomy</td><td>16 squares</td></tr><tr><td>Vast</td><td>36 squares</td></tr></table>
+			<p>Squares are 5 feet across and can be stacked over several floors. Closets (inside a facility’s area), corridors, ramps, stairs, doors and shuttered windows are free.</p>
+			<p><b><i>Defensive walls.</i></b> 20 feet high, with an optional walkway. Each 5-foot square takes 10 days and 250 GP. If walls fully enclose the Bastion, roll 2 fewer dice for Bastion Defenders lost in an attack.</p>
+			<p><i>Source: Dungeon Master’s Guide (2024), p. 334–335</i></p>
+		</description>
+	</element>
+
+	<element name="Basic Bastion Facilities" type="Rule" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_RULE_BASTION_BASIC_FACILITIES">
+		<supports>DM Rule, Bastion</supports>
+		<description>
+			<p>Bedroom, Courtyard, Dining Room, Kitchen, Parlor or Storage. They come furnished and have no game effect. A Bastion can have several of each, and any number can be built or enlarged at once without the owner there.</p>
+			<p><b>Adding</b></p><table><thead><tr><td>Space</td><td>Cost to add</td><td>Time</td></tr></thead><tr><td>Cramped</td><td>500 GP</td><td>20 days</td></tr><tr><td>Roomy</td><td>1,000 GP</td><td>45 days</td></tr><tr><td>Vast</td><td>3,000 GP</td><td>125 days</td></tr></table>
+			<p><b>Enlarging</b></p><table><thead><tr><td>Change</td><td>Cost</td><td>Time</td></tr></thead><tr><td>Cramped to Roomy</td><td>500 GP</td><td>25 days</td></tr><tr><td>Roomy to Vast</td><td>2,000 GP</td><td>80 days</td></tr></table>
+			<p><i>Source: Dungeon Master’s Guide (2024), p. 335</i></p>
+		</description>
+	</element>
+
+	<element name="Special Bastion Facilities" type="Rule" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_RULE_BASTION_SPECIAL_FACILITIES">
+		<supports>DM Rule, Bastion</supports>
+		<description>
+			<table><thead><tr><td>Level</td><td>Special facilities in total</td></tr></thead><tr><td>5</td><td>2</td></tr><tr><td>9</td><td>4</td></tr><tr><td>13</td><td>5</td></tr><tr><td>17</td><td>6</td></tr></table>
+			<p>They can’t be bought. Each has a minimum level and may have a prerequisite, and can be chosen only once unless it says otherwise. New ones appear at once on reaching the level. On gaining any level, a character can replace one with another they qualify for.</p>
+			<p><b><i>Hirelings.</i></b> Each facility comes with loyal hirelings and earns enough to pay them.</p>
+			<p><i>Source: Dungeon Master’s Guide (2024), p. 335–336</i></p>
+		</description>
+	</element>
+
+	<element name="Bastion Orders" type="Rule" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_RULE_BASTION_ORDERS">
+		<supports>DM Rule, Bastion</supports>
+		<description>
+			<p>On a Bastion turn, a character in their Bastion can give an order to any of its special facilities. If they are away, the Bastion counts as given the Maintain order, unless they can reach the hirelings with <i>Sending</i> or similar magic.</p>
+			<p><b><i>Craft.</i></b> Hirelings make an item. The facility can craft nothing else until it is done.</p>
+			<p><b><i>Empower.</i></b> The facility gives a temporary boost to someone.</p>
+			<p><b><i>Harvest.</i></b> Hirelings gather a resource. The facility can harvest nothing else until it is done.</p>
+			<p><b><i>Maintain.</i></b> Given to the whole Bastion instead of any other order. The DM rolls on the Bastion Events table.</p>
+			<p><b><i>Recruit.</i></b> Hirelings bring in creatures, such as Bastion Defenders. The Bastion covers defenders’ needs.</p>
+			<p><b><i>Research.</i></b> Hirelings gather information.</p>
+			<p><b><i>Trade.</i></b> Hirelings buy and sell goods or services.</p>
+			<p><i>Source: Dungeon Master’s Guide (2024), p. 336</i></p>
+		</description>
+	</element>
+
+	<element name="Arcane Study" type="Rule" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_BASTION_FACILITY_ARCANE_STUDY">
+		<supports>Bastion, Special Facility</supports>
+		<description>
+			<ul><li><b>Level:</b> 5</li><li><b>Prerequisite:</b> Ability to use an Arcane Focus or a tool as a Spellcasting Focus</li><li><b>Space:</b> Roomy</li><li><b>Hirelings:</b> 1</li><li><b>Order:</b> Craft</li></ul>
+			<p><b><i>Arcane Study Charm.</i></b> After a Long Rest in your Bastion, you gain a Charm that lasts 7 days or until used. It lets you cast <i>Identify</i> once without a spell slot or Material components. You can’t gain it again while you have it.</p>
+			<p><b><i>Craft: Arcane Focus.</i></b> 7 days, free. It stays in the Bastion until you claim it.</p>
+			<p><b><i>Craft: Book.</i></b> A blank book, 7 days, 10 GP.</p>
+			<p><b><i>Craft: Magic Item (Arcana).</i></b> Level 9+. The hireling can make a Common or Uncommon magic item from the Arcana tables, with the tool and Arcana proficiency needed. The usual time and cost for crafting magic items apply. If the item casts spells, you must craft it yourself, with help, and have those spells prepared on every day of work.</p>
+			<p><i>Source: Dungeon Master’s Guide (2024), p. 336</i></p>
+		</description>
+		<setters>
+			<set name="level">5</set>
+			<set name="prerequisite">Ability to use an Arcane Focus or a tool as a Spellcasting Focus</set>
+			<set name="space">Roomy</set>
+			<set name="hirelings">1</set>
+			<set name="order">Craft</set>
+			<set name="repeatable">false</set>
+		</setters>
+	</element>
+
+	<element name="Archive" type="Rule" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_BASTION_FACILITY_ARCHIVE">
+		<supports>Bastion, Special Facility</supports>
+		<description>
+			<ul><li><b>Level:</b> 13</li><li><b>Prerequisite:</b> None</li><li><b>Space:</b> Roomy</li><li><b>Hirelings:</b> 1</li><li><b>Order:</b> Research</li></ul>
+			<p><b><i>Research: Helpful Lore.</i></b> 7 days. The hireling learns what <i>Legend Lore</i> would reveal and tells you when you next speak.</p>
+			<p><b><i>Reference Book.</i></b> The Archive holds one of these. While you and it are in your Bastion, you have Advantage on the matching Intelligence check when you take the Study action:</p>
+			<table><thead><tr><td>Book</td><td>Check</td></tr></thead><tr><td>Bigby’s Handy Arcana Codex</td><td>Arcana</td></tr><tr><td>The Chronepsis Chronicles</td><td>History</td></tr><tr><td>Investigations of the Inquisitive</td><td>Investigation</td></tr><tr><td>Material Musings on the Nature of the World</td><td>Nature</td></tr><tr><td>The Old Faith and Other Religions</td><td>Religion</td></tr></table>
+			<p><b><i>Enlarging.</i></b> For 2,000 GP, it becomes Vast. It gains two more reference books.</p>
+			<p><i>Source: Dungeon Master’s Guide (2024), p. 338</i></p>
+		</description>
+		<setters>
+			<set name="level">13</set>
+			<set name="prerequisite">None</set>
+			<set name="space">Roomy</set>
+			<set name="hirelings">1</set>
+			<set name="order">Research</set>
+			<set name="repeatable">false</set>
+			<set name="enlarge-cost">2000</set>
+			<set name="enlarge-space">Vast</set>
+		</setters>
+	</element>
+
+	<element name="Armory" type="Rule" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_BASTION_FACILITY_ARMORY">
+		<supports>Bastion, Special Facility</supports>
+		<description>
+			<ul><li><b>Level:</b> 5</li><li><b>Prerequisite:</b> None</li><li><b>Space:</b> Roomy</li><li><b>Hirelings:</b> 1</li><li><b>Order:</b> Trade</li></ul>
+			<p><b><i>Trade: Stock Armory.</i></b> Costs 100 GP plus 100 GP per Bastion Defender, halved if you have a Smithy. While stocked, roll d8s in place of d6s when an event might kill defenders. The stock is used up after that event, however many were lost.</p>
+			<p><i>Source: Dungeon Master’s Guide (2024), p. 339</i></p>
+		</description>
+		<setters>
+			<set name="level">5</set>
+			<set name="prerequisite">None</set>
+			<set name="space">Roomy</set>
+			<set name="hirelings">1</set>
+			<set name="order">Trade</set>
+			<set name="repeatable">false</set>
+		</setters>
+	</element>
+
+	<element name="Barrack" type="Rule" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_BASTION_FACILITY_BARRACK">
+		<supports>Bastion, Special Facility</supports>
+		<description>
+			<ul><li><b>Level:</b> 5</li><li><b>Prerequisite:</b> None</li><li><b>Space:</b> Roomy</li><li><b>Hirelings:</b> 1</li><li><b>Order:</b> Recruit</li></ul>
+			<p>A Bastion can have more than one.</p>
+			<p>Houses up to 12 Bastion Defenders.</p>
+			<p><b><i>Recruit: Bastion Defenders.</i></b> Up to four join, for free, if there is room. Keep a roster for each Barrack.</p>
+			<p><b><i>Enlarging.</i></b> For 2,000 GP, it becomes Vast. It then houses up to 25.</p>
+			<p><i>Source: Dungeon Master’s Guide (2024), p. 339</i></p>
+		</description>
+		<setters>
+			<set name="level">5</set>
+			<set name="prerequisite">None</set>
+			<set name="space">Roomy</set>
+			<set name="hirelings">1</set>
+			<set name="order">Recruit</set>
+			<set name="repeatable">true</set>
+			<set name="enlarge-cost">2000</set>
+			<set name="enlarge-space">Vast</set>
+		</setters>
+	</element>
+
+	<element name="Demiplane" type="Rule" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_BASTION_FACILITY_DEMIPLANE">
+		<supports>Bastion, Special Facility</supports>
+		<description>
+			<ul><li><b>Level:</b> 17</li><li><b>Prerequisite:</b> Ability to use an Arcane Focus or a tool as a Spellcasting Focus</li><li><b>Space:</b> Vast</li><li><b>Hirelings:</b> 1</li><li><b>Order:</b> Empower</li></ul>
+			<p>A door of up to 5 by 10 feet on a flat surface in another facility leads to an extradimensional stone room. Only you and your hirelings can open it, and neither can be dispelled. You can move the door on a Bastion turn if you are there.</p>
+			<p><b><i>Empower: Arcane Resilience.</i></b> For 7 days, a full Long Rest in the Demiplane gives you Temporary Hit Points equal to five times your level.</p>
+			<p><b><i>Fabrication.</i></b> While inside, take a Magic action to create a nonmagical object in an unoccupied space there: up to 5 feet in any dimension, worth 5 GP or less, and made of wood, stone, clay, porcelain, glass, paper, or nonprecious crystal or metal. Once per Long Rest.</p>
+			<p><i>Source: Dungeon Master’s Guide (2024), p. 340</i></p>
+		</description>
+		<setters>
+			<set name="level">17</set>
+			<set name="prerequisite">Ability to use an Arcane Focus or a tool as a Spellcasting Focus</set>
+			<set name="space">Vast</set>
+			<set name="hirelings">1</set>
+			<set name="order">Empower</set>
+			<set name="repeatable">false</set>
+		</setters>
+	</element>
+
+	<element name="Gaming Hall" type="Rule" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_BASTION_FACILITY_GAMING_HALL">
+		<supports>Bastion, Special Facility</supports>
+		<description>
+			<ul><li><b>Level:</b> 9</li><li><b>Prerequisite:</b> None</li><li><b>Space:</b> Vast</li><li><b>Hirelings:</b> 4</li><li><b>Order:</b> Trade</li></ul>
+			<p><b><i>Trade: Gambling Hall.</i></b> It runs as a gambling den for 7 days. Then roll for your share of the winnings:</p>
+			<table><thead><tr><td>1d100</td><td>Winnings</td></tr></thead><tr><td>01–50</td><td>1d6 × 10 GP</td></tr><tr><td>51–85</td><td>2d6 × 10 GP</td></tr><tr><td>86–95</td><td>4d6 × 10 GP</td></tr><tr><td>96–00</td><td>10d6 × 10 GP</td></tr></table>
+			<p><i>Source: Dungeon Master’s Guide (2024), p. 340</i></p>
+		</description>
+		<setters>
+			<set name="level">9</set>
+			<set name="prerequisite">None</set>
+			<set name="space">Vast</set>
+			<set name="hirelings">4</set>
+			<set name="order">Trade</set>
+			<set name="repeatable">false</set>
+		</setters>
+	</element>
+
+	<element name="Garden" type="Rule" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_BASTION_FACILITY_GARDEN">
+		<supports>Bastion, Special Facility</supports>
+		<description>
+			<ul><li><b>Level:</b> 5</li><li><b>Prerequisite:</b> None</li><li><b>Space:</b> Roomy</li><li><b>Hirelings:</b> 1</li><li><b>Order:</b> Harvest</li></ul>
+			<p>A Bastion can have more than one.</p>
+			<p>Choose a type when you add it. While there, you can have the hireling change it, which takes 21 days and stops all other work in it.</p>
+			<p><b><i>Harvest: Garden Growth.</i></b> 7 days, free.</p>
+			<table><thead><tr><td>Garden</td><td>Harvest</td></tr></thead><tr><td>Decorative</td><td>Ten bouquets (5 GP each), ten vials of Perfume or ten Candles</td></tr><tr><td>Food</td><td>100 days of Rations</td></tr><tr><td>Herb</td><td>Ten Healer’s Kits or one <i>Potion of Healing</i></td></tr><tr><td>Poison</td><td>Two vials of Antitoxin or one vial of Basic Poison</td></tr></table>
+			<p><b><i>Enlarging.</i></b> For 2,000 GP, it becomes Vast. It counts as two Roomy Gardens of the same or different types, each with its own harvest, and gains one hireling.</p>
+			<p><i>Source: Dungeon Master’s Guide (2024), p. 340</i></p>
+		</description>
+		<setters>
+			<set name="level">5</set>
+			<set name="prerequisite">None</set>
+			<set name="space">Roomy</set>
+			<set name="hirelings">1</set>
+			<set name="order">Harvest</set>
+			<set name="repeatable">true</set>
+			<set name="enlarge-cost">2000</set>
+			<set name="enlarge-space">Vast</set>
+		</setters>
+	</element>
+
+	<element name="Greenhouse" type="Rule" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_BASTION_FACILITY_GREENHOUSE">
+		<supports>Bastion, Special Facility</supports>
+		<description>
+			<ul><li><b>Level:</b> 9</li><li><b>Prerequisite:</b> None</li><li><b>Space:</b> Roomy</li><li><b>Hirelings:</b> 1</li><li><b>Order:</b> Harvest</li></ul>
+			<p><b><i>Fruit of Restoration.</i></b> One plant always bears three magical fruits, regrown at dawn. Eating one has the effect of <i>Lesser Restoration</i>. A picked fruit loses its magic after 24 hours, and transplanting the plant kills it.</p>
+			<p><b><i>Harvest: Healing Herbs.</i></b> 7 days, free: a <i>Potion of Healing (greater)</i>.</p>
+			<p><b><i>Harvest: Poison.</i></b> 7 days, free: one dose of Assassin’s Blood, Malice, Pale Tincture or Truth Serum.</p>
+			<p><i>Source: Dungeon Master’s Guide (2024), p. 341</i></p>
+		</description>
+		<setters>
+			<set name="level">9</set>
+			<set name="prerequisite">None</set>
+			<set name="space">Roomy</set>
+			<set name="hirelings">1</set>
+			<set name="order">Harvest</set>
+			<set name="repeatable">false</set>
+		</setters>
+	</element>
+
+	<element name="Guildhall" type="Rule" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_BASTION_FACILITY_GUILDHALL">
+		<supports>Bastion, Special Facility</supports>
+		<description>
+			<ul><li><b>Level:</b> 17</li><li><b>Prerequisite:</b> Expertise in a skill</li><li><b>Space:</b> Vast</li><li><b>Hirelings:</b> 1</li><li><b>Order:</b> Recruit</li></ul>
+			<p>You lead a guild of about fifty skilled members who live nearby. Pick one below, or create one with the DM.</p>
+			<p><b><i>Recruit: Guild Assignment.</i></b> Members carry out the guild’s task:</p>
+			<table><thead><tr><td>Guild</td><td>Assignment</td></tr></thead><tr><td>Adventurers</td><td>They slay or capture a Beast of CR 2 or lower that lairs within 50 miles, in 1d6 + 1 days. A trophy can go to your Trophy Room, or a captive to your Menagerie if it has space</td></tr><tr><td>Bakers</td><td>They supply an event in the next 7 days, for 500 GP or a favor from the host</td></tr><tr><td>Brewers</td><td>Fifty 40-gallon barrels of ale (10 GP each) arrive in 7 days</td></tr><tr><td>Masons</td><td>They add a free defensive wall to your Bastion, or to one within 1 mile, at 1 day per 5-foot square</td></tr><tr><td>Shipbuilders</td><td>They build a vehicle from the <i>Player’s Handbook</i> table of airborne and waterborne vehicles at full price, taking 1 day per 1,000 GP. A Rowboat takes 1 day</td></tr><tr><td>Thieves</td><td>They steal a nonmagical object of up to 5 feet in any dimension within 50 miles, in 1d6 + 1 days. There may be retaliation</td></tr></table>
+			<p><i>Source: Dungeon Master’s Guide (2024), p. 341–342</i></p>
+		</description>
+		<setters>
+			<set name="level">17</set>
+			<set name="prerequisite">Expertise in a skill</set>
+			<set name="space">Vast</set>
+			<set name="hirelings">1</set>
+			<set name="order">Recruit</set>
+			<set name="repeatable">false</set>
+		</setters>
+	</element>
+
+	<element name="Laboratory" type="Rule" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_BASTION_FACILITY_LABORATORY">
+		<supports>Bastion, Special Facility</supports>
+		<description>
+			<ul><li><b>Level:</b> 9</li><li><b>Prerequisite:</b> None</li><li><b>Space:</b> Roomy</li><li><b>Hirelings:</b> 1</li><li><b>Order:</b> Craft</li></ul>
+			<p><b><i>Craft: Alchemist’s Supplies.</i></b> Anything that can be made with them, by the usual crafting rules.</p>
+			<p><b><i>Craft: Poison.</i></b> 7 days and half the poison’s price: one dose of Burnt Othur Fumes, Essence of Ether or Torpor.</p>
+			<p><i>Source: Dungeon Master’s Guide (2024), p. 342</i></p>
+		</description>
+		<setters>
+			<set name="level">9</set>
+			<set name="prerequisite">None</set>
+			<set name="space">Roomy</set>
+			<set name="hirelings">1</set>
+			<set name="order">Craft</set>
+			<set name="repeatable">false</set>
+		</setters>
+	</element>
+
+	<element name="Library" type="Rule" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_BASTION_FACILITY_LIBRARY">
+		<supports>Bastion, Special Facility</supports>
+		<description>
+			<ul><li><b>Level:</b> 5</li><li><b>Prerequisite:</b> None</li><li><b>Space:</b> Roomy</li><li><b>Hirelings:</b> 1</li><li><b>Order:</b> Research</li></ul>
+			<p><b><i>Research: Topical Lore.</i></b> 7 days. On a legend, event, place, person, kind of creature or famous object, the hireling finds up to three true facts you didn’t know and tells you when you next speak. The DM chooses them.</p>
+			<p><i>Source: Dungeon Master’s Guide (2024), p. 342</i></p>
+		</description>
+		<setters>
+			<set name="level">5</set>
+			<set name="prerequisite">None</set>
+			<set name="space">Roomy</set>
+			<set name="hirelings">1</set>
+			<set name="order">Research</set>
+			<set name="repeatable">false</set>
+		</setters>
+	</element>
+
+	<element name="Meditation Chamber" type="Rule" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_BASTION_FACILITY_MEDITATION_CHAMBER">
+		<supports>Bastion, Special Facility</supports>
+		<description>
+			<ul><li><b>Level:</b> 13</li><li><b>Prerequisite:</b> None</li><li><b>Space:</b> Cramped</li><li><b>Hirelings:</b> 1</li><li><b>Order:</b> Empower</li></ul>
+			<p><b><i>Empower: Inner Peace.</i></b> The next time you roll for a Bastion event, roll twice and choose.</p>
+			<p><b><i>Fortify Self.</i></b> Meditate here for 7 days without leaving the Bastion. For the next 7 days, you have Advantage on two kinds of saving throw. Roll for each, rerolling duplicates:</p>
+			<table><thead><tr><td>1d6</td><td>Saving throw</td></tr></thead><tr><td>1</td><td>Strength</td></tr><tr><td>2</td><td>Dexterity</td></tr><tr><td>3</td><td>Constitution</td></tr><tr><td>4</td><td>Intelligence</td></tr><tr><td>5</td><td>Wisdom</td></tr><tr><td>6</td><td>Charisma</td></tr></table>
+			<p><i>Source: Dungeon Master’s Guide (2024), p. 342</i></p>
+		</description>
+		<setters>
+			<set name="level">13</set>
+			<set name="prerequisite">None</set>
+			<set name="space">Cramped</set>
+			<set name="hirelings">1</set>
+			<set name="order">Empower</set>
+			<set name="repeatable">false</set>
+		</setters>
+	</element>
+
+	<element name="Menagerie" type="Rule" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_BASTION_FACILITY_MENAGERIE">
+		<supports>Bastion, Special Facility</supports>
+		<description>
+			<ul><li><b>Level:</b> 13</li><li><b>Prerequisite:</b> None</li><li><b>Space:</b> Vast</li><li><b>Hirelings:</b> 2</li><li><b>Order:</b> Recruit</li></ul>
+			<p>Holds four Large creatures. Four Small or Medium creatures take the space of one Large.</p>
+			<p><b><i>Recruit: Creature.</i></b> 7 days and the cost below. The creature counts as a Bastion Defender unless you choose otherwise, in which case it uses its normal stat block and nature.</p>
+			<table><thead><tr><td>Creature</td><td>Size</td><td>Cost</td></tr></thead><tr><td>Ape</td><td>Medium</td><td>500 GP</td></tr><tr><td>Black Bear</td><td>Medium</td><td>500 GP</td></tr><tr><td>Brown Bear</td><td>Large</td><td>1,000 GP</td></tr><tr><td>Constrictor Snake</td><td>Large</td><td>250 GP</td></tr><tr><td>Crocodile</td><td>Large</td><td>500 GP</td></tr><tr><td>Dire Wolf</td><td>Large</td><td>1,000 GP</td></tr><tr><td>Giant Vulture</td><td>Large</td><td>1,000 GP</td></tr><tr><td>Hyena</td><td>Medium</td><td>50 GP</td></tr><tr><td>Jackal</td><td>Small</td><td>50 GP</td></tr><tr><td>Lion</td><td>Large</td><td>1,000 GP</td></tr><tr><td>Owlbear</td><td>Large</td><td>3,500 GP</td></tr><tr><td>Panther</td><td>Medium</td><td>250 GP</td></tr><tr><td>Tiger</td><td>Large</td><td>1,000 GP</td></tr></table>
+			<p>With the DM’s consent, other creatures, usually Beasts and some Monstrosities:</p>
+			<table><thead><tr><td>CR</td><td>Cost</td></tr></thead><tr><td>0 or 1/8</td><td>50 GP</td></tr><tr><td>1/4</td><td>250 GP</td></tr><tr><td>1/2</td><td>500 GP</td></tr><tr><td>1</td><td>1,000 GP</td></tr><tr><td>2</td><td>2,000 GP</td></tr><tr><td>3</td><td>3,500 GP</td></tr></table>
+			<p><i>Source: Dungeon Master’s Guide (2024), p. 343</i></p>
+		</description>
+		<setters>
+			<set name="level">13</set>
+			<set name="prerequisite">None</set>
+			<set name="space">Vast</set>
+			<set name="hirelings">2</set>
+			<set name="order">Recruit</set>
+			<set name="repeatable">false</set>
+		</setters>
+	</element>
+
+	<element name="Observatory" type="Rule" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_BASTION_FACILITY_OBSERVATORY">
+		<supports>Bastion, Special Facility</supports>
+		<description>
+			<ul><li><b>Level:</b> 13</li><li><b>Prerequisite:</b> Ability to use a Spellcasting Focus</li><li><b>Space:</b> Roomy</li><li><b>Hirelings:</b> 1</li><li><b>Order:</b> Empower</li></ul>
+			<p><b><i>Observatory Charm.</i></b> After a Long Rest in your Observatory, you gain a Charm that lasts 7 days or until used. It lets you cast <i>Contact Other Plane</i> once without a spell slot. You can’t gain it again while you have it.</p>
+			<p><b><i>Empower: Eldritch Discovery.</i></b> You or the hireling study the stars for 7 nights. Then roll any die. On an odd number, you or a creature you choose on your plane gains a Charm of Darkvision, Heroism or Vitality. On an even number, nothing happens.</p>
+			<p><i>Source: Dungeon Master’s Guide (2024), p. 343–344</i></p>
+		</description>
+		<setters>
+			<set name="level">13</set>
+			<set name="prerequisite">Ability to use a Spellcasting Focus</set>
+			<set name="space">Roomy</set>
+			<set name="hirelings">1</set>
+			<set name="order">Empower</set>
+			<set name="repeatable">false</set>
+		</setters>
+	</element>
+
+	<element name="Pub" type="Rule" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_BASTION_FACILITY_PUB">
+		<supports>Bastion, Special Facility</supports>
+		<description>
+			<ul><li><b>Level:</b> 13</li><li><b>Prerequisite:</b> None</li><li><b>Space:</b> Roomy</li><li><b>Hirelings:</b> 1</li><li><b>Order:</b> Research</li></ul>
+			<p><b><i>Research: Information Gathering.</i></b> For 7 days, the bartender’s spies report important events within 10 miles. They can also find a creature familiar to you within 50 miles, unless it is hidden by magic or somewhere the DM rules out, and learn where it was over the last 7 days.</p>
+			<p><b><i>Pub Special.</i></b> One magical drink is on tap. You can change it at the start of a Bastion turn. A poured pint loses its magic after 24 hours.</p>
+			<table><thead><tr><td>Drink</td><td>Effect for 24 hours</td></tr></thead><tr><td>Bigby’s Burden</td><td>The “enlarge” effect of <i>Enlarge/Reduce</i>, with no save</td></tr><tr><td>Kiss of the Spider Queen</td><td><i>Spider Climb</i></td></tr><tr><td>Moonlight Serenade</td><td>Darkvision 60 feet, or 60 feet more</td></tr><tr><td>Positive Reinforcement</td><td>Resistance to Necrotic damage</td></tr><tr><td>Sterner Stuff</td><td>Automatic success on saves to avoid or end Frightened</td></tr></table>
+			<p><b><i>Enlarging.</i></b> For 2,000 GP, it becomes Vast. It has two drinks on tap and gains three hirelings.</p>
+			<p><i>Source: Dungeon Master’s Guide (2024), p. 344</i></p>
+		</description>
+		<setters>
+			<set name="level">13</set>
+			<set name="prerequisite">None</set>
+			<set name="space">Roomy</set>
+			<set name="hirelings">1</set>
+			<set name="order">Research</set>
+			<set name="repeatable">false</set>
+			<set name="enlarge-cost">2000</set>
+			<set name="enlarge-space">Vast</set>
+		</setters>
+	</element>
+
+	<element name="Reliquary" type="Rule" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_BASTION_FACILITY_RELIQUARY">
+		<supports>Bastion, Special Facility</supports>
+		<description>
+			<ul><li><b>Level:</b> 13</li><li><b>Prerequisite:</b> Ability to use a Holy Symbol or Druidic Focus as a Spellcasting Focus</li><li><b>Space:</b> Cramped</li><li><b>Hirelings:</b> 1</li><li><b>Order:</b> Harvest</li></ul>
+			<p><b><i>Reliquary Charm.</i></b> After a Long Rest in your Bastion, you gain a Charm that lasts 7 days or until used. It lets you cast <i>Greater Restoration</i> once without a spell slot or Material components. You can’t gain it again while you have it.</p>
+			<p><b><i>Harvest: Talisman.</i></b> 7 days, free. A Tiny religious object can replace one spell’s Material components worth up to 1,000 GP, and isn’t consumed. Then it is inert until you return it and give another Harvest order.</p>
+			<p><i>Source: Dungeon Master’s Guide (2024), p. 344</i></p>
+		</description>
+		<setters>
+			<set name="level">13</set>
+			<set name="prerequisite">Ability to use a Holy Symbol or Druidic Focus as a Spellcasting Focus</set>
+			<set name="space">Cramped</set>
+			<set name="hirelings">1</set>
+			<set name="order">Harvest</set>
+			<set name="repeatable">false</set>
+		</setters>
+	</element>
+
+	<element name="Sacristy" type="Rule" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_BASTION_FACILITY_SACRISTY">
+		<supports>Bastion, Special Facility</supports>
+		<description>
+			<ul><li><b>Level:</b> 9</li><li><b>Prerequisite:</b> Ability to use a Holy Symbol or Druidic Focus as a Spellcasting Focus</li><li><b>Space:</b> Roomy</li><li><b>Hirelings:</b> 1</li><li><b>Order:</b> Craft</li></ul>
+			<p><b><i>Craft: Holy Water.</i></b> A flask in 7 days, free. Each 100 GP you spend, up to 500 GP, adds 1d8 to its damage.</p>
+			<p><b><i>Craft: Magic Item (Relic).</i></b> The hireling can make a Common or Uncommon magic item from the Relics tables, with the tool and Arcana proficiency needed. The usual time and cost for crafting magic items apply. If the item casts spells, you must craft it yourself, with help, and have those spells prepared on every day of work.</p>
+			<p><b><i>Spell Refreshment.</i></b> A full Short Rest in your Bastion restores one spell slot of level 5 or lower. Once per Long Rest.</p>
+			<p><i>Source: Dungeon Master’s Guide (2024), p. 344–345</i></p>
+		</description>
+		<setters>
+			<set name="level">9</set>
+			<set name="prerequisite">Ability to use a Holy Symbol or Druidic Focus as a Spellcasting Focus</set>
+			<set name="space">Roomy</set>
+			<set name="hirelings">1</set>
+			<set name="order">Craft</set>
+			<set name="repeatable">false</set>
+		</setters>
+	</element>
+
+	<element name="Sanctuary" type="Rule" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_BASTION_FACILITY_SANCTUARY">
+		<supports>Bastion, Special Facility</supports>
+		<description>
+			<ul><li><b>Level:</b> 5</li><li><b>Prerequisite:</b> Ability to use a Holy Symbol or Druidic Focus as a Spellcasting Focus</li><li><b>Space:</b> Roomy</li><li><b>Hirelings:</b> 1</li><li><b>Order:</b> Craft</li></ul>
+			<p><b><i>Sanctuary Charm.</i></b> After a Long Rest in your Bastion, you gain a Charm that lasts 7 days or until used. It lets you cast <i>Healing Word</i> once without a spell slot. You can’t gain it again while you have it.</p>
+			<p><b><i>Craft: Sacred Focus.</i></b> A Druidic Focus (wooden staff) or Holy Symbol, 7 days, free. It stays in the Bastion until you claim it.</p>
+			<p><i>Source: Dungeon Master’s Guide (2024), p. 345–346</i></p>
+		</description>
+		<setters>
+			<set name="level">5</set>
+			<set name="prerequisite">Ability to use a Holy Symbol or Druidic Focus as a Spellcasting Focus</set>
+			<set name="space">Roomy</set>
+			<set name="hirelings">1</set>
+			<set name="order">Craft</set>
+			<set name="repeatable">false</set>
+		</setters>
+	</element>
+
+	<element name="Sanctum" type="Rule" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_BASTION_FACILITY_SANCTUM">
+		<supports>Bastion, Special Facility</supports>
+		<description>
+			<ul><li><b>Level:</b> 17</li><li><b>Prerequisite:</b> Ability to use a Holy Symbol or Druidic Focus as a Spellcasting Focus</li><li><b>Space:</b> Roomy</li><li><b>Hirelings:</b> 4</li><li><b>Order:</b> Empower</li></ul>
+			<p><b><i>Sanctum Charm.</i></b> After a Long Rest in your Bastion, you gain a Charm that lasts 7 days or until used. It lets you cast <i>Heal</i> once without a spell slot. You can’t gain it again while you have it.</p>
+			<p><b><i>Empower: Fortifying Rites.</i></b> For 7 days, you or a character you name gains Temporary Hit Points equal to your level after each Long Rest, wherever they are.</p>
+			<p><b><i>Sanctum Recall.</i></b> You always have <i>Word of Recall</i> prepared, and can make the Sanctum its destination. One creature you choose that arrives this way gains the benefit of <i>Heal</i>.</p>
+			<p><i>Source: Dungeon Master’s Guide (2024), p. 346</i></p>
+		</description>
+		<setters>
+			<set name="level">17</set>
+			<set name="prerequisite">Ability to use a Holy Symbol or Druidic Focus as a Spellcasting Focus</set>
+			<set name="space">Roomy</set>
+			<set name="hirelings">4</set>
+			<set name="order">Empower</set>
+			<set name="repeatable">false</set>
+		</setters>
+	</element>
+
+	<element name="Scriptorium" type="Rule" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_BASTION_FACILITY_SCRIPTORIUM">
+		<supports>Bastion, Special Facility</supports>
+		<description>
+			<ul><li><b>Level:</b> 9</li><li><b>Prerequisite:</b> None</li><li><b>Space:</b> Roomy</li><li><b>Hirelings:</b> 1</li><li><b>Order:</b> Craft</li></ul>
+			<p><b><i>Craft: Book Replica.</i></b> A copy of a nonmagical book, 7 days. You supply a blank book.</p>
+			<p><b><i>Craft: Spell Scroll.</i></b> One Cleric or Wizard spell of level 3 or lower, at the usual time and cost.</p>
+			<p><b><i>Craft: Paperwork.</i></b> Up to fifty copies of a loose-leaf paper, 7 days, 1 GP each. The hireling can deliver them within 50 miles for free.</p>
+			<p><i>Source: Dungeon Master’s Guide (2024), p. 346</i></p>
+		</description>
+		<setters>
+			<set name="level">9</set>
+			<set name="prerequisite">None</set>
+			<set name="space">Roomy</set>
+			<set name="hirelings">1</set>
+			<set name="order">Craft</set>
+			<set name="repeatable">false</set>
+		</setters>
+	</element>
+
+	<element name="Smithy" type="Rule" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_BASTION_FACILITY_SMITHY">
+		<supports>Bastion, Special Facility</supports>
+		<description>
+			<ul><li><b>Level:</b> 5</li><li><b>Prerequisite:</b> None</li><li><b>Space:</b> Roomy</li><li><b>Hirelings:</b> 2</li><li><b>Order:</b> Craft</li></ul>
+			<p><b><i>Craft: Smith’s Tools.</i></b> Anything that can be made with them, by the usual crafting rules.</p>
+			<p><b><i>Craft: Magic Item (Armament).</i></b> Level 9+. The hirelings can make a Common or Uncommon magic item from the Armaments tables, with the tool and Arcana proficiency needed. The usual time and cost for crafting magic items apply. If the item casts spells, you must craft it yourself, with help, and have those spells prepared on every day of work.</p>
+			<p><i>Source: Dungeon Master’s Guide (2024), p. 347</i></p>
+		</description>
+		<setters>
+			<set name="level">5</set>
+			<set name="prerequisite">None</set>
+			<set name="space">Roomy</set>
+			<set name="hirelings">2</set>
+			<set name="order">Craft</set>
+			<set name="repeatable">false</set>
+		</setters>
+	</element>
+
+	<element name="Stable" type="Rule" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_BASTION_FACILITY_STABLE">
+		<supports>Bastion, Special Facility</supports>
+		<description>
+			<ul><li><b>Level:</b> 9</li><li><b>Prerequisite:</b> None</li><li><b>Space:</b> Roomy</li><li><b>Hirelings:</b> 1</li><li><b>Order:</b> Trade</li></ul>
+			<p>A Bastion can have more than one.</p>
+			<p>Comes with one Riding Horse or Camel and two Ponies or Mules. Holds three Large animals, and two Medium ones take the space of one Large. After 14 days here, Wisdom (Animal Handling) checks made with that mount have Advantage.</p>
+			<p><b><i>Trade: Animals.</i></b> 7 days to buy or sell mounts at normal cost, as the DM allows. Buyers pay 20 percent over the standard price, 50 percent at level 13 and 100 percent at level 17.</p>
+			<p><b><i>Enlarging.</i></b> For 2,000 GP, it becomes Vast. It then holds six Large animals.</p>
+			<p><i>Source: Dungeon Master’s Guide (2024), p. 347</i></p>
+		</description>
+		<setters>
+			<set name="level">9</set>
+			<set name="prerequisite">None</set>
+			<set name="space">Roomy</set>
+			<set name="hirelings">1</set>
+			<set name="order">Trade</set>
+			<set name="repeatable">true</set>
+			<set name="enlarge-cost">2000</set>
+			<set name="enlarge-space">Vast</set>
+		</setters>
+	</element>
+
+	<element name="Storehouse" type="Rule" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_BASTION_FACILITY_STOREHOUSE">
+		<supports>Bastion, Special Facility</supports>
+		<description>
+			<ul><li><b>Level:</b> 5</li><li><b>Prerequisite:</b> None</li><li><b>Space:</b> Roomy</li><li><b>Hirelings:</b> 1</li><li><b>Order:</b> Trade</li></ul>
+			<p><b><i>Trade: Goods.</i></b> 7 days to buy or sell nonmagical goods. You can buy up to 500 GP’s worth, 2,000 GP at level 9 and 5,000 GP at level 13. Buyers pay 10 percent over the standard price, 20 percent at level 9, 50 percent at level 13 and 100 percent at level 17.</p>
+			<p><i>Source: Dungeon Master’s Guide (2024), p. 347</i></p>
+		</description>
+		<setters>
+			<set name="level">5</set>
+			<set name="prerequisite">None</set>
+			<set name="space">Roomy</set>
+			<set name="hirelings">1</set>
+			<set name="order">Trade</set>
+			<set name="repeatable">false</set>
+		</setters>
+	</element>
+
+	<element name="Teleportation Circle" type="Rule" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_BASTION_FACILITY_TELEPORTATION_CIRCLE">
+		<supports>Bastion, Special Facility</supports>
+		<description>
+			<ul><li><b>Level:</b> 9</li><li><b>Prerequisite:</b> None</li><li><b>Space:</b> Roomy</li><li><b>Hirelings:</b> 1</li><li><b>Order:</b> Recruit</li></ul>
+			<p>The floor holds a permanent circle, as made by <i>Teleportation Circle</i>.</p>
+			<p><b><i>Recruit: Spellcaster.</i></b> A Friendly spellcaster is invited. Roll any die: on an even number, they arrive by the circle. While you are in your Bastion, they will cast one Wizard spell of level 4 or lower for you, or 8 or lower if you are level 17+. You pay for costly components. They leave after 14 days, after casting for you, or if the Bastion is attacked.</p>
+			<p><i>Source: Dungeon Master’s Guide (2024), p. 347–348</i></p>
+		</description>
+		<setters>
+			<set name="level">9</set>
+			<set name="prerequisite">None</set>
+			<set name="space">Roomy</set>
+			<set name="hirelings">1</set>
+			<set name="order">Recruit</set>
+			<set name="repeatable">false</set>
+		</setters>
+	</element>
+
+	<element name="Theater" type="Rule" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_BASTION_FACILITY_THEATER">
+		<supports>Bastion, Special Facility</supports>
+		<description>
+			<ul><li><b>Level:</b> 9</li><li><b>Prerequisite:</b> None</li><li><b>Space:</b> Vast</li><li><b>Hirelings:</b> 4</li><li><b>Order:</b> Empower</li></ul>
+			<p><b><i>Empower: Theatrical Event.</i></b> 14 days of rehearsal, then at least 7 days of shows, which can run until a new production starts. Characters can take part as a composer or writer (14 days, before rehearsals), as conductor or director (staying for all of it), or as a performer (staying for all the rehearsals).</p>
+			<p><b><i>Theater die.</i></b> When rehearsals end, each of them can make a DC 15 Charisma (Performance) check. If more succeed than fail, you and they each gain a d6, or a d8 at level 13 and a d10 at level 17. Spend it to add the roll to a D20 Test right after rolling the d20. A new die replaces an unused one.</p>
+			<p><i>Source: Dungeon Master’s Guide (2024), p. 348</i></p>
+		</description>
+		<setters>
+			<set name="level">9</set>
+			<set name="prerequisite">None</set>
+			<set name="space">Vast</set>
+			<set name="hirelings">4</set>
+			<set name="order">Empower</set>
+			<set name="repeatable">false</set>
+		</setters>
+	</element>
+
+	<element name="Training Area" type="Rule" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_BASTION_FACILITY_TRAINING_AREA">
+		<supports>Bastion, Special Facility</supports>
+		<description>
+			<ul><li><b>Level:</b> 9</li><li><b>Prerequisite:</b> None</li><li><b>Space:</b> Vast</li><li><b>Hirelings:</b> 4</li><li><b>Order:</b> Empower</li></ul>
+			<p>A Bastion can have more than one.</p>
+			<p>Choose a trainer when you add it. You can change trainer on each Bastion turn.</p>
+			<p><b><i>Empower: Training.</i></b> Anyone who trains here 8 hours a day for 7 days gains the trainer’s benefit for the next 7 days.</p>
+			<table><thead><tr><td>Trainer</td><td>Benefit</td></tr></thead><tr><td>Battle</td><td>Reaction to reduce damage from an Unarmed Strike or weapon attack by 1d4</td></tr><tr><td>Skills</td><td>Proficiency in Acrobatics, Athletics, Performance, Sleight of Hand or Stealth</td></tr><tr><td>Tools</td><td>Proficiency with one tool</td></tr><tr><td>Unarmed Combat</td><td>Your Unarmed Strikes deal an extra 1d4 Bludgeoning damage</td></tr><tr><td>Weapon</td><td>Proficiency with one kind of Simple or Martial weapon, or its mastery property if you already have that</td></tr></table>
+			<p><i>Source: Dungeon Master’s Guide (2024), p. 348–349</i></p>
+		</description>
+		<setters>
+			<set name="level">9</set>
+			<set name="prerequisite">None</set>
+			<set name="space">Vast</set>
+			<set name="hirelings">4</set>
+			<set name="order">Empower</set>
+			<set name="repeatable">true</set>
+		</setters>
+	</element>
+
+	<element name="Trophy Room" type="Rule" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_BASTION_FACILITY_TROPHY_ROOM">
+		<supports>Bastion, Special Facility</supports>
+		<description>
+			<ul><li><b>Level:</b> 9</li><li><b>Prerequisite:</b> None</li><li><b>Space:</b> Roomy</li><li><b>Hirelings:</b> 1</li><li><b>Order:</b> Research</li></ul>
+			<p><b><i>Research: Lore.</i></b> 7 days. As the Library’s research, on a legend, kind of creature or famous object: up to three true facts the DM chooses.</p>
+			<p><b><i>Research: Trinket Trophy.</i></b> 7 days. Then roll any die: on an even number, the hireling finds an item from the Implements—Common table.</p>
+			<p><i>Source: Dungeon Master’s Guide (2024), p. 349</i></p>
+		</description>
+		<setters>
+			<set name="level">9</set>
+			<set name="prerequisite">None</set>
+			<set name="space">Roomy</set>
+			<set name="hirelings">1</set>
+			<set name="order">Research</set>
+			<set name="repeatable">false</set>
+		</setters>
+	</element>
+
+	<element name="War Room" type="Rule" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_BASTION_FACILITY_WAR_ROOM">
+		<supports>Bastion, Special Facility</supports>
+		<description>
+			<ul><li><b>Level:</b> 17</li><li><b>Prerequisite:</b> Fighting Style feature or Unarmored Defense feature</li><li><b>Space:</b> Vast</li><li><b>Hirelings:</b> 2+</li><li><b>Order:</b> Recruit</li></ul>
+			<p>You start with two lieutenants: Veteran Warriors of your alignment. They are hirelings, not defenders. Each one housed in your Bastion removes one die when you roll for defenders lost in an attack.</p>
+			<p><b><i>Recruit: Lieutenant.</i></b> You gain one more, up to ten.</p>
+			<p><b><i>Recruit: Soldiers.</i></b> In 7 days, each lieutenant you send can muster 100 Guards, or 20 mounted on Riding Horses. Each guard and horse costs 1 GP a day to feed. The army disbands if it goes a day unfed, or if neither you nor a lieutenant leads it. You can raise another only once it is gone.</p>
+			<p><i>Source: Dungeon Master’s Guide (2024), p. 349</i></p>
+		</description>
+		<setters>
+			<set name="level">17</set>
+			<set name="prerequisite">Fighting Style feature or Unarmored Defense feature</set>
+			<set name="space">Vast</set>
+			<set name="hirelings">2+</set>
+			<set name="order">Recruit</set>
+			<set name="repeatable">false</set>
+		</setters>
+	</element>
+
+	<element name="Workshop" type="Rule" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_BASTION_FACILITY_WORKSHOP">
+		<supports>Bastion, Special Facility</supports>
+		<description>
+			<ul><li><b>Level:</b> 5</li><li><b>Prerequisite:</b> None</li><li><b>Space:</b> Roomy</li><li><b>Hirelings:</b> 3</li><li><b>Order:</b> Craft</li></ul>
+			<p>Comes with six of these tools: Carpenter’s, Cobbler’s, Glassblower’s, Jeweler’s, Leatherworker’s, Mason’s, Painter’s, Potter’s, Tinker’s, Weaver’s or Woodcarver’s.</p>
+			<p><b><i>Craft: Adventuring Gear.</i></b> Anything that can be made with those tools, by the usual crafting rules.</p>
+			<p><b><i>Craft: Magic Item (Implement).</i></b> Level 9+. The hirelings can make a Common or Uncommon magic item from the Implements tables, with the tool and Arcana proficiency needed. The usual time and cost for crafting magic items apply. If the item casts spells, you must craft it yourself, with help, and have those spells prepared on every day of work.</p>
+			<p><b><i>Source of Inspiration.</i></b> A full Short Rest here gives you Heroic Inspiration. Once per Long Rest.</p>
+			<p><b><i>Enlarging.</i></b> For 2,000 GP, it becomes Vast. It gains two hirelings and three more of the tools above.</p>
+			<p><i>Source: Dungeon Master’s Guide (2024), p. 349–350</i></p>
+		</description>
+		<setters>
+			<set name="level">5</set>
+			<set name="prerequisite">None</set>
+			<set name="space">Roomy</set>
+			<set name="hirelings">3</set>
+			<set name="order">Craft</set>
+			<set name="repeatable">false</set>
+			<set name="enlarge-cost">2000</set>
+			<set name="enlarge-space">Vast</set>
+		</setters>
+	</element>
+
+	<element name="Bastion Facility List" type="Rule" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_RULE_BASTION_FACILITY_LIST">
+		<supports>DM Rule, Bastion</supports>
+		<description>
+			<table><thead><tr><td>Level</td><td>Facility</td><td>Prerequisite</td><td>Order</td></tr></thead><tr><td>5</td><td>Arcane Study</td><td>Ability to use an Arcane Focus or a tool as a Spellcasting Focus</td><td>Craft</td></tr><tr><td>5</td><td>Armory</td><td>None</td><td>Trade</td></tr><tr><td>5</td><td>Barrack</td><td>None</td><td>Recruit</td></tr><tr><td>5</td><td>Garden</td><td>None</td><td>Harvest</td></tr><tr><td>5</td><td>Library</td><td>None</td><td>Research</td></tr><tr><td>5</td><td>Sanctuary</td><td>Ability to use a Holy Symbol or Druidic Focus as a Spellcasting Focus</td><td>Craft</td></tr><tr><td>5</td><td>Smithy</td><td>None</td><td>Craft</td></tr><tr><td>5</td><td>Storehouse</td><td>None</td><td>Trade</td></tr><tr><td>5</td><td>Workshop</td><td>None</td><td>Craft</td></tr><tr><td>9</td><td>Gaming Hall</td><td>None</td><td>Trade</td></tr><tr><td>9</td><td>Greenhouse</td><td>None</td><td>Harvest</td></tr><tr><td>9</td><td>Laboratory</td><td>None</td><td>Craft</td></tr><tr><td>9</td><td>Sacristy</td><td>Ability to use a Holy Symbol or Druidic Focus as a Spellcasting Focus</td><td>Craft</td></tr><tr><td>9</td><td>Scriptorium</td><td>None</td><td>Craft</td></tr><tr><td>9</td><td>Stable</td><td>None</td><td>Trade</td></tr><tr><td>9</td><td>Teleportation Circle</td><td>None</td><td>Recruit</td></tr><tr><td>9</td><td>Theater</td><td>None</td><td>Empower</td></tr><tr><td>9</td><td>Training Area</td><td>None</td><td>Empower</td></tr><tr><td>9</td><td>Trophy Room</td><td>None</td><td>Research</td></tr><tr><td>13</td><td>Archive</td><td>None</td><td>Research</td></tr><tr><td>13</td><td>Meditation Chamber</td><td>None</td><td>Empower</td></tr><tr><td>13</td><td>Menagerie</td><td>None</td><td>Recruit</td></tr><tr><td>13</td><td>Observatory</td><td>Ability to use a Spellcasting Focus</td><td>Empower</td></tr><tr><td>13</td><td>Pub</td><td>None</td><td>Research</td></tr><tr><td>13</td><td>Reliquary</td><td>Ability to use a Holy Symbol or Druidic Focus as a Spellcasting Focus</td><td>Harvest</td></tr><tr><td>17</td><td>Demiplane</td><td>Ability to use an Arcane Focus or a tool as a Spellcasting Focus</td><td>Empower</td></tr><tr><td>17</td><td>Guildhall</td><td>Expertise in a skill</td><td>Recruit</td></tr><tr><td>17</td><td>Sanctum</td><td>Ability to use a Holy Symbol or Druidic Focus as a Spellcasting Focus</td><td>Empower</td></tr><tr><td>17</td><td>War Room</td><td>Fighting Style feature or Unarmored Defense feature</td><td>Recruit</td></tr></table>
+			<p><i>Source: Dungeon Master’s Guide (2024), p. 337</i></p>
+		</description>
+	</element>
+
+	<element name="Bastion Events" type="Rule" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_RULE_BASTION_EVENTS">
+		<supports>DM Rule, Bastion</supports>
+		<description>
+			<p>Roll after a character’s Bastion takes the Maintain order, once for each Bastion, and resolve it at once.</p>
+			<table><thead><tr><td>1d100</td><td>Event</td></tr></thead><tr><td>01–50</td><td><b>All Is Well.</b> Nothing significant happens</td></tr><tr><td>51–55</td><td><b>Attack</b></td></tr><tr><td>56–58</td><td><b>Criminal Hireling</b></td></tr><tr><td>59–63</td><td><b>Extraordinary Opportunity</b></td></tr><tr><td>64–72</td><td><b>Friendly Visitors</b></td></tr><tr><td>73–76</td><td><b>Guest</b></td></tr><tr><td>77–79</td><td><b>Lost Hirelings</b></td></tr><tr><td>80–83</td><td><b>Magical Discovery</b></td></tr><tr><td>84–91</td><td><b>Refugees</b></td></tr><tr><td>92–98</td><td><b>Request for Aid</b></td></tr><tr><td>99–00</td><td><b>Treasure</b></td></tr></table>
+			<p><b><i>Attack.</i></b> A hostile force is beaten off. Roll 6d6, and one Bastion Defender dies for each 1. If there are no defenders, a random special facility is damaged and can’t be used on your next Bastion turn. The repair is free.</p>
+			<p><b><i>Criminal Hireling.</i></b> Pay a bribe of 1d6 × 100 GP to keep them, or they are arrested. A facility left with no hirelings can’t be used on your next Bastion turn, then gets a free replacement.</p>
+			<p><b><i>Extraordinary Opportunity.</i></b> A festival, a spellcaster’s research or a demanding noble. Pay 500 GP to take part, and the DM rolls another event, rerolling this one.</p>
+			<p><b><i>Friendly Visitors.</i></b> They pay 1d6 × 100 GP to use one of your special facilities briefly. It doesn’t interrupt orders.</p>
+			<p><b><i>Guest.</i></b> A Friendly guest stays:</p>
+			<table><thead><tr><td>1d4</td><td>Guest</td></tr></thead><tr><td>1</td><td>Someone famous, for 7 days. They leave you a letter of recommendation</td></tr><tr><td>2</td><td>Someone seeking sanctuary, for 7 days. They give you 1d6 × 100 GP</td></tr><tr><td>3</td><td>A mercenary who counts as one more Bastion Defender and needs no quarters, until killed or sent away</td></tr><tr><td>4</td><td>A Friendly monster. In the next attack, it defends the Bastion so you lose no defenders, then leaves</td></tr></table>
+			<p><b><i>Lost Hirelings.</i></b> A random special facility loses its hirelings. It can’t be used on your next Bastion turn, then gets free replacements.</p>
+			<p><b><i>Magical Discovery.</i></b> You gain an Uncommon Potion or Scroll of your choice for free.</p>
+			<p><b><i>Refugees.</i></b> 2d4 people pay you 1d6 × 100 GP for shelter. They stay until you find them a home or the Bastion is attacked.</p>
+			<p><b><i>Request for Aid.</i></b> Send one or more Bastion Defenders and roll 1d6 for each. On a total of 10 or more, you earn 1d6 × 100 GP. On less, you earn half of that and one defender dies.</p>
+			<p><b><i>Treasure.</i></b> Claim it when you are in the Bastion:</p>
+			<table><thead><tr><td>1d100</td><td>Roll on</td></tr></thead><tr><td>01–40</td><td>25 GP Art Objects</td></tr><tr><td>41–63</td><td>250 GP Art Objects</td></tr><tr><td>64–73</td><td>750 GP Art Objects</td></tr><tr><td>74–75</td><td>2,500 GP Art Objects</td></tr><tr><td>76–90</td><td>Any Common magic item table</td></tr><tr><td>91–98</td><td>Any Uncommon magic item table</td></tr><tr><td>99–00</td><td>Any Rare magic item table</td></tr></table>
+			<p><i>Source: Dungeon Master’s Guide (2024), p. 350–352</i></p>
+		</description>
+	</element>
+
+	<element name="Losing a Bastion" type="Rule" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_RULE_BASTION_LOSING_A_BASTION">
+		<supports>DM Rule, Bastion</supports>
+		<description>
+			<p><b><i>Divestiture.</i></b> A character can give up their Bastion at any time.</p>
+			<p><b><i>Neglect.</i></b> The hirelings leave if it gets no orders for a number of consecutive Bastion turns equal to the character’s level.</p>
+			<p><b><i>Ruination.</i></b> Drawing the Ruin card from a <i>Deck of Many Things</i> destroys it.</p>
+			<p>The character can start again with the special facilities for their level, plus one Cramped and one Roomy basic facility.</p>
+			<p><i>Source: Dungeon Master’s Guide (2024), p. 352</i></p>
+		</description>
+	</element>
+</elements>

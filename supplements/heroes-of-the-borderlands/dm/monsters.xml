@@ -1,0 +1,593 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Monsters</name>
+		<description>Stat blocks from Heroes of the Borderlands.</description>
+		<update version="0.0.1">
+			<file name="monsters.xml" url="https://raw.githubusercontent.com/XplosiveP3nguin/DnD-Build-Content-Repo/master/supplements/heroes-of-the-borderlands/dm/monsters.xml" />
+		</update>
+	</info>
+
+	<element name="Curate" type="Information" source="Heroes of the Borderlands" id="ID_HOTB_INFORMATION_CURATE_STATBLOCK">
+		<description>
+			<h4 style="margin-top:0px" />
+			<p style="margin-bottom:5px"><i>Medium Humanoid, Lawful Good</i></p>
+			<ul class="unstyled mb">
+				<li style="margin-bottom:-1em"><b>AC</b> 12</li>
+				<li style="text-align:right; margin-top:-1em"><b>Initiative</b> +2 (12)</li>
+				<li><b>HP</b> 97 (15d8 + 30)</li>
+				<li><b>Speed</b> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:2px;margin-bottom:10px">
+				<tr style="font-size:8px"><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td></tr>
+				<tr><td><b>STR</b></td><td>8</td><td>−1</td><td>−1</td><td><b>DEX</b></td><td>14</td><td>+2</td><td>+2</td><td><b>CON</b></td><td>14</td><td>+2</td><td>+2</td></tr>
+				<tr><td><b>INT</b></td><td>14</td><td>+2</td><td>+5</td><td><b>WIS</b></td><td>18</td><td>+4</td><td>+7</td><td><b>CHA</b></td><td>14</td><td>+2</td><td>+5</td></tr>
+			</table>
+			<ul class="unstyled mb">
+				<li><b>Skills</b> Persuasion +5, Religion +5</li>
+				<li><b>Immunities</b> Charmed, Frightened</li>
+				<li><b>Senses</b> Passive Perception 14</li>
+				<li><b>Languages</b> Celestial, Common</li>
+				<li><b>CR</b> 6 (XP 2,300; PB +3)</li>
+			</ul>
+			<h4 style="margin-top:5px">Traits</h4>
+				<p><b><i>Magic Resistance.</i></b> The curate has Advantage on saving throws against spells and other magical effects.</p>
+				<p><b><i>Raise the Dead (1/Day).</i></b> In an 8-hour ritual, the curate touches a creature that died within the past 7 days, but not of old age. It returns to life with 1 Hit Point.</p>
+			<h4 style="margin-top:5px">Actions</h4>
+				<p><b><i>Multiattack.</i></b> The curate makes three Celestial Radiance attacks.</p>
+				<p><b><i>Celestial Radiance.</i></b> <i>Melee or Ranged Attack Roll:</i> +7, reach 5 ft. or range 60 ft. <i>Hit:</i> 18 (4d8) Radiant damage.</p>
+				<p><b><i>Healer’s Touch (2/Day).</i></b> The curate touches another creature, which regains 13 (2d8 + 4) Hit Points.</p>
+			<p><i>Source: Heroes of the Borderlands, p. 202</i></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">Humanoid</set>
+			<set name="alignment">Lawful Good</set>
+			<set name="ac">12</set>
+			<set name="initiative">+2</set>
+			<set name="hp">97 (15d8 + 30)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">8</set>
+			<set name="dexterity">14</set>
+			<set name="constitution">14</set>
+			<set name="intelligence">14</set>
+			<set name="wisdom">18</set>
+			<set name="charisma">14</set>
+			<set name="saves">Int +5, Wis +7, Cha +5</set>
+			<set name="skills">Persuasion +5, Religion +5</set>
+			<set name="immunities">Charmed, Frightened</set>
+			<set name="senses">Passive Perception 14</set>
+			<set name="languages">Celestial, Common</set>
+			<set name="challenge">6</set>
+			<set name="proficiency">3</set>
+		</setters>
+	</element>
+
+	<element name="Gray Ooze Glob" type="Information" source="Heroes of the Borderlands" id="ID_HOTB_INFORMATION_GRAY_OOZE_GLOB_STATBLOCK">
+		<description>
+			<h4 style="margin-top:0px" />
+			<p style="margin-bottom:5px"><i>Small Ooze, Unaligned</i></p>
+			<ul class="unstyled mb">
+				<li style="margin-bottom:-1em"><b>AC</b> 9</li>
+				<li style="text-align:right; margin-top:-1em"><b>Initiative</b> −2 (8)</li>
+				<li><b>HP</b> 19 (3d6 + 9)</li>
+				<li><b>Speed</b> 10 ft., Climb 10 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:2px;margin-bottom:10px">
+				<tr style="font-size:8px"><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td></tr>
+				<tr><td><b>STR</b></td><td>12</td><td>+1</td><td>+1</td><td><b>DEX</b></td><td>6</td><td>−2</td><td>−2</td><td><b>CON</b></td><td>16</td><td>+3</td><td>+3</td></tr>
+				<tr><td><b>INT</b></td><td>1</td><td>−5</td><td>−5</td><td><b>WIS</b></td><td>6</td><td>−2</td><td>−2</td><td><b>CHA</b></td><td>2</td><td>−4</td><td>−4</td></tr>
+			</table>
+			<ul class="unstyled mb">
+				<li><b>Skills</b> Stealth +2</li>
+				<li><b>Resistances</b> Acid, Cold, Fire</li>
+				<li><b>Immunities</b> Blinded, Charmed, Deafened, Exhaustion, Frightened, Grappled, Prone, Restrained</li>
+				<li><b>Senses</b> Blindsight 60 ft.; Passive Perception 8</li>
+				<li><b>Languages</b> None</li>
+				<li><b>CR</b> 1/2 (XP 100; PB +2)</li>
+			</ul>
+			<h4 style="margin-top:5px">Traits</h4>
+				<p><b><i>Amorphous.</i></b> The ooze can move through a space as narrow as 1 inch without expending extra movement to do so.</p>
+				<p><b><i>Corrosive Form.</i></b> A creature that hits the ooze with a melee attack takes 2 Acid damage.</p>
+			<h4 style="margin-top:5px">Actions</h4>
+				<p><b><i>Pseudopod.</i></b> <i>Melee Attack Roll:</i> +3, reach 5 ft. <i>Hit:</i> 10 (2d8 + 1) Acid damage.</p>
+			<p><i>Source: Heroes of the Borderlands, p. 215</i></p>
+		</description>
+		<setters>
+			<set name="size">Small</set>
+			<set name="type">Ooze</set>
+			<set name="alignment">Unaligned</set>
+			<set name="ac">9</set>
+			<set name="initiative">-2</set>
+			<set name="hp">19 (3d6 + 9)</set>
+			<set name="speed">10 ft., Climb 10 ft.</set>
+			<set name="strength">12</set>
+			<set name="dexterity">6</set>
+			<set name="constitution">16</set>
+			<set name="intelligence">1</set>
+			<set name="wisdom">6</set>
+			<set name="charisma">2</set>
+			<set name="skills">Stealth +2</set>
+			<set name="resistances">Acid, Cold, Fire</set>
+			<set name="immunities">Blinded, Charmed, Deafened, Exhaustion, Frightened, Grappled, Prone, Restrained</set>
+			<set name="senses">Blindsight 60 ft.; Passive Perception 8</set>
+			<set name="languages">None</set>
+			<set name="challenge">1/2</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Ivlis" type="Information" source="Heroes of the Borderlands" id="ID_HOTB_INFORMATION_IVLIS_STATBLOCK">
+		<description>
+			<h4 style="margin-top:0px" />
+			<p style="margin-bottom:5px"><i>Medium Humanoid (Human), Chaotic Evil</i></p>
+			<ul class="unstyled mb">
+				<li style="margin-bottom:-1em"><b>AC</b> 13</li>
+				<li style="text-align:right; margin-top:-1em"><b>Initiative</b> +2 (12)</li>
+				<li><b>HP</b> 55 (10d8 + 10)</li>
+				<li><b>Speed</b> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:2px;margin-bottom:10px">
+				<tr style="font-size:8px"><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td></tr>
+				<tr><td><b>STR</b></td><td>11</td><td>+0</td><td>+0</td><td><b>DEX</b></td><td>14</td><td>+2</td><td>+2</td><td><b>CON</b></td><td>12</td><td>+1</td><td>+1</td></tr>
+				<tr><td><b>INT</b></td><td>10</td><td>+0</td><td>+0</td><td><b>WIS</b></td><td>14</td><td>+2</td><td>+2</td><td><b>CHA</b></td><td>14</td><td>+2</td><td>+2</td></tr>
+			</table>
+			<ul class="unstyled mb">
+				<li><b>Skills</b> Deception +4, Persuasion +4</li>
+				<li><b>Gear</b> Leather Armor</li>
+				<li><b>Senses</b> Passive Perception 12</li>
+				<li><b>Languages</b> Common</li>
+				<li><b>CR</b> 2 (XP 450; PB +2)</li>
+			</ul>
+			<h4 style="margin-top:5px">Actions</h4>
+				<p><b><i>Multiattack.</i></b> Ivlis makes three Chaos Blast attacks. She can replace one attack with a use of Sinister Command if available.</p>
+				<p><b><i>Chaos Blast.</i></b> <i>Melee or Ranged Attack Roll:</i> +4, reach 5 ft. or range 60 ft. <i>Hit:</i> 7 (2d6) damage of a random type (1d4): 1, Acid; 2, Cold; 3, Fire; 4, Lightning.</p>
+				<p><b><i>Sinister Command (Recharge 5–6).</i></b> <i>Wisdom Saving Throw:</i> DC 12, one creature Ivlis can see within 60 feet. <i>Failure:</i> The target has the Charmed condition until the end of its next turn, and has the Incapacitated condition while Charmed.</p>
+			<p><i>Source: Heroes of the Borderlands, p. 220</i></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">Humanoid (Human)</set>
+			<set name="alignment">Chaotic Evil</set>
+			<set name="ac">13</set>
+			<set name="initiative">+2</set>
+			<set name="hp">55 (10d8 + 10)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">11</set>
+			<set name="dexterity">14</set>
+			<set name="constitution">12</set>
+			<set name="intelligence">10</set>
+			<set name="wisdom">14</set>
+			<set name="charisma">14</set>
+			<set name="skills">Deception +4, Persuasion +4</set>
+			<set name="gear">Leather Armor</set>
+			<set name="senses">Passive Perception 12</set>
+			<set name="languages">Common</set>
+			<set name="challenge">2</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Jacko" type="Information" source="Heroes of the Borderlands" id="ID_HOTB_INFORMATION_JACKO_STATBLOCK">
+		<description>
+			<h4 style="margin-top:0px" />
+			<p style="margin-bottom:5px"><i>Small Humanoid (Halfling), Chaotic Neutral</i></p>
+			<ul class="unstyled mb">
+				<li style="margin-bottom:-1em"><b>AC</b> 13</li>
+				<li style="text-align:right; margin-top:-1em"><b>Initiative</b> +3 (13)</li>
+				<li><b>HP</b> 22 (5d8)</li>
+				<li><b>Speed</b> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:2px;margin-bottom:10px">
+				<tr style="font-size:8px"><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td></tr>
+				<tr><td><b>STR</b></td><td>10</td><td>+0</td><td>+0</td><td><b>DEX</b></td><td>16</td><td>+3</td><td>+3</td><td><b>CON</b></td><td>10</td><td>+0</td><td>+0</td></tr>
+				<tr><td><b>INT</b></td><td>12</td><td>+1</td><td>+1</td><td><b>WIS</b></td><td>14</td><td>+2</td><td>+2</td><td><b>CHA</b></td><td>16</td><td>+3</td><td>+3</td></tr>
+			</table>
+			<ul class="unstyled mb">
+				<li><b>Skills</b> Perception +6, Stealth +5</li>
+				<li><b>Gear</b> Dagger (6), Disguise Kit</li>
+				<li><b>Senses</b> Passive Perception 16</li>
+				<li><b>Languages</b> Common, Halfling</li>
+				<li><b>CR</b> 1 (XP 200; PB +2)</li>
+			</ul>
+			<h4 style="margin-top:5px">Traits</h4>
+				<p><b><i>Quick Disguise.</i></b> In 1 minute, Jacko disguises himself as another Humanoid of about his size. A creature that takes the Study action to inspect him sees through it with a DC 13 Intelligence (Investigation) check.</p>
+			<h4 style="margin-top:5px">Actions</h4>
+				<p><b><i>Multiattack.</i></b> Jacko makes two Poison Dagger attacks.</p>
+				<p><b><i>Poison Dagger.</i></b> <i>Melee or Ranged Attack Roll:</i> +5, reach 5 ft. or range 20/60 ft. <i>Hit:</i> 5 (1d4 + 3) Piercing damage plus 3 (1d6) Poison damage.</p>
+			<h4 style="margin-top:5px">Bonus Actions</h4>
+				<p><b><i>Cunning Action.</i></b> Jacko takes the Dash, Disengage, or Hide action.</p>
+			<p><i>Source: Heroes of the Borderlands, p. 222</i></p>
+		</description>
+		<setters>
+			<set name="size">Small</set>
+			<set name="type">Humanoid (Halfling)</set>
+			<set name="alignment">Chaotic Neutral</set>
+			<set name="ac">13</set>
+			<set name="initiative">+3</set>
+			<set name="hp">22 (5d8)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">10</set>
+			<set name="dexterity">16</set>
+			<set name="constitution">10</set>
+			<set name="intelligence">12</set>
+			<set name="wisdom">14</set>
+			<set name="charisma">16</set>
+			<set name="skills">Perception +6, Stealth +5</set>
+			<set name="gear">Dagger (6), Disguise Kit</set>
+			<set name="senses">Passive Perception 16</set>
+			<set name="languages">Common, Halfling</set>
+			<set name="challenge">1</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Kuo-toa Marauder" type="Information" source="Heroes of the Borderlands" id="ID_HOTB_INFORMATION_KUO_TOA_MARAUDER_STATBLOCK">
+		<description>
+			<h4 style="margin-top:0px" />
+			<p style="margin-bottom:5px"><i>Medium Aberration, Neutral Evil</i></p>
+			<ul class="unstyled mb">
+				<li style="margin-bottom:-1em"><b>AC</b> 12</li>
+				<li style="text-align:right; margin-top:-1em"><b>Initiative</b> +0 (10)</li>
+				<li><b>HP</b> 22 (4d8 + 4)</li>
+				<li><b>Speed</b> 30 ft., Swim 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:2px;margin-bottom:10px">
+				<tr style="font-size:8px"><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td></tr>
+				<tr><td><b>STR</b></td><td>14</td><td>+2</td><td>+2</td><td><b>DEX</b></td><td>10</td><td>+0</td><td>+0</td><td><b>CON</b></td><td>12</td><td>+1</td><td>+1</td></tr>
+				<tr><td><b>INT</b></td><td>10</td><td>+0</td><td>+0</td><td><b>WIS</b></td><td>11</td><td>+0</td><td>+0</td><td><b>CHA</b></td><td>10</td><td>+0</td><td>+0</td></tr>
+			</table>
+			<ul class="unstyled mb">
+				<li><b>Skills</b> Perception +4</li>
+				<li><b>Senses</b> Darkvision 120 ft., Truesight 30 ft.; Passive Perception 10</li>
+				<li><b>Languages</b> Common, Undercommon</li>
+				<li><b>CR</b> 1/2 (XP 100; PB +2)</li>
+			</ul>
+			<h4 style="margin-top:5px">Traits</h4>
+				<p><b><i>Amphibious.</i></b> The kuo-toa can breathe air and water.</p>
+				<p><b><i>Sunlight Sensitivity.</i></b> While in sunlight, the kuo-toa has Disadvantage on ability checks and attack rolls.</p>
+			<h4 style="margin-top:5px">Actions</h4>
+				<p><b><i>Brine Slicer.</i></b> <i>Melee Attack Roll:</i> +4, reach 5 ft. <i>Hit:</i> 9 (2d6 + 2) Slashing damage.</p>
+			<h4 style="margin-top:5px">Bonus Actions</h4>
+				<p><b><i>Slippery.</i></b> The kuo-toa takes the Disengage action.</p>
+			<p><i>Source: Heroes of the Borderlands, p. 227</i></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">Aberration</set>
+			<set name="alignment">Neutral Evil</set>
+			<set name="ac">12</set>
+			<set name="initiative">+0</set>
+			<set name="hp">22 (4d8 + 4)</set>
+			<set name="speed">30 ft., Swim 30 ft.</set>
+			<set name="strength">14</set>
+			<set name="dexterity">10</set>
+			<set name="constitution">12</set>
+			<set name="intelligence">10</set>
+			<set name="wisdom">11</set>
+			<set name="charisma">10</set>
+			<set name="skills">Perception +4</set>
+			<set name="senses">Darkvision 120 ft., Truesight 30 ft.; Passive Perception 10</set>
+			<set name="languages">Common, Undercommon</set>
+			<set name="challenge">1/2</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Lizardfolk Warden" type="Information" source="Heroes of the Borderlands" id="ID_HOTB_INFORMATION_LIZARDFOLK_WARDEN_STATBLOCK">
+		<description>
+			<h4 style="margin-top:0px" />
+			<p style="margin-bottom:5px"><i>Medium Elemental, Neutral</i></p>
+			<ul class="unstyled mb">
+				<li style="margin-bottom:-1em"><b>AC</b> 15</li>
+				<li style="text-align:right; margin-top:-1em"><b>Initiative</b> +1 (11)</li>
+				<li><b>HP</b> 32 (5d8 + 10)</li>
+				<li><b>Speed</b> 30 ft., Swim 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:2px;margin-bottom:10px">
+				<tr style="font-size:8px"><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td></tr>
+				<tr><td><b>STR</b></td><td>15</td><td>+2</td><td>+2</td><td><b>DEX</b></td><td>12</td><td>+1</td><td>+1</td><td><b>CON</b></td><td>14</td><td>+2</td><td>+2</td></tr>
+				<tr><td><b>INT</b></td><td>10</td><td>+0</td><td>+0</td><td><b>WIS</b></td><td>12</td><td>+1</td><td>+1</td><td><b>CHA</b></td><td>8</td><td>−1</td><td>−1</td></tr>
+			</table>
+			<ul class="unstyled mb">
+				<li><b>Skills</b> Stealth +5, Survival +5</li>
+				<li><b>Gear</b> Shield</li>
+				<li><b>Senses</b> Passive Perception 11</li>
+				<li><b>Languages</b> Common, Draconic, Primordial (Terran)</li>
+				<li><b>CR</b> 1 (XP 200; PB +2)</li>
+			</ul>
+			<h4 style="margin-top:5px">Traits</h4>
+				<p><b><i>Hold Breath.</i></b> The lizardfolk can hold its breath for 15 minutes.</p>
+			<h4 style="margin-top:5px">Actions</h4>
+				<p><b><i>Multiattack.</i></b> The lizardfolk makes one Bite attack and one Bone Pike attack.</p>
+				<p><b><i>Bite.</i></b> <i>Melee Attack Roll:</i> +4, reach 5 ft. <i>Hit:</i> 5 (1d6 + 2) Piercing damage plus 3 (1d6) Poison damage.</p>
+				<p><b><i>Bone Pike.</i></b> <i>Melee Attack Roll:</i> +4, reach 10 ft. <i>Hit:</i> 7 (1d10 + 2) Piercing damage.</p>
+				<p><b><i>Poison Spit.</i></b> <i>Ranged Attack Roll:</i> +4, range 60 ft. <i>Hit:</i> 12 (3d6 + 2) Poison damage.</p>
+			<p><i>Source: Heroes of the Borderlands, p. 229</i></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">Elemental</set>
+			<set name="alignment">Neutral</set>
+			<set name="ac">15</set>
+			<set name="initiative">+1</set>
+			<set name="hp">32 (5d8 + 10)</set>
+			<set name="speed">30 ft., Swim 30 ft.</set>
+			<set name="strength">15</set>
+			<set name="dexterity">12</set>
+			<set name="constitution">14</set>
+			<set name="intelligence">10</set>
+			<set name="wisdom">12</set>
+			<set name="charisma">8</set>
+			<set name="skills">Stealth +5, Survival +5</set>
+			<set name="gear">Shield</set>
+			<set name="senses">Passive Perception 11</set>
+			<set name="languages">Common, Draconic, Primordial (Terran)</set>
+			<set name="challenge">1</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Narthus" type="Information" source="Heroes of the Borderlands" id="ID_HOTB_INFORMATION_NARTHUS_STATBLOCK">
+		<description>
+			<h4 style="margin-top:0px" />
+			<p style="margin-bottom:5px"><i>Medium Humanoid (Human), Chaotic Evil</i></p>
+			<ul class="unstyled mb">
+				<li style="margin-bottom:-1em"><b>AC</b> 13</li>
+				<li style="text-align:right; margin-top:-1em"><b>Initiative</b> +0 (10)</li>
+				<li><b>HP</b> 22 (4d8 + 4)</li>
+				<li><b>Speed</b> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:2px;margin-bottom:10px">
+				<tr style="font-size:8px"><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td></tr>
+				<tr><td><b>STR</b></td><td>14</td><td>+2</td><td>+2</td><td><b>DEX</b></td><td>11</td><td>+0</td><td>+0</td><td><b>CON</b></td><td>12</td><td>+1</td><td>+1</td></tr>
+				<tr><td><b>INT</b></td><td>10</td><td>+0</td><td>+0</td><td><b>WIS</b></td><td>14</td><td>+2</td><td>+2</td><td><b>CHA</b></td><td>10</td><td>+0</td><td>+0</td></tr>
+			</table>
+			<ul class="unstyled mb">
+				<li><b>Skills</b> Medicine +4, Religion +2</li>
+				<li><b>Gear</b> Chain Shirt, Mace</li>
+				<li><b>Senses</b> Passive Perception 12</li>
+				<li><b>Languages</b> Common</li>
+				<li><b>CR</b> 1 (XP 200; PB +2)</li>
+			</ul>
+			<h4 style="margin-top:5px">Actions</h4>
+				<p><b><i>Multiattack.</i></b> Narthus makes two attacks, using Vile Mace or Fateful Bolt in any combination.</p>
+				<p><b><i>Vile Mace.</i></b> <i>Melee Attack Roll:</i> +4, reach 5 ft. <i>Hit:</i> 5 (1d6 + 2) Bludgeoning damage plus 3 (1d6) Necrotic damage.</p>
+				<p><b><i>Fateful Bolt.</i></b> <i>Ranged Attack Roll:</i> +4, range 120 ft. <i>Hit:</i> 8 (1d12 + 2) Necrotic damage, and the next attack roll against the target before the end of Narthus’s next turn has Advantage.</p>
+			<p><i>Source: Heroes of the Borderlands, p. 234</i></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">Humanoid (Human)</set>
+			<set name="alignment">Chaotic Evil</set>
+			<set name="ac">13</set>
+			<set name="initiative">+0</set>
+			<set name="hp">22 (4d8 + 4)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">14</set>
+			<set name="dexterity">11</set>
+			<set name="constitution">12</set>
+			<set name="intelligence">10</set>
+			<set name="wisdom">14</set>
+			<set name="charisma">10</set>
+			<set name="skills">Medicine +4, Religion +2</set>
+			<set name="gear">Chain Shirt, Mace</set>
+			<set name="senses">Passive Perception 12</set>
+			<set name="languages">Common</set>
+			<set name="challenge">1</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Pral" type="Information" source="Heroes of the Borderlands" id="ID_HOTB_INFORMATION_PRAL_STATBLOCK">
+		<description>
+			<h4 style="margin-top:0px" />
+			<p style="margin-bottom:5px"><i>Medium Humanoid (Human), Lawful Evil</i></p>
+			<ul class="unstyled mb">
+				<li style="margin-bottom:-1em"><b>AC</b> 14</li>
+				<li style="text-align:right; margin-top:-1em"><b>Initiative</b> +3 (13)</li>
+				<li><b>HP</b> 52 (8d8 + 16)</li>
+				<li><b>Speed</b> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:2px;margin-bottom:10px">
+				<tr style="font-size:8px"><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td></tr>
+				<tr><td><b>STR</b></td><td>15</td><td>+2</td><td>+2</td><td><b>DEX</b></td><td>16</td><td>+3</td><td>+5</td><td><b>CON</b></td><td>14</td><td>+2</td><td>+2</td></tr>
+				<tr><td><b>INT</b></td><td>14</td><td>+2</td><td>+2</td><td><b>WIS</b></td><td>11</td><td>+0</td><td>+0</td><td><b>CHA</b></td><td>14</td><td>+2</td><td>+2</td></tr>
+			</table>
+			<ul class="unstyled mb">
+				<li><b>Skills</b> Athletics +4, Deception +4</li>
+				<li><b>Gear</b> Leather Armor, Light Crossbow, Rapier</li>
+				<li><b>Senses</b> Passive Perception 10</li>
+				<li><b>Languages</b> Common</li>
+				<li><b>CR</b> 1 (XP 200; PB +2)</li>
+			</ul>
+			<h4 style="margin-top:5px">Actions</h4>
+				<p><b><i>Rapier.</i></b> <i>Melee Attack Roll:</i> +5, reach 5 ft. <i>Hit:</i> 7 (1d8 + 3) Piercing damage.</p>
+				<p><b><i>Light Crossbow.</i></b> <i>Ranged Attack Roll:</i> +5, range 80/320 ft. <i>Hit:</i> 7 (1d8 + 3) Piercing damage.</p>
+			<h4 style="margin-top:5px">Reactions</h4>
+				<p><b><i>Parry.</i></b> <i>Trigger:</i> Pral is hit by a melee attack roll while holding a weapon. <i>Response:</i> Pral adds 2 to his AC against that attack, possibly causing it to miss.</p>
+			<p><i>Source: Heroes of the Borderlands, p. 242</i></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">Humanoid (Human)</set>
+			<set name="alignment">Lawful Evil</set>
+			<set name="ac">14</set>
+			<set name="initiative">+3</set>
+			<set name="hp">52 (8d8 + 16)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">15</set>
+			<set name="dexterity">16</set>
+			<set name="constitution">14</set>
+			<set name="intelligence">14</set>
+			<set name="wisdom">11</set>
+			<set name="charisma">14</set>
+			<set name="saves">Dex +5</set>
+			<set name="skills">Athletics +4, Deception +4</set>
+			<set name="gear">Leather Armor, Light Crossbow, Rapier</set>
+			<set name="senses">Passive Perception 10</set>
+			<set name="languages">Common</set>
+			<set name="challenge">1</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Sprite Skirmisher" type="Information" source="Heroes of the Borderlands" id="ID_HOTB_INFORMATION_SPRITE_SKIRMISHER_STATBLOCK">
+		<description>
+			<h4 style="margin-top:0px" />
+			<p style="margin-bottom:5px"><i>Tiny Fey, Neutral Good</i></p>
+			<ul class="unstyled mb">
+				<li style="margin-bottom:-1em"><b>AC</b> 15</li>
+				<li style="text-align:right; margin-top:-1em"><b>Initiative</b> +4 (14)</li>
+				<li><b>HP</b> 10 (4d4)</li>
+				<li><b>Speed</b> 10 ft., Fly 40 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:2px;margin-bottom:10px">
+				<tr style="font-size:8px"><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td></tr>
+				<tr><td><b>STR</b></td><td>3</td><td>−4</td><td>−4</td><td><b>DEX</b></td><td>18</td><td>+4</td><td>+4</td><td><b>CON</b></td><td>10</td><td>+0</td><td>+0</td></tr>
+				<tr><td><b>INT</b></td><td>14</td><td>+2</td><td>+2</td><td><b>WIS</b></td><td>13</td><td>+1</td><td>+1</td><td><b>CHA</b></td><td>11</td><td>+0</td><td>+0</td></tr>
+			</table>
+			<ul class="unstyled mb">
+				<li><b>Skills</b> Perception +3, Stealth +8</li>
+				<li><b>Senses</b> Passive Perception 13</li>
+				<li><b>Languages</b> Common, Elvish, Sylvan</li>
+				<li><b>CR</b> 1/4 (XP 50; PB +2)</li>
+			</ul>
+			<h4 style="margin-top:5px">Actions</h4>
+				<p><b><i>Needle Sword.</i></b> <i>Melee Attack Roll:</i> +6, reach 5 ft. <i>Hit:</i> 6 (1d4 + 4) Piercing damage.</p>
+				<p><b><i>Enchanting Bow.</i></b> <i>Ranged Attack Roll:</i> +6, range 40/160 ft. <i>Hit:</i> 1 Piercing damage, and the target has the Charmed condition until the start of the sprite’s next turn.</p>
+				<p><b><i>Heart Sight.</i></b> <i>Charisma Saving Throw:</i> DC 10, one creature within 5 feet the sprite can see (Celestials, Fiends, and Undead automatically fail the save). <i>Failure:</i> The sprite knows the target’s emotions.</p>
+				<p><b><i>Invisibility.</i></b> The sprite has the Invisible condition for 1 minute. This ends early when it makes an attack roll, deals damage, or has the Incapacitated condition.</p>
+			<p><i>Source: Heroes of the Borderlands, p. 246</i></p>
+		</description>
+		<setters>
+			<set name="size">Tiny</set>
+			<set name="type">Fey</set>
+			<set name="alignment">Neutral Good</set>
+			<set name="ac">15</set>
+			<set name="initiative">+4</set>
+			<set name="hp">10 (4d4)</set>
+			<set name="speed">10 ft., Fly 40 ft.</set>
+			<set name="strength">3</set>
+			<set name="dexterity">18</set>
+			<set name="constitution">10</set>
+			<set name="intelligence">14</set>
+			<set name="wisdom">13</set>
+			<set name="charisma">11</set>
+			<set name="skills">Perception +3, Stealth +8</set>
+			<set name="senses">Passive Perception 13</set>
+			<set name="languages">Common, Elvish, Sylvan</set>
+			<set name="challenge">1/4</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Vinx" type="Information" source="Heroes of the Borderlands" id="ID_HOTB_INFORMATION_VINX_STATBLOCK">
+		<description>
+			<h4 style="margin-top:0px" />
+			<p style="margin-bottom:5px"><i>Medium Humanoid (Dwarf), Chaotic Good</i></p>
+			<ul class="unstyled mb">
+				<li style="margin-bottom:-1em"><b>AC</b> 13</li>
+				<li style="text-align:right; margin-top:-1em"><b>Initiative</b> +2 (12)</li>
+				<li><b>HP</b> 11 (2d8 + 2)</li>
+				<li><b>Speed</b> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:2px;margin-bottom:10px">
+				<tr style="font-size:8px"><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td></tr>
+				<tr><td><b>STR</b></td><td>11</td><td>+0</td><td>+0</td><td><b>DEX</b></td><td>14</td><td>+2</td><td>+2</td><td><b>CON</b></td><td>12</td><td>+1</td><td>+1</td></tr>
+				<tr><td><b>INT</b></td><td>11</td><td>+0</td><td>+0</td><td><b>WIS</b></td><td>13</td><td>+1</td><td>+1</td><td><b>CHA</b></td><td>11</td><td>+0</td><td>+0</td></tr>
+			</table>
+			<ul class="unstyled mb">
+				<li><b>Skills</b> Perception +5, Stealth +6, Survival +5</li>
+				<li><b>Gear</b> Leather Armor, Shortsword, Sling</li>
+				<li><b>Senses</b> Passive Perception 15</li>
+				<li><b>Languages</b> Common, Dwarvish</li>
+				<li><b>CR</b> 1/4 (XP 50; PB +2)</li>
+			</ul>
+			<h4 style="margin-top:5px">Actions</h4>
+				<p><b><i>Multiattack.</i></b> Vinx makes two attacks, using Shortsword or Sling in any combination.</p>
+				<p><b><i>Shortsword.</i></b> <i>Melee Attack Roll:</i> +4, reach 5 ft. <i>Hit:</i> 5 (1d6 + 2) Piercing damage.</p>
+				<p><b><i>Sling.</i></b> <i>Ranged Attack Roll:</i> +4, range 30/120 ft. <i>Hit:</i> 4 (1d4 + 2) Bludgeoning damage.</p>
+			<p><i>Source: Heroes of the Borderlands, p. 251</i></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">Humanoid (Dwarf)</set>
+			<set name="alignment">Chaotic Good</set>
+			<set name="ac">13</set>
+			<set name="initiative">+2</set>
+			<set name="hp">11 (2d8 + 2)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">11</set>
+			<set name="dexterity">14</set>
+			<set name="constitution">12</set>
+			<set name="intelligence">11</set>
+			<set name="wisdom">13</set>
+			<set name="charisma">11</set>
+			<set name="skills">Perception +5, Stealth +6, Survival +5</set>
+			<set name="gear">Leather Armor, Shortsword, Sling</set>
+			<set name="senses">Passive Perception 15</set>
+			<set name="languages">Common, Dwarvish</set>
+			<set name="challenge">1/4</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Wight Lifedrinker" type="Information" source="Heroes of the Borderlands" id="ID_HOTB_INFORMATION_WIGHT_LIFEDRINKER_STATBLOCK">
+		<description>
+			<h4 style="margin-top:0px" />
+			<p style="margin-bottom:5px"><i>Medium Undead, Neutral Evil</i></p>
+			<ul class="unstyled mb">
+				<li style="margin-bottom:-1em"><b>AC</b> 14</li>
+				<li style="text-align:right; margin-top:-1em"><b>Initiative</b> +4 (14)</li>
+				<li><b>HP</b> 82 (11d8 + 33)</li>
+				<li><b>Speed</b> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:2px;margin-bottom:10px">
+				<tr style="font-size:8px"><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td></tr>
+				<tr><td><b>STR</b></td><td>15</td><td>+2</td><td>+2</td><td><b>DEX</b></td><td>14</td><td>+2</td><td>+2</td><td><b>CON</b></td><td>16</td><td>+3</td><td>+3</td></tr>
+				<tr><td><b>INT</b></td><td>10</td><td>+0</td><td>+0</td><td><b>WIS</b></td><td>13</td><td>+1</td><td>+1</td><td><b>CHA</b></td><td>15</td><td>+2</td><td>+2</td></tr>
+			</table>
+			<ul class="unstyled mb">
+				<li><b>Skills</b> Perception +3, Stealth +4</li>
+				<li><b>Resistances</b> Necrotic</li>
+				<li><b>Immunities</b> Poison; Exhaustion, Poisoned</li>
+				<li><b>Gear</b> Studded Leather Armor</li>
+				<li><b>Senses</b> Darkvision 60 ft.; Passive Perception 13</li>
+				<li><b>Languages</b> Common plus one other language</li>
+				<li><b>CR</b> 3 (XP 700; PB +2)</li>
+			</ul>
+			<h4 style="margin-top:5px">Traits</h4>
+				<p><b><i>Sunlight Sensitivity.</i></b> While in sunlight, the wight has Disadvantage on ability checks and attack rolls.</p>
+			<h4 style="margin-top:5px">Actions</h4>
+				<p><b><i>Multiattack.</i></b> The wight makes two attacks, using Necrotic Sword or Necrotic Bow in any combination. It can replace one attack with a use of Drink Life.</p>
+				<p><b><i>Necrotic Sword.</i></b> <i>Melee Attack Roll:</i> +4, reach 5 ft. <i>Hit:</i> 6 (1d8 + 2) Slashing damage plus 4 (1d8) Necrotic damage.</p>
+				<p><b><i>Necrotic Bow.</i></b> <i>Ranged Attack Roll:</i> +4, range 150/600 ft. <i>Hit:</i> 6 (1d8 + 2) Piercing damage plus 4 (1d8) Necrotic damage.</p>
+				<p><b><i>Drink Life (Recharge 5–6).</i></b> <i>Constitution Saving Throw:</i> DC 13, one creature within 5 feet. <i>Failure:</i> 6 (1d8 + 2) Necrotic damage, and the wight regains that many Hit Points.</p>
+			<p><i>Source: Heroes of the Borderlands, p. 253</i></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">Undead</set>
+			<set name="alignment">Neutral Evil</set>
+			<set name="ac">14</set>
+			<set name="initiative">+4</set>
+			<set name="hp">82 (11d8 + 33)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">15</set>
+			<set name="dexterity">14</set>
+			<set name="constitution">16</set>
+			<set name="intelligence">10</set>
+			<set name="wisdom">13</set>
+			<set name="charisma">15</set>
+			<set name="skills">Perception +3, Stealth +4</set>
+			<set name="resistances">Necrotic</set>
+			<set name="immunities">Poison; Exhaustion, Poisoned</set>
+			<set name="gear">Studded Leather Armor</set>
+			<set name="senses">Darkvision 60 ft.; Passive Perception 13</set>
+			<set name="languages">Common plus one other language</set>
+			<set name="challenge">3</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+</elements>

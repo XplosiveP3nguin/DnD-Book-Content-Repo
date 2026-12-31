@@ -1,0 +1,394 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Monsters</name>
+		<description>Stat blocks from Locathah Rising.</description>
+		<update version="0.0.1">
+			<file name="locathah-rising-monsters.xml" url="https://raw.githubusercontent.com/XplosiveP3nguin/DnD-Build-Content-Repo/master/supplements/misc/locathah-rising-monsters.xml" />
+		</update>
+	</info>
+
+	<element name="Amble" type="Information" source="Locathah Rising" id="ID_WOTC_LR_INFORMATION_AMBLE_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium humanoid (tortle), neutral good</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 18 (natural armor, ring of protection)</li>
+				<li><strong>Hit Points</strong> 90 (12d8 + 36)</li>
+				<li><strong>Speed</strong> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>14 (+2)</td><td>10 (+0)</td><td>16 (+3)</td><td>10 (+0)</td><td>18 (+4)</td><td>14 (+2)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Saving Throws</strong> Str +3, Dex +1, Con +4, Int +5, Wis +9, Cha +3</li>
+				<li><strong>Skills</strong> Animal Handling +8, Insight +8, Medicine +8, Perception +8, Survival +8</li>
+				<li><strong>Senses</strong> passive Perception 18</li>
+				<li><strong>Languages</strong> Aquan, Common, Druidic</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 10 (5,900 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +4</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Hearth of Moonlight and Shadow.</em></strong> At the start of a short or long rest, Amble can touch a point in space to create an invisible, 30-foot-radius sphere centered on it. Total cover blocks the sphere. While in it, Amble and their allies have a +5 bonus to Dexterity (Stealth) and Wisdom (Perception) checks, and light from open flames in it can’t be seen from outside. The sphere vanishes at the end of the rest or when Amble leaves it.</li>
+				<li><strong><em>Hold Breath.</em></strong> Amble can hold their breath for up to 1 hour.</li>
+				<li><strong><em>Spellcasting.</em></strong> Amble is a 12th-level spellcaster. Their spellcasting ability is Wisdom (spell save DC 16, +8 to hit with spell attacks). They have the following druid spells prepared:</li>
+				<li style="margin-left:1em">Cantrips (at will): <em>guidance, mending, shape water, shillelagh</em></li>
+				<li style="margin-left:1em">1st level (4 slots): <em>absorb elements, cure wounds, entangle, speak with animals</em></li>
+				<li style="margin-left:1em">2nd level (3 slots): <em>darkvision, hold person, lesser restoration, moonbeam</em></li>
+				<li style="margin-left:1em">3rd level (3 slots): <em>conjure animals, dispel magic, water breathing</em></li>
+				<li style="margin-left:1em">4th level (3 slots): <em>charm monster, freedom of movement</em></li>
+				<li style="margin-left:1em">5th level (2 slots): <em>greater restoration, mass cure wounds</em></li>
+				<li style="margin-left:1em">6th level (1 slot): <em>conjure fey</em></li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Change Shape (2/Day).</em></strong> Amble magically polymorphs into a beast with a challenge rating of 1 or less for up to 6 hours. Their equipment melds into the new form. They can revert as a bonus action, and they revert if they die or fall unconscious. Amble uses the beast’s statistics but keeps their alignment, personality, Intelligence, Wisdom, and Charisma scores, and skill and saving throw proficiencies, using the higher bonus where both have one. They take on the beast’s hit points and Hit Dice, and on reverting they return to the hit points they had before. If they revert by dropping to 0 hit points, excess damage carries over. They can’t cast spells in beast form but keep concentration on spells already cast, and they are limited to what the form can do.</li>
+				<li><strong><em>Claws.</em></strong> <em>Melee Weapon Attack:</em> +6 to hit, reach 5 ft., one target. <em>Hit:</em> 4 (1d4 + 2) slashing damage.</li>
+				<li><strong><em>Club.</em></strong> <em>Melee Weapon Attack:</em> +6 to hit (+8 to hit with <em>shillelagh</em>), reach 5 ft., one target. <em>Hit:</em> 5 (1d6 + 2) bludgeoning damage, or 8 (1d8 + 4) bludgeoning damage with <em>shillelagh</em>.</li>
+			</ul>
+			<h4 style="margin-top:10px">Bonus Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Balm of the Summer Court (12d6).</em></strong> Amble spends up to 6d6 of their die pool on one creature they can see within 120 feet and rolls the dice. The target regains hit points equal to the total and gains 1 temporary hit point per die spent. Amble regains all expended dice when they finish a long rest.</li>
+				<li><strong><em>Hidden Paths (4/Day).</em></strong> Amble teleports up to 60 feet to an unoccupied space they can see.</li>
+			</ul>
+			<p><em>Source: Locathah Rising, p. 15</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">humanoid (tortle)</set>
+			<set name="alignment">neutral good</set>
+			<set name="ac">18 (natural armor, ring of protection)</set>
+			<set name="hp">90 (12d8 + 36)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">14</set>
+			<set name="dexterity">10</set>
+			<set name="constitution">16</set>
+			<set name="intelligence">10</set>
+			<set name="wisdom">18</set>
+			<set name="charisma">14</set>
+			<set name="saves">Str +3, Dex +1, Con +4, Int +5, Wis +9, Cha +3</set>
+			<set name="skills">Animal Handling +8, Insight +8, Medicine +8, Perception +8, Survival +8</set>
+			<set name="senses">passive Perception 18</set>
+			<set name="languages">Aquan, Common, Druidic</set>
+			<set name="challenge">10</set>
+			<set name="proficiency">4</set>
+		</setters>
+	</element>
+
+	<element name="Fhenimore (Kraken Priest Variant)" type="Information" source="Locathah Rising" id="ID_WOTC_LR_INFORMATION_FHENIMORE_KRAKEN_PRIEST_VARIANT_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium humanoid (human), neutral evil</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 13 (natural armor)</li>
+				<li><strong>Hit Points</strong> 75 (10d8 + 30)</li>
+				<li><strong>Speed</strong> 30 ft., swim 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>13 (+1)</td><td>10 (+0)</td><td>16 (+3)</td><td>10 (+0)</td><td>15 (+2)</td><td>14 (+2)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Skills</strong> Perception +5</li>
+				<li><strong>Damage Resistances</strong> bludgeoning, piercing, and slashing from nonmagical attacks</li>
+				<li><strong>Senses</strong> passive Perception 15</li>
+				<li><strong>Languages</strong> Aquan, Common</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 5 (1,800 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +3</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Amphibious.</em></strong> Fhenimore can breathe air and water.</li>
+				<li><strong><em>Blood Frenzy.</em></strong> Fhenimore has advantage on melee attack rolls against any creature that doesn’t have all its hit points.</li>
+				<li><strong><em>Innate Spellcasting.</em></strong> Fhenimore’s spellcasting ability is Wisdom (spell save DC 13, +5 to hit with spell attacks). She can innately cast the following spells, requiring no material components:</li>
+				<li style="margin-left:1em">At will: <em>command, create or destroy water</em></li>
+				<li style="margin-left:1em">3/day each: <em>control water, darkness, water breathing, water walk</em></li>
+				<li style="margin-left:1em">1/day each: <em>Evard’s black tentacles, lightning bolt</em></li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> Fhenimore attacks once with her bite and once with Thunderous Touch.</li>
+				<li><strong><em>Bite.</em></strong> <em>Melee Weapon Attack:</em> +7 to hit, reach 5 ft., one target. <em>Hit:</em> 8 (1d10 + 3) piercing damage.</li>
+				<li><strong><em>Thunderous Touch.</em></strong> <em>Melee Weapon Attack:</em> +7 to hit, reach 5 ft., one creature. <em>Hit:</em> 27 (5d10) thunder damage.</li>
+			</ul>
+			<p><em>Source: Locathah Rising, p. 20</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">humanoid (human)</set>
+			<set name="alignment">neutral evil</set>
+			<set name="ac">13 (natural armor)</set>
+			<set name="hp">75 (10d8 + 30)</set>
+			<set name="speed">30 ft., swim 30 ft.</set>
+			<set name="strength">13</set>
+			<set name="dexterity">10</set>
+			<set name="constitution">16</set>
+			<set name="intelligence">10</set>
+			<set name="wisdom">15</set>
+			<set name="charisma">14</set>
+			<set name="skills">Perception +5</set>
+			<set name="resistances">bludgeoning, piercing, and slashing from nonmagical attacks</set>
+			<set name="senses">passive Perception 15</set>
+			<set name="languages">Aquan, Common</set>
+			<set name="challenge">5</set>
+			<set name="proficiency">3</set>
+		</setters>
+	</element>
+
+	<element name="Gar Shatterkeel (Locathah Rising)" type="Information" source="Locathah Rising" id="ID_WOTC_LR_INFORMATION_GAR_SHATTERKEEL_LOCATHAH_RISING_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium humanoid, neutral evil</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 17 (natural armor)</li>
+				<li><strong>Hit Points</strong> 144 (17d8 + 68)</li>
+				<li><strong>Speed</strong> 30 ft., swim 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>16 (+3)</td><td>16 (+3)</td><td>18 (+4)</td><td>12 (+1)</td><td>20 (+5)</td><td>14 (+2)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Skills</strong> Nature +11, Perception +10, Survival +10</li>
+				<li><strong>Damage Resistances</strong> cold</li>
+				<li><strong>Senses</strong> passive Perception 20</li>
+				<li><strong>Languages</strong> Aquan, Common</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 15 (13,000 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +5</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Amphibious.</em></strong> Gar can breathe air and water.</li>
+				<li><strong><em>Legendary Resistance (3/Day).</em></strong> If Gar fails a saving throw, he can choose to succeed instead.</li>
+				<li><strong><em>Spellcasting.</em></strong> Gar is a 13th-level spellcaster. His spellcasting ability is Wisdom (spell save DC 18, +10 to hit with spell attacks). He has the following druid spells prepared:</li>
+				<li style="margin-left:1em">Cantrips (at will): <em>frostbite, mending, resistance, shape water, thunderclap</em></li>
+				<li style="margin-left:1em">1st level (4 slots): <em>charm person, create or destroy water, cure wounds, thunderwave</em></li>
+				<li style="margin-left:1em">2nd level (3 slots): <em>darkvision, hold person, mirror image, misty step, pass without trace, protection from poison</em></li>
+				<li style="margin-left:1em">3rd level (3 slots): <em>conjure animals, dispel magic, tidal wave, water breathing, water walk</em></li>
+				<li style="margin-left:1em">4th level (3 slots): <em>charm monster, control water, dominate beast, freedom of movement, watery sphere</em></li>
+				<li style="margin-left:1em">5th level (2 slots): <em>conjure elemental, maelstrom, scrying, tree stride</em></li>
+				<li style="margin-left:1em">6th level (1 slot): <em>heal</em></li>
+				<li style="margin-left:1em">7th level (1 slot): <em>plane shift</em></li>
+				<li><strong><em>Water Walk.</em></strong> Gar can stand and move on liquid surfaces as if they were solid ground.</li>
+				<li><strong><em>Watery Fall.</em></strong> When Gar drops to 0 hit points, his body collapses into a pool of water that rapidly disperses. Except for <em>Wave</em> and his claw, anything he was wearing or carrying is left behind.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> Gar makes two melee attacks, one with his claw and one with <em>Wave</em>.</li>
+				<li><strong><em>Claw.</em></strong> <em>Melee Weapon Attack:</em> +8 to hit, reach 5 ft., one target. <em>Hit:</em> 10 (2d6 + 3) bludgeoning damage, and the target is grappled (escape DC 16). Until the grapple ends, Gar can’t attack other creatures with his claw.</li>
+				<li><strong><em>Wave.</em></strong> <em>Melee or Ranged Weapon Attack:</em> +11 to hit, reach 5 ft. or range 20/60 ft., one target. <em>Hit:</em> 9 (1d6 + 6) piercing damage, or 10 (1d8 + 6) piercing damage when used with two hands. On a critical hit, the target takes extra necrotic damage equal to half its hit point maximum.</li>
+				<li><strong><em>Umberlee’s Wake (Recharge 5–6).</em></strong> Each creature submerged or floating in water in a 60-foot-radius sphere centered on a point within 150 feet must succeed on a DC 18 Constitution saving throw or be hampered for 1 minute. While hampered, it can’t use reactions, its speed is halved, it can’t make more than one attack on its turn, and it can use either an action or a bonus action on its turn, but not both. The target repeats the save at the end of each of its turns, ending the effect on a success. Gar and undead serving him are immune.</li>
+			</ul>
+			<h4 style="margin-top:10px">Legendary Actions</h4>
+			<p>Gar can take 3 legendary actions, choosing from the options below. Only one legendary action option can be used at a time and only at the end of another creature’s turn. Gar regains spent legendary actions at the start of his turn.</p>
+			<ul class="unstyled">
+				<li><strong><em>Move.</em></strong> Gar moves up to his speed without provoking opportunity attacks.</li>
+				<li><strong><em>Claw.</em></strong> Gar makes one attack with his claw.</li>
+				<li><strong><em>Wave (Costs 2 Actions).</em></strong> Gar makes one attack with <em>Wave</em> with advantage.</li>
+			</ul>
+			<p><em>Source: Locathah Rising, p. 18</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">humanoid</set>
+			<set name="alignment">neutral evil</set>
+			<set name="ac">17 (natural armor)</set>
+			<set name="hp">144 (17d8 + 68)</set>
+			<set name="speed">30 ft., swim 30 ft.</set>
+			<set name="strength">16</set>
+			<set name="dexterity">16</set>
+			<set name="constitution">18</set>
+			<set name="intelligence">12</set>
+			<set name="wisdom">20</set>
+			<set name="charisma">14</set>
+			<set name="skills">Nature +11, Perception +10, Survival +10</set>
+			<set name="resistances">cold</set>
+			<set name="senses">passive Perception 20</set>
+			<set name="languages">Aquan, Common</set>
+			<set name="challenge">15</set>
+			<set name="proficiency">5</set>
+		</setters>
+	</element>
+
+	<element name="Shoalar Quanderil (Locathah Rising)" type="Information" source="Locathah Rising" id="ID_WOTC_LR_INFORMATION_SHOALAR_QUANDERIL_LOCATHAH_RISING_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium humanoid (water genasi), lawful evil</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 11 (14 with mage armor)</li>
+				<li><strong>Hit Points</strong> 75 (10d8 + 30)</li>
+				<li><strong>Speed</strong> 30 ft., swim 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>12 (+1)</td><td>12 (+1)</td><td>16 (+3)</td><td>14 (+2)</td><td>10 (+0)</td><td>18 (+4)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Skills</strong> Arcana +5, Deception +7, Insight +3, Persuasion +7</li>
+				<li><strong>Damage Resistances</strong> acid, lightning, thunder</li>
+				<li><strong>Senses</strong> passive Perception 10</li>
+				<li><strong>Languages</strong> Aquan, Common</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 6 (2,300 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +3</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Amphibious.</em></strong> Shoalar can breathe air and water.</li>
+				<li><strong><em>Innate Spellcasting.</em></strong> Shoalar’s innate spellcasting ability is Constitution (spell save DC 14, +6 to hit with spell attacks). He can innately cast the following spells:</li>
+				<li style="margin-left:1em">At will: <em>shape water</em></li>
+				<li style="margin-left:1em">1/day: <em>create or destroy water</em></li>
+				<li><strong><em>Spellcasting.</em></strong> Shoalar is a 7th-level spellcaster. His spellcasting ability is Charisma (spell save DC 15, +7 to hit with spell attacks). He knows the following sorcerer spells:</li>
+				<li style="margin-left:1em">Cantrips (at will): <em>acid splash, chill touch, light, prestidigitation, ray of frost</em></li>
+				<li style="margin-left:1em">1st level (4 slots): <em>disguise self, mage armor, shield</em></li>
+				<li style="margin-left:1em">2nd level (3 slots): <em>hold person, misty step</em></li>
+				<li style="margin-left:1em">3rd level (3 slots): <em>lightning bolt, tidal wave</em></li>
+				<li style="margin-left:1em">4th level (1 slot): <em>watery sphere</em></li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Dagger.</em></strong> <em>Melee or Ranged Weapon Attack:</em> +4 to hit, reach 5 ft. or range 20/60 ft., one target. <em>Hit:</em> 3 (1d4 + 1) piercing damage.</li>
+			</ul>
+			<p><em>Source: Locathah Rising, p. 23</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">humanoid (water genasi)</set>
+			<set name="alignment">lawful evil</set>
+			<set name="ac">11 (14 with mage armor)</set>
+			<set name="hp">75 (10d8 + 30)</set>
+			<set name="speed">30 ft., swim 30 ft.</set>
+			<set name="strength">12</set>
+			<set name="dexterity">12</set>
+			<set name="constitution">16</set>
+			<set name="intelligence">14</set>
+			<set name="wisdom">10</set>
+			<set name="charisma">18</set>
+			<set name="skills">Arcana +5, Deception +7, Insight +3, Persuasion +7</set>
+			<set name="resistances">acid, lightning, thunder</set>
+			<set name="senses">passive Perception 10</set>
+			<set name="languages">Aquan, Common</set>
+			<set name="challenge">6</set>
+			<set name="proficiency">3</set>
+		</setters>
+	</element>
+
+	<element name="Whymsee (Kraken Priest Variant)" type="Information" source="Locathah Rising" id="ID_WOTC_LR_INFORMATION_WHYMSEE_KRAKEN_PRIEST_VARIANT_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium humanoid (human), neutral evil</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 17 (natural armor)</li>
+				<li><strong>Hit Points</strong> 75 (10d8 + 30)</li>
+				<li><strong>Speed</strong> 30 ft., swim 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>12 (+1)</td><td>10 (+0)</td><td>16 (+3)</td><td>10 (+0)</td><td>15 (+2)</td><td>14 (+2)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Skills</strong> Perception +5</li>
+				<li><strong>Damage Resistances</strong> bludgeoning, piercing, and slashing from nonmagical attacks</li>
+				<li><strong>Senses</strong> passive Perception 15</li>
+				<li><strong>Languages</strong> Aquan, Common</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 5 (1,800 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +3</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Amphibious.</em></strong> Whymsee can breathe air and water.</li>
+				<li><strong><em>Innate Spellcasting.</em></strong> Whymsee’s spellcasting ability is Wisdom (spell save DC 13, +5 to hit with spell attacks). She can innately cast the following spells, requiring no material components:</li>
+				<li style="margin-left:1em">At will: <em>command, create or destroy water</em></li>
+				<li style="margin-left:1em">3/day each: <em>control water, darkness, water breathing, water walk</em></li>
+				<li style="margin-left:1em">1/day each: <em>Evard’s black tentacles, lightning bolt</em></li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Thunderous Touch.</em></strong> <em>Melee Weapon Attack:</em> +5 to hit, reach 5 ft., one creature. <em>Hit:</em> 27 (5d10) thunder damage.</li>
+				<li><strong><em>Ink Cloud.</em></strong> While underwater, Whymsee expels ink in a 20-foot radius that spreads around corners. The area is heavily obscured to creatures other than kraken priests or a kraken. Each other creature that ends its turn there makes a DC 14 Constitution saving throw, taking 9 (2d8) poison damage on a failure, or half as much damage on a success. The cloud disappears at the end of Whymsee’s next turn or if a strong current disperses it.</li>
+				<li><strong><em>Shell Defense.</em></strong> Whymsee withdraws into her shell. Until she emerges, she gains a +4 bonus to AC and has advantage on Strength and Constitution saving throws. While in her shell, she is prone, her speed is 0 and can’t increase, she has disadvantage on Dexterity saving throws, she can’t take reactions, and the only action she can take is a bonus action to emerge.</li>
+			</ul>
+			<p><em>Source: Locathah Rising, p. 20</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">humanoid (human)</set>
+			<set name="alignment">neutral evil</set>
+			<set name="ac">17 (natural armor)</set>
+			<set name="hp">75 (10d8 + 30)</set>
+			<set name="speed">30 ft., swim 30 ft.</set>
+			<set name="strength">12</set>
+			<set name="dexterity">10</set>
+			<set name="constitution">16</set>
+			<set name="intelligence">10</set>
+			<set name="wisdom">15</set>
+			<set name="charisma">14</set>
+			<set name="skills">Perception +5</set>
+			<set name="resistances">bludgeoning, piercing, and slashing from nonmagical attacks</set>
+			<set name="senses">passive Perception 15</set>
+			<set name="languages">Aquan, Common</set>
+			<set name="challenge">5</set>
+			<set name="proficiency">3</set>
+		</setters>
+	</element>
+
+	<element name="Young Kraken" type="Information" source="Locathah Rising" id="ID_WOTC_LR_INFORMATION_YOUNG_KRAKEN_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Huge monstrosity (titan), chaotic evil</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 16 (natural armor)</li>
+				<li><strong>Hit Points</strong> 207 (18d12 + 90)</li>
+				<li><strong>Speed</strong> 20 ft., swim 50 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>24 (+7)</td><td>11 (+0)</td><td>20 (+5)</td><td>19 (+4)</td><td>15 (+2)</td><td>17 (+3)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Saving Throws</strong> Str +12, Dex +5, Con +10, Int +9, Wis +7</li>
+				<li><strong>Damage Immunities</strong> lightning; bludgeoning, piercing, and slashing from nonmagical attacks</li>
+				<li><strong>Condition Immunities</strong> frightened, paralyzed</li>
+				<li><strong>Senses</strong> truesight 120 ft., passive Perception 14</li>
+				<li><strong>Languages</strong> understands Abyssal, Celestial, Infernal, and Primordial but can’t speak, telepathy 60 ft.</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 14 (11,500 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +5</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Amphibious.</em></strong> The kraken can breathe air and water.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> The kraken makes two tentacle attacks, each of which it can replace with one use of Fling.</li>
+				<li><strong><em>Bite.</em></strong> <em>Melee Weapon Attack:</em> +12 to hit, reach 5 ft., one target. <em>Hit:</em> 20 (3d8 + 7) piercing damage. If the target is a Medium or smaller creature grappled by the kraken, it is swallowed, and the grapple ends. While swallowed, it is blinded and restrained, has total cover against attacks and other effects outside the kraken, and takes 21 (6d6) acid damage at the start of each of the kraken’s turns. The kraken can hold one Medium or two smaller creatures at a time. If the kraken takes 35 damage or more on a single turn from a creature inside it, it must succeed on a DC 23 Constitution saving throw at the end of that turn or regurgitate all swallowed creatures, which fall prone within 10 feet of it. If the kraken dies, a swallowed creature is no longer restrained and can escape by using 10 feet of movement, exiting prone.</li>
+				<li><strong><em>Tentacle.</em></strong> <em>Melee Weapon Attack:</em> +12 to hit, reach 20 ft., one target. <em>Hit:</em> 17 (3d6 + 7) bludgeoning damage, and the target is grappled (escape DC 20). Until this grapple ends, the target is restrained. The kraken has ten tentacles, each of which can grapple one target.</li>
+				<li><strong><em>Fling.</em></strong> One Medium or smaller object held or creature grappled by the kraken is thrown up to 40 feet in a random direction and knocked prone. If it strikes a solid surface, it takes 3 (1d6) bludgeoning damage for every 10 feet it was thrown. If it is thrown at another creature, that creature must succeed on a DC 13 Dexterity saving throw or take the same damage and be knocked prone.</li>
+				<li><strong><em>Lightning Strike.</em></strong> One target the kraken can see within 90 feet makes a DC 18 Dexterity saving throw, taking 22 (4d10) lightning damage on a failure, or half as much damage on a success.</li>
+			</ul>
+			<p><em>Source: Locathah Rising, p. 21</em></p>
+		</description>
+		<setters>
+			<set name="size">Huge</set>
+			<set name="type">monstrosity (titan)</set>
+			<set name="alignment">chaotic evil</set>
+			<set name="ac">16 (natural armor)</set>
+			<set name="hp">207 (18d12 + 90)</set>
+			<set name="speed">20 ft., swim 50 ft.</set>
+			<set name="strength">24</set>
+			<set name="dexterity">11</set>
+			<set name="constitution">20</set>
+			<set name="intelligence">19</set>
+			<set name="wisdom">15</set>
+			<set name="charisma">17</set>
+			<set name="saves">Str +12, Dex +5, Con +10, Int +9, Wis +7</set>
+			<set name="immunities">lightning; bludgeoning, piercing, and slashing from nonmagical attacks</set>
+			<set name="conditionImmunities">frightened, paralyzed</set>
+			<set name="senses">truesight 120 ft., passive Perception 14</set>
+			<set name="languages">understands Abyssal, Celestial, Infernal, and Primordial but can’t speak, telepathy 60 ft.</set>
+			<set name="challenge">14</set>
+			<set name="proficiency">5</set>
+		</setters>
+	</element>
+</elements>

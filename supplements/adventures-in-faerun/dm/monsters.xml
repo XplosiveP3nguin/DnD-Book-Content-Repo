@@ -1,0 +1,2542 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Monsters</name>
+		<description>Stat blocks from Forgotten Realms: Adventures in Faerûn.</description>
+		<update version="0.0.1">
+			<file name="monsters.xml" url="https://raw.githubusercontent.com/XplosiveP3nguin/DnD-Build-Content-Repo/master/supplements/adventures-in-faerun/dm/monsters.xml" />
+		</update>
+	</info>
+
+	<element name="Domestic Wonder" type="Information" source="Forgotten Realms: Adventures in Faerûn" id="ID_FRAF_INFORMATION_DOMESTIC_WONDER_STATBLOCK">
+		<description>
+			<h4 style="margin-top:0px" />
+			<p style="margin-bottom:5px"><i>Medium Construct, Unaligned</i></p>
+			<ul class="unstyled mb">
+				<li style="margin-bottom:-1em"><b>AC</b> 9</li>
+				<li style="text-align:right; margin-top:-1em"><b>Initiative</b> −1 (9)</li>
+				<li><b>HP</b> 5 (1d8 + 1)</li>
+				<li><b>Speed</b> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:2px;margin-bottom:10px">
+				<tr style="font-size:8px"><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td></tr>
+				<tr><td><b>STR</b></td><td>13</td><td>+1</td><td>+1</td><td><b>DEX</b></td><td>8</td><td>−1</td><td>−1</td><td><b>CON</b></td><td>13</td><td>+1</td><td>+1</td></tr>
+				<tr><td><b>INT</b></td><td>3</td><td>−4</td><td>−4</td><td><b>WIS</b></td><td>8</td><td>−1</td><td>−1</td><td><b>CHA</b></td><td>1</td><td>−5</td><td>−5</td></tr>
+			</table>
+			<ul class="unstyled mb">
+				<li><b>Immunities</b> Poison; Exhaustion, Poisoned</li>
+				<li><b>Senses</b> Passive Perception 9</li>
+				<li><b>Languages</b> Understands Common but can’t speak</li>
+				<li><b>CR</b> 0 (XP 0; PB +2)</li>
+			</ul>
+			<h4 style="margin-top:5px">Traits</h4>
+				<p><b><i>Mechanical Determination.</i></b> When damage reduces the wonder to 0 Hit Points, it makes a Constitution save (DC 5 plus the damage taken) and drops to 1 Hit Point instead on a success. Lightning damage and Critical Hits allow no save.</p>
+				<p><b><i>Wind-Up Operation.</i></b> The wonder has the Unconscious condition until a creature winds it with its own key for 1 minute. It then runs for 10 days, or until a creature takes a Utilize action to stop it with the key.</p>
+			<p><i>Source: Forgotten Realms: Adventures in Faerûn, p. 245</i></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">Construct</set>
+			<set name="alignment">Unaligned</set>
+			<set name="ac">9</set>
+			<set name="initiative">-1</set>
+			<set name="hp">5 (1d8 + 1)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">13</set>
+			<set name="dexterity">8</set>
+			<set name="constitution">13</set>
+			<set name="intelligence">3</set>
+			<set name="wisdom">8</set>
+			<set name="charisma">1</set>
+			<set name="immunities">Poison; Exhaustion, Poisoned</set>
+			<set name="senses">Passive Perception 9</set>
+			<set name="languages">Understands Common but can’t speak</set>
+			<set name="challenge">0</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Flying Wonder" type="Information" source="Forgotten Realms: Adventures in Faerûn" id="ID_FRAF_INFORMATION_FLYING_WONDER_STATBLOCK">
+		<description>
+			<h4 style="margin-top:0px" />
+			<p style="margin-bottom:5px"><i>Tiny Construct, Unaligned</i></p>
+			<ul class="unstyled mb">
+				<li style="margin-bottom:-1em"><b>AC</b> 12</li>
+				<li style="text-align:right; margin-top:-1em"><b>Initiative</b> +2 (12)</li>
+				<li><b>HP</b> 2 (1d4)</li>
+				<li><b>Speed</b> 5 ft., Fly 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:2px;margin-bottom:10px">
+				<tr style="font-size:8px"><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td></tr>
+				<tr><td><b>STR</b></td><td>2</td><td>−4</td><td>−4</td><td><b>DEX</b></td><td>15</td><td>+2</td><td>+2</td><td><b>CON</b></td><td>10</td><td>+0</td><td>+0</td></tr>
+				<tr><td><b>INT</b></td><td>3</td><td>−4</td><td>−4</td><td><b>WIS</b></td><td>10</td><td>+0</td><td>+0</td><td><b>CHA</b></td><td>1</td><td>−5</td><td>−5</td></tr>
+			</table>
+			<ul class="unstyled mb">
+				<li><b>Immunities</b> Poison; Exhaustion, Poisoned</li>
+				<li><b>Senses</b> Blindsight 60 ft.; Passive Perception 10</li>
+				<li><b>Languages</b> Understands Common but can’t speak</li>
+				<li><b>CR</b> 0 (XP 0; PB +2)</li>
+			</ul>
+			<h4 style="margin-top:5px">Traits</h4>
+				<p><b><i>Increased Carrying Capacity.</i></b> The wonder can carry up to 100 pounds.</p>
+				<p><b><i>Wind-Up Operation.</i></b> The wonder has the Unconscious condition until a creature winds it with its own key for 1 minute. It then runs for 24 hours, or until a creature takes a Utilize action to stop it with the key.</p>
+			<h4 style="margin-top:5px">Bonus Actions</h4>
+				<p><b><i>Chime.</i></b> The wonder plays a cheerful, ticking tune. Until the start of its next turn, one ally it can see within 60 feet has Advantage on the next ability check it makes with a Musical Instrument or Tinker’s Tools.</p>
+				<p><b><i>Sprint.</i></b> The wonder takes the Dash action.</p>
+			<p><i>Source: Forgotten Realms: Adventures in Faerûn, p. 246</i></p>
+		</description>
+		<setters>
+			<set name="size">Tiny</set>
+			<set name="type">Construct</set>
+			<set name="alignment">Unaligned</set>
+			<set name="ac">12</set>
+			<set name="initiative">+2</set>
+			<set name="hp">2 (1d4)</set>
+			<set name="speed">5 ft., Fly 30 ft.</set>
+			<set name="strength">2</set>
+			<set name="dexterity">15</set>
+			<set name="constitution">10</set>
+			<set name="intelligence">3</set>
+			<set name="wisdom">10</set>
+			<set name="charisma">1</set>
+			<set name="immunities">Poison; Exhaustion, Poisoned</set>
+			<set name="senses">Blindsight 60 ft.; Passive Perception 10</set>
+			<set name="languages">Understands Common but can’t speak</set>
+			<set name="challenge">0</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Aranea" type="Information" source="Forgotten Realms: Adventures in Faerûn" id="ID_FRAF_INFORMATION_ARANEA_STATBLOCK">
+		<description>
+			<h4 style="margin-top:0px" />
+			<p style="margin-bottom:5px"><i>Medium Monstrosity, Neutral</i></p>
+			<ul class="unstyled mb">
+				<li style="margin-bottom:-1em"><b>AC</b> 14</li>
+				<li style="text-align:right; margin-top:-1em"><b>Initiative</b> +3 (13)</li>
+				<li><b>HP</b> 66 (12d8 + 12)</li>
+				<li><b>Speed</b> 30 ft., Climb 30 ft. (spider or hybrid form only)</li>
+			</ul>
+			<table style="text-align:center;margin-top:2px;margin-bottom:10px">
+				<tr style="font-size:8px"><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td></tr>
+				<tr><td><b>STR</b></td><td>10</td><td>+0</td><td>+0</td><td><b>DEX</b></td><td>17</td><td>+3</td><td>+3</td><td><b>CON</b></td><td>12</td><td>+1</td><td>+1</td></tr>
+				<tr><td><b>INT</b></td><td>12</td><td>+1</td><td>+1</td><td><b>WIS</b></td><td>10</td><td>+0</td><td>+0</td><td><b>CHA</b></td><td>15</td><td>+2</td><td>+2</td></tr>
+			</table>
+			<ul class="unstyled mb">
+				<li><b>Skills</b> Perception +2, Stealth +5</li>
+				<li><b>Gear</b> Sling</li>
+				<li><b>Senses</b> Darkvision 60 ft.; Passive Perception 12</li>
+				<li><b>Languages</b> Common</li>
+				<li><b>CR</b> 2 (XP 450; PB +2)</li>
+			</ul>
+			<h4 style="margin-top:5px">Traits</h4>
+				<p><b><i>Spider Climb (Hybrid or Spider Form Only).</i></b> The aranea can climb difficult surfaces, including along ceilings, without needing to make an ability check.</p>
+				<p><b><i>Web Walker.</i></b> Webs don’t restrict the aranea’s movement, and it knows the location of any other creature touching the same web.</p>
+			<h4 style="margin-top:5px">Actions</h4>
+				<p><b><i>Multiattack.</i></b> The aranea makes two attacks, using Bite, Slam, or Sling in any combination.</p>
+				<p><b><i>Bite (Hybrid or Spider Form Only).</i></b> <i>Melee Attack Roll:</i> +5, reach 5 ft. <i>Hit:</i> 6 (1d6 + 3) Piercing damage plus 2 (1d4) Poison damage.</p>
+				<p><b><i>Slam.</i></b> <i>Melee Attack Roll:</i> +5, reach 5 ft. <i>Hit:</i> 7 (1d8 + 3) Bludgeoning damage.</p>
+				<p><b><i>Sling (Humanoid or Hybrid Form Only).</i></b> <i>Ranged Attack Roll:</i> +5, range 30/120 ft. <i>Hit:</i> 8 (2d4 + 3) Bludgeoning damage.</p>
+				<p><b><i>Spellcasting.</i></b> The aranea casts one of the following spells, requiring no Material components and using Charisma as the spellcasting ability (spell save DC 12):</p>
+				<p style="text-indent: -1em; margin-left: 1em; margin-top: 0px; margin-bottom:-15px"><b>At Will: </b><i>Friends, Silent Image</i></p>
+				<p style="text-indent: -1em; margin-left: 1em"><b>1/Day: </b><i>Hold Person</i></p>
+			<h4 style="margin-top:5px">Bonus Actions</h4>
+				<p><b><i>Shape-Shift.</i></b> The aranea shape-shifts into a Humanoid or a humanoid-spider hybrid, or returns to its true form, a spider. Its game statistics are the same in each form except where noted. Equipment it is wearing or carrying isn’t transformed.</p>
+			<p><b>Habitat:</b> Forest, Swamp; <b>Treasure:</b> Individual</p>
+			<p><i>Source: Forgotten Realms: Adventures in Faerûn, p. 250</i></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">Monstrosity</set>
+			<set name="alignment">Neutral</set>
+			<set name="ac">14</set>
+			<set name="initiative">+3</set>
+			<set name="hp">66 (12d8 + 12)</set>
+			<set name="speed">30 ft., Climb 30 ft. (spider or hybrid form only)</set>
+			<set name="strength">10</set>
+			<set name="dexterity">17</set>
+			<set name="constitution">12</set>
+			<set name="intelligence">12</set>
+			<set name="wisdom">10</set>
+			<set name="charisma">15</set>
+			<set name="skills">Perception +2, Stealth +5</set>
+			<set name="gear">Sling</set>
+			<set name="senses">Darkvision 60 ft.; Passive Perception 12</set>
+			<set name="languages">Common</set>
+			<set name="challenge">2</set>
+			<set name="proficiency">2</set>
+			<set name="habitat">Forest, Swamp</set>
+			<set name="treasure">Individual</set>
+		</setters>
+	</element>
+
+	<element name="Beast of Malar" type="Information" source="Forgotten Realms: Adventures in Faerûn" id="ID_FRAF_INFORMATION_BEAST_OF_MALAR_STATBLOCK">
+		<description>
+			<h4 style="margin-top:0px" />
+			<p style="margin-bottom:5px"><i>Medium Monstrosity, Chaotic Evil</i></p>
+			<ul class="unstyled mb">
+				<li style="margin-bottom:-1em"><b>AC</b> 17</li>
+				<li style="text-align:right; margin-top:-1em"><b>Initiative</b> +7 (17)</li>
+				<li><b>HP</b> 168 (16d8 + 96)</li>
+				<li><b>Speed</b> 50 ft., Burrow 40 ft. (land form only), Fly 60 ft. (sky form only), Swim 40 ft. (sea form only)</li>
+			</ul>
+			<table style="text-align:center;margin-top:2px;margin-bottom:10px">
+				<tr style="font-size:8px"><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td></tr>
+				<tr><td><b>STR</b></td><td>21</td><td>+5</td><td>+9</td><td><b>DEX</b></td><td>16</td><td>+3</td><td>+3</td><td><b>CON</b></td><td>23</td><td>+6</td><td>+6</td></tr>
+				<tr><td><b>INT</b></td><td>10</td><td>+0</td><td>+0</td><td><b>WIS</b></td><td>14</td><td>+2</td><td>+2</td><td><b>CHA</b></td><td>12</td><td>+1</td><td>+1</td></tr>
+			</table>
+			<ul class="unstyled mb">
+				<li><b>Skills</b> Perception +10, Stealth +7</li>
+				<li><b>Immunities</b> Charmed, Frightened</li>
+				<li><b>Senses</b> Darkvision 60 ft.; Passive Perception 20</li>
+				<li><b>Languages</b> Understands Common but can’t speak</li>
+				<li><b>CR</b> 11 (XP 7,200; PB +4)</li>
+			</ul>
+			<h4 style="margin-top:5px">Traits</h4>
+				<p><b><i>Amphibious (Sea Form Only).</i></b> The beast can breathe air and water.</p>
+				<p><b><i>Divine Immortality.</i></b> If the beast dies, it revives in a new body after 1d10 days with all its Hit Points, in a place Malar chooses.</p>
+				<p><b><i>Legendary Resistance (3/Day).</i></b> If the beast fails a saving throw, it can choose to succeed instead.</p>
+				<p><b><i>Magic Resistance.</i></b> The beast has Advantage on saving throws against spells and other magical effects.</p>
+				<p><b><i>Regeneration.</i></b> The beast regains 20 Hit Points at the start of its turn, but not on its next turn after taking Radiant damage or damage from a Critical Hit. It dies only if it starts its turn with 0 Hit Points and doesn’t regenerate.</p>
+			<h4 style="margin-top:5px">Actions</h4>
+				<p><b><i>Multiattack.</i></b> The beast makes three attacks, using Bite or Claws in any combination.</p>
+				<p><b><i>Bite.</i></b> <i>Melee Attack Roll:</i> +9, reach 5 ft. <i>Hit:</i> 23 (4d8 + 5) Piercing damage.</p>
+				<p><b><i>Claws (Land or Sky Form Only).</i></b> <i>Melee Attack Roll:</i> +9, reach 5 ft. <i>Hit:</i> 18 (3d8 + 5) Slashing damage. If the target is Large or smaller, it has the Prone condition.</p>
+			<h4 style="margin-top:5px">Bonus Actions</h4>
+				<p><b><i>Recuperative Shape-Shift.</i></b> The beast shape-shifts into its land, sea, or sky form and regains 9 (2d8) Hit Points. Its game statistics are the same in each form except where noted. Equipment it is wearing or carrying isn’t transformed.</p>
+			<p><b>Habitat:</b> Coastal, Forest, Hill; <b>Treasure:</b> None</p>
+			<p><i>Source: Forgotten Realms: Adventures in Faerûn, p. 251</i></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">Monstrosity</set>
+			<set name="alignment">Chaotic Evil</set>
+			<set name="ac">17</set>
+			<set name="initiative">+7</set>
+			<set name="hp">168 (16d8 + 96)</set>
+			<set name="speed">50 ft., Burrow 40 ft. (land form only), Fly 60 ft. (sky form only), Swim 40 ft. (sea form only)</set>
+			<set name="strength">21</set>
+			<set name="dexterity">16</set>
+			<set name="constitution">23</set>
+			<set name="intelligence">10</set>
+			<set name="wisdom">14</set>
+			<set name="charisma">12</set>
+			<set name="saves">Str +9</set>
+			<set name="skills">Perception +10, Stealth +7</set>
+			<set name="immunities">Charmed, Frightened</set>
+			<set name="senses">Darkvision 60 ft.; Passive Perception 20</set>
+			<set name="languages">Understands Common but can’t speak</set>
+			<set name="challenge">11</set>
+			<set name="proficiency">4</set>
+			<set name="habitat">Coastal, Forest, Hill</set>
+			<set name="treasure">None</set>
+		</setters>
+	</element>
+
+	<element name="Biha Babir" type="Information" source="Forgotten Realms: Adventures in Faerûn" id="ID_FRAF_INFORMATION_BIHA_BABIR_STATBLOCK">
+		<description>
+			<h4 style="margin-top:0px" />
+			<p style="margin-bottom:5px"><i>Large Elemental (Genie), Lawful Evil</i></p>
+			<ul class="unstyled mb">
+				<li style="margin-bottom:-1em"><b>AC</b> 17</li>
+				<li style="text-align:right; margin-top:-1em"><b>Initiative</b> +9 (19)</li>
+				<li><b>HP</b> 229 (17d10 + 136)</li>
+				<li><b>Speed</b> 30 ft., Fly 60 ft., Swim 90 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:2px;margin-bottom:10px">
+				<tr style="font-size:8px"><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td></tr>
+				<tr><td><b>STR</b></td><td>22</td><td>+6</td><td>+6</td><td><b>DEX</b></td><td>12</td><td>+1</td><td>+5</td><td><b>CON</b></td><td>26</td><td>+8</td><td>+8</td></tr>
+				<tr><td><b>INT</b></td><td>18</td><td>+4</td><td>+4</td><td><b>WIS</b></td><td>17</td><td>+3</td><td>+7</td><td><b>CHA</b></td><td>20</td><td>+5</td><td>+9</td></tr>
+			</table>
+			<ul class="unstyled mb">
+				<li><b>Skills</b> Deception +9, Insight +7, Perception +7, Stealth +5</li>
+				<li><b>Resistances</b> Acid, Cold, Lightning</li>
+				<li><b>Senses</b> Blindsight 30 ft., Darkvision 120 ft.; Passive Perception 17</li>
+				<li><b>Languages</b> Common, Primordial (Aquan)</li>
+				<li><b>CR</b> 12 (XP 8,400; PB +4)</li>
+			</ul>
+			<h4 style="margin-top:5px">Traits</h4>
+				<p><b><i>Amphibious.</i></b> Biha Babir can breathe air and water.</p>
+				<p><b><i>Elemental Restoration.</i></b> If Biha Babir dies outside the Elemental Plane of Water, she revives there in a new body in 1d4 days with all her Hit Points.</p>
+				<p><b><i>Legendary Resistance (3/Day).</i></b> If Biha Babir fails a saving throw, she can choose to succeed instead.</p>
+				<p><b><i>Wishes.</i></b> Biha Babir knows <i>Wish</i> but can cast it only for a creature that isn’t a genie and that expresses a wish she can understand. She doesn’t suffer the spell’s stress. After casting it three times, she can’t do so again for 365 days.</p>
+			<h4 style="margin-top:5px">Actions</h4>
+				<p><b><i>Multiattack.</i></b> Biha Babir makes two Marine Burst attacks. She can replace one of these attacks with a Tail attack.</p>
+				<p><b><i>Marine Burst.</i></b> <i>Melee or Ranged Attack Roll:</i> +10, reach 5 ft. or range 60 ft. <i>Hit:</i> 17 (2d10 + 6) Cold damage.</p>
+				<p><b><i>Tail (Marid Form Only).</i></b> <i>Melee Attack Roll:</i> +10, reach 15 ft. <i>Hit:</i> 13 (2d6 + 6) Bludgeoning damage. If the target is Huge or smaller, it has the Prone condition.</p>
+				<p><b><i>Spellcasting.</i></b> Biha Babir casts one of the following spells, requiring no Material components and using Charisma as the spellcasting ability (spell save DC 17):</p>
+				<p style="text-indent: -1em; margin-left: 1em; margin-top: 0px; margin-bottom:-15px"><b>At Will: </b><i>Create or Destroy Water, Detect Magic, Major Image</i></p>
+				<p style="text-indent: -1em; margin-left: 1em; margin-bottom:-15px"><b>2/Day Each: </b><i>Control Water (Flood, Part Water, or Redirect Flow only), Dispel Magic, Invisibility</i></p>
+				<p style="text-indent: -1em; margin-left: 1em"><b>1/Day Each: </b><i>Control Weather, Plane Shift</i></p>
+			<h4 style="margin-top:5px">Bonus Actions</h4>
+				<p><b><i>Fluid Form.</i></b> Biha Babir shape-shifts into the likeness of a Medium or smaller Beast or Humanoid, or returns to her true form, a marid. Apart from size, her game statistics stay the same.</p>
+			<h4 style="margin-top:5px">Legendary Actions</h4>
+				<p class="flavor" style="margin-bottom: 5px">Legendary Action Uses: 3. Immediately after another creature’s turn, Biha Babir can expend a use to take one of the following actions. Biha Babir regains all expended uses at the start of each of her turns.</p>
+				<p><b><i>Misty Burst.</i></b> Biha Babir teleports up to 30 feet to an unoccupied space she can see and makes one Marine Burst attack.</p>
+				<p><b><i>Whirlpool.</i></b> <i>Strength Saving Throw:</i> DC 18, each creature in a 30-foot Emanation originating from Biha Babir. <i>Failure:</i> 10 (3d6) Force damage, and the target is pulled 15 feet straight toward her. <i>Success:</i> Half damage only. <i>Failure or Success:</i> Biha Babir can’t take this action again until the start of her next turn.</p>
+			<p><i>Source: Forgotten Realms: Adventures in Faerûn, p. 253</i></p>
+		</description>
+		<setters>
+			<set name="size">Large</set>
+			<set name="type">Elemental (Genie)</set>
+			<set name="alignment">Lawful Evil</set>
+			<set name="ac">17</set>
+			<set name="initiative">+9</set>
+			<set name="hp">229 (17d10 + 136)</set>
+			<set name="speed">30 ft., Fly 60 ft., Swim 90 ft.</set>
+			<set name="strength">22</set>
+			<set name="dexterity">12</set>
+			<set name="constitution">26</set>
+			<set name="intelligence">18</set>
+			<set name="wisdom">17</set>
+			<set name="charisma">20</set>
+			<set name="saves">Dex +5, Wis +7, Cha +9</set>
+			<set name="skills">Deception +9, Insight +7, Perception +7, Stealth +5</set>
+			<set name="resistances">Acid, Cold, Lightning</set>
+			<set name="senses">Blindsight 30 ft., Darkvision 120 ft.; Passive Perception 17</set>
+			<set name="languages">Common, Primordial (Aquan)</set>
+			<set name="challenge">12</set>
+			<set name="proficiency">4</set>
+		</setters>
+	</element>
+
+	<element name="Cultist of Bane" type="Information" source="Forgotten Realms: Adventures in Faerûn" id="ID_FRAF_INFORMATION_CULTIST_OF_BANE_STATBLOCK">
+		<description>
+			<h4 style="margin-top:0px" />
+			<p style="margin-bottom:5px"><i>Medium or Small Humanoid, Neutral Evil</i></p>
+			<ul class="unstyled mb">
+				<li style="margin-bottom:-1em"><b>AC</b> 16</li>
+				<li style="text-align:right; margin-top:-1em"><b>Initiative</b> +6 (16)</li>
+				<li><b>HP</b> 142 (19d8 + 57)</li>
+				<li><b>Speed</b> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:2px;margin-bottom:10px">
+				<tr style="font-size:8px"><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td></tr>
+				<tr><td><b>STR</b></td><td>18</td><td>+4</td><td>+4</td><td><b>DEX</b></td><td>14</td><td>+2</td><td>+2</td><td><b>CON</b></td><td>16</td><td>+3</td><td>+7</td></tr>
+				<tr><td><b>INT</b></td><td>13</td><td>+1</td><td>+1</td><td><b>WIS</b></td><td>19</td><td>+4</td><td>+8</td><td><b>CHA</b></td><td>15</td><td>+2</td><td>+6</td></tr>
+			</table>
+			<ul class="unstyled mb">
+				<li><b>Skills</b> Intimidation +6, Perception +8</li>
+				<li><b>Gear</b> Breastplate, Holy Symbol</li>
+				<li><b>Senses</b> Passive Perception 18</li>
+				<li><b>Languages</b> Common</li>
+				<li><b>CR</b> 9 (XP 5,000; PB +4)</li>
+			</ul>
+			<h4 style="margin-top:5px">Traits</h4>
+				<p><b><i>Determined Survivor.</i></b> The cultist regains 10 Hit Points at the start of each of its turns if it is Bloodied and has at least 1 Hit Point.</p>
+			<h4 style="margin-top:5px">Actions</h4>
+				<p><b><i>Multiattack.</i></b> The cultist makes three attacks, using Gauntlet or Oppressive Burst in any combination. It can replace one attack with a use of Spellcasting to cast <i>Dominate Person</i>, if available.</p>
+				<p><b><i>Gauntlet.</i></b> <i>Melee Attack Roll:</i> +8, reach 5 ft. <i>Hit:</i> 17 (3d8 + 4) Bludgeoning damage.</p>
+				<p><b><i>Oppressive Burst.</i></b> <i>Ranged Attack Roll:</i> +8, range 120 ft. <i>Hit:</i> 16 (2d10 + 5) Psychic damage, and the target can’t take Reactions until the start of the cultist’s next turn.</p>
+				<p><b><i>Spellcasting.</i></b> The cultist casts one of the following spells, using Wisdom as the spellcasting ability (spell save DC 16):</p>
+				<p style="text-indent: -1em; margin-left: 1em; margin-top: 0px; margin-bottom:-15px"><b>2/Day Each: </b><i>Calm Emotions, Detect Thoughts</i></p>
+				<p style="text-indent: -1em; margin-left: 1em"><b>1/Day: </b><i>Dominate Person</i></p>
+			<h4 style="margin-top:5px">Reactions</h4>
+				<p><b><i>Counterattack.</i></b> <i>Trigger:</i> The cultist is hit by an attack roll. <i>Response:</i> The cultist makes one Gauntlet or Oppressive Burst attack against the triggering creature.</p>
+			<p><b>Habitat:</b> Urban; <b>Treasure:</b> Individual, Relics</p>
+			<p><i>Source: Forgotten Realms: Adventures in Faerûn, p. 254</i></p>
+		</description>
+		<setters>
+			<set name="size">Medium or Small</set>
+			<set name="type">Humanoid</set>
+			<set name="alignment">Neutral Evil</set>
+			<set name="ac">16</set>
+			<set name="initiative">+6</set>
+			<set name="hp">142 (19d8 + 57)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">18</set>
+			<set name="dexterity">14</set>
+			<set name="constitution">16</set>
+			<set name="intelligence">13</set>
+			<set name="wisdom">19</set>
+			<set name="charisma">15</set>
+			<set name="saves">Con +7, Wis +8, Cha +6</set>
+			<set name="skills">Intimidation +6, Perception +8</set>
+			<set name="gear">Breastplate, Holy Symbol</set>
+			<set name="senses">Passive Perception 18</set>
+			<set name="languages">Common</set>
+			<set name="challenge">9</set>
+			<set name="proficiency">4</set>
+			<set name="habitat">Urban</set>
+			<set name="treasure">Individual, Relics</set>
+		</setters>
+	</element>
+
+	<element name="Cultist of Bhaal" type="Information" source="Forgotten Realms: Adventures in Faerûn" id="ID_FRAF_INFORMATION_CULTIST_OF_BHAAL_STATBLOCK">
+		<description>
+			<h4 style="margin-top:0px" />
+			<p style="margin-bottom:5px"><i>Medium or Small Humanoid, Neutral Evil</i></p>
+			<ul class="unstyled mb">
+				<li style="margin-bottom:-1em"><b>AC</b> 16</li>
+				<li style="text-align:right; margin-top:-1em"><b>Initiative</b> +7 (17)</li>
+				<li><b>HP</b> 144 (17d8 + 68)</li>
+				<li><b>Speed</b> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:2px;margin-bottom:10px">
+				<tr style="font-size:8px"><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td></tr>
+				<tr><td><b>STR</b></td><td>13</td><td>+1</td><td>+1</td><td><b>DEX</b></td><td>19</td><td>+4</td><td>+7</td><td><b>CON</b></td><td>18</td><td>+4</td><td>+4</td></tr>
+				<tr><td><b>INT</b></td><td>15</td><td>+2</td><td>+5</td><td><b>WIS</b></td><td>17</td><td>+3</td><td>+3</td><td><b>CHA</b></td><td>14</td><td>+2</td><td>+2</td></tr>
+			</table>
+			<ul class="unstyled mb">
+				<li><b>Skills</b> Perception +6, Stealth +7</li>
+				<li><b>Gear</b> Holy Symbol, Studded Leather Armor</li>
+				<li><b>Senses</b> Darkvision 60 ft.; Passive Perception 16</li>
+				<li><b>Languages</b> Common</li>
+				<li><b>CR</b> 7 (XP 2,900; PB +3)</li>
+			</ul>
+			<h4 style="margin-top:5px">Traits</h4>
+				<p><b><i>Blood-Soaked Resolve.</i></b> While Bloodied, the cultist has Advantage on saving throws.</p>
+			<h4 style="margin-top:5px">Actions</h4>
+				<p><b><i>Multiattack.</i></b> The cultist makes three Cursed Blade attacks. It can replace one of these attacks with a use of Spellcasting.</p>
+				<p><b><i>Cursed Blade.</i></b> <i>Melee or Ranged Attack Roll:</i> +7 (with Advantage if the target is missing any Hit Points), reach 5 ft. or range 20/80 ft. <i>Hit:</i> 14 (3d6 + 4) Slashing damage. <i>Hit or Miss:</i> The blade returns to the cultist’s hand after a ranged attack.</p>
+				<p><b><i>Spellcasting.</i></b> The cultist casts one of the following spells, using Wisdom as the spellcasting ability (spell save DC 14):</p>
+				<p style="text-indent: -1em; margin-left: 1em; margin-top: 0px; margin-bottom:-15px"><b>2/Day: </b><i>Mind Spike</i></p>
+				<p style="text-indent: -1em; margin-left: 1em"><b>1/Day Each: </b><i>Dimension Door, Mislead</i></p>
+			<p><b>Habitat:</b> Urban; <b>Treasure:</b> Individual, Relics</p>
+			<p><i>Source: Forgotten Realms: Adventures in Faerûn, p. 255</i></p>
+		</description>
+		<setters>
+			<set name="size">Medium or Small</set>
+			<set name="type">Humanoid</set>
+			<set name="alignment">Neutral Evil</set>
+			<set name="ac">16</set>
+			<set name="initiative">+7</set>
+			<set name="hp">144 (17d8 + 68)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">13</set>
+			<set name="dexterity">19</set>
+			<set name="constitution">18</set>
+			<set name="intelligence">15</set>
+			<set name="wisdom">17</set>
+			<set name="charisma">14</set>
+			<set name="saves">Dex +7, Int +5</set>
+			<set name="skills">Perception +6, Stealth +7</set>
+			<set name="gear">Holy Symbol, Studded Leather Armor</set>
+			<set name="senses">Darkvision 60 ft.; Passive Perception 16</set>
+			<set name="languages">Common</set>
+			<set name="challenge">7</set>
+			<set name="proficiency">3</set>
+			<set name="habitat">Urban</set>
+			<set name="treasure">Individual, Relics</set>
+		</setters>
+	</element>
+
+	<element name="Cultist of Myrkul" type="Information" source="Forgotten Realms: Adventures in Faerûn" id="ID_FRAF_INFORMATION_CULTIST_OF_MYRKUL_STATBLOCK">
+		<description>
+			<h4 style="margin-top:0px" />
+			<p style="margin-bottom:5px"><i>Medium or Small Humanoid, Neutral Evil</i></p>
+			<ul class="unstyled mb">
+				<li style="margin-bottom:-1em"><b>AC</b> 16</li>
+				<li style="text-align:right; margin-top:-1em"><b>Initiative</b> +6 (16)</li>
+				<li><b>HP</b> 204 (24d8 + 96)</li>
+				<li><b>Speed</b> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:2px;margin-bottom:10px">
+				<tr style="font-size:8px"><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td></tr>
+				<tr><td><b>STR</b></td><td>13</td><td>+1</td><td>+1</td><td><b>DEX</b></td><td>14</td><td>+2</td><td>+2</td><td><b>CON</b></td><td>18</td><td>+4</td><td>+8</td></tr>
+				<tr><td><b>INT</b></td><td>20</td><td>+5</td><td>+9</td><td><b>WIS</b></td><td>18</td><td>+4</td><td>+8</td><td><b>CHA</b></td><td>15</td><td>+2</td><td>+6</td></tr>
+			</table>
+			<ul class="unstyled mb">
+				<li><b>Skills</b> Arcana +9, Insight +8, Religion +9</li>
+				<li><b>Resistances</b> Necrotic</li>
+				<li><b>Gear</b> Breastplate, Holy Symbol</li>
+				<li><b>Senses</b> Darkvision 60 ft.; Passive Perception 14</li>
+				<li><b>Languages</b> Common</li>
+				<li><b>CR</b> 11 (XP 7,200; PB +4)</li>
+			</ul>
+			<h4 style="margin-top:5px">Traits</h4>
+				<p><b><i>Nearer to the Dead.</i></b> While Bloodied, the cultist has Immunity to the Frightened and Poisoned conditions.</p>
+			<h4 style="margin-top:5px">Actions</h4>
+				<p><b><i>Multiattack.</i></b> The cultist makes three Necrotic Burst attacks.</p>
+				<p><b><i>Necrotic Burst.</i></b> <i>Melee or Ranged Attack Roll:</i> +9, reach 5 ft. or range 120 ft. <i>Hit:</i> 27 (5d10) Necrotic damage, and the target can’t regain Hit Points until the end of the cultist’s next turn.</p>
+				<p><b><i>Spellcasting.</i></b> The cultist casts one of the following spells, using Intelligence as the spellcasting ability (spell save DC 17):</p>
+				<p style="text-indent: -1em; margin-left: 1em; margin-top: 0px; margin-bottom:-15px"><b>At Will: </b><i>Speak with Dead, Thaumaturgy</i></p>
+				<p style="text-indent: -1em; margin-left: 1em"><b>1/Day Each: </b><i>Animate Dead, Circle of Death</i></p>
+			<p><b>Habitat:</b> Urban; <b>Treasure:</b> Individual, Relics</p>
+			<p><i>Source: Forgotten Realms: Adventures in Faerûn, p. 255</i></p>
+		</description>
+		<setters>
+			<set name="size">Medium or Small</set>
+			<set name="type">Humanoid</set>
+			<set name="alignment">Neutral Evil</set>
+			<set name="ac">16</set>
+			<set name="initiative">+6</set>
+			<set name="hp">204 (24d8 + 96)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">13</set>
+			<set name="dexterity">14</set>
+			<set name="constitution">18</set>
+			<set name="intelligence">20</set>
+			<set name="wisdom">18</set>
+			<set name="charisma">15</set>
+			<set name="saves">Con +8, Int +9, Wis +8, Cha +6</set>
+			<set name="skills">Arcana +9, Insight +8, Religion +9</set>
+			<set name="resistances">Necrotic</set>
+			<set name="gear">Breastplate, Holy Symbol</set>
+			<set name="senses">Darkvision 60 ft.; Passive Perception 14</set>
+			<set name="languages">Common</set>
+			<set name="challenge">11</set>
+			<set name="proficiency">4</set>
+			<set name="habitat">Urban</set>
+			<set name="treasure">Individual, Relics</set>
+		</setters>
+	</element>
+
+	<element name="Dead Three Scion" type="Information" source="Forgotten Realms: Adventures in Faerûn" id="ID_FRAF_INFORMATION_DEAD_THREE_SCION_STATBLOCK">
+		<description>
+			<h4 style="margin-top:0px" />
+			<p style="margin-bottom:5px"><i>Medium or Small Humanoid, Neutral Evil</i></p>
+			<ul class="unstyled mb">
+				<li style="margin-bottom:-1em"><b>AC</b> 17</li>
+				<li style="text-align:right; margin-top:-1em"><b>Initiative</b> +7 (17)</li>
+				<li><b>HP</b> 221 (26d8 + 104)</li>
+				<li><b>Speed</b> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:2px;margin-bottom:10px">
+				<tr style="font-size:8px"><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td></tr>
+				<tr><td><b>STR</b></td><td>20</td><td>+5</td><td>+5</td><td><b>DEX</b></td><td>14</td><td>+2</td><td>+2</td><td><b>CON</b></td><td>19</td><td>+4</td><td>+9</td></tr>
+				<tr><td><b>INT</b></td><td>18</td><td>+4</td><td>+4</td><td><b>WIS</b></td><td>21</td><td>+5</td><td>+10</td><td><b>CHA</b></td><td>24</td><td>+7</td><td>+7</td></tr>
+			</table>
+			<ul class="unstyled mb">
+				<li><b>Skills</b> Arcana +9, Intimidation +12, Stealth +7</li>
+				<li><b>Immunities</b> Necrotic; Charmed, Frightened</li>
+				<li><b>Senses</b> Truesight 120 ft.; Passive Perception 15</li>
+				<li><b>Languages</b> Common</li>
+				<li><b>CR</b> 16 (XP 15,000; PB +5)</li>
+			</ul>
+			<h4 style="margin-top:5px">Traits</h4>
+				<p><b><i>Culling Aura.</i></b> <i>Constitution Saving Throw:</i> DC 20, each Bloodied creature in a 30-foot Emanation originating from the scion at the end of the scion’s turn. <i>Failure:</i> The target can’t regain Hit Points until the start of the scion’s next turn.</p>
+				<p><b><i>Legendary Resistance (3/Day).</i></b> If the scion fails a saving throw, it can choose to succeed instead.</p>
+				<p><b><i>Magic Resistance.</i></b> The scion has Advantage on saving throws against spells and other magical effects.</p>
+			<h4 style="margin-top:5px">Actions</h4>
+				<p><b><i>Multiattack.</i></b> The scion makes two attacks, using Death Touch or Mindwrack Bolt in any combination.</p>
+				<p><b><i>Death Touch.</i></b> <i>Melee Attack Roll:</i> +12, reach 5 ft. <i>Hit:</i> 25 (4d8 + 7) Necrotic damage.</p>
+				<p><b><i>Mindwrack Bolt.</i></b> <i>Ranged Attack Roll:</i> +12, range 120 ft. <i>Hit:</i> 21 (6d6) Psychic damage, and the target has the Poisoned condition until the start of the scion’s next turn.</p>
+				<p><b><i>Spellcasting.</i></b> The scion casts one of the following spells, requiring no Material components and using Charisma as the spellcasting ability (spell save DC 20):</p>
+				<p style="text-indent: -1em; margin-left: 1em; margin-top: 0px; margin-bottom:-15px"><b>At Will: </b><i>Detect Thoughts, Dispel Magic</i></p>
+				<p style="text-indent: -1em; margin-left: 1em; margin-bottom:-15px"><b>2/Day Each: </b><i>Dimension Door, Invisibility, Scrying</i></p>
+				<p style="text-indent: -1em; margin-left: 1em"><b>1/Day Each: </b><i>Circle of Death, Create Undead</i></p>
+			<h4 style="margin-top:5px">Legendary Actions</h4>
+				<p class="flavor" style="margin-bottom: 5px">Legendary Action Uses: 3. Immediately after another creature’s turn, the scion can expend a use to take one of the following actions. The scion regains all expended uses at the start of each of its turns.</p>
+				<p><b><i>Attack.</i></b> The scion makes one Death Touch or Mindwrack Bolt attack.</p>
+				<p><b><i>Command.</i></b> The scion casts <i>Command</i> (level 2 version), using the same spellcasting ability as Spellcasting. The scion can’t take this action again until the start of its next turn.</p>
+			<p><b>Habitat:</b> Underdark, Urban; <b>Treasure:</b> Relics</p>
+			<p><i>Source: Forgotten Realms: Adventures in Faerûn, p. 256</i></p>
+		</description>
+		<setters>
+			<set name="size">Medium or Small</set>
+			<set name="type">Humanoid</set>
+			<set name="alignment">Neutral Evil</set>
+			<set name="ac">17</set>
+			<set name="initiative">+7</set>
+			<set name="hp">221 (26d8 + 104)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">20</set>
+			<set name="dexterity">14</set>
+			<set name="constitution">19</set>
+			<set name="intelligence">18</set>
+			<set name="wisdom">21</set>
+			<set name="charisma">24</set>
+			<set name="saves">Con +9, Wis +10</set>
+			<set name="skills">Arcana +9, Intimidation +12, Stealth +7</set>
+			<set name="immunities">Necrotic; Charmed, Frightened</set>
+			<set name="senses">Truesight 120 ft.; Passive Perception 15</set>
+			<set name="languages">Common</set>
+			<set name="challenge">16</set>
+			<set name="proficiency">5</set>
+			<set name="habitat">Underdark, Urban</set>
+			<set name="treasure">Relics</set>
+		</setters>
+	</element>
+
+	<element name="Deep Dragon Wyrmling" type="Information" source="Forgotten Realms: Adventures in Faerûn" id="ID_FRAF_INFORMATION_DEEP_DRAGON_WYRMLING_STATBLOCK">
+		<description>
+			<h4 style="margin-top:0px" />
+			<p style="margin-bottom:5px"><i>Medium Dragon, Neutral Evil</i></p>
+			<ul class="unstyled mb">
+				<li style="margin-bottom:-1em"><b>AC</b> 15</li>
+				<li style="text-align:right; margin-top:-1em"><b>Initiative</b> +2 (12)</li>
+				<li><b>HP</b> 27 (5d8 + 5)</li>
+				<li><b>Speed</b> 30 ft., Burrow 15 ft., Fly 60 ft., Swim 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:2px;margin-bottom:10px">
+				<tr style="font-size:8px"><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td></tr>
+				<tr><td><b>STR</b></td><td>14</td><td>+2</td><td>+2</td><td><b>DEX</b></td><td>11</td><td>+0</td><td>+2</td><td><b>CON</b></td><td>12</td><td>+1</td><td>+1</td></tr>
+				<tr><td><b>INT</b></td><td>11</td><td>+0</td><td>+0</td><td><b>WIS</b></td><td>12</td><td>+1</td><td>+3</td><td><b>CHA</b></td><td>13</td><td>+1</td><td>+1</td></tr>
+			</table>
+			<ul class="unstyled mb">
+				<li><b>Skills</b> Perception +5, Stealth +4</li>
+				<li><b>Resistances</b> Poison, Psychic</li>
+				<li><b>Immunities</b> Charmed, Frightened, Poisoned</li>
+				<li><b>Senses</b> Blindsight 10 ft., Darkvision 60 ft.; Passive Perception 15</li>
+				<li><b>Languages</b> Draconic</li>
+				<li><b>CR</b> 1 (XP 200; PB +2)</li>
+			</ul>
+			<h4 style="margin-top:5px">Actions</h4>
+				<p><b><i>Rend.</i></b> <i>Melee Attack Roll:</i> +4, reach 5 ft. <i>Hit:</i> 6 (1d8 + 2) Slashing damage.</p>
+				<p><b><i>Nightmare Breath (Recharge 5–6).</i></b> <i>Wisdom Saving Throw:</i> DC 11, each creature in a 15-foot Cone. <i>Failure:</i> 7 (2d6) Psychic damage, and the target has the Frightened condition until the end of the dragon’s next turn. <i>Success:</i> Half damage only.</p>
+			<p><b>Habitat:</b> Underdark; <b>Treasure:</b> Arcana</p>
+			<p><i>Source: Forgotten Realms: Adventures in Faerûn, p. 257</i></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">Dragon</set>
+			<set name="alignment">Neutral Evil</set>
+			<set name="ac">15</set>
+			<set name="initiative">+2</set>
+			<set name="hp">27 (5d8 + 5)</set>
+			<set name="speed">30 ft., Burrow 15 ft., Fly 60 ft., Swim 30 ft.</set>
+			<set name="strength">14</set>
+			<set name="dexterity">11</set>
+			<set name="constitution">12</set>
+			<set name="intelligence">11</set>
+			<set name="wisdom">12</set>
+			<set name="charisma">13</set>
+			<set name="saves">Dex +2, Wis +3</set>
+			<set name="skills">Perception +5, Stealth +4</set>
+			<set name="resistances">Poison, Psychic</set>
+			<set name="immunities">Charmed, Frightened, Poisoned</set>
+			<set name="senses">Blindsight 10 ft., Darkvision 60 ft.; Passive Perception 15</set>
+			<set name="languages">Draconic</set>
+			<set name="challenge">1</set>
+			<set name="proficiency">2</set>
+			<set name="habitat">Underdark</set>
+			<set name="treasure">Arcana</set>
+		</setters>
+	</element>
+
+	<element name="Young Deep Dragon" type="Information" source="Forgotten Realms: Adventures in Faerûn" id="ID_FRAF_INFORMATION_YOUNG_DEEP_DRAGON_STATBLOCK">
+		<description>
+			<h4 style="margin-top:0px" />
+			<p style="margin-bottom:5px"><i>Large Dragon, Neutral Evil</i></p>
+			<ul class="unstyled mb">
+				<li style="margin-bottom:-1em"><b>AC</b> 16</li>
+				<li style="text-align:right; margin-top:-1em"><b>Initiative</b> +4 (14)</li>
+				<li><b>HP</b> 93 (11d10 + 33)</li>
+				<li><b>Speed</b> 40 ft., Burrow 20 ft., Fly 80 ft., Swim 40 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:2px;margin-bottom:10px">
+				<tr style="font-size:8px"><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td></tr>
+				<tr><td><b>STR</b></td><td>18</td><td>+4</td><td>+4</td><td><b>DEX</b></td><td>13</td><td>+1</td><td>+4</td><td><b>CON</b></td><td>16</td><td>+3</td><td>+3</td></tr>
+				<tr><td><b>INT</b></td><td>12</td><td>+1</td><td>+1</td><td><b>WIS</b></td><td>14</td><td>+2</td><td>+5</td><td><b>CHA</b></td><td>16</td><td>+3</td><td>+3</td></tr>
+			</table>
+			<ul class="unstyled mb">
+				<li><b>Skills</b> Perception +8, Stealth +7</li>
+				<li><b>Resistances</b> Poison, Psychic</li>
+				<li><b>Immunities</b> Charmed, Frightened, Poisoned</li>
+				<li><b>Senses</b> Blindsight 30 ft., Darkvision 150 ft.; Passive Perception 18</li>
+				<li><b>Languages</b> Common, Draconic, Undercommon</li>
+				<li><b>CR</b> 5 (XP 1,800; PB +3)</li>
+			</ul>
+			<h4 style="margin-top:5px">Actions</h4>
+				<p><b><i>Multiattack.</i></b> The dragon makes three Rend attacks.</p>
+				<p><b><i>Rend.</i></b> <i>Melee Attack Roll:</i> +7, reach 10 ft. <i>Hit:</i> 11 (2d6 + 4) Slashing damage plus 3 (1d6) Poison damage.</p>
+				<p><b><i>Nightmare Breath (Recharge 5–6).</i></b> <i>Wisdom Saving Throw:</i> DC 14, each creature in a 30-foot Cone. <i>Failure:</i> 22 (4d10) Psychic damage, and the target has the Frightened condition until the end of the dragon’s next turn. <i>Success:</i> Half damage only.</p>
+			<p><b>Habitat:</b> Underdark; <b>Treasure:</b> Arcana</p>
+			<p><i>Source: Forgotten Realms: Adventures in Faerûn, p. 257</i></p>
+		</description>
+		<setters>
+			<set name="size">Large</set>
+			<set name="type">Dragon</set>
+			<set name="alignment">Neutral Evil</set>
+			<set name="ac">16</set>
+			<set name="initiative">+4</set>
+			<set name="hp">93 (11d10 + 33)</set>
+			<set name="speed">40 ft., Burrow 20 ft., Fly 80 ft., Swim 40 ft.</set>
+			<set name="strength">18</set>
+			<set name="dexterity">13</set>
+			<set name="constitution">16</set>
+			<set name="intelligence">12</set>
+			<set name="wisdom">14</set>
+			<set name="charisma">16</set>
+			<set name="saves">Dex +4, Wis +5</set>
+			<set name="skills">Perception +8, Stealth +7</set>
+			<set name="resistances">Poison, Psychic</set>
+			<set name="immunities">Charmed, Frightened, Poisoned</set>
+			<set name="senses">Blindsight 30 ft., Darkvision 150 ft.; Passive Perception 18</set>
+			<set name="languages">Common, Draconic, Undercommon</set>
+			<set name="challenge">5</set>
+			<set name="proficiency">3</set>
+			<set name="habitat">Underdark</set>
+			<set name="treasure">Arcana</set>
+		</setters>
+	</element>
+
+	<element name="Adult Deep Dragon" type="Information" source="Forgotten Realms: Adventures in Faerûn" id="ID_FRAF_INFORMATION_ADULT_DEEP_DRAGON_STATBLOCK">
+		<description>
+			<h4 style="margin-top:0px" />
+			<p style="margin-bottom:5px"><i>Huge Dragon, Neutral Evil</i></p>
+			<ul class="unstyled mb">
+				<li style="margin-bottom:-1em"><b>AC</b> 17</li>
+				<li style="text-align:right; margin-top:-1em"><b>Initiative</b> +10 (20)</li>
+				<li><b>HP</b> 161 (17d12 + 51)</li>
+				<li><b>Speed</b> 40 ft., Burrow 30 ft., Fly 80 ft., Swim 40 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:2px;margin-bottom:10px">
+				<tr style="font-size:8px"><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td></tr>
+				<tr><td><b>STR</b></td><td>20</td><td>+5</td><td>+5</td><td><b>DEX</b></td><td>14</td><td>+2</td><td>+6</td><td><b>CON</b></td><td>17</td><td>+3</td><td>+3</td></tr>
+				<tr><td><b>INT</b></td><td>16</td><td>+3</td><td>+3</td><td><b>WIS</b></td><td>16</td><td>+3</td><td>+7</td><td><b>CHA</b></td><td>18</td><td>+4</td><td>+4</td></tr>
+			</table>
+			<ul class="unstyled mb">
+				<li><b>Skills</b> Perception +11, Stealth +10</li>
+				<li><b>Resistances</b> Poison, Psychic</li>
+				<li><b>Immunities</b> Charmed, Frightened, Poisoned</li>
+				<li><b>Senses</b> Blindsight 60 ft., Darkvision 150 ft.; Passive Perception 21</li>
+				<li><b>Languages</b> Common, Draconic, Undercommon</li>
+				<li><b>CR</b> 11 (XP 7,200, or 8,400 in lair; PB +4)</li>
+			</ul>
+			<h4 style="margin-top:5px">Traits</h4>
+				<p><b><i>Legendary Resistance (3/Day, or 4/Day in Lair).</i></b> If the dragon fails a saving throw, it can choose to succeed instead.</p>
+			<h4 style="margin-top:5px">Actions</h4>
+				<p><b><i>Multiattack.</i></b> The dragon makes three Rend attacks.</p>
+				<p><b><i>Rend.</i></b> <i>Melee Attack Roll:</i> +9, reach 10 ft. <i>Hit:</i> 14 (2d8 + 5) Slashing damage plus 5 (1d10) Poison damage.</p>
+				<p><b><i>Nightmare Breath (Recharge 5–6).</i></b> <i>Wisdom Saving Throw:</i> DC 15, each creature in a 30-foot Cone. <i>Failure:</i> 38 (7d10) Psychic damage, and the target has the Frightened condition until the end of the dragon’s next turn. <i>Success:</i> Half damage only.</p>
+			<h4 style="margin-top:5px">Bonus Actions</h4>
+				<p><b><i>Shape-Shift.</i></b> The dragon shape-shifts into a Small or Medium Beast or Humanoid, or returns to its true form. Its game statistics are the same in each form apart from size. Equipment it is wearing or carrying isn’t transformed.</p>
+			<h4 style="margin-top:5px">Legendary Actions</h4>
+				<p class="flavor" style="margin-bottom: 5px">Legendary Action Uses: 3 (4 in Lair). Immediately after another creature’s turn, the dragon can expend a use to take one of the following actions. The dragon regains all expended uses at the start of each of its turns.</p>
+				<p><b><i>Pounce.</i></b> The dragon moves up to half its Speed, and it makes one Rend attack.</p>
+				<p><b><i>Spore Salvo.</i></b> <i>Constitution Saving Throw:</i> DC 15, one creature the dragon can see within 30 feet. <i>Failure:</i> 13 (3d8) Poison damage, and the target has the Poisoned condition and repeats the save at the end of each of its turns, ending the effect on itself on a success. After 1 minute, it succeeds automatically. <i>Failure or Success:</i> The dragon can’t take this action again until the start of its next turn.</p>
+			<p><b>Habitat:</b> Underdark; <b>Treasure:</b> Arcana</p>
+			<p><i>Source: Forgotten Realms: Adventures in Faerûn, p. 258</i></p>
+		</description>
+		<setters>
+			<set name="size">Huge</set>
+			<set name="type">Dragon</set>
+			<set name="alignment">Neutral Evil</set>
+			<set name="ac">17</set>
+			<set name="initiative">+10</set>
+			<set name="hp">161 (17d12 + 51)</set>
+			<set name="speed">40 ft., Burrow 30 ft., Fly 80 ft., Swim 40 ft.</set>
+			<set name="strength">20</set>
+			<set name="dexterity">14</set>
+			<set name="constitution">17</set>
+			<set name="intelligence">16</set>
+			<set name="wisdom">16</set>
+			<set name="charisma">18</set>
+			<set name="saves">Dex +6, Wis +7</set>
+			<set name="skills">Perception +11, Stealth +10</set>
+			<set name="resistances">Poison, Psychic</set>
+			<set name="immunities">Charmed, Frightened, Poisoned</set>
+			<set name="senses">Blindsight 60 ft., Darkvision 150 ft.; Passive Perception 21</set>
+			<set name="languages">Common, Draconic, Undercommon</set>
+			<set name="challenge">11</set>
+			<set name="proficiency">4</set>
+			<set name="habitat">Underdark</set>
+			<set name="treasure">Arcana</set>
+		</setters>
+	</element>
+
+	<element name="Ancient Deep Dragon" type="Information" source="Forgotten Realms: Adventures in Faerûn" id="ID_FRAF_INFORMATION_ANCIENT_DEEP_DRAGON_STATBLOCK">
+		<description>
+			<h4 style="margin-top:0px" />
+			<p style="margin-bottom:5px"><i>Gargantuan Dragon, Neutral Evil</i></p>
+			<ul class="unstyled mb">
+				<li style="margin-bottom:-1em"><b>AC</b> 20</li>
+				<li style="text-align:right; margin-top:-1em"><b>Initiative</b> +15 (25)</li>
+				<li><b>HP</b> 247 (15d20 + 90)</li>
+				<li><b>Speed</b> 40 ft., Burrow 40 ft., Fly 80 ft., Swim 40 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:2px;margin-bottom:10px">
+				<tr style="font-size:8px"><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td></tr>
+				<tr><td><b>STR</b></td><td>23</td><td>+6</td><td>+6</td><td><b>DEX</b></td><td>16</td><td>+3</td><td>+9</td><td><b>CON</b></td><td>22</td><td>+6</td><td>+6</td></tr>
+				<tr><td><b>INT</b></td><td>19</td><td>+4</td><td>+4</td><td><b>WIS</b></td><td>18</td><td>+4</td><td>+10</td><td><b>CHA</b></td><td>21</td><td>+5</td><td>+5</td></tr>
+			</table>
+			<ul class="unstyled mb">
+				<li><b>Skills</b> Perception +16, Stealth +15</li>
+				<li><b>Resistances</b> Poison, Psychic</li>
+				<li><b>Immunities</b> Charmed, Frightened, Poisoned</li>
+				<li><b>Senses</b> Blindsight 60 ft., Darkvision 300 ft.; Passive Perception 26</li>
+				<li><b>Languages</b> Common, Draconic, Undercommon</li>
+				<li><b>CR</b> 18 (XP 20,000, or 22,000 in lair; PB +6)</li>
+			</ul>
+			<h4 style="margin-top:5px">Traits</h4>
+				<p><b><i>Legendary Resistance (4/Day, or 5/Day in Lair).</i></b> If the dragon fails a saving throw, it can choose to succeed instead.</p>
+			<h4 style="margin-top:5px">Actions</h4>
+				<p><b><i>Multiattack.</i></b> The dragon makes three Rend attacks.</p>
+				<p><b><i>Rend.</i></b> <i>Melee Attack Roll:</i> +12, reach 15 ft. <i>Hit:</i> 17 (2d10 + 6) Slashing damage plus 5 (1d10) Poison damage.</p>
+				<p><b><i>Nightmare Breath (Recharge 5–6).</i></b> <i>Wisdom Saving Throw:</i> DC 20, each creature in a 90-foot Cone. <i>Failure:</i> 44 (8d10) Psychic damage, and the target has the Frightened condition until the end of the dragon’s next turn. <i>Success:</i> Half damage only.</p>
+			<h4 style="margin-top:5px">Bonus Actions</h4>
+				<p><b><i>Shape-Shift.</i></b> The dragon shape-shifts into a Small or Medium Beast or Humanoid, or returns to its true form. Its game statistics are the same in each form apart from size. Equipment it is wearing or carrying isn’t transformed.</p>
+			<h4 style="margin-top:5px">Legendary Actions</h4>
+				<p class="flavor" style="margin-bottom: 5px">Legendary Action Uses: 3 (4 in Lair). Immediately after another creature’s turn, the dragon can expend a use to take one of the following actions. The dragon regains all expended uses at the start of each of its turns.</p>
+				<p><b><i>Pounce.</i></b> The dragon moves up to half its Speed, and it makes one Rend attack.</p>
+				<p><b><i>Spore Salvo.</i></b> <i>Constitution Saving Throw:</i> DC 20, one creature the dragon can see within 30 feet. <i>Failure:</i> 16 (3d10) Poison damage, and the target has the Poisoned condition and repeats the save at the end of each of its turns, ending the effect on itself on a success. After 1 minute, it succeeds automatically. <i>Failure or Success:</i> The dragon can’t take this action again until the start of its next turn.</p>
+			<p><b>Habitat:</b> Underdark; <b>Treasure:</b> Arcana</p>
+			<p><i>Source: Forgotten Realms: Adventures in Faerûn, p. 259</i></p>
+		</description>
+		<setters>
+			<set name="size">Gargantuan</set>
+			<set name="type">Dragon</set>
+			<set name="alignment">Neutral Evil</set>
+			<set name="ac">20</set>
+			<set name="initiative">+15</set>
+			<set name="hp">247 (15d20 + 90)</set>
+			<set name="speed">40 ft., Burrow 40 ft., Fly 80 ft., Swim 40 ft.</set>
+			<set name="strength">23</set>
+			<set name="dexterity">16</set>
+			<set name="constitution">22</set>
+			<set name="intelligence">19</set>
+			<set name="wisdom">18</set>
+			<set name="charisma">21</set>
+			<set name="saves">Dex +9, Wis +10</set>
+			<set name="skills">Perception +16, Stealth +15</set>
+			<set name="resistances">Poison, Psychic</set>
+			<set name="immunities">Charmed, Frightened, Poisoned</set>
+			<set name="senses">Blindsight 60 ft., Darkvision 300 ft.; Passive Perception 26</set>
+			<set name="languages">Common, Draconic, Undercommon</set>
+			<set name="challenge">18</set>
+			<set name="proficiency">6</set>
+			<set name="habitat">Underdark</set>
+			<set name="treasure">Arcana</set>
+		</setters>
+	</element>
+
+	<element name="Drow of Lolth" type="Information" source="Forgotten Realms: Adventures in Faerûn" id="ID_FRAF_INFORMATION_DROW_OF_LOLTH_STATBLOCK">
+		<description>
+			<h4 style="margin-top:0px" />
+			<p style="margin-bottom:5px"><i>Medium Humanoid (Elf), Chaotic Evil</i></p>
+			<ul class="unstyled mb">
+				<li style="margin-bottom:-1em"><b>AC</b> 15</li>
+				<li style="text-align:right; margin-top:-1em"><b>Initiative</b> +2 (12)</li>
+				<li><b>HP</b> 13 (3d8)</li>
+				<li><b>Speed</b> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:2px;margin-bottom:10px">
+				<tr style="font-size:8px"><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td></tr>
+				<tr><td><b>STR</b></td><td>10</td><td>+0</td><td>+0</td><td><b>DEX</b></td><td>14</td><td>+2</td><td>+2</td><td><b>CON</b></td><td>10</td><td>+0</td><td>+0</td></tr>
+				<tr><td><b>INT</b></td><td>11</td><td>+0</td><td>+0</td><td><b>WIS</b></td><td>11</td><td>+0</td><td>+0</td><td><b>CHA</b></td><td>12</td><td>+1</td><td>+1</td></tr>
+			</table>
+			<ul class="unstyled mb">
+				<li><b>Skills</b> Perception +2, Stealth +4</li>
+				<li><b>Gear</b> Chain Shirt, Rapier</li>
+				<li><b>Senses</b> Darkvision 120 ft.; Passive Perception 12</li>
+				<li><b>Languages</b> Common, Elvish, Undercommon</li>
+				<li><b>CR</b> 1/4 (XP 50; PB +2)</li>
+			</ul>
+			<h4 style="margin-top:5px">Traits</h4>
+				<p><b><i>Fey Ancestry.</i></b> The drow has Advantage on saving throws to avoid or end the Charmed condition, and magic can’t put it to sleep.</p>
+				<p><b><i>Sunlight Sensitivity.</i></b> While in sunlight, the drow has Disadvantage on attack rolls.</p>
+			<h4 style="margin-top:5px">Actions</h4>
+				<p><b><i>Rapier.</i></b> <i>Melee Attack Roll:</i> +4, reach 5 ft. <i>Hit:</i> 6 (1d8 + 2) Piercing damage.</p>
+				<p><b><i>Drow Hand Crossbow.</i></b> <i>Ranged Attack Roll:</i> +4, range 30/120 ft. <i>Hit:</i> 4 (1d4 + 2) Piercing damage, and the target is subjected to the following effect. <i>Constitution Saving Throw:</i> DC 12. <i>Failure:</i> The target has the Poisoned condition for 1 hour. If it fails by 5 or more, it also has the Unconscious condition while Poisoned, until it takes damage or a creature within 5 feet of it takes an action to wake it.</p>
+				<p><b><i>Spellcasting.</i></b> The drow casts one of the following spells, requiring no Material components and using Charisma as the spellcasting ability (spell save DC 11):</p>
+				<p style="text-indent: -1em; margin-left: 1em; margin-top: 0px; margin-bottom:-15px"><b>At Will: </b><i>Dancing Lights</i></p>
+				<p style="text-indent: -1em; margin-left: 1em"><b>1/Day: </b><i>Faerie Fire</i></p>
+			<p><b>Habitat:</b> Underdark, Urban; <b>Treasure:</b> Any</p>
+			<p><i>Source: Forgotten Realms: Adventures in Faerûn, p. 260</i></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">Humanoid (Elf)</set>
+			<set name="alignment">Chaotic Evil</set>
+			<set name="ac">15</set>
+			<set name="initiative">+2</set>
+			<set name="hp">13 (3d8)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">10</set>
+			<set name="dexterity">14</set>
+			<set name="constitution">10</set>
+			<set name="intelligence">11</set>
+			<set name="wisdom">11</set>
+			<set name="charisma">12</set>
+			<set name="skills">Perception +2, Stealth +4</set>
+			<set name="gear">Chain Shirt, Rapier</set>
+			<set name="senses">Darkvision 120 ft.; Passive Perception 12</set>
+			<set name="languages">Common, Elvish, Undercommon</set>
+			<set name="challenge">1/4</set>
+			<set name="proficiency">2</set>
+			<set name="habitat">Underdark, Urban</set>
+			<set name="treasure">Any</set>
+		</setters>
+	</element>
+
+	<element name="Drow Elite Warrior of Lolth" type="Information" source="Forgotten Realms: Adventures in Faerûn" id="ID_FRAF_INFORMATION_DROW_ELITE_WARRIOR_OF_LOLTH_STATBLOCK">
+		<description>
+			<h4 style="margin-top:0px" />
+			<p style="margin-bottom:5px"><i>Medium Humanoid (Elf), Chaotic Evil</i></p>
+			<ul class="unstyled mb">
+				<li style="margin-bottom:-1em"><b>AC</b> 18</li>
+				<li style="text-align:right; margin-top:-1em"><b>Initiative</b> +4 (14)</li>
+				<li><b>HP</b> 71 (11d8 + 22)</li>
+				<li><b>Speed</b> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:2px;margin-bottom:10px">
+				<tr style="font-size:8px"><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td></tr>
+				<tr><td><b>STR</b></td><td>13</td><td>+1</td><td>+1</td><td><b>DEX</b></td><td>18</td><td>+4</td><td>+7</td><td><b>CON</b></td><td>14</td><td>+2</td><td>+5</td></tr>
+				<tr><td><b>INT</b></td><td>11</td><td>+0</td><td>+0</td><td><b>WIS</b></td><td>13</td><td>+1</td><td>+4</td><td><b>CHA</b></td><td>12</td><td>+1</td><td>+1</td></tr>
+			</table>
+			<ul class="unstyled mb">
+				<li><b>Skills</b> Perception +4, Stealth +10</li>
+				<li><b>Gear</b> Shield, Shortsword, Studded Leather Armor</li>
+				<li><b>Senses</b> Darkvision 120 ft.; Passive Perception 14</li>
+				<li><b>Languages</b> Common, Elvish, Undercommon</li>
+				<li><b>CR</b> 5 (XP 1,800; PB +3)</li>
+			</ul>
+			<h4 style="margin-top:5px">Traits</h4>
+				<p><b><i>Fey Ancestry.</i></b> The drow has Advantage on saving throws to avoid or end the Charmed condition, and magic can’t put it to sleep.</p>
+				<p><b><i>Sunlight Sensitivity.</i></b> While in sunlight, the drow has Disadvantage on attack rolls.</p>
+			<h4 style="margin-top:5px">Actions</h4>
+				<p><b><i>Multiattack.</i></b> The drow makes two attacks, using Shortsword or Drow Hand Crossbow in any combination.</p>
+				<p><b><i>Shortsword.</i></b> <i>Melee Attack Roll:</i> +7, reach 5 ft. <i>Hit:</i> 11 (2d6 + 4) Piercing damage plus 10 (3d6) Poison damage.</p>
+				<p><b><i>Drow Hand Crossbow.</i></b> <i>Ranged Attack Roll:</i> +7, range 30/120 ft. <i>Hit:</i> 7 (1d6 + 4) Piercing damage, and the target is subjected to the following effect. <i>Constitution Saving Throw:</i> DC 15. <i>Failure:</i> The target has the Poisoned condition for 1 hour. While Poisoned, it also has the Unconscious condition, until it takes damage or a creature within 5 feet of it takes an action to wake it.</p>
+			<h4 style="margin-top:5px">Bonus Actions</h4>
+				<p><b><i>Underdark Magic (3/Day).</i></b> The drow casts <i>Darkness</i>, <i>Faerie Fire</i>, or <i>Levitate</i> (self only), requiring no Material components and using Charisma as the spellcasting ability (spell save DC 12).</p>
+			<p><b>Habitat:</b> Underdark, Urban; <b>Treasure:</b> Any</p>
+			<p><i>Source: Forgotten Realms: Adventures in Faerûn, p. 260</i></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">Humanoid (Elf)</set>
+			<set name="alignment">Chaotic Evil</set>
+			<set name="ac">18</set>
+			<set name="initiative">+4</set>
+			<set name="hp">71 (11d8 + 22)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">13</set>
+			<set name="dexterity">18</set>
+			<set name="constitution">14</set>
+			<set name="intelligence">11</set>
+			<set name="wisdom">13</set>
+			<set name="charisma">12</set>
+			<set name="saves">Dex +7, Con +5, Wis +4</set>
+			<set name="skills">Perception +4, Stealth +10</set>
+			<set name="gear">Shield, Shortsword, Studded Leather Armor</set>
+			<set name="senses">Darkvision 120 ft.; Passive Perception 14</set>
+			<set name="languages">Common, Elvish, Undercommon</set>
+			<set name="challenge">5</set>
+			<set name="proficiency">3</set>
+			<set name="habitat">Underdark, Urban</set>
+			<set name="treasure">Any</set>
+		</setters>
+	</element>
+
+	<element name="Drow Mage of Lolth" type="Information" source="Forgotten Realms: Adventures in Faerûn" id="ID_FRAF_INFORMATION_DROW_MAGE_OF_LOLTH_STATBLOCK">
+		<description>
+			<h4 style="margin-top:0px" />
+			<p style="margin-bottom:5px"><i>Medium Humanoid (Elf), Chaotic Evil</i></p>
+			<ul class="unstyled mb">
+				<li style="margin-bottom:-1em"><b>AC</b> 15</li>
+				<li style="text-align:right; margin-top:-1em"><b>Initiative</b> +2 (12)</li>
+				<li><b>HP</b> 81 (18d8)</li>
+				<li><b>Speed</b> 30 ft., Fly 15 ft. (hover)</li>
+			</ul>
+			<table style="text-align:center;margin-top:2px;margin-bottom:10px">
+				<tr style="font-size:8px"><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td></tr>
+				<tr><td><b>STR</b></td><td>9</td><td>−1</td><td>−1</td><td><b>DEX</b></td><td>14</td><td>+2</td><td>+5</td><td><b>CON</b></td><td>10</td><td>+0</td><td>+0</td></tr>
+				<tr><td><b>INT</b></td><td>17</td><td>+3</td><td>+3</td><td><b>WIS</b></td><td>13</td><td>+1</td><td>+4</td><td><b>CHA</b></td><td>12</td><td>+1</td><td>+1</td></tr>
+			</table>
+			<ul class="unstyled mb">
+				<li><b>Skills</b> Arcana +6, Perception +4, Stealth +5</li>
+				<li><b>Senses</b> Darkvision 120 ft.; Passive Perception 14</li>
+				<li><b>Languages</b> Abyssal, Common, Elvish, Undercommon</li>
+				<li><b>CR</b> 7 (XP 2,900; PB +3)</li>
+			</ul>
+			<h4 style="margin-top:5px">Traits</h4>
+				<p><b><i>Fey Ancestry.</i></b> The drow has Advantage on saving throws to avoid or end the Charmed condition, and magic can’t put it to sleep.</p>
+				<p><b><i>Sunlight Sensitivity.</i></b> While in sunlight, the drow has Disadvantage on attack rolls.</p>
+			<h4 style="margin-top:5px">Actions</h4>
+				<p><b><i>Multiattack.</i></b> The drow makes three Abyssal Burst attacks.</p>
+				<p><b><i>Abyssal Burst.</i></b> <i>Melee or Ranged Attack Roll:</i> +6, reach 5 ft. or range 120 ft. <i>Hit:</i> 21 (4d8 + 3) Poison damage.</p>
+				<p><b><i>Spellcasting.</i></b> The drow casts one of the following spells, requiring no Material components and using Intelligence as the spellcasting ability (spell save DC 14, +6 to hit with spell attacks):</p>
+				<p style="text-indent: -1em; margin-left: 1em; margin-top: 0px; margin-bottom:-15px"><b>At Will: </b><i>Dancing Lights, Mage Armor (included in AC), Mage Hand, Minor Illusion</i></p>
+				<p style="text-indent: -1em; margin-left: 1em"><b>1/Day: </b><i>Summon Fiend (demon only)</i></p>
+			<h4 style="margin-top:5px">Bonus Actions</h4>
+				<p><b><i>Underdark Magic (3/Day).</i></b> The drow casts <i>Faerie Fire</i> or <i>Misty Step</i>, requiring no Material components and using the same spellcasting ability as Spellcasting.</p>
+			<p><b>Habitat:</b> Underdark, Urban; <b>Treasure:</b> Any</p>
+			<p><i>Source: Forgotten Realms: Adventures in Faerûn, p. 261</i></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">Humanoid (Elf)</set>
+			<set name="alignment">Chaotic Evil</set>
+			<set name="ac">15</set>
+			<set name="initiative">+2</set>
+			<set name="hp">81 (18d8)</set>
+			<set name="speed">30 ft., Fly 15 ft. (hover)</set>
+			<set name="strength">9</set>
+			<set name="dexterity">14</set>
+			<set name="constitution">10</set>
+			<set name="intelligence">17</set>
+			<set name="wisdom">13</set>
+			<set name="charisma">12</set>
+			<set name="saves">Dex +5, Wis +4</set>
+			<set name="skills">Arcana +6, Perception +4, Stealth +5</set>
+			<set name="senses">Darkvision 120 ft.; Passive Perception 14</set>
+			<set name="languages">Abyssal, Common, Elvish, Undercommon</set>
+			<set name="challenge">7</set>
+			<set name="proficiency">3</set>
+			<set name="habitat">Underdark, Urban</set>
+			<set name="treasure">Any</set>
+		</setters>
+	</element>
+
+	<element name="Drow Priestess of Lolth" type="Information" source="Forgotten Realms: Adventures in Faerûn" id="ID_FRAF_INFORMATION_DROW_PRIESTESS_OF_LOLTH_STATBLOCK">
+		<description>
+			<h4 style="margin-top:0px" />
+			<p style="margin-bottom:5px"><i>Medium Humanoid (Elf), Chaotic Evil</i></p>
+			<ul class="unstyled mb">
+				<li style="margin-bottom:-1em"><b>AC</b> 16</li>
+				<li style="text-align:right; margin-top:-1em"><b>Initiative</b> +2 (12)</li>
+				<li><b>HP</b> 99 (18d8 + 18)</li>
+				<li><b>Speed</b> 30 ft., Fly 15 ft. (hover)</li>
+			</ul>
+			<table style="text-align:center;margin-top:2px;margin-bottom:10px">
+				<tr style="font-size:8px"><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td></tr>
+				<tr><td><b>STR</b></td><td>10</td><td>+0</td><td>+0</td><td><b>DEX</b></td><td>14</td><td>+2</td><td>+2</td><td><b>CON</b></td><td>12</td><td>+1</td><td>+4</td></tr>
+				<tr><td><b>INT</b></td><td>13</td><td>+1</td><td>+1</td><td><b>WIS</b></td><td>18</td><td>+4</td><td>+7</td><td><b>CHA</b></td><td>17</td><td>+3</td><td>+6</td></tr>
+			</table>
+			<ul class="unstyled mb">
+				<li><b>Skills</b> Insight +7, Perception +7, Religion +4, Stealth +5</li>
+				<li><b>Senses</b> Darkvision 120 ft.; Passive Perception 17</li>
+				<li><b>Languages</b> Abyssal, Common, Elvish, Undercommon</li>
+				<li><b>CR</b> 8 (XP 3,900; PB +3)</li>
+			</ul>
+			<h4 style="margin-top:5px">Traits</h4>
+				<p><b><i>Fey Ancestry.</i></b> The drow has Advantage on saving throws to avoid or end the Charmed condition, and magic can’t put it to sleep.</p>
+				<p><b><i>Sunlight Sensitivity.</i></b> While in sunlight, the drow has Disadvantage on attack rolls.</p>
+			<h4 style="margin-top:5px">Actions</h4>
+				<p><b><i>Multiattack.</i></b> The drow makes three Scourge attacks.</p>
+				<p><b><i>Scourge.</i></b> <i>Melee Attack Roll:</i> +5, reach 10 ft. <i>Hit:</i> 6 (1d6 + 3) Piercing damage plus 17 (5d6) Poison damage.</p>
+				<p><b><i>Spellcasting.</i></b> The drow casts one of the following spells, requiring no Material components and using Wisdom as the spellcasting ability:</p>
+				<p style="text-indent: -1em; margin-left: 1em; margin-top: 0px"><b>At Will: </b><i>Dancing Lights, Guidance, Thaumaturgy</i></p>
+				<p><b><i>Spider Vortex (Recharge 5–6).</i></b> <i>Constitution Saving Throw:</i> DC 15, each enemy in a 20-foot Emanation originating from the drow. <i>Failure:</i> 33 (6d10) Piercing damage, and the target has the Restrained condition until the start of the drow’s next turn. <i>Success:</i> Half damage only.</p>
+			<h4 style="margin-top:5px">Bonus Actions</h4>
+				<p><b><i>Lolth’s Blessing (3/Day).</i></b> The drow casts <i>Cure Wounds</i>, <i>Darkness</i>, <i>Dispel Magic</i>, or <i>Lesser Restoration</i>, using the same spellcasting ability as Spellcasting.</p>
+			<p><b>Habitat:</b> Underdark, Urban; <b>Treasure:</b> Any</p>
+			<p><i>Source: Forgotten Realms: Adventures in Faerûn, p. 261</i></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">Humanoid (Elf)</set>
+			<set name="alignment">Chaotic Evil</set>
+			<set name="ac">16</set>
+			<set name="initiative">+2</set>
+			<set name="hp">99 (18d8 + 18)</set>
+			<set name="speed">30 ft., Fly 15 ft. (hover)</set>
+			<set name="strength">10</set>
+			<set name="dexterity">14</set>
+			<set name="constitution">12</set>
+			<set name="intelligence">13</set>
+			<set name="wisdom">18</set>
+			<set name="charisma">17</set>
+			<set name="saves">Con +4, Wis +7, Cha +6</set>
+			<set name="skills">Insight +7, Perception +7, Religion +4, Stealth +5</set>
+			<set name="senses">Darkvision 120 ft.; Passive Perception 17</set>
+			<set name="languages">Abyssal, Common, Elvish, Undercommon</set>
+			<set name="challenge">8</set>
+			<set name="proficiency">3</set>
+			<set name="habitat">Underdark, Urban</set>
+			<set name="treasure">Any</set>
+		</setters>
+	</element>
+
+	<element name="Karas Chembryl" type="Information" source="Forgotten Realms: Adventures in Faerûn" id="ID_FRAF_INFORMATION_KARAS_CHEMBRYL_STATBLOCK">
+		<description>
+			<h4 style="margin-top:0px" />
+			<p style="margin-bottom:5px"><i>Medium Humanoid (Human), Neutral Evil</i></p>
+			<ul class="unstyled mb">
+				<li style="margin-bottom:-1em"><b>AC</b> 17</li>
+				<li style="text-align:right; margin-top:-1em"><b>Initiative</b> +11 (21)</li>
+				<li><b>HP</b> 104 (19d8 + 19)</li>
+				<li><b>Speed</b> 30 ft., Climb 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:2px;margin-bottom:10px">
+				<tr style="font-size:8px"><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td></tr>
+				<tr><td><b>STR</b></td><td>11</td><td>+0</td><td>+0</td><td><b>DEX</b></td><td>20</td><td>+5</td><td>+8</td><td><b>CON</b></td><td>12</td><td>+1</td><td>+4</td></tr>
+				<tr><td><b>INT</b></td><td>18</td><td>+4</td><td>+7</td><td><b>WIS</b></td><td>15</td><td>+2</td><td>+5</td><td><b>CHA</b></td><td>17</td><td>+3</td><td>+3</td></tr>
+			</table>
+			<ul class="unstyled mb">
+				<li><b>Skills</b> Acrobatics +8, Perception +8, Stealth +11</li>
+				<li><b>Resistances</b> Poison, Psychic</li>
+				<li><b>Gear</b> Studded Leather Armor</li>
+				<li><b>Senses</b> Blindsight 10 ft.; Passive Perception 18</li>
+				<li><b>Languages</b> Common, Elvish, Infernal, Thieves’ Cant</li>
+				<li><b>CR</b> 8 (XP 3,900, or 5,000 in lair; PB +3)</li>
+			</ul>
+			<h4 style="margin-top:5px">Traits</h4>
+				<p><b><i>Evasion.</i></b> If Karas is subjected to an effect that allows her to make a Dexterity saving throw to take only half damage, she instead takes no damage on a success and only half damage on a failure. She can’t use this trait while Incapacitated.</p>
+				<p><b><i>Legendary Resistance (3/Day, or 4/Day in Lair).</i></b> If Karas fails a saving throw, she can choose to succeed instead.</p>
+			<h4 style="margin-top:5px">Actions</h4>
+				<p><b><i>Multiattack.</i></b> Karas makes two attacks, using Dread Dagger or Tyrant’s Blade in any combination.</p>
+				<p><b><i>Dread Dagger.</i></b> <i>Melee or Ranged Attack Roll:</i> +8, reach 5 ft. or range 20/60 ft. <i>Hit:</i> 10 (2d4 + 5) Piercing damage plus 4 (1d8) Necrotic damage. <i>Hit or Miss:</i> The dagger returns to Karas’s hand after a ranged attack.</p>
+				<p><b><i>Tyrant’s Blade.</i></b> <i>Melee Attack Roll:</i> +8, reach 5 ft. <i>Hit:</i> 8 (1d6 + 5) Slashing damage, and the target has the Frightened condition until the start of Karas’s next turn. If it is already Frightened, it takes 10 (3d6) Psychic damage instead.</p>
+				<p><b><i>Spellcasting.</i></b> Karas casts one of the following spells, requiring no Material components and using Intelligence as the spellcasting ability (spell save DC 15, +7 to hit with spell attacks):</p>
+				<p style="text-indent: -1em; margin-left: 1em; margin-top: 0px; margin-bottom:-15px"><b>At Will: </b><i>Friends, Silence, Thaumaturgy</i></p>
+				<p style="text-indent: -1em; margin-left: 1em; margin-bottom:-15px"><b>2/Day: </b><i>Ray of Sickness (level 5 version)</i></p>
+				<p style="text-indent: -1em; margin-left: 1em"><b>1/Day Each: </b><i>Blight, Mislead</i></p>
+			<h4 style="margin-top:5px">Bonus Actions</h4>
+				<p><b><i>Withdraw.</i></b> Karas moves up to half her Speed without provoking Opportunity Attacks and takes the Hide action.</p>
+			<h4 style="margin-top:5px">Legendary Actions</h4>
+				<p class="flavor" style="margin-bottom: 5px">Legendary Action Uses: 3 (4 in Lair). Immediately after another creature’s turn, Karas can expend a use to take one of the following actions. Karas regains all expended uses at the start of each of her turns.</p>
+				<p><b><i>Harrow.</i></b> <i>Wisdom Saving Throw:</i> DC 15, one creature Karas can see within 90 feet. <i>Failure:</i> 10 (3d6) Psychic damage, and the target has the Frightened condition for 1 minute. While Frightened, its Speed is 0 feet. It repeats the save at the end of each of its turns, ending the effect on itself on a success. <i>Failure or Success:</i> Karas can’t take this action again until the start of her next turn.</p>
+				<p><b><i>Stealth Attack.</i></b> Karas makes one Dread Dagger attack and uses Withdraw.</p>
+			<p><i>Source: Forgotten Realms: Adventures in Faerûn, p. 263</i></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">Humanoid (Human)</set>
+			<set name="alignment">Neutral Evil</set>
+			<set name="ac">17</set>
+			<set name="initiative">+11</set>
+			<set name="hp">104 (19d8 + 19)</set>
+			<set name="speed">30 ft., Climb 30 ft.</set>
+			<set name="strength">11</set>
+			<set name="dexterity">20</set>
+			<set name="constitution">12</set>
+			<set name="intelligence">18</set>
+			<set name="wisdom">15</set>
+			<set name="charisma">17</set>
+			<set name="saves">Dex +8, Con +4, Int +7, Wis +5</set>
+			<set name="skills">Acrobatics +8, Perception +8, Stealth +11</set>
+			<set name="resistances">Poison, Psychic</set>
+			<set name="gear">Studded Leather Armor</set>
+			<set name="senses">Blindsight 10 ft.; Passive Perception 18</set>
+			<set name="languages">Common, Elvish, Infernal, Thieves’ Cant</set>
+			<set name="challenge">8</set>
+			<set name="proficiency">3</set>
+		</setters>
+	</element>
+
+	<element name="Manshoon" type="Information" source="Forgotten Realms: Adventures in Faerûn" id="ID_FRAF_INFORMATION_MANSHOON_STATBLOCK">
+		<description>
+			<h4 style="margin-top:0px" />
+			<p style="margin-bottom:5px"><i>Medium Humanoid (Human, Wizard), Lawful Evil</i></p>
+			<ul class="unstyled mb">
+				<li style="margin-bottom:-1em"><b>AC</b> 15</li>
+				<li style="text-align:right; margin-top:-1em"><b>Initiative</b> +7 (17)</li>
+				<li><b>HP</b> 214 (33d8 + 66)</li>
+				<li><b>Speed</b> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:2px;margin-bottom:10px">
+				<tr style="font-size:8px"><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td></tr>
+				<tr><td><b>STR</b></td><td>10</td><td>+0</td><td>+0</td><td><b>DEX</b></td><td>14</td><td>+2</td><td>+2</td><td><b>CON</b></td><td>14</td><td>+2</td><td>+2</td></tr>
+				<tr><td><b>INT</b></td><td>23</td><td>+6</td><td>+11</td><td><b>WIS</b></td><td>15</td><td>+2</td><td>+7</td><td><b>CHA</b></td><td>16</td><td>+3</td><td>+3</td></tr>
+			</table>
+			<ul class="unstyled mb">
+				<li><b>Skills</b> Arcana +11, History +11, Insight +7</li>
+				<li><b>Immunities</b> Psychic; Charmed (with Mind Blank)</li>
+				<li><b>Gear</b> Component Pouch</li>
+				<li><b>Senses</b> Darkvision 60 ft.; Passive Perception 12</li>
+				<li><b>Languages</b> Common, Draconic, Infernal, Undercommon</li>
+				<li><b>CR</b> 13 (XP 10,000; PB +5)</li>
+			</ul>
+			<h4 style="margin-top:5px">Traits</h4>
+				<p><b><i>Magic Resistance.</i></b> Manshoon has Advantage on saving throws against spells and other magical effects.</p>
+			<h4 style="margin-top:5px">Actions</h4>
+				<p><b><i>Multiattack.</i></b> Manshoon makes three Arcane Burst attacks. He can replace two attacks with a use of Spellcasting.</p>
+				<p><b><i>Arcane Burst.</i></b> <i>Melee or Ranged Attack Roll:</i> +11, reach 5 ft. or range 120 ft. <i>Hit:</i> 32 (4d12 + 6) Force damage.</p>
+				<p><b><i>Spellcasting.</i></b> Manshoon casts one of the following spells, using Intelligence as the spellcasting ability (spell save DC 19):</p>
+				<p style="text-indent: -1em; margin-left: 1em; margin-top: 0px; margin-bottom:-15px"><b>At Will: </b><i>Detect Magic, Detect Thoughts, Light, Lightning Bolt (level 4 version), Mage Armor (included in AC), Mage Hand, Prestidigitation</i></p>
+				<p style="text-indent: -1em; margin-left: 1em; margin-bottom:-15px"><b>2/Day Each: </b><i>Scrying, Sending, Wall of Force</i></p>
+				<p style="text-indent: -1em; margin-left: 1em"><b>1/Day Each: </b><i>Befuddlement, Clone, Finger of Death, Mind Blank (cast before combat), Simulacrum</i></p>
+			<h4 style="margin-top:5px">Bonus Actions</h4>
+				<p><b><i>Misty Step.</i></b> Manshoon casts <i>Misty Step</i>, using the same spellcasting ability as Spellcasting.</p>
+			<h4 style="margin-top:5px">Reactions</h4>
+				<p><b><i>Protective Magic.</i></b> Manshoon casts <i>Counterspell</i> or <i>Shield</i> in response to the spell’s trigger, using the same spellcasting ability as Spellcasting.</p>
+			<p><i>Source: Forgotten Realms: Adventures in Faerûn, p. 265</i></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">Humanoid (Human, Wizard)</set>
+			<set name="alignment">Lawful Evil</set>
+			<set name="ac">15</set>
+			<set name="initiative">+7</set>
+			<set name="hp">214 (33d8 + 66)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">10</set>
+			<set name="dexterity">14</set>
+			<set name="constitution">14</set>
+			<set name="intelligence">23</set>
+			<set name="wisdom">15</set>
+			<set name="charisma">16</set>
+			<set name="saves">Int +11, Wis +7</set>
+			<set name="skills">Arcana +11, History +11, Insight +7</set>
+			<set name="immunities">Psychic; Charmed (with Mind Blank)</set>
+			<set name="gear">Component Pouch</set>
+			<set name="senses">Darkvision 60 ft.; Passive Perception 12</set>
+			<set name="languages">Common, Draconic, Infernal, Undercommon</set>
+			<set name="challenge">13</set>
+			<set name="proficiency">5</set>
+		</setters>
+	</element>
+
+	<element name="Nimblewright Guard" type="Information" source="Forgotten Realms: Adventures in Faerûn" id="ID_FRAF_INFORMATION_NIMBLEWRIGHT_GUARD_STATBLOCK">
+		<description>
+			<h4 style="margin-top:0px" />
+			<p style="margin-bottom:5px"><i>Medium Construct, Neutral</i></p>
+			<ul class="unstyled mb">
+				<li style="margin-bottom:-1em"><b>AC</b> 16</li>
+				<li style="text-align:right; margin-top:-1em"><b>Initiative</b> +6 (16)</li>
+				<li><b>HP</b> 67 (9d8 + 27)</li>
+				<li><b>Speed</b> 60 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:2px;margin-bottom:10px">
+				<tr style="font-size:8px"><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td></tr>
+				<tr><td><b>STR</b></td><td>12</td><td>+1</td><td>+1</td><td><b>DEX</b></td><td>18</td><td>+4</td><td>+6</td><td><b>CON</b></td><td>16</td><td>+3</td><td>+3</td></tr>
+				<tr><td><b>INT</b></td><td>8</td><td>−1</td><td>−1</td><td><b>WIS</b></td><td>12</td><td>+1</td><td>+1</td><td><b>CHA</b></td><td>6</td><td>−2</td><td>−2</td></tr>
+			</table>
+			<ul class="unstyled mb">
+				<li><b>Skills</b> Acrobatics +6, Perception +3</li>
+				<li><b>Immunities</b> Poison, Psychic; Charmed, Exhaustion, Paralyzed, Petrified, Poisoned</li>
+				<li><b>Senses</b> Darkvision 60 ft.; Passive Perception 13</li>
+				<li><b>Languages</b> Understands Common plus one other language but can’t speak</li>
+				<li><b>CR</b> 3 (XP 700; PB +2)</li>
+			</ul>
+			<h4 style="margin-top:5px">Traits</h4>
+				<p><b><i>Evasion.</i></b> If the nimblewright is subjected to an effect that allows it to make a Dexterity saving throw to take only half damage, it instead takes no damage on a success and only half damage on a failure. It can’t use this trait while Incapacitated.</p>
+			<h4 style="margin-top:5px">Actions</h4>
+				<p><b><i>Multiattack.</i></b> The nimblewright makes three attacks, using Scimitar or Clockwork Crossbow in any combination.</p>
+				<p><b><i>Scimitar.</i></b> <i>Melee Attack Roll:</i> +6, reach 5 ft. <i>Hit:</i> 7 (1d6 + 4) Slashing damage.</p>
+				<p><b><i>Clockwork Crossbow.</i></b> <i>Ranged Attack Roll:</i> +6, range 80/320 ft. <i>Hit:</i> 8 (1d8 + 4) Piercing damage.</p>
+			<h4 style="margin-top:5px">Reactions</h4>
+				<p><b><i>Parry.</i></b> <i>Trigger:</i> The nimblewright is hit by a melee attack roll while holding a weapon. <i>Response:</i> The nimblewright adds 2 to its AC against that attack, possibly causing it to miss.</p>
+			<p><b>Habitat:</b> Urban; <b>Treasure:</b> None</p>
+			<p><i>Source: Forgotten Realms: Adventures in Faerûn, p. 266</i></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">Construct</set>
+			<set name="alignment">Neutral</set>
+			<set name="ac">16</set>
+			<set name="initiative">+6</set>
+			<set name="hp">67 (9d8 + 27)</set>
+			<set name="speed">60 ft.</set>
+			<set name="strength">12</set>
+			<set name="dexterity">18</set>
+			<set name="constitution">16</set>
+			<set name="intelligence">8</set>
+			<set name="wisdom">12</set>
+			<set name="charisma">6</set>
+			<set name="saves">Dex +6</set>
+			<set name="skills">Acrobatics +6, Perception +3</set>
+			<set name="immunities">Poison, Psychic; Charmed, Exhaustion, Paralyzed, Petrified, Poisoned</set>
+			<set name="senses">Darkvision 60 ft.; Passive Perception 13</set>
+			<set name="languages">Understands Common plus one other language but can’t speak</set>
+			<set name="challenge">3</set>
+			<set name="proficiency">2</set>
+			<set name="habitat">Urban</set>
+			<set name="treasure">None</set>
+		</setters>
+	</element>
+
+	<element name="Nimblewright Hulk" type="Information" source="Forgotten Realms: Adventures in Faerûn" id="ID_FRAF_INFORMATION_NIMBLEWRIGHT_HULK_STATBLOCK">
+		<description>
+			<h4 style="margin-top:0px" />
+			<p style="margin-bottom:5px"><i>Large Construct, Neutral</i></p>
+			<ul class="unstyled mb">
+				<li style="margin-bottom:-1em"><b>AC</b> 18</li>
+				<li style="text-align:right; margin-top:-1em"><b>Initiative</b> +7 (17)</li>
+				<li><b>HP</b> 104 (11d10 + 44)</li>
+				<li><b>Speed</b> 50 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:2px;margin-bottom:10px">
+				<tr style="font-size:8px"><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td></tr>
+				<tr><td><b>STR</b></td><td>19</td><td>+4</td><td>+7</td><td><b>DEX</b></td><td>18</td><td>+4</td><td>+7</td><td><b>CON</b></td><td>19</td><td>+4</td><td>+4</td></tr>
+				<tr><td><b>INT</b></td><td>10</td><td>+0</td><td>+0</td><td><b>WIS</b></td><td>12</td><td>+1</td><td>+1</td><td><b>CHA</b></td><td>6</td><td>−2</td><td>−2</td></tr>
+			</table>
+			<ul class="unstyled mb">
+				<li><b>Skills</b> Acrobatics +7, Perception +7</li>
+				<li><b>Immunities</b> Poison, Psychic; Charmed, Exhaustion, Paralyzed, Petrified, Poisoned</li>
+				<li><b>Senses</b> Darkvision 60 ft.; Passive Perception 17</li>
+				<li><b>Languages</b> Understands Common plus one other language but can’t speak</li>
+				<li><b>CR</b> 7 (XP 2,900; PB +3)</li>
+			</ul>
+			<h4 style="margin-top:5px">Traits</h4>
+				<p><b><i>Evasion.</i></b> If the nimblewright is subjected to an effect that allows it to make a Dexterity saving throw to take only half damage, it instead takes no damage on a success and only half damage on a failure. It can’t use this trait while Incapacitated.</p>
+				<p><b><i>Magic Resistance.</i></b> The nimblewright has Advantage on saving throws against spells and other magical effects.</p>
+			<h4 style="margin-top:5px">Actions</h4>
+				<p><b><i>Multiattack.</i></b> The nimblewright makes four attacks, using Halting Slam or Radiant Ray in any combination.</p>
+				<p><b><i>Halting Slam.</i></b> <i>Melee Attack Roll:</i> +7, reach 10 ft. <i>Hit:</i> 15 (2d10 + 4) Bludgeoning damage, and the target’s Speed is 0 until the end of its next turn.</p>
+				<p><b><i>Radiant Ray.</i></b> <i>Ranged Attack Roll:</i> +7, range 60 ft. <i>Hit:</i> 14 (4d6) Radiant damage.</p>
+			<p><b>Habitat:</b> Urban; <b>Treasure:</b> None</p>
+			<p><i>Source: Forgotten Realms: Adventures in Faerûn, p. 267</i></p>
+		</description>
+		<setters>
+			<set name="size">Large</set>
+			<set name="type">Construct</set>
+			<set name="alignment">Neutral</set>
+			<set name="ac">18</set>
+			<set name="initiative">+7</set>
+			<set name="hp">104 (11d10 + 44)</set>
+			<set name="speed">50 ft.</set>
+			<set name="strength">19</set>
+			<set name="dexterity">18</set>
+			<set name="constitution">19</set>
+			<set name="intelligence">10</set>
+			<set name="wisdom">12</set>
+			<set name="charisma">6</set>
+			<set name="saves">Str +7, Dex +7</set>
+			<set name="skills">Acrobatics +7, Perception +7</set>
+			<set name="immunities">Poison, Psychic; Charmed, Exhaustion, Paralyzed, Petrified, Poisoned</set>
+			<set name="senses">Darkvision 60 ft.; Passive Perception 17</set>
+			<set name="languages">Understands Common plus one other language but can’t speak</set>
+			<set name="challenge">7</set>
+			<set name="proficiency">3</set>
+			<set name="habitat">Urban</set>
+			<set name="treasure">None</set>
+		</setters>
+	</element>
+
+	<element name="Nimblewright Steed" type="Information" source="Forgotten Realms: Adventures in Faerûn" id="ID_FRAF_INFORMATION_NIMBLEWRIGHT_STEED_STATBLOCK">
+		<description>
+			<h4 style="margin-top:0px" />
+			<p style="margin-bottom:5px"><i>Large Construct, Neutral</i></p>
+			<ul class="unstyled mb">
+				<li style="margin-bottom:-1em"><b>AC</b> 16</li>
+				<li style="text-align:right; margin-top:-1em"><b>Initiative</b> +6 (16)</li>
+				<li><b>HP</b> 47 (5d10 + 20)</li>
+				<li><b>Speed</b> 60 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:2px;margin-bottom:10px">
+				<tr style="font-size:8px"><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td></tr>
+				<tr><td><b>STR</b></td><td>17</td><td>+3</td><td>+3</td><td><b>DEX</b></td><td>18</td><td>+4</td><td>+6</td><td><b>CON</b></td><td>18</td><td>+4</td><td>+4</td></tr>
+				<tr><td><b>INT</b></td><td>6</td><td>−2</td><td>−2</td><td><b>WIS</b></td><td>10</td><td>+0</td><td>+0</td><td><b>CHA</b></td><td>6</td><td>−2</td><td>−2</td></tr>
+			</table>
+			<ul class="unstyled mb">
+				<li><b>Immunities</b> Poison, Psychic; Charmed, Exhaustion, Paralyzed, Petrified, Poisoned</li>
+				<li><b>Senses</b> Darkvision 60 ft.; Passive Perception 10</li>
+				<li><b>Languages</b> Understands Common plus one other language but can’t speak</li>
+				<li><b>CR</b> 2 (XP 450; PB +2)</li>
+			</ul>
+			<h4 style="margin-top:5px">Traits</h4>
+				<p><b><i>Evasion.</i></b> If the nimblewright is subjected to an effect that allows it to make a Dexterity saving throw to take only half damage, it instead takes no damage on a success and only half damage on a failure. It can’t use this trait while Incapacitated.</p>
+			<h4 style="margin-top:5px">Actions</h4>
+				<p><b><i>Hooves.</i></b> <i>Melee Attack Roll:</i> +6, reach 5 ft. <i>Hit:</i> 7 (1d8 + 3) Bludgeoning damage. If the nimblewright moved 20+ feet straight toward the target immediately before the hit, the target takes an extra 4 (1d8) Bludgeoning damage and, if it is Huge or smaller, has the Prone condition.</p>
+			<h4 style="margin-top:5px">Bonus Actions</h4>
+				<p><b><i>Nimble Movement.</i></b> The nimblewright takes the Disengage action.</p>
+			<p><b>Habitat:</b> Urban; <b>Treasure:</b> None</p>
+			<p><i>Source: Forgotten Realms: Adventures in Faerûn, p. 267</i></p>
+		</description>
+		<setters>
+			<set name="size">Large</set>
+			<set name="type">Construct</set>
+			<set name="alignment">Neutral</set>
+			<set name="ac">16</set>
+			<set name="initiative">+6</set>
+			<set name="hp">47 (5d10 + 20)</set>
+			<set name="speed">60 ft.</set>
+			<set name="strength">17</set>
+			<set name="dexterity">18</set>
+			<set name="constitution">18</set>
+			<set name="intelligence">6</set>
+			<set name="wisdom">10</set>
+			<set name="charisma">6</set>
+			<set name="saves">Dex +6</set>
+			<set name="immunities">Poison, Psychic; Charmed, Exhaustion, Paralyzed, Petrified, Poisoned</set>
+			<set name="senses">Darkvision 60 ft.; Passive Perception 10</set>
+			<set name="languages">Understands Common plus one other language but can’t speak</set>
+			<set name="challenge">2</set>
+			<set name="proficiency">2</set>
+			<set name="habitat">Urban</set>
+			<set name="treasure">None</set>
+		</setters>
+	</element>
+
+	<element name="Phaerimm Hatchling" type="Information" source="Forgotten Realms: Adventures in Faerûn" id="ID_FRAF_INFORMATION_PHAERIMM_HATCHLING_STATBLOCK">
+		<description>
+			<h4 style="margin-top:0px" />
+			<p style="margin-bottom:5px"><i>Small Aberration, Neutral Evil</i></p>
+			<ul class="unstyled mb">
+				<li style="margin-bottom:-1em"><b>AC</b> 12</li>
+				<li style="text-align:right; margin-top:-1em"><b>Initiative</b> +1 (11)</li>
+				<li><b>HP</b> 13 (3d6 + 3)</li>
+				<li><b>Speed</b> 10 ft., Fly 30 ft. (hover)</li>
+			</ul>
+			<table style="text-align:center;margin-top:2px;margin-bottom:10px">
+				<tr style="font-size:8px"><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td></tr>
+				<tr><td><b>STR</b></td><td>11</td><td>+0</td><td>+0</td><td><b>DEX</b></td><td>12</td><td>+1</td><td>+1</td><td><b>CON</b></td><td>12</td><td>+1</td><td>+1</td></tr>
+				<tr><td><b>INT</b></td><td>14</td><td>+2</td><td>+2</td><td><b>WIS</b></td><td>16</td><td>+3</td><td>+3</td><td><b>CHA</b></td><td>14</td><td>+2</td><td>+2</td></tr>
+			</table>
+			<ul class="unstyled mb">
+				<li><b>Skills</b> Perception +5</li>
+				<li><b>Immunities</b> Charmed</li>
+				<li><b>Senses</b> Truesight 60 ft.; Passive Perception 15</li>
+				<li><b>Languages</b> Understands Common and Deep Speech but can’t speak; telepathy 30 ft.</li>
+				<li><b>CR</b> 1/4 (XP 50; PB +2)</li>
+			</ul>
+			<h4 style="margin-top:5px">Traits</h4>
+				<p><b><i>Magic Resistance.</i></b> The phaerimm has Advantage on saving throws against spells and other magical effects.</p>
+			<h4 style="margin-top:5px">Actions</h4>
+				<p><b><i>Multiattack.</i></b> The phaerimm makes two Stinger attacks.</p>
+				<p><b><i>Stinger.</i></b> <i>Melee Attack Roll:</i> +3, reach 5 ft. <i>Hit:</i> 3 (1d4 + 1) Piercing damage.</p>
+				<p><b><i>Spellcasting.</i></b> The phaerimm casts one of the following spells, requiring no spell components and using Charisma as the spellcasting ability (spell save DC 12):</p>
+				<p style="text-indent: -1em; margin-left: 1em; margin-top: 0px"><b>At Will: </b><i>Detect Thoughts, Mage Hand</i></p>
+			<p><b>Habitat:</b> Underdark, Urban; <b>Treasure:</b> Arcana, Implements</p>
+			<p><i>Source: Forgotten Realms: Adventures in Faerûn, p. 268</i></p>
+		</description>
+		<setters>
+			<set name="size">Small</set>
+			<set name="type">Aberration</set>
+			<set name="alignment">Neutral Evil</set>
+			<set name="ac">12</set>
+			<set name="initiative">+1</set>
+			<set name="hp">13 (3d6 + 3)</set>
+			<set name="speed">10 ft., Fly 30 ft. (hover)</set>
+			<set name="strength">11</set>
+			<set name="dexterity">12</set>
+			<set name="constitution">12</set>
+			<set name="intelligence">14</set>
+			<set name="wisdom">16</set>
+			<set name="charisma">14</set>
+			<set name="skills">Perception +5</set>
+			<set name="immunities">Charmed</set>
+			<set name="senses">Truesight 60 ft.; Passive Perception 15</set>
+			<set name="languages">Understands Common and Deep Speech but can’t speak; telepathy 30 ft.</set>
+			<set name="challenge">1/4</set>
+			<set name="proficiency">2</set>
+			<set name="habitat">Underdark, Urban</set>
+			<set name="treasure">Arcana, Implements</set>
+		</setters>
+	</element>
+
+	<element name="Phaerimm Agent" type="Information" source="Forgotten Realms: Adventures in Faerûn" id="ID_FRAF_INFORMATION_PHAERIMM_AGENT_STATBLOCK">
+		<description>
+			<h4 style="margin-top:0px" />
+			<p style="margin-bottom:5px"><i>Large Aberration, Neutral Evil</i></p>
+			<ul class="unstyled mb">
+				<li style="margin-bottom:-1em"><b>AC</b> 15</li>
+				<li style="text-align:right; margin-top:-1em"><b>Initiative</b> +4 (14)</li>
+				<li><b>HP</b> 123 (19d10 + 19)</li>
+				<li><b>Speed</b> 10 ft., Fly 40 ft. (hover)</li>
+			</ul>
+			<table style="text-align:center;margin-top:2px;margin-bottom:10px">
+				<tr style="font-size:8px"><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td></tr>
+				<tr><td><b>STR</b></td><td>12</td><td>+1</td><td>+1</td><td><b>DEX</b></td><td>18</td><td>+4</td><td>+4</td><td><b>CON</b></td><td>12</td><td>+1</td><td>+4</td></tr>
+				<tr><td><b>INT</b></td><td>17</td><td>+3</td><td>+6</td><td><b>WIS</b></td><td>16</td><td>+3</td><td>+6</td><td><b>CHA</b></td><td>18</td><td>+4</td><td>+7</td></tr>
+			</table>
+			<ul class="unstyled mb">
+				<li><b>Skills</b> Arcana +9, Insight +6, Perception +6</li>
+				<li><b>Immunities</b> Charmed</li>
+				<li><b>Senses</b> Truesight 120 ft.; Passive Perception 16</li>
+				<li><b>Languages</b> Understands Common and Deep Speech but can’t speak; telepathy 120 ft.</li>
+				<li><b>CR</b> 8 (XP 3,900; PB +3)</li>
+			</ul>
+			<h4 style="margin-top:5px">Traits</h4>
+				<p><b><i>Magic Resistance.</i></b> The phaerimm has Advantage on saving throws against spells and other magical effects.</p>
+			<h4 style="margin-top:5px">Actions</h4>
+				<p><b><i>Multiattack.</i></b> The phaerimm makes three attacks, using Dread Stinger or Mindwarp Ray in any combination.</p>
+				<p><b><i>Dread Stinger.</i></b> <i>Melee Attack Roll:</i> +7, reach 5 ft. <i>Hit:</i> 7 (1d6 + 4) Piercing damage plus 13 (2d12) Poison damage.</p>
+				<p><b><i>Mindwarp Ray.</i></b> <i>Ranged Attack Roll:</i> +7, range 120 ft. <i>Hit:</i> 13 (2d8 + 4) Psychic damage, and the target has the Charmed condition until the start of the phaerimm’s next turn.</p>
+				<p><b><i>Spellcasting.</i></b> The phaerimm casts one of the following spells, requiring no spell components and using Charisma as the spellcasting ability (spell save DC 15):</p>
+				<p style="text-indent: -1em; margin-left: 1em; margin-top: 0px; margin-bottom:-15px"><b>At Will: </b><i>Detect Magic, Detect Thoughts, Mage Hand</i></p>
+				<p style="text-indent: -1em; margin-left: 1em"><b>1/Day Each: </b><i>Clairvoyance, Major Image, Synaptic Static</i></p>
+			<h4 style="margin-top:5px">Bonus Actions</h4>
+				<p><b><i>Teleport.</i></b> The phaerimm teleports up to 30 feet to an unoccupied space it can see.</p>
+			<h4 style="margin-top:5px">Reactions</h4>
+				<p><b><i>Protective Magic (3/Day).</i></b> The phaerimm casts <i>Counterspell</i> or <i>Shield</i> in response to the spell’s trigger, using the same spellcasting ability as Spellcasting.</p>
+			<p><b>Habitat:</b> Underdark, Urban; <b>Treasure:</b> Arcana, Implements</p>
+			<p><i>Source: Forgotten Realms: Adventures in Faerûn, p. 269</i></p>
+		</description>
+		<setters>
+			<set name="size">Large</set>
+			<set name="type">Aberration</set>
+			<set name="alignment">Neutral Evil</set>
+			<set name="ac">15</set>
+			<set name="initiative">+4</set>
+			<set name="hp">123 (19d10 + 19)</set>
+			<set name="speed">10 ft., Fly 40 ft. (hover)</set>
+			<set name="strength">12</set>
+			<set name="dexterity">18</set>
+			<set name="constitution">12</set>
+			<set name="intelligence">17</set>
+			<set name="wisdom">16</set>
+			<set name="charisma">18</set>
+			<set name="saves">Con +4, Int +6, Wis +6, Cha +7</set>
+			<set name="skills">Arcana +9, Insight +6, Perception +6</set>
+			<set name="immunities">Charmed</set>
+			<set name="senses">Truesight 120 ft.; Passive Perception 16</set>
+			<set name="languages">Understands Common and Deep Speech but can’t speak; telepathy 120 ft.</set>
+			<set name="challenge">8</set>
+			<set name="proficiency">3</set>
+			<set name="habitat">Underdark, Urban</set>
+			<set name="treasure">Arcana, Implements</set>
+		</setters>
+	</element>
+
+	<element name="Polar Serpent" type="Information" source="Forgotten Realms: Adventures in Faerûn" id="ID_FRAF_INFORMATION_POLAR_SERPENT_STATBLOCK">
+		<description>
+			<h4 style="margin-top:0px" />
+			<p style="margin-bottom:5px"><i>Large Elemental, Neutral</i></p>
+			<ul class="unstyled mb">
+				<li style="margin-bottom:-1em"><b>AC</b> 14</li>
+				<li style="text-align:right; margin-top:-1em"><b>Initiative</b> +4 (14)</li>
+				<li><b>HP</b> 58 (9d10 + 9)</li>
+				<li><b>Speed</b> 40 ft., Fly 40 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:2px;margin-bottom:10px">
+				<tr style="font-size:8px"><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td></tr>
+				<tr><td><b>STR</b></td><td>18</td><td>+4</td><td>+4</td><td><b>DEX</b></td><td>19</td><td>+4</td><td>+4</td><td><b>CON</b></td><td>12</td><td>+1</td><td>+1</td></tr>
+				<tr><td><b>INT</b></td><td>4</td><td>−3</td><td>−3</td><td><b>WIS</b></td><td>12</td><td>+1</td><td>+1</td><td><b>CHA</b></td><td>6</td><td>−2</td><td>−2</td></tr>
+			</table>
+			<ul class="unstyled mb">
+				<li><b>Skills</b> Perception +3, Stealth +6</li>
+				<li><b>Vulnerabilities</b> Fire</li>
+				<li><b>Immunities</b> Cold</li>
+				<li><b>Senses</b> Darkvision 60 ft.; Passive Perception 13</li>
+				<li><b>Languages</b> Understands Primordial but can’t speak</li>
+				<li><b>CR</b> 3 (XP 700; PB +2)</li>
+			</ul>
+			<h4 style="margin-top:5px">Traits</h4>
+				<p><b><i>Misty Slithering.</i></b> The serpent can move through a space as narrow as 1 inch at no extra cost.</p>
+			<h4 style="margin-top:5px">Actions</h4>
+				<p><b><i>Multiattack.</i></b> The serpent makes one Bite attack and uses Constrict.</p>
+				<p><b><i>Bite.</i></b> <i>Melee Attack Roll:</i> +6, reach 5 ft. <i>Hit:</i> 8 (1d8 + 4) Piercing damage plus 3 (1d6) Cold damage.</p>
+				<p><b><i>Constrict.</i></b> <i>Strength Saving Throw:</i> DC 14, one Medium or smaller creature the serpent can see within 10 feet. <i>Failure:</i> 3 (1d6) Bludgeoning damage plus 7 (2d6) Cold damage. The target has the Grappled condition (escape DC 14), and it has the Restrained condition until the grapple ends.</p>
+			<p><b>Habitat:</b> Arctic, Underdark; <b>Treasure:</b> None</p>
+			<p><i>Source: Forgotten Realms: Adventures in Faerûn, p. 269</i></p>
+		</description>
+		<setters>
+			<set name="size">Large</set>
+			<set name="type">Elemental</set>
+			<set name="alignment">Neutral</set>
+			<set name="ac">14</set>
+			<set name="initiative">+4</set>
+			<set name="hp">58 (9d10 + 9)</set>
+			<set name="speed">40 ft., Fly 40 ft.</set>
+			<set name="strength">18</set>
+			<set name="dexterity">19</set>
+			<set name="constitution">12</set>
+			<set name="intelligence">4</set>
+			<set name="wisdom">12</set>
+			<set name="charisma">6</set>
+			<set name="skills">Perception +3, Stealth +6</set>
+			<set name="vulnerabilities">Fire</set>
+			<set name="immunities">Cold</set>
+			<set name="senses">Darkvision 60 ft.; Passive Perception 13</set>
+			<set name="languages">Understands Primordial but can’t speak</set>
+			<set name="challenge">3</set>
+			<set name="proficiency">2</set>
+			<set name="habitat">Arctic, Underdark</set>
+			<set name="treasure">None</set>
+		</setters>
+	</element>
+
+	<element name="Queen Forfallen" type="Information" source="Forgotten Realms: Adventures in Faerûn" id="ID_FRAF_INFORMATION_QUEEN_FORFALLEN_STATBLOCK">
+		<description>
+			<h4 style="margin-top:0px" />
+			<p style="margin-bottom:5px"><i>Medium Construct, Neutral Evil</i></p>
+			<ul class="unstyled mb">
+				<li style="margin-bottom:-1em"><b>AC</b> 16</li>
+				<li style="text-align:right; margin-top:-1em"><b>Initiative</b> +6 (16)</li>
+				<li><b>HP</b> 153 (18d8 + 72)</li>
+				<li><b>Speed</b> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:2px;margin-bottom:10px">
+				<tr style="font-size:8px"><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td></tr>
+				<tr><td><b>STR</b></td><td>20</td><td>+5</td><td>+5</td><td><b>DEX</b></td><td>14</td><td>+2</td><td>+2</td><td><b>CON</b></td><td>19</td><td>+4</td><td>+4</td></tr>
+				<tr><td><b>INT</b></td><td>15</td><td>+2</td><td>+2</td><td><b>WIS</b></td><td>17</td><td>+3</td><td>+7</td><td><b>CHA</b></td><td>18</td><td>+4</td><td>+4</td></tr>
+			</table>
+			<ul class="unstyled mb">
+				<li><b>Skills</b> Athletics +9, Insight +7, Perception +7</li>
+				<li><b>Immunities</b> Poison; Exhaustion, Petrified, Poisoned</li>
+				<li><b>Gear</b> Breastplate, Greataxe, Handaxes (6)</li>
+				<li><b>Senses</b> Passive Perception 17</li>
+				<li><b>Languages</b> Common</li>
+				<li><b>CR</b> 10 (XP 5,900; PB +4)</li>
+			</ul>
+			<h4 style="margin-top:5px">Traits</h4>
+				<p><b><i>Inspiring Presence.</i></b> Creatures of Forfallen’s choice in a 30-foot Emanation originating from her, other than herself, have Advantage on attack rolls. This trait doesn’t work while she has the Incapacitated condition.</p>
+				<p><b><i>Magic Resistance.</i></b> Forfallen has Advantage on saving throws against spells and other magical effects.</p>
+			<h4 style="margin-top:5px">Actions</h4>
+				<p><b><i>Multiattack.</i></b> Forfallen makes three attacks, using Greataxe or Handaxe in any combination.</p>
+				<p><b><i>Greataxe.</i></b> <i>Melee Attack Roll:</i> +9, reach 5 ft. <i>Hit:</i> 18 (2d12 + 5) Slashing damage, and the target has the Poisoned condition until the end of its next turn.</p>
+				<p><b><i>Handaxe.</i></b> <i>Melee or Ranged Attack Roll:</i> +9, reach 5 ft. or range 20/60 ft. <i>Hit:</i> 22 (5d6 + 5) Slashing damage.</p>
+			<h4 style="margin-top:5px">Bonus Actions</h4>
+				<p><b><i>Rust’s Grip.</i></b> <i>Constitution Saving Throw:</i> DC 16, one creature Forfallen can see within 20 feet (with Disadvantage if it has the Poisoned condition). <i>First Failure:</i> The target has the Restrained condition and repeats the save at the end of its next turn if it is still Restrained, ending the effect on itself on a success. <i>Second Failure:</i> The target has the Petrified condition instead of the Restrained condition, as a statue of rusted iron.</p>
+			<p><i>Source: Forgotten Realms: Adventures in Faerûn, p. 271</i></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">Construct</set>
+			<set name="alignment">Neutral Evil</set>
+			<set name="ac">16</set>
+			<set name="initiative">+6</set>
+			<set name="hp">153 (18d8 + 72)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">20</set>
+			<set name="dexterity">14</set>
+			<set name="constitution">19</set>
+			<set name="intelligence">15</set>
+			<set name="wisdom">17</set>
+			<set name="charisma">18</set>
+			<set name="saves">Wis +7</set>
+			<set name="skills">Athletics +9, Insight +7, Perception +7</set>
+			<set name="immunities">Poison; Exhaustion, Petrified, Poisoned</set>
+			<set name="gear">Breastplate, Greataxe, Handaxes (6)</set>
+			<set name="senses">Passive Perception 17</set>
+			<set name="languages">Common</set>
+			<set name="challenge">10</set>
+			<set name="proficiency">4</set>
+		</setters>
+	</element>
+
+	<element name="Rusted Behemoth" type="Information" source="Forgotten Realms: Adventures in Faerûn" id="ID_FRAF_INFORMATION_RUSTED_BEHEMOTH_STATBLOCK">
+		<description>
+			<h4 style="margin-top:0px" />
+			<p style="margin-bottom:5px"><i>Huge Construct, Neutral</i></p>
+			<ul class="unstyled mb">
+				<li style="margin-bottom:-1em"><b>AC</b> 18</li>
+				<li style="text-align:right; margin-top:-1em"><b>Initiative</b> +0 (10)</li>
+				<li><b>HP</b> 157 (15d12 + 60)</li>
+				<li><b>Speed</b> 40 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:2px;margin-bottom:10px">
+				<tr style="font-size:8px"><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td></tr>
+				<tr><td><b>STR</b></td><td>22</td><td>+6</td><td>+6</td><td><b>DEX</b></td><td>10</td><td>+0</td><td>+0</td><td><b>CON</b></td><td>19</td><td>+4</td><td>+4</td></tr>
+				<tr><td><b>INT</b></td><td>6</td><td>−2</td><td>−2</td><td><b>WIS</b></td><td>12</td><td>+1</td><td>+1</td><td><b>CHA</b></td><td>6</td><td>−2</td><td>−2</td></tr>
+			</table>
+			<ul class="unstyled mb">
+				<li><b>Immunities</b> Poison; Exhaustion, Petrified, Poisoned</li>
+				<li><b>Senses</b> Darkvision 120 ft.; Passive Perception 11</li>
+				<li><b>Languages</b> Common, Giant</li>
+				<li><b>CR</b> 9 (XP 5,000; PB +4)</li>
+			</ul>
+			<h4 style="margin-top:5px">Actions</h4>
+				<p><b><i>Multiattack.</i></b> The Rusted makes three attacks, using Slam or Rusted Shot Put in any combination.</p>
+				<p><b><i>Slam.</i></b> <i>Melee Attack Roll:</i> +10, reach 10 ft. <i>Hit:</i> 20 (4d6 + 6) Bludgeoning damage.</p>
+				<p><b><i>Rusted Shot Put.</i></b> <i>Ranged Attack Roll:</i> +10, range 60/240 ft. <i>Hit:</i> 15 (2d8 + 6) Bludgeoning damage, and the target has the Poisoned condition until the end of its next turn.</p>
+			<h4 style="margin-top:5px">Reactions</h4>
+				<p><b><i>Rust-Riddled Hide.</i></b> <i>Trigger:</i> The Rusted is hit by an attack roll that deals Bludgeoning, Piercing, or Slashing damage. <i>Response—Constitution Saving Throw:</i> DC 16, each creature of the Rusted’s choice in a 5-foot Emanation originating from the Rusted. <i>Failure:</i> The target has the Poisoned condition until the end of its next turn.</p>
+			<p><b>Habitat:</b> Coastal, Forest; <b>Treasure:</b> Individual</p>
+			<p><i>Source: Forgotten Realms: Adventures in Faerûn, p. 272</i></p>
+		</description>
+		<setters>
+			<set name="size">Huge</set>
+			<set name="type">Construct</set>
+			<set name="alignment">Neutral</set>
+			<set name="ac">18</set>
+			<set name="initiative">+0</set>
+			<set name="hp">157 (15d12 + 60)</set>
+			<set name="speed">40 ft.</set>
+			<set name="strength">22</set>
+			<set name="dexterity">10</set>
+			<set name="constitution">19</set>
+			<set name="intelligence">6</set>
+			<set name="wisdom">12</set>
+			<set name="charisma">6</set>
+			<set name="immunities">Poison; Exhaustion, Petrified, Poisoned</set>
+			<set name="senses">Darkvision 120 ft.; Passive Perception 11</set>
+			<set name="languages">Common, Giant</set>
+			<set name="challenge">9</set>
+			<set name="proficiency">4</set>
+			<set name="habitat">Coastal, Forest</set>
+			<set name="treasure">Individual</set>
+		</setters>
+	</element>
+
+	<element name="Rusted Berserker" type="Information" source="Forgotten Realms: Adventures in Faerûn" id="ID_FRAF_INFORMATION_RUSTED_BERSERKER_STATBLOCK">
+		<description>
+			<h4 style="margin-top:0px" />
+			<p style="margin-bottom:5px"><i>Medium Construct, Neutral</i></p>
+			<ul class="unstyled mb">
+				<li style="margin-bottom:-1em"><b>AC</b> 16</li>
+				<li style="text-align:right; margin-top:-1em"><b>Initiative</b> +2 (12)</li>
+				<li><b>HP</b> 82 (11d8 + 33)</li>
+				<li><b>Speed</b> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:2px;margin-bottom:10px">
+				<tr style="font-size:8px"><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td></tr>
+				<tr><td><b>STR</b></td><td>18</td><td>+4</td><td>+4</td><td><b>DEX</b></td><td>14</td><td>+2</td><td>+2</td><td><b>CON</b></td><td>17</td><td>+3</td><td>+3</td></tr>
+				<tr><td><b>INT</b></td><td>6</td><td>−2</td><td>−2</td><td><b>WIS</b></td><td>10</td><td>+0</td><td>+0</td><td><b>CHA</b></td><td>6</td><td>−2</td><td>−2</td></tr>
+			</table>
+			<ul class="unstyled mb">
+				<li><b>Immunities</b> Poison; Exhaustion, Petrified, Poisoned</li>
+				<li><b>Gear</b> Greatsword, Javelins (6)</li>
+				<li><b>Senses</b> Passive Perception 10</li>
+				<li><b>Languages</b> Common</li>
+				<li><b>CR</b> 4 (XP 1,100; PB +2)</li>
+			</ul>
+			<h4 style="margin-top:5px">Actions</h4>
+				<p><b><i>Multiattack.</i></b> The Rusted makes two attacks, using Greatsword or Javelin in any combination.</p>
+				<p><b><i>Greatsword.</i></b> <i>Melee Attack Roll:</i> +6, reach 5 ft. <i>Hit:</i> 11 (2d6 + 4) Slashing damage, and the target has the Poisoned condition until the end of its next turn.</p>
+				<p><b><i>Javelin.</i></b> <i>Melee or Ranged Attack Roll:</i> +6, reach 5 ft. or range 30/120 ft. <i>Hit:</i> 11 (2d6 + 4) Piercing damage, and the target has the Poisoned condition until the end of its next turn.</p>
+			<p><b>Habitat:</b> Coastal, Forest; <b>Treasure:</b> Individual</p>
+			<p><i>Source: Forgotten Realms: Adventures in Faerûn, p. 273</i></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">Construct</set>
+			<set name="alignment">Neutral</set>
+			<set name="ac">16</set>
+			<set name="initiative">+2</set>
+			<set name="hp">82 (11d8 + 33)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">18</set>
+			<set name="dexterity">14</set>
+			<set name="constitution">17</set>
+			<set name="intelligence">6</set>
+			<set name="wisdom">10</set>
+			<set name="charisma">6</set>
+			<set name="immunities">Poison; Exhaustion, Petrified, Poisoned</set>
+			<set name="gear">Greatsword, Javelins (6)</set>
+			<set name="senses">Passive Perception 10</set>
+			<set name="languages">Common</set>
+			<set name="challenge">4</set>
+			<set name="proficiency">2</set>
+			<set name="habitat">Coastal, Forest</set>
+			<set name="treasure">Individual</set>
+		</setters>
+	</element>
+
+	<element name="Rusted Wyrm" type="Information" source="Forgotten Realms: Adventures in Faerûn" id="ID_FRAF_INFORMATION_RUSTED_WYRM_STATBLOCK">
+		<description>
+			<h4 style="margin-top:0px" />
+			<p style="margin-bottom:5px"><i>Gargantuan Construct, Neutral</i></p>
+			<ul class="unstyled mb">
+				<li style="margin-bottom:-1em"><b>AC</b> 20</li>
+				<li style="text-align:right; margin-top:-1em"><b>Initiative</b> +6 (16)</li>
+				<li><b>HP</b> 231 (14d20 + 84)</li>
+				<li><b>Speed</b> 40 ft., Swim 60 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:2px;margin-bottom:10px">
+				<tr style="font-size:8px"><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td></tr>
+				<tr><td><b>STR</b></td><td>25</td><td>+7</td><td>+7</td><td><b>DEX</b></td><td>13</td><td>+1</td><td>+1</td><td><b>CON</b></td><td>22</td><td>+6</td><td>+6</td></tr>
+				<tr><td><b>INT</b></td><td>8</td><td>−1</td><td>−1</td><td><b>WIS</b></td><td>14</td><td>+2</td><td>+2</td><td><b>CHA</b></td><td>6</td><td>−2</td><td>−2</td></tr>
+			</table>
+			<ul class="unstyled mb">
+				<li><b>Immunities</b> Fire, Poison; Exhaustion, Frightened, Petrified, Poisoned</li>
+				<li><b>Senses</b> Darkvision 120 ft.; Passive Perception 12</li>
+				<li><b>Languages</b> Common, Draconic</li>
+				<li><b>CR</b> 14 (XP 11,500; PB +5)</li>
+			</ul>
+			<h4 style="margin-top:5px">Traits</h4>
+				<p><b><i>Legendary Resistance (3/Day).</i></b> If the Rusted fails a saving throw, it can choose to succeed instead.</p>
+			<h4 style="margin-top:5px">Actions</h4>
+				<p><b><i>Multiattack.</i></b> The Rusted makes two Bite attacks.</p>
+				<p><b><i>Bite.</i></b> <i>Melee Attack Roll:</i> +12, reach 20 ft. <i>Hit:</i> 29 (4d10 + 7) Piercing damage.</p>
+				<p><b><i>Steam Breath (Recharge 5–6).</i></b> <i>Dexterity Saving Throw:</i> DC 19, each creature and flammable object that isn’t being worn or carried in a 60-foot Cone. <i>Failure:</i> 45 (7d12) Fire damage, and the target starts burning. <i>Success:</i> Half damage only. <i>Failure or Success:</i> Being underwater doesn’t grant Resistance to this Fire damage.</p>
+			<h4 style="margin-top:5px">Bonus Actions</h4>
+				<p><b><i>Encasing Rust.</i></b> <i>Constitution Saving Throw:</i> DC 19, one creature within 20 feet of the Rusted. <i>Failure:</i> 14 (4d6) Poison damage, and the target has the Poisoned condition until the end of its next turn. While Poisoned, the target has the Paralyzed condition.</p>
+			<p><b>Habitat:</b> Coastal, Forest; <b>Treasure:</b> Individual</p>
+			<p><i>Source: Forgotten Realms: Adventures in Faerûn, p. 273</i></p>
+		</description>
+		<setters>
+			<set name="size">Gargantuan</set>
+			<set name="type">Construct</set>
+			<set name="alignment">Neutral</set>
+			<set name="ac">20</set>
+			<set name="initiative">+6</set>
+			<set name="hp">231 (14d20 + 84)</set>
+			<set name="speed">40 ft., Swim 60 ft.</set>
+			<set name="strength">25</set>
+			<set name="dexterity">13</set>
+			<set name="constitution">22</set>
+			<set name="intelligence">8</set>
+			<set name="wisdom">14</set>
+			<set name="charisma">6</set>
+			<set name="immunities">Fire, Poison; Exhaustion, Frightened, Petrified, Poisoned</set>
+			<set name="senses">Darkvision 120 ft.; Passive Perception 12</set>
+			<set name="languages">Common, Draconic</set>
+			<set name="challenge">14</set>
+			<set name="proficiency">5</set>
+			<set name="habitat">Coastal, Forest</set>
+			<set name="treasure">Individual</set>
+		</setters>
+	</element>
+
+	<element name="Sammaster (Dracolich Form)" type="Information" source="Forgotten Realms: Adventures in Faerûn" id="ID_FRAF_INFORMATION_SAMMASTER_DRACOLICH_FORM_STATBLOCK">
+		<description>
+			<h4 style="margin-top:0px" />
+			<p style="margin-bottom:5px"><i>Huge Undead, Chaotic Evil</i></p>
+			<ul class="unstyled mb">
+				<li style="margin-bottom:-1em"><b>AC</b> 20</li>
+				<li style="text-align:right; margin-top:-1em"><b>Initiative</b> +14 (24)</li>
+				<li><b>HP</b> 276 (24d12 + 120)</li>
+				<li><b>Speed</b> 40 ft., Burrow 30 ft., Fly 80 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:2px;margin-bottom:10px">
+				<tr style="font-size:8px"><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td></tr>
+				<tr><td><b>STR</b></td><td>25</td><td>+7</td><td>+7</td><td><b>DEX</b></td><td>10</td><td>+0</td><td>+7</td><td><b>CON</b></td><td>21</td><td>+5</td><td>+12</td></tr>
+				<tr><td><b>INT</b></td><td>23</td><td>+6</td><td>+13</td><td><b>WIS</b></td><td>15</td><td>+2</td><td>+9</td><td><b>CHA</b></td><td>21</td><td>+5</td><td>+5</td></tr>
+			</table>
+			<ul class="unstyled mb">
+				<li><b>Skills</b> Arcana +20, History +13, Perception +16</li>
+				<li><b>Immunities</b> Acid, Necrotic, Poison; Charmed, Exhaustion, Frightened, Paralyzed, Poisoned</li>
+				<li><b>Senses</b> Blindsight 60 ft., Darkvision 120 ft.; Passive Perception 26</li>
+				<li><b>Languages</b> Common, Draconic, Infernal</li>
+				<li><b>CR</b> 22 (XP 41,000; PB +7)</li>
+			</ul>
+			<h4 style="margin-top:5px">Traits</h4>
+				<p><b><i>Legendary Resistance (3/Day).</i></b> If Sammaster fails a saving throw, he can choose to succeed instead.</p>
+				<p><b><i>Life Suppression.</i></b> Creatures within 60 feet of Sammaster can’t regain Hit Points.</p>
+				<p><b><i>Magic Resistance.</i></b> Sammaster has Advantage on saving throws against spells and other magical effects.</p>
+				<p><b><i>Soul Gem.</i></b> A magical gem is Sammaster’s heart, and it can’t be damaged or removed until he has 0 Hit Points. At 0 Hit Points, this form turns to dust. After 1d10 days, if the gem still exists, he appears in an unoccupied space within 5 feet of it and uses the Sammaster (Lich Form) stat block. The gem is a Tiny object (AC 20; HP 50; Immunity to Acid, Necrotic, Poison, and Psychic damage) that regains all its Hit Points at the end of every turn and turns to dust at 0 Hit Points.</p>
+			<h4 style="margin-top:5px">Actions</h4>
+				<p><b><i>Multiattack.</i></b> Sammaster makes three Rend attacks. He can replace one attack with a use of Spellcasting to cast <i>Blight</i> or <i>Ray of Sickness</i> (level 6 version).</p>
+				<p><b><i>Rend.</i></b> <i>Melee Attack Roll:</i> +14, reach 10 ft. <i>Hit:</i> 18 (2d10 + 7) Slashing damage plus 18 (4d8) Necrotic damage.</p>
+				<p><b><i>Corroding Breath (Recharge 5–6).</i></b> <i>Constitution Saving Throw:</i> DC 20, each creature in a 90-foot Cone. <i>Failure:</i> 52 (8d12) Acid or Necrotic damage (Sammaster’s choice). <i>Success:</i> Half damage.</p>
+				<p><b><i>Spellcasting.</i></b> Sammaster casts one of the following spells, requiring no Material components and using Intelligence as the spellcasting ability (spell save DC 21, +13 to hit with spell attacks):</p>
+				<p style="text-indent: -1em; margin-left: 1em; margin-top: 0px; margin-bottom:-15px"><b>At Will: </b><i>Blight, Detect Magic, Dispel Magic, Mage Hand, Prestidigitation, Ray of Sickness (level 6 version)</i></p>
+				<p style="text-indent: -1em; margin-left: 1em; margin-bottom:-15px"><b>2/Day Each: </b><i>Dimension Door, Speak with Dead</i></p>
+				<p style="text-indent: -1em; margin-left: 1em"><b>1/Day Each: </b><i>Create Undead (level 8 version), Power Word Kill</i></p>
+			<h4 style="margin-top:5px">Legendary Actions</h4>
+				<p class="flavor" style="margin-bottom: 5px">Legendary Action Uses: 3. Immediately after another creature’s turn, Sammaster can expend a use to take one of the following actions. Sammaster regains all expended uses at the start of each of his turns.</p>
+				<p><b><i>Pounce.</i></b> Sammaster moves up to half his Speed, and he makes one Rend attack.</p>
+				<p><b><i>Sickening Ray.</i></b> Sammaster uses Spellcasting to cast <i>Ray of Sickness</i> (level 6 version).</p>
+				<p><b><i>Terrifying Presence.</i></b> <i>Wisdom Saving Throw:</i> DC 21, each creature in a 20-foot Emanation originating from Sammaster. <i>Failure:</i> 13 (2d12) Psychic damage, and the target has the Frightened condition until the end of its next turn. <i>Failure or Success:</i> Sammaster can’t take this action again until the start of his next turn.</p>
+			<p><i>Source: Forgotten Realms: Adventures in Faerûn, p. 275</i></p>
+		</description>
+		<setters>
+			<set name="size">Huge</set>
+			<set name="type">Undead</set>
+			<set name="alignment">Chaotic Evil</set>
+			<set name="ac">20</set>
+			<set name="initiative">+14</set>
+			<set name="hp">276 (24d12 + 120)</set>
+			<set name="speed">40 ft., Burrow 30 ft., Fly 80 ft.</set>
+			<set name="strength">25</set>
+			<set name="dexterity">10</set>
+			<set name="constitution">21</set>
+			<set name="intelligence">23</set>
+			<set name="wisdom">15</set>
+			<set name="charisma">21</set>
+			<set name="saves">Dex +7, Con +12, Int +13, Wis +9</set>
+			<set name="skills">Arcana +20, History +13, Perception +16</set>
+			<set name="immunities">Acid, Necrotic, Poison; Charmed, Exhaustion, Frightened, Paralyzed, Poisoned</set>
+			<set name="senses">Blindsight 60 ft., Darkvision 120 ft.; Passive Perception 26</set>
+			<set name="languages">Common, Draconic, Infernal</set>
+			<set name="challenge">22</set>
+			<set name="proficiency">7</set>
+		</setters>
+	</element>
+
+	<element name="Sammaster (Lich Form)" type="Information" source="Forgotten Realms: Adventures in Faerûn" id="ID_FRAF_INFORMATION_SAMMASTER_LICH_FORM_STATBLOCK">
+		<description>
+			<h4 style="margin-top:0px" />
+			<p style="margin-bottom:5px"><i>Medium Undead (Wizard), Chaotic Evil</i></p>
+			<ul class="unstyled mb">
+				<li style="margin-bottom:-1em"><b>AC</b> 18</li>
+				<li style="text-align:right; margin-top:-1em"><b>Initiative</b> +16 (26)</li>
+				<li><b>HP</b> 322 (43d8 + 129)</li>
+				<li><b>Speed</b> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:2px;margin-bottom:10px">
+				<tr style="font-size:8px"><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td></tr>
+				<tr><td><b>STR</b></td><td>12</td><td>+1</td><td>+1</td><td><b>DEX</b></td><td>14</td><td>+2</td><td>+9</td><td><b>CON</b></td><td>16</td><td>+3</td><td>+10</td></tr>
+				<tr><td><b>INT</b></td><td>23</td><td>+6</td><td>+13</td><td><b>WIS</b></td><td>15</td><td>+2</td><td>+9</td><td><b>CHA</b></td><td>21</td><td>+5</td><td>+5</td></tr>
+			</table>
+			<ul class="unstyled mb">
+				<li><b>Skills</b> Arcana +20, History +13, Perception +9</li>
+				<li><b>Resistances</b> Acid, Cold, Lightning</li>
+				<li><b>Immunities</b> Necrotic, Poison; Charmed, Exhaustion, Frightened, Paralyzed, Poisoned</li>
+				<li><b>Senses</b> Blindsight 60 ft., Darkvision 120 ft.; Passive Perception 19</li>
+				<li><b>Languages</b> Common, Draconic, Infernal</li>
+				<li><b>CR</b> 22 (XP 41,000; PB +7)</li>
+			</ul>
+			<h4 style="margin-top:5px">Traits</h4>
+				<p><b><i>Legendary Resistance (3/Day).</i></b> If Sammaster fails a saving throw, he can choose to succeed instead.</p>
+				<p><b><i>Life Suppression.</i></b> Creatures within 60 feet of Sammaster can’t regain Hit Points.</p>
+				<p><b><i>Magic Resistance.</i></b> Sammaster has Advantage on saving throws against spells and other magical effects.</p>
+				<p><b><i>Soul Gem.</i></b> If Sammaster drops to 0 Hit Points while his soul gem exists, this form turns to dust. After 1d10 days, he appears in the gem’s space and uses the Sammaster (Dracolich Form) stat block. The gem is a Tiny object (AC 20; HP 50; Immunity to Acid, Necrotic, Poison, and Psychic damage) that regains all its Hit Points at the end of every turn and turns to dust at 0 Hit Points. To replace a destroyed gem, he must perform an 8-hour ritual that consumes a gem worth 1,000+ GP and spend another 5,000 GP.</p>
+			<h4 style="margin-top:5px">Actions</h4>
+				<p><b><i>Multiattack.</i></b> Sammaster makes three attacks, using Corrosive Burst or Paralyzing Touch in any combination. He can replace two attacks with a use of Spellcasting.</p>
+				<p><b><i>Corrosive Burst.</i></b> <i>Melee or Ranged Attack Roll:</i> +13, reach 5 ft. or range 120 ft. <i>Hit:</i> 38 (5d12 + 6) Acid or Necrotic damage (Sammaster’s choice).</p>
+				<p><b><i>Paralyzing Touch.</i></b> <i>Melee Attack Roll:</i> +13, reach 5 ft. <i>Hit:</i> 16 (3d6 + 6) Cold damage, and the target has the Paralyzed condition until the start of Sammaster’s next turn.</p>
+				<p><b><i>Spellcasting.</i></b> Sammaster casts one of the following spells, requiring no Material components and using Intelligence as the spellcasting ability (spell save DC 21):</p>
+				<p style="text-indent: -1em; margin-left: 1em; margin-top: 0px; margin-bottom:-15px"><b>At Will: </b><i>Cone of Cold, Detect Magic, Dispel Magic, Invisibility, Mage Hand, Prestidigitation</i></p>
+				<p style="text-indent: -1em; margin-left: 1em; margin-bottom:-15px"><b>2/Day Each: </b><i>Speak with Dead, Wall of Force</i></p>
+				<p style="text-indent: -1em; margin-left: 1em"><b>1/Day Each: </b><i>Create Undead (level 8 version), Disintegrate, Power Word Kill</i></p>
+			<h4 style="margin-top:5px">Reactions</h4>
+				<p><b><i>Protective Magic.</i></b> Sammaster casts <i>Counterspell</i> or <i>Shield</i> in response to the spell’s trigger, using the same spellcasting ability as Spellcasting.</p>
+			<h4 style="margin-top:5px">Legendary Actions</h4>
+				<p class="flavor" style="margin-bottom: 5px">Legendary Action Uses: 3. Immediately after another creature’s turn, Sammaster can expend a use to take one of the following actions. Sammaster regains all expended uses at the start of each of his turns.</p>
+				<p><b><i>Deathly Teleport.</i></b> Sammaster teleports up to 60 feet to an unoccupied space he can see, and each creature within 10 feet of the space he left takes 19 (3d12) Necrotic damage.</p>
+				<p><b><i>Dissolve.</i></b> Sammaster makes one Corrosive Burst attack.</p>
+				<p><b><i>Terrifying Presence.</i></b> <i>Wisdom Saving Throw:</i> DC 21, each creature in a 20-foot Emanation originating from Sammaster. <i>Failure:</i> 13 (2d12) Psychic damage, and the target has the Frightened condition until the end of its next turn. <i>Failure or Success:</i> Sammaster can’t take this action again until the start of his next turn.</p>
+			<p><i>Source: Forgotten Realms: Adventures in Faerûn, p. 276</i></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">Undead (Wizard)</set>
+			<set name="alignment">Chaotic Evil</set>
+			<set name="ac">18</set>
+			<set name="initiative">+16</set>
+			<set name="hp">322 (43d8 + 129)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">12</set>
+			<set name="dexterity">14</set>
+			<set name="constitution">16</set>
+			<set name="intelligence">23</set>
+			<set name="wisdom">15</set>
+			<set name="charisma">21</set>
+			<set name="saves">Dex +9, Con +10, Int +13, Wis +9</set>
+			<set name="skills">Arcana +20, History +13, Perception +9</set>
+			<set name="resistances">Acid, Cold, Lightning</set>
+			<set name="immunities">Necrotic, Poison; Charmed, Exhaustion, Frightened, Paralyzed, Poisoned</set>
+			<set name="senses">Blindsight 60 ft., Darkvision 120 ft.; Passive Perception 19</set>
+			<set name="languages">Common, Draconic, Infernal</set>
+			<set name="challenge">22</set>
+			<set name="proficiency">7</set>
+		</setters>
+	</element>
+
+	<element name="Spirit Dragon Wyrmling" type="Information" source="Forgotten Realms: Adventures in Faerûn" id="ID_FRAF_INFORMATION_SPIRIT_DRAGON_WYRMLING_STATBLOCK">
+		<description>
+			<h4 style="margin-top:0px" />
+			<p style="margin-bottom:5px"><i>Medium Dragon, Neutral</i></p>
+			<ul class="unstyled mb">
+				<li style="margin-bottom:-1em"><b>AC</b> 16</li>
+				<li style="text-align:right; margin-top:-1em"><b>Initiative</b> +3 (13)</li>
+				<li><b>HP</b> 52 (8d8 + 16)</li>
+				<li><b>Speed</b> 30 ft., Burrow 20 ft., Fly 60 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:2px;margin-bottom:10px">
+				<tr style="font-size:8px"><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td></tr>
+				<tr><td><b>STR</b></td><td>15</td><td>+2</td><td>+2</td><td><b>DEX</b></td><td>12</td><td>+1</td><td>+3</td><td><b>CON</b></td><td>15</td><td>+2</td><td>+4</td></tr>
+				<tr><td><b>INT</b></td><td>14</td><td>+2</td><td>+2</td><td><b>WIS</b></td><td>11</td><td>+0</td><td>+0</td><td><b>CHA</b></td><td>14</td><td>+2</td><td>+2</td></tr>
+			</table>
+			<ul class="unstyled mb">
+				<li><b>Skills</b> Perception +2, Stealth +3</li>
+				<li><b>Resistances</b> Necrotic</li>
+				<li><b>Senses</b> Blindsight 10 ft., Darkvision 60 ft.; Passive Perception 12</li>
+				<li><b>Languages</b> Common, Draconic; telepathy 120 ft.</li>
+				<li><b>CR</b> 2 (XP 450; PB +2)</li>
+			</ul>
+			<h4 style="margin-top:5px">Actions</h4>
+				<p><b><i>Rend.</i></b> <i>Melee Attack Roll:</i> +4, reach 5 ft. <i>Hit:</i> 9 (2d6 + 2) Slashing damage plus 3 (1d6) Necrotic damage.</p>
+				<p><b><i>Ruinous Breath (Recharge 5–6).</i></b> <i>Constitution Saving Throw:</i> DC 12, each creature in a 15-foot Cone. <i>Failure:</i> 13 (3d8) Necrotic damage. <i>Success:</i> Half damage.</p>
+				<p><b><i>Time-Warping Breath.</i></b> <i>Wisdom Saving Throw:</i> DC 12, each creature in a 15-foot Cone that this breath isn’t already affecting. <i>Failure:</i> The target’s Speed is halved, it can’t take Reactions, and it can take either an action or a Bonus Action on its turn, not both. It repeats the save at the end of each of its turns, ending the effect on itself on a success. After 1 minute, it succeeds automatically.</p>
+			<p><i>Source: Forgotten Realms: Adventures in Faerûn, p. 277</i></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">Dragon</set>
+			<set name="alignment">Neutral</set>
+			<set name="ac">16</set>
+			<set name="initiative">+3</set>
+			<set name="hp">52 (8d8 + 16)</set>
+			<set name="speed">30 ft., Burrow 20 ft., Fly 60 ft.</set>
+			<set name="strength">15</set>
+			<set name="dexterity">12</set>
+			<set name="constitution">15</set>
+			<set name="intelligence">14</set>
+			<set name="wisdom">11</set>
+			<set name="charisma">14</set>
+			<set name="saves">Dex +3, Con +4</set>
+			<set name="skills">Perception +2, Stealth +3</set>
+			<set name="resistances">Necrotic</set>
+			<set name="senses">Blindsight 10 ft., Darkvision 60 ft.; Passive Perception 12</set>
+			<set name="languages">Common, Draconic; telepathy 120 ft.</set>
+			<set name="challenge">2</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Young Spirit Dragon" type="Information" source="Forgotten Realms: Adventures in Faerûn" id="ID_FRAF_INFORMATION_YOUNG_SPIRIT_DRAGON_STATBLOCK">
+		<description>
+			<h4 style="margin-top:0px" />
+			<p style="margin-bottom:5px"><i>Large Dragon, Neutral</i></p>
+			<ul class="unstyled mb">
+				<li style="margin-bottom:-1em"><b>AC</b> 17</li>
+				<li style="text-align:right; margin-top:-1em"><b>Initiative</b> +4 (14)</li>
+				<li><b>HP</b> 152 (16d10 + 64)</li>
+				<li><b>Speed</b> 40 ft., Burrow 30 ft., Fly 80 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:2px;margin-bottom:10px">
+				<tr style="font-size:8px"><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td></tr>
+				<tr><td><b>STR</b></td><td>19</td><td>+4</td><td>+4</td><td><b>DEX</b></td><td>13</td><td>+1</td><td>+4</td><td><b>CON</b></td><td>19</td><td>+4</td><td>+7</td></tr>
+				<tr><td><b>INT</b></td><td>17</td><td>+3</td><td>+3</td><td><b>WIS</b></td><td>14</td><td>+2</td><td>+2</td><td><b>CHA</b></td><td>16</td><td>+3</td><td>+3</td></tr>
+			</table>
+			<ul class="unstyled mb">
+				<li><b>Skills</b> Insight +5, Perception +5, Stealth +4</li>
+				<li><b>Resistances</b> Necrotic</li>
+				<li><b>Senses</b> Blindsight 30 ft., Darkvision 120 ft.; Passive Perception 15</li>
+				<li><b>Languages</b> Common, Draconic; telepathy 120 ft.</li>
+				<li><b>CR</b> 8 (XP 3,900; PB +3)</li>
+			</ul>
+			<h4 style="margin-top:5px">Actions</h4>
+				<p><b><i>Multiattack.</i></b> The dragon makes three Rend attacks. It can replace one attack with a use of Time-Warping Breath.</p>
+				<p><b><i>Rend.</i></b> <i>Melee Attack Roll:</i> +7, reach 10 ft. <i>Hit:</i> 14 (3d6 + 4) Slashing damage plus 7 (2d6) Necrotic damage.</p>
+				<p><b><i>Ruinous Breath (Recharge 5–6).</i></b> <i>Constitution Saving Throw:</i> DC 15, each creature in a 30-foot Cone. <i>Failure:</i> 36 (8d8) Necrotic damage. <i>Success:</i> Half damage.</p>
+				<p><b><i>Time-Warping Breath.</i></b> <i>Wisdom Saving Throw:</i> DC 15, each creature in a 30-foot Cone that this breath isn’t already affecting. <i>Failure:</i> The target’s Speed is halved, it can’t take Reactions, and it can take either an action or a Bonus Action on its turn, not both. It repeats the save at the end of each of its turns, ending the effect on itself on a success. After 1 minute, it succeeds automatically.</p>
+			<p><i>Source: Forgotten Realms: Adventures in Faerûn, p. 277</i></p>
+		</description>
+		<setters>
+			<set name="size">Large</set>
+			<set name="type">Dragon</set>
+			<set name="alignment">Neutral</set>
+			<set name="ac">17</set>
+			<set name="initiative">+4</set>
+			<set name="hp">152 (16d10 + 64)</set>
+			<set name="speed">40 ft., Burrow 30 ft., Fly 80 ft.</set>
+			<set name="strength">19</set>
+			<set name="dexterity">13</set>
+			<set name="constitution">19</set>
+			<set name="intelligence">17</set>
+			<set name="wisdom">14</set>
+			<set name="charisma">16</set>
+			<set name="saves">Dex +4, Con +7</set>
+			<set name="skills">Insight +5, Perception +5, Stealth +4</set>
+			<set name="resistances">Necrotic</set>
+			<set name="senses">Blindsight 30 ft., Darkvision 120 ft.; Passive Perception 15</set>
+			<set name="languages">Common, Draconic; telepathy 120 ft.</set>
+			<set name="challenge">8</set>
+			<set name="proficiency">3</set>
+		</setters>
+	</element>
+
+	<element name="Adult Spirit Dragon" type="Information" source="Forgotten Realms: Adventures in Faerûn" id="ID_FRAF_INFORMATION_ADULT_SPIRIT_DRAGON_STATBLOCK">
+		<description>
+			<h4 style="margin-top:0px" />
+			<p style="margin-bottom:5px"><i>Huge Dragon, Neutral</i></p>
+			<ul class="unstyled mb">
+				<li style="margin-bottom:-1em"><b>AC</b> 18</li>
+				<li style="text-align:right; margin-top:-1em"><b>Initiative</b> +7 (17)</li>
+				<li><b>HP</b> 207 (18d12 + 90)</li>
+				<li><b>Speed</b> 40 ft., Burrow 30 ft., Fly 80 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:2px;margin-bottom:10px">
+				<tr style="font-size:8px"><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td></tr>
+				<tr><td><b>STR</b></td><td>22</td><td>+6</td><td>+6</td><td><b>DEX</b></td><td>15</td><td>+2</td><td>+7</td><td><b>CON</b></td><td>21</td><td>+5</td><td>+10</td></tr>
+				<tr><td><b>INT</b></td><td>20</td><td>+5</td><td>+5</td><td><b>WIS</b></td><td>15</td><td>+2</td><td>+2</td><td><b>CHA</b></td><td>19</td><td>+4</td><td>+4</td></tr>
+			</table>
+			<ul class="unstyled mb">
+				<li><b>Skills</b> History +10, Insight +7, Perception +7, Stealth +7</li>
+				<li><b>Resistances</b> Necrotic</li>
+				<li><b>Senses</b> Blindsight 30 ft., Darkvision 120 ft.; Passive Perception 17</li>
+				<li><b>Languages</b> Common, Draconic; telepathy 120 ft.</li>
+				<li><b>CR</b> 15 (XP 13,000, or 15,000 in lair; PB +5)</li>
+			</ul>
+			<h4 style="margin-top:5px">Traits</h4>
+				<p><b><i>Legendary Resistance (3/Day, or 4/Day in Lair).</i></b> If the dragon fails a saving throw, it can choose to succeed instead.</p>
+			<h4 style="margin-top:5px">Actions</h4>
+				<p><b><i>Multiattack.</i></b> The dragon makes three Rend attacks. It can replace one attack with a use of Time-Warping Breath or a use of Spellcasting to cast <i>Thunderwave</i>.</p>
+				<p><b><i>Rend.</i></b> <i>Melee Attack Roll:</i> +11, reach 10 ft. <i>Hit:</i> 15 (2d8 + 6) Slashing damage plus 7 (2d6) Necrotic damage.</p>
+				<p><b><i>Ruinous Breath (Recharge 5–6).</i></b> <i>Constitution Saving Throw:</i> DC 18, each creature in a 60-foot Cone. <i>Failure:</i> 63 (14d8) Necrotic damage. <i>Success:</i> Half damage.</p>
+				<p><b><i>Spellcasting.</i></b> The dragon casts one of the following spells, requiring no spell components and using Intelligence as the spellcasting ability (spell save DC 18):</p>
+				<p style="text-indent: -1em; margin-left: 1em; margin-top: 0px; margin-bottom:-15px"><b>At Will: </b><i>Detect Magic, Shapechange (Beast or Humanoid form only; gives no Temporary Hit Points and needs neither them nor Concentration to last), Thunderwave</i></p>
+				<p style="text-indent: -1em; margin-left: 1em"><b>1/Day: </b><i>Legend Lore (as an action)</i></p>
+				<p><b><i>Time-Warping Breath.</i></b> <i>Wisdom Saving Throw:</i> DC 18, each creature in a 60-foot Cone that this breath isn’t already affecting. <i>Failure:</i> The target’s Speed is halved, it can’t take Reactions, and it can take either an action or a Bonus Action on its turn, not both. It repeats the save at the end of each of its turns, ending the effect on itself on a success. After 1 minute, it succeeds automatically.</p>
+			<h4 style="margin-top:5px">Legendary Actions</h4>
+				<p class="flavor" style="margin-bottom: 5px">Legendary Action Uses: 3 (4 in Lair). Immediately after another creature’s turn, the dragon can expend a use to take one of the following actions. The dragon regains all expended uses at the start of each of its turns.</p>
+				<p><b><i>Pounce.</i></b> The dragon moves up to half its Speed, and it makes one Rend attack.</p>
+				<p><b><i>Shattering Wave.</i></b> The dragon uses Spellcasting to cast <i>Thunderwave</i>.</p>
+				<p><b><i>Unearth Ruins.</i></b> Ancient ruins rise in a 20-foot-radius, 60-foot-high Cylinder centered on a point the dragon can see within 120 feet. The ground there becomes Difficult Terrain. <i>Strength Saving Throw:</i> DC 18, each creature in the Cylinder when it appears. <i>Failure:</i> 5 (2d4) Bludgeoning damage, and the target has the Prone condition. <i>Failure or Success:</i> The dragon can’t take this action again until the start of its next turn.</p>
+			<p><i>Source: Forgotten Realms: Adventures in Faerûn, p. 278</i></p>
+		</description>
+		<setters>
+			<set name="size">Huge</set>
+			<set name="type">Dragon</set>
+			<set name="alignment">Neutral</set>
+			<set name="ac">18</set>
+			<set name="initiative">+7</set>
+			<set name="hp">207 (18d12 + 90)</set>
+			<set name="speed">40 ft., Burrow 30 ft., Fly 80 ft.</set>
+			<set name="strength">22</set>
+			<set name="dexterity">15</set>
+			<set name="constitution">21</set>
+			<set name="intelligence">20</set>
+			<set name="wisdom">15</set>
+			<set name="charisma">19</set>
+			<set name="saves">Dex +7, Con +10</set>
+			<set name="skills">History +10, Insight +7, Perception +7, Stealth +7</set>
+			<set name="resistances">Necrotic</set>
+			<set name="senses">Blindsight 30 ft., Darkvision 120 ft.; Passive Perception 17</set>
+			<set name="languages">Common, Draconic; telepathy 120 ft.</set>
+			<set name="challenge">15</set>
+			<set name="proficiency">5</set>
+		</setters>
+	</element>
+
+	<element name="Ancient Spirit Dragon" type="Information" source="Forgotten Realms: Adventures in Faerûn" id="ID_FRAF_INFORMATION_ANCIENT_SPIRIT_DRAGON_STATBLOCK">
+		<description>
+			<h4 style="margin-top:0px" />
+			<p style="margin-bottom:5px"><i>Gargantuan Dragon, Neutral</i></p>
+			<ul class="unstyled mb">
+				<li style="margin-bottom:-1em"><b>AC</b> 21</li>
+				<li style="text-align:right; margin-top:-1em"><b>Initiative</b> +9 (19)</li>
+				<li><b>HP</b> 420 (24d20 + 168)</li>
+				<li><b>Speed</b> 40 ft., Burrow 30 ft., Fly 80 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:2px;margin-bottom:10px">
+				<tr style="font-size:8px"><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td></tr>
+				<tr><td><b>STR</b></td><td>26</td><td>+8</td><td>+8</td><td><b>DEX</b></td><td>14</td><td>+2</td><td>+9</td><td><b>CON</b></td><td>25</td><td>+7</td><td>+14</td></tr>
+				<tr><td><b>INT</b></td><td>24</td><td>+7</td><td>+7</td><td><b>WIS</b></td><td>18</td><td>+4</td><td>+4</td><td><b>CHA</b></td><td>23</td><td>+6</td><td>+6</td></tr>
+			</table>
+			<ul class="unstyled mb">
+				<li><b>Skills</b> History +14, Insight +11, Perception +11, Stealth +9</li>
+				<li><b>Resistances</b> Necrotic</li>
+				<li><b>Senses</b> Blindsight 60 ft., Darkvision 120 ft.; Passive Perception 21</li>
+				<li><b>Languages</b> Common, Draconic; telepathy 120 ft.</li>
+				<li><b>CR</b> 22 (XP 41,000, or 50,000 in lair; PB +7)</li>
+			</ul>
+			<h4 style="margin-top:5px">Traits</h4>
+				<p><b><i>Legendary Resistance (4/Day, or 5/Day in Lair).</i></b> If the dragon fails a saving throw, it can choose to succeed instead.</p>
+			<h4 style="margin-top:5px">Actions</h4>
+				<p><b><i>Multiattack.</i></b> The dragon makes three Rend attacks. It can replace one attack with a use of Time-Warping Breath or a use of Spellcasting to cast <i>Thunderwave</i> (level 2 version).</p>
+				<p><b><i>Rend.</i></b> <i>Melee Attack Roll:</i> +15, reach 15 ft. <i>Hit:</i> 19 (2d10 + 8) Slashing damage plus 9 (2d8) Necrotic damage.</p>
+				<p><b><i>Ruinous Breath (Recharge 5–6).</i></b> <i>Constitution Saving Throw:</i> DC 22, each creature in a 90-foot Cone. <i>Failure:</i> 72 (16d8) Necrotic damage. <i>Success:</i> Half damage.</p>
+				<p><b><i>Spellcasting.</i></b> The dragon casts one of the following spells, requiring no spell components and using Intelligence as the spellcasting ability (spell save DC 22):</p>
+				<p style="text-indent: -1em; margin-left: 1em; margin-top: 0px; margin-bottom:-15px"><b>At Will: </b><i>Detect Magic, Shapechange (Beast or Humanoid form only; gives no Temporary Hit Points and needs neither them nor Concentration to last), Thunderwave (level 2 version)</i></p>
+				<p style="text-indent: -1em; margin-left: 1em"><b>1/Day Each: </b><i>Legend Lore (as an action), Sequester</i></p>
+				<p><b><i>Time-Warping Breath.</i></b> <i>Wisdom Saving Throw:</i> DC 22, each creature in a 90-foot Cone that this breath isn’t already affecting. <i>Failure:</i> The target’s Speed is halved, it can’t take Reactions, and it can take either an action or a Bonus Action on its turn, not both. It repeats the save at the end of each of its turns, ending the effect on itself on a success. After 1 minute, it succeeds automatically.</p>
+			<h4 style="margin-top:5px">Legendary Actions</h4>
+				<p class="flavor" style="margin-bottom: 5px">Legendary Action Uses: 3 (4 in Lair). Immediately after another creature’s turn, the dragon can expend a use to take one of the following actions. The dragon regains all expended uses at the start of each of its turns.</p>
+				<p><b><i>Pounce.</i></b> The dragon moves up to half its Speed, and it makes one Rend attack.</p>
+				<p><b><i>Shattering Wave.</i></b> The dragon uses Spellcasting to cast <i>Thunderwave</i> (level 2 version).</p>
+				<p><b><i>Unearth Ruins.</i></b> Ancient ruins rise in a 20-foot-radius, 60-foot-high Cylinder centered on a point the dragon can see within 120 feet. The ground there becomes Difficult Terrain. <i>Strength Saving Throw:</i> DC 22, each creature in the Cylinder when it appears. <i>Failure:</i> 13 (3d8) Bludgeoning damage, and the target has the Prone condition. <i>Failure or Success:</i> The dragon can’t take this action again until the start of its next turn.</p>
+			<p><i>Source: Forgotten Realms: Adventures in Faerûn, p. 279</i></p>
+		</description>
+		<setters>
+			<set name="size">Gargantuan</set>
+			<set name="type">Dragon</set>
+			<set name="alignment">Neutral</set>
+			<set name="ac">21</set>
+			<set name="initiative">+9</set>
+			<set name="hp">420 (24d20 + 168)</set>
+			<set name="speed">40 ft., Burrow 30 ft., Fly 80 ft.</set>
+			<set name="strength">26</set>
+			<set name="dexterity">14</set>
+			<set name="constitution">25</set>
+			<set name="intelligence">24</set>
+			<set name="wisdom">18</set>
+			<set name="charisma">23</set>
+			<set name="saves">Dex +9, Con +14</set>
+			<set name="skills">History +14, Insight +11, Perception +11, Stealth +9</set>
+			<set name="resistances">Necrotic</set>
+			<set name="senses">Blindsight 60 ft., Darkvision 120 ft.; Passive Perception 21</set>
+			<set name="languages">Common, Draconic; telepathy 120 ft.</set>
+			<set name="challenge">22</set>
+			<set name="proficiency">7</set>
+		</setters>
+	</element>
+
+	<element name="Spore of Moander" type="Information" source="Forgotten Realms: Adventures in Faerûn" id="ID_FRAF_INFORMATION_SPORE_OF_MOANDER_STATBLOCK">
+		<description>
+			<h4 style="margin-top:0px" />
+			<p style="margin-bottom:5px"><i>Huge Plant, Chaotic Evil</i></p>
+			<ul class="unstyled mb">
+				<li style="margin-bottom:-1em"><b>AC</b> 19</li>
+				<li style="text-align:right; margin-top:-1em"><b>Initiative</b> +3 (13)</li>
+				<li><b>HP</b> 230 (20d12 + 100)</li>
+				<li><b>Speed</b> 30 ft., Climb 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:2px;margin-bottom:10px">
+				<tr style="font-size:8px"><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td></tr>
+				<tr><td><b>STR</b></td><td>22</td><td>+6</td><td>+10</td><td><b>DEX</b></td><td>9</td><td>−1</td><td>−1</td><td><b>CON</b></td><td>20</td><td>+5</td><td>+9</td></tr>
+				<tr><td><b>INT</b></td><td>4</td><td>−3</td><td>−3</td><td><b>WIS</b></td><td>10</td><td>+0</td><td>+0</td><td><b>CHA</b></td><td>6</td><td>−2</td><td>−2</td></tr>
+			</table>
+			<ul class="unstyled mb">
+				<li><b>Resistances</b> Acid, Cold, Lightning</li>
+				<li><b>Immunities</b> Fire, Poison; Blinded, Deafened, Exhaustion, Paralyzed, Poisoned, Prone</li>
+				<li><b>Senses</b> Blindsight 120 ft.; Passive Perception 10</li>
+				<li><b>Languages</b> Understands Abyssal but can’t speak</li>
+				<li><b>CR</b> 12 (XP 8,400; PB +4)</li>
+			</ul>
+			<h4 style="margin-top:5px">Traits</h4>
+				<p><b><i>Explosive Core.</i></b> Whenever the spore is subjected to Fire damage, each creature in a 5-foot Emanation originating from it takes 7 (2d6) Fire damage.</p>
+				<p><b><i>Rolling Mass.</i></b> Difficult Terrain doesn’t cost the spore extra movement.</p>
+			<h4 style="margin-top:5px">Actions</h4>
+				<p><b><i>Multiattack.</i></b> The spore makes four Tendril attacks, or two Tendril attacks and one use of Consume.</p>
+				<p><b><i>Tendril.</i></b> <i>Melee Attack Roll:</i> +10, reach 20 ft. <i>Hit:</i> 11 (1d10 + 6) Piercing damage plus 10 (3d6) Acid damage. If the target is Large or smaller, the spore pulls it 5 feet straight toward itself.</p>
+				<p><b><i>Consume.</i></b> <i>Strength Saving Throw:</i> DC 18, one Large or smaller creature within 5 feet. <i>Failure:</i> The target is pulled into the spore’s space and has the Grappled condition (escape DC 16). Until the grapple ends, it has the Blinded and Restrained conditions and takes 17 (5d6) Acid damage at the start of each of the spore’s turns. It moves with the spore at no extra cost. The spore can hold one Large creature or up to nine Medium or smaller creatures this way.</p>
+			<p><b>Habitat:</b> Forest, Swamp; <b>Treasure:</b> None</p>
+			<p><i>Source: Forgotten Realms: Adventures in Faerûn, p. 280</i></p>
+		</description>
+		<setters>
+			<set name="size">Huge</set>
+			<set name="type">Plant</set>
+			<set name="alignment">Chaotic Evil</set>
+			<set name="ac">19</set>
+			<set name="initiative">+3</set>
+			<set name="hp">230 (20d12 + 100)</set>
+			<set name="speed">30 ft., Climb 30 ft.</set>
+			<set name="strength">22</set>
+			<set name="dexterity">9</set>
+			<set name="constitution">20</set>
+			<set name="intelligence">4</set>
+			<set name="wisdom">10</set>
+			<set name="charisma">6</set>
+			<set name="saves">Str +10, Con +9</set>
+			<set name="resistances">Acid, Cold, Lightning</set>
+			<set name="immunities">Fire, Poison; Blinded, Deafened, Exhaustion, Paralyzed, Poisoned, Prone</set>
+			<set name="senses">Blindsight 120 ft.; Passive Perception 10</set>
+			<set name="languages">Understands Abyssal but can’t speak</set>
+			<set name="challenge">12</set>
+			<set name="proficiency">4</set>
+			<set name="habitat">Forest, Swamp</set>
+			<set name="treasure">None</set>
+		</setters>
+	</element>
+
+	<element name="Swanmay" type="Information" source="Forgotten Realms: Adventures in Faerûn" id="ID_FRAF_INFORMATION_SWANMAY_STATBLOCK">
+		<description>
+			<h4 style="margin-top:0px" />
+			<p style="margin-bottom:5px"><i>Medium Fey, Neutral Good</i></p>
+			<ul class="unstyled mb">
+				<li style="margin-bottom:-1em"><b>AC</b> 14</li>
+				<li style="text-align:right; margin-top:-1em"><b>Initiative</b> +4 (14)</li>
+				<li><b>HP</b> 71 (11d8 + 22)</li>
+				<li><b>Speed</b> 30 ft., Fly 40 ft. (swan form only)</li>
+			</ul>
+			<table style="text-align:center;margin-top:2px;margin-bottom:10px">
+				<tr style="font-size:8px"><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td></tr>
+				<tr><td><b>STR</b></td><td>10</td><td>+0</td><td>+0</td><td><b>DEX</b></td><td>18</td><td>+4</td><td>+4</td><td><b>CON</b></td><td>14</td><td>+2</td><td>+4</td></tr>
+				<tr><td><b>INT</b></td><td>10</td><td>+0</td><td>+0</td><td><b>WIS</b></td><td>16</td><td>+3</td><td>+5</td><td><b>CHA</b></td><td>15</td><td>+2</td><td>+2</td></tr>
+			</table>
+			<ul class="unstyled mb">
+				<li><b>Skills</b> Perception +5, Nature +4</li>
+				<li><b>Gear</b> Longbow, Scimitar</li>
+				<li><b>Senses</b> Passive Perception 15</li>
+				<li><b>Languages</b> Common, Sylvan</li>
+				<li><b>CR</b> 3 (XP 700; PB +2)</li>
+			</ul>
+			<h4 style="margin-top:5px">Traits</h4>
+				<p><b><i>Flyby (Swan Form Only).</i></b> The swanmay doesn’t provoke an Opportunity Attack when it flies out of an enemy’s reach.</p>
+			<h4 style="margin-top:5px">Actions</h4>
+				<p><b><i>Multiattack.</i></b> The swanmay makes two attacks, using Beak, Longbow, or Scimitar in any combination.</p>
+				<p><b><i>Beak (Swan Form Only).</i></b> <i>Melee Attack Roll:</i> +6, reach 5 ft. <i>Hit:</i> 7 (1d6 + 4) Piercing damage. If the target is a Large or smaller creature, it has the Prone condition.</p>
+				<p><b><i>Scimitar (Humanoid Form Only).</i></b> <i>Melee Attack Roll:</i> +6, reach 5 ft. <i>Hit:</i> 11 (2d6 + 4) Slashing damage.</p>
+				<p><b><i>Longbow (Humanoid Form Only).</i></b> <i>Ranged Attack Roll:</i> +6, range 150/600 ft. <i>Hit:</i> 13 (2d8 + 4) Piercing damage.</p>
+				<p><b><i>Spellcasting.</i></b> The swanmay casts one of the following spells, requiring no Somatic or Material components and using Wisdom as the spellcasting ability (spell save DC 13):</p>
+				<p style="text-indent: -1em; margin-left: 1em; margin-top: 0px; margin-bottom:-15px"><b>At Will: </b><i>Druidcraft, Speak with Animals (swan form only)</i></p>
+				<p style="text-indent: -1em; margin-left: 1em"><b>1/Day Each: </b><i>Animal Friendship, Beast Sense, Spike Growth</i></p>
+			<h4 style="margin-top:5px">Bonus Actions</h4>
+				<p><b><i>Shape-Shift.</i></b> The swanmay shape-shifts into a Small swan, or returns to its true form, a humanoid. Its game statistics are the same in each form except where noted. Equipment it is wearing or carrying isn’t transformed.</p>
+			<p><b>Habitat:</b> Forest; <b>Treasure:</b> Individual</p>
+			<p><i>Source: Forgotten Realms: Adventures in Faerûn, p. 281</i></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">Fey</set>
+			<set name="alignment">Neutral Good</set>
+			<set name="ac">14</set>
+			<set name="initiative">+4</set>
+			<set name="hp">71 (11d8 + 22)</set>
+			<set name="speed">30 ft., Fly 40 ft. (swan form only)</set>
+			<set name="strength">10</set>
+			<set name="dexterity">18</set>
+			<set name="constitution">14</set>
+			<set name="intelligence">10</set>
+			<set name="wisdom">16</set>
+			<set name="charisma">15</set>
+			<set name="saves">Con +4, Wis +5</set>
+			<set name="skills">Perception +5, Nature +4</set>
+			<set name="gear">Longbow, Scimitar</set>
+			<set name="senses">Passive Perception 15</set>
+			<set name="languages">Common, Sylvan</set>
+			<set name="challenge">3</set>
+			<set name="proficiency">2</set>
+			<set name="habitat">Forest</set>
+			<set name="treasure">Individual</set>
+		</setters>
+	</element>
+
+	<element name="Valindra Shadowmantle" type="Information" source="Forgotten Realms: Adventures in Faerûn" id="ID_FRAF_INFORMATION_VALINDRA_SHADOWMANTLE_STATBLOCK">
+		<description>
+			<h4 style="margin-top:0px" />
+			<p style="margin-bottom:5px"><i>Medium Undead (Wizard), Neutral Evil</i></p>
+			<ul class="unstyled mb">
+				<li style="margin-bottom:-1em"><b>AC</b> 20</li>
+				<li style="text-align:right; margin-top:-1em"><b>Initiative</b> +17 (27)</li>
+				<li><b>HP</b> 315 (42d8 + 126)</li>
+				<li><b>Speed</b> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:2px;margin-bottom:10px">
+				<tr style="font-size:8px"><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td></tr>
+				<tr><td><b>STR</b></td><td>11</td><td>+0</td><td>+0</td><td><b>DEX</b></td><td>16</td><td>+3</td><td>+10</td><td><b>CON</b></td><td>16</td><td>+3</td><td>+10</td></tr>
+				<tr><td><b>INT</b></td><td>21</td><td>+5</td><td>+12</td><td><b>WIS</b></td><td>14</td><td>+2</td><td>+9</td><td><b>CHA</b></td><td>16</td><td>+3</td><td>+3</td></tr>
+			</table>
+			<ul class="unstyled mb">
+				<li><b>Skills</b> Arcana +19, History +12, Insight +9, Perception +9</li>
+				<li><b>Resistances</b> Cold, Lightning</li>
+				<li><b>Immunities</b> Necrotic, Poison; Charmed, Exhaustion, Frightened, Paralyzed, Poisoned</li>
+				<li><b>Gear</b> Component Pouch</li>
+				<li><b>Senses</b> Truesight 120 ft.; Passive Perception 19</li>
+				<li><b>Languages</b> All</li>
+				<li><b>CR</b> 21 (XP 33,000, or 41,000 in lair; PB +7)</li>
+			</ul>
+			<h4 style="margin-top:5px">Traits</h4>
+				<p><b><i>Legendary Resistance (4/Day, or 5/Day in Lair).</i></b> If Valindra fails a saving throw, she can choose to succeed instead.</p>
+				<p><b><i>Spirit Gem.</i></b> If destroyed while her spirit gem is intact, Valindra re-forms in 1d10 days in an unoccupied space in her lair, with all her Hit Points.</p>
+			<h4 style="margin-top:5px">Actions</h4>
+				<p><b><i>Multiattack.</i></b> Valindra makes three attacks, using Eldritch Burst or Paralyzing Touch in any combination. She can replace two attacks with a use of Spellcasting to cast <i>Lightning Bolt</i> (level 5 version).</p>
+				<p><b><i>Eldritch Burst.</i></b> <i>Melee or Ranged Attack Roll:</i> +12, reach 5 ft. or range 120 ft. <i>Hit:</i> 31 (4d12 + 5) Force damage.</p>
+				<p><b><i>Paralyzing Touch.</i></b> <i>Melee Attack Roll:</i> +12, reach 5 ft. <i>Hit:</i> 14 (2d8 + 5) Cold damage, and the target has the Paralyzed condition until the start of Valindra’s next turn.</p>
+				<p><b><i>Deathly Grasp (Recharge 5–6).</i></b> <i>Dexterity Saving Throw:</i> DC 20, each creature in a 30-foot Emanation originating from Valindra. <i>First Failure:</i> 39 (6d12) Force damage, and the target has the Restrained condition and repeats the save at the end of each of its turns, ending the effect on itself on a success. After 1 minute, it succeeds automatically. <b>Later Failures:</b> 39 (6d12) Necrotic damage, and Valindra gains 20 Temporary Hit Points.</p>
+				<p><b><i>Spellcasting.</i></b> Valindra casts one of the following spells, using Intelligence as the spellcasting ability (spell save DC 20):</p>
+				<p style="text-indent: -1em; margin-left: 1em; margin-top: 0px; margin-bottom:-15px"><b>At Will: </b><i>Detect Magic, Detect Thoughts, Dispel Magic, Fly, Invisibility, Lightning Bolt (level 5 version), Mage Hand, Prestidigitation</i></p>
+				<p style="text-indent: -1em; margin-left: 1em; margin-bottom:-15px"><b>2/Day Each: </b><i>Animate Dead, Plane Shift</i></p>
+				<p style="text-indent: -1em; margin-left: 1em"><b>1/Day Each: </b><i>Cone of Cold (level 8 version), Finger of Death, Power Word Kill, Scrying</i></p>
+			<h4 style="margin-top:5px">Bonus Actions</h4>
+				<p><b><i>Illusory Disguise.</i></b> Valindra casts <i>Disguise Self</i>, using the same spellcasting ability as Spellcasting. The spell lasts until she has 30 Hit Points or fewer or uses her Life-Rending Gaze. Intelligence (Investigation) checks to see through it have Disadvantage.</p>
+			<h4 style="margin-top:5px">Reactions</h4>
+				<p><b><i>Protective Magic.</i></b> Valindra casts <i>Counterspell</i> or <i>Shield</i> in response to the spell’s trigger, using the same spellcasting ability as Spellcasting.</p>
+			<h4 style="margin-top:5px">Legendary Actions</h4>
+				<p class="flavor" style="margin-bottom: 5px">Legendary Action Uses: 3 (4 in Lair). Immediately after another creature’s turn, Valindra can expend a use to take one of the following actions. Valindra regains all expended uses at the start of each of her turns.</p>
+				<p><b><i>Disrupt Life.</i></b> <i>Constitution Saving Throw:</i> DC 20, each creature that isn’t Undead in a 20-foot Emanation originating from Valindra. <i>Failure:</i> 21 (6d6) Necrotic damage. <i>Success:</i> Half damage. <i>Failure or Success:</i> Valindra can’t take this action again until the start of her next turn.</p>
+				<p><b><i>Eldritch Jaunt.</i></b> Valindra makes one Eldritch Burst attack. Before or after it, she can teleport up to 20 feet to an unoccupied space she can see.</p>
+				<p><b><i>Life-Rending Gaze.</i></b> <i>Wisdom Saving Throw:</i> DC 20, one creature Valindra can see within 30 feet. <i>Failure:</i> 22 (4d10) Necrotic damage, and the target has the Frightened condition until the end of its next turn. <i>Success:</i> Half damage only.</p>
+			<p><i>Source: Forgotten Realms: Adventures in Faerûn, p. 283</i></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">Undead (Wizard)</set>
+			<set name="alignment">Neutral Evil</set>
+			<set name="ac">20</set>
+			<set name="initiative">+17</set>
+			<set name="hp">315 (42d8 + 126)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">11</set>
+			<set name="dexterity">16</set>
+			<set name="constitution">16</set>
+			<set name="intelligence">21</set>
+			<set name="wisdom">14</set>
+			<set name="charisma">16</set>
+			<set name="saves">Dex +10, Con +10, Int +12, Wis +9</set>
+			<set name="skills">Arcana +19, History +12, Insight +9, Perception +9</set>
+			<set name="resistances">Cold, Lightning</set>
+			<set name="immunities">Necrotic, Poison; Charmed, Exhaustion, Frightened, Paralyzed, Poisoned</set>
+			<set name="gear">Component Pouch</set>
+			<set name="senses">Truesight 120 ft.; Passive Perception 19</set>
+			<set name="languages">All</set>
+			<set name="challenge">21</set>
+			<set name="proficiency">7</set>
+		</setters>
+	</element>
+
+	<element name="Werewyvern" type="Information" source="Forgotten Realms: Adventures in Faerûn" id="ID_FRAF_INFORMATION_WEREWYVERN_STATBLOCK">
+		<description>
+			<h4 style="margin-top:0px" />
+			<p style="margin-bottom:5px"><i>Medium Dragon (Lycanthrope), Chaotic Evil</i></p>
+			<ul class="unstyled mb">
+				<li style="margin-bottom:-1em"><b>AC</b> 16</li>
+				<li style="text-align:right; margin-top:-1em"><b>Initiative</b> +5 (15)</li>
+				<li><b>HP</b> 152 (16d8 + 80)</li>
+				<li><b>Speed</b> 30 ft., Fly 40 ft. (wyvern or hybrid form only)</li>
+			</ul>
+			<table style="text-align:center;margin-top:2px;margin-bottom:10px">
+				<tr style="font-size:8px"><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td></tr>
+				<tr><td><b>STR</b></td><td>19</td><td>+4</td><td>+4</td><td><b>DEX</b></td><td>15</td><td>+2</td><td>+5</td><td><b>CON</b></td><td>20</td><td>+5</td><td>+5</td></tr>
+				<tr><td><b>INT</b></td><td>10</td><td>+0</td><td>+0</td><td><b>WIS</b></td><td>12</td><td>+1</td><td>+4</td><td><b>CHA</b></td><td>12</td><td>+1</td><td>+1</td></tr>
+			</table>
+			<ul class="unstyled mb">
+				<li><b>Skills</b> Perception +4, Stealth +5</li>
+				<li><b>Gear</b> Javelins (6)</li>
+				<li><b>Senses</b> Darkvision 120 ft.; Passive Perception 14</li>
+				<li><b>Languages</b> Common, Draconic (can’t speak in wyvern form)</li>
+				<li><b>CR</b> 8 (XP 3,900; PB +3)</li>
+			</ul>
+			<h4 style="margin-top:5px">Traits</h4>
+				<p><b><i>Flyby (Wyvern or Hybrid Form Only).</i></b> The werewyvern doesn’t provoke an Opportunity Attack when it flies out of an enemy’s reach.</p>
+			<h4 style="margin-top:5px">Actions</h4>
+				<p><b><i>Multiattack.</i></b> The werewyvern makes three attacks, using Javelin or Rend in any combination. It can replace one of these attacks with one Stinger attack.</p>
+				<p><b><i>Javelin (Humanoid or Hybrid Form Only).</i></b> <i>Melee or Ranged Attack Roll:</i> +7, reach 5 ft. or range 30/120 ft. <i>Hit:</i> 18 (4d6 + 4) Piercing damage.</p>
+				<p><b><i>Rend.</i></b> <i>Melee Attack Roll:</i> +7, reach 5 ft. <i>Hit:</i> 18 (4d6 + 4) Slashing damage.</p>
+				<p><b><i>Stinger (Wyvern or Hybrid Form Only).</i></b> <i>Melee Attack Roll:</i> +7, reach 5 ft. <i>Hit:</i> 7 (1d6 + 4) Piercing damage plus 16 (3d10) Poison damage, and the target has the Poisoned condition until the start of the werewyvern’s next turn. If the target is a Humanoid, it is subjected to the following effect. <i>Constitution Saving Throw:</i> DC 16. <i>Failure:</i> The target is cursed. If the cursed target drops to 0 Hit Points, it instead becomes a Werewyvern with 20 Hit Points under the DM’s control. <i>Success:</i> The target is immune to this werewyvern’s curse for 24 hours.</p>
+			<h4 style="margin-top:5px">Bonus Actions</h4>
+				<p><b><i>Shape-Shift.</i></b> The werewyvern shape-shifts into a Medium wyvern-humanoid hybrid or a Large wyvern, or returns to its true form, a humanoid. Its game statistics are the same in each form apart from size. Equipment it is wearing or carrying isn’t transformed.</p>
+			<p><b>Habitat:</b> Hill, Mountain; <b>Treasure:</b> Individual</p>
+			<p><i>Source: Forgotten Realms: Adventures in Faerûn, p. 284</i></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">Dragon (Lycanthrope)</set>
+			<set name="alignment">Chaotic Evil</set>
+			<set name="ac">16</set>
+			<set name="initiative">+5</set>
+			<set name="hp">152 (16d8 + 80)</set>
+			<set name="speed">30 ft., Fly 40 ft. (wyvern or hybrid form only)</set>
+			<set name="strength">19</set>
+			<set name="dexterity">15</set>
+			<set name="constitution">20</set>
+			<set name="intelligence">10</set>
+			<set name="wisdom">12</set>
+			<set name="charisma">12</set>
+			<set name="saves">Dex +5, Wis +4</set>
+			<set name="skills">Perception +4, Stealth +5</set>
+			<set name="gear">Javelins (6)</set>
+			<set name="senses">Darkvision 120 ft.; Passive Perception 14</set>
+			<set name="languages">Common, Draconic (can’t speak in wyvern form)</set>
+			<set name="challenge">8</set>
+			<set name="proficiency">3</set>
+			<set name="habitat">Hill, Mountain</set>
+			<set name="treasure">Individual</set>
+		</setters>
+	</element>
+
+	<element name="Zhentilar Paladin of Bane" type="Information" source="Forgotten Realms: Adventures in Faerûn" id="ID_FRAF_INFORMATION_ZHENTILAR_PALADIN_OF_BANE_STATBLOCK">
+		<description>
+			<h4 style="margin-top:0px" />
+			<p style="margin-bottom:5px"><i>Medium or Small Humanoid, Lawful Evil</i></p>
+			<ul class="unstyled mb">
+				<li style="margin-bottom:-1em"><b>AC</b> 18</li>
+				<li style="text-align:right; margin-top:-1em"><b>Initiative</b> +0 (10)</li>
+				<li><b>HP</b> 58 (9d8 + 18)</li>
+				<li><b>Speed</b> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:2px;margin-bottom:10px">
+				<tr style="font-size:8px"><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td></tr>
+				<tr><td><b>STR</b></td><td>16</td><td>+3</td><td>+5</td><td><b>DEX</b></td><td>11</td><td>+0</td><td>+0</td><td><b>CON</b></td><td>14</td><td>+2</td><td>+2</td></tr>
+				<tr><td><b>INT</b></td><td>12</td><td>+1</td><td>+1</td><td><b>WIS</b></td><td>13</td><td>+1</td><td>+1</td><td><b>CHA</b></td><td>17</td><td>+3</td><td>+5</td></tr>
+			</table>
+			<ul class="unstyled mb">
+				<li><b>Skills</b> Athletics +5, Intimidation +5, Religion +3</li>
+				<li><b>Gear</b> Plate Armor</li>
+				<li><b>Senses</b> Passive Perception 11</li>
+				<li><b>Languages</b> Common</li>
+				<li><b>CR</b> 4 (XP 1,100; PB +2)</li>
+			</ul>
+			<h4 style="margin-top:5px">Traits</h4>
+				<p><b><i>Aura of Dread.</i></b> Creatures in a 10-foot Emanation originating from the Zhentilar have their Speeds halved. The Zhentilar can choose creatures the aura doesn’t affect.</p>
+			<h4 style="margin-top:5px">Actions</h4>
+				<p><b><i>Multiattack.</i></b> The Zhentilar makes three attacks, using Dooming Blade or Oppressive Ray in any combination. It can replace one attack with a use of Spellcasting.</p>
+				<p><b><i>Dooming Blade.</i></b> <i>Melee Attack Roll:</i> +5, reach 5 ft. <i>Hit:</i> 7 (1d8 + 3) Bludgeoning damage plus 7 (2d6) Necrotic damage.</p>
+				<p><b><i>Oppressive Ray.</i></b> <i>Ranged Attack Roll:</i> +5, range 90 ft. <i>Hit:</i> 16 (3d10) Psychic damage.</p>
+				<p><b><i>Spellcasting.</i></b> The Zhentilar casts one of the following spells, using Charisma as the spellcasting ability (spell save DC 13):</p>
+				<p style="text-indent: -1em; margin-left: 1em; margin-top: 0px"><b>1/Day Each: </b><i>Command, Fear</i></p>
+			<p><b>Habitat:</b> Any; <b>Treasure:</b> Armaments</p>
+			<p><i>Source: Forgotten Realms: Adventures in Faerûn, p. 285</i></p>
+		</description>
+		<setters>
+			<set name="size">Medium or Small</set>
+			<set name="type">Humanoid</set>
+			<set name="alignment">Lawful Evil</set>
+			<set name="ac">18</set>
+			<set name="initiative">+0</set>
+			<set name="hp">58 (9d8 + 18)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">16</set>
+			<set name="dexterity">11</set>
+			<set name="constitution">14</set>
+			<set name="intelligence">12</set>
+			<set name="wisdom">13</set>
+			<set name="charisma">17</set>
+			<set name="saves">Str +5, Cha +5</set>
+			<set name="skills">Athletics +5, Intimidation +5, Religion +3</set>
+			<set name="gear">Plate Armor</set>
+			<set name="senses">Passive Perception 11</set>
+			<set name="languages">Common</set>
+			<set name="challenge">4</set>
+			<set name="proficiency">2</set>
+			<set name="habitat">Any</set>
+			<set name="treasure">Armaments</set>
+		</setters>
+	</element>
+
+	<element name="Zhentilar Soldier" type="Information" source="Forgotten Realms: Adventures in Faerûn" id="ID_FRAF_INFORMATION_ZHENTILAR_SOLDIER_STATBLOCK">
+		<description>
+			<h4 style="margin-top:0px" />
+			<p style="margin-bottom:5px"><i>Medium or Small Humanoid, Lawful Evil</i></p>
+			<ul class="unstyled mb">
+				<li style="margin-bottom:-1em"><b>AC</b> 13</li>
+				<li style="text-align:right; margin-top:-1em"><b>Initiative</b> +2 (12)</li>
+				<li><b>HP</b> 22 (4d8 + 4)</li>
+				<li><b>Speed</b> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:2px;margin-bottom:10px">
+				<tr style="font-size:8px"><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td></tr>
+				<tr><td><b>STR</b></td><td>14</td><td>+2</td><td>+2</td><td><b>DEX</b></td><td>14</td><td>+2</td><td>+4</td><td><b>CON</b></td><td>13</td><td>+1</td><td>+3</td></tr>
+				<tr><td><b>INT</b></td><td>10</td><td>+0</td><td>+0</td><td><b>WIS</b></td><td>11</td><td>+0</td><td>+0</td><td><b>CHA</b></td><td>11</td><td>+0</td><td>+0</td></tr>
+			</table>
+			<ul class="unstyled mb">
+				<li><b>Skills</b> Acrobatics +4, Athletics +4</li>
+				<li><b>Gear</b> Leather Armor, Pistol, Shortsword</li>
+				<li><b>Senses</b> Passive Perception 10</li>
+				<li><b>Languages</b> Common</li>
+				<li><b>CR</b> 1 (XP 200; PB +2)</li>
+			</ul>
+			<h4 style="margin-top:5px">Actions</h4>
+				<p><b><i>Multiattack.</i></b> The Zhentilar makes two attacks, using Shortsword or Pistol in any combination. It can replace one attack with a use of Knock Down.</p>
+				<p><b><i>Shortsword.</i></b> <i>Melee Attack Roll:</i> +4, reach 5 ft. <i>Hit:</i> 5 (1d6 + 2) Piercing damage plus 2 (1d4) Poison damage.</p>
+				<p><b><i>Pistol.</i></b> <i>Ranged Attack Roll:</i> +4, range 80/320 ft. <i>Hit:</i> 7 (1d10 + 2) Piercing damage.</p>
+				<p><b><i>Knock Down.</i></b> <i>Strength Saving Throw:</i> DC 12, one creature the Zhentilar can see within 5 feet. <i>Failure:</i> 4 (1d4 + 2) Bludgeoning damage. If the target is a Medium or smaller creature, it has the Prone condition.</p>
+			<p><b>Habitat:</b> Any; <b>Treasure:</b> Armaments</p>
+			<p><i>Source: Forgotten Realms: Adventures in Faerûn, p. 285</i></p>
+		</description>
+		<setters>
+			<set name="size">Medium or Small</set>
+			<set name="type">Humanoid</set>
+			<set name="alignment">Lawful Evil</set>
+			<set name="ac">13</set>
+			<set name="initiative">+2</set>
+			<set name="hp">22 (4d8 + 4)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">14</set>
+			<set name="dexterity">14</set>
+			<set name="constitution">13</set>
+			<set name="intelligence">10</set>
+			<set name="wisdom">11</set>
+			<set name="charisma">11</set>
+			<set name="saves">Dex +4, Con +3</set>
+			<set name="skills">Acrobatics +4, Athletics +4</set>
+			<set name="gear">Leather Armor, Pistol, Shortsword</set>
+			<set name="senses">Passive Perception 10</set>
+			<set name="languages">Common</set>
+			<set name="challenge">1</set>
+			<set name="proficiency">2</set>
+			<set name="habitat">Any</set>
+			<set name="treasure">Armaments</set>
+		</setters>
+	</element>
+
+	<element name="Zlan" type="Information" source="Forgotten Realms: Adventures in Faerûn" id="ID_FRAF_INFORMATION_ZLAN_STATBLOCK">
+		<description>
+			<h4 style="margin-top:0px" />
+			<p style="margin-bottom:5px"><i>Huge Undead (Wizard), Chaotic Evil</i></p>
+			<ul class="unstyled mb">
+				<li style="margin-bottom:-1em"><b>AC</b> 18</li>
+				<li style="text-align:right; margin-top:-1em"><b>Initiative</b> +7 (17)</li>
+				<li><b>HP</b> 199 (19d12 + 76)</li>
+				<li><b>Speed</b> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:2px;margin-bottom:10px">
+				<tr style="font-size:8px"><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td></tr>
+				<tr><td><b>STR</b></td><td>20</td><td>+5</td><td>+5</td><td><b>DEX</b></td><td>12</td><td>+1</td><td>+7</td><td><b>CON</b></td><td>19</td><td>+4</td><td>+10</td></tr>
+				<tr><td><b>INT</b></td><td>21</td><td>+5</td><td>+11</td><td><b>WIS</b></td><td>18</td><td>+4</td><td>+10</td><td><b>CHA</b></td><td>14</td><td>+2</td><td>+2</td></tr>
+			</table>
+			<ul class="unstyled mb">
+				<li><b>Skills</b> Arcana +17, History +11, Perception +10</li>
+				<li><b>Resistances</b> Lightning, Necrotic</li>
+				<li><b>Immunities</b> Cold, Poison; Charmed, Exhaustion, Frightened, Paralyzed, Poisoned</li>
+				<li><b>Senses</b> Truesight 120 ft.; Passive Perception 20</li>
+				<li><b>Languages</b> All</li>
+				<li><b>CR</b> 18 (XP 20,000; PB +6)</li>
+			</ul>
+			<h4 style="margin-top:5px">Traits</h4>
+				<p><b><i>Chardalyn Sense.</i></b> Zlan senses the emotions of anyone touching chardalyn within 100 miles.</p>
+				<p><b><i>Legendary Resistance (3/Day).</i></b> If Zlan fails a saving throw, it can choose to succeed instead.</p>
+				<p><b><i>Magic Resistance.</i></b> Zlan has Advantage on saving throws against spells and other magical effects.</p>
+				<p><b><i>Next of the Seven (6/Year).</i></b> If Zlan dies within 100 miles of a piece of chardalyn at least 4 inches long, it re-forms from that piece in 1d10 days with all its Hit Points, in the nearest unoccupied space. Another of the lich minds in the body takes control.</p>
+			<h4 style="margin-top:5px">Actions</h4>
+				<p><b><i>Multiattack.</i></b> Zlan makes three attacks, using Slam or Bewildering Bolt in any combination. It can replace two attacks with a use of Spellcasting.</p>
+				<p><b><i>Slam.</i></b> <i>Melee Attack Roll:</i> +11, reach 10 ft. <i>Hit:</i> 12 (3d4 + 5) Bludgeoning damage plus 22 (4d10) Necrotic damage.</p>
+				<p><b><i>Bewildering Bolt.</i></b> <i>Ranged Attack Roll:</i> +11, range 120 ft. <i>Hit:</i> 27 (4d10 + 5) Psychic damage, and the target has the Charmed condition until the end of its next turn.</p>
+				<p><b><i>Spellcasting.</i></b> Zlan casts one of the following spells, requiring no Material components and using Intelligence as the spellcasting ability (spell save DC 19):</p>
+				<p style="text-indent: -1em; margin-left: 1em; margin-top: 0px; margin-bottom:-15px"><b>At Will: </b><i>Detect Magic, Detect Thoughts, Dispel Magic, Mage Hand, Message</i></p>
+				<p style="text-indent: -1em; margin-left: 1em; margin-bottom:-15px"><b>2/Day Each: </b><i>Dimension Door, Fly, Scrying</i></p>
+				<p style="text-indent: -1em; margin-left: 1em"><b>1/Day Each: </b><i>Befuddlement, Disintegrate</i></p>
+			<h4 style="margin-top:5px">Reactions</h4>
+				<p><b><i>Counterspell.</i></b> Zlan casts <i>Counterspell</i> in response to that spell’s trigger, using the same spellcasting ability as Spellcasting.</p>
+			<h4 style="margin-top:5px">Legendary Actions</h4>
+				<p class="flavor" style="margin-bottom: 5px">Legendary Action Uses: 3. Immediately after another creature’s turn, Zlan can expend a use to take one of the following actions. Zlan regains all expended uses at the start of each of its turns.</p>
+				<p><b><i>Retaliation.</i></b> Zlan makes one Slam or Bewildering Bolt attack.</p>
+				<p><b><i>Stoke Paranoia.</i></b> <i>Wisdom Saving Throw:</i> DC 19, one creature Zlan can see within 30 feet (with Disadvantage if it is holding or wearing chardalyn). <i>Failure:</i> 27 (6d8) Psychic damage, and the target has the Charmed condition for 1 minute or until Zlan dies. While Charmed, the target doesn’t act as any creature’s ally. <i>Success:</i> Half damage only. <i>Failure or Success:</i> Zlan can’t take this action again until the start of its next turn.</p>
+			<p><i>Source: Forgotten Realms: Adventures in Faerûn, p. 287</i></p>
+		</description>
+		<setters>
+			<set name="size">Huge</set>
+			<set name="type">Undead (Wizard)</set>
+			<set name="alignment">Chaotic Evil</set>
+			<set name="ac">18</set>
+			<set name="initiative">+7</set>
+			<set name="hp">199 (19d12 + 76)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">20</set>
+			<set name="dexterity">12</set>
+			<set name="constitution">19</set>
+			<set name="intelligence">21</set>
+			<set name="wisdom">18</set>
+			<set name="charisma">14</set>
+			<set name="saves">Dex +7, Con +10, Int +11, Wis +10</set>
+			<set name="skills">Arcana +17, History +11, Perception +10</set>
+			<set name="resistances">Lightning, Necrotic</set>
+			<set name="immunities">Cold, Poison; Charmed, Exhaustion, Frightened, Paralyzed, Poisoned</set>
+			<set name="senses">Truesight 120 ft.; Passive Perception 20</set>
+			<set name="languages">All</set>
+			<set name="challenge">18</set>
+			<set name="proficiency">6</set>
+		</setters>
+	</element>
+</elements>
