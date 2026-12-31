@@ -1,0 +1,674 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Monsters</name>
+		<description>Stat blocks from Hoard of the Dragon Queen.</description>
+		<update version="0.0.1">
+			<file name="monsters.xml" url="https://raw.githubusercontent.com/XplosiveP3nguin/DnD-Build-Content-Repo/master/supplements/hoard-of-the-dragon-queen/dm/monsters.xml" />
+		</update>
+	</info>
+
+	<element name="Ambush Drake" type="Information" source="Hoard of the Dragon Queen" id="ID_WOTC_HOTDQ_INFORMATION_AMBUSH_DRAKE_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium dragon, unaligned</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 13 (natural armor)</li>
+				<li><strong>Hit Points</strong> 22 (4d6 + 8)</li>
+				<li><strong>Speed</strong> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>13 (+1)</td><td>15 (+2)</td><td>14 (+2)</td><td>4 (-3)</td><td>11 (+0)</td><td>6 (-2)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Skills</strong> Perception +4, Stealth +4</li>
+				<li><strong>Damage Resistances</strong> poison</li>
+				<li><strong>Senses</strong> darkvision 60 ft., passive Perception 14</li>
+				<li><strong>Languages</strong> understands Draconic but can’t speak it</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 1/2 (100 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Pack Tactics.</em></strong> The drake has advantage on an attack roll against a creature if at least one of the drake’s allies is within 5 feet of the creature and the ally isn’t incapacitated.</li>
+				<li><strong><em>Surprise Attack.</em></strong> If the drake surprises a creature and hits it with an attack during the first round of combat, the target takes an extra 7 (2d6) damage from the attack.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Bite.</em></strong> <em>Melee Weapon Attack:</em> +4 to hit, reach 5 ft., one target. <em>Hit:</em> 4 (1d6 + 1) piercing damage.</li>
+			</ul>
+			<p><em>Source: Hoard of the Dragon Queen, p. 88</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">dragon</set>
+			<set name="alignment">unaligned</set>
+			<set name="ac">13 (natural armor)</set>
+			<set name="hp">22 (4d6 + 8)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">13</set>
+			<set name="dexterity">15</set>
+			<set name="constitution">14</set>
+			<set name="intelligence">4</set>
+			<set name="wisdom">11</set>
+			<set name="charisma">6</set>
+			<set name="skills">Perception +4, Stealth +4</set>
+			<set name="resistances">poison</set>
+			<set name="senses">darkvision 60 ft., passive Perception 14</set>
+			<set name="languages">understands Draconic but can’t speak it</set>
+			<set name="challenge">1/2</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Azbara Jos" type="Information" source="Hoard of the Dragon Queen" id="ID_WOTC_HOTDQ_INFORMATION_AZBARA_JOS_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium humanoid (human), lawful evil</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 13 (16 with mage armor)</li>
+				<li><strong>Hit Points</strong> 39 (6d8 + 12)</li>
+				<li><strong>Speed</strong> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>9 (-1)</td><td>16 (+3)</td><td>14 (+2)</td><td>16 (+3)</td><td>13 (+1)</td><td>11 (+0)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Saving Throws</strong> Int +5, Wis +3</li>
+				<li><strong>Skills</strong> Arcana +5, Deception +2, Insight +3, Stealth +5</li>
+				<li><strong>Senses</strong> passive Perception 11</li>
+				<li><strong>Languages</strong> Common, Draconic, Infernal, Primordial, Thayan</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 4 (1,100 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Special Equipment.</em></strong> Azbara has two scrolls of <em>mage armor</em>.</li>
+				<li><strong><em>Potent Cantrips.</em></strong> When Azbara casts an evocation cantrip and misses, or the target succeeds on its saving throw, the target still takes half the cantrip’s damage but suffers no other effect.</li>
+				<li><strong><em>Sculpt Spells.</em></strong> When Azbara casts an evocation spell that affects other creatures he can see, he can choose a number of them equal to 1 + the spell’s level. They succeed on their saves against the spell and take no damage if they would normally take half damage.</li>
+				<li><strong><em>Spellcasting.</em></strong> Azbara is a 6th-level spellcaster that uses Intelligence as his spellcasting ability (spell save DC 13, +5 to hit with spell attacks). He has the following wizard spells prepared:</li>
+				<li style="margin-left:1em">Cantrips (at will): <em>mage hand, prestidigitation, ray of frost, shocking grasp</em></li>
+				<li style="margin-left:1em">1st level (4 slots): <em>fog cloud, magic missile, shield, thunderwave</em></li>
+				<li style="margin-left:1em">2nd level (3 slots): <em>invisibility, misty step, scorching ray</em></li>
+				<li style="margin-left:1em">3rd level (3 slots): <em>counterspell, dispel magic, fireball</em></li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Dagger.</em></strong> <em>Melee or Ranged Weapon Attack:</em> +5 to hit, reach 5 ft. or range 20/60 ft., one target. <em>Hit:</em> 5 (1d4 + 3) piercing damage.</li>
+			</ul>
+			<p><em>Source: Hoard of the Dragon Queen, p. 88</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">humanoid (human)</set>
+			<set name="alignment">lawful evil</set>
+			<set name="ac">13 (16 with mage armor)</set>
+			<set name="hp">39 (6d8 + 12)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">9</set>
+			<set name="dexterity">16</set>
+			<set name="constitution">14</set>
+			<set name="intelligence">16</set>
+			<set name="wisdom">13</set>
+			<set name="charisma">11</set>
+			<set name="saves">Int +5, Wis +3</set>
+			<set name="skills">Arcana +5, Deception +2, Insight +3, Stealth +5</set>
+			<set name="senses">passive Perception 11</set>
+			<set name="languages">Common, Draconic, Infernal, Primordial, Thayan</set>
+			<set name="challenge">4</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Blagothkus" type="Information" source="Hoard of the Dragon Queen" id="ID_WOTC_HOTDQ_INFORMATION_BLAGOTHKUS_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Huge giant (cloud giant), neutral evil</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 17 (splint)</li>
+				<li><strong>Hit Points</strong> 138 (12d12 + 60)</li>
+				<li><strong>Speed</strong> 40 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>26 (+8)</td><td>13 (+1)</td><td>20 (+5)</td><td>16 (+3)</td><td>15 (+2)</td><td>15 (+2)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Saving Throws</strong> Con +9, Wis +6, Cha +6</li>
+				<li><strong>Skills</strong> Arcana +7, Insight +6, Intimidation +6, Perception +6</li>
+				<li><strong>Senses</strong> passive Perception 16</li>
+				<li><strong>Languages</strong> Common, Draconic, Giant</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 9 (5,000 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +4</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Keen Smell.</em></strong> Blagothkus has advantage on Wisdom (Perception) checks that rely on smell.</li>
+				<li><strong><em>Innate Spellcasting.</em></strong> Blagothkus can innately cast the following spells (spell save DC 15), requiring no material components:</li>
+				<li style="margin-left:1em">3/day each: <em>fog cloud, levitate</em></li>
+				<li><strong><em>Spellcasting.</em></strong> Blagothkus is a 5th-level spellcaster that uses Intelligence as his spellcasting ability (spell save DC 15, +7 to hit with spell attacks). He has the following wizard spells prepared:</li>
+				<li style="margin-left:1em">Cantrips (at will): <em>light, mage hand, prestidigitation</em></li>
+				<li style="margin-left:1em">1st level (4 slots): <em>detect magic, identify, magic missile, shield</em></li>
+				<li style="margin-left:1em">2nd level (3 slots): <em>gust of wind, misty step, shatter</em></li>
+				<li style="margin-left:1em">3rd level (2 slots): <em>fly, lightning bolt</em></li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> Blagothkus attacks twice with his morningstar.</li>
+				<li><strong><em>Morningstar.</em></strong> <em>Melee Weapon Attack:</em> +10 to hit, reach 10 ft., one target. <em>Hit:</em> 21 (3d8 + 8) piercing damage.</li>
+			</ul>
+			<p><em>Source: Hoard of the Dragon Queen, p. 89</em></p>
+		</description>
+		<setters>
+			<set name="size">Huge</set>
+			<set name="type">giant (cloud giant)</set>
+			<set name="alignment">neutral evil</set>
+			<set name="ac">17 (splint)</set>
+			<set name="hp">138 (12d12 + 60)</set>
+			<set name="speed">40 ft.</set>
+			<set name="strength">26</set>
+			<set name="dexterity">13</set>
+			<set name="constitution">20</set>
+			<set name="intelligence">16</set>
+			<set name="wisdom">15</set>
+			<set name="charisma">15</set>
+			<set name="saves">Con +9, Wis +6, Cha +6</set>
+			<set name="skills">Arcana +7, Insight +6, Intimidation +6, Perception +6</set>
+			<set name="senses">passive Perception 16</set>
+			<set name="languages">Common, Draconic, Giant</set>
+			<set name="challenge">9</set>
+			<set name="proficiency">4</set>
+		</setters>
+	</element>
+
+	<element name="Captain Othelstan" type="Information" source="Hoard of the Dragon Queen" id="ID_WOTC_HOTDQ_INFORMATION_CAPTAIN_OTHELSTAN_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium humanoid (human), lawful evil</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 19 (splint, shield)</li>
+				<li><strong>Hit Points</strong> 93 (11d10 + 33)</li>
+				<li><strong>Speed</strong> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>19 (+4)</td><td>10 (+0)</td><td>16 (+3)</td><td>13 (+1)</td><td>14 (+2)</td><td>12 (+1)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Saving Throws</strong> Str +7, Con +6</li>
+				<li><strong>Skills</strong> Athletics +7, Intimidation +4, Perception +5, Religion +4</li>
+				<li><strong>Senses</strong> passive Perception 15</li>
+				<li><strong>Languages</strong> Common, Draconic, Giant</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 5 (1,800 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +3</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Action Surge (Recharges after a Short or Long Rest).</em></strong> On his turn, Othelstan can take one additional action.</li>
+				<li><strong><em>Tiamat’s Blessing of Retribution.</em></strong> When Othelstan takes damage that reduces him to 0 hit points, he immediately regains 20 hit points. If he has 20 hit points or fewer at the end of his next turn, he dies.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> Othelstan attacks twice with his flail or spear, or makes two ranged attacks with his spears.</li>
+				<li><strong><em>Flail.</em></strong> <em>Melee Weapon Attack:</em> +7 to hit, reach 5 ft., one target. <em>Hit:</em> 8 (1d8 + 4) bludgeoning damage.</li>
+				<li><strong><em>Spear.</em></strong> <em>Melee or Ranged Weapon Attack:</em> +7 to hit, reach 5 ft. or range 20/60 ft., one target. <em>Hit:</em> 7 (1d6 + 4) piercing damage.</li>
+			</ul>
+			<p><em>Source: Hoard of the Dragon Queen, p. 89</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">humanoid (human)</set>
+			<set name="alignment">lawful evil</set>
+			<set name="ac">19 (splint, shield)</set>
+			<set name="hp">93 (11d10 + 33)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">19</set>
+			<set name="dexterity">10</set>
+			<set name="constitution">16</set>
+			<set name="intelligence">13</set>
+			<set name="wisdom">14</set>
+			<set name="charisma">12</set>
+			<set name="saves">Str +7, Con +6</set>
+			<set name="skills">Athletics +7, Intimidation +4, Perception +5, Religion +4</set>
+			<set name="senses">passive Perception 15</set>
+			<set name="languages">Common, Draconic, Giant</set>
+			<set name="challenge">5</set>
+			<set name="proficiency">3</set>
+		</setters>
+	</element>
+
+	<element name="Dralmorrer Borngray" type="Information" source="Hoard of the Dragon Queen" id="ID_WOTC_HOTDQ_INFORMATION_DRALMORRER_BORNGRAY_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium humanoid (high elf), neutral evil</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 16 (studded leather armor, shield)</li>
+				<li><strong>Hit Points</strong> 52 (7d10 + 14)</li>
+				<li><strong>Speed</strong> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>18 (+4)</td><td>14 (+2)</td><td>14 (+2)</td><td>16 (+3)</td><td>10 (+0)</td><td>8 (-1)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Saving Throws</strong> Str +6, Con +4</li>
+				<li><strong>Skills</strong> Arcana +5, Deception +1, Insight +2, Perception +2, Religion +5</li>
+				<li><strong>Senses</strong> darkvision 60 ft., passive Perception 12</li>
+				<li><strong>Languages</strong> Common, Bullywug, Draconic, Elvish, Goblin, Sylvan</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 3 (700 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Fey Ancestry.</em></strong> Dralmorrer has advantage on saving throws against being charmed, and magic can’t put him to sleep.</li>
+				<li><strong><em>Spellcasting.</em></strong> Dralmorrer is a 7th-level spellcaster that uses Intelligence as his spellcasting ability (spell save DC 13, +5 to hit with spell attacks). He has the following wizard spells prepared:</li>
+				<li style="margin-left:1em">Cantrips (at will): <em>fire bolt, prestidigitation, shocking grasp</em></li>
+				<li style="margin-left:1em">1st level (4 slots): <em>longstrider, magic missile, shield, thunderwave</em></li>
+				<li style="margin-left:1em">2nd level (2 slots): <em>magic weapon, misty step</em></li>
+				<li><strong><em>War Magic.</em></strong> When Dralmorrer uses his action to cast a cantrip, he can also take a bonus action to make one weapon attack.</li>
+				<li><strong><em>Weapon Bond.</em></strong> Provided his longsword is on the same plane, Dralmorrer can take a bonus action to teleport it to his hand.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> Dralmorrer attacks twice, either with his longsword or dagger.</li>
+				<li><strong><em>Longsword.</em></strong> <em>Melee Weapon Attack:</em> +6 to hit, reach 5 ft., one target. <em>Hit:</em> 8 (1d8 + 4) slashing damage.</li>
+				<li><strong><em>Dagger.</em></strong> <em>Melee or Ranged Weapon Attack:</em> +6 to hit, reach 5 ft. or range 20/60 ft., one target. <em>Hit:</em> 6 (1d4 + 4) piercing damage.</li>
+			</ul>
+			<p><em>Source: Hoard of the Dragon Queen, p. 90</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">humanoid (high elf)</set>
+			<set name="alignment">neutral evil</set>
+			<set name="ac">16 (studded leather armor, shield)</set>
+			<set name="hp">52 (7d10 + 14)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">18</set>
+			<set name="dexterity">14</set>
+			<set name="constitution">14</set>
+			<set name="intelligence">16</set>
+			<set name="wisdom">10</set>
+			<set name="charisma">8</set>
+			<set name="saves">Str +6, Con +4</set>
+			<set name="skills">Arcana +5, Deception +1, Insight +2, Perception +2, Religion +5</set>
+			<set name="senses">darkvision 60 ft., passive Perception 12</set>
+			<set name="languages">Common, Bullywug, Draconic, Elvish, Goblin, Sylvan</set>
+			<set name="challenge">3</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Frulam Mondath" type="Information" source="Hoard of the Dragon Queen" id="ID_WOTC_HOTDQ_INFORMATION_FRULAM_MONDATH_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium humanoid (human), lawful evil</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 16 (chain mail)</li>
+				<li><strong>Hit Points</strong> 44 (8d8 + 8)</li>
+				<li><strong>Speed</strong> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>14 (+2)</td><td>10 (+0)</td><td>13 (+1)</td><td>11 (+0)</td><td>18 (+4)</td><td>15 (+2)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Saving Throws</strong> Wis +6, Cha +4</li>
+				<li><strong>Skills</strong> Deception +4, History +2, Religion +2</li>
+				<li><strong>Senses</strong> passive Perception 14</li>
+				<li><strong>Languages</strong> Common, Draconic, Infernal</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 2 (450 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Spellcasting.</em></strong> Frulam is a 5th-level spellcaster that uses Wisdom as her spellcasting ability (spell save DC 14, +6 to hit with spell attacks). She has the following cleric spells prepared:</li>
+				<li style="margin-left:1em">Cantrips (at will): <em>light, sacred flame, thaumaturgy</em></li>
+				<li style="margin-left:1em">1st level (4 slots): <em>command, cure wounds, healing word, sanctuary</em></li>
+				<li style="margin-left:1em">2nd level (3 slots): <em>calm emotions, hold person, spiritual weapon</em></li>
+				<li style="margin-left:1em">3rd level (2 slots): <em>mass healing word, spirit guardians</em></li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> Frulam attacks twice with her halberd.</li>
+				<li><strong><em>Halberd.</em></strong> <em>Melee Weapon Attack:</em> +5 to hit, reach 10 ft., one target. <em>Hit:</em> 7 (1d10 + 2) bludgeoning damage.</li>
+			</ul>
+			<p><em>Source: Hoard of the Dragon Queen, p. 90</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">humanoid (human)</set>
+			<set name="alignment">lawful evil</set>
+			<set name="ac">16 (chain mail)</set>
+			<set name="hp">44 (8d8 + 8)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">14</set>
+			<set name="dexterity">10</set>
+			<set name="constitution">13</set>
+			<set name="intelligence">11</set>
+			<set name="wisdom">18</set>
+			<set name="charisma">15</set>
+			<set name="saves">Wis +6, Cha +4</set>
+			<set name="skills">Deception +4, History +2, Religion +2</set>
+			<set name="senses">passive Perception 14</set>
+			<set name="languages">Common, Draconic, Infernal</set>
+			<set name="challenge">2</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Jamna Gleamsilver" type="Information" source="Hoard of the Dragon Queen" id="ID_WOTC_HOTDQ_INFORMATION_JAMNA_GLEAMSILVER_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Small humanoid (gnome), neutral</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 15 (leather armor)</li>
+				<li><strong>Hit Points</strong> 22 (4d6 + 8)</li>
+				<li><strong>Speed</strong> 25 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>8 (-1)</td><td>17 (+3)</td><td>14 (+2)</td><td>15 (+2)</td><td>10 (+0)</td><td>12 (+1)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Saving Throws</strong> Dex +5, Int +4</li>
+				<li><strong>Skills</strong> Acrobatics +5, Deception +3, Insight +2, Perception +4, Persuasion +3, Stealth +7</li>
+				<li><strong>Senses</strong> darkvision 60 ft., passive Perception 14</li>
+				<li><strong>Languages</strong> Common, Gnomish, Goblin, Sylvan</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 1 (200 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Cunning Action.</em></strong> Jamna can take a bonus action to take the Dash, Disengage, or Hide action.</li>
+				<li><strong><em>Gnome Cunning.</em></strong> Jamna has advantage on Intelligence, Wisdom, and Charisma saving throws against magic.</li>
+				<li><strong><em>Spellcasting.</em></strong> Jamna is a 4th-level spellcaster that uses Intelligence as her spellcasting ability (spell save DC 12, +4 to hit with spell attacks). She has the following wizard spells prepared:</li>
+				<li style="margin-left:1em">Cantrips (at will): <em>mage hand, minor illusion, prestidigitation, ray of frost</em></li>
+				<li style="margin-left:1em">1st level (3 slots): <em>charm person, color spray, disguise self, longstrider</em></li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> Jamna attacks twice with her shortswords.</li>
+				<li><strong><em>Shortsword.</em></strong> <em>Melee Weapon Attack:</em> +5 to hit, reach 5 ft., one target. <em>Hit:</em> 6 (1d6 + 3) piercing damage, or 9 (1d6 + 3 plus 1d6) piercing damage if the target is Medium or larger.</li>
+			</ul>
+			<p><em>Source: Hoard of the Dragon Queen, p. 91</em></p>
+		</description>
+		<setters>
+			<set name="size">Small</set>
+			<set name="type">humanoid (gnome)</set>
+			<set name="alignment">neutral</set>
+			<set name="ac">15 (leather armor)</set>
+			<set name="hp">22 (4d6 + 8)</set>
+			<set name="speed">25 ft.</set>
+			<set name="strength">8</set>
+			<set name="dexterity">17</set>
+			<set name="constitution">14</set>
+			<set name="intelligence">15</set>
+			<set name="wisdom">10</set>
+			<set name="charisma">12</set>
+			<set name="saves">Dex +5, Int +4</set>
+			<set name="skills">Acrobatics +5, Deception +3, Insight +2, Perception +4, Persuasion +3, Stealth +7</set>
+			<set name="senses">darkvision 60 ft., passive Perception 14</set>
+			<set name="languages">Common, Gnomish, Goblin, Sylvan</set>
+			<set name="challenge">1</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Langdedrosa Cyanwrath" type="Information" source="Hoard of the Dragon Queen" id="ID_WOTC_HOTDQ_INFORMATION_LANGDEDROSA_CYANWRATH_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium humanoid (half-dragon), lawful evil</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 17 (splint)</li>
+				<li><strong>Hit Points</strong> 57 (6d12 + 18)</li>
+				<li><strong>Speed</strong> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>19 (+4)</td><td>13 (+1)</td><td>16 (+3)</td><td>10 (+0)</td><td>14 (+2)</td><td>12 (+1)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Saving Throws</strong> Str +6, Con +5</li>
+				<li><strong>Skills</strong> Athletics +6, Intimidation +3, Perception +4</li>
+				<li><strong>Damage Resistances</strong> lightning</li>
+				<li><strong>Senses</strong> blindsight 10 ft., darkvision 60 ft., passive Perception 14</li>
+				<li><strong>Languages</strong> Common, Draconic</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 4 (1,100 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Action Surge (Recharges after a Short or Long Rest).</em></strong> On his turn, Langdedrosa can take one additional action.</li>
+				<li><strong><em>Improved Critical.</em></strong> Langdedrosa’s weapon attacks score a critical hit on a roll of 19 or 20.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> Langdedrosa attacks twice, either with his greatsword or spear.</li>
+				<li><strong><em>Greatsword.</em></strong> <em>Melee Weapon Attack:</em> +6 to hit, reach 5 ft., one target. <em>Hit:</em> 11 (2d6 + 4) slashing damage.</li>
+				<li><strong><em>Spear.</em></strong> <em>Melee or Ranged Weapon Attack:</em> +6 to hit, reach 5 ft. or range 20/60 ft., one target. <em>Hit:</em> 7 (1d6 + 4) piercing damage.</li>
+				<li><strong><em>Lightning Breath (Recharge 5–6).</em></strong> Each creature in a line 30 feet long and 5 feet wide makes a DC 13 Dexterity saving throw, taking 22 (4d10) lightning damage on a failure, or half as much damage on a success.</li>
+			</ul>
+			<p><em>Source: Hoard of the Dragon Queen, p. 91</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">humanoid (half-dragon)</set>
+			<set name="alignment">lawful evil</set>
+			<set name="ac">17 (splint)</set>
+			<set name="hp">57 (6d12 + 18)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">19</set>
+			<set name="dexterity">13</set>
+			<set name="constitution">16</set>
+			<set name="intelligence">10</set>
+			<set name="wisdom">14</set>
+			<set name="charisma">12</set>
+			<set name="saves">Str +6, Con +5</set>
+			<set name="skills">Athletics +6, Intimidation +3, Perception +4</set>
+			<set name="resistances">lightning</set>
+			<set name="senses">blindsight 10 ft., darkvision 60 ft., passive Perception 14</set>
+			<set name="languages">Common, Draconic</set>
+			<set name="challenge">4</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Pharblex Spattergoo" type="Information" source="Hoard of the Dragon Queen" id="ID_WOTC_HOTDQ_INFORMATION_PHARBLEX_SPATTERGOO_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium humanoid (bullywug), chaotic evil</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 15 (studded leather armor, shield)</li>
+				<li><strong>Hit Points</strong> 59 (7d8 + 28)</li>
+				<li><strong>Speed</strong> 20 ft., swim 40 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>15 (+2)</td><td>12 (+1)</td><td>18 (+4)</td><td>11 (+0)</td><td>16 (+3)</td><td>7 (-2)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Saving Throws</strong> Str +4, Con +6</li>
+				<li><strong>Skills</strong> Perception +5, Religion +2, Stealth +3</li>
+				<li><strong>Senses</strong> passive Perception 15</li>
+				<li><strong>Languages</strong> Common, Bullywug</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 3 (700 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Amphibious.</em></strong> Pharblex can breathe air and water.</li>
+				<li><strong><em>Poison Strike (3/Day).</em></strong> Once per turn, when Pharblex hits with a melee attack, he can expend a use of this trait to deal an extra 9 (2d8) poison damage.</li>
+				<li><strong><em>Spellcasting.</em></strong> Pharblex is a 6th-level spellcaster that uses Wisdom as his spellcasting ability (spell save DC 13, +5 to hit with spell attacks). He has the following druid spells prepared:</li>
+				<li style="margin-left:1em">Cantrips (at will): <em>druidcraft, guidance, poison spray</em></li>
+				<li style="margin-left:1em">1st level (4 slots): <em>cure wounds, entangle, healing word, thunderwave</em></li>
+				<li style="margin-left:1em">2nd level (3 slots): <em>barkskin, beast sense, spike growth</em></li>
+				<li style="margin-left:1em">3rd level (3 slots): <em>plant growth, water walk</em></li>
+				<li><strong><em>Standing Leap.</em></strong> As part of his movement and without a running start, Pharblex can long jump up to 20 feet and high jump up to 10 feet.</li>
+				<li><strong><em>Swamp Camouflage.</em></strong> Pharblex has advantage on Dexterity (Stealth) checks made to hide in swampy terrain.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> Pharblex attacks twice, once with his bite and once with his spear.</li>
+				<li><strong><em>Bite.</em></strong> <em>Melee Weapon Attack:</em> +5 to hit, reach 5 ft., one target. <em>Hit:</em> 4 (1d4 + 2) piercing damage.</li>
+				<li><strong><em>Spear.</em></strong> <em>Melee or Ranged Weapon Attack:</em> +5 to hit, reach 5 ft. or range 20/60 ft., one target. <em>Hit:</em> 5 (1d6 + 2) piercing damage.</li>
+			</ul>
+			<p><em>Source: Hoard of the Dragon Queen, p. 91</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">humanoid (bullywug)</set>
+			<set name="alignment">chaotic evil</set>
+			<set name="ac">15 (studded leather armor, shield)</set>
+			<set name="hp">59 (7d8 + 28)</set>
+			<set name="speed">20 ft., swim 40 ft.</set>
+			<set name="strength">15</set>
+			<set name="dexterity">12</set>
+			<set name="constitution">18</set>
+			<set name="intelligence">11</set>
+			<set name="wisdom">16</set>
+			<set name="charisma">7</set>
+			<set name="saves">Str +4, Con +6</set>
+			<set name="skills">Perception +5, Religion +2, Stealth +3</set>
+			<set name="senses">passive Perception 15</set>
+			<set name="languages">Common, Bullywug</set>
+			<set name="challenge">3</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Rezmir" type="Information" source="Hoard of the Dragon Queen" id="ID_WOTC_HOTDQ_INFORMATION_REZMIR_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium humanoid (half-black dragon), neutral evil</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 13 (15 with the Black Dragon Mask)</li>
+				<li><strong>Hit Points</strong> 90 (12d8 + 36)</li>
+				<li><strong>Speed</strong> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>18 (+4)</td><td>16 (+3)</td><td>16 (+3)</td><td>15 (+2)</td><td>12 (+1)</td><td>14 (+2)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Saving Throws</strong> Dex +6, Wis +4</li>
+				<li><strong>Skills</strong> Arcana +5, Stealth +9</li>
+				<li><strong>Damage Immunities</strong> acid</li>
+				<li><strong>Condition Immunities</strong> charmed, frightened</li>
+				<li><strong>Senses</strong> blindsight 10 ft., darkvision 120 ft., passive Perception 11</li>
+				<li><strong>Languages</strong> Common, Draconic, Infernal, Giant, Netherese</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 7 (2,900 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +3</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Special Equipment.</em></strong> Rezmir has the <em>Black Dragon Mask</em>, <em>Hazirawn</em>, and an <em>insignia of claws</em>.</li>
+				<li><strong><em>Amphibious.</em></strong> Rezmir can breathe air and water.</li>
+				<li><strong><em>Dark Advantage.</em></strong> Once per turn, Rezmir can deal an extra 10 (3d6) damage when she hits with a weapon attack, provided she has advantage on the attack roll.</li>
+				<li><strong><em>Draconic Majesty.</em></strong> While wearing no armor and wearing the <em>Black Dragon Mask</em>, Rezmir adds her Charisma bonus to her AC (included).</li>
+				<li><strong><em>Immolation.</em></strong> When Rezmir is reduced to 0 hit points, her body disintegrates into a pile of ash.</li>
+				<li><strong><em>Legendary Resistance (1/Day).</em></strong> If Rezmir fails a saving throw while wearing the <em>Black Dragon Mask</em>, she can choose to succeed instead.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Greatsword (Hazirawn).</em></strong> <em>Melee Weapon Attack:</em> +9 to hit, reach 5 ft., one target. <em>Hit:</em> 13 (2d6 + 6) slashing damage plus 7 (2d6) necrotic damage. If the target is a creature, it can’t regain hit points for 1 minute. It makes a DC 15 Constitution saving throw at the end of each of its turns, ending this effect on a success.</li>
+				<li><strong><em>Caustic Bolt.</em></strong> <em>Ranged Spell Attack:</em> +8 to hit, range 90 ft., one target. <em>Hit:</em> 18 (4d8) acid damage.</li>
+				<li><strong><em>Acid Breath (Recharge 5–6).</em></strong> Each creature in a line 30 feet long and 5 feet wide makes a DC 14 Dexterity saving throw, taking 22 (5d8) acid damage on a failure, or half as much damage on a success.</li>
+			</ul>
+			<h4 style="margin-top:10px">Legendary Actions</h4>
+			<p>Rezmir can take 2 legendary actions, choosing from the options below. Only one legendary action option can be used at a time and only at the end of another creature’s turn. Rezmir regains spent legendary actions at the start of her turn.</p>
+			<ul class="unstyled">
+				<li><strong><em>Black Dragon Mask Only.</em></strong> Rezmir can take legendary actions only while wearing the <em>Black Dragon Mask</em>. She can take them all at once or spread them over the round, at the start or end of a turn.</li>
+				<li><strong><em>Attack.</em></strong> Rezmir makes one melee attack.</li>
+				<li><strong><em>Hide.</em></strong> Rezmir takes the Hide action.</li>
+				<li><strong><em>Darkness (Costs 2 Actions).</em></strong> Magical darkness spreads from a point Rezmir can see within 60 feet to fill a 15-foot radius, spreading around corners, while she maintains concentration, up to 1 minute. A creature with darkvision can’t see through it, and no natural light can illuminate it. If any of the area overlaps with light created by a spell of 2nd level or lower, that spell is dispelled.</li>
+			</ul>
+			<p><em>Source: Hoard of the Dragon Queen, p. 93</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">humanoid (half-black dragon)</set>
+			<set name="alignment">neutral evil</set>
+			<set name="ac">13 (15 with the Black Dragon Mask)</set>
+			<set name="hp">90 (12d8 + 36)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">18</set>
+			<set name="dexterity">16</set>
+			<set name="constitution">16</set>
+			<set name="intelligence">15</set>
+			<set name="wisdom">12</set>
+			<set name="charisma">14</set>
+			<set name="saves">Dex +6, Wis +4</set>
+			<set name="skills">Arcana +5, Stealth +9</set>
+			<set name="immunities">acid</set>
+			<set name="conditionImmunities">charmed, frightened</set>
+			<set name="senses">blindsight 10 ft., darkvision 120 ft., passive Perception 11</set>
+			<set name="languages">Common, Draconic, Infernal, Giant, Netherese</set>
+			<set name="challenge">7</set>
+			<set name="proficiency">3</set>
+		</setters>
+	</element>
+
+	<element name="Talis the White" type="Information" source="Hoard of the Dragon Queen" id="ID_WOTC_HOTDQ_INFORMATION_TALIS_THE_WHITE_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium humanoid (half-elf), lawful evil</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 18 (+1 scale mail, shield)</li>
+				<li><strong>Hit Points</strong> 58 (9d8 + 18)</li>
+				<li><strong>Speed</strong> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>14 (+2)</td><td>12 (+1)</td><td>14 (+2)</td><td>10 (+0)</td><td>16 (+3)</td><td>16 (+3)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Saving Throws</strong> Wis +6, Cha +6</li>
+				<li><strong>Skills</strong> Deception +6, Insight +6, Perception +6, Persuasion +6</li>
+				<li><strong>Senses</strong> darkvision 60 ft., passive Perception 16</li>
+				<li><strong>Languages</strong> Common, Draconic, Elvish, Infernal</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 5 (1,800 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +3</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Special Equipment.</em></strong> Talis has <em>+1 scale mail</em> and a <em>wand of winter</em>.</li>
+				<li><strong><em>Fey Ancestry.</em></strong> Talis has advantage on saving throws against being charmed, and magic can’t put her to sleep.</li>
+				<li><strong><em>Spellcasting.</em></strong> Talis is a 9th-level spellcaster that uses Wisdom as her spellcasting ability (spell save DC 14, +6 to hit with spell attacks). She has the following cleric spells prepared:</li>
+				<li style="margin-left:1em">Cantrips (at will): <em>guidance, resistance, thaumaturgy</em></li>
+				<li style="margin-left:1em">1st level (4 slots): <em>command, cure wounds, healing word, inflict wounds</em></li>
+				<li style="margin-left:1em">2nd level (3 slots): <em>blindness/deafness, lesser restoration, spiritual weapon (spear)</em></li>
+				<li style="margin-left:1em">3rd level (3 slots): <em>dispel magic, mass healing word, sending</em></li>
+				<li style="margin-left:1em">4th level (3 slots): <em>death ward, freedom of movement</em></li>
+				<li style="margin-left:1em">5th level (1 slot): <em>insect plague</em></li>
+				<li><strong><em>Winter Strike (3/Day).</em></strong> Once per turn, when Talis hits with a melee attack, she can expend a use of this trait to deal an extra 9 (2d8) cold damage.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Spear.</em></strong> <em>Melee or Ranged Weapon Attack:</em> +5 to hit, reach 5 ft. or range 20/60 ft., one target. <em>Hit:</em> 5 (1d6 + 2) piercing damage.</li>
+			</ul>
+			<p><em>Source: Hoard of the Dragon Queen, p. 93</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">humanoid (half-elf)</set>
+			<set name="alignment">lawful evil</set>
+			<set name="ac">18 (+1 scale mail, shield)</set>
+			<set name="hp">58 (9d8 + 18)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">14</set>
+			<set name="dexterity">12</set>
+			<set name="constitution">14</set>
+			<set name="intelligence">10</set>
+			<set name="wisdom">16</set>
+			<set name="charisma">16</set>
+			<set name="saves">Wis +6, Cha +6</set>
+			<set name="skills">Deception +6, Insight +6, Perception +6, Persuasion +6</set>
+			<set name="senses">darkvision 60 ft., passive Perception 16</set>
+			<set name="languages">Common, Draconic, Elvish, Infernal</set>
+			<set name="challenge">5</set>
+			<set name="proficiency">3</set>
+		</setters>
+	</element>
+</elements>

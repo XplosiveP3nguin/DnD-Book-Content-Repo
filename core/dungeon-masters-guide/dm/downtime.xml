@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Downtime</name>
+		<description>Downtime activities and running costs from the Dungeon Master’s Guide (2014).</description>
+		<update version="0.0.1">
+			<file name="downtime.xml" url="https://raw.githubusercontent.com/XplosiveP3nguin/DnD-Build-Content-Repo/master/core/dungeon-masters-guide/dm/downtime.xml" />
+		</update>
+	</info>
+
+	<element name="Property Maintenance Costs" type="Rule" source="Dungeon Master’s Guide" id="ID_WOTC_DMG_RULE_PROPERTY_MAINTENANCE_COSTS">
+		<supports>DM Rule, Downtime</supports>
+		<description>
+			<p>Paid every 30 days. The cost includes wages and already allows for what the property earns.</p>
+			<table><thead><tr><td>Property</td><td>Cost per day</td><td>Skilled hirelings</td><td>Untrained hirelings</td></tr></thead><tr><td>Abbey</td><td>20 gp</td><td>5</td><td>25</td></tr><tr><td>Farm</td><td>5 sp</td><td>1</td><td>2</td></tr><tr><td>Guildhall, town or city</td><td>5 gp</td><td>5</td><td>3</td></tr><tr><td>Inn, rural roadside</td><td>10 gp</td><td>5</td><td>10</td></tr><tr><td>Inn, town or city</td><td>5 gp</td><td>1</td><td>5</td></tr><tr><td>Keep or small castle</td><td>100 gp</td><td>50</td><td>50</td></tr><tr><td>Lodge, hunting</td><td>5 sp</td><td>1</td><td>—</td></tr><tr><td>Noble estate</td><td>10 gp</td><td>3</td><td>15</td></tr><tr><td>Outpost or fort</td><td>50 gp</td><td>20</td><td>40</td></tr><tr><td>Palace or large castle</td><td>400 gp</td><td>200</td><td>100</td></tr><tr><td>Shop</td><td>2 gp</td><td>1</td><td>—</td></tr><tr><td>Temple, large</td><td>25 gp</td><td>10</td><td>10</td></tr><tr><td>Temple, small</td><td>1 gp</td><td>2</td><td>—</td></tr><tr><td>Tower, fortified</td><td>25 gp</td><td>10</td><td>—</td></tr><tr><td>Trading post</td><td>10 gp</td><td>4</td><td>2</td></tr></table>
+			<p><b><i>Garrisons.</i></b> Castles and keeps have <b>veterans</b> and <b>guards</b>. Inns, outposts, forts, palaces and temples have <b>guards</b>. They make up most of the skilled hirelings.</p>
+			<p><i>Source: Dungeon Master’s Guide, p. 127</i></p>
+		</description>
+	</element>
+
+	<element name="Building a Stronghold" type="Rule" source="Dungeon Master’s Guide" id="ID_WOTC_DMG_RULE_BUILDING_A_STRONGHOLD">
+		<supports>DM Rule, Downtime</supports>
+		<description>
+			<p>The character first needs land, by charter, grant or deed. A small estate costs 100 to 1,000 gp and a large one 5,000 gp or more. Each day away from the site adds 3 days.</p>
+			<table><thead><tr><td>Stronghold</td><td>Cost</td><td>Time</td></tr></thead><tr><td>Abbey</td><td>50,000 gp</td><td>400 days</td></tr><tr><td>Guildhall, town or city</td><td>5,000 gp</td><td>60 days</td></tr><tr><td>Keep or small castle</td><td>50,000 gp</td><td>400 days</td></tr><tr><td>Noble estate with manor</td><td>25,000 gp</td><td>150 days</td></tr><tr><td>Outpost or fort</td><td>15,000 gp</td><td>100 days</td></tr><tr><td>Palace or large castle</td><td>500,000 gp</td><td>1,200 days</td></tr><tr><td>Temple</td><td>50,000 gp</td><td>400 days</td></tr><tr><td>Tower, fortified</td><td>15,000 gp</td><td>100 days</td></tr><tr><td>Trading post</td><td>5,000 gp</td><td>60 days</td></tr></table>
+			<p><i>Source: Dungeon Master’s Guide, p. 128</i></p>
+		</description>
+	</element>
+
+	<element name="Carousing (2014)" type="Rule" source="Dungeon Master’s Guide" id="ID_WOTC_DMG_RULE_CAROUSING_2014">
+		<supports>DM Rule, Downtime</supports>
+		<description>
+			<p>Costs a wealthy lifestyle. At the end, roll 1d100 + level.</p>
+			<table><thead><tr><td>Total</td><td>Result</td></tr></thead><tr><td>01–10</td><td>Jailed for 1d4 days for disorderly conduct. Pay 10 gp to avoid it, or try to resist arrest</td></tr><tr><td>11–20</td><td>You wake somewhere strange, with no memory of it, robbed of 3d6 × 5 gp</td></tr><tr><td>21–30</td><td>You make an enemy. The DM decides who, and you decide how</td></tr><tr><td>31–40</td><td>A romance. Roll 1d20: on 1–5 it ends badly, on 6–10 it ends as friends, and on 11–20 it goes on. It may give you a new flaw or bond</td></tr><tr><td>41–80</td><td>Gambling covers your lifestyle expenses for the time</td></tr><tr><td>81–90</td><td>Gambling covers them, plus 1d20 × 4 gp</td></tr><tr><td>91+</td><td>Gambling covers them, plus 4d6 × 10 gp, and people talk about it for years</td></tr></table>
+			<p><i>Source: Dungeon Master’s Guide, p. 128</i></p>
+		</description>
+	</element>
+
+	<element name="Crafting Magic Items (2014)" type="Rule" source="Dungeon Master’s Guide" id="ID_WOTC_DMG_RULE_CRAFTING_MAGIC_ITEMS_2014">
+		<supports>DM Rule, Downtime</supports>
+		<description>
+			<p>The character needs a formula, spell slots, the minimum level, and the ability to cast every spell the item produces.</p>
+			<table><thead><tr><td>Rarity</td><td>Cost</td><td>Minimum level</td></tr></thead><tr><td>Common</td><td>100 gp</td><td>3rd</td></tr><tr><td>Uncommon</td><td>500 gp</td><td>3rd</td></tr><tr><td>Rare</td><td>5,000 gp</td><td>6th</td></tr><tr><td>Very rare</td><td>50,000 gp</td><td>11th</td></tr><tr><td>Legendary</td><td>500,000 gp</td><td>17th</td></tr></table>
+			<p><b><i>Progress.</i></b> Each 8-hour day uses up 25 gp of the cost. Consumables cost half. Several characters of the minimum level can work together, each adding 25 gp a day.</p>
+			<p><b><i>Spells.</i></b> If the item casts a spell, the maker spends a slot of its level each day and needs its material components throughout. Components that the spell consumes are used up each day, or only once if the item casts the spell a single time.</p>
+			<p><b><i>Lifestyle.</i></b> While crafting, a modest lifestyle is free and a comfortable one costs half.</p>
+			<p><i>Source: Dungeon Master’s Guide, p. 128–129</i></p>
+		</description>
+	</element>
+
+	<element name="Gaining Renown" type="Rule" source="Dungeon Master’s Guide" id="ID_WOTC_DMG_RULE_GAINING_RENOWN">
+		<supports>DM Rule, Downtime</supports>
+		<description>
+			<p>Minor tasks for an organization, for a number of days equal to 10 × current renown, raise renown by 1.</p>
+			<p><i>Source: Dungeon Master’s Guide, p. 129</i></p>
+		</description>
+	</element>
+
+	<element name="Performing Sacred Rites" type="Rule" source="Dungeon Master’s Guide" id="ID_WOTC_DMG_RULE_PERFORMING_SACRED_RITES">
+		<supports>DM Rule, Downtime</supports>
+		<description>
+			<p>After 10 or more days of rites in a temple of their god, a character gains inspiration at the start of each day for the next 2d6 days.</p>
+			<p><i>Source: Dungeon Master’s Guide, p. 129</i></p>
+		</description>
+	</element>
+
+	<element name="Running a Business" type="Rule" source="Dungeon Master’s Guide" id="ID_WOTC_DMG_RULE_RUNNING_A_BUSINESS">
+		<supports>DM Rule, Downtime</supports>
+		<description>
+			<p>Roll 1d100 + days spent, up to 30. Each time a cost isn’t paid, later rolls take a −10 penalty.</p>
+			<table><thead><tr><td>Total</td><td>Result, for each day</td></tr></thead><tr><td>01–20</td><td>Pay 1½ times the maintenance cost</td></tr><tr><td>21–30</td><td>Pay the full maintenance cost</td></tr><tr><td>31–40</td><td>Pay half the maintenance cost</td></tr><tr><td>41–60</td><td>The business covers its costs</td></tr><tr><td>61–80</td><td>It covers its costs, plus a profit of 1d6 × 5 gp</td></tr><tr><td>81–90</td><td>It covers its costs, plus a profit of 2d8 × 5 gp</td></tr><tr><td>91+</td><td>It covers its costs, plus a profit of 3d10 × 5 gp</td></tr></table>
+			<p><i>Source: Dungeon Master’s Guide, p. 129</i></p>
+		</description>
+	</element>
+
+	<element name="Selling Magic Items (2014)" type="Rule" source="Dungeon Master’s Guide" id="ID_WOTC_DMG_RULE_SELLING_MAGIC_ITEMS_2014">
+		<supports>DM Rule, Downtime</supports>
+		<description>
+			<p>Only in a city or anywhere with wealthy buyers. Legendary items and artifacts can’t be sold this way.</p>
+			<p><b><i>Find a buyer.</i></b> A DC 20 Intelligence (Investigation) check per item, with advantage if another character helps. On a failure, no buyer turns up in 10 days. On a success, one is found in the time below. Several searches can run at once.</p>
+			<table><thead><tr><td>Rarity</td><td>Base price</td><td>Days to find a buyer</td><td>Modifier</td></tr></thead><tr><td>Common</td><td>100 gp</td><td>1d4</td><td>+10</td></tr><tr><td>Uncommon</td><td>500 gp</td><td>1d6</td><td>+0</td></tr><tr><td>Rare</td><td>5,000 gp</td><td>1d8</td><td>−10</td></tr><tr><td>Very rare</td><td>50,000 gp</td><td>1d10</td><td>−20</td></tr></table>
+			<p><b><i>Offer.</i></b> Roll 1d100 + the modifier + a Charisma (Persuasion) check:</p>
+			<table><thead><tr><td>Total</td><td>Offer</td></tr></thead><tr><td>20 or lower</td><td>A tenth of the base price</td></tr><tr><td>21–40</td><td>A quarter, or half from a shady buyer</td></tr><tr><td>41–80</td><td>Half, or the full price from a shady buyer</td></tr><tr><td>81–90</td><td>The full base price</td></tr><tr><td>91+</td><td>A shady buyer offers 1½ times the base price, no questions asked</td></tr></table>
+			<p><i>Source: Dungeon Master’s Guide, p. 129–130</i></p>
+		</description>
+	</element>
+
+	<element name="Sowing Rumors" type="Rule" source="Dungeon Master’s Guide" id="ID_WOTC_DMG_RULE_SOWING_RUMORS">
+		<supports>DM Rule, Downtime</supports>
+		<description>
+			<p>Costs 1 gp a day. In a town or city, the time must be continuous.</p>
+			<table><thead><tr><td>Settlement</td><td>Time</td></tr></thead><tr><td>Village</td><td>2d6 days</td></tr><tr><td>Town</td><td>4d6 days</td></tr><tr><td>City</td><td>6d6 days</td></tr></table>
+			<p>Then make a DC 15 Charisma (Deception or Persuasion) check. On a success, the community’s attitude to the subject shifts one step toward friendly or hostile. On a failure, the rumor dies, and spreading it again fails too.</p>
+			<p><i>Source: Dungeon Master’s Guide, p. 131</i></p>
+		</description>
+	</element>
+
+	<element name="Training to Gain Levels" type="Rule" source="Dungeon Master’s Guide" id="ID_WOTC_DMG_RULE_TRAINING_TO_GAIN_LEVELS">
+		<supports>DM Rule, Downtime</supports>
+		<description>
+			<p>A variant rule: with enough XP, a character must still train before gaining the level.</p>
+			<table><thead><tr><td>Level gained</td><td>Time</td><td>Total cost</td></tr></thead><tr><td>2nd–4th</td><td>10 days</td><td>20 gp</td></tr><tr><td>5th–10th</td><td>20 days</td><td>40 gp</td></tr><tr><td>11th–16th</td><td>30 days</td><td>60 gp</td></tr><tr><td>17th–20th</td><td>40 days</td><td>80 gp</td></tr></table>
+			<p><i>Source: Dungeon Master’s Guide, p. 131</i></p>
+		</description>
+	</element>
+</elements>

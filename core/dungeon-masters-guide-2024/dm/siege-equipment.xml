@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Siege Equipment</name>
+		<description>Siege equipment from the Dungeon Master’s Guide (2024).</description>
+		<update version="0.0.1">
+			<file name="siege-equipment.xml" url="https://raw.githubusercontent.com/XplosiveP3nguin/DnD-Build-Content-Repo/master/core/dungeon-masters-guide-2024/dm/siege-equipment.xml" />
+		</update>
+	</info>
+
+	<element name="Ballista" type="Rule" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_SIEGE_BALLISTA">
+		<supports>DM Rule, Siege Equipment</supports>
+		<description>
+			<p><i>Large Object</i></p>
+			<p><b>AC</b> 15  <b>HP</b> 50</p>
+			<p><b><i>Ballista Bolt (Requires Load and Aim).</i></b> <i>Ranged Attack Roll:</i> +6, range 120/480 ft. <i>Hit:</i> 16 (3d10) Piercing damage.</p>
+			<p>Loading takes one Utilize action and aiming another. Then a crew member can fire.</p>
+			<p><i>Source: Dungeon Master’s Guide (2024), p. 96</i></p>
+		</description>
+		<setters>
+			<set name="category">Siege Equipment</set>
+			<set name="size">Large</set>
+			<set name="ac">15</set>
+			<set name="hp">50</set>
+		</setters>
+	</element>
+
+	<element name="Cannon" type="Rule" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_SIEGE_CANNON">
+		<supports>DM Rule, Siege Equipment</supports>
+		<description>
+			<p><i>Large Object</i></p>
+			<p><b>AC</b> 19  <b>HP</b> 75</p>
+			<p><b><i>Cannonball (Requires Load and Aim).</i></b> <i>Ranged Attack Roll:</i> +6, range 600/2,400 ft. <i>Hit:</i> 44 (8d10) Bludgeoning damage.</p>
+			<p>Loading takes one Utilize action and aiming another. Then a crew member can fire.</p>
+			<p><i>Source: Dungeon Master’s Guide (2024), p. 96</i></p>
+		</description>
+		<setters>
+			<set name="category">Siege Equipment</set>
+			<set name="size">Large</set>
+			<set name="ac">19</set>
+			<set name="hp">75</set>
+		</setters>
+	</element>
+
+	<element name="Flamethrower Coach" type="Rule" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_SIEGE_FLAMETHROWER_COACH">
+		<supports>DM Rule, Siege Equipment</supports>
+		<description>
+			<p><i>Large Object</i></p>
+			<p><b>AC</b> 19  <b>HP</b> 100</p>
+			<p><b><i>Flamethrower.</i></b> <i>Dexterity Saving Throw:</i> DC 15, each creature in a 60-foot-long, 5-foot-wide Line. <i>Failure:</i> 14 (4d6) Fire damage, and the creature starts burning. <i>Success:</i> Half damage only.</p>
+			<p>A magical iron coach for two Medium creatures, entered by a hatch underneath. Occupants have Three-Quarters Cover from outside. The driver uses the Utilize action to move and turn it (Speed 30 feet), and the gunner fires.</p>
+			<p><i>Source: Dungeon Master’s Guide (2024), p. 96</i></p>
+		</description>
+		<setters>
+			<set name="category">Siege Equipment</set>
+			<set name="size">Large</set>
+			<set name="ac">19</set>
+			<set name="hp">100</set>
+		</setters>
+	</element>
+
+	<element name="Keg Launcher" type="Rule" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_SIEGE_KEG_LAUNCHER">
+		<supports>DM Rule, Siege Equipment</supports>
+		<description>
+			<p><i>Large Object</i></p>
+			<p><b>AC</b> 15  <b>HP</b> 30</p>
+			<p><b><i>Toxic Keg (Requires Load and Aim).</i></b> <i>Constitution Saving Throw:</i> DC 15, each creature in a 20-foot-radius Sphere centered on a point 30 to 300 feet from the launcher. <i>Failure:</i> 14 (4d6) Poison damage. <i>Success:</i> Half damage.</p>
+			<p>Loading takes one Utilize action and aiming another. Then a crew member can fire.</p>
+			<p><i>Source: Dungeon Master’s Guide (2024), p. 96</i></p>
+		</description>
+		<setters>
+			<set name="category">Siege Equipment</set>
+			<set name="size">Large</set>
+			<set name="ac">15</set>
+			<set name="hp">30</set>
+		</setters>
+	</element>
+
+	<element name="Lightning Cannon" type="Rule" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_SIEGE_LIGHTNING_CANNON">
+		<supports>DM Rule, Siege Equipment</supports>
+		<description>
+			<p><i>Medium Object</i></p>
+			<p><b>AC</b> 19  <b>HP</b> 30</p>
+			<p><b><i>Lightning Ball (Requires Aim).</i></b> <i>Ranged Attack Roll:</i> +6, range 300/1,200 ft. <i>Hit:</i> 22 (4d10) Lightning damage.</p>
+			<p>Aiming takes a Utilize action. Then a crew member can fire. It needs no loading.</p>
+			<p><i>Source: Dungeon Master’s Guide (2024), p. 96–97</i></p>
+		</description>
+		<setters>
+			<set name="category">Siege Equipment</set>
+			<set name="size">Medium</set>
+			<set name="ac">19</set>
+			<set name="hp">30</set>
+		</setters>
+	</element>
+
+	<element name="Mangonel" type="Rule" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_SIEGE_MANGONEL">
+		<supports>DM Rule, Siege Equipment</supports>
+		<description>
+			<p><i>Large Object</i></p>
+			<p><b>AC</b> 15  <b>HP</b> 100</p>
+			<p><b><i>Mangonel Stone (Requires Load and Aim).</i></b> <i>Ranged Attack Roll:</i> +5, range 200/800 ft. (can’t hit targets within 60 feet of itself). <i>Hit:</i> 27 (5d10) Bludgeoning damage.</p>
+			<p>Its high arc reaches targets behind walls. Loading takes two Utilize actions and aiming two more. Then a crew member can fire.</p>
+			<p><i>Source: Dungeon Master’s Guide (2024), p. 97</i></p>
+		</description>
+		<setters>
+			<set name="category">Siege Equipment</set>
+			<set name="size">Large</set>
+			<set name="ac">15</set>
+			<set name="hp">100</set>
+		</setters>
+	</element>
+
+	<element name="Ram" type="Rule" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_SIEGE_RAM">
+		<supports>DM Rule, Siege Equipment</supports>
+		<description>
+			<p><i>Large Object</i></p>
+			<p><b>AC</b> 15  <b>HP</b> 100</p>
+			<p><b><i>Ram (Requires Position).</i></b> <i>Melee Attack Roll:</i> +8, reach 5 ft. <i>Hit:</i> 16 (3d10) Bludgeoning damage.</p>
+			<p>Positioning takes three Utilize actions. Then a crew member can use it. Its roof gives the crew Total Cover from above.</p>
+			<p><i>Source: Dungeon Master’s Guide (2024), p. 97</i></p>
+		</description>
+		<setters>
+			<set name="category">Siege Equipment</set>
+			<set name="size">Large</set>
+			<set name="ac">15</set>
+			<set name="hp">100</set>
+		</setters>
+	</element>
+
+	<element name="Siege Tower" type="Rule" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_SIEGE_SIEGE_TOWER">
+		<supports>DM Rule, Siege Equipment</supports>
+		<description>
+			<p><i>Gargantuan Object</i></p>
+			<p><b>AC</b> 15  <b>HP</b> 200</p>
+			<p>Medium or smaller creatures can use it to reach the top of walls up to 40 feet high. Those inside have Total Cover from outside.</p>
+			<p><i>Source: Dungeon Master’s Guide (2024), p. 97</i></p>
+		</description>
+		<setters>
+			<set name="category">Siege Equipment</set>
+			<set name="size">Gargantuan</set>
+			<set name="ac">15</set>
+			<set name="hp">200</set>
+		</setters>
+	</element>
+
+	<element name="Suspended Cauldron" type="Rule" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_SIEGE_SUSPENDED_CAULDRON">
+		<supports>DM Rule, Siege Equipment</supports>
+		<description>
+			<p><i>Large Object</i></p>
+			<p><b>AC</b> 19  <b>HP</b> 20</p>
+			<p><b><i>Spill (Requires a Full Cauldron).</i></b> <i>Dexterity Saving Throw:</i> DC 15, each creature in a 10-foot square directly below. <i>Failure:</i> 10 (3d6) Fire damage. <i>Success:</i> Half damage.</p>
+			<p>Filling takes three Utilize actions, and it must be refilled after each spill. The damage is for boiling oil; other contents have other effects.</p>
+			<p><i>Source: Dungeon Master’s Guide (2024), p. 97</i></p>
+		</description>
+		<setters>
+			<set name="category">Siege Equipment</set>
+			<set name="size">Large</set>
+			<set name="ac">19</set>
+			<set name="hp">20</set>
+		</setters>
+	</element>
+
+	<element name="Trebuchet" type="Rule" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_SIEGE_TREBUCHET">
+		<supports>DM Rule, Siege Equipment</supports>
+		<description>
+			<p><i>Huge Object</i></p>
+			<p><b>AC</b> 15  <b>HP</b> 150</p>
+			<p><b><i>Trebuchet Stone (Requires Load and Aim).</i></b> <i>Ranged Attack Roll:</i> +5, range 300/1,200 ft. (can’t hit targets within 60 feet of itself). <i>Hit:</i> 44 (8d10) Bludgeoning damage.</p>
+			<p>Its high arc reaches targets behind walls. Loading takes two Utilize actions and aiming two more. Then a crew member can fire.</p>
+			<p><i>Source: Dungeon Master’s Guide (2024), p. 97</i></p>
+		</description>
+		<setters>
+			<set name="category">Siege Equipment</set>
+			<set name="size">Huge</set>
+			<set name="ac">15</set>
+			<set name="hp">150</set>
+		</setters>
+	</element>
+</elements>

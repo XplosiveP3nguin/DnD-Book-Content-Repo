@@ -1,0 +1,1567 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Monsters</name>
+		<description>Stat blocks from Waterdeep: Dragon Heist.</description>
+		<update version="0.0.1">
+			<file name="monsters.xml" url="https://raw.githubusercontent.com/XplosiveP3nguin/DnD-Build-Content-Repo/master/supplements/waterdeep-dragon-heist/dm/monsters.xml" />
+		</update>
+	</info>
+
+	<element name="Ahmaergo" type="Information" source="Waterdeep: Dragon Heist" id="ID_WOTC_WDH_INFORMATION_AHMAERGO_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium humanoid (dwarf), lawful evil</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 18 (plate)</li>
+				<li><strong>Hit Points</strong> 143 (22d8 + 44)</li>
+				<li><strong>Speed</strong> 25 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>20 (+5)</td><td>15 (+2)</td><td>14 (+2)</td><td>15 (+2)</td><td>14 (+2)</td><td>12 (+1)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Saving Throws</strong> Str +9, Con +6</li>
+				<li><strong>Skills</strong> Athletics +9, Intimidation +5, Perception +6</li>
+				<li><strong>Damage Resistances</strong> poison</li>
+				<li><strong>Senses</strong> darkvision 60 ft., passive Perception 16</li>
+				<li><strong>Languages</strong> Common, Dwarvish, Undercommon</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 9 (5,000 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +4</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Dwarven Resilience.</em></strong> Ahmaergo has advantage on saving throws against being poisoned.</li>
+				<li><strong><em>Indomitable (2/Day).</em></strong> Ahmaergo can reroll a saving throw that he fails. He must use the new roll.</li>
+				<li><strong><em>Second Wind (Recharges after a Short or Long Rest).</em></strong> As a bonus action, Ahmaergo can regain 20 hit points.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> Ahmaergo makes three attacks with his greataxe.</li>
+				<li><strong><em>Greataxe.</em></strong> <em>Melee Weapon Attack:</em> +9 to hit, reach 5 ft., one target. <em>Hit:</em> 11 (1d12 + 5) slashing damage, plus 7 (2d6) slashing damage if Ahmaergo has more than half his hit points remaining.</li>
+				<li><strong><em>Heavy Crossbow.</em></strong> <em>Ranged Weapon Attack:</em> +6 to hit, range 100/400 ft., one target. <em>Hit:</em> 7 (1d10 + 2) piercing damage.</li>
+			</ul>
+			<p><em>Source: Waterdeep: Dragon Heist, p. 193</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">humanoid (dwarf)</set>
+			<set name="alignment">lawful evil</set>
+			<set name="ac">18 (plate)</set>
+			<set name="hp">143 (22d8 + 44)</set>
+			<set name="speed">25 ft.</set>
+			<set name="strength">20</set>
+			<set name="dexterity">15</set>
+			<set name="constitution">14</set>
+			<set name="intelligence">15</set>
+			<set name="wisdom">14</set>
+			<set name="charisma">12</set>
+			<set name="saves">Str +9, Con +6</set>
+			<set name="skills">Athletics +9, Intimidation +5, Perception +6</set>
+			<set name="resistances">poison</set>
+			<set name="senses">darkvision 60 ft., passive Perception 16</set>
+			<set name="languages">Common, Dwarvish, Undercommon</set>
+			<set name="challenge">9</set>
+			<set name="proficiency">4</set>
+		</setters>
+	</element>
+
+	<element name="Ammalia Cassalanter" type="Information" source="Waterdeep: Dragon Heist" id="ID_WOTC_WDH_INFORMATION_AMMALIA_CASSALANTER_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium humanoid (human), lawful evil</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 12 (15 with mage armor)</li>
+				<li><strong>Hit Points</strong> 45 (10d8)</li>
+				<li><strong>Speed</strong> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>9 (-1)</td><td>14 (+2)</td><td>11 (+0)</td><td>17 (+3)</td><td>12 (+1)</td><td>15 (+2)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Saving Throws</strong> Int +6, Wis +4</li>
+				<li><strong>Skills</strong> Arcana +6, History +6, Insight +4, Persuasion +5</li>
+				<li><strong>Damage Immunities</strong> poison</li>
+				<li><strong>Condition Immunities</strong> poisoned</li>
+				<li><strong>Senses</strong> passive Perception 11</li>
+				<li><strong>Languages</strong> Common, Draconic, Elvish, Infernal</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 5 (1,800 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +3</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Spellcasting.</em></strong> Ammalia is a 9th-level spellcaster. Her spellcasting ability is Intelligence (spell save DC 14, +6 to hit with spell attacks). She has the following wizard spells prepared:</li>
+				<li style="margin-left:1em">Cantrips (at will): <em>friends, mage hand, mending, message</em></li>
+				<li style="margin-left:1em">1st level (4 slots): <em>charm person, mage armor, magic missile</em></li>
+				<li style="margin-left:1em">2nd level (3 slots): <em>hold person, invisibility, suggestion</em></li>
+				<li style="margin-left:1em">3rd level (3 slots): <em>fireball, haste, tongues</em></li>
+				<li style="margin-left:1em">4th level (3 slots): <em>confusion, stoneskin</em></li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Quarterstaff.</em></strong> <em>Melee Weapon Attack:</em> +2 to hit, reach 5 ft., one target. <em>Hit:</em> 2 (1d6 - 1) bludgeoning damage, or 3 (1d8 - 1) bludgeoning damage if used with two hands.</li>
+			</ul>
+			<p><em>Source: Waterdeep: Dragon Heist, p. 193</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">humanoid (human)</set>
+			<set name="alignment">lawful evil</set>
+			<set name="ac">12 (15 with mage armor)</set>
+			<set name="hp">45 (10d8)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">9</set>
+			<set name="dexterity">14</set>
+			<set name="constitution">11</set>
+			<set name="intelligence">17</set>
+			<set name="wisdom">12</set>
+			<set name="charisma">15</set>
+			<set name="saves">Int +6, Wis +4</set>
+			<set name="skills">Arcana +6, History +6, Insight +4, Persuasion +5</set>
+			<set name="immunities">poison</set>
+			<set name="conditionImmunities">poisoned</set>
+			<set name="senses">passive Perception 11</set>
+			<set name="languages">Common, Draconic, Elvish, Infernal</set>
+			<set name="challenge">5</set>
+			<set name="proficiency">3</set>
+		</setters>
+	</element>
+
+	<element name="Barnibus Blastwind" type="Information" source="Waterdeep: Dragon Heist" id="ID_WOTC_WDH_INFORMATION_BARNIBUS_BLASTWIND_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium humanoid (human), lawful good</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 10 (13 with mage armor)</li>
+				<li><strong>Hit Points</strong> 24 (7d8 - 7)</li>
+				<li><strong>Speed</strong> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>9 (-1)</td><td>10 (+0)</td><td>9 (-1)</td><td>17 (+3)</td><td>15 (+2)</td><td>11 (+0)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Saving Throws</strong> Int +5, Wis +4</li>
+				<li><strong>Skills</strong> Arcana +5, Insight +6, Investigation +7, Perception +4</li>
+				<li><strong>Senses</strong> passive Perception 14</li>
+				<li><strong>Languages</strong> Common, Draconic, Dwarvish, Halfling</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 2 (450 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Special Equipment.</em></strong> Barnibus carries a wand of magic detection.</li>
+				<li><strong><em>Spellcasting.</em></strong> Barnibus is a 7th-level spellcaster. His spellcasting ability is Intelligence (spell save DC 13, +5 to hit with spell attacks). He has the following wizard spells prepared:</li>
+				<li style="margin-left:1em">Cantrips (at will): <em>blade ward, light, mage hand, message</em></li>
+				<li style="margin-left:1em">1st level (4 slots): <em>comprehend languages, identify, mage armor, shield</em></li>
+				<li style="margin-left:1em">2nd level (3 slots): <em>detect thoughts, suggestion</em></li>
+				<li style="margin-left:1em">3rd level (3 slots): <em>clairvoyance, sending</em></li>
+				<li style="margin-left:1em">4th level (1 slot): <em>locate creature, Otiluke’s resilient sphere</em></li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Dagger.</em></strong> <em>Melee or Ranged Weapon Attack:</em> +2 to hit, reach 5 ft. or range 20/60 ft., one target. <em>Hit:</em> 2 (1d4) piercing damage.</li>
+			</ul>
+			<p><em>Source: Waterdeep: Dragon Heist, p. 195</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">humanoid (human)</set>
+			<set name="alignment">lawful good</set>
+			<set name="ac">10 (13 with mage armor)</set>
+			<set name="hp">24 (7d8 - 7)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">9</set>
+			<set name="dexterity">10</set>
+			<set name="constitution">9</set>
+			<set name="intelligence">17</set>
+			<set name="wisdom">15</set>
+			<set name="charisma">11</set>
+			<set name="saves">Int +5, Wis +4</set>
+			<set name="skills">Arcana +5, Insight +6, Investigation +7, Perception +4</set>
+			<set name="senses">passive Perception 14</set>
+			<set name="languages">Common, Draconic, Dwarvish, Halfling</set>
+			<set name="challenge">2</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Black Viper" type="Information" source="Waterdeep: Dragon Heist" id="ID_WOTC_WDH_INFORMATION_BLACK_VIPER_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium humanoid (human), chaotic neutral</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 16 (studded leather)</li>
+				<li><strong>Hit Points</strong> 84 (13d8 + 26)</li>
+				<li><strong>Speed</strong> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>11 (+0)</td><td>18 (+4)</td><td>14 (+2)</td><td>11 (+0)</td><td>11 (+0)</td><td>12 (+1)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Saving Throws</strong> Dex +7, Int +3</li>
+				<li><strong>Skills</strong> Acrobatics +7, Athletics +3, Perception +3, Sleight of Hand +7, Stealth +7</li>
+				<li><strong>Senses</strong> passive Perception 13</li>
+				<li><strong>Languages</strong> Common, thieves’ cant</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 5 (1,800 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +3</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Cunning Action.</em></strong> On each of her turns, the Black Viper can use a bonus action to take the Dash, Disengage, or Hide action.</li>
+				<li><strong><em>Evasion.</em></strong> If the Black Viper is subjected to an effect that allows her to make a Dexterity saving throw to take only half damage, she instead takes no damage if she succeeds on the saving throw, and only half damage if she fails. She can’t use this trait if she’s incapacitated.</li>
+				<li><strong><em>Sneak Attack (1/Turn).</em></strong> The Black Viper deals an extra 14 (4d6) damage when she hits a target with a weapon attack and has advantage on the attack roll, or when the target is within 5 feet of an ally of the Black Viper that isn’t incapacitated and the Black Viper doesn’t have disadvantage on the attack roll.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> The Black Viper makes three attacks with her rapier.</li>
+				<li><strong><em>Rapier.</em></strong> <em>Melee Weapon Attack:</em> +7 to hit, reach 5 ft., one target. <em>Hit:</em> 7 (1d6 + 4) piercing damage.</li>
+				<li><strong><em>Hand Crossbow.</em></strong> <em>Ranged Weapon Attack:</em> +7 to hit, range 30/120 ft., one target. <em>Hit:</em> 7 (1d6 + 4) piercing damage.</li>
+			</ul>
+			<h4 style="margin-top:10px">Reactions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Uncanny Dodge.</em></strong> The Black Viper halves the damage that she takes from an attack that hits her. She must be able to see the attacker.</li>
+			</ul>
+			<p><em>Source: Waterdeep: Dragon Heist, p. 196</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">humanoid (human)</set>
+			<set name="alignment">chaotic neutral</set>
+			<set name="ac">16 (studded leather)</set>
+			<set name="hp">84 (13d8 + 26)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">11</set>
+			<set name="dexterity">18</set>
+			<set name="constitution">14</set>
+			<set name="intelligence">11</set>
+			<set name="wisdom">11</set>
+			<set name="charisma">12</set>
+			<set name="saves">Dex +7, Int +3</set>
+			<set name="skills">Acrobatics +7, Athletics +3, Perception +3, Sleight of Hand +7, Stealth +7</set>
+			<set name="senses">passive Perception 13</set>
+			<set name="languages">Common, thieves’ cant</set>
+			<set name="challenge">5</set>
+			<set name="proficiency">3</set>
+		</setters>
+	</element>
+
+	<element name="Davil Starsong" type="Information" source="Waterdeep: Dragon Heist" id="ID_WOTC_WDH_INFORMATION_DAVIL_STARSONG_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium humanoid (elf), neutral</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 15 (chain shirt)</li>
+				<li><strong>Hit Points</strong> 82 (15d8 + 15)</li>
+				<li><strong>Speed</strong> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>10 (+0)</td><td>14 (+2)</td><td>12 (+1)</td><td>16 (+3)</td><td>12 (+1)</td><td>17 (+3)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Saving Throws</strong> Dex +5, Cha +6</li>
+				<li><strong>Skills</strong> Arcana +6, History +6, Insight +4, Perception +4, Performance +6</li>
+				<li><strong>Senses</strong> darkvision 60 ft., passive Perception 14</li>
+				<li><strong>Languages</strong> Common, Draconic, Dwarvish, Elvish</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 6 (2,300 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +3</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Fey Ancestry.</em></strong> Davil has advantage on saving throws against being charmed, and magic can’t put him to sleep.</li>
+				<li><strong><em>Spellcasting.</em></strong> Davil is a 12th-level spellcaster. His spellcasting ability is Charisma (spell save DC 14, +6 to hit with spell attacks). He has the following bard spells prepared:</li>
+				<li style="margin-left:1em">Cantrips (at will): <em>mage hand, mending, minor illusion, vicious mockery</em></li>
+				<li style="margin-left:1em">1st level (4 slots): <em>cure wounds, disguise self, sleep</em></li>
+				<li style="margin-left:1em">2nd level (3 slots): <em>crown of madness, invisibility, suggestion</em></li>
+				<li style="margin-left:1em">3rd level (3 slots): <em>nondetection, sending, tongues</em></li>
+				<li style="margin-left:1em">4th level (3 slots): <em>compulsion, freedom of movement, polymorph</em></li>
+				<li style="margin-left:1em">5th level (2 slots): <em>dominate person, greater restoration</em></li>
+				<li style="margin-left:1em">6th level (1 slot): <em>Otto’s irresistible dance</em></li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Dagger.</em></strong> <em>Melee or Ranged Weapon Attack:</em> +5 to hit, reach 5 ft. or range 20/60 ft., one target. <em>Hit:</em> 4 (1d4 + 2) piercing damage.</li>
+			</ul>
+			<p><em>Source: Waterdeep: Dragon Heist, p. 199</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">humanoid (elf)</set>
+			<set name="alignment">neutral</set>
+			<set name="ac">15 (chain shirt)</set>
+			<set name="hp">82 (15d8 + 15)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">10</set>
+			<set name="dexterity">14</set>
+			<set name="constitution">12</set>
+			<set name="intelligence">16</set>
+			<set name="wisdom">12</set>
+			<set name="charisma">17</set>
+			<set name="saves">Dex +5, Cha +6</set>
+			<set name="skills">Arcana +6, History +6, Insight +4, Perception +4, Performance +6</set>
+			<set name="senses">darkvision 60 ft., passive Perception 14</set>
+			<set name="languages">Common, Draconic, Dwarvish, Elvish</set>
+			<set name="challenge">6</set>
+			<set name="proficiency">3</set>
+		</setters>
+	</element>
+
+	<element name="Drow Gunslinger" type="Information" source="Waterdeep: Dragon Heist" id="ID_WOTC_WDH_INFORMATION_DROW_GUNSLINGER_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium humanoid (elf), any alignment</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 18 (studded leather, shield)</li>
+				<li><strong>Hit Points</strong> 84 (13d8 + 26)</li>
+				<li><strong>Speed</strong> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>13 (+1)</td><td>18 (+4)</td><td>14 (+2)</td><td>11 (+0)</td><td>13 (+1)</td><td>14 (+2)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Saving Throws</strong> Dex +6, Con +4, Wis +3</li>
+				<li><strong>Skills</strong> Perception +3, Stealth +8</li>
+				<li><strong>Senses</strong> darkvision 120 ft., passive Perception 13</li>
+				<li><strong>Languages</strong> Elvish, Undercommon</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 4 (1,100 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Fey Ancestry.</em></strong> The drow has advantage on saving throws against being charmed, and magic can’t put the drow to sleep.</li>
+				<li><strong><em>Gunslinger.</em></strong> Being within 5 feet of a hostile creature or attacking at long range doesn’t impose disadvantage on the drow’s ranged attack rolls with a pistol, and it ignores half cover and three-quarters cover with such attacks.</li>
+				<li><strong><em>Innate Spellcasting.</em></strong> The drow’s spellcasting ability is Charisma (spell save DC 12). It can innately cast the following spells, requiring no material components:</li>
+				<li style="margin-left:1em">At will: <em>dancing lights</em></li>
+				<li style="margin-left:1em">1/day each: <em>darkness, faerie fire, levitate (self only)</em></li>
+				<li><strong><em>Sunlight Sensitivity.</em></strong> While in sunlight, the drow has disadvantage on attack rolls, as well as on Wisdom (Perception) checks that rely on sight.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> The drow makes two shortsword attacks.</li>
+				<li><strong><em>Shortsword.</em></strong> <em>Melee Weapon Attack:</em> +6 to hit, reach 5 ft., one target. <em>Hit:</em> 7 (1d6 + 4) piercing damage.</li>
+				<li><strong><em>Poisonous Pistol.</em></strong> <em>Ranged Weapon Attack:</em> +6 to hit, range 30/90 ft., one target. <em>Hit:</em> 9 (1d10 + 4) piercing damage plus 11 (2d10) — poison damage.</li>
+			</ul>
+			<p><em>Source: Waterdeep: Dragon Heist, p. 201</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">humanoid (elf)</set>
+			<set name="alignment">any alignment</set>
+			<set name="ac">18 (studded leather, shield)</set>
+			<set name="hp">84 (13d8 + 26)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">13</set>
+			<set name="dexterity">18</set>
+			<set name="constitution">14</set>
+			<set name="intelligence">11</set>
+			<set name="wisdom">13</set>
+			<set name="charisma">14</set>
+			<set name="saves">Dex +6, Con +4, Wis +3</set>
+			<set name="skills">Perception +3, Stealth +8</set>
+			<set name="senses">darkvision 120 ft., passive Perception 13</set>
+			<set name="languages">Elvish, Undercommon</set>
+			<set name="challenge">4</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Durnan" type="Information" source="Waterdeep: Dragon Heist" id="ID_WOTC_WDH_INFORMATION_DURNAN_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium humanoid (human), neutral</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 16 (elven chain)</li>
+				<li><strong>Hit Points</strong> 144 (17d8 + 68)</li>
+				<li><strong>Speed</strong> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>18 (+4)</td><td>15 (+2)</td><td>18 (+4)</td><td>13 (+1)</td><td>12 (+1)</td><td>10 (+0)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Saving Throws</strong> Str +8, Con +8</li>
+				<li><strong>Skills</strong> Athletics +8, Perception +5</li>
+				<li><strong>Senses</strong> passive Perception 15</li>
+				<li><strong>Languages</strong> Common, Dwarvish</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 9 (5,000 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +4</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Special Equipment.</em></strong> Durnan wields a <em>sword of sharpness</em> (greatsword) called <em>Grimvault</em>. He wears <em>boots of striding and springing</em>, <em>elven chain</em>, and a <em>ring of spell turning</em>.</li>
+				<li><strong><em>Indomitable (Recharges after a Long Rest).</em></strong> Durnan can reroll a saving throw that he fails. He must use the new roll.</li>
+				<li><strong><em>Spell Turning.</em></strong> While wearing his <em>ring of spell turning</em>, Durnan has advantage on saves against any spell that targets only him (not an area). If he rolls a 20 on the save and the spell is of 7th level or lower, the spell has no effect on him and targets the caster instead, using the caster’s slot level, spell save DC, attack bonus, and spellcasting ability.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> Durnan makes four melee weapon attacks.</li>
+				<li><strong><em>Grimvault.</em></strong> <em>Melee Weapon Attack:</em> +8 to hit, reach 5 ft., one target. <em>Hit:</em> 11 (2d6 + 4) slashing damage. Against an object, the hit deals 16 slashing damage instead. If Durnan rolls a 20 on the attack roll against a creature, it takes an extra 14 slashing damage, and he rolls another d20. On a 20, he lops off one of its limbs, or another part of its body if it is limbless.</li>
+				<li><strong><em>Double Crossbow.</em></strong> <em>Ranged Weapon Attack:</em> +6 to hit, range 60/240 ft., one target. <em>Hit:</em> 13 (2d10 + 2) piercing damage.</li>
+			</ul>
+			<p><em>Source: Waterdeep: Dragon Heist, p. 203</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">humanoid (human)</set>
+			<set name="alignment">neutral</set>
+			<set name="ac">16 (elven chain)</set>
+			<set name="hp">144 (17d8 + 68)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">18</set>
+			<set name="dexterity">15</set>
+			<set name="constitution">18</set>
+			<set name="intelligence">13</set>
+			<set name="wisdom">12</set>
+			<set name="charisma">10</set>
+			<set name="saves">Str +8, Con +8</set>
+			<set name="skills">Athletics +8, Perception +5</set>
+			<set name="senses">passive Perception 15</set>
+			<set name="languages">Common, Dwarvish</set>
+			<set name="challenge">9</set>
+			<set name="proficiency">4</set>
+		</setters>
+	</element>
+
+	<element name="Griffon Cavalry Rider" type="Information" source="Waterdeep: Dragon Heist" id="ID_WOTC_WDH_INFORMATION_GRIFFON_CAVALRY_RIDER_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium humanoid (any race), any alignment</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 17 (half plate)</li>
+				<li><strong>Hit Points</strong> 58 (9d8 + 18)</li>
+				<li><strong>Speed</strong> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>14 (+2)</td><td>15 (+2)</td><td>14 (+2)</td><td>10 (+0)</td><td>12 (+1)</td><td>10 (+0)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Skills</strong> Animal Handling +3, Athletics +4, Perception +3</li>
+				<li><strong>Senses</strong> passive Perception 13</li>
+				<li><strong>Languages</strong> any one language (usually Common)</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 2 (450 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Lance.</em></strong> <em>Melee Weapon Attack:</em> +4 to hit (with disadvantage against a target within 5 ft.), reach 10 ft., one target. <em>Hit:</em> 8 (1d12 + 2) piercing damage, or 11 (1d12 + 5) piercing damage while mounted.</li>
+				<li><strong><em>Dagger.</em></strong> <em>Melee or Ranged Weapon Attack:</em> +4 to hit, reach 5 ft. or range 20/60 ft., one target. <em>Hit:</em> 4 (1d4 + 2) piercing damage.</li>
+				<li><strong><em>Light Crossbow.</em></strong> <em>Ranged Weapon Attack:</em> +4 to hit, range 80/320 ft., one target. <em>Hit:</em> 6 (1d8 + 2) piercing damage.</li>
+			</ul>
+			<h4 style="margin-top:10px">Reactions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Feather Fall.</em></strong> The rider wears a magic ring that lets it cast <em>feather fall</em> on itself once as a reaction to falling. The ring then becomes nonmagical.</li>
+			</ul>
+			<p><em>Source: Waterdeep: Dragon Heist, p. 197</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">humanoid (any race)</set>
+			<set name="alignment">any alignment</set>
+			<set name="ac">17 (half plate)</set>
+			<set name="hp">58 (9d8 + 18)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">14</set>
+			<set name="dexterity">15</set>
+			<set name="constitution">14</set>
+			<set name="intelligence">10</set>
+			<set name="wisdom">12</set>
+			<set name="charisma">10</set>
+			<set name="skills">Animal Handling +3, Athletics +4, Perception +3</set>
+			<set name="senses">passive Perception 13</set>
+			<set name="languages">any one language (usually Common)</set>
+			<set name="challenge">2</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Hlam" type="Information" source="Waterdeep: Dragon Heist" id="ID_WOTC_WDH_INFORMATION_HLAM_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium humanoid (human), lawful good</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 22 (Unarmored Defense)</li>
+				<li><strong>Hit Points</strong> 137 (25d8 + 25)</li>
+				<li><strong>Speed</strong> 60 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>11 (+0)</td><td>24 (+7)</td><td>13 (+1)</td><td>14 (+2)</td><td>21 (+5)</td><td>14 (+2)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Saving Throws</strong> Str +5, Dex +12</li>
+				<li><strong>Skills</strong> Athletics +5, Religion +7</li>
+				<li><strong>Damage Immunities</strong> poison</li>
+				<li><strong>Condition Immunities</strong> charmed, frightened, poisoned</li>
+				<li><strong>Senses</strong> passive Perception 15</li>
+				<li><strong>Languages</strong> all spoken languages</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 16 (15,000 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +5</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Spellcasting.</em></strong> Hlam is a Sth-level spellcaster. His spellcasting ability is Wisdom (spell save DC 18, +10 to hit with spell attacks). He has the following cleric spells prepared:</li>
+				<li style="margin-left:1em">Cantrips (at will): <em>guidance, light, sacred flame, spare the dying</em></li>
+				<li style="margin-left:1em">1st level (4 slots): <em>detect evil and good, healing word, sanctuary, shield of faith</em></li>
+				<li style="margin-left:1em">2nd level (3 slots): <em>calm emotions, prayer of healing, silence</em></li>
+				<li style="margin-left:1em">3rd level (2 slots): <em>protection from energy, remove curse, sending</em></li>
+				<li><strong><em>Evasion.</em></strong> If Hlam is subjected to an effect that allows him to make a Dexterity saving throw to take only half damage, he instead takes no damage if he succeeds on the saving throw, and only half damage if he fails. He can’t use this trait if he’s incapacitated.</li>
+				<li><strong><em>Magic Unarmed Strikes.</em></strong> Hlam’s unarmed strikes are magical.</li>
+				<li><strong><em>Unarmored Defense.</em></strong> While Hlam is wearing no armor and wielding no shield, his AC includes his Wisdom modifier.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> Hlam attacks three times using his unarmed strike, darts, or both.</li>
+				<li><strong><em>Unarmed Strike.</em></strong> <em>Melee Weapon Attack:</em> +12 to hit, reach 5 ft., one target. <em>Hit:</em> 12 (1d10 + 7) bludgeoning damage. If the target is a creature, Hlam can choose one of these effects: the target must succeed on a DC 18 Strength saving throw or drop one item it is holding (Hlam’s choice), succeed on a DC 18 Dexterity saving throw or be knocked prone, or succeed on a DC 18 Constitution saving throw or be stunned until the end of Hlam’s next turn.</li>
+				<li><strong><em>Dart.</em></strong> <em>Ranged Weapon Attack:</em> +12 to hit, range 20/60 ft., one target. <em>Hit:</em> 9 (1d4 + 7) piercing damage.</li>
+				<li><strong><em>Quivering Palm (Recharge 6).</em></strong> <em>Melee Weapon Attack:</em> +12 to hit, reach 5 ft., one creature. <em>Hit:</em> The target makes a DC 18 Constitution saving throw. On a failure, it is reduced to 0 hit points. On a success, it takes 55 (10d10) necrotic damage.</li>
+				<li><strong><em>Wholeness of Body (Recharges after a Long Rest).</em></strong> Hlam regains 60 hit points.</li>
+			</ul>
+			<h4 style="margin-top:10px">Reactions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Deflect Missile.</em></strong> When hit by a ranged weapon attack, Hlam reduces the damage he takes by 1d10 + 27. If it is reduced to 0, he catches the missile if it is small enough to hold in one hand and he has a hand free.</li>
+				<li><strong><em>Slow Fall.</em></strong> Hlam reduces the bludgeoning damage he takes from a fall by 100.</li>
+			</ul>
+			<h4 style="margin-top:10px">Legendary Actions</h4>
+			<p>Hlam can take 3 legendary actions, choosing from the options below. Only one legendary action option can be used at a time and only at the end of another creature’s turn. Hlam regains spent legendary actions at the start of his turn.</p>
+			<ul class="unstyled">
+				<li><strong><em>Quick Step.</em></strong> Hlam moves up to his speed without provoking opportunity attacks.</li>
+				<li><strong><em>Unarmed Strike (Costs 2 Actions).</em></strong> Hlam makes one unarmed strike.</li>
+				<li><strong><em>Invisibility (Costs 3 Actions).</em></strong> Hlam becomes invisible until the end of his next turn. The effect ends if Hlam attacks or casts a spell.</li>
+			</ul>
+			<p><em>Source: Waterdeep: Dragon Heist, p. 204</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">humanoid (human)</set>
+			<set name="alignment">lawful good</set>
+			<set name="ac">22 (Unarmored Defense)</set>
+			<set name="hp">137 (25d8 + 25)</set>
+			<set name="speed">60 ft.</set>
+			<set name="strength">11</set>
+			<set name="dexterity">24</set>
+			<set name="constitution">13</set>
+			<set name="intelligence">14</set>
+			<set name="wisdom">21</set>
+			<set name="charisma">14</set>
+			<set name="saves">Str +5, Dex +12</set>
+			<set name="skills">Athletics +5, Religion +7</set>
+			<set name="immunities">poison</set>
+			<set name="conditionImmunities">charmed, frightened, poisoned</set>
+			<set name="senses">passive Perception 15</set>
+			<set name="languages">all spoken languages</set>
+			<set name="challenge">16</set>
+			<set name="proficiency">5</set>
+		</setters>
+	</element>
+
+	<element name="Hrabbaz" type="Information" source="Waterdeep: Dragon Heist" id="ID_WOTC_WDH_INFORMATION_HRABBAZ_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium humanoid (half-orc), neutral evil</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 12</li>
+				<li><strong>Hit Points</strong> 112 (15d8 + 45)</li>
+				<li><strong>Speed</strong> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>20 (+5)</td><td>15 (+2)</td><td>17 (+3)</td><td>10 (+0)</td><td>14 (+2)</td><td>12 (+1)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Saving Throws</strong> Str +8, Con +6</li>
+				<li><strong>Skills</strong> Athletics +8, Intimidation +4, Perception +5</li>
+				<li><strong>Senses</strong> darkvision 60 ft., passive Perception 15</li>
+				<li><strong>Languages</strong> Common, Orc</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 5 (1,800 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +3</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Indomitable (2/Day).</em></strong> Hrabbaz can reroll a saving throw that he fails. He must use the new roll.</li>
+				<li><strong><em>Relentless Endurance (Recharges after a Long Rest).</em></strong> When Hrabbaz is reduced to 0 hit points but not killed outright, he drops to 1 hit point instead.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> Hrabbaz makes three attacks with his morningstar.</li>
+				<li><strong><em>Morningstar.</em></strong> <em>Melee Weapon Attack:</em> +8 to hit, reach 5 ft., one target. <em>Hit:</em> 9 (1d8 + 5) piercing damage, plus 3 (1d6) piercing damage if Hrabbaz has more than half his hit points remaining.</li>
+			</ul>
+			<p><em>Source: Waterdeep: Dragon Heist, p. 205</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">humanoid (half-orc)</set>
+			<set name="alignment">neutral evil</set>
+			<set name="ac">12</set>
+			<set name="hp">112 (15d8 + 45)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">20</set>
+			<set name="dexterity">15</set>
+			<set name="constitution">17</set>
+			<set name="intelligence">10</set>
+			<set name="wisdom">14</set>
+			<set name="charisma">12</set>
+			<set name="saves">Str +8, Con +6</set>
+			<set name="skills">Athletics +8, Intimidation +4, Perception +5</set>
+			<set name="senses">darkvision 60 ft., passive Perception 15</set>
+			<set name="languages">Common, Orc</set>
+			<set name="challenge">5</set>
+			<set name="proficiency">3</set>
+		</setters>
+	</element>
+
+	<element name="Istrid Horn" type="Information" source="Waterdeep: Dragon Heist" id="ID_WOTC_WDH_INFORMATION_ISTRID_HORN_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium humanoid (dwarf), neutral evil</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 18 (plate)</li>
+				<li><strong>Hit Points</strong> 117 (18d8 + 36)</li>
+				<li><strong>Speed</strong> 25 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>12 (+1)</td><td>10 (+0)</td><td>14 (+2)</td><td>11 (+0)</td><td>17 (+3)</td><td>13 (+1)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Saving Throws</strong> Con +5, Wis +6</li>
+				<li><strong>Skills</strong> Intimidation +4, Religion +3</li>
+				<li><strong>Damage Resistances</strong> poison</li>
+				<li><strong>Senses</strong> darkvision 60 ft., passive Perception 13</li>
+				<li><strong>Languages</strong> Common, Dwarvish</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 8 (3,900 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +3</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Dwarven Resilience.</em></strong> Istrid has advantage on saving throws against being poisoned.</li>
+				<li><strong><em>Spellcasting.</em></strong> Istrid is a 9th-level spellcaster. Her spellcasting ability is Wisdom (spell save DC 14, +6 to hit with spell attacks). She has the following cleric spells prepared:</li>
+				<li style="margin-left:1em">Cantrips (at will): <em>light, mending, sacred flame, spare the dying</em></li>
+				<li style="margin-left:1em">1st level (4 slots): <em>divine favor, guiding bolt, healing word, shield of faith</em></li>
+				<li style="margin-left:1em">2nd level (3 slots): <em>lesser restoration, magic weapon, hold person, silence, spiritual weapon</em></li>
+				<li style="margin-left:1em">3rd level (3 slots): <em>beacon of hope, crusader’s mantle, dispel magic, revivify, spirit guardians, water walk</em></li>
+				<li style="margin-left:1em">4th level (3 slots): <em>banishment, freedom of movement, guardian of faith, stoneskin</em></li>
+				<li style="margin-left:1em">5th level (1 slot): <em>flame strike, mass cure wounds, hold monster</em></li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> Istrid makes two melee attacks.</li>
+				<li><strong><em>Maul.</em></strong> <em>Melee Weapon Attack:</em> +4 to hit, reach 5 ft., one target. <em>Hit:</em> 8 (2d6 + 1) bludgeoning damage.</li>
+				<li><strong><em>Treasure Sense (3/Day).</em></strong> Istrid magically pinpoints precious; metals and stones, such as coins and gems, within 60 feet of her.</li>
+			</ul>
+			<p><em>Source: Waterdeep: Dragon Heist, p. 199</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">humanoid (dwarf)</set>
+			<set name="alignment">neutral evil</set>
+			<set name="ac">18 (plate)</set>
+			<set name="hp">117 (18d8 + 36)</set>
+			<set name="speed">25 ft.</set>
+			<set name="strength">12</set>
+			<set name="dexterity">10</set>
+			<set name="constitution">14</set>
+			<set name="intelligence">11</set>
+			<set name="wisdom">17</set>
+			<set name="charisma">13</set>
+			<set name="saves">Con +5, Wis +6</set>
+			<set name="skills">Intimidation +4, Religion +3</set>
+			<set name="resistances">poison</set>
+			<set name="senses">darkvision 60 ft., passive Perception 13</set>
+			<set name="languages">Common, Dwarvish</set>
+			<set name="challenge">8</set>
+			<set name="proficiency">3</set>
+		</setters>
+	</element>
+
+	<element name="Jalester Silvermane" type="Information" source="Waterdeep: Dragon Heist" id="ID_WOTC_WDH_INFORMATION_JALESTER_SILVERMANE_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium humanoid (human), lawful good</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 18 (chain mail, badge of the Watch)</li>
+				<li><strong>Hit Points</strong> 71 (13d8 + 13)</li>
+				<li><strong>Speed</strong> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>14 (+2)</td><td>14 (+2)</td><td>13 (+1)</td><td>12 (+1)</td><td>14 (+2)</td><td>13 (+1)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Saving Throws</strong> Str +4, Con +3</li>
+				<li><strong>Skills</strong> Athletics +4, Survival +4</li>
+				<li><strong>Senses</strong> passive Perception 12</li>
+				<li><strong>Languages</strong> Common, Elvish</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 4 (1,100 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Special Equipment.</em></strong> Jalester carries a badge of the Watch.</li>
+				<li><strong><em>Second Wind (Recharges after a Short or Long Rest).</em></strong> As a bonus action, Jalester can regain 16 (1d10 + 11) hit points.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> Jalester makes two weapon attacks.</li>
+				<li><strong><em>Longsword.</em></strong> <em>Melee Weapon Attack:</em> +4 to hit, reach 5 ft., one target. <em>Hit:</em> 6 (1d8 + 2) slashing damage, or 7 (1d10 + 2) slashing damage when used with two hands.</li>
+				<li><strong><em>Dagger.</em></strong> <em>Melee or Ranged Weapon Attack:</em> +4 to hit, reach 5 ft. or range 20/60 ft., one target. <em>Hit:</em> 4 (1d4 + 2) piercing damage.</li>
+			</ul>
+			<h4 style="margin-top:10px">Reactions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Riposte.</em></strong> When a creature Jalester can see misses him with a melee attack, he can use his reaction to make a melee weapon attack against it. On a hit, the target takes an extra 4 damage from the weapon.</li>
+			</ul>
+			<p><em>Source: Waterdeep: Dragon Heist, p. 205</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">humanoid (human)</set>
+			<set name="alignment">lawful good</set>
+			<set name="ac">18 (chain mail, badge of the Watch)</set>
+			<set name="hp">71 (13d8 + 13)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">14</set>
+			<set name="dexterity">14</set>
+			<set name="constitution">13</set>
+			<set name="intelligence">12</set>
+			<set name="wisdom">14</set>
+			<set name="charisma">13</set>
+			<set name="saves">Str +4, Con +3</set>
+			<set name="skills">Athletics +4, Survival +4</set>
+			<set name="senses">passive Perception 12</set>
+			<set name="languages">Common, Elvish</set>
+			<set name="challenge">4</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Jarlaxle Baenre" type="Information" source="Waterdeep: Dragon Heist" id="ID_WOTC_WDH_INFORMATION_JARLAXLE_BAENRE_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium humanoid (elf), chaotic neutral</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 24 (+3 leather armor, Suave Defense)</li>
+				<li><strong>Hit Points</strong> 123 (19d8 + 38)</li>
+				<li><strong>Speed</strong> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>12 (+1)</td><td>22 (+6)</td><td>14 (+2)</td><td>20 (+5)</td><td>16 (+3)</td><td>19 (+4)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Saving Throws</strong> Dex +11, Wis +8</li>
+				<li><strong>Skills</strong> Acrobatics +11, Athletics +6, Deception +14, Perception +8, Sleight of Hand +11, Stealth +16</li>
+				<li><strong>Senses</strong> darkvision 120 ft., passive Perception 18</li>
+				<li><strong>Languages</strong> Abyssal, Common, Draconic, Dwarvish, Elvish, Undercommon</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 15 (13,000 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +5</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Special Equipment.</em></strong> Jarlaxle wears <em>+3 leather armor</em>, a <em>hat of disguise</em>, a <em>bracer of flying daggers</em>, a <em>cloak of invisibility</em>, a <em>knave’s eye patch</em>, and a <em>ring of truth telling</em>. He wields a <em>+3 rapier</em> and carries a <em>portable hole</em> and a <em>wand of web</em>. His hat is adorned with a <em>feather of diatryma summoning</em>.</li>
+				<li><strong><em>Evasion.</em></strong> If he is subjected to an effect that allows him to make a Dexterity saving throw to take only half damage, Jarlaxle instead takes no damage if he succeeds on the saving throw, and only half damage if he fails. He can’t use this trait if he’s incapacitated.</li>
+				<li><strong><em>Fey Ancestry.</em></strong> Jarlaxle has advantage on saving throws against being charmed, and magic can’t put him to sleep.</li>
+				<li><strong><em>Innate Spellcasting.</em></strong> Jarlaxle’s innate spellcasting ability is Charisma (spell save DC 17, +9 to hit with spell attacks). He can innately cast the following spells, requiring no material components:</li>
+				<li style="margin-left:1em">At will: <em>dancing lights</em></li>
+				<li style="margin-left:1em">1/day each: <em>darkness, faerie fire, levitate (self only)</em></li>
+				<li><strong><em>Legendary Resistance (1/Day).</em></strong> If Jarlaxle fails a saving throw, he can choose to succeed instead.</li>
+				<li><strong><em>Master Attuner.</em></strong> Jarlaxle can attune to up to five magic items, including those that normally require attunement by a sorcerer, warlock, or wizard.</li>
+				<li><strong><em>Sneak Attack (1/Turn).</em></strong> Jarlaxle deals an extra 24 (7d6) damage when he hits a target with a weapon attack and has advantage on the attack roll, or when the target is within 5 feet of an ally of Jarlaxle’s that isn’t incapacitated and Jarlaxle doesn’t have disadvantage on the attack roll.</li>
+				<li><strong><em>Suave Defense.</em></strong> While Jarlaxle is wearing light or no armor and wielding no shield, his AC includes his Charisma modifier.</li>
+				<li><strong><em>Sunlight Sensitivity.</em></strong> When not wearing his <em>knave’s eye patch</em>, Jarlaxle has disadvantage on attack rolls, as well as on Wisdom (Perception) checks that rely on sight, while in sunlight.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> Jarlaxle makes three attacks with his +3 rapier or two attacks with daggers created by his bracer of flying daggers.</li>
+				<li><strong><em>+3 Rapier.</em></strong> <em>Melee Weapon Attack:</em> +14 to hit, reach 5 ft., one target. <em>Hit:</em> 13 (1d8 + 9) piercing damage.</li>
+				<li><strong><em>Flying Dagger.</em></strong> <em>Ranged Weapon Attack:</em> +11 to hit, range 20/60 ft., one target. <em>Hit:</em> 8 (1d4 + 6) piercing damage.</li>
+			</ul>
+			<h4 style="margin-top:10px">Legendary Actions</h4>
+			<p>Jarlaxle can take 3 legendary actions, choosing from the options below. Only one legendary action option can be used at a time and only at the end of another creature’s turn. Jarlaxle regains spent legendary actions at the start of his turn.</p>
+			<ul class="unstyled">
+				<li><strong><em>Quick Step.</em></strong> Jarlaxle moves up to his speed without provoking opportunity attacks.</li>
+				<li><strong><em>Attack (Costs 2 Actions).</em></strong> Jarlaxle makes one attack with his +3 rapier or two attacks with daggers created by his bracer of flying daggers.</li>
+			</ul>
+			<p><em>Source: Waterdeep: Dragon Heist, p. 206</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">humanoid (elf)</set>
+			<set name="alignment">chaotic neutral</set>
+			<set name="ac">24 (+3 leather armor, Suave Defense)</set>
+			<set name="hp">123 (19d8 + 38)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">12</set>
+			<set name="dexterity">22</set>
+			<set name="constitution">14</set>
+			<set name="intelligence">20</set>
+			<set name="wisdom">16</set>
+			<set name="charisma">19</set>
+			<set name="saves">Dex +11, Wis +8</set>
+			<set name="skills">Acrobatics +11, Athletics +6, Deception +14, Perception +8, Sleight of Hand +11, Stealth +16</set>
+			<set name="senses">darkvision 120 ft., passive Perception 18</set>
+			<set name="languages">Abyssal, Common, Draconic, Dwarvish, Elvish, Undercommon</set>
+			<set name="challenge">15</set>
+			<set name="proficiency">5</set>
+		</setters>
+	</element>
+
+	<element name="Laeral Silverhand" type="Information" source="Waterdeep: Dragon Heist" id="ID_WOTC_WDH_INFORMATION_LAERAL_SILVERHAND_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium humanoid (human), chaotic good</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 18 (robe of the archmagi)</li>
+				<li><strong>Hit Points</strong> 228 (24d8 + 120)</li>
+				<li><strong>Speed</strong> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>13 (+1)</td><td>17 (+3)</td><td>20 (+5)</td><td>20 (+5)</td><td>20 (+5)</td><td>19 (+4)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Saving Throws</strong> Int +11, Wis +11</li>
+				<li><strong>Skills</strong> Arcana +17, History +17, Insight +11, Perception +11, Persuasion +10</li>
+				<li><strong>Damage Resistances</strong> fire</li>
+				<li><strong>Damage Immunities</strong> poison</li>
+				<li><strong>Condition Immunities</strong> poisoned</li>
+				<li><strong>Senses</strong> truesight 60 ft., passive Perception 21</li>
+				<li><strong>Languages</strong> Common, Draconic, Dwarvish, Elvish, Giant, Infernal</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 17 (18,000 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +6</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Special Equipment.</em></strong> Laeral wears a white robe of the archmagi (accounted for in her statistics). She wields a flame tongue longsword.</li>
+				<li><strong><em>Magic Resistance.</em></strong> While wearing her robe of the archmagi, Laeral has advantage on saving throws against spells and other magical effects.</li>
+				<li><strong><em>Spellcasting.</em></strong> Laeral is a 19th-level spellcaster. Her spellcasting ability is Intelligence (spell save DC 21, +13 to hit with spell attacks). Laeral has the following wizard spells prepared:</li>
+				<li style="margin-left:1em">Cantrips (at will): <em>light, mage hand, minor illusion, prestidigitation, ray of frost</em></li>
+				<li style="margin-left:1em">1st level (at will): <em>detect magic, disguise self, magic missile, shield</em></li>
+				<li style="margin-left:1em">2nd level (at will): <em>detect thoughts, invisibility, misty step</em></li>
+				<li style="margin-left:1em">3rd level (3 slots): <em>counterspell, fly, sending, tongues</em></li>
+				<li style="margin-left:1em">4th level (3 slots): <em>banishment, greater invisibility, Otiluke’s resilient sphere</em></li>
+				<li style="margin-left:1em">5th level (3 slots): <em>cone of cold, geas, Rary’s telepathic bond</em></li>
+				<li style="margin-left:1em">6th level (2 slots): <em>globe of invulnerability, mass suggestion</em></li>
+				<li style="margin-left:1em">7th level (1 slot): <em>prismatic spray, teleport</em></li>
+				<li style="margin-left:1em">8th level (1 slot): <em>feeblemind, power word stun</em></li>
+				<li style="margin-left:1em">9th level (1 slot): <em>time stop</em></li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> Laeral makes three attacks with her silver hair and flame tongue, in any combination. She can cast one of her cantrips or 1st-level spells before or after making these attacks.</li>
+				<li><strong><em>Silver Hair.</em></strong> <em>Melee Weapon Attack:</em> +11 to hit, reach 5 ft., one target. <em>Hit:</em> 7 (2d6) force damage, and the target must succeed on a DC 19 Constitution saving throw or be paralyzed for 1 minute. The target can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success.</li>
+				<li><strong><em>Flame Tongue.</em></strong> <em>Melee Weapon Attack:</em> +7 to hit, reach 5 ft., one target. <em>Hit:</em> 5 (1d8 + 1) slashing damage plus 7 (2d6) fire damage, or 6 (1d10 + 1) slashing damage plus 7 (2d6) fire damage when used with two hands.</li>
+				<li><strong><em>Spellfire (Recharges after a Long Rest).</em></strong> Harmless, heatless silver fire surrounds Laeral until she is incapacitated or uses an action to quench it. While it lasts, she has one of these benefits of her choice: she can breathe underwater; she can survive without food and water; she is immune to magic that would reveal her thoughts, truthfulness, alignment, or creature type; or she has resistance to cold damage and is unharmed by temperatures as low as −50 degrees Fahrenheit. She also has these additional action options: <strong>Cure Wounds.</strong> She casts <em>cure wounds</em>, and the target regains 1d8 + 5 hit points. She then rolls a d6. On a 1, the fire disappears. <strong>Revivify.</strong> She casts <em>revivify</em> without material components. She then rolls a d6. On a 1–2, the fire disappears. <strong>Silver Fire.</strong> She releases silver fire in a line 60 feet long and 5 feet wide or a 30-foot cone. Objects there that aren’t being worn or carried take 26 (4d12) fire damage. Each creature there makes a DC 21 Dexterity saving throw, taking 26 (4d12) fire damage on a failure, or half as much damage on a success. She then rolls a d6. On a 1–3, the fire disappears.</li>
+			</ul>
+			<p><em>Source: Waterdeep: Dragon Heist, p. 207</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">humanoid (human)</set>
+			<set name="alignment">chaotic good</set>
+			<set name="ac">18 (robe of the archmagi)</set>
+			<set name="hp">228 (24d8 + 120)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">13</set>
+			<set name="dexterity">17</set>
+			<set name="constitution">20</set>
+			<set name="intelligence">20</set>
+			<set name="wisdom">20</set>
+			<set name="charisma">19</set>
+			<set name="saves">Int +11, Wis +11</set>
+			<set name="skills">Arcana +17, History +17, Insight +11, Perception +11, Persuasion +10</set>
+			<set name="resistances">fire</set>
+			<set name="immunities">poison</set>
+			<set name="conditionImmunities">poisoned</set>
+			<set name="senses">truesight 60 ft., passive Perception 21</set>
+			<set name="languages">Common, Draconic, Dwarvish, Elvish, Giant, Infernal</set>
+			<set name="challenge">17</set>
+			<set name="proficiency">6</set>
+		</setters>
+	</element>
+
+	<element name="Manshoon" type="Information" source="Waterdeep: Dragon Heist" id="ID_WOTC_WDH_INFORMATION_MANSHOON_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium humanoid (human), lawful evil</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 19 (robe of the archmagi, staff of power)</li>
+				<li><strong>Hit Points</strong> 126 (23d8 + 23)</li>
+				<li><strong>Speed</strong> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>10 (+0)</td><td>14 (+2)</td><td>12 (+1)</td><td>23 (+6)</td><td>15 (+2)</td><td>16 (+3)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Saving Throws</strong> Str +2, Dex +4, Con +3, Int +13, Wis +9, Cha +5</li>
+				<li><strong>Skills</strong> Arcana +11, History +11</li>
+				<li><strong>Senses</strong> darkvision 60 ft., passive Perception 12</li>
+				<li><strong>Languages</strong> Common, Draconic, Goblin, Infernal, Orc, Undercommon</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 13 (10,000 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +5</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Special Equipment.</em></strong> Manshoon wears a black <em>robe of the archmagi</em> and wields a <em>staff of power</em> (both included in his statistics). Roll 2d10 to determine how many charges the staff has left.</li>
+				<li><strong><em>Magic Resistance.</em></strong> While wearing his robe of the archmagi, Manshoon has advantage on saving throws against spells and other magical effects.</li>
+				<li><strong><em>Spellcasting.</em></strong> Manshoon is an 18th-level spellcaster. His spellcasting ability is Intelligence (spell save DC 21, +15 to hit with spell attacks). He has the following wizard spells prepared:</li>
+				<li style="margin-left:1em">Cantrips (at will): <em>fire bolt, light, mage hand, prestidigitation, shocking grasp</em></li>
+				<li style="margin-left:1em">1st level (4 slots): <em>detect magic, mage armor, magic missile, shield</em></li>
+				<li style="margin-left:1em">2nd level (3 slots): <em>detect thoughts, mirror image, misty step</em></li>
+				<li style="margin-left:1em">3rd level (3 slots): <em>counterspell, lightning bolt, sending</em></li>
+				<li style="margin-left:1em">4th level (3 slots): <em>fire shield, greater invisibility, polymorph</em></li>
+				<li style="margin-left:1em">5th level (3 slots): <em>Bigby’s hand, scrying, wall of force</em></li>
+				<li style="margin-left:1em">6th level (1 slot): <em>flesh to stone, globe of invulnerability</em></li>
+				<li style="margin-left:1em">7th level (1 slot): <em>finger of death, simulacrum</em></li>
+				<li style="margin-left:1em">8th level (1 slot): <em>feeblemind, mind blank</em></li>
+				<li style="margin-left:1em">9th level (1 slot): <em>imprisonment, power word kill</em></li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Metal Fist.</em></strong> <em>Melee Weapon Attack:</em> +6 to hit, reach 5 ft., one target. <em>Hit:</em> 4 (1d4 + 2) bludgeoning damage.</li>
+				<li><strong><em>Staff of Power.</em></strong> <em>Melee Weapon Attack:</em> +7 to hit, reach 5 ft., one target. <em>Hit:</em> 5 (1d6 + 2) bludgeoning damage, or 6 (1d8 + 2) bludgeoning damage when used with two hands. Manshoon can expend 1 of the staff’s charges to deal an extra 3 (1d6) force damage on a hit.</li>
+			</ul>
+			<p><em>Source: Waterdeep: Dragon Heist, p. 209</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">humanoid (human)</set>
+			<set name="alignment">lawful evil</set>
+			<set name="ac">19 (robe of the archmagi, staff of power)</set>
+			<set name="hp">126 (23d8 + 23)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">10</set>
+			<set name="dexterity">14</set>
+			<set name="constitution">12</set>
+			<set name="intelligence">23</set>
+			<set name="wisdom">15</set>
+			<set name="charisma">16</set>
+			<set name="saves">Str +2, Dex +4, Con +3, Int +13, Wis +9, Cha +5</set>
+			<set name="skills">Arcana +11, History +11</set>
+			<set name="senses">darkvision 60 ft., passive Perception 12</set>
+			<set name="languages">Common, Draconic, Goblin, Infernal, Orc, Undercommon</set>
+			<set name="challenge">13</set>
+			<set name="proficiency">5</set>
+		</setters>
+	</element>
+
+	<element name="Meloon Wardragon" type="Information" source="Waterdeep: Dragon Heist" id="ID_WOTC_WDH_INFORMATION_MELOON_WARDRAGON_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium humanoid (human), neutral evil</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 18 (plate)</li>
+				<li><strong>Hit Points</strong> 143 (22d8 + 44)</li>
+				<li><strong>Speed</strong> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>20 (+5)</td><td>15 (+2)</td><td>14 (+2)</td><td>10 (+0)</td><td>14 (+2)</td><td>15 (+2)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Saving Throws</strong> Str +9, Con +6</li>
+				<li><strong>Skills</strong> Athletics +9, Survival +6</li>
+				<li><strong>Senses</strong> darkvision 60 ft., passive Perception 12</li>
+				<li><strong>Languages</strong> Common, Deep Speech, telepathy 60 ft.</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 9 (5,000 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +4</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Special Equipment.</em></strong> Meloon wields Azuredge (see appendix A) but can’t attune to it, and thus gains none of its benefits.</li>
+				<li><strong><em>Indomitable (2/Day).</em></strong> Meloon can reroll a saving throw that he fails. He must use the new roll.</li>
+				<li><strong><em>Second Wind (Recharges after a Short or Long Rest).</em></strong> As a bonus action, Meloon can regain 20 hit points.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> Meloon makes four attacks with Azuredge.</li>
+				<li><strong><em>Azuredge.</em></strong> <em>Melee Weapon Attack:</em> +9 to hit, reach 5 ft., one target. <em>Hit:</em> 11 (1d12 + 5) slashing damage.</li>
+			</ul>
+			<p><em>Source: Waterdeep: Dragon Heist, p. 210</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">humanoid (human)</set>
+			<set name="alignment">neutral evil</set>
+			<set name="ac">18 (plate)</set>
+			<set name="hp">143 (22d8 + 44)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">20</set>
+			<set name="dexterity">15</set>
+			<set name="constitution">14</set>
+			<set name="intelligence">10</set>
+			<set name="wisdom">14</set>
+			<set name="charisma">15</set>
+			<set name="saves">Str +9, Con +6</set>
+			<set name="skills">Athletics +9, Survival +6</set>
+			<set name="senses">darkvision 60 ft., passive Perception 12</set>
+			<set name="languages">Common, Deep Speech, telepathy 60 ft.</set>
+			<set name="challenge">9</set>
+			<set name="proficiency">4</set>
+		</setters>
+	</element>
+
+	<element name="Mirt" type="Information" source="Waterdeep: Dragon Heist" id="ID_WOTC_WDH_INFORMATION_MIRT_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium humanoid (human), chaotic good</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 16 (bracers of defense)</li>
+				<li><strong>Hit Points</strong> 153 (18d8 + 72)</li>
+				<li><strong>Speed</strong> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>18 (+4)</td><td>18 (+4)</td><td>18 (+4)</td><td>15 (+2)</td><td>12 (+1)</td><td>15 (+2)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Saving Throws</strong> Dex +8, Wis +5</li>
+				<li><strong>Skills</strong> Acrobatics +8, Athletics +8, Perception +5, Persuasion +6, Stealth +8</li>
+				<li><strong>Senses</strong> passive Perception 15</li>
+				<li><strong>Languages</strong> Common, Dwarvish</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 9 (5,000 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +4</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Special Equipment.</em></strong> Mirt wears bracers of defense and a ring of regeneration.</li>
+				<li><strong><em>Brute.</em></strong> A melee weapon deals one extra die of its damage when Mirt hits with it (included in the attacks below).</li>
+				<li><strong><em>Evasion.</em></strong> If he is subjected to an effect that allows him to make a Dexterity saving throw to take only half damage, Mirt instead takes no damage if he succeeds on the saving throw, and only half damage if he fails. He can’t use this trait if he’s incapacitated.</li>
+				<li><strong><em>Sneak Attack (1/Turn).</em></strong> Mirt deals an extra 14 (4d6) damage when he hits a target with a weapon attack and has advantage on the attack roll, or when the target is within 5 feet of an ally of Mirt’s that isn’t incapacitated and Mirt doesn’t have disadvantage on the attack roll.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> Mirt makes three attacks: two with his +1 longsword and one with his +1 dagger.</li>
+				<li><strong><em>+1 Longsword.</em></strong> <em>Melee Weapon Attack:</em> +9 to hit, reach 5 ft., one target. <em>Hit:</em> 14 (2d8 + 5) slashing damage, or 16 (2d10 + 5) slashing damage when used with two hands.</li>
+				<li><strong><em>+1 Dagger.</em></strong> <em>Melee or Ranged Weapon Attack:</em> +9 to hit, reach 5 ft. or range 20/60 ft., one target. <em>Hit:</em> 10 (2d4 + 5) piercing damage when used as a melee weapon, or 7 (1d4 + 5) piercing damage when used as a ranged weapon.</li>
+			</ul>
+			<h4 style="margin-top:10px">Reactions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Parry.</em></strong> Mirt adds 2 to his AC against one melee attack that would hit him. To do so, Mirt must see the attacker and be wielding a melee weapon.</li>
+			</ul>
+			<p><em>Source: Waterdeep: Dragon Heist, p. 211</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">humanoid (human)</set>
+			<set name="alignment">chaotic good</set>
+			<set name="ac">16 (bracers of defense)</set>
+			<set name="hp">153 (18d8 + 72)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">18</set>
+			<set name="dexterity">18</set>
+			<set name="constitution">18</set>
+			<set name="intelligence">15</set>
+			<set name="wisdom">12</set>
+			<set name="charisma">15</set>
+			<set name="saves">Dex +8, Wis +5</set>
+			<set name="skills">Acrobatics +8, Athletics +8, Perception +5, Persuasion +6, Stealth +8</set>
+			<set name="senses">passive Perception 15</set>
+			<set name="languages">Common, Dwarvish</set>
+			<set name="challenge">9</set>
+			<set name="proficiency">4</set>
+		</setters>
+	</element>
+
+	<element name="Nimblewright" type="Information" source="Waterdeep: Dragon Heist" id="ID_WOTC_WDH_INFORMATION_NIMBLEWRIGHT_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium construct, unaligned</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 18 (natural armor)</li>
+				<li><strong>Hit Points</strong> 45 (6d8 + 18)</li>
+				<li><strong>Speed</strong> 60 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>12 (+1)</td><td>18 (+4)</td><td>17 (+3)</td><td>8 (-1)</td><td>10 (+0)</td><td>6 (-2)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Saving Throws</strong> Dex +6</li>
+				<li><strong>Skills</strong> Acrobatics +8, Perception +2</li>
+				<li><strong>Damage Resistances</strong> bludgeoning, piercing, and slashing from nonmagical attacks</li>
+				<li><strong>Condition Immunities</strong> exhaustion, frightened, petrified, poisoned</li>
+				<li><strong>Senses</strong> darkvision 60 ft., passive Perception 12</li>
+				<li><strong>Languages</strong> understands one language known to its creator but can’t speak</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 4 (1,100 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Magic Resistance.</em></strong> The nimblewright has advantage on saving throws against spells and other magical effects.</li>
+				<li><strong><em>Magic Weapons.</em></strong> The nimblewright’s weapon attacks are magical.</li>
+				<li><strong><em>Repairable.</em></strong> As long as it has at least 1 hit point remaining, the nimblewright regains 1 hit point when a <em>mending</em> spell is cast on it.</li>
+				<li><strong><em>Sure-Footed.</em></strong> The nimblewright has advantage on Strength and Dexterity saving throws made against effects that would knock it prone.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> The nimblewright makes three attacks: two with its rapier and one with its dagger.</li>
+				<li><strong><em>Rapier.</em></strong> <em>Melee Weapon Attack:</em> +6 to hit, reach 5 ft., one target. <em>Hit:</em> 8 (1d8 + 4) piercing damage.</li>
+				<li><strong><em>Dagger.</em></strong> <em>Melee or Ranged Weapon Attack:</em> +6 to hit, reach 5 ft. or range 20/60 ft., one target. <em>Hit:</em> 6 (1d4 + 4) piercing damage.</li>
+			</ul>
+			<h4 style="margin-top:10px">Reactions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Parry.</em></strong> The nimblewright adds 2 to its AC against one melee attack that would hit it. To do so, the nimblewright must see the attacker and be wielding a melee weapon.</li>
+			</ul>
+			<p><em>Source: Waterdeep: Dragon Heist, p. 212</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">construct</set>
+			<set name="alignment">unaligned</set>
+			<set name="ac">18 (natural armor)</set>
+			<set name="hp">45 (6d8 + 18)</set>
+			<set name="speed">60 ft.</set>
+			<set name="strength">12</set>
+			<set name="dexterity">18</set>
+			<set name="constitution">17</set>
+			<set name="intelligence">8</set>
+			<set name="wisdom">10</set>
+			<set name="charisma">6</set>
+			<set name="saves">Dex +6</set>
+			<set name="skills">Acrobatics +8, Perception +2</set>
+			<set name="resistances">bludgeoning, piercing, and slashing from nonmagical attacks</set>
+			<set name="conditionImmunities">exhaustion, frightened, petrified, poisoned</set>
+			<set name="senses">darkvision 60 ft., passive Perception 12</set>
+			<set name="languages">understands one language known to its creator but can’t speak</set>
+			<set name="challenge">4</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Remallia Haventree" type="Information" source="Waterdeep: Dragon Heist" id="ID_WOTC_WDH_INFORMATION_REMALLIA_HAVENTREE_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium humanoid (elf), chaotic good</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 12 (15 with mage armor)</li>
+				<li><strong>Hit Points</strong> 66 (12d8 + 12)</li>
+				<li><strong>Speed</strong> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>10 (+0)</td><td>14 (+2)</td><td>13 (+1)</td><td>18 (+4)</td><td>15 (+2)</td><td>17 (+3)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Saving Throws</strong> Int +8, Wis +6</li>
+				<li><strong>Skills</strong> Arcana +8, Deception +7, History +8, Persuasion +7</li>
+				<li><strong>Senses</strong> darkvision 60 ft., passive Perception 12</li>
+				<li><strong>Languages</strong> Common, Draconic, Dwarvish, Elvish, Halfling</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 9 (5,000 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +4</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Special Equipment.</em></strong> Remallia has a figurine of wondrous power (silver raven).</li>
+				<li><strong><em>Fey Ancestry.</em></strong> Remallia has advantage on saving throws against being charmed, and magic can’t put her to sleep.</li>
+				<li><strong><em>Spellcasting.</em></strong> Remallia is a 13th-level spellcaster. Her spellcasting ability is Intelligence (spell save DC 16, +8 to hit with spell attacks). She has the following wizard spells prepared:</li>
+				<li style="margin-left:1em">Cantrips (at will): <em>dancing lights, mage hand, mending, message, ray of frost</em></li>
+				<li style="margin-left:1em">1st level (4 slots): <em>alarm, mage armor, magic missile, shield</em></li>
+				<li style="margin-left:1em">2nd level (3 slots): <em>arcane lock, invisibility</em></li>
+				<li style="margin-left:1em">3rd level (3 slots): <em>counterspell, dispel magic, fireball</em></li>
+				<li style="margin-left:1em">4th level (3 slots): <em>banishment, stoneskin</em></li>
+				<li style="margin-left:1em">5th level (2 slots): <em>cone of cold, wall of force</em></li>
+				<li style="margin-left:1em">6th level (1 slot): <em>flesh to stone, globe of invulnerability</em></li>
+				<li style="margin-left:1em">7th level (1 slot): <em>symbol, teleport</em></li>
+				<li><strong><em>Arcane Ward.</em></strong> Remallia has a magical ward with 30 hit points. Whenever she takes damage, the ward takes it instead. If the ward drops to 0 hit points, Remallia takes any remaining damage. When she casts an abjuration spell of 1st level or higher, the ward regains hit points equal to twice the spell’s level.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Dagger.</em></strong> <em>Melee Weapon Attack:</em> +6 to hit, reach 5 ft. or range 20/60 ft., one target. <em>Hit:</em> 4 (1d4 + 2) piercing damage.</li>
+			</ul>
+			<p><em>Source: Waterdeep: Dragon Heist, p. 214</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">humanoid (elf)</set>
+			<set name="alignment">chaotic good</set>
+			<set name="ac">12 (15 with mage armor)</set>
+			<set name="hp">66 (12d8 + 12)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">10</set>
+			<set name="dexterity">14</set>
+			<set name="constitution">13</set>
+			<set name="intelligence">18</set>
+			<set name="wisdom">15</set>
+			<set name="charisma">17</set>
+			<set name="saves">Int +8, Wis +6</set>
+			<set name="skills">Arcana +8, Deception +7, History +8, Persuasion +7</set>
+			<set name="senses">darkvision 60 ft., passive Perception 12</set>
+			<set name="languages">Common, Draconic, Dwarvish, Elvish, Halfling</set>
+			<set name="challenge">9</set>
+			<set name="proficiency">4</set>
+		</setters>
+	</element>
+
+	<element name="Skeemo Weirdbottle" type="Information" source="Waterdeep: Dragon Heist" id="ID_WOTC_WDH_INFORMATION_SKEEMO_WEIRDBOTTLE_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Small humanoid (gnome), neutral evil</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 12 (15 with mage armor)</li>
+				<li><strong>Hit Points</strong> 72 (16d6 + 16)</li>
+				<li><strong>Speed</strong> 25 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>9 (-1)</td><td>14 (+2)</td><td>12 (+1)</td><td>17 (+3)</td><td>12 (+1)</td><td>15 (+2)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Saving Throws</strong> Int +6, Wis +4</li>
+				<li><strong>Skills</strong> Arcana +6, History +6, Perception +4, Performance +5</li>
+				<li><strong>Senses</strong> darkvision 60 ft., passive Perception 14</li>
+				<li><strong>Languages</strong> Abyssal, Common, Gnomish, Undercommon</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 6 (2,300 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +3</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Gnome Cunning.</em></strong> Skeemo has advantage on Intelligence, Wisdom, and Charisma saving throws against magic.</li>
+				<li><strong><em>Spellcasting.</em></strong> Skeemo is a 9th-level spellcaster. His spellcasting ability is Intelligence (spell save DC 14, +6 to hit with spell attacks). He has the following wizard spells prepared:</li>
+				<li style="margin-left:1em">Cantrips (at will): <em>fire bolt, light, mage hand, prestidigitation</em></li>
+				<li style="margin-left:1em">1st level (4 slots): <em>detect magic, mage armor, magic missile, shield</em></li>
+				<li style="margin-left:1em">2nd level (3 slots): <em>misty step, suggestion</em></li>
+				<li style="margin-left:1em">3rd level (3 slots): <em>counterspell, fireball, fly, ice storm</em></li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Dagger.</em></strong> <em>Melee or Ranged Weapon Attack:</em> +5 to hit, reach 5 ft. or range 20/60 ft., one target. <em>Hit:</em> 4 (1d4 + 2) piercing damage.</li>
+			</ul>
+			<p><em>Source: Waterdeep: Dragon Heist, p. 200</em></p>
+		</description>
+		<setters>
+			<set name="size">Small</set>
+			<set name="type">humanoid (gnome)</set>
+			<set name="alignment">neutral evil</set>
+			<set name="ac">12 (15 with mage armor)</set>
+			<set name="hp">72 (16d6 + 16)</set>
+			<set name="speed">25 ft.</set>
+			<set name="strength">9</set>
+			<set name="dexterity">14</set>
+			<set name="constitution">12</set>
+			<set name="intelligence">17</set>
+			<set name="wisdom">12</set>
+			<set name="charisma">15</set>
+			<set name="saves">Int +6, Wis +4</set>
+			<set name="skills">Arcana +6, History +6, Perception +4, Performance +5</set>
+			<set name="senses">darkvision 60 ft., passive Perception 14</set>
+			<set name="languages">Abyssal, Common, Gnomish, Undercommon</set>
+			<set name="challenge">6</set>
+			<set name="proficiency">3</set>
+		</setters>
+	</element>
+
+	<element name="Tashlyn Yafeera" type="Information" source="Waterdeep: Dragon Heist" id="ID_WOTC_WDH_INFORMATION_TASHLYN_YAFEERA_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium humanoid (human), neutral</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 18 (plate)</li>
+				<li><strong>Hit Points</strong> 149 (23d8 + 46)</li>
+				<li><strong>Speed</strong> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>18 (+4)</td><td>15 (+2)</td><td>14 (+2)</td><td>10 (+0)</td><td>14 (+2)</td><td>12 (+1)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Saving Throws</strong> Str +8, Con +6</li>
+				<li><strong>Skills</strong> Athletics +8, Intimidation +5, Perception +6</li>
+				<li><strong>Senses</strong> passive Perception 16</li>
+				<li><strong>Languages</strong> Common</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 9 (5,000 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +4</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Indomitable (2/Day).</em></strong> Tashlyn can reroll a saving throw that she fails. She must use the new roll.</li>
+				<li><strong><em>Second Wind (Recharges after a Short or Long Rest).</em></strong> As a bonus action, Tashlyn can regain 20 hit points.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> Tashlyn makes three attacks with her greatsword or her shortbow.</li>
+				<li><strong><em>Greatsword.</em></strong> <em>Melee Weapon Attack:</em> +8 to hit, reach 5 ft., one target. <em>Hit:</em> 11 (2d6 + 4) slashing damage, plus 7 (2d6) slashing damage if Tashlyn has more than half her hit points remaining.</li>
+				<li><strong><em>Shortbow.</em></strong> <em>Ranged Weapon Attack:</em> +6 to hit, range 80/320 ft., one target. <em>Hit:</em> 5 (1d6 + 2) piercing damage, plus 7 (2d6) piercing damage if Tashlyn has more than half her hit points remaining.</li>
+			</ul>
+			<p><em>Source: Waterdeep: Dragon Heist, p. 200</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">humanoid (human)</set>
+			<set name="alignment">neutral</set>
+			<set name="ac">18 (plate)</set>
+			<set name="hp">149 (23d8 + 46)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">18</set>
+			<set name="dexterity">15</set>
+			<set name="constitution">14</set>
+			<set name="intelligence">10</set>
+			<set name="wisdom">14</set>
+			<set name="charisma">12</set>
+			<set name="saves">Str +8, Con +6</set>
+			<set name="skills">Athletics +8, Intimidation +5, Perception +6</set>
+			<set name="senses">passive Perception 16</set>
+			<set name="languages">Common</set>
+			<set name="challenge">9</set>
+			<set name="proficiency">4</set>
+		</setters>
+	</element>
+
+	<element name="Vajra Safahr" type="Information" source="Waterdeep: Dragon Heist" id="ID_WOTC_WDH_INFORMATION_VAJRA_SAFAHR_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium humanoid (human), lawful neutral</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 14 (Blackstaff; 17 with mage armor)</li>
+				<li><strong>Hit Points</strong> 126 (23d8 + 23)</li>
+				<li><strong>Speed</strong> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>10 (+0)</td><td>14 (+2)</td><td>12 (+1)</td><td>20 (+5)</td><td>11 (+0)</td><td>16 (+3)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Saving Throws</strong> Str +2, Dex +4, Con +3, Int +12, Wis +7, Cha +5</li>
+				<li><strong>Skills</strong> Arcana +10, History +10</li>
+				<li><strong>Senses</strong> passive Perception 10</li>
+				<li><strong>Languages</strong> Common, Dwarvish, Elvish, Giant, Halfling, Undercommon</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 13 (10,000 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +5</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Special Equipment.</em></strong> Vajra wields the <em>Blackstaff</em> (included in her statistics). Roll 2d10 to determine how many charges it has left.</li>
+				<li><strong><em>Magic Resistance.</em></strong> Vajra has advantage on saving throws against spells and other magical effects.</li>
+				<li><strong><em>Spellcasting.</em></strong> Vajra is an 18th-level spellcaster. Her spellcasting ability is Intelligence (spell save DC 18, +12 to hit with spell attacks). She has the following wizard spells prepared:</li>
+				<li style="margin-left:1em">Cantrips (at will): <em>fire bolt, light, mage hand, message, prestidigitation, identify, mage armor, thunderwave</em></li>
+				<li style="margin-left:1em">2nd level (3 slots): <em>invisibility, misty step, web</em></li>
+				<li style="margin-left:1em">3rd level (3 slots): <em>counterspell, fly, sending</em></li>
+				<li style="margin-left:1em">4th level (3 slots): <em>banishment, fire shield, stoneskin, geas, telekinesis</em></li>
+				<li style="margin-left:1em">6th level (1 slot): <em>chain lightning, globe of invulnerability</em></li>
+				<li style="margin-left:1em">7th level (1 slot): <em>forcecage, prismatic spray</em></li>
+				<li style="margin-left:1em">8th level (1 slot): <em>antimagic field, power word stun</em></li>
+				<li style="margin-left:1em">9th level (1 slot): <em>imprisonment</em></li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Blackstaff.</em></strong> <em>Melee Weapon Attack:</em> +7 to hit, reach 5 ft., one target. <em>Hit:</em> 5 (1d6 + 2) bludgeoning damage, or 6 (1d8 + 2) bludgeoning damage when used with two hands. Vajra can expend 1 of the staff’s charges to deal an extra 3 (1d6) force damage on a hit.</li>
+			</ul>
+			<p><em>Source: Waterdeep: Dragon Heist, p. 217</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">humanoid (human)</set>
+			<set name="alignment">lawful neutral</set>
+			<set name="ac">14 (Blackstaff; 17 with mage armor)</set>
+			<set name="hp">126 (23d8 + 23)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">10</set>
+			<set name="dexterity">14</set>
+			<set name="constitution">12</set>
+			<set name="intelligence">20</set>
+			<set name="wisdom">11</set>
+			<set name="charisma">16</set>
+			<set name="saves">Str +2, Dex +4, Con +3, Int +12, Wis +7, Cha +5</set>
+			<set name="skills">Arcana +10, History +10</set>
+			<set name="senses">passive Perception 10</set>
+			<set name="languages">Common, Dwarvish, Elvish, Giant, Halfling, Undercommon</set>
+			<set name="challenge">13</set>
+			<set name="proficiency">5</set>
+		</setters>
+	</element>
+
+	<element name="Victoro Cassalanter" type="Information" source="Waterdeep: Dragon Heist" id="ID_WOTC_WDH_INFORMATION_VICTORO_CASSALANTER_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium humanoid (half-elf), lawful evil</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 15 (glamoured studded leather, ring of protection)</li>
+				<li><strong>Hit Points</strong> 97 (15d8 + 30)</li>
+				<li><strong>Speed</strong> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>13 (+1)</td><td>13 (+1)</td><td>14 (+2)</td><td>16 (+3)</td><td>17 (+3)</td><td>18 (+4)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Saving Throws</strong> Con +6, Wis +7</li>
+				<li><strong>Skills</strong> History +7, Insight +7, Persuasion +8, Religion +7</li>
+				<li><strong>Damage Immunities</strong> poison</li>
+				<li><strong>Condition Immunities</strong> poisoned</li>
+				<li><strong>Senses</strong> darkvision 60 ft., passive Perception 13</li>
+				<li><strong>Languages</strong> Common, Draconic, Elvish, Infernal</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 10 (5,900 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +4</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Special Equipment.</em></strong> Victoro wears a <em>ring of protection</em> and <em>glamoured studded leather</em> disguised as fine clothing. He carries a <em>rod of rulership</em> shaped like a ruby-tipped cane.</li>
+				<li><strong><em>Fey Ancestry.</em></strong> Victoro has advantage on saving throws against being charmed, and magic can’t put him to sleep.</li>
+				<li><strong><em>Spellcasting.</em></strong> Victoro is a 15th-level spellcaster. His spellcasting ability is Wisdom (spell save DC 15, +7 to hit with spell attacks). Victoro has the following cleric spells prepared:</li>
+				<li style="margin-left:1em">Cantrips (at will): <em>guidance, light, mending, spare the dying, thaumaturgy</em></li>
+				<li style="margin-left:1em">1st level (4 slots): <em>charm person, command, detect magic, disguise self, protection from evil and good, sanctuary</em></li>
+				<li style="margin-left:1em">2nd level (3 slots): <em>augury, lesser restoration, mirror image, pass without trace, spiritual weapon</em></li>
+				<li style="margin-left:1em">3rd level (3 slots): <em>blink, clairvoyance, dispel magic, magic circle, protection from energy</em></li>
+				<li style="margin-left:1em">4th level (3 slots): <em>banishment, dimension door, divination, freedom of movement, polymorph, flame strike, modify memory, insect plague</em></li>
+				<li style="margin-left:1em">6th level (1 slot): <em>heal</em></li>
+				<li style="margin-left:1em">7th level (1 slot): <em>divine word</em></li>
+				<li style="margin-left:1em">8th level (1 slot): <em>earthquake</em></li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> Victoro makes two attacks with his rapier.</li>
+				<li><strong><em>Rapier.</em></strong> <em>Melee Weapon Attack:</em> +5 to hit, reach 5 ft., one target. <em>Hit:</em> 5 (1d8 + 1) piercing damage.</li>
+				<li><strong><em>Cloak of Shadows (2/Day).</em></strong> Victoro becomes invisible until the end of Victoro’s next turn. This ends early right after he attacks or casts a spell.</li>
+				<li><strong><em>Summon Devil (Recharges after 9 Days).</em></strong> Victoro summons a <strong>barbed devil</strong> in an unoccupied space within 30 feet. It acts as his ally and can’t summon other devils. It remains for 1 minute, until it or Victoro dies, or until Victoro dismisses it as an action.</li>
+			</ul>
+			<p><em>Source: Waterdeep: Dragon Heist, p. 218</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">humanoid (half-elf)</set>
+			<set name="alignment">lawful evil</set>
+			<set name="ac">15 (glamoured studded leather, ring of protection)</set>
+			<set name="hp">97 (15d8 + 30)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">13</set>
+			<set name="dexterity">13</set>
+			<set name="constitution">14</set>
+			<set name="intelligence">16</set>
+			<set name="wisdom">17</set>
+			<set name="charisma">18</set>
+			<set name="saves">Con +6, Wis +7</set>
+			<set name="skills">History +7, Insight +7, Persuasion +8, Religion +7</set>
+			<set name="immunities">poison</set>
+			<set name="conditionImmunities">poisoned</set>
+			<set name="senses">darkvision 60 ft., passive Perception 13</set>
+			<set name="languages">Common, Draconic, Elvish, Infernal</set>
+			<set name="challenge">10</set>
+			<set name="proficiency">4</set>
+		</setters>
+	</element>
+
+	<element name="Walking Statue of Waterdeep" type="Information" source="Waterdeep: Dragon Heist" id="ID_WOTC_WDH_INFORMATION_WALKING_STATUE_OF_WATERDEEP_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Gargantuan construct, unaligned</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 17 (natural armor)</li>
+				<li><strong>Hit Points</strong> 314 (17d20 + 136)</li>
+				<li><strong>Speed</strong> 60 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>30 (+10)</td><td>8 (-1)</td><td>27 (+8)</td><td>1 (-5)</td><td>10 (+0)</td><td>1 (-5)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Saving Throws</strong> Con +14</li>
+				<li><strong>Damage Immunities</strong> cold, fire, poison, psychic; bludgeoning, piercing, and slashing from nonmagical attacks not made with adamantine weapons</li>
+				<li><strong>Condition Immunities</strong> charmed, exhaustion, frightened, paralyzed, petrified, poisoned, stunned</li>
+				<li><strong>Senses</strong> truesight 120 ft., passive Perception 10</li>
+				<li><strong>Languages</strong> —</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 18 (20,000 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +6</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Crumbling Colossus.</em></strong> When the statue drops to 0 hit points, it crumbles and is destroyed. Any creature on the ground within 30 feet of the crumbling statue must make a DC 22 Dexterity saving throw, taking 22 (4d10) bludgeoning damage on a failed save, or half as much damage on a successful one.</li>
+				<li><strong><em>Immutable Form.</em></strong> The statue is immune to any spell or effect that would alter its form.</li>
+				<li><strong><em>Magic Resistance.</em></strong> The statue has advantage on saving throws against spells and other magical effects.</li>
+				<li><strong><em>Siege Monster.</em></strong> The statue deals double damage to objects and structures.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> The statue makes two melee attacks.</li>
+				<li><strong><em>Slam.</em></strong> <em>Melee Weapon Attack:</em> +16 to hit, reach 5 ft.,one target. <em>Hit:</em> 29 (3d12 + 10) bludgeoning damage.</li>
+				<li><strong><em>Hurled Stone.</em></strong> <em>Ranged Weapon Attack:</em> +16 to hit, range 200/800 ft., one target. <em>Hit:</em> 43 (6d10 + 10) bludgeoning damage.</li>
+			</ul>
+			<p><em>Source: Waterdeep: Dragon Heist, p. 219</em></p>
+		</description>
+		<setters>
+			<set name="size">Gargantuan</set>
+			<set name="type">construct</set>
+			<set name="alignment">unaligned</set>
+			<set name="ac">17 (natural armor)</set>
+			<set name="hp">314 (17d20 + 136)</set>
+			<set name="speed">60 ft.</set>
+			<set name="strength">30</set>
+			<set name="dexterity">8</set>
+			<set name="constitution">27</set>
+			<set name="intelligence">1</set>
+			<set name="wisdom">10</set>
+			<set name="charisma">1</set>
+			<set name="saves">Con +14</set>
+			<set name="immunities">cold, fire, poison, psychic; bludgeoning, piercing, and slashing from nonmagical attacks not made with adamantine weapons</set>
+			<set name="conditionImmunities">charmed, exhaustion, frightened, paralyzed, petrified, poisoned, stunned</set>
+			<set name="senses">truesight 120 ft., passive Perception 10</set>
+			<set name="languages">—</set>
+			<set name="challenge">18</set>
+			<set name="proficiency">6</set>
+		</setters>
+	</element>
+
+	<element name="Ziraj the Hunter" type="Information" source="Waterdeep: Dragon Heist" id="ID_WOTC_WDH_INFORMATION_ZIRAJ_THE_HUNTER_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium humanoid (half-orc), neutral evil</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 17 (+2 leather armor)</li>
+				<li><strong>Hit Points</strong> 153 (18d8 + 72)</li>
+				<li><strong>Speed</strong> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>18 (+4)</td><td>18 (+4)</td><td>18 (+4)</td><td>11 (+0)</td><td>14 (+2)</td><td>15 (+2)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Saving Throws</strong> Wis +5, Cha +5</li>
+				<li><strong>Skills</strong> Athletics +7, Intimidation +5, Stealth +7, Survival +5</li>
+				<li><strong>Senses</strong> darkvision 60 ft., passive Perception 12</li>
+				<li><strong>Languages</strong> Common, Orc</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 8 (3,900 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +3</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Spellcasting.</em></strong> Ziraj is a 10th-level spellcaster. His spellcasting ability is Charisma (spell save DC 13, +5 to hit with spell attacks). He has the following paladin spells prepared:</li>
+				<li style="margin-left:1em">1st level (4 slots): <em>command, protection from evil and good, thunderous smite</em></li>
+				<li style="margin-left:1em">2nd level (3 slots): <em>branding smite, find steed</em></li>
+				<li style="margin-left:1em">3rd level (2 slots): <em>blinding smite, dispel magic</em></li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> Ziraj makes three attacks with his glaive or with his oversized longbow.</li>
+				<li><strong><em>Glaive.</em></strong> <em>Melee Weapon Attack:</em> +7 to hit, reach 5 ft., one target. <em>Hit:</em> 9 (1d10 + 4) slashing damage.</li>
+				<li><strong><em>Oversized Longbow.</em></strong> <em>Ranged Weapon Attack:</em> +7 to hit, range 150/600 ft., one target. <em>Hit:</em> 11 (2d6 + 4) piercing damage.</li>
+				<li><strong><em>Dreadful Aspect (Recharges after a Short or Long Rest).</em></strong> Each enemy within 30 feet must succeed on a DC 13 Wisdom saving throw or be frightened of Ziraj for 1 minute. A frightened enemy that ends its turn more than 30 feet away from him repeats the save, ending the effect on a success.</li>
+			</ul>
+			<p><em>Source: Waterdeep: Dragon Heist, p. 201</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">humanoid (half-orc)</set>
+			<set name="alignment">neutral evil</set>
+			<set name="ac">17 (+2 leather armor)</set>
+			<set name="hp">153 (18d8 + 72)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">18</set>
+			<set name="dexterity">18</set>
+			<set name="constitution">18</set>
+			<set name="intelligence">11</set>
+			<set name="wisdom">14</set>
+			<set name="charisma">15</set>
+			<set name="saves">Wis +5, Cha +5</set>
+			<set name="skills">Athletics +7, Intimidation +5, Stealth +7, Survival +5</set>
+			<set name="senses">darkvision 60 ft., passive Perception 12</set>
+			<set name="languages">Common, Orc</set>
+			<set name="challenge">8</set>
+			<set name="proficiency">3</set>
+		</setters>
+	</element>
+</elements>

@@ -1,0 +1,2145 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Monsters</name>
+		<description>Stat blocks from Baldur’s Gate: Descent into Avernus.</description>
+		<update version="0.0.1">
+			<file name="monsters.xml" url="https://raw.githubusercontent.com/XplosiveP3nguin/DnD-Build-Content-Repo/master/supplements/descent-into-avernus/dm/monsters.xml" />
+		</update>
+	</info>
+
+	<element name="Abyssal Chicken" type="Information" source="Baldur’s Gate: Descent into Avernus" id="ID_WOTC_BGDIA_INFORMATION_ABYSSAL_CHICKEN_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Tiny fiend (demon), chaotic evil</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 13 (natural armor)</li>
+				<li><strong>Hit Points</strong> 10 (3d4 + 3)</li>
+				<li><strong>Speed</strong> 30 ft., fly 30 ft. (see Bad Flier below)</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>6 (-2)</td><td>14 (+2)</td><td>13 (+1)</td><td>4 (-3)</td><td>9 (-1)</td><td>5 (-3)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Damage Resistances</strong> cold, fire, lightning</li>
+				<li><strong>Damage Immunities</strong> poison</li>
+				<li><strong>Condition Immunities</strong> blinded, poisoned</li>
+				<li><strong>Senses</strong> blindsight 30 ft. (blind beyond this radius), passive Perception 9</li>
+				<li><strong>Languages</strong> understands Abyssal but can’t speak</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 1/4 (50 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Bad Flier.</em></strong> The abyssal chicken falls at the end of a turn if it’s airborne and the only thing holding it aloft is its flying speed.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> The abyssal chicken makes two attacks: one with its bite and one with its claws.</li>
+				<li><strong><em>Bite.</em></strong> <em>Melee Weapon Attack:</em> +4 to hit, reach 5 ft., one creature. <em>Hit:</em> 4 (1d4 + 2) piercing damage.</li>
+				<li><strong><em>Claws.</em></strong> <em>Melee Weapon Attack:</em> +4 to hit, reach 5 ft., one target. <em>Hit:</em> 5 (1d6 + 2) slashing damage.</li>
+			</ul>
+			<p><em>Source: Baldur’s Gate: Descent into Avernus, p. 97</em></p>
+		</description>
+		<setters>
+			<set name="size">Tiny</set>
+			<set name="type">fiend (demon)</set>
+			<set name="alignment">chaotic evil</set>
+			<set name="ac">13 (natural armor)</set>
+			<set name="hp">10 (3d4 + 3)</set>
+			<set name="speed">30 ft., fly 30 ft. (see Bad Flier below)</set>
+			<set name="strength">6</set>
+			<set name="dexterity">14</set>
+			<set name="constitution">13</set>
+			<set name="intelligence">4</set>
+			<set name="wisdom">9</set>
+			<set name="charisma">5</set>
+			<set name="resistances">cold, fire, lightning</set>
+			<set name="immunities">poison</set>
+			<set name="conditionImmunities">blinded, poisoned</set>
+			<set name="senses">blindsight 30 ft. (blind beyond this radius), passive Perception 9</set>
+			<set name="languages">understands Abyssal but can’t speak</set>
+			<set name="challenge">1/4</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Abyssal Wretch" type="Information" source="Baldur’s Gate: Descent into Avernus" id="ID_WOTC_BGDIA_INFORMATION_ABYSSAL_WRETCH_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium fiend (demon), chaotic evil</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 11</li>
+				<li><strong>Hit Points</strong> 18 (4d8)</li>
+				<li><strong>Speed</strong> 20 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>9 (-1)</td><td>12 (+1)</td><td>11 (+0)</td><td>5 (-3)</td><td>8 (-1)</td><td>5 (-3)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Damage Resistances</strong> cold, fire, lightning</li>
+				<li><strong>Damage Immunities</strong> poison</li>
+				<li><strong>Condition Immunities</strong> charmed, frightened, poisoned</li>
+				<li><strong>Senses</strong> darkvision 120 ft., passive Perception 9</li>
+				<li><strong>Languages</strong> understands Abyssal but can’t speak</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 1/4 (50 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Bite.</em></strong> <em>Melee Weapon Attack:</em> +3 to hit, reach 5 ft., one target. <em>Hit:</em> 5 (1d8 + 1) slashing damage.</li>
+			</ul>
+			<p><em>Source: Baldur’s Gate: Descent into Avernus, p. 118</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">fiend (demon)</set>
+			<set name="alignment">chaotic evil</set>
+			<set name="ac">11</set>
+			<set name="hp">18 (4d8)</set>
+			<set name="speed">20 ft.</set>
+			<set name="strength">9</set>
+			<set name="dexterity">12</set>
+			<set name="constitution">11</set>
+			<set name="intelligence">5</set>
+			<set name="wisdom">8</set>
+			<set name="charisma">5</set>
+			<set name="resistances">cold, fire, lightning</set>
+			<set name="immunities">poison</set>
+			<set name="conditionImmunities">charmed, frightened, poisoned</set>
+			<set name="senses">darkvision 120 ft., passive Perception 9</set>
+			<set name="languages">understands Abyssal but can’t speak</set>
+			<set name="challenge">1/4</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Amrik Vanthampur" type="Information" source="Baldur’s Gate: Descent into Avernus" id="ID_WOTC_BGDIA_INFORMATION_AMRIK_VANTHAMPUR_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium humanoid (human), lawful evil</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 17 (leather armor, Charisma modifier)</li>
+				<li><strong>Hit Points</strong> 66 (12d8 + 12)</li>
+				<li><strong>Speed</strong> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>12 (+1)</td><td>18 (+4)</td><td>12 (+1)</td><td>14 (+2)</td><td>14 (+2)</td><td>15 (+2)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Skills</strong> Acrobatics +6, Athletics +3, Deception +6, Insight +6</li>
+				<li><strong>Senses</strong> passive Perception 12</li>
+				<li><strong>Languages</strong> Common, Infernal</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 3 (700 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Suave Defense.</em></strong> While Amrik is wearing light or no armor and wielding no shield, his AC includes his Charisma modifier.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> Amrik makes three dagger attacks.</li>
+				<li><strong><em>Dagger.</em></strong> <em>Melee or Ranged Weapon Attack:</em> +6 to hit, reach 5 ft. or range 20/60 ft., one target. <em>Hit:</em> 6 (1d4 + 4) piercing damage.</li>
+				<li><strong><em>Smoke Bomb (1/Day).</em></strong> Amrik throws a smoke bomb up to 20 feet. Smoke fills a 10-foot-radius sphere, heavily obscuring it, until the end of Amrik’s next turn or until a strong wind disperses it.</li>
+			</ul>
+			<p><em>Source: Baldur’s Gate: Descent into Avernus, p. 30</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">humanoid (human)</set>
+			<set name="alignment">lawful evil</set>
+			<set name="ac">17 (leather armor, Charisma modifier)</set>
+			<set name="hp">66 (12d8 + 12)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">12</set>
+			<set name="dexterity">18</set>
+			<set name="constitution">12</set>
+			<set name="intelligence">14</set>
+			<set name="wisdom">14</set>
+			<set name="charisma">15</set>
+			<set name="skills">Acrobatics +6, Athletics +3, Deception +6, Insight +6</set>
+			<set name="senses">passive Perception 12</set>
+			<set name="languages">Common, Infernal</set>
+			<set name="challenge">3</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Archduke Zariel of Avernus" type="Information" source="Baldur’s Gate: Descent into Avernus" id="ID_WOTC_BGDIA_INFORMATION_ARCHDUKE_ZARIEL_OF_AVERNUS_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Large fiend (devil), lawful evil</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 21 (natural armor)</li>
+				<li><strong>Hit Points</strong> 580 (40d10 + 360)</li>
+				<li><strong>Speed</strong> 50 ft., fly 150 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>27 (+8)</td><td>24 (+7)</td><td>28 (+9)</td><td>26 (+8)</td><td>27 (+8)</td><td>30 (+10)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Saving Throws</strong> Int +16, Wis +16, Cha +18</li>
+				<li><strong>Skills</strong> Intimidation +18, Perception +16</li>
+				<li><strong>Damage Resistances</strong> fire, radiant; bludgeoning, piercing, and slashing from nonmagical attacks that aren’t silvered</li>
+				<li><strong>Damage Immunities</strong> cold, necrotic, poison</li>
+				<li><strong>Condition Immunities</strong> charmed, exhaustion, frightened, poisoned</li>
+				<li><strong>Senses</strong> darkvision 120 ft., passive Perception 26</li>
+				<li><strong>Languages</strong> all, telepathy 120 ft.</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 26 (90,000 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +8</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Devil’s Sight.</em></strong> Magical darkness doesn’t impede Zariel’s darkvision.</li>
+				<li><strong><em>Fiery Weapons.</em></strong> Zariel’s weapon attacks are magical and deal an extra 36 (8d8) fire damage on a hit (included in her attacks).</li>
+				<li><strong><em>Innate Spellcasting.</em></strong> Zariel’s innate spellcasting ability is Charisma (spell save DC 26). She can innately cast the following spells, requiring no material components:</li>
+				<li style="margin-left:1em">At will: <em>alter self (can become Medium when changing her appearance), detect evil and good, fireball, invisibility (self only), wall of fire</em></li>
+				<li style="margin-left:1em">3/day each: <em>blade barrier, dispel evil and good, finger of death</em></li>
+				<li><strong><em>Legendary Resistance (3/Day).</em></strong> If Zariel fails a saving throw, she can choose to succeed instead.</li>
+				<li><strong><em>Magic Resistance.</em></strong> Zariel has advantage on saving throws against spells and other magical effects.</li>
+				<li><strong><em>Regeneration.</em></strong> Zariel regains 20 hit points at the start of her turn. If she takes radiant damage, this trait doesn’t function at the start of her next turn. Zariel dies only if she starts her turn with 0 hit points and doesn’t regenerate.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> Zariel attacks twice with her flail and once with Matalotok. She can substitute Horrid Touch for Matalotok.</li>
+				<li><strong><em>Flail.</em></strong> <em>Melee Weapon Attack:</em> +16 to hit, reach 10 ft., one target. <em>Hit:</em> 17 (2d8 + 8) piercing damage plus 36 (8d8) fire damage.</li>
+				<li><strong><em>Horrid Touch (Recharge 5–6).</em></strong> One creature within 10 feet must succeed on a DC 26 Constitution saving throw or take 44 (8d10) necrotic damage and be poisoned for 1 minute. While poisoned this way, it is also blinded and deafened. The target repeats the save at the end of each of its turns, ending the effect on a success.</li>
+				<li><strong><em>Teleport.</em></strong> Zariel magically teleports, along with any equipment she is wearing or carrying, up to 120 feet to an unoccupied space she can see.</li>
+				<li><strong><em>Matalotok (Warhammer).</em></strong> <em>Melee Weapon Attack:</em> +16 to hit, reach 10 ft., one target. <em>Hit:</em> 17 (2d8 + 8) bludgeoning damage, or 19 (2d10 + 8) bludgeoning damage when used with two hands, plus 36 (8d8) fire damage. The weapon also gives off a burst of cold that deals 10 (3d6) cold damage to each creature within 30 feet of it.</li>
+			</ul>
+			<h4 style="margin-top:10px">Legendary Actions</h4>
+			<p>Zariel can take 3 legendary actions, choosing from the options below. Only one legendary action option can be used at a time and only at the end of another creature’s turn. Zariel regains spent legendary actions at the start of her turn.</p>
+			<ul class="unstyled">
+				<li><strong><em>Immolating Gaze (Costs 2 Actions).</em></strong> One creature Zariel can see within 120 feet must succeed on a DC 26 Wisdom saving throw or take 22 (4d10) fire damage.</li>
+				<li><strong><em>Teleport.</em></strong> Zariel uses her Teleport action.</li>
+			</ul>
+			<p><em>Source: Baldur’s Gate: Descent into Avernus, p. 243</em></p>
+		</description>
+		<setters>
+			<set name="size">Large</set>
+			<set name="type">fiend (devil)</set>
+			<set name="alignment">lawful evil</set>
+			<set name="ac">21 (natural armor)</set>
+			<set name="hp">580 (40d10 + 360)</set>
+			<set name="speed">50 ft., fly 150 ft.</set>
+			<set name="strength">27</set>
+			<set name="dexterity">24</set>
+			<set name="constitution">28</set>
+			<set name="intelligence">26</set>
+			<set name="wisdom">27</set>
+			<set name="charisma">30</set>
+			<set name="saves">Int +16, Wis +16, Cha +18</set>
+			<set name="skills">Intimidation +18, Perception +16</set>
+			<set name="resistances">fire, radiant; bludgeoning, piercing, and slashing from nonmagical attacks that aren’t silvered</set>
+			<set name="immunities">cold, necrotic, poison</set>
+			<set name="conditionImmunities">charmed, exhaustion, frightened, poisoned</set>
+			<set name="senses">darkvision 120 ft., passive Perception 26</set>
+			<set name="languages">all, telepathy 120 ft.</set>
+			<set name="challenge">26</set>
+			<set name="proficiency">8</set>
+		</setters>
+	</element>
+
+	<element name="Arkhan the Cruel" type="Information" source="Baldur’s Gate: Descent into Avernus" id="ID_WOTC_BGDIA_INFORMATION_ARKHAN_THE_CRUEL_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium humanoid (dragonborn), lawful evil</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 23 (obsidian flint dragon plate, shield)</li>
+				<li><strong>Hit Points</strong> 221 (26d8 + 104)</li>
+				<li><strong>Speed</strong> 40 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>20 (+5)</td><td>12 (+1)</td><td>18 (+4)</td><td>10 (+0)</td><td>10 (+0)</td><td>18 (+4)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Saving Throws</strong> Wis +5, Cha +9</li>
+				<li><strong>Skills</strong> Athletics +10, Deception +9, Intimidation +9</li>
+				<li><strong>Damage Resistances</strong> fire, poison; bludgeoning, piercing, and slashing damage from nonmagical weapons</li>
+				<li><strong>Condition Immunities</strong> frightened</li>
+				<li><strong>Senses</strong> darkvision 60 ft. (can see invisible creatures out to the same range), passive Perception 10</li>
+				<li><strong>Languages</strong> Common, Draconic</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 16 (15,000 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +5</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Aura of Hate.</em></strong> While Arkhan isn’t incapacitated, he and all fiends and undead within 30 feet of him deal 4 extra damage of the weapon’s type whenever they hit with a melee weapon attack (already included in his attacks).</li>
+				<li><strong><em>Hand of Vecna.</em></strong> The <em>Hand of Vecna</em> has 8 charges and regains 1d4 + 4 expended charges daily at dawn. Arkhan can spend its charges to cast these spells (save DC 18): <em>finger of death</em> (5 charges), <em>sleep</em> (1 charge), <em>slow</em> (2 charges), and <em>teleport</em> (3 charges).</li>
+				<li><strong><em>Innate Spellcasting.</em></strong> Arkhan’s spellcasting ability is Charisma (spell save DC 17). He can cast the following spells, requiring no material components:</li>
+				<li style="margin-left:1em">3/day each: <em>animate dead, branding smite (at 4th level), revivify</em></li>
+				<li style="margin-left:1em">1/day each: <em>geas, raise dead</em></li>
+				<li><strong><em>Special Equipment.</em></strong> Arkhan wields <em>Fane-Eater</em> and wears <em>obsidian flint dragon plate</em>, which gives him advantage on ability checks and saves made to avoid or end the grappled condition on himself.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> Arkhan makes three weapon attacks.</li>
+				<li><strong><em>Fane-Eater (Battleaxe).</em></strong> <em>Melee Weapon Attack:</em> +13 to hit, reach 5 ft., one target. <em>Hit:</em> 16 (1d8 + 12) slashing damage, or 17 (1d10 + 12) slashing damage when used with two hands, plus 9 (2d8) cold damage. If the target is a creature and Arkhan rolled a 20 on the attack roll, it takes an extra 9 (2d8) necrotic damage, and Arkhan regains hit points equal to the necrotic damage dealt.</li>
+				<li><strong><em>Javelin.</em></strong> <em>Melee or Ranged Weapon Attack:</em> +10 to hit, reach 5 ft. or range 30/120 ft., one target. <em>Hit:</em> 8 (1d6 + 5) piercing damage, plus 4 piercing damage and 9 (2d8) cold damage if the javelin was used to make a melee attack.</li>
+			</ul>
+			<p><em>Source: Baldur’s Gate: Descent into Avernus, p. 111</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">humanoid (dragonborn)</set>
+			<set name="alignment">lawful evil</set>
+			<set name="ac">23 (obsidian flint dragon plate, shield)</set>
+			<set name="hp">221 (26d8 + 104)</set>
+			<set name="speed">40 ft.</set>
+			<set name="strength">20</set>
+			<set name="dexterity">12</set>
+			<set name="constitution">18</set>
+			<set name="intelligence">10</set>
+			<set name="wisdom">10</set>
+			<set name="charisma">18</set>
+			<set name="saves">Wis +5, Cha +9</set>
+			<set name="skills">Athletics +10, Deception +9, Intimidation +9</set>
+			<set name="resistances">fire, poison; bludgeoning, piercing, and slashing damage from nonmagical weapons</set>
+			<set name="conditionImmunities">frightened</set>
+			<set name="senses">darkvision 60 ft. (can see invisible creatures out to the same range), passive Perception 10</set>
+			<set name="languages">Common, Draconic</set>
+			<set name="challenge">16</set>
+			<set name="proficiency">5</set>
+		</setters>
+	</element>
+
+	<element name="Bel" type="Information" source="Baldur’s Gate: Descent into Avernus" id="ID_WOTC_BGDIA_INFORMATION_BEL_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Large fiend (devil), lawful evil</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 19 (natural armor)</li>
+				<li><strong>Hit Points</strong> 364 (27d10 + 216)</li>
+				<li><strong>Speed</strong> 30 ft., fly 60 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>28 (+9)</td><td>14 (+2)</td><td>26 (+8)</td><td>25 (+7)</td><td>19 (+4)</td><td>26 (+8)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Saving Throws</strong> Dex +9, Con +15, Wis +11</li>
+				<li><strong>Skills</strong> Arcana +14, Deception +15, Insight +11, Persuasion +15</li>
+				<li><strong>Damage Resistances</strong> cold; bludgeoning, piercing, and slashing damage from nonmagical attacks not made with silvered weapons</li>
+				<li><strong>Damage Immunities</strong> fire, poison</li>
+				<li><strong>Condition Immunities</strong> poisoned</li>
+				<li><strong>Senses</strong> truesight 120 ft., passive Perception 14</li>
+				<li><strong>Languages</strong> Common, Infernal, telepathy 120 ft.</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 25 (75,000 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +8</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Fear Aura.</em></strong> Any creature hostile to Bel that starts its turn within 20 feet of him must make a DC 23 Wisdom saving throw, unless Bel is incapacitated. Unless the save succeeds, the creature is frightened until the start of its next turn. If a creature’s saving throw is successful, the creature is immune to Bel’s Fear Aura for the next 24 hours.</li>
+				<li><strong><em>Innate Spellcasting.</em></strong> Bel’s spellcasting ability is Charisma (spell save DC 23). Bel can innately cast the following spells, requiring no material components:</li>
+				<li style="margin-left:1em">At will: <em>detect magic, fireball</em></li>
+				<li style="margin-left:1em">3/day each: <em>dispel magic, hold monster, mirror image, mislead, raise dead, teleport, wall of fire</em></li>
+				<li style="margin-left:1em">1/day each: <em>imprisonment, meteor swarm</em></li>
+				<li><strong><em>Legendary Resistance (3/Day).</em></strong> If Bel fails a saving throw, he can choose to succeed instead.</li>
+				<li><strong><em>Magic Resistance.</em></strong> Bel has advantage on saving throws against spells and other magical effects.</li>
+				<li><strong><em>Magic Weapons.</em></strong> Bel’s weapon attacks are magical.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> Bel makes three attacks: two with his greatsword and one with his tail.</li>
+				<li><strong><em>Greatsword.</em></strong> <em>Melee Weapon Attack:</em> +16 to hit, reach 10 ft., one target. <em>Hit:</em> 23 (4d6 + 9) slashing damage plus 21 (6d6) fire damage. If the target is a flammable object that is not being held or worn, it catches fire.</li>
+				<li><strong><em>Tail.</em></strong> <em>Melee Weapon Attack:</em> +16 to hit, reach 10 ft., one target. <em>Hit:</em> 25 (3d10 + 9) bludgeoning damage. If the target is a creature, it must succeed on a DC 23 Constitution saving throw or be stunned until the end of its next turn.</li>
+			</ul>
+			<h4 style="margin-top:10px">Legendary Actions</h4>
+			<p>Bel can take 3 legendary actions, choosing from the options below. Only one legendary action option can be used at a time and only at the end of another creature’s turn. Bel regains spent legendary actions at the start of his turn.</p>
+			<ul class="unstyled">
+				<li><strong><em>Fireball.</em></strong> Bel casts <em>fireball</em>.</li>
+				<li><strong><em>Tactical Edge (Costs 2 Actions).</em></strong> Roll a d6. The number rolled is subtracted from the next attack roll made against Bel or an ally of his choice within the next minute.</li>
+				<li><strong><em>Summon Ice Devil (Costs 3 Actions).</em></strong> Bel magically summons an <strong>ice devil</strong> armed with an ice spear in an unoccupied space within 60 feet. It acts as his ally and can summon other devils if it has that power. It remains until Bel dies or dismisses it as an action.</li>
+			</ul>
+			<p><em>Source: Baldur’s Gate: Descent into Avernus, p. 115</em></p>
+		</description>
+		<setters>
+			<set name="size">Large</set>
+			<set name="type">fiend (devil)</set>
+			<set name="alignment">lawful evil</set>
+			<set name="ac">19 (natural armor)</set>
+			<set name="hp">364 (27d10 + 216)</set>
+			<set name="speed">30 ft., fly 60 ft.</set>
+			<set name="strength">28</set>
+			<set name="dexterity">14</set>
+			<set name="constitution">26</set>
+			<set name="intelligence">25</set>
+			<set name="wisdom">19</set>
+			<set name="charisma">26</set>
+			<set name="saves">Dex +9, Con +15, Wis +11</set>
+			<set name="skills">Arcana +14, Deception +15, Insight +11, Persuasion +15</set>
+			<set name="resistances">cold; bludgeoning, piercing, and slashing damage from nonmagical attacks not made with silvered weapons</set>
+			<set name="immunities">fire, poison</set>
+			<set name="conditionImmunities">poisoned</set>
+			<set name="senses">truesight 120 ft., passive Perception 14</set>
+			<set name="languages">Common, Infernal, telepathy 120 ft.</set>
+			<set name="challenge">25</set>
+			<set name="proficiency">8</set>
+		</setters>
+	</element>
+
+	<element name="Black Gauntlet of Bane" type="Information" source="Baldur’s Gate: Descent into Avernus" id="ID_WOTC_BGDIA_INFORMATION_BLACK_GAUNTLET_OF_BANE_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium humanoid (human), lawful evil</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 16 (chain mail)</li>
+				<li><strong>Hit Points</strong> 51 (6d8 + 24)</li>
+				<li><strong>Speed</strong> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>18 (+4)</td><td>11 (+0)</td><td>18 (+4)</td><td>12 (+1)</td><td>15 (+2)</td><td>18 (+4)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Saving Throws</strong> Wis +5</li>
+				<li><strong>Skills</strong> Intimidation +7, Perception +5</li>
+				<li><strong>Condition Immunities</strong> frightened</li>
+				<li><strong>Senses</strong> passive Perception 15</li>
+				<li><strong>Languages</strong> Common</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 6 (2,300 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +3</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Aura of Terror.</em></strong> A hostile creature within 5 feet of the black gauntlet has disadvantage on attack rolls and saves. Creatures immune to the frightened condition are immune to this trait.</li>
+				<li><strong><em>Spellcasting.</em></strong> The black gauntlet is a 5th-level spellcaster. Its spellcasting ability is Charisma (spell save DC 15, +7 to hit with spell attacks). It has the following cleric spells prepared:</li>
+				<li><strong><em>Spellcasting.</em></strong> The black gauntlet is a Sth-level spellcaster. Its spellcasting ability is Charisma (spell save DC 15, +7 to hit with spell attacks). It has the following cleric spells prepared:</li>
+				<li style="margin-left:1em">Cantrips (at will): <em>guidance, sacred flame, thaumaturgy</em></li>
+				<li style="margin-left:1em">1st level (4 slots): <em>bane, bless, cure wounds, guiding bolt (see "Actions" below)</em></li>
+				<li style="margin-left:1em">2nd level (3 slots): <em>blindness/deafness, hold person, silence</em></li>
+				<li style="margin-left:1em">3rd level (2 slots): <em>sending, spirit guardians</em></li>
+				<li><strong><em>Tactical Discipline.</em></strong> The black gauntlet has advantage on all ability checks and saving throws made during combat.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> The black gauntlet makes two attacks with its mace.</li>
+				<li><strong><em>Mace.</em></strong> <em>Melee Weapon Attack:</em> +7 to hit, reach 5 ft., one target. <em>Hit:</em> 7 (1d6 + 4) bludgeoning damage plus 13 (3d8) necrotic damage.</li>
+				<li><strong><em>Guiding Bolt (1st-Level Spell; Requires a Spell Slot).</em></strong> <em>Ranged Spell Attack:</em> +7 to hit, range 120 ft., one creature. <em>Hit:</em> 14 (4d6) radiant damage. The next attack roll made against the target before the end of the black gauntlet’s next turn has advantage. If the black gauntlet uses a spell slot of 2nd level or higher, the damage increases by 1d6 for each slot level above 1st.</li>
+			</ul>
+			<p><em>Source: Baldur’s Gate: Descent into Avernus, p. 232</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">humanoid (human)</set>
+			<set name="alignment">lawful evil</set>
+			<set name="ac">16 (chain mail)</set>
+			<set name="hp">51 (6d8 + 24)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">18</set>
+			<set name="dexterity">11</set>
+			<set name="constitution">18</set>
+			<set name="intelligence">12</set>
+			<set name="wisdom">15</set>
+			<set name="charisma">18</set>
+			<set name="saves">Wis +5</set>
+			<set name="skills">Intimidation +7, Perception +5</set>
+			<set name="conditionImmunities">frightened</set>
+			<set name="senses">passive Perception 15</set>
+			<set name="languages">Common</set>
+			<set name="challenge">6</set>
+			<set name="proficiency">3</set>
+		</setters>
+	</element>
+
+	<element name="Bone Whelk" type="Information" source="Baldur’s Gate: Descent into Avernus" id="ID_WOTC_BGDIA_INFORMATION_BONE_WHELK_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Large monstrosity, unaligned</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 12 (natural armor)</li>
+				<li><strong>Hit Points</strong> 27 (5d10)</li>
+				<li><strong>Speed</strong> 15 ft., climb 15 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>10 (+0)</td><td>5 (-3)</td><td>11 (+0)</td><td>6 (-2)</td><td>9 (-1)</td><td>3 (-4)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Senses</strong> darkvision 60 ft., passive Perception 9</li>
+				<li><strong>Languages</strong> —</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 1/4 (50 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Adhesive.</em></strong> Medium or smaller objects can adhere to the bone whelk if it wishes. A Medium or smaller creature that touches the bone whelk is grappled by it (escape DC 10).</li>
+				<li><strong><em>Death Scream.</em></strong> When the bone whelk dies, it shrieks loudly enough to be heard 120 feet away. Nonmagical organic material within 10 feet rots, and each creature within 10 feet takes 9 (2d8) necrotic damage.</li>
+				<li><strong><em>Spider Climb.</em></strong> The bone whelk can climb difficult surfaces, including upside down on ceilings, without needing to make an ability check.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Bite.</em></strong> <em>Melee Weapon Attack:</em> +2 to hit, reach 5 ft., one creature. <em>Hit:</em> 4 (1d8) piercing damage.</li>
+			</ul>
+			<p><em>Source: Baldur’s Gate: Descent into Avernus, p. 119</em></p>
+		</description>
+		<setters>
+			<set name="size">Large</set>
+			<set name="type">monstrosity</set>
+			<set name="alignment">unaligned</set>
+			<set name="ac">12 (natural armor)</set>
+			<set name="hp">27 (5d10)</set>
+			<set name="speed">15 ft., climb 15 ft.</set>
+			<set name="strength">10</set>
+			<set name="dexterity">5</set>
+			<set name="constitution">11</set>
+			<set name="intelligence">6</set>
+			<set name="wisdom">9</set>
+			<set name="charisma">3</set>
+			<set name="senses">darkvision 60 ft., passive Perception 9</set>
+			<set name="languages">—</set>
+			<set name="challenge">1/4</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Crokek’toeck" type="Information" source="Baldur’s Gate: Descent into Avernus" id="ID_WOTC_BGDIA_INFORMATION_CROKEKTOECK_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Gargantuan fiend (demon), chaotic evil</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 15 (natural armor)</li>
+				<li><strong>Hit Points</strong> 297 (17d20 + 119)</li>
+				<li><strong>Speed</strong> 60 ft., swim 60 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>28 (+9)</td><td>10 (+0)</td><td>24 (+7)</td><td>6 (-2)</td><td>10 (+0)</td><td>13 (+1)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Saving Throws</strong> Con +12, Wis +5</li>
+				<li><strong>Damage Resistances</strong> cold, fire, lightning; bludgeoning, piercing, and slashing that is nonmagical</li>
+				<li><strong>Damage Immunities</strong> poison</li>
+				<li><strong>Condition Immunities</strong> charmed, frightened, poisoned</li>
+				<li><strong>Senses</strong> darkvision 120 ft., passive Perception 10</li>
+				<li><strong>Languages</strong> understands Abyssal but can’t speak</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 14 (11,500 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +5</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Amphibious.</em></strong> Crokek’toeck can breathe air and water.</li>
+				<li><strong><em>Magic Resistance.</em></strong> Crokek’toeck has advantage on saving throws against spells and other magical effects.</li>
+				<li><strong><em>Magic Weapons.</em></strong> Crokek’toeck’s weapon attacks are magical.</li>
+				<li><strong><em>Secure Memory.</em></strong> Crokek’toeck is immune to the waters of the River Styx and to any effect that would steal or modify its memories or that would detect or read its thoughts.</li>
+				<li><strong><em>Standing Leap.</em></strong> Crokek’toeck’s long jump is up to 60 feet and its high jump is up to 30 feet, with or without a running start.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Bite.</em></strong> <em>Melee Weapon Attack:</em> +14 to hit, reach 15 ft., one target. <em>Hit:</em> 44 (10d6 + 9) piercing damage.</li>
+				<li><strong><em>Disgorge Allies (Recharge 6).</em></strong> Crokek’toeck opens its mouth and disgorges 1d4 <strong>barlguras</strong>, 3d6 <strong>gnolls</strong> led by 1 <strong>gnoll fang of Yeenoghu</strong>, 6d6 <strong>dretches</strong>, or 1d3 <strong>vrocks</strong>. Each appears in an unoccupied space within 30 feet of Crokek’toeck’s mouth, or in the next closest one.</li>
+			</ul>
+			<p><em>Source: Baldur’s Gate: Descent into Avernus, p. 230</em></p>
+		</description>
+		<setters>
+			<set name="size">Gargantuan</set>
+			<set name="type">fiend (demon)</set>
+			<set name="alignment">chaotic evil</set>
+			<set name="ac">15 (natural armor)</set>
+			<set name="hp">297 (17d20 + 119)</set>
+			<set name="speed">60 ft., swim 60 ft.</set>
+			<set name="strength">28</set>
+			<set name="dexterity">10</set>
+			<set name="constitution">24</set>
+			<set name="intelligence">6</set>
+			<set name="wisdom">10</set>
+			<set name="charisma">13</set>
+			<set name="saves">Con +12, Wis +5</set>
+			<set name="resistances">cold, fire, lightning; bludgeoning, piercing, and slashing that is nonmagical</set>
+			<set name="immunities">poison</set>
+			<set name="conditionImmunities">charmed, frightened, poisoned</set>
+			<set name="senses">darkvision 120 ft., passive Perception 10</set>
+			<set name="languages">understands Abyssal but can’t speak</set>
+			<set name="challenge">14</set>
+			<set name="proficiency">5</set>
+		</setters>
+	</element>
+
+	<element name="Death’s Head of Bhaal" type="Information" source="Baldur’s Gate: Descent into Avernus" id="ID_WOTC_BGDIA_INFORMATION_DEATHS_HEAD_OF_BHAAL_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium humanoid (human), chaotic evil</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 15</li>
+				<li><strong>Hit Points</strong> 76 (8d8 + 40)</li>
+				<li><strong>Speed</strong> 50 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>20 (+5)</td><td>20 (+5)</td><td>20 (+5)</td><td>14 (+2)</td><td>13 (+1)</td><td>16 (+3)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Skills</strong> Intimidation +6, Perception +4, Persuasion +6, Stealth +11</li>
+				<li><strong>Senses</strong> darkvision 60 ft., passive Perception 14</li>
+				<li><strong>Languages</strong> Common</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 5 (1,800 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +3</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Aura of Murder.</em></strong> While the death’s head isn’t incapacitated, hostile creatures within 5 feet of it have vulnerability to piercing damage unless they have resistance or immunity to it.</li>
+				<li><strong><em>Magic Resistance.</em></strong> The death’s head has advantage on saving throws against spells and other magical effects.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> The death’s head uses Stunning Gaze and makes two dagger attacks.</li>
+				<li><strong><em>Dagger.</em></strong> <em>Melee or Ranged Weapon Attack:</em> +7 to hit, reach 5 ft. or range 20/60 ft., one target. <em>Hit:</em> 7 (1d4 + 5) piercing damage.</li>
+				<li><strong><em>Stunning Gaze.</em></strong> The death’s head targets one creature it can see within 30 feet of it. The target must succeed on a DC 14 Wisdom saving throw or be stunned until the end of its next turn.</li>
+			</ul>
+			<h4 style="margin-top:10px">Reactions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Unstoppable (3/Day).</em></strong> The death’s head reduces the damage it takes from an attack to 0.</li>
+			</ul>
+			<p><em>Source: Baldur’s Gate: Descent into Avernus, p. 233</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">humanoid (human)</set>
+			<set name="alignment">chaotic evil</set>
+			<set name="ac">15</set>
+			<set name="hp">76 (8d8 + 40)</set>
+			<set name="speed">50 ft.</set>
+			<set name="strength">20</set>
+			<set name="dexterity">20</set>
+			<set name="constitution">20</set>
+			<set name="intelligence">14</set>
+			<set name="wisdom">13</set>
+			<set name="charisma">16</set>
+			<set name="skills">Intimidation +6, Perception +4, Persuasion +6, Stealth +11</set>
+			<set name="senses">darkvision 60 ft., passive Perception 14</set>
+			<set name="languages">Common</set>
+			<set name="challenge">5</set>
+			<set name="proficiency">3</set>
+		</setters>
+	</element>
+
+	<element name="Duke Thalamra Vanthampur" type="Information" source="Baldur’s Gate: Descent into Avernus" id="ID_WOTC_BGDIA_INFORMATION_DUKE_THALAMRA_VANTHAMPUR_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium humanoid (human), lawful evil</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 10</li>
+				<li><strong>Hit Points</strong> 78 (12d8 + 24)</li>
+				<li><strong>Speed</strong> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>17 (+3)</td><td>10 (+0)</td><td>15 (+2)</td><td>13 (+1)</td><td>16 (+3)</td><td>18 (+4)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Skills</strong> Deception +6, Insight +5, Intimidation +6, Religion +3</li>
+				<li><strong>Senses</strong> passive Perception 13</li>
+				<li><strong>Languages</strong> Common, Infernal</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 4 (1,100 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Dark Devotion.</em></strong> Thalamra has advantage on saving throws against being charmed or frightened.</li>
+				<li><strong><em>Devil’s Sight.</em></strong> Thalamra can see normally in darkness, both magical and nonmagical, out to a distance of 120 feet.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> Thalamra uses eldritch blast twice or makes two unarmed strikes.</li>
+				<li><strong><em>Eldritch Blast (Cantrip).</em></strong> <em>Ranged Spell Attack:</em> +6 to hit, range 120 ft., one creature. <em>Hit:</em> 9 (1d10 + 4) force damage.</li>
+				<li><strong><em>Unarmed Strike.</em></strong> <em>Melee Weapon Attack:</em> +5 to hit, reach 5 ft., one target. <em>Hit:</em> 4 bludgeoning damage.</li>
+			</ul>
+			<h4 style="margin-top:10px">Reactions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Hellish Rebuke (1st-Level Spell; 2/Day).</em></strong> When a creature Thalamra can see within 60 feet damages her, that creature makes a DC 14 Dexterity saving throw, taking 16 (3d10) fire damage on a failure, or half as much damage on a success.</li>
+			</ul>
+			<p><em>Source: Baldur’s Gate: Descent into Avernus, p. 38</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">humanoid (human)</set>
+			<set name="alignment">lawful evil</set>
+			<set name="ac">10</set>
+			<set name="hp">78 (12d8 + 24)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">17</set>
+			<set name="dexterity">10</set>
+			<set name="constitution">15</set>
+			<set name="intelligence">13</set>
+			<set name="wisdom">16</set>
+			<set name="charisma">18</set>
+			<set name="skills">Deception +6, Insight +5, Intimidation +6, Religion +3</set>
+			<set name="senses">passive Perception 13</set>
+			<set name="languages">Common, Infernal</set>
+			<set name="challenge">4</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Fiendish Flesh Golem" type="Information" source="Baldur’s Gate: Descent into Avernus" id="ID_WOTC_BGDIA_INFORMATION_FIENDISH_FLESH_GOLEM_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Large construct, unaligned</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 12 (natural armor)</li>
+				<li><strong>Hit Points</strong> 210 (20d10 + 100)</li>
+				<li><strong>Speed</strong> 30 ft., fly 30 ft. (hover)</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>20 (+5)</td><td>9 (-1)</td><td>20 (+5)</td><td>7 (-2)</td><td>10 (+0)</td><td>5 (-3)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Damage Resistances</strong> cold, fire</li>
+				<li><strong>Damage Immunities</strong> lightning, poison; bludgeoning, piercing, and slashing from nonmagical attacks that aren’t adamantine or silvered</li>
+				<li><strong>Condition Immunities</strong> charmed, exhaustion, frightened, paralyzed, petrified, poisoned</li>
+				<li><strong>Senses</strong> darkvision 60 ft., passive Perception 10</li>
+				<li><strong>Languages</strong> understands the languages of its creator but can’t speak</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 8 (3,900 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +3</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Berserk.</em></strong> Whenever the golem starts its turn with 100 hit points or fewer, roll a d6. On a 6, the golem goes berserk. On each of its turns while berserk, the golem attacks the nearest creature it can see. If no creature is near enough to move to and attack, the golem attacks an object, with preference for an object smaller than itself. Once the golem goes berserk, it continues to do so until it is destroyed or regains all its hit points. If the golem’s creator is within 60 feet of the berserk golem, the creator can try to calm it by speaking firmly and persuasively. The golem must be able to hear its creator, who must take an action to make a DC 15 Charisma (Persuasion) check. If the check succeeds, the golem ceases being berserk. If it takes damage while still at 100 hit points or fewer, the golem might go berserk again.</li>
+				<li><strong><em>Immutable Form.</em></strong> The golem is immune to any spell or effect that would alter its form.</li>
+				<li><strong><em>Lightning Absorption.</em></strong> Whenever the golem is subjected to lightning damage, it takes no damage and instead regains a number of hit points equal to the lightning damage dealt.</li>
+				<li><strong><em>Magic Resistance.</em></strong> The golem has advantage on saving throws against spells and other magical effects.</li>
+				<li><strong><em>Magic Weapons.</em></strong> The golem’s weapon attacks are magical.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> The golem makes two slam attacks.</li>
+				<li><strong><em>Slam.</em></strong> <em>Melee Weapon Attack:</em> +8 to hit, reach 5 ft., one target. <em>Hit:</em> 16 (2d10 + 5) bludgeoning damage.</li>
+			</ul>
+			<p><em>Source: Baldur’s Gate: Descent into Avernus, p. 236</em></p>
+		</description>
+		<setters>
+			<set name="size">Large</set>
+			<set name="type">construct</set>
+			<set name="alignment">unaligned</set>
+			<set name="ac">12 (natural armor)</set>
+			<set name="hp">210 (20d10 + 100)</set>
+			<set name="speed">30 ft., fly 30 ft. (hover)</set>
+			<set name="strength">20</set>
+			<set name="dexterity">9</set>
+			<set name="constitution">20</set>
+			<set name="intelligence">7</set>
+			<set name="wisdom">10</set>
+			<set name="charisma">5</set>
+			<set name="resistances">cold, fire</set>
+			<set name="immunities">lightning, poison; bludgeoning, piercing, and slashing from nonmagical attacks that aren’t adamantine or silvered</set>
+			<set name="conditionImmunities">charmed, exhaustion, frightened, paralyzed, petrified, poisoned</set>
+			<set name="senses">darkvision 60 ft., passive Perception 10</set>
+			<set name="languages">understands the languages of its creator but can’t speak</set>
+			<set name="challenge">8</set>
+			<set name="proficiency">3</set>
+		</setters>
+	</element>
+
+	<element name="Fist of Bane" type="Information" source="Baldur’s Gate: Descent into Avernus" id="ID_WOTC_BGDIA_INFORMATION_FIST_OF_BANE_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium humanoid (human), lawful evil</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 18 (chain mail, shield)</li>
+				<li><strong>Hit Points</strong> 22 (4d8 + 4)</li>
+				<li><strong>Speed</strong> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>16 (+3)</td><td>11 (+0)</td><td>13 (+1)</td><td>10 (+0)</td><td>12 (+1)</td><td>11 (+0)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Condition Immunities</strong> frightened</li>
+				<li><strong>Senses</strong> passive Perception 11</li>
+				<li><strong>Languages</strong> Common Ic</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 1/2 (100 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Tactical Discipline.</em></strong> The fist of Bane has advantage on all ability checks and saving throws made during combat.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Mace.</em></strong> <em>Melee Weapon Attack:</em> +5 to hit, reach 5 ft., one target. sae <em>Hit:</em> 6 (1d6 + 3) bludgeoning damage.</li>
+				<li><strong><em>Longbow.</em></strong> <em>Ranged Weapon Attack:</em> +2 to hit, range 150/600 ft.,: one target. <em>Hit:</em> 4 (1d8) piercing damage.</li>
+			</ul>
+			<p><em>Source: Baldur’s Gate: Descent into Avernus, p. 232</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">humanoid (human)</set>
+			<set name="alignment">lawful evil</set>
+			<set name="ac">18 (chain mail, shield)</set>
+			<set name="hp">22 (4d8 + 4)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">16</set>
+			<set name="dexterity">11</set>
+			<set name="constitution">13</set>
+			<set name="intelligence">10</set>
+			<set name="wisdom">12</set>
+			<set name="charisma">11</set>
+			<set name="conditionImmunities">frightened</set>
+			<set name="senses">passive Perception 11</set>
+			<set name="languages">Common Ic</set>
+			<set name="challenge">1/2</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Gideon Lightward" type="Information" source="Baldur’s Gate: Descent into Avernus" id="ID_WOTC_BGDIA_INFORMATION_GIDEON_LIGHTWARD_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium undead, lawful evil</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 11</li>
+				<li><strong>Hit Points</strong> 136 (16d8 + 64)</li>
+				<li><strong>Speed</strong> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>18 (+4)</td><td>13 (+1)</td><td>18 (+4)</td><td>10 (+0)</td><td>18 (+4)</td><td>13 (+1)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Saving Throws</strong> Dex +4, Con +7, Wis +7</li>
+				<li><strong>Skills</strong> Insight +7, Religion +6</li>
+				<li><strong>Damage Vulnerabilities</strong> radiant</li>
+				<li><strong>Damage Resistances</strong> bludgeoning, piercing, and slashing damage from nonmagical attacks</li>
+				<li><strong>Damage Immunities</strong> necrotic, poison</li>
+				<li><strong>Condition Immunities</strong> exhaustion, paralyzed, poisoned</li>
+				<li><strong>Senses</strong> darkvision 60 ft., passive Perception 14</li>
+				<li><strong>Languages</strong> Common</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 6 (2,300 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +3</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Regeneration.</em></strong> Gideon regains 10 hit points at the start of each of his turns. If he takes radiant damage, this trait doesn’t function at the start of his next turn. Gideon is destroyed only if he starts his turn with 0 hit points and doesn’t regenerate.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> Gideon attacks twice with his fists.</li>
+				<li><strong><em>Fist.</em></strong> <em>Melee Weapon Attack:</em> +7 to hit, reach 5 ft., one target. <em>Hit:</em> 11 (2d6 + 4) bludgeoning damage.</li>
+				<li><strong><em>Withering Gaze.</em></strong> Gideon targets one creature he can see within 60 feet of him. The target must make a DC 15 Constitution saving throw, taking 22 (4d10) necrotic damage on a failed save, or half as much damage on a successful one.</li>
+			</ul>
+			<p><em>Source: Baldur’s Gate: Descent into Avernus, p. 65</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">undead</set>
+			<set name="alignment">lawful evil</set>
+			<set name="ac">11</set>
+			<set name="hp">136 (16d8 + 64)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">18</set>
+			<set name="dexterity">13</set>
+			<set name="constitution">18</set>
+			<set name="intelligence">10</set>
+			<set name="wisdom">18</set>
+			<set name="charisma">13</set>
+			<set name="saves">Dex +4, Con +7, Wis +7</set>
+			<set name="skills">Insight +7, Religion +6</set>
+			<set name="vulnerabilities">radiant</set>
+			<set name="resistances">bludgeoning, piercing, and slashing damage from nonmagical attacks</set>
+			<set name="immunities">necrotic, poison</set>
+			<set name="conditionImmunities">exhaustion, paralyzed, poisoned</set>
+			<set name="senses">darkvision 60 ft., passive Perception 14</set>
+			<set name="languages">Common</set>
+			<set name="challenge">6</set>
+			<set name="proficiency">3</set>
+		</setters>
+	</element>
+
+	<element name="Hellwasp" type="Information" source="Baldur’s Gate: Descent into Avernus" id="ID_WOTC_BGDIA_INFORMATION_HELLWASP_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Large fiend, lawful evil</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 19 (natural armor)</li>
+				<li><strong>Hit Points</strong> 52 (8d10 + 8)</li>
+				<li><strong>Speed</strong> 10 ft., fly 60 ft. (hover)</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>18 (+4)</td><td>15 (+2)</td><td>12 (+1)</td><td>10 (+0)</td><td>10 (+0)</td><td>7 (-2)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Saving Throws</strong> Dex +5, Wis +3</li>
+				<li><strong>Damage Vulnerabilities</strong> cold</li>
+				<li><strong>Damage Immunities</strong> fire</li>
+				<li><strong>Senses</strong> darkvision 60 ft., passive Perception 10</li>
+				<li><strong>Languages</strong> Infernal, telepathy 300 ft. (with other hellwasps only)</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 5 (1,800 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +3</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Magic Weapons.</em></strong> The hellwasp’s weapon attacks are magical.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> The hellwasp makes two attacks: one with its sting and one with its sword talons.</li>
+				<li><strong><em>Sting.</em></strong> <em>Melee Weapon Attack:</em> +7 to hit, reach 5 ft., one creature. <em>Hit:</em> 8 (1d8 + 4) piercing damage plus 7 (2d6) fire damage, and the target must succeed on a DC 12 Constitution saving throw or be poisoned for 1 minute. While poisoned in this way, the target is also paralyzed. The target can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success.</li>
+				<li><strong><em>Sword Talons.</em></strong> <em>Melee Weapon Attack:</em> +7 to hit, reach 5 ft., one target. <em>Hit:</em> 11 (2d6 + 4) piercing damage.</li>
+			</ul>
+			<p><em>Source: Baldur’s Gate: Descent into Avernus, p. 236</em></p>
+		</description>
+		<setters>
+			<set name="size">Large</set>
+			<set name="type">fiend</set>
+			<set name="alignment">lawful evil</set>
+			<set name="ac">19 (natural armor)</set>
+			<set name="hp">52 (8d10 + 8)</set>
+			<set name="speed">10 ft., fly 60 ft. (hover)</set>
+			<set name="strength">18</set>
+			<set name="dexterity">15</set>
+			<set name="constitution">12</set>
+			<set name="intelligence">10</set>
+			<set name="wisdom">10</set>
+			<set name="charisma">7</set>
+			<set name="saves">Dex +5, Wis +3</set>
+			<set name="vulnerabilities">cold</set>
+			<set name="immunities">fire</set>
+			<set name="senses">darkvision 60 ft., passive Perception 10</set>
+			<set name="languages">Infernal, telepathy 300 ft. (with other hellwasps only)</set>
+			<set name="challenge">5</set>
+			<set name="proficiency">3</set>
+		</setters>
+	</element>
+
+	<element name="Hollyphant" type="Information" source="Baldur’s Gate: Descent into Avernus" id="ID_WOTC_BGDIA_INFORMATION_HOLLYPHANT_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Small celestial, lawful good</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 18 (natural armor)</li>
+				<li><strong>Hit Points</strong> 36 (8d6 + 8)</li>
+				<li><strong>Speed</strong> 20 ft., fly 120 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>10 (+0)</td><td>11 (+0)</td><td>12 (+1)</td><td>16 (+3)</td><td>19 (+4)</td><td>16 (+3)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Saving Throws</strong> Dex +3, Con +4, Cha +6</li>
+				<li><strong>Damage Resistances</strong> bludgeoning, piercing, and slashing that is nonmagical</li>
+				<li><strong>Damage Immunities</strong> poison</li>
+				<li><strong>Condition Immunities</strong> poisoned</li>
+				<li><strong>Senses</strong> passive Perception 14</li>
+				<li><strong>Languages</strong> Celestial, telepathy 120 ft.</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 5 (1,800 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +3</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Aura of Invulnerability.</em></strong> While the hollyphant lives, an invisible sphere with a 10-foot radius surrounds it. Spells of 5th level or lower cast from outside the sphere can’t affect creatures or objects inside it, whatever slot is used: they can target something inside but have no effect on it, and the sphere is left out of any area they affect. The hollyphant can use an action to suppress the aura until its concentration ends (as if concentrating on a spell).</li>
+				<li><strong><em>Innate Spellcasting.</em></strong> The hollyphant’s innate spellcasting ability is Wisdom (spell save DC 15). It can innately cast the following spells, requiring no material components:</li>
+				<li style="margin-left:1em">At will: <em>light</em></li>
+				<li style="margin-left:1em">2/day each: <em>bless, cure wounds, protection from evil and good</em></li>
+				<li style="margin-left:1em">1/day each: <em>banishment, heal, raise dead, shapechange (into a golden-furred mammoth with feathered wings and a flying speed of 120 ft.), teleport (with no chance of error)</em></li>
+				<li><strong><em>Magic Weapons.</em></strong> The hollyphant’s weapon attacks are magical.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Tusks.</em></strong> <em>Melee Weapon Attack:</em> +3 to hit, reach 5 ft., one target. <em>Hit:</em> 3 (1d6) piercing damage.</li>
+				<li><strong><em>Trumpet (3/Day).</em></strong> The hollyphant trumpets loudly enough to be heard 600 feet away and creates a 30-foot cone of energy with one of these effects of its choice: <strong>Trumpet of Blasting.</strong> Each creature in the cone makes a DC 14 Constitution saving throw. On a failure, it takes 17 (5d6) thunder damage and is deafened for 1 minute. On a success, it takes half the damage only. Nonmagical objects there that aren’t being held or worn take 35 (10d6) thunder damage. <strong>Trumpet of Sparkles.</strong> Each creature in the cone makes a DC 14 Constitution saving throw, taking 22 (4d8 + 4) radiant damage on a failure, or half as much damage on a success. Evil creatures have disadvantage on the save. Good creatures take no damage.</li>
+			</ul>
+			<p><em>Source: Baldur’s Gate: Descent into Avernus, p. 237</em></p>
+		</description>
+		<setters>
+			<set name="size">Small</set>
+			<set name="type">celestial</set>
+			<set name="alignment">lawful good</set>
+			<set name="ac">18 (natural armor)</set>
+			<set name="hp">36 (8d6 + 8)</set>
+			<set name="speed">20 ft., fly 120 ft.</set>
+			<set name="strength">10</set>
+			<set name="dexterity">11</set>
+			<set name="constitution">12</set>
+			<set name="intelligence">16</set>
+			<set name="wisdom">19</set>
+			<set name="charisma">16</set>
+			<set name="saves">Dex +3, Con +4, Cha +6</set>
+			<set name="resistances">bludgeoning, piercing, and slashing that is nonmagical</set>
+			<set name="immunities">poison</set>
+			<set name="conditionImmunities">poisoned</set>
+			<set name="senses">passive Perception 14</set>
+			<set name="languages">Celestial, telepathy 120 ft.</set>
+			<set name="challenge">5</set>
+			<set name="proficiency">3</set>
+		</setters>
+	</element>
+
+	<element name="Iron Consul" type="Information" source="Baldur’s Gate: Descent into Avernus" id="ID_WOTC_BGDIA_INFORMATION_IRON_CONSUL_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium humanoid (human), lawful evil</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 16 (chain mail)</li>
+				<li><strong>Hit Points</strong> 45 (6d8 + 18)</li>
+				<li><strong>Speed</strong> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>17 (+3)</td><td>11 (+0)</td><td>16 (+3)</td><td>12 (+1)</td><td>15 (+2)</td><td>16 (+3)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Saving Throws</strong> Wis +4</li>
+				<li><strong>Skills</strong> Intimidation +5, Perception +4</li>
+				<li><strong>Condition Immunities</strong> frightened</li>
+				<li><strong>Senses</strong> passive Perception 14</li>
+				<li><strong>Languages</strong> Common</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 2 (450 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Tactical Discipline.</em></strong> The iron consul has advantage on all ability checks and saving throws made during combat.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> The iron consul makes one attack with its spear and can use its Voice of Command ability.</li>
+				<li><strong><em>Spear.</em></strong> <em>Melee or Ranged Weapon Attack:</em> +5 to hit, reach 5 ft. or range 20/60 ft., one target. <em>Hit:</em> 6 (1d6 + 3) piercing damage, or 7 (1d8 + 3) piercing damage when used with two hands to make a melee attack.</li>
+				<li><strong><em>Voice of Command.</em></strong> Up to two allies within 90 feet that can hear the iron consul can each use their reaction at once to make one melee attack.</li>
+			</ul>
+			<p><em>Source: Baldur’s Gate: Descent into Avernus, p. 232</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">humanoid (human)</set>
+			<set name="alignment">lawful evil</set>
+			<set name="ac">16 (chain mail)</set>
+			<set name="hp">45 (6d8 + 18)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">17</set>
+			<set name="dexterity">11</set>
+			<set name="constitution">16</set>
+			<set name="intelligence">12</set>
+			<set name="wisdom">15</set>
+			<set name="charisma">16</set>
+			<set name="saves">Wis +4</set>
+			<set name="skills">Intimidation +5, Perception +4</set>
+			<set name="conditionImmunities">frightened</set>
+			<set name="senses">passive Perception 14</set>
+			<set name="languages">Common</set>
+			<set name="challenge">2</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Kostchtchie" type="Information" source="Baldur’s Gate: Descent into Avernus" id="ID_WOTC_BGDIA_INFORMATION_KOSTCHTCHIE_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Large fiend (demon), chaotic evil</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 16 (natural armor)</li>
+				<li><strong>Hit Points</strong> 243 (18d10 + 144)</li>
+				<li><strong>Speed</strong> 40 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>30 (+10)</td><td>12 (+1)</td><td>27 (+8)</td><td>18 (+4)</td><td>22 (+6)</td><td>19 (+4)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Saving Throws</strong> Dex +9, Con +16, Wis +14</li>
+				<li><strong>Skills</strong> Intimidation +12, Perception +14, Survival +14</li>
+				<li><strong>Damage Resistances</strong> fire, lightning</li>
+				<li><strong>Damage Immunities</strong> cold, poison; bludgeoning, piercing, and slashing damage that is nonmagical</li>
+				<li><strong>Condition Immunities</strong> charmed, frightened, poisoned</li>
+				<li><strong>Senses</strong> truesight 120 ft., passive Perception 24</li>
+				<li><strong>Languages</strong> Abyssal, Giant, telepathy 120 ft.</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 25 (75,000 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +8</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Legendary Resistance (3/Day).</em></strong> If Kostchtchie fails a saving throw, he can choose to succeed instead.</li>
+				<li><strong><em>Magic Resistance.</em></strong> Kostchtchie has advantage on saving throws against spells and other magical effects.</li>
+				<li><strong><em>Innate Spellcasting.</em></strong> Kostchtchie’s innate spellcasting ability is Charisma (spell save DC 20). He can innately cast the following spells, requiring no material components:</li>
+				<li style="margin-left:1em">At will: <em>command, darkness</em></li>
+				<li style="margin-left:1em">1/day each: <em>dispel evil and good, gate, harm, telekinesis, teleport, wind walk</em></li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> Kostchtchie makes two melee attacks, only one of which can be a bite attack.</li>
+				<li><strong><em>Bite.</em></strong> <em>Melee Weapon Attack:</em> +18 to hit, reach 5 ft., one creature. <em>Hit:</em> 13 (1d6 + 10) piercing damage.</li>
+				<li><strong><em>Matalotok (Warhammer).</em></strong> <em>Melee Weapon Attack:</em> +18 to hit, reach 10 ft., one target. <em>Hit:</em> 19 (2d8 + 10) bludgeoning damage, or 21 (2d10 + 10) bludgeoning damage when used with two hands. Each creature within 30 feet of the weapon takes 10 (3d6) cold damage.</li>
+			</ul>
+			<h4 style="margin-top:10px">Legendary Actions</h4>
+			<p>Kostchtchie can take 3 legendary actions, choosing from the options below. Only one legendary action option can be used at a time and only at the end of another creature’s turn. Kostchtchie regains spent legendary actions at the start of his turn.</p>
+			<ul class="unstyled">
+				<li><strong><em>Attack.</em></strong> Kostchtchie makes one melee weapon attack.</li>
+				<li><strong><em>Charge.</em></strong> Kostchtchie moves up to his speed.</li>
+				<li><strong><em>Curse (Costs 2 Actions).</em></strong> One creature Kostchtchie can see within 60 feet has vulnerability to all damage dealt by Kostchtchie until the end of Kostchtchie’s next turn.</li>
+			</ul>
+			<p><em>Source: Baldur’s Gate: Descent into Avernus, p. 105</em></p>
+		</description>
+		<setters>
+			<set name="size">Large</set>
+			<set name="type">fiend (demon)</set>
+			<set name="alignment">chaotic evil</set>
+			<set name="ac">16 (natural armor)</set>
+			<set name="hp">243 (18d10 + 144)</set>
+			<set name="speed">40 ft.</set>
+			<set name="strength">30</set>
+			<set name="dexterity">12</set>
+			<set name="constitution">27</set>
+			<set name="intelligence">18</set>
+			<set name="wisdom">22</set>
+			<set name="charisma">19</set>
+			<set name="saves">Dex +9, Con +16, Wis +14</set>
+			<set name="skills">Intimidation +12, Perception +14, Survival +14</set>
+			<set name="resistances">fire, lightning</set>
+			<set name="immunities">cold, poison; bludgeoning, piercing, and slashing damage that is nonmagical</set>
+			<set name="conditionImmunities">charmed, frightened, poisoned</set>
+			<set name="senses">truesight 120 ft., passive Perception 24</set>
+			<set name="languages">Abyssal, Giant, telepathy 120 ft.</set>
+			<set name="challenge">25</set>
+			<set name="proficiency">8</set>
+		</setters>
+	</element>
+
+	<element name="Krull" type="Information" source="Baldur’s Gate: Descent into Avernus" id="ID_WOTC_BGDIA_INFORMATION_KRULL_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium humanoid (tortle), lawful evil</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 17 (natural armor)</li>
+				<li><strong>Hit Points</strong> 117 (18d8 + 36)</li>
+				<li><strong>Speed</strong> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>20 (+5)</td><td>14 (+2)</td><td>15 (+2)</td><td>12 (+1)</td><td>20 (+5)</td><td>12 (+1)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Saving Throws</strong> Wis +8, Cha +4</li>
+				<li><strong>Skills</strong> Arcana +4, Medicine +8, Nature +4, Survival +8</li>
+				<li><strong>Senses</strong> passive Perception 15</li>
+				<li><strong>Languages</strong> Aquan, Common, Draconic</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 6 (2,300 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +3</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Hold Breath.</em></strong> Krull can hold his breath for 1 hour.</li>
+				<li><strong><em>Inescapable Destruction.</em></strong> Necrotic damage dealt by Krull’s spells ignores resistance to necrotic damage.</li>
+				<li><strong><em>Spellcasting.</em></strong> Krull is a 14th-level spellcaster. His spellcasting ability is Wisdom (spell save DC 16, +8 to hit with spell attacks). He has the following cleric spells prepared:</li>
+				<li style="margin-left:1em">Cantrips (at will): <em>chill touch, mending, resistance, sacred flame, spare the dying, thaumaturgy</em></li>
+				<li style="margin-left:1em">1st level (4 slots): <em>cure wounds, detect evil and good, false life, inflict wounds, ray of sickness</em></li>
+				<li style="margin-left:1em">2nd level (3 slots): <em>blindness/deafness, gentle repose, hold person, ray of enfeeblement, spiritual weapon</em></li>
+				<li style="margin-left:1em">3rd level (3 slots): <em>animate dead, magic circle, speak with dead, spirit guardians, vampiric touch</em></li>
+				<li style="margin-left:1em">4th level (3 slots): <em>banishment, blight, death ward, divination, locate creature</em></li>
+				<li style="margin-left:1em">5th level (2 slots): <em>antilife shell, cloudkill, contagion, greater restoration</em></li>
+				<li style="margin-left:1em">6th level (1 slot): <em>create undead, true seeing</em></li>
+				<li style="margin-left:1em">7th level (1 slot): <em>divine word, regenerate</em></li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Claws.</em></strong> <em>Melee Weapon Attack:</em> +8 to hit, reach 5 ft., one target. <em>Hit:</em> 7 (1d4 + 5) piercing damage.</li>
+				<li><strong><em>+1 Maul.</em></strong> <em>Melee Weapon Attack:</em> +9 to hit, reach 5 ft., one target. <em>Hit:</em> 13 (2d6 + 6) bludgeoning damage plus 9 (2d8) necrotic damage.</li>
+				<li><strong><em>Shell Defense.</em></strong> Krull withdraws into his shell. Until he emerges as a bonus action, he gains +4 AC and advantage on Strength and Constitution saves. While in his shell, he is prone, his speed is 0 and can’t increase, he has disadvantage on Dexterity saves, he can’t take reactions, and the only action he can take is to emerge.</li>
+			</ul>
+			<p><em>Source: Baldur’s Gate: Descent into Avernus, p. 110</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">humanoid (tortle)</set>
+			<set name="alignment">lawful evil</set>
+			<set name="ac">17 (natural armor)</set>
+			<set name="hp">117 (18d8 + 36)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">20</set>
+			<set name="dexterity">14</set>
+			<set name="constitution">15</set>
+			<set name="intelligence">12</set>
+			<set name="wisdom">20</set>
+			<set name="charisma">12</set>
+			<set name="saves">Wis +8, Cha +4</set>
+			<set name="skills">Arcana +4, Medicine +8, Nature +4, Survival +8</set>
+			<set name="senses">passive Perception 15</set>
+			<set name="languages">Aquan, Common, Draconic</set>
+			<set name="challenge">6</set>
+			<set name="proficiency">3</set>
+		</setters>
+	</element>
+
+	<element name="Liara Portyr" type="Information" source="Baldur’s Gate: Descent into Avernus" id="ID_WOTC_BGDIA_INFORMATION_LIARA_PORTYR_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium humanoid (human), lawful evil</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 15 (studded leather, shield)</li>
+				<li><strong>Hit Points</strong> 84 (13d8 + 26)</li>
+				<li><strong>Speed</strong> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>16 (+3)</td><td>12 (+1)</td><td>15 (+2)</td><td>14 (+2)</td><td>14 (+2)</td><td>16 (+3)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Saving Throws</strong> Con +4, Wis +4</li>
+				<li><strong>Skills</strong> Athletics +5, Deception +5, Insight +4, Intimidation +5</li>
+				<li><strong>Senses</strong> passive Perception 12</li>
+				<li><strong>Languages</strong> Common, Draconic, Dwarvish</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 4 (1,100 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Brave.</em></strong> Liara has advantage on saving throws against being frightened.</li>
+				<li><strong><em>Flaming Fury.</em></strong> Once per turn, when Liara hits a creature with a melee weapon, she can deal an extra 10 (3d6) fire damage to it.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> Liara makes three melee attacks.</li>
+				<li><strong><em>Battleaxe.</em></strong> <em>Melee Weapon Attack:</em> +5 to hit, reach 5 ft., one target. <em>Hit:</em> 7 (1d8 + 3) slashing damage, or 8 (1d10 + 3) slashing damage when used with two hands.</li>
+				<li><strong><em>Heavy Crossbow.</em></strong> <em>Ranged Weapon Attack:</em> +3 to hit, range 100/400 ft., one target. <em>Hit:</em> 6 (1d10 + 1) piercing damage.</li>
+			</ul>
+			<p><em>Source: Baldur’s Gate: Descent into Avernus, p. 43</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">humanoid (human)</set>
+			<set name="alignment">lawful evil</set>
+			<set name="ac">15 (studded leather, shield)</set>
+			<set name="hp">84 (13d8 + 26)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">16</set>
+			<set name="dexterity">12</set>
+			<set name="constitution">15</set>
+			<set name="intelligence">14</set>
+			<set name="wisdom">14</set>
+			<set name="charisma">16</set>
+			<set name="saves">Con +4, Wis +4</set>
+			<set name="skills">Athletics +5, Deception +5, Insight +4, Intimidation +5</set>
+			<set name="senses">passive Perception 12</set>
+			<set name="languages">Common, Draconic, Dwarvish</set>
+			<set name="challenge">4</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Mahadi the Rakshasa" type="Information" source="Baldur’s Gate: Descent into Avernus" id="ID_WOTC_BGDIA_INFORMATION_MAHADI_THE_RAKSHASA_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium fiend, lawful evil</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 17 (natural armor)</li>
+				<li><strong>Hit Points</strong> 195 (23d8 + 92)</li>
+				<li><strong>Speed</strong> 40 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>14 (+2)</td><td>18 (+4)</td><td>18 (+4)</td><td>14 (+2)</td><td>18 (+4)</td><td>20 (+5)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Saving Throws</strong> Wis +9, Cha +10</li>
+				<li><strong>Skills</strong> Arcana +7, Deception +10, Insight +9, Perception +9</li>
+				<li><strong>Damage Vulnerabilities</strong> piercing from magic weapons wielded by good creatures</li>
+				<li><strong>Damage Immunities</strong> bludgeoning, piercing, and slashing from nonmagical attacks</li>
+				<li><strong>Senses</strong> darkvision 120 ft., passive Perception 19</li>
+				<li><strong>Languages</strong> Common, Infernal; can read all writing</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 14 (11,500 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +5</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Limited Magic Immunity.</em></strong> Mahadi can’t be affected or detected by spells of 6th level or lower unless he wishes to be. He has advantage on saving throws against all other spells and magical effects.</li>
+				<li><strong><em>Innate Spellcasting.</em></strong> Mahadi’s innate spellcasting ability is Charisma (spell save DC 18, +9 to hit with spell attacks). He can innately cast the following spells, requiring no material components:</li>
+				<li style="margin-left:1em">At will: <em>detect thoughts, disguise self, mage hand, minor illusion</em></li>
+				<li style="margin-left:1em">3/day each: <em>charm person, detect magic, dispel magic, hellish rebuke, invisibility, major image, speak with dead, suggestion</em></li>
+				<li style="margin-left:1em">1/day each: <em>banishment, demiplane, dominate person, fly, forcecage, geas, plane shift, true seeing</em></li>
+				<li><strong><em>Magic Weapons.</em></strong> Mahadi’s weapon attacks are magical.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> Mahadi makes four claw attacks.</li>
+				<li><strong><em>Claw.</em></strong> <em>Melee Weapon Attack:</em> +7 to hit, reach 5 ft., one target. <em>Hit:</em> 9 (2d6 + 2) slashing damage, and the target is cursed if it’s a creature. The curse takes effect whenever the target takes a short or long rest, filling the target’s thoughts with horrible images and dreams. The cursed target gains no benefit from finishing a short or long rest. The curse lasts until it is lifted by a <em>remove curse</em> spell or similar magic.</li>
+				<li><strong><em>Summon Erinyes (1/Day).</em></strong> Mahadi summons Ilzabet, an <strong>erinyes</strong> bound to him by contract, in an unoccupied space within 60 feet. She acts as his ally, can’t summon other devils, and stays for 10 minutes or until he dismisses her as an action. If she dies, Mahadi loses this action option.</li>
+			</ul>
+			<p><em>Source: Baldur’s Gate: Descent into Avernus, p. 127</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">fiend</set>
+			<set name="alignment">lawful evil</set>
+			<set name="ac">17 (natural armor)</set>
+			<set name="hp">195 (23d8 + 92)</set>
+			<set name="speed">40 ft.</set>
+			<set name="strength">14</set>
+			<set name="dexterity">18</set>
+			<set name="constitution">18</set>
+			<set name="intelligence">14</set>
+			<set name="wisdom">18</set>
+			<set name="charisma">20</set>
+			<set name="saves">Wis +9, Cha +10</set>
+			<set name="skills">Arcana +7, Deception +10, Insight +9, Perception +9</set>
+			<set name="vulnerabilities">piercing from magic weapons wielded by good creatures</set>
+			<set name="immunities">bludgeoning, piercing, and slashing from nonmagical attacks</set>
+			<set name="senses">darkvision 120 ft., passive Perception 19</set>
+			<set name="languages">Common, Infernal; can read all writing</set>
+			<set name="challenge">14</set>
+			<set name="proficiency">5</set>
+		</setters>
+	</element>
+
+	<element name="Master of Souls" type="Information" source="Baldur’s Gate: Descent into Avernus" id="ID_WOTC_BGDIA_INFORMATION_MASTER_OF_SOULS_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium humanoid (human), neutral evil</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 12</li>
+				<li><strong>Hit Points</strong> 45 (6d8 + 18)</li>
+				<li><strong>Speed</strong> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>10 (+0)</td><td>14 (+2)</td><td>17 (+3)</td><td>19 (+4)</td><td>14 (+2)</td><td>13 (+1)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Saving Throws</strong> Wis +4</li>
+				<li><strong>Skills</strong> Arcana +6, Religion +6</li>
+				<li><strong>Senses</strong> passive Perception 12</li>
+				<li><strong>Languages</strong> Abyssal, Common, Infernal</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 4 (1,100 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Grave Magic.</em></strong> When the master of souls cast a spell that deals damage, it can change the spell’s damage type to necrotic.</li>
+				<li><strong><em>Spellcasting.</em></strong> The master of souls is a 5th-level spellcaster. Its spellcasting ability is Intelligence (spell save DC 14, +6 to hit with spell attacks). It has the following wizard spells prepared:</li>
+				<li style="margin-left:1em">Cantrips (at will): <em>chill touch (see "Actions" below), mage hand, message, prestidigitation</em></li>
+				<li style="margin-left:1em">1st level (4 slots): <em>burning hands, detect magic, ray of sickness (see "Actions" below), shield</em></li>
+				<li style="margin-left:1em">2nd level (3 slots): <em>darkness, misty step, scorching ray (see "Actions" below)</em></li>
+				<li style="margin-left:1em">3rd level (2 slots): <em>animate dead, fireball</em></li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> The master of souls attacks twice with its flail.</li>
+				<li><strong><em>Silvered Skull Flail.</em></strong> <em>Melee Weapon Attack:</em> +2 to hit, reach ft., one target. <em>Hit:</em> 4 (1d8) bludgeoning damage plus 14 (4d6) necrotic damage, and the target has disadvantage on all saving throws until the end of the master of souls’ next turn.</li>
+				<li><strong><em>Chill Touch (Cantrip).</em></strong> <em>Ranged Spell Attack:</em> +6 to hit, range 120 ft., one creature. <em>Hit:</em> 13 (2d8) necrotic damage. The target can’t regain hit points until the start of the master of souls’s next turn. If the target is undead, it also has disadvantage on attack rolls against the master of souls until then.</li>
+				<li><strong><em>Ray of Sickness (1st-Level Spell; Requires a Spell Slot).</em></strong> <em>Ranged Spell Attack:</em> +6 to hit, range 60 ft., one creature. <em>Hit:</em> 9 (2d8) poison damage. The target must succeed on a DC 14 Constitution saving throw or be poisoned until the end of the master of souls’s next turn. If the master of souls uses a spell slot of 2nd level or higher, the damage increases by 1d8 for each slot level above 1st.</li>
+				<li><strong><em>Scorching Ray (2nd-Level Spell; Requires a Spell Slot).</em></strong> <em>Ranged Spell Attack:</em> +6 to hit, range 120 ft., one target per ray (3 rays if a 2nd-level spell slot is used, 4 rays if a 3rd-level spell slot is used). <em>Hit:</em> 7 (2d6) fire damage. The damage is per ray.</li>
+			</ul>
+			<p><em>Source: Baldur’s Gate: Descent into Avernus, p. 234</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">humanoid (human)</set>
+			<set name="alignment">neutral evil</set>
+			<set name="ac">12</set>
+			<set name="hp">45 (6d8 + 18)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">10</set>
+			<set name="dexterity">14</set>
+			<set name="constitution">17</set>
+			<set name="intelligence">19</set>
+			<set name="wisdom">14</set>
+			<set name="charisma">13</set>
+			<set name="saves">Wis +4</set>
+			<set name="skills">Arcana +6, Religion +6</set>
+			<set name="senses">passive Perception 12</set>
+			<set name="languages">Abyssal, Common, Infernal</set>
+			<set name="challenge">4</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Mortlock Vanthampur" type="Information" source="Baldur’s Gate: Descent into Avernus" id="ID_WOTC_BGDIA_INFORMATION_MORTLOCK_VANTHAMPUR_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium humanoid (human), lawful evil</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 12</li>
+				<li><strong>Hit Points</strong> 90 (12d8 + 36)</li>
+				<li><strong>Speed</strong> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>18 (+4)</td><td>14 (+2)</td><td>17 (+3)</td><td>10 (+0)</td><td>12 (+1)</td><td>13 (+1)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Skills</strong> Athletics +6, Intimidation +5</li>
+				<li><strong>Senses</strong> passive Perception 11</li>
+				<li><strong>Languages</strong> Common</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 3 (700 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Indomitable (2/Day).</em></strong> Mortlock can reroll a saving throw that he fails. He must use the new roll.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> Mortlock makes two attacks with his greatclub.</li>
+				<li><strong><em>Greatclub.</em></strong> <em>Melee Weapon Attack:</em> +6 to hit, reach 5 ft., one target. <em>Hit:</em> 9 (2d4 + 4) bludgeoning damage, plus 5 (2d4) bludgeoning damage if Mortlock has taken any damage since his last turn.</li>
+				<li><strong><em>Heavy Crossbow.</em></strong> <em>Ranged Weapon Attack:</em> +4 to hit, range 100/400 ft., one target. <em>Hit:</em> 7 (1d10 + 2) piercing damage.</li>
+			</ul>
+			<p><em>Source: Baldur’s Gate: Descent into Avernus, p. 26</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">humanoid (human)</set>
+			<set name="alignment">lawful evil</set>
+			<set name="ac">12</set>
+			<set name="hp">90 (12d8 + 36)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">18</set>
+			<set name="dexterity">14</set>
+			<set name="constitution">17</set>
+			<set name="intelligence">10</set>
+			<set name="wisdom">12</set>
+			<set name="charisma">13</set>
+			<set name="skills">Athletics +6, Intimidation +5</set>
+			<set name="senses">passive Perception 11</set>
+			<set name="languages">Common</set>
+			<set name="challenge">3</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Necromite of Myrkul" type="Information" source="Baldur’s Gate: Descent into Avernus" id="ID_WOTC_BGDIA_INFORMATION_NECROMITE_OF_MYRKUL_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium humanoid (human), neutral evil</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 11</li>
+				<li><strong>Hit Points</strong> 13 (2d8 + 4)</li>
+				<li><strong>Speed</strong> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>10 (+0)</td><td>13 (+1)</td><td>15 (+2)</td><td>16 (+3)</td><td>11 (+0)</td><td>10 (+0)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Skills</strong> Arcana +5, Religion +5</li>
+				<li><strong>Senses</strong> passive Perception 10</li>
+				<li><strong>Languages</strong> Abyssal, Common, Infernal</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 1/2 (100 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Skull Flail.</em></strong> <em>Melee Weapon Attack:</em> +2 to hit, reach 5 ft., one target. <em>Hit:</em> 4 (1d8) bludgeoning damage.</li>
+				<li><strong><em>Claws of the Grave.</em></strong> <em>Ranged Spell Attack:</em> +5 to hit, range 90 ft., one target. <em>Hit:</em> 8 (2d4 + 3) necrotic damage.</li>
+			</ul>
+			<p><em>Source: Baldur’s Gate: Descent into Avernus, p. 234</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">humanoid (human)</set>
+			<set name="alignment">neutral evil</set>
+			<set name="ac">11</set>
+			<set name="hp">13 (2d8 + 4)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">10</set>
+			<set name="dexterity">13</set>
+			<set name="constitution">15</set>
+			<set name="intelligence">16</set>
+			<set name="wisdom">11</set>
+			<set name="charisma">10</set>
+			<set name="skills">Arcana +5, Religion +5</set>
+			<set name="senses">passive Perception 10</set>
+			<set name="languages">Abyssal, Common, Infernal</set>
+			<set name="challenge">1/2</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Night Blade" type="Information" source="Baldur’s Gate: Descent into Avernus" id="ID_WOTC_BGDIA_INFORMATION_NIGHT_BLADE_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium humanoid (human), chaotic evil</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 12</li>
+				<li><strong>Hit Points</strong> 11 (2d8 + 2)</li>
+				<li><strong>Speed</strong> 40 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>11 (+0)</td><td>15 (+2)</td><td>12 (+1)</td><td>10 (+0)</td><td>11 (+0)</td><td>14 (+2)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Skills</strong> Intimidation +4, Stealth +6</li>
+				<li><strong>Senses</strong> darkvision 60 ft., passive Perception 10</li>
+				<li><strong>Languages</strong> Common</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 1/4 (50 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Aura of Murder.</em></strong> While the night blade isn’t incapacitated, hostile creatures within 5 feet of it are vulnerable to piercing damage unless they resist it or are immune to it.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Dagger.</em></strong> <em>Melee or Ranged Weapon Attack:</em> +4 to hit, reach 5 ft. or range 20/60 ft., one target. <em>Hit:</em> 4 (1d4 + 2) piercing damage.</li>
+			</ul>
+			<p><em>Source: Baldur’s Gate: Descent into Avernus, p. 233</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">humanoid (human)</set>
+			<set name="alignment">chaotic evil</set>
+			<set name="ac">12</set>
+			<set name="hp">11 (2d8 + 2)</set>
+			<set name="speed">40 ft.</set>
+			<set name="strength">11</set>
+			<set name="dexterity">15</set>
+			<set name="constitution">12</set>
+			<set name="intelligence">10</set>
+			<set name="wisdom">11</set>
+			<set name="charisma">14</set>
+			<set name="skills">Intimidation +4, Stealth +6</set>
+			<set name="senses">darkvision 60 ft., passive Perception 10</set>
+			<set name="languages">Common</set>
+			<set name="challenge">1/4</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Nine-Fingers Keene" type="Information" source="Baldur’s Gate: Descent into Avernus" id="ID_WOTC_BGDIA_INFORMATION_NINE_FINGERS_KEENE_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium humanoid (human), neutral</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 15 (leather armor)</li>
+				<li><strong>Hit Points</strong> 84 (13d8 + 26)</li>
+				<li><strong>Speed</strong> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>12 (+1)</td><td>18 (+4)</td><td>14 (+2)</td><td>13 (+1)</td><td>17 (+3)</td><td>14 (+2)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Saving Throws</strong> Dex +7, Int +4</li>
+				<li><strong>Skills</strong> Acrobatics +10, Deception +5, Insight +6, Intimidation +5, Perception +6, Sleight of Hand +10, Stealth +10</li>
+				<li><strong>Senses</strong> passive Perception 16</li>
+				<li><strong>Languages</strong> Common, thieves’ cant</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 5 (1,800 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +3</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Cunning Action.</em></strong> On each of her turns in combat, Nine-Fingers can use a bonus action to take the Dash, Disengage, or Hide action.</li>
+				<li><strong><em>Dagger Thrower.</em></strong> Nine-Fingers adds double her proficiency bonus to the damage of her ranged attacks with daggers (already included in her attacks).</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> Nine-Fingers attacks three times with her daggers.</li>
+				<li><strong><em>Dagger.</em></strong> <em>Melee or Ranged Weapon Attack:</em> +7 to hit, reach 5 ft. or range 20/60 ft., one target. <em>Hit:</em> 6 (1d4 + 4) piercing damage, plus 6 piercing damage if it’s a ranged attack.</li>
+			</ul>
+			<h4 style="margin-top:10px">Reactions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Uncanny Dodge.</em></strong> Nine-Fingers halves the damage that she takes from an attack that hits her. She must be able to see the attacker.</li>
+			</ul>
+			<p><em>Source: Baldur’s Gate: Descent into Avernus, p. 170</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">humanoid (human)</set>
+			<set name="alignment">neutral</set>
+			<set name="ac">15 (leather armor)</set>
+			<set name="hp">84 (13d8 + 26)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">12</set>
+			<set name="dexterity">18</set>
+			<set name="constitution">14</set>
+			<set name="intelligence">13</set>
+			<set name="wisdom">17</set>
+			<set name="charisma">14</set>
+			<set name="saves">Dex +7, Int +4</set>
+			<set name="skills">Acrobatics +10, Deception +5, Insight +6, Intimidation +5, Perception +6, Sleight of Hand +10, Stealth +10</set>
+			<set name="senses">passive Perception 16</set>
+			<set name="languages">Common, thieves’ cant</set>
+			<set name="challenge">5</set>
+			<set name="proficiency">3</set>
+		</setters>
+	</element>
+
+	<element name="Reaper of Bhaal" type="Information" source="Baldur’s Gate: Descent into Avernus" id="ID_WOTC_BGDIA_INFORMATION_REAPER_OF_BHAAL_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium humanoid (human), chaotic evil</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 15</li>
+				<li><strong>Hit Points</strong> 27 (5d8 + 5)</li>
+				<li><strong>Speed</strong> 40 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>11 (+0)</td><td>20 (+5)</td><td>13 (+1)</td><td>15 (+2)</td><td>12 (+1)</td><td>16 (+3)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Skills</strong> Intimidation +5, Perception +3, Persuasion +5, Stealth +9</li>
+				<li><strong>Senses</strong> darkvision 60 ft., passive Perception 13</li>
+				<li><strong>Languages</strong> Common</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 2 (450 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Aura of Murder.</em></strong> While the reaper isn’t incapacitated, hostile creatures within 5 feet of it have vulnerability to piercing damage unless they have resistance or immunity to it.</li>
+				<li><strong><em>Innate Spellcasting.</em></strong> The reaper’s innate spellcasting ability is Charisma (spell save DC 13). It can innately cast the following spells, requiring no material components:</li>
+				<li><strong><em>Innate Spellcasting.</em></strong> The reaper’s innate spellcasting ability is Charisma (spell save DC 13). It can innately cast the following spells, requiring no material components:</li>
+				<li style="margin-left:1em">1/day each: <em>charm person, disguise self, sanctuary</em></li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> The reaper makes two dagger attacks and uses Shroud Self.</li>
+				<li><strong><em>Dagger.</em></strong> <em>Melee or Ranged Weapon Attack:</em> +7 to hit, reach 5 ft. or range 20/60 ft., one target. <em>Hit:</em> 7 (1d4 + 5) piercing damage.</li>
+				<li><strong><em>Shroud Self.</em></strong> The reaper magically turns invisible until the start of its next turn or until it makes an attack roll, makes a damage roll, or casts a spell.</li>
+			</ul>
+			<p><em>Source: Baldur’s Gate: Descent into Avernus, p. 233</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">humanoid (human)</set>
+			<set name="alignment">chaotic evil</set>
+			<set name="ac">15</set>
+			<set name="hp">27 (5d8 + 5)</set>
+			<set name="speed">40 ft.</set>
+			<set name="strength">11</set>
+			<set name="dexterity">20</set>
+			<set name="constitution">13</set>
+			<set name="intelligence">15</set>
+			<set name="wisdom">12</set>
+			<set name="charisma">16</set>
+			<set name="skills">Intimidation +5, Perception +3, Persuasion +5, Stealth +9</set>
+			<set name="senses">darkvision 60 ft., passive Perception 13</set>
+			<set name="languages">Common</set>
+			<set name="challenge">2</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Rilsa Rael" type="Information" source="Baldur’s Gate: Descent into Avernus" id="ID_WOTC_BGDIA_INFORMATION_RILSA_RAEL_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium humanoid (human), neutral</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 15 (leather armor)</li>
+				<li><strong>Hit Points</strong> 52 (8d8 + 16)</li>
+				<li><strong>Speed</strong> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>14 (+2)</td><td>18 (+4)</td><td>14 (+2)</td><td>10 (+0)</td><td>11 (+0)</td><td>15 (+2)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Saving Throws</strong> Dex +6, Wis +2</li>
+				<li><strong>Skills</strong> Acrobatics +6, Athletics +4, Deception +4, Perception +2, Sleight of Hand +6, Stealth +6</li>
+				<li><strong>Senses</strong> passive Perception 12</li>
+				<li><strong>Languages</strong> Common, thieves’ cant</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 3 (700 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Cunning Action.</em></strong> On each of her turns in combat, Rilsa can use a bonus action to take the Dash, Disengage, or Hide action.</li>
+				<li><strong><em>Focus.</em></strong> If Rilsa damages a creature with a weapon attack, she gains advantage on attack rolls against that target until the end of her next turn.</li>
+				<li><strong><em>Tactical Leadership.</em></strong> As a bonus action, Rilsa chooses one creature she can see within 30 feet that can hear her. It doesn’t provoke opportunity attacks until the end of its next turn.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> Rilsa makes three weapon attacks.</li>
+				<li><strong><em>Shortsword.</em></strong> <em>Melee Weapon Attack:</em> +6 to hit, reach 5 ft., one target. <em>Hit:</em> 7 (1d6 + 4) piercing damage.</li>
+				<li><strong><em>Dagger.</em></strong> <em>Melee or Ranged Weapon Attack:</em> +6 to hit, reach 5 ft. or range 20/60 ft., one target. <em>Hit:</em> 6 (1d4 + 4) piercing damage.</li>
+			</ul>
+			<p><em>Source: Baldur’s Gate: Descent into Avernus, p. 199</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">humanoid (human)</set>
+			<set name="alignment">neutral</set>
+			<set name="ac">15 (leather armor)</set>
+			<set name="hp">52 (8d8 + 16)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">14</set>
+			<set name="dexterity">18</set>
+			<set name="constitution">14</set>
+			<set name="intelligence">10</set>
+			<set name="wisdom">11</set>
+			<set name="charisma">15</set>
+			<set name="saves">Dex +6, Wis +2</set>
+			<set name="skills">Acrobatics +6, Athletics +4, Deception +4, Perception +2, Sleight of Hand +6, Stealth +6</set>
+			<set name="senses">passive Perception 12</set>
+			<set name="languages">Common, thieves’ cant</set>
+			<set name="challenge">3</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Skull Lasher of Myrkul" type="Information" source="Baldur’s Gate: Descent into Avernus" id="ID_WOTC_BGDIA_INFORMATION_SKULL_LASHER_OF_MYRKUL_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium humanoid (human), neutral evil</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 12</li>
+				<li><strong>Hit Points</strong> 32 (5d8 + 10)</li>
+				<li><strong>Speed</strong> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>10 (+0)</td><td>13 (+1)</td><td>15 (+2)</td><td>16 (+3)</td><td>11 (+0)</td><td>10 (+0)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Saving Throws</strong> Wis +3</li>
+				<li><strong>Skills</strong> Arcana +5, Religion +5</li>
+				<li><strong>Senses</strong> passive Perception 11</li>
+				<li><strong>Languages</strong> Abyssal, Common, Infernal</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 1 (200 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Spellcasting.</em></strong> The skull lasher is a 3rd-level spellcaster. Its spellcasting ability is Wisdom (spell save DC 13, +5 to hit with spell attacks). It has the following wizard spells prepared:</li>
+				<li style="margin-left:1em">Cantrips (at will): <em>mage hand, message, prestidigitation</em></li>
+				<li style="margin-left:1em">1st level (4 slots): <em>detect magic, protection from evil and good, ray of sickness (see "Actions" below), shield</em></li>
+				<li style="margin-left:1em">2nd level (2 slots): <em>darkness, misty step</em></li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> The skull lasher makes two attacks with its flail.</li>
+				<li><strong><em>Iron Skull Flail.</em></strong> <em>Melee Weapon Attack:</em> +2 to hit, reach 5 ft., one target. <em>Hit:</em> 4 (1d8) bludgeoning damage plus 7 (2d6) necrotic damage, and the target has disadvantage on all saving throws until the end of the skull lasher’s next turn.</li>
+				<li><strong><em>Ray of Sickness (1st-Level Spell; Requires a Spell Slot).</em></strong> <em>Ranged Spell Attack:</em> +5 to hit, range 60 ft., one creature. <em>Hit:</em> 9 (2d8) poison damage, and the target must succeed on a DC 13 Constitution saving throw or be poisoned until the end of the skull lasher’s next turn. If the skull lasher casts this spell using a spell slot of 2nd level or higher, the damage increases by 1d8 for each slot level above 1st.</li>
+			</ul>
+			<p><em>Source: Baldur’s Gate: Descent into Avernus, p. 234</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">humanoid (human)</set>
+			<set name="alignment">neutral evil</set>
+			<set name="ac">12</set>
+			<set name="hp">32 (5d8 + 10)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">10</set>
+			<set name="dexterity">13</set>
+			<set name="constitution">15</set>
+			<set name="intelligence">16</set>
+			<set name="wisdom">11</set>
+			<set name="charisma">10</set>
+			<set name="saves">Wis +3</set>
+			<set name="skills">Arcana +5, Religion +5</set>
+			<set name="senses">passive Perception 11</set>
+			<set name="languages">Abyssal, Common, Infernal</set>
+			<set name="challenge">1</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Smiler the Defiler" type="Information" source="Baldur’s Gate: Descent into Avernus" id="ID_WOTC_BGDIA_INFORMATION_SMILER_THE_DEFILER_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium fey (elf), chaotic evil</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 18 (+2 leather armor)</li>
+				<li><strong>Hit Points</strong> 165 (22d8 + 66)</li>
+				<li><strong>Speed</strong> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>14 (+2)</td><td>20 (+5)</td><td>16 (+3)</td><td>18 (+4)</td><td>11 (+0)</td><td>18 (+4)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Skills</strong> Deception +7, Persuasion +7</li>
+				<li><strong>Damage Resistances</strong> bludgeoning, piercing, and slashing from nonmagical attacks</li>
+				<li><strong>Senses</strong> darkvision 60 ft., passive Perception 10</li>
+				<li><strong>Languages</strong> Common, Elvish, Sylvan</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 7 (2,900 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +3</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Fey Step (Recharge 4–6).</em></strong> As a bonus action, Smiler can teleport up to 30 feet to an unoccupied space he can see or to the empty seat of his infernal war machine.</li>
+				<li><strong><em>Innate Spellcasting.</em></strong> Smiler’s innate spellcasting ability is Charisma (spell save DC 15). He can innately cast the following spells, requiring no material components:</li>
+				<li style="margin-left:1em">At will: <em>charm person, Tasha’s hideous laughter</em></li>
+				<li style="margin-left:1em">3/day each: <em>confusion, enthrall, suggestion</em></li>
+				<li style="margin-left:1em">1/day each: <em>hallucinatory terrain, Otto’s irresistible dance</em></li>
+				<li><strong><em>Magic Resistance.</em></strong> Smiler has advantage on saving throws against spells and other magical effects.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> Smiler makes two weapon attacks. He can cast a spell in place of one of these attacks.</li>
+				<li><strong><em>+1 Shortsword.</em></strong> <em>Melee Weapon Attack:</em> +9 to hit, reach 5 ft., one target. <em>Hit:</em> 9 (1d6 + 6) piercing damage.</li>
+			</ul>
+			<p><em>Source: Baldur’s Gate: Descent into Avernus, p. 133</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">fey (elf)</set>
+			<set name="alignment">chaotic evil</set>
+			<set name="ac">18 (+2 leather armor)</set>
+			<set name="hp">165 (22d8 + 66)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">14</set>
+			<set name="dexterity">20</set>
+			<set name="constitution">16</set>
+			<set name="intelligence">18</set>
+			<set name="wisdom">11</set>
+			<set name="charisma">18</set>
+			<set name="skills">Deception +7, Persuasion +7</set>
+			<set name="resistances">bludgeoning, piercing, and slashing from nonmagical attacks</set>
+			<set name="senses">darkvision 60 ft., passive Perception 10</set>
+			<set name="languages">Common, Elvish, Sylvan</set>
+			<set name="challenge">7</set>
+			<set name="proficiency">3</set>
+		</setters>
+	</element>
+
+	<element name="Thavius Kreeg" type="Information" source="Baldur’s Gate: Descent into Avernus" id="ID_WOTC_BGDIA_INFORMATION_THAVIUS_KREEG_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium humanoid (human), lawful evil</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 10</li>
+				<li><strong>Hit Points</strong> 40 (9d8)</li>
+				<li><strong>Speed</strong> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>12 (+1)</td><td>10 (+0)</td><td>11 (+0)</td><td>15 (+2)</td><td>18 (+4)</td><td>16 (+3)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Skills</strong> Deception +5, Medicine +6, Persuasion +5, Religion +4</li>
+				<li><strong>Senses</strong> passive Perception 14</li>
+				<li><strong>Languages</strong> Abyssal, Common, Infernal</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 1/2 (100 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Shadow of Guilt.</em></strong> Thavius’s shadow is that of a pudgy, horned devil with small wings.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Mace.</em></strong> <em>Melee Weapon Attack:</em> +3 to hit, reach 5 ft., one target. <em>Hit:</em> 4 (1d6 + 1) bludgeoning damage.</li>
+			</ul>
+			<p><em>Source: Baldur’s Gate: Descent into Avernus, p. 42</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">humanoid (human)</set>
+			<set name="alignment">lawful evil</set>
+			<set name="ac">10</set>
+			<set name="hp">40 (9d8)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">12</set>
+			<set name="dexterity">10</set>
+			<set name="constitution">11</set>
+			<set name="intelligence">15</set>
+			<set name="wisdom">18</set>
+			<set name="charisma">16</set>
+			<set name="skills">Deception +5, Medicine +6, Persuasion +5, Religion +4</set>
+			<set name="senses">passive Perception 14</set>
+			<set name="languages">Abyssal, Common, Infernal</set>
+			<set name="challenge">1/2</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Thurstwell Vanthampur" type="Information" source="Baldur’s Gate: Descent into Avernus" id="ID_WOTC_BGDIA_INFORMATION_THURSTWELL_VANTHAMPUR_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium humanoid (human), lawful evil</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 9</li>
+				<li><strong>Hit Points</strong> 5 (2d8 - 4)</li>
+				<li><strong>Speed</strong> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>7 (-2)</td><td>8 (-1)</td><td>6 (-2)</td><td>15 (+2)</td><td>17 (+3)</td><td>12 (+1)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Skills</strong> Deception +3, Insight +5, Perception +5, Religion +4</li>
+				<li><strong>Senses</strong> passive Perception 15</li>
+				<li><strong>Languages</strong> Common, Elvish, Infernal</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 1/8 (25 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Dark Devotion.</em></strong> Thurstwell has advantage on saving throws against being charmed or frightened.</li>
+				<li><strong><em>Spellcasting.</em></strong> Thurstwell is a 2nd-level spellcaster. His spellcasting ability is Wisdom (spell save DC 13). He has the following cleric spells prepared:</li>
+				<li style="margin-left:1em">Cantrips (at will): <em>guidance, sacred flame (see "Actions" below), thaumaturgy</em></li>
+				<li style="margin-left:1em">1st level (3 slots): <em>command, detect evil and good, sanctuary</em></li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Sacred Flame (Cantrip).</em></strong> One creature Thurstwell can see within 60 feet must succeed on a DC 13 Dexterity saving throw or take 4 (1d8) radiant damage, gaining no benefit from cover.</li>
+			</ul>
+			<p><em>Source: Baldur’s Gate: Descent into Avernus, p. 34</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">humanoid (human)</set>
+			<set name="alignment">lawful evil</set>
+			<set name="ac">9</set>
+			<set name="hp">5 (2d8 - 4)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">7</set>
+			<set name="dexterity">8</set>
+			<set name="constitution">6</set>
+			<set name="intelligence">15</set>
+			<set name="wisdom">17</set>
+			<set name="charisma">12</set>
+			<set name="skills">Deception +3, Insight +5, Perception +5, Religion +4</set>
+			<set name="senses">passive Perception 15</set>
+			<set name="languages">Common, Elvish, Infernal</set>
+			<set name="challenge">1/8</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Tiamat" type="Information" source="Baldur’s Gate: Descent into Avernus" id="ID_WOTC_BGDIA_INFORMATION_TIAMAT_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Gargantuan fiend, chaotic evil</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 25 (natural armor)</li>
+				<li><strong>Hit Points</strong> 615 (30d20 + 300)</li>
+				<li><strong>Speed</strong> 60 ft., fly 120 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>30 (+10)</td><td>10 (+0)</td><td>30 (+10)</td><td>26 (+8)</td><td>26 (+8)</td><td>28 (+9)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Saving Throws</strong> Str +19, Dex +9, Wis +17</li>
+				<li><strong>Skills</strong> Arcana +17, Perception +26, Religion +17</li>
+				<li><strong>Damage Immunities</strong> acid, cold, fire, lightning, poison; bludgeoning, piercing, and slashing damage from nonmagical attacks</li>
+				<li><strong>Condition Immunities</strong> blinded, charmed, deafened, frightened, poisoned, stunned</li>
+				<li><strong>Senses</strong> darkvision 240 ft., truesight 120 ft., passive Perception 36</li>
+				<li><strong>Languages</strong> Common, Draconic, Infernal</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 30 (155,000 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +9</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Discorporation.</em></strong> When Tiamat drops to 0 hit points or dies, her body is destroyed, but her essence returns to her domain in the Nine Hells. She can’t take physical form for a time.</li>
+				<li><strong><em>Innate Spellcasting (3/Day).</em></strong> Tiamat can innately cast <em>divine word</em> (spell save DC 26). Her spellcasting ability is Charisma.</li>
+				<li><strong><em>Legendary Resistance (5/Day).</em></strong> If Tiamat fails a saving throw, she can choose to succeed instead.</li>
+				<li><strong><em>Limited Magic Immunity.</em></strong> Unless she wishes to be affected, Tiamat is immune to spells of 6th level or lower. She has advantage on saves against all other spells and magical effects.</li>
+				<li><strong><em>Magic Weapons.</em></strong> Tiarnat’s weapon attacks are magical.</li>
+				<li><strong><em>Multiple Heads.</em></strong> Tiamat can take one reaction per turn, rather than one per round, and has advantage on saves against being knocked unconscious. If she fails a save against an effect that would stun a creature, she loses one of her unspent legendary actions instead.</li>
+				<li><strong><em>Regeneration.</em></strong> If Tiamat has at least 1 hit point, she regains 30 hit points at the start of her turn.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> Tiamat can use her Frightful Presence. She then makes three attacks: two with her claws and one with her tail.</li>
+				<li><strong><em>Claw.</em></strong> <em>Melee Weapon Attack:</em> +19 to hit, reach 15 ft., one target. <em>Hit:</em> 24 (4d6 + 10) slashing damage.</li>
+				<li><strong><em>Tail.</em></strong> <em>Melee Weapon Attack:</em> +19 to hit, reach 25 ft., one target. 2 <em>Hit:</em> 28 (4d8 + 10) bludgeoning damage.</li>
+				<li><strong><em>Frightful Presence.</em></strong> Each creature of Tiamat’s choice that is within 240 feet of Tiamat and aware of her must succeed on a DC 26 Wisdom saving throw or become frightened for 1 minute. A creature can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success. If a creature’s saving throw is successful or the effect ends for it, the creature is immune to Tiamat’s Frightful Presence for the next 24 hours.</li>
+			</ul>
+			<h4 style="margin-top:10px">Legendary Actions</h4>
+			<p>Tiamat can take 5 legendary actions, choosing from the options below. Only one legendary action option can be used at a time and only at the end of another creature’s turn. Tiamat regains spent legendary actions at the start of her turn.</p>
+			<ul class="unstyled">
+				<li><strong><em>Bite.</em></strong> <em>Melee Weapon Attack:</em> +19 to hit, reach 20 ft., one target. <em>Hit:</em> 32 (4d10 + 10) slashing damage plus 14 (4d6) acid damage (black dragon head), lightning damage (blue dragon head), poison damage (green dragon head), fire damage (red dragon head), or cold damage (white dragon head).</li>
+				<li><strong><em>Black Dragon Head.</em></strong> Acid Breath (Costs 2 Actions). Tiamat exhales acid in a 120-foot line that is 10 feet wide. Each creature in that line must make a DC 27 Dexterity saving throw, taking 67 (15d8) acid damage on a failed save, or half as much damage on a successful one.</li>
+				<li><strong><em>Blue Dragon Head.</em></strong> Lightning Breath (Costs 2 Actions). Tiamat exhales lightning in a 120-foot line that is 10 feet wide. Each creature in that line must make a DC 27 Dexterity saving throw, taking 88 (16d10) lightning damage on a failed save, or half as much damage on a successful one.</li>
+				<li><strong><em>Green Dragon Head.</em></strong> Poison Breath (Costs 2 Actions). Tiamat exhales poisonous gas in a 90-foot cone. Each creature in that area must make a DC 27 Constitution saving throw, taking 77 (22d6) poison damage on a failed save, or half as much damage on a successful one.</li>
+				<li><strong><em>Red Dragon Head.</em></strong> Fire Breath (Costs 2 Actions). Tiamat exhales fire in a 90-foot cone. Each creature in that area must make a DC 27 Dexterity saving throw, taking 91 (26d6) fire damage on a failed save, or half as much damage on a successful one.</li>
+				<li><strong><em>White Dragon Head.</em></strong> Cold Breath (Costs 2 Actions). Tiamat exhales an icy blast in a 90-foot cone. Each creature in that area must make a DC 27 Dexterity saving throw, taking 72 (16d8) cold damage on a failed save, or half as much damage on a successful one.</li>
+			</ul>
+			<p><em>Source: Baldur’s Gate: Descent into Avernus, p. 151</em></p>
+		</description>
+		<setters>
+			<set name="size">Gargantuan</set>
+			<set name="type">fiend</set>
+			<set name="alignment">chaotic evil</set>
+			<set name="ac">25 (natural armor)</set>
+			<set name="hp">615 (30d20 + 300)</set>
+			<set name="speed">60 ft., fly 120 ft.</set>
+			<set name="strength">30</set>
+			<set name="dexterity">10</set>
+			<set name="constitution">30</set>
+			<set name="intelligence">26</set>
+			<set name="wisdom">26</set>
+			<set name="charisma">28</set>
+			<set name="saves">Str +19, Dex +9, Wis +17</set>
+			<set name="skills">Arcana +17, Perception +26, Religion +17</set>
+			<set name="immunities">acid, cold, fire, lightning, poison; bludgeoning, piercing, and slashing damage from nonmagical attacks</set>
+			<set name="conditionImmunities">blinded, charmed, deafened, frightened, poisoned, stunned</set>
+			<set name="senses">darkvision 240 ft., truesight 120 ft., passive Perception 36</set>
+			<set name="languages">Common, Draconic, Infernal</set>
+			<set name="challenge">30</set>
+			<set name="proficiency">9</set>
+		</setters>
+	</element>
+
+	<element name="Torogar Steelfist" type="Information" source="Baldur’s Gate: Descent into Avernus" id="ID_WOTC_BGDIA_INFORMATION_TOROGAR_STEELFIST_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Large monstrosity, lawful evil</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 17 (natural armor)</li>
+				<li><strong>Hit Points</strong> 168 (16d10 + 80)</li>
+				<li><strong>Speed</strong> 40 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>25 (+7)</td><td>17 (+3)</td><td>20 (+5)</td><td>8 (-1)</td><td>9 (-1)</td><td>16 (+3)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Saving Throws</strong> Str +11, Con +9</li>
+				<li><strong>Skills</strong> Athletics +11, Deception +7, Intimidation +7, Survival +3</li>
+				<li><strong>Senses</strong> darkvision 60 ft., passive Perception 9</li>
+				<li><strong>Languages</strong> Abyssal, Common</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 11 (7,200 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +4</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Goring Rush.</em></strong> Immediately after using the Dash action, Torogar can make one melee attack with his horns.</li>
+				<li><strong><em>Labyrinthine Recall.</em></strong> Torogar can perfectly recall any path he has traveled.</li>
+				<li><strong><em>Rage (Recharges after a Short or Long Rest).</em></strong> As a bonus action, Torogar can rage for 1 minute. The rage ends early if he is knocked unconscious, or if his turn ends and he hasn’t attacked a hostile creature or taken damage since his last turn. While raging, he has advantage on Strength checks and Strength saves, deals an extra 3 damage when he hits with a melee weapon attack, and has resistance to bludgeoning, piercing, and slashing damage.</li>
+				<li><strong><em>Special Equipment.</em></strong> Torogar wears <em>gauntlets of flaming fury</em> and a <em>belt of fire giant strength</em> (without the belt, his Strength is 21). He also carries a <em>soul coin</em>.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> Torogar makes three attacks: two with his scimitars and one with his horns.</li>
+				<li><strong><em>Scimitar.</em></strong> <em>Melee Weapon Attack:</em> +11 to hit, reach 5 ft., one target. <em>Hit:</em> 14 (2d6 + 7) slashing damage, or 17 (2d6 + 10) slashing damage while raging, plus 3 (1d6) fire damage from the gauntlets of flaming fury.</li>
+				<li><strong><em>Horns.</em></strong> <em>Melee Weapon Attack:</em> +11 to hit, reach 5 ft., one target. <em>Hit:</em> 16 (2d8 + 7) piercing damage, or 19 (2d8 + 10) piercing damage while raging.</li>
+			</ul>
+			<p><em>Source: Baldur’s Gate: Descent into Avernus, p. 112</em></p>
+		</description>
+		<setters>
+			<set name="size">Large</set>
+			<set name="type">monstrosity</set>
+			<set name="alignment">lawful evil</set>
+			<set name="ac">17 (natural armor)</set>
+			<set name="hp">168 (16d10 + 80)</set>
+			<set name="speed">40 ft.</set>
+			<set name="strength">25</set>
+			<set name="dexterity">17</set>
+			<set name="constitution">20</set>
+			<set name="intelligence">8</set>
+			<set name="wisdom">9</set>
+			<set name="charisma">16</set>
+			<set name="saves">Str +11, Con +9</set>
+			<set name="skills">Athletics +11, Deception +7, Intimidation +7, Survival +3</set>
+			<set name="senses">darkvision 60 ft., passive Perception 9</set>
+			<set name="languages">Abyssal, Common</set>
+			<set name="challenge">11</set>
+			<set name="proficiency">4</set>
+		</setters>
+	</element>
+
+	<element name="Tressym" type="Information" source="Baldur’s Gate: Descent into Avernus" id="ID_WOTC_BGDIA_INFORMATION_TRESSYM_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Tiny monstrosity, chaotic neutral</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 12</li>
+				<li><strong>Hit Points</strong> 5 (2d4)</li>
+				<li><strong>Speed</strong> 40 ft., climb 30 ft., fly 40 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>3 (-4)</td><td>15 (+2)</td><td>10 (+0)</td><td>11 (+0)</td><td>12 (+1)</td><td>12 (+1)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Skills</strong> Perception +5, Stealth +4</li>
+				<li><strong>Damage Immunities</strong> poison</li>
+				<li><strong>Condition Immunities</strong> poisoned</li>
+				<li><strong>Senses</strong> darkvision 60 ft., passive Perception 15</li>
+				<li><strong>Languages</strong> understands Common but can’t speak</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 0 (10 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Detect Invisibility.</em></strong> Within 60 feet of the tressym, magical invisibility fails to conceal anything from the tressym’s sight.</li>
+				<li><strong><em>Keen Smell.</em></strong> The tressym has advantage on Wisdom (Perception) checks that rely on smell.</li>
+				<li><strong><em>Poison Sense.</em></strong> A tressym can detect whether a substance is poisonous by taste, touch, or smell.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Claws.</em></strong> <em>Melee Weapon Attack:</em> +0 to hit, reach 5 ft., one target. <em>Hit:</em> 1 slashing damage.</li>
+			</ul>
+			<p><em>Source: Baldur’s Gate: Descent into Avernus, p. 241</em></p>
+		</description>
+		<setters>
+			<set name="size">Tiny</set>
+			<set name="type">monstrosity</set>
+			<set name="alignment">chaotic neutral</set>
+			<set name="ac">12</set>
+			<set name="hp">5 (2d4)</set>
+			<set name="speed">40 ft., climb 30 ft., fly 40 ft.</set>
+			<set name="strength">3</set>
+			<set name="dexterity">15</set>
+			<set name="constitution">10</set>
+			<set name="intelligence">11</set>
+			<set name="wisdom">12</set>
+			<set name="charisma">12</set>
+			<set name="skills">Perception +5, Stealth +4</set>
+			<set name="immunities">poison</set>
+			<set name="conditionImmunities">poisoned</set>
+			<set name="senses">darkvision 60 ft., passive Perception 15</set>
+			<set name="languages">understands Common but can’t speak</set>
+			<set name="challenge">0</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Ulder Ravengard" type="Information" source="Baldur’s Gate: Descent into Avernus" id="ID_WOTC_BGDIA_INFORMATION_ULDER_RAVENGARD_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium humanoid (human), neutral</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 20 (plate, shield)</li>
+				<li><strong>Hit Points</strong> 112 (15d8 + 45)</li>
+				<li><strong>Speed</strong> 25 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>17 (+3)</td><td>14 (+2)</td><td>16 (+3)</td><td>11 (+0)</td><td>10 (+0)</td><td>17 (+3)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Saving Throws</strong> Con +6, Wis +3</li>
+				<li><strong>Skills</strong> Athletics +6, Intimidation +6, Perception +3</li>
+				<li><strong>Senses</strong> passive Perception 13</li>
+				<li><strong>Languages</strong> Common</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 5 (1,800 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +3</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> Ulder makes three melee attacks, only one of which can be with his shield.</li>
+				<li><strong><em>+1 Longsword.</em></strong> <em>Melee Weapon Attack:</em> +7 to hit, reach 5 ft., one target. <em>Hit:</em> 8 (1d8 + 4) slashing damage, or 9 (1d10 + 4) slashing damage when used with two hands.</li>
+				<li><strong><em>Shield.</em></strong> <em>Melee Weapon Attack:</em> +6 to hit, reach 5 ft., one creature. <em>Hit:</em> 6 (1d6 + 3) bludgeoning damage. Ulder pushes the target 5 feet away and moves into the space it left. If the target ends up within 5 feet of a creature friendly to Ulder, it provokes an opportunity attack from that creature.</li>
+			</ul>
+			<h4 style="margin-top:10px">Reactions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Guardian Strike.</em></strong> If an enemy within 5 feet of Ulder attacks a target other than him, Ulder can make a melee attack against that enemy.</li>
+			</ul>
+			<p><em>Source: Baldur’s Gate: Descent into Avernus, p. 70</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">humanoid (human)</set>
+			<set name="alignment">neutral</set>
+			<set name="ac">20 (plate, shield)</set>
+			<set name="hp">112 (15d8 + 45)</set>
+			<set name="speed">25 ft.</set>
+			<set name="strength">17</set>
+			<set name="dexterity">14</set>
+			<set name="constitution">16</set>
+			<set name="intelligence">11</set>
+			<set name="wisdom">10</set>
+			<set name="charisma">17</set>
+			<set name="saves">Con +6, Wis +3</set>
+			<set name="skills">Athletics +6, Intimidation +6, Perception +3</set>
+			<set name="senses">passive Perception 13</set>
+			<set name="languages">Common</set>
+			<set name="challenge">5</set>
+			<set name="proficiency">3</set>
+		</setters>
+	</element>
+</elements>

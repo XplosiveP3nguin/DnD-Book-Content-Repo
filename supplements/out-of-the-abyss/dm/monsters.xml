@@ -1,0 +1,1332 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Monsters</name>
+		<description>Stat blocks from Out of the Abyss.</description>
+		<update version="0.0.1">
+			<file name="monsters.xml" url="https://raw.githubusercontent.com/XplosiveP3nguin/DnD-Build-Content-Repo/master/supplements/out-of-the-abyss/dm/monsters.xml" />
+		</update>
+	</info>
+
+	<element name="Awakened Zurkhwood" type="Information" source="Out of the Abyss" id="ID_WOTC_OOTA_INFORMATION_AWAKENED_ZURKHWOOD_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Huge plant, unaligned</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 13 (natural armor)</li>
+				<li><strong>Hit Points</strong> 59 (7d12 + 14)</li>
+				<li><strong>Speed</strong> 20 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>19 (+4)</td><td>6 (-2)</td><td>15 (+2)</td><td>10 (+0)</td><td>10 (+0)</td><td>7 (-2)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Damage Vulnerabilities</strong> fire</li>
+				<li><strong>Damage Resistances</strong> bludgeoning, piercing</li>
+				<li><strong>Senses</strong> darkvision 120 ft., passive Perception 10</li>
+				<li><strong>Languages</strong> one language known by its creator (none if created by a myconid sovereign)</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 2 (450 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>False Appearance.</em></strong> While the zurkhwood remains motionless, it is indistinguishable from a normal zurkhwood mushroom.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Slam.</em></strong> <em>Melee Weapon Attack:</em> +6 to hit, reach 10 ft., one target. <em>Hit:</em> 14 (3d6 + 4) bludgeoning damage.</li>
+			</ul>
+			<p><em>Source: Out of the Abyss, p. 230</em></p>
+		</description>
+		<setters>
+			<set name="size">Huge</set>
+			<set name="type">plant</set>
+			<set name="alignment">unaligned</set>
+			<set name="ac">13 (natural armor)</set>
+			<set name="hp">59 (7d12 + 14)</set>
+			<set name="speed">20 ft.</set>
+			<set name="strength">19</set>
+			<set name="dexterity">6</set>
+			<set name="constitution">15</set>
+			<set name="intelligence">10</set>
+			<set name="wisdom">10</set>
+			<set name="charisma">7</set>
+			<set name="vulnerabilities">fire</set>
+			<set name="resistances">bludgeoning, piercing</set>
+			<set name="senses">darkvision 120 ft., passive Perception 10</set>
+			<set name="languages">one language known by its creator (none if created by a myconid sovereign)</set>
+			<set name="challenge">2</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Bridesmaid of Zuggtmoy" type="Information" source="Out of the Abyss" id="ID_WOTC_OOTA_INFORMATION_BRIDESMAID_OF_ZUGGTMOY_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium plant, chaotic evil</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 13 (natural armor)</li>
+				<li><strong>Hit Points</strong> 22 (5d8)</li>
+				<li><strong>Speed</strong> 20 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>14 (+2)</td><td>11 (+0)</td><td>11 (+0)</td><td>14 (+2)</td><td>8 (-1)</td><td>18 (+4)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Senses</strong> darkvision 60 ft., passive Perception 9</li>
+				<li><strong>Languages</strong> understands Abyssal but can’t speak</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 1/8 (25 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Fungus Stride.</em></strong> Once on its turn, the bridesmaid can use 10 feet of its movement to step into one living mushroom or fungus patch within 5 feet and emerge from a second one within 60 feet of the first, in an unoccupied space within 5 feet of it. Both must be Large or bigger.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Hallucination Spores.</em></strong> One creature the bridesmaid can see within 5 feet must succeed on a DC 10 Constitution saving throw or be poisoned for 1 minute. While poisoned this way, it is incapacitated. The target repeats the save at the end of each of its turns, ending the effect on a success.</li>
+				<li><strong><em>Infestation Spores (1/Day).</em></strong> Spores fill a 10-foot-radius sphere centered on the bridesmaid for 1 minute. A flesh-and-blood creature in the cloud when it appears, or that enters it later, makes a DC 10 Constitution saving throw. On a success, it can’t be infected by these spores for 24 hours. On a failure, it is infected with the spores of Zuggtmoy disease and gains a random form of indefinite madness that lasts until it is cured or dies. It can’t be reinfected, and it repeats the save every 24 hours, ending the infection on a success. After three failures, it dies and is reanimated as a spore servant if it is a kind of creature that can be one.</li>
+			</ul>
+			<p><em>Source: Out of the Abyss, p. 230</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">plant</set>
+			<set name="alignment">chaotic evil</set>
+			<set name="ac">13 (natural armor)</set>
+			<set name="hp">22 (5d8)</set>
+			<set name="speed">20 ft.</set>
+			<set name="strength">14</set>
+			<set name="dexterity">11</set>
+			<set name="constitution">11</set>
+			<set name="intelligence">14</set>
+			<set name="wisdom">8</set>
+			<set name="charisma">18</set>
+			<set name="senses">darkvision 60 ft., passive Perception 9</set>
+			<set name="languages">understands Abyssal but can’t speak</set>
+			<set name="challenge">1/8</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Chamberlain of Zuggtmoy" type="Information" source="Out of the Abyss" id="ID_WOTC_OOTA_INFORMATION_CHAMBERLAIN_OF_ZUGGTMOY_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Large plant, chaotic evil</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 13 (natural armor)</li>
+				<li><strong>Hit Points</strong> 45 (6d10 + 12)</li>
+				<li><strong>Speed</strong> 20 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>17 (+3)</td><td>7 (-2)</td><td>14 (+2)</td><td>11 (+0)</td><td>8 (-1)</td><td>12 (+1)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Damage Resistances</strong> bludgeoning, piercing</li>
+				<li><strong>Senses</strong> darkvision 60 ft., passive Perception 9</li>
+				<li><strong>Languages</strong> Abyssal, Undercommon</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 2 (450 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Mushroom Portal.</em></strong> The chamberlain counts as a mushroom for the Fungus Stride of a <strong>bridesmaid of Zuggtmoy</strong>.</li>
+				<li><strong><em>Poison Spores.</em></strong> When the chamberlain takes damage, each creature within 5 feet must succeed on a DC 12 Constitution saving throw or be poisoned for 1 minute. The target repeats the save at the end of each of its turns, ending the effect on a success.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> The chamberlain makes two slam attacks.</li>
+				<li><strong><em>Slam.</em></strong> <em>Melee Weapon Attack:</em> +5 to hit, reach 5 ft., one target. <em>Hit:</em> 10 (2d6 + 3) bludgeoning damage.</li>
+				<li><strong><em>Infestation Spores (1/Day).</em></strong> Spores fill a 10-foot-radius sphere centered on the chamberlain for 1 minute. A flesh-and-blood creature in the cloud when it appears, or that enters it later, makes a DC 12 Constitution saving throw. On a success, it can’t be infected by these spores for 24 hours. On a failure, it is infected with the spores of Zuggtmoy disease and gains a random form of indefinite madness that lasts until it is cured or dies. It can’t be reinfected, and it repeats the save every 24 hours, ending the infection on a success. After three failures, it dies and is reanimated as a spore servant if it is a kind of creature that can be one.</li>
+			</ul>
+			<p><em>Source: Out of the Abyss, p. 230</em></p>
+		</description>
+		<setters>
+			<set name="size">Large</set>
+			<set name="type">plant</set>
+			<set name="alignment">chaotic evil</set>
+			<set name="ac">13 (natural armor)</set>
+			<set name="hp">45 (6d10 + 12)</set>
+			<set name="speed">20 ft.</set>
+			<set name="strength">17</set>
+			<set name="dexterity">7</set>
+			<set name="constitution">14</set>
+			<set name="intelligence">11</set>
+			<set name="wisdom">8</set>
+			<set name="charisma">12</set>
+			<set name="resistances">bludgeoning, piercing</set>
+			<set name="senses">darkvision 60 ft., passive Perception 9</set>
+			<set name="languages">Abyssal, Undercommon</set>
+			<set name="challenge">2</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Chuul Spore Servant" type="Information" source="Out of the Abyss" id="ID_WOTC_OOTA_INFORMATION_CHUUL_SPORE_SERVANT_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Large plant, unaligned</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 16 (natural armor)</li>
+				<li><strong>Hit Points</strong> 93 (11d10 + 33)</li>
+				<li><strong>Speed</strong> 30 ft., swim 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>19 (+4)</td><td>10 (+0)</td><td>16 (+3)</td><td>2 (-4)</td><td>6 (-2)</td><td>1 (-5)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Damage Immunities</strong> poison</li>
+				<li><strong>Condition Immunities</strong> blinded, charmed, frightened, paralyzed, poisoned</li>
+				<li><strong>Senses</strong> blindsight 30 ft. (blind beyond this radius), passive Perception 8</li>
+				<li><strong>Languages</strong> —</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 4 (1,100 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> The spore servant makes two pincer attacks.</li>
+				<li><strong><em>Pincer.</em></strong> <em>Melee Weapon Attack:</em> +6 to hit, reach 10 ft., one target. <em>Hit:</em> 11 (2d6 + 4) bludgeoning damage. A Large or smaller target is grappled (escape DC 14) if the spore servant doesn’t have two other creatures grappled.</li>
+			</ul>
+			<p><em>Source: Out of the Abyss, p. 228</em></p>
+		</description>
+		<setters>
+			<set name="size">Large</set>
+			<set name="type">plant</set>
+			<set name="alignment">unaligned</set>
+			<set name="ac">16 (natural armor)</set>
+			<set name="hp">93 (11d10 + 33)</set>
+			<set name="speed">30 ft., swim 30 ft.</set>
+			<set name="strength">19</set>
+			<set name="dexterity">10</set>
+			<set name="constitution">16</set>
+			<set name="intelligence">2</set>
+			<set name="wisdom">6</set>
+			<set name="charisma">1</set>
+			<set name="immunities">poison</set>
+			<set name="conditionImmunities">blinded, charmed, frightened, paralyzed, poisoned</set>
+			<set name="senses">blindsight 30 ft. (blind beyond this radius), passive Perception 8</set>
+			<set name="languages">—</set>
+			<set name="challenge">4</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Droki" type="Information" source="Out of the Abyss" id="ID_WOTC_OOTA_INFORMATION_DROKI_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Small humanoid (derro), chaotic evil</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 15 (studded leather)</li>
+				<li><strong>Hit Points</strong> 31 (7d6 + 7)</li>
+				<li><strong>Speed</strong> 30 ft. (60 ft. with boots of speed)</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>11 (+0)</td><td>16 (+3)</td><td>13 (+1)</td><td>10 (+0)</td><td>5 (-3)</td><td>16 (+3)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Skills</strong> Stealth +5</li>
+				<li><strong>Senses</strong> darkvision 120 ft., passive Perception 7</li>
+				<li><strong>Languages</strong> Dwarvish, Undercommon</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 2 (450 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Special Equipment.</em></strong> Droki wears <em>boots of speed</em>.</li>
+				<li><strong><em>Insanity.</em></strong> Droki has advantage on saving throws against being charmed or frightened.</li>
+				<li><strong><em>Innate Spellcasting.</em></strong> Droki’s innate spellcasting ability is Charisma (spell save DC 13). He can innately cast the following spells, requiring no material components:</li>
+				<li style="margin-left:1em">At will: <em>minor illusion</em></li>
+				<li style="margin-left:1em">1/day each: <em>darkness, fear, shatter</em></li>
+				<li><strong><em>Magic Resistance.</em></strong> Droki has advantage on saving throws against spells and other magical effects.</li>
+				<li><strong><em>Sneak Attack (1/Turn).</em></strong> Droki deals an extra 7 (2d6) damage when he hits a target with a weapon attack and has advantage on the attack roll, or when the target is within 5 feet of an ally of Droki that isn’t incapacitated and Droki doesn’t have disadvantage on the attack roll.</li>
+				<li><strong><em>Sunlight Sensitivity.</em></strong> While in sunlight, Droki has disadvantage on attack rolls, as well as on Wisdom (Perception) checks that rely on sight.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> Droki makes two attacks with his shortsword.</li>
+				<li><strong><em>Shortsword.</em></strong> <em>Melee Weapon Attack:</em> +5 to hit, reach 5 ft., one target. <em>Hit:</em> 6 (1d6 + 3) piercing damage. The sword is coated with serpent venom that wears off after the first hit. A target subjected to it makes a DC 11 Constitution saving throw, taking 10 (3d6) poison damage on a failure, or half as much damage on a success.</li>
+			</ul>
+			<h4 style="margin-top:10px">Reactions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Parry.</em></strong> Droki adds 3 to his AC against one melee attack that would hit him. To do so, Droki must see the attacker and be wielding a melee weapon.</li>
+			</ul>
+			<p><em>Source: Out of the Abyss, p. 231</em></p>
+		</description>
+		<setters>
+			<set name="size">Small</set>
+			<set name="type">humanoid (derro)</set>
+			<set name="alignment">chaotic evil</set>
+			<set name="ac">15 (studded leather)</set>
+			<set name="hp">31 (7d6 + 7)</set>
+			<set name="speed">30 ft. (60 ft. with boots of speed)</set>
+			<set name="strength">11</set>
+			<set name="dexterity">16</set>
+			<set name="constitution">13</set>
+			<set name="intelligence">10</set>
+			<set name="wisdom">5</set>
+			<set name="charisma">16</set>
+			<set name="skills">Stealth +5</set>
+			<set name="senses">darkvision 120 ft., passive Perception 7</set>
+			<set name="languages">Dwarvish, Undercommon</set>
+			<set name="challenge">2</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Drow Spore Servant" type="Information" source="Out of the Abyss" id="ID_WOTC_OOTA_INFORMATION_DROW_SPORE_SERVANT_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium plant, unaligned</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 15 (chain shirt)</li>
+				<li><strong>Hit Points</strong> 13 (3d8)</li>
+				<li><strong>Speed</strong> 20 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>10 (+0)</td><td>14 (+2)</td><td>10 (+0)</td><td>2 (-4)</td><td>6 (-2)</td><td>1 (-5)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Condition Immunities</strong> blinded, charmed, frightened, paralyzed</li>
+				<li><strong>Senses</strong> blindsight 30 ft. (blind beyond this radius), passive Perception 8</li>
+				<li><strong>Languages</strong> —</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 1/8 (25 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Shortsword.</em></strong> <em>Melee Weapon Attack:</em> +4 to hit, reach 5 ft., one target. <em>Hit:</em> 5 (1d6 + 2) piercing damage.</li>
+			</ul>
+			<p><em>Source: Out of the Abyss, p. 229</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">plant</set>
+			<set name="alignment">unaligned</set>
+			<set name="ac">15 (chain shirt)</set>
+			<set name="hp">13 (3d8)</set>
+			<set name="speed">20 ft.</set>
+			<set name="strength">10</set>
+			<set name="dexterity">14</set>
+			<set name="constitution">10</set>
+			<set name="intelligence">2</set>
+			<set name="wisdom">6</set>
+			<set name="charisma">1</set>
+			<set name="conditionImmunities">blinded, charmed, frightened, paralyzed</set>
+			<set name="senses">blindsight 30 ft. (blind beyond this radius), passive Perception 8</set>
+			<set name="languages">—</set>
+			<set name="challenge">1/8</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Duergar Darkhaft" type="Information" source="Out of the Abyss" id="ID_WOTC_OOTA_INFORMATION_DUERGAR_DARKHAFT_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium humanoid (dwarf), lawful evil</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 16 (scale mail, shield)</li>
+				<li><strong>Hit Points</strong> 26 (4d8 + 8)</li>
+				<li><strong>Speed</strong> 25 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>14 (+2)</td><td>11 (+0)</td><td>14 (+2)</td><td>11 (+0)</td><td>10 (+0)</td><td>9 (-1)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Damage Resistances</strong> poison</li>
+				<li><strong>Senses</strong> darkvision 120 ft., passive Perception 10</li>
+				<li><strong>Languages</strong> Dwarvish, Undercommon</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 2 (450 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Duergar Resilience.</em></strong> The duergar has advantage on saving throws against poison, spells, and illusions, as well as to resist being charmed or paralyzed.</li>
+				<li><strong><em>Innate Spellcasting (Psionics).</em></strong> The duergar’s innate spellcasting ability is Intelligence (spell save DC 10). It can innately cast the following spells, requiring no components:</li>
+				<li style="margin-left:1em">At will: <em>friends, mage hand</em></li>
+				<li style="margin-left:1em">1/day each: <em>disguise self, sleep</em></li>
+				<li><strong><em>Sunlight Sensitivity.</em></strong> While in sunlight, the duergar has disadvantage on attack rolls, as well as on Wisdom (Perception) checks that rely on sight.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Enlarge (Recharges after a Short or Long Rest).</em></strong> For 1 minute, the duergar magically increases in size, along with anything it is wearing or carrying. While enlarged, the duergar is Large, doubles its damage dice on Strength-based weapon attacks (included in the attacks), and makes Strength checks and Strength saving throws with advantage. If the duergar lacks the room to become Large, it attains the maximum size possible in the space available.</li>
+				<li><strong><em>War Pick.</em></strong> <em>Melee Weapon Attack:</em> +4 to hit, reach 5 ft., one target. <em>Hit:</em> 6 (1d8 + 2) piercing damage, or 11 (2d8 + 2) piercing damage while enlarged.</li>
+				<li><strong><em>Javelin.</em></strong> <em>Melee or Ranged Weapon Attack:</em> +4 to hit, reach 5 ft. or range 30/120 ft., one target. <em>Hit:</em> 5 (1d6 + 2) piercing damage, or 9 (2d6 + 2) piercing damage while enlarged.</li>
+				<li><strong><em>Invisibility (Recharges after a Short or Long Rest).</em></strong> The duergar magically turns invisible until it attacks, casts a spell, or uses its Enlarge, or until its concentration is broken, up to 1 hour (as if concentrating on a spell). Any equipment the duergar wears or carries is invisible with it.</li>
+			</ul>
+			<p><em>Source: Out of the Abyss, p. 226</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">humanoid (dwarf)</set>
+			<set name="alignment">lawful evil</set>
+			<set name="ac">16 (scale mail, shield)</set>
+			<set name="hp">26 (4d8 + 8)</set>
+			<set name="speed">25 ft.</set>
+			<set name="strength">14</set>
+			<set name="dexterity">11</set>
+			<set name="constitution">14</set>
+			<set name="intelligence">11</set>
+			<set name="wisdom">10</set>
+			<set name="charisma">9</set>
+			<set name="resistances">poison</set>
+			<set name="senses">darkvision 120 ft., passive Perception 10</set>
+			<set name="languages">Dwarvish, Undercommon</set>
+			<set name="challenge">2</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Duergar Keeper of the Flame" type="Information" source="Out of the Abyss" id="ID_WOTC_OOTA_INFORMATION_DUERGAR_KEEPER_OF_THE_FLAME_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium humanoid (dwarf), lawful evil</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 16 (scale mail, shield)</li>
+				<li><strong>Hit Points</strong> 26 (4d8 + 8)</li>
+				<li><strong>Speed</strong> 25 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>14 (+2)</td><td>11 (+0)</td><td>14 (+2)</td><td>11 (+0)</td><td>10 (+0)</td><td>9 (-1)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Damage Resistances</strong> poison</li>
+				<li><strong>Senses</strong> darkvision 120 ft., passive Perception 10</li>
+				<li><strong>Languages</strong> Dwarvish, Undercommon</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 2 (450 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Duergar Resilience.</em></strong> The duergar has advantage on saving throws against poison, spells, and illusions, as well as to resist being charmed or paralyzed.</li>
+				<li><strong><em>Innate Spellcasting (Psionics).</em></strong> The duergar’s innate spellcasting ability is Wisdom (spell save DC 12). It can innately cast the following spells, requiring no components:</li>
+				<li style="margin-left:1em">At will: <em>friends, message</em></li>
+				<li style="margin-left:1em">3/day: <em>command</em></li>
+				<li><strong><em>Spellcasting.</em></strong> The duergar is a 3rd-level spellcaster. Its spellcasting ability is Wisdom (spell save DC 12, +4 to hit with spell attacks). It has the following cleric spells prepared:</li>
+				<li style="margin-left:1em">Cantrips (at will): <em>guidance, mending, sacred flame</em></li>
+				<li style="margin-left:1em">1st level (4 slots): <em>bane, inflict wounds, shield of faith</em></li>
+				<li style="margin-left:1em">2nd level (2 slots): <em>enhance ability, spiritual weapon</em></li>
+				<li><strong><em>Sunlight Sensitivity.</em></strong> While in sunlight, the duergar has disadvantage on attack rolls, as well as on Wisdom (Perception) checks that rely on sight.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Enlarge (Recharges after a Short or Long Rest).</em></strong> For 1 minute, the duergar magically increases in size, along with anything it is wearing or carrying. While enlarged, the duergar is Large, doubles its damage dice on Strength-based weapon attacks (included in the attacks), and makes Strength checks and Strength saving throws with advantage. If the duergar lacks the room to become Large, it attains the maximum size possible in the space available.</li>
+				<li><strong><em>War Pick.</em></strong> <em>Melee Weapon Attack:</em> +4 to hit, reach 5 ft., one target. <em>Hit:</em> 6 (1d8 + 2) piercing damage, or 11 (2d8 + 2) piercing damage while enlarged.</li>
+				<li><strong><em>Javelin.</em></strong> <em>Melee or Ranged Weapon Attack:</em> +4 to hit, reach 5 ft. or range 30/120 ft., one target. <em>Hit:</em> 5 (1d6 + 2) piercing damage, or 9 (2d6 + 2) piercing damage while enlarged.</li>
+				<li><strong><em>Invisibility (Recharges after a Short or Long Rest).</em></strong> The duergar magically turns invisible until it attacks, casts a spell, or uses its Enlarge, or until its concentration is broken, up to 1 hour (as if concentrating on a spell). Any equipment the duergar wears or carries is invisible with it.</li>
+			</ul>
+			<p><em>Source: Out of the Abyss, p. 226</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">humanoid (dwarf)</set>
+			<set name="alignment">lawful evil</set>
+			<set name="ac">16 (scale mail, shield)</set>
+			<set name="hp">26 (4d8 + 8)</set>
+			<set name="speed">25 ft.</set>
+			<set name="strength">14</set>
+			<set name="dexterity">11</set>
+			<set name="constitution">14</set>
+			<set name="intelligence">11</set>
+			<set name="wisdom">10</set>
+			<set name="charisma">9</set>
+			<set name="resistances">poison</set>
+			<set name="senses">darkvision 120 ft., passive Perception 10</set>
+			<set name="languages">Dwarvish, Undercommon</set>
+			<set name="challenge">2</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Duergar Spore Servant" type="Information" source="Out of the Abyss" id="ID_WOTC_OOTA_INFORMATION_DUERGAR_SPORE_SERVANT_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium plant, unaligned</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 16 (scale armor, shield)</li>
+				<li><strong>Hit Points</strong> 26 (4d8 + 8)</li>
+				<li><strong>Speed</strong> 15 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>14 (+2)</td><td>11 (+0)</td><td>14 (+2)</td><td>2 (-4)</td><td>6 (-2)</td><td>1 (-5)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Damage Resistances</strong> poison</li>
+				<li><strong>Condition Immunities</strong> blinded, charmed, frightened, paralyzed</li>
+				<li><strong>Senses</strong> blindsight 30 ft. (blind beyond this radius), passive Perception 8</li>
+				<li><strong>Languages</strong> —</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 1/2 (100 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>War Pick.</em></strong> <em>Melee Weapon Attack:</em> +4 to hit, reach 5 ft., one target. <em>Hit:</em> 6 (1d8 + 2) piercing damage.</li>
+			</ul>
+			<p><em>Source: Out of the Abyss, p. 229</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">plant</set>
+			<set name="alignment">unaligned</set>
+			<set name="ac">16 (scale armor, shield)</set>
+			<set name="hp">26 (4d8 + 8)</set>
+			<set name="speed">15 ft.</set>
+			<set name="strength">14</set>
+			<set name="dexterity">11</set>
+			<set name="constitution">14</set>
+			<set name="intelligence">2</set>
+			<set name="wisdom">6</set>
+			<set name="charisma">1</set>
+			<set name="resistances">poison</set>
+			<set name="conditionImmunities">blinded, charmed, frightened, paralyzed</set>
+			<set name="senses">blindsight 30 ft. (blind beyond this radius), passive Perception 8</set>
+			<set name="languages">—</set>
+			<set name="challenge">1/2</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Emerald Enclave Scout" type="Information" source="Out of the Abyss" id="ID_WOTC_OOTA_INFORMATION_EMERALD_ENCLAVE_SCOUT_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium humanoid (dwarf), lawful neutral</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 16 (breastplate)</li>
+				<li><strong>Hit Points</strong> 19 (3d8 + 6)</li>
+				<li><strong>Speed</strong> 25 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>11 (+0)</td><td>14 (+2)</td><td>14 (+2)</td><td>11 (+0)</td><td>13 (+1)</td><td>11 (+0)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Skills</strong> Nature +4, Perception +5, Stealth +6, Survival +5</li>
+				<li><strong>Damage Resistances</strong> poison</li>
+				<li><strong>Senses</strong> darkvision 60 ft., passive Perception 15</li>
+				<li><strong>Languages</strong> Common, Dwarvish</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 1/2 (100 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Dwarven Resilience.</em></strong> The scout has advantage on saving throws against poison.</li>
+				<li><strong><em>Keen Hearing and Sight.</em></strong> The scout has advantage on Wisdom (Perception) checks that rely on hearing or sight.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> The scout makes two melee attacks.</li>
+				<li><strong><em>War Pick.</em></strong> <em>Melee Weapon Attack:</em> +4 to hit, reach 5 ft., one target. <em>Hit:</em> 7 (1d8 + 3) piercing damage.</li>
+				<li><strong><em>Heavy Crossbow.</em></strong> <em>Ranged Weapon Attack:</em> +3 to hit, range 100/400 ft., one target. <em>Hit:</em> 5 (1d10) piercing damage.</li>
+			</ul>
+			<p><em>Source: Out of the Abyss, p. 130</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">humanoid (dwarf)</set>
+			<set name="alignment">lawful neutral</set>
+			<set name="ac">16 (breastplate)</set>
+			<set name="hp">19 (3d8 + 6)</set>
+			<set name="speed">25 ft.</set>
+			<set name="strength">11</set>
+			<set name="dexterity">14</set>
+			<set name="constitution">14</set>
+			<set name="intelligence">11</set>
+			<set name="wisdom">13</set>
+			<set name="charisma">11</set>
+			<set name="skills">Nature +4, Perception +5, Stealth +6, Survival +5</set>
+			<set name="resistances">poison</set>
+			<set name="senses">darkvision 60 ft., passive Perception 15</set>
+			<set name="languages">Common, Dwarvish</set>
+			<set name="challenge">1/2</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Giant Riding Lizard" type="Information" source="Out of the Abyss" id="ID_WOTC_OOTA_INFORMATION_GIANT_RIDING_LIZARD_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Large beast, unaligned</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 12 (natural armor)</li>
+				<li><strong>Hit Points</strong> 19 (3d10 + 3)</li>
+				<li><strong>Speed</strong> 30 ft., climb 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>15 (+2)</td><td>12 (+1)</td><td>13 (+1)</td><td>2 (-4)</td><td>10 (+0)</td><td>5 (-3)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Senses</strong> darkvision 30 ft., passive Perception 10</li>
+				<li><strong>Languages</strong> —</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 1/4 (50 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Spider Climb.</em></strong> The lizard can climb difficult surfaces, including upside down on ceilings, without needing to make an ability check.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Bite.</em></strong> <em>Melee Weapon Attack:</em> +4 to hit, reach 5 ft., one target. <em>Hit:</em> 6 (1d8 + 2) piercing damage.</li>
+			</ul>
+			<p><em>Source: Out of the Abyss, p. 131</em></p>
+		</description>
+		<setters>
+			<set name="size">Large</set>
+			<set name="type">beast</set>
+			<set name="alignment">unaligned</set>
+			<set name="ac">12 (natural armor)</set>
+			<set name="hp">19 (3d10 + 3)</set>
+			<set name="speed">30 ft., climb 30 ft.</set>
+			<set name="strength">15</set>
+			<set name="dexterity">12</set>
+			<set name="constitution">13</set>
+			<set name="intelligence">2</set>
+			<set name="wisdom">10</set>
+			<set name="charisma">5</set>
+			<set name="senses">darkvision 30 ft., passive Perception 10</set>
+			<set name="languages">—</set>
+			<set name="challenge">1/4</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Grisha" type="Information" source="Out of the Abyss" id="ID_WOTC_OOTA_INFORMATION_GRISHA_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium humanoid (Damaran human), chaotic evil</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 18 (chain mail, shield)</li>
+				<li><strong>Hit Points</strong> 33 (6d8 + 6)</li>
+				<li><strong>Speed</strong> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>14 (+2)</td><td>12 (+1)</td><td>12 (+1)</td><td>11 (+0)</td><td>14 (+2)</td><td>16 (+3)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Saving Throws</strong> Wis +4, Cha +5</li>
+				<li><strong>Skills</strong> Persuasion +5, Religion +2</li>
+				<li><strong>Senses</strong> passive Perception 12</li>
+				<li><strong>Languages</strong> Common, Undercommon</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 2 (450 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Spellcasting.</em></strong> Grisha is a 6th-level spellcaster. His spellcasting ability is Wisdom (spell save DC 12, +4 to hit with spell attacks). He has the following cleric spells prepared:</li>
+				<li style="margin-left:1em">Cantrips (at will): <em>guidance, light, sacred flame, thaumaturgy</em></li>
+				<li style="margin-left:1em">1st level (4 slots): <em>cure wounds, divine favor, inflict wounds, protection from poison, shield of faith</em></li>
+				<li style="margin-left:1em">2nd level (3 slots): <em>continual flame, hold person, magic weapon, spiritual weapon</em></li>
+				<li style="margin-left:1em">3rd level (3 slots): <em>bestow curse, dispel magic, spirit guardians</em></li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> Grisha makes two attacks with his <em>+1 flail</em>.</li>
+				<li><strong><em>+1 Flail.</em></strong> <em>Melee Weapon Attack:</em> +5 to hit, reach 5 ft., one target. <em>Hit:</em> 7 (1d8 + 3) bludgeoning damage.</li>
+			</ul>
+			<p><em>Source: Out of the Abyss, p. 232</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">humanoid (Damaran human)</set>
+			<set name="alignment">chaotic evil</set>
+			<set name="ac">18 (chain mail, shield)</set>
+			<set name="hp">33 (6d8 + 6)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">14</set>
+			<set name="dexterity">12</set>
+			<set name="constitution">12</set>
+			<set name="intelligence">11</set>
+			<set name="wisdom">14</set>
+			<set name="charisma">16</set>
+			<set name="saves">Wis +4, Cha +5</set>
+			<set name="skills">Persuasion +5, Religion +2</set>
+			<set name="senses">passive Perception 12</set>
+			<set name="languages">Common, Undercommon</set>
+			<set name="challenge">2</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Hook Horror Spore Servant" type="Information" source="Out of the Abyss" id="ID_WOTC_OOTA_INFORMATION_HOOK_HORROR_SPORE_SERVANT_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium plant, unaligned</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 15 (natural armor)</li>
+				<li><strong>Hit Points</strong> 75 (10d10 + 20)</li>
+				<li><strong>Speed</strong> 20 ft., climb 20 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>18 (+4)</td><td>10 (+0)</td><td>15 (+2)</td><td>2 (-4)</td><td>6 (-2)</td><td>1 (-5)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Condition Immunities</strong> blinded, charmed, frightened, paralyzed</li>
+				<li><strong>Senses</strong> blindsight 30 ft. (blind beyond this radius), passive Perception 8</li>
+				<li><strong>Languages</strong> —</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 3 (700 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> The spore servant makes two hook attacks.</li>
+				<li><strong><em>Hook.</em></strong> <em>Melee Weapon Attack:</em> +6 to hit, reach 10 ft., one target. <em>Hit:</em> 11 (2d6 + 4) piercing damage.</li>
+			</ul>
+			<p><em>Source: Out of the Abyss, p. 229</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">plant</set>
+			<set name="alignment">unaligned</set>
+			<set name="ac">15 (natural armor)</set>
+			<set name="hp">75 (10d10 + 20)</set>
+			<set name="speed">20 ft., climb 20 ft.</set>
+			<set name="strength">18</set>
+			<set name="dexterity">10</set>
+			<set name="constitution">15</set>
+			<set name="intelligence">2</set>
+			<set name="wisdom">6</set>
+			<set name="charisma">1</set>
+			<set name="conditionImmunities">blinded, charmed, frightened, paralyzed</set>
+			<set name="senses">blindsight 30 ft. (blind beyond this radius), passive Perception 8</set>
+			<set name="languages">—</set>
+			<set name="challenge">3</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Ixitxachitl" type="Information" source="Out of the Abyss" id="ID_WOTC_OOTA_INFORMATION_IXITXACHITL_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Small aberration, chaotic evil</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 15 (natural armor)</li>
+				<li><strong>Hit Points</strong> 18 (4d6 + 4)</li>
+				<li><strong>Speed</strong> 0 ft., swim 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>12 (+1)</td><td>16 (+3)</td><td>13 (+1)</td><td>12 (+1)</td><td>13 (+1)</td><td>7 (-2)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Senses</strong> darkvision 60 ft., passive Perception 11</li>
+				<li><strong>Languages</strong> Abyssal, Ixitxachitl</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 1/4 (50 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Bite.</em></strong> <em>Melee Weapon Attack:</em> +3 to hit, reach 5 ft., one target. <em>Hit:</em> 4 (1d6 + 1) piercing damage.</li>
+			</ul>
+			<h4 style="margin-top:10px">Reactions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Barbed Tail.</em></strong> When a creature provokes an opportunity attack from the ixitxachitl, the ixitxachitl can make this attack instead of using its bite. <em>Melee Weapon Attack:</em> +5 to hit, reach 5 ft., one target. <em>Hit:</em> 7 (1d8 + 3) piercing damage.</li>
+			</ul>
+			<p><em>Source: Out of the Abyss, p. 225</em></p>
+		</description>
+		<setters>
+			<set name="size">Small</set>
+			<set name="type">aberration</set>
+			<set name="alignment">chaotic evil</set>
+			<set name="ac">15 (natural armor)</set>
+			<set name="hp">18 (4d6 + 4)</set>
+			<set name="speed">0 ft., swim 30 ft.</set>
+			<set name="strength">12</set>
+			<set name="dexterity">16</set>
+			<set name="constitution">13</set>
+			<set name="intelligence">12</set>
+			<set name="wisdom">13</set>
+			<set name="charisma">7</set>
+			<set name="senses">darkvision 60 ft., passive Perception 11</set>
+			<set name="languages">Abyssal, Ixitxachitl</set>
+			<set name="challenge">1/4</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Ixitxachitl Cleric" type="Information" source="Out of the Abyss" id="ID_WOTC_OOTA_INFORMATION_IXITXACHITL_CLERIC_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Small aberration, chaotic evil</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 15 (natural armor)</li>
+				<li><strong>Hit Points</strong> 18 (4d6 + 4)</li>
+				<li><strong>Speed</strong> 0 ft., swim 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>12 (+1)</td><td>16 (+3)</td><td>13 (+1)</td><td>12 (+1)</td><td>13 (+1)</td><td>7 (-2)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Senses</strong> darkvision 60 ft., passive Perception 11</li>
+				<li><strong>Languages</strong> Abyssal, Ixitxachitl</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 1/4 (50 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Spellcasting (Variant).</em></strong> The ixitxachitl is a 5th-level spellcaster that uses Wisdom as its spellcasting ability (spell save DC 11, +3 to hit with spell attacks). It has the following cleric spells prepared (a vampiric ixitxachitl can have this trait too):</li>
+				<li style="margin-left:1em">Cantrips (at will): <em>guidance, thaumaturgy</em></li>
+				<li style="margin-left:1em">1st level (4 slots): <em>charm person, create or destroy water</em></li>
+				<li style="margin-left:1em">2nd level (3 slots): <em>hold person, silence</em></li>
+				<li style="margin-left:1em">3rd level (2 slots): <em>dispel magic, tongues</em></li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Bite.</em></strong> <em>Melee Weapon Attack:</em> +3 to hit, reach 5 ft., one target. <em>Hit:</em> 4 (1d6 + 1) piercing damage.</li>
+			</ul>
+			<h4 style="margin-top:10px">Reactions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Barbed Tail.</em></strong> When a creature provokes an opportunity attack from the ixitxachitl, the ixitxachitl can make this attack instead of using its bite. <em>Melee Weapon Attack:</em> +5 to hit, reach 5 ft., one target. <em>Hit:</em> 7 (1d8 + 3) piercing damage.</li>
+			</ul>
+			<p><em>Source: Out of the Abyss, p. 226</em></p>
+		</description>
+		<setters>
+			<set name="size">Small</set>
+			<set name="type">aberration</set>
+			<set name="alignment">chaotic evil</set>
+			<set name="ac">15 (natural armor)</set>
+			<set name="hp">18 (4d6 + 4)</set>
+			<set name="speed">0 ft., swim 30 ft.</set>
+			<set name="strength">12</set>
+			<set name="dexterity">16</set>
+			<set name="constitution">13</set>
+			<set name="intelligence">12</set>
+			<set name="wisdom">13</set>
+			<set name="charisma">7</set>
+			<set name="senses">darkvision 60 ft., passive Perception 11</set>
+			<set name="languages">Abyssal, Ixitxachitl</set>
+			<set name="challenge">1/4</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Lords’ Alliance Guard" type="Information" source="Out of the Abyss" id="ID_WOTC_OOTA_INFORMATION_LORDS_ALLIANCE_GUARD_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium humanoid (dwarf), chaotic good</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 16 (chain shirt, shield)</li>
+				<li><strong>Hit Points</strong> 11 (2d8 + 2)</li>
+				<li><strong>Speed</strong> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>14 (+2)</td><td>12 (+1)</td><td>12 (+1)</td><td>10 (+0)</td><td>11 (+0)</td><td>10 (+0)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Skills</strong> Perception +2</li>
+				<li><strong>Damage Resistances</strong> poison</li>
+				<li><strong>Senses</strong> darkvision 60 ft., passive Perception 12</li>
+				<li><strong>Languages</strong> Common, Dwarvish</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 1/4 (50 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Dwarven Resilience.</em></strong> The guard has advantage on saving throws against poison.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Halberd.</em></strong> <em>Melee Weapon Attack:</em> +4 to hit, reach 10 ft., one target. <em>Hit:</em> 7 (1d10 + 2) slashing damage.</li>
+			</ul>
+			<p><em>Source: Out of the Abyss, p. 131</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">humanoid (dwarf)</set>
+			<set name="alignment">chaotic good</set>
+			<set name="ac">16 (chain shirt, shield)</set>
+			<set name="hp">11 (2d8 + 2)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">14</set>
+			<set name="dexterity">12</set>
+			<set name="constitution">12</set>
+			<set name="intelligence">10</set>
+			<set name="wisdom">11</set>
+			<set name="charisma">10</set>
+			<set name="skills">Perception +2</set>
+			<set name="resistances">poison</set>
+			<set name="senses">darkvision 60 ft., passive Perception 12</set>
+			<set name="languages">Common, Dwarvish</set>
+			<set name="challenge">1/4</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Lords’ Alliance Spy" type="Information" source="Out of the Abyss" id="ID_WOTC_OOTA_INFORMATION_LORDS_ALLIANCE_SPY_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium humanoid (human), neutral</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 13 (leather armor)</li>
+				<li><strong>Hit Points</strong> 27 (6d8)</li>
+				<li><strong>Speed</strong> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>10 (+0)</td><td>15 (+2)</td><td>10 (+0)</td><td>12 (+1)</td><td>14 (+2)</td><td>16 (+3)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Skills</strong> Deception +5, Insight +4, Investigation +5, Perception +6, Persuasion +5, Sleight of Hand +4, Stealth +4</li>
+				<li><strong>Senses</strong> passive Perception 16</li>
+				<li><strong>Languages</strong> Common, Dwarvish</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 1 (200 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Cunning Action.</em></strong> On each of its turns, the spy can use a bonus action to take the Dash, Disengage, or Hide action.</li>
+				<li><strong><em>Sneak Attack (1/Turn).</em></strong> The spy deals an extra 7 (2d6) damage when it hits a target with a weapon attack and has advantage on the attack roll, or when the target is within 5 feet of an ally of the spy that isn’t incapacitated and the spy doesn’t have disadvantage on the attack roll.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> The spy makes two melee attacks.</li>
+				<li><strong><em>Shortsword.</em></strong> <em>Melee Weapon Attack:</em> +4 to hit, reach 5 ft., one target. <em>Hit:</em> 5 (1d6 + 2) piercing damage.</li>
+				<li><strong><em>Hand Crossbow.</em></strong> <em>Ranged Weapon Attack:</em> +4 to hit, range 30/120 ft., one target. <em>Hit:</em> 5 (1d6 + 2) piercing damage.</li>
+			</ul>
+			<p><em>Source: Out of the Abyss, p. 131</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">humanoid (human)</set>
+			<set name="alignment">neutral</set>
+			<set name="ac">13 (leather armor)</set>
+			<set name="hp">27 (6d8)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">10</set>
+			<set name="dexterity">15</set>
+			<set name="constitution">10</set>
+			<set name="intelligence">12</set>
+			<set name="wisdom">14</set>
+			<set name="charisma">16</set>
+			<set name="skills">Deception +5, Insight +4, Investigation +5, Perception +6, Persuasion +5, Sleight of Hand +4, Stealth +4</set>
+			<set name="senses">passive Perception 16</set>
+			<set name="languages">Common, Dwarvish</set>
+			<set name="challenge">1</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Narrak" type="Information" source="Out of the Abyss" id="ID_WOTC_OOTA_INFORMATION_NARRAK_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Small humanoid (derro), chaotic evil</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 12 (15 with mage armor)</li>
+				<li><strong>Hit Points</strong> 40 (9d6 + 9)</li>
+				<li><strong>Speed</strong> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>9 (-1)</td><td>14 (+2)</td><td>13 (+1)</td><td>14 (+2)</td><td>5 (-3)</td><td>16 (+3)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Saving Throws</strong> Dex +4, Cha +5</li>
+				<li><strong>Skills</strong> Arcana +4, Stealth +4</li>
+				<li><strong>Senses</strong> darkvision 120 ft., passive Perception 7</li>
+				<li><strong>Languages</strong> Dwarvish, Undercommon</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 2 (450 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Insanity.</em></strong> Narrak has advantage on saving throws against being charmed or frightened.</li>
+				<li><strong><em>Magic Resistance.</em></strong> Narrak has advantage on saving throws against spells and other magical effects.</li>
+				<li><strong><em>Spellcasting.</em></strong> Narrak is a 5th-level spellcaster. His spellcasting ability is Charisma (save DC 13, +5 to hit with spell attacks). He has two 2nd-level spell slots, which he regains after finishing a short or long rest, and knows the following warlock spells:</li>
+				<li style="margin-left:1em">Cantrips (at will): <em>eldritch blast, friends, poison spray</em></li>
+				<li style="margin-left:1em">1st level: <em>armor of Agathys, charm person, hex</em></li>
+				<li style="margin-left:1em">2nd level: <em>hold person, ray of enfeeblement, spider climb</em></li>
+				<li><strong><em>Sunlight Sensitivity.</em></strong> While in sunlight, Narrak has disadvantage on attack rolls, as well as on Wisdom (Perception) checks that rely on sight.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Armor of Shadows (Recharges after a Short or Long Rest).</em></strong> Narrak casts <em>mage armor</em> on himself.</li>
+				<li><strong><em>Shortsword.</em></strong> <em>Melee Weapon Attack:</em> +4 to hit, reach 5 ft., one creature. <em>Hit:</em> 5 (1d6 + 2) piercing damage.</li>
+				<li><strong><em>One with Shadows.</em></strong> While he is in dim light or darkness, Narrak can become invisible. He remains so until he moves or takes an action or reaction.</li>
+			</ul>
+			<p><em>Source: Out of the Abyss, p. 232</em></p>
+		</description>
+		<setters>
+			<set name="size">Small</set>
+			<set name="type">humanoid (derro)</set>
+			<set name="alignment">chaotic evil</set>
+			<set name="ac">12 (15 with mage armor)</set>
+			<set name="hp">40 (9d6 + 9)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">9</set>
+			<set name="dexterity">14</set>
+			<set name="constitution">13</set>
+			<set name="intelligence">14</set>
+			<set name="wisdom">5</set>
+			<set name="charisma">16</set>
+			<set name="saves">Dex +4, Cha +5</set>
+			<set name="skills">Arcana +4, Stealth +4</set>
+			<set name="senses">darkvision 120 ft., passive Perception 7</set>
+			<set name="languages">Dwarvish, Undercommon</set>
+			<set name="challenge">2</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="The Pudding King" type="Information" source="Out of the Abyss" id="ID_WOTC_OOTA_INFORMATION_THE_PUDDING_KING_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Small humanoid (gnome, shapechanger), chaotic evil</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 13 (16 with mage armor)</li>
+				<li><strong>Hit Points</strong> 49 (9d6 + 18)</li>
+				<li><strong>Speed</strong> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>10 (+0)</td><td>16 (+3)</td><td>14 (+2)</td><td>12 (+1)</td><td>8 (-1)</td><td>17 (+3)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Saving Throws</strong> Con +5, Cha +6</li>
+				<li><strong>Skills</strong> Arcana +4, Perception +2, Stealth +6, Survival +2</li>
+				<li><strong>Damage Resistances</strong> acid, poison</li>
+				<li><strong>Condition Immunities</strong> poisoned</li>
+				<li><strong>Senses</strong> darkvision 60 ft., passive Perception 12</li>
+				<li><strong>Languages</strong> Abyssal, Gnomish, Terran, Undercommon</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 4 (1,100 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Stone Camouflage.</em></strong> The Pudding King has advantage on Dexterity (Stealth) checks made to hide in rocky terrain.</li>
+				<li><strong><em>Gnome Cunning.</em></strong> The Pudding King has advantage on Intelligence, Wisdom, and Charisma saving throws against magic.</li>
+				<li><strong><em>Innate Spellcasting.</em></strong> The Pudding King’s innate spellcasting ability is Intelligence (spell save DC 12). He can innately cast the following spells, requiring no material components:</li>
+				<li style="margin-left:1em">At will: <em>nondetection (self only)</em></li>
+				<li style="margin-left:1em">1/day each: <em>blindness/deafness, blur, disguise self</em></li>
+				<li><strong><em>Insanity.</em></strong> The Pudding King has advantage on saving throws against being charmed or frightened.</li>
+				<li><strong><em>Spellcasting.</em></strong> The Pudding King is a 9th-level spellcaster. His spellcasting ability is Charisma (spell save DC 14, +6 to hit with spell attacks). He knows the following sorcerer spells:</li>
+				<li style="margin-left:1em">Cantrips (at will): <em>acid splash, light, mage hand, poison spray, prestidigitation</em></li>
+				<li style="margin-left:1em">1st level (4 slots): <em>false life, mage armor, ray of sickness, shield</em></li>
+				<li style="margin-left:1em">2nd level (3 slots): <em>crown of madness, misty step</em></li>
+				<li style="margin-left:1em">3rd level (3 slots): <em>gaseous form, stinking cloud</em></li>
+				<li style="margin-left:1em">4th level (3 slots): <em>blight, confusion</em></li>
+				<li style="margin-left:1em">5th level (1 slot): <em>cloudkill</em></li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>War Pick.</em></strong> <em>Melee Weapon Attack:</em> +3 to hit, reach 5 ft., one target. <em>Hit:</em> 4 (1d8) piercing damage.</li>
+				<li><strong><em>Change Shape.</em></strong> The Pudding King magically transforms into an ooze or back into his true form. He reverts if he dies. His equipment is absorbed by the new form. As an ooze, he keeps his alignment, hit points, Hit Dice, Intelligence, Wisdom, and Charisma scores, and this action. His other statistics are replaced by those of the new form.</li>
+				<li><strong><em>Create Green Slime (Recharges after a Long Rest).</em></strong> A patch of green slime (see the <em>Dungeon Master’s Guide</em>) appears on a section of wall, ceiling, or floor within 30 feet of the Pudding King.</li>
+			</ul>
+			<p><em>Source: Out of the Abyss, p. 233</em></p>
+		</description>
+		<setters>
+			<set name="size">Small</set>
+			<set name="type">humanoid (gnome, shapechanger)</set>
+			<set name="alignment">chaotic evil</set>
+			<set name="ac">13 (16 with mage armor)</set>
+			<set name="hp">49 (9d6 + 18)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">10</set>
+			<set name="dexterity">16</set>
+			<set name="constitution">14</set>
+			<set name="intelligence">12</set>
+			<set name="wisdom">8</set>
+			<set name="charisma">17</set>
+			<set name="saves">Con +5, Cha +6</set>
+			<set name="skills">Arcana +4, Perception +2, Stealth +6, Survival +2</set>
+			<set name="resistances">acid, poison</set>
+			<set name="conditionImmunities">poisoned</set>
+			<set name="senses">darkvision 60 ft., passive Perception 12</set>
+			<set name="languages">Abyssal, Gnomish, Terran, Undercommon</set>
+			<set name="challenge">4</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Troglodyte Champion of Laogzed" type="Information" source="Out of the Abyss" id="ID_WOTC_OOTA_INFORMATION_TROGLODYTE_CHAMPION_OF_LAOGZED_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium humanoid (troglodyte), chaotic evil</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 14 (natural armor)</li>
+				<li><strong>Hit Points</strong> 59 (7d8 + 28)</li>
+				<li><strong>Speed</strong> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>18 (+4)</td><td>12 (+1)</td><td>18 (+4)</td><td>8 (-1)</td><td>12 (+1)</td><td>12 (+1)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Skills</strong> Athletics +6, Intimidation +3, Stealth +3</li>
+				<li><strong>Senses</strong> darkvision 60 ft., passive Perception 11</li>
+				<li><strong>Languages</strong> Troglodyte</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 3 (700 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Chameleon Skin.</em></strong> The troglodyte has advantage on Dexterity (Stealth) checks made to hide.</li>
+				<li><strong><em>Stench.</em></strong> Any creature other than a troglodyte that starts its turn within 5 feet of the troglodyte must succeed on a DC 14 Constitution saving throw or be poisoned until the start of its next turn. On a successful save, the creature is immune to the stench of all troglodytes for 1 hour.</li>
+				<li><strong><em>Sunlight Sensitivity.</em></strong> While in sunlight, the troglodyte has disadvantage on attack rolls, as well as on Wisdom (Perception) checks that rely on sight.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> The troglodyte makes three attacks: one with its bite and two with either its claws or its greatclub.</li>
+				<li><strong><em>Bite.</em></strong> <em>Melee Weapon Attack:</em> +6 to hit, reach 5 ft., one target. <em>Hit:</em> 6 (1d4 + 4) piercing damage.</li>
+				<li><strong><em>Claw.</em></strong> <em>Melee Weapon Attack:</em> +6 to hit, reach 5 ft., one target. <em>Hit:</em> 6 (1d4 + 4) slashing damage.</li>
+				<li><strong><em>Greatclub.</em></strong> <em>Melee Weapon Attack:</em> +6 to hit, reach 5 ft., one target. <em>Hit:</em> 8 (1d8 + 4) bludgeoning damage.</li>
+				<li><strong><em>Acid Spray (Recharge 6).</em></strong> Each creature in a line 15 feet long and 5 feet wide makes a DC 14 Dexterity saving throw, taking 10 (3d6) acid damage on a failure, or half as much damage on a success.</li>
+			</ul>
+			<p><em>Source: Out of the Abyss, p. 229</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">humanoid (troglodyte)</set>
+			<set name="alignment">chaotic evil</set>
+			<set name="ac">14 (natural armor)</set>
+			<set name="hp">59 (7d8 + 28)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">18</set>
+			<set name="dexterity">12</set>
+			<set name="constitution">18</set>
+			<set name="intelligence">8</set>
+			<set name="wisdom">12</set>
+			<set name="charisma">12</set>
+			<set name="skills">Athletics +6, Intimidation +3, Stealth +3</set>
+			<set name="senses">darkvision 60 ft., passive Perception 11</set>
+			<set name="languages">Troglodyte</set>
+			<set name="challenge">3</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Vampiric Ixitxachitl" type="Information" source="Out of the Abyss" id="ID_WOTC_OOTA_INFORMATION_VAMPIRIC_IXITXACHITL_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium aberration, chaotic evil</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 16 (natural armor)</li>
+				<li><strong>Hit Points</strong> 44 (8d8 + 8)</li>
+				<li><strong>Speed</strong> 0 ft., swim 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>14 (+2)</td><td>18 (+4)</td><td>13 (+1)</td><td>12 (+1)</td><td>13 (+1)</td><td>7 (-2)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Senses</strong> darkvision 60 ft., passive Perception 11</li>
+				<li><strong>Languages</strong> Abyssal, Ixitxachitl</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 2 (450 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Regeneration.</em></strong> The ixitxachitl regains 10 hit points at the start of its turn. It dies only if it starts its turn with 0 hit points.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Vampiric Bite.</em></strong> <em>Melee Weapon Attack:</em> +4 to hit, reach 5 ft., one target. <em>Hit:</em> 6 (1d8 + 2) piercing damage. The target must succeed on a DC 11 Constitution saving throw, or its hit point maximum is reduced by the damage taken until it finishes a long rest, and the ixitxachitl regains that many hit points. The target dies if its maximum drops to 0.</li>
+			</ul>
+			<h4 style="margin-top:10px">Reactions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Barbed Tail.</em></strong> When a creature provokes an opportunity attack from the ixitxachitl, the ixitxachitl can make this attack instead of using its bite. <em>Melee Weapon Attack:</em> +6 to hit, reach 10 ft., one target. <em>Hit:</em> 9 (1d10 + 4) piercing damage.</li>
+			</ul>
+			<p><em>Source: Out of the Abyss, p. 226</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">aberration</set>
+			<set name="alignment">chaotic evil</set>
+			<set name="ac">16 (natural armor)</set>
+			<set name="hp">44 (8d8 + 8)</set>
+			<set name="speed">0 ft., swim 30 ft.</set>
+			<set name="strength">14</set>
+			<set name="dexterity">18</set>
+			<set name="constitution">13</set>
+			<set name="intelligence">12</set>
+			<set name="wisdom">13</set>
+			<set name="charisma">7</set>
+			<set name="senses">darkvision 60 ft., passive Perception 11</set>
+			<set name="languages">Abyssal, Ixitxachitl</set>
+			<set name="challenge">2</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Veteran of the Gauntlet" type="Information" source="Out of the Abyss" id="ID_WOTC_OOTA_INFORMATION_VETERAN_OF_THE_GAUNTLET_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium humanoid (human), lawful good</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 17 (splint)</li>
+				<li><strong>Hit Points</strong> 58 (9d8 + 18)</li>
+				<li><strong>Speed</strong> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>16 (+3)</td><td>13 (+1)</td><td>14 (+2)</td><td>10 (+0)</td><td>11 (+0)</td><td>10 (+0)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Skills</strong> Athletics +5, Perception +2</li>
+				<li><strong>Senses</strong> passive Perception 12</li>
+				<li><strong>Languages</strong> Common, Dwarvish</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 3 (700 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> The veteran makes two longsword attacks. If it has a shortsword drawn, it can also make a shortsword attack.</li>
+				<li><strong><em>Longsword.</em></strong> <em>Melee Weapon Attack:</em> +5 to hit, reach 5 ft., one target. <em>Hit:</em> 7 (1d8 + 3) slashing damage, or 8 (1d10 + 3) slashing damage if used with two hands.</li>
+				<li><strong><em>Shortsword.</em></strong> <em>Melee Weapon Attack:</em> +5 to hit, reach 5 ft., one target. <em>Hit:</em> 6 (1d6 + 3) piercing damage.</li>
+				<li><strong><em>Heavy Crossbow.</em></strong> <em>Ranged Weapon Attack:</em> +3 to hit, range 100/400 ft., one target. <em>Hit:</em> 5 (1d10) piercing damage.</li>
+			</ul>
+			<p><em>Source: Out of the Abyss, p. 130</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">humanoid (human)</set>
+			<set name="alignment">lawful good</set>
+			<set name="ac">17 (splint)</set>
+			<set name="hp">58 (9d8 + 18)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">16</set>
+			<set name="dexterity">13</set>
+			<set name="constitution">14</set>
+			<set name="intelligence">10</set>
+			<set name="wisdom">11</set>
+			<set name="charisma">10</set>
+			<set name="skills">Athletics +5, Perception +2</set>
+			<set name="senses">passive Perception 12</set>
+			<set name="languages">Common, Dwarvish</set>
+			<set name="challenge">3</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Yestabrod" type="Information" source="Out of the Abyss" id="ID_WOTC_OOTA_INFORMATION_YESTABROD_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Large monstrosity, chaotic evil</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 15 (natural armor)</li>
+				<li><strong>Hit Points</strong> 75 (10d10 + 20)</li>
+				<li><strong>Speed</strong> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>12 (+1)</td><td>10 (+0)</td><td>14 (+2)</td><td>13 (+1)</td><td>15 (+2)</td><td>10 (+0)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Damage Immunities</strong> poison</li>
+				<li><strong>Condition Immunities</strong> poisoned</li>
+				<li><strong>Senses</strong> darkvision 120 ft., passive Perception 12</li>
+				<li><strong>Languages</strong> Abyssal, telepathy 60 ft.</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 4 (1,100 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Legendary Resistance (1/Day).</em></strong> If Yestabrod fails a saving throw, it can choose to succeed instead.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Slam.</em></strong> <em>Melee Weapon Attack:</em> +3 to hit, reach 5 ft., one target. <em>Hit:</em> 8 (3d4 + 1) bludgeoning damage plus 7 (3d4) poison damage.</li>
+				<li><strong><em>Caustic Spores (1/Day).</em></strong> Each creature in a 30-foot cone must succeed on a DC 12 Dexterity saving throw or take 1d6 acid damage at the start of each of Yestabrod’s turns. The target repeats the save at the end of each of its turns, ending the effect on a success.</li>
+				<li><strong><em>Infestation Spores (1/Day).</em></strong> Spores fill a 10-foot-radius sphere centered on Yestabrod for 1 minute. A flesh-and-blood creature in the cloud when it appears, or that enters it later, makes a DC 12 Constitution saving throw. On a success, it can’t be infected by these spores for 24 hours. On a failure, it is infected with the spores of Zuggtmoy disease and gains a random form of indefinite madness that lasts until it is cured or dies. It can’t be reinfected, and it repeats the save every 24 hours, ending the infection on a success. After three failures, it dies and is reanimated as a spore servant if it is a kind of creature that can be one.</li>
+			</ul>
+			<h4 style="margin-top:10px">Legendary Actions</h4>
+			<p>Yestabrod can take 2 legendary actions, choosing from the options below. Only one legendary action option can be used at a time and only at the end of another creature’s turn. Yestabrod regains spent legendary actions at the start of its turn.</p>
+			<ul class="unstyled">
+				<li><strong><em>Corpse Burst.</em></strong> A corpse within 20 feet of Yestabrod erupts. Each creature within 10 feet of the corpse must succeed on a DC 12 Dexterity saving throw or take 7 (2d6) acid damage.</li>
+				<li><strong><em>Foul Absorption.</em></strong> Yestabrod absorbs putrescence from a corpse within 5 feet, regaining 1d8 + 2 hit points.</li>
+			</ul>
+			<p><em>Source: Out of the Abyss, p. 233</em></p>
+		</description>
+		<setters>
+			<set name="size">Large</set>
+			<set name="type">monstrosity</set>
+			<set name="alignment">chaotic evil</set>
+			<set name="ac">15 (natural armor)</set>
+			<set name="hp">75 (10d10 + 20)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">12</set>
+			<set name="dexterity">10</set>
+			<set name="constitution">14</set>
+			<set name="intelligence">13</set>
+			<set name="wisdom">15</set>
+			<set name="charisma">10</set>
+			<set name="immunities">poison</set>
+			<set name="conditionImmunities">poisoned</set>
+			<set name="senses">darkvision 120 ft., passive Perception 12</set>
+			<set name="languages">Abyssal, telepathy 60 ft.</set>
+			<set name="challenge">4</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Zhentarim Thug" type="Information" source="Out of the Abyss" id="ID_WOTC_OOTA_INFORMATION_ZHENTARIM_THUG_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium humanoid (human), neutral</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 11 (leather armor)</li>
+				<li><strong>Hit Points</strong> 32 (5d8 + 10)</li>
+				<li><strong>Speed</strong> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>15 (+2)</td><td>11 (+0)</td><td>14 (+2)</td><td>10 (+0)</td><td>10 (+0)</td><td>11 (+0)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Skills</strong> Intimidation +2</li>
+				<li><strong>Senses</strong> passive Perception 10</li>
+				<li><strong>Languages</strong> Common</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 1/2 (100 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Pack Tactics.</em></strong> The thug has advantage on an attack roll against a creature if at least one of the thug’s allies is within 5 feet of the creature and the ally isn’t incapacitated.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> The thug makes two melee attacks.</li>
+				<li><strong><em>Mace.</em></strong> <em>Melee Weapon Attack:</em> +4 to hit, reach 5 ft., one target. <em>Hit:</em> 5 (1d6 + 2) bludgeoning damage.</li>
+				<li><strong><em>Heavy Crossbow.</em></strong> <em>Ranged Weapon Attack:</em> +2 to hit, range 100/400 ft., one target. <em>Hit:</em> 5 (1d10) piercing damage.</li>
+			</ul>
+			<p><em>Source: Out of the Abyss, p. 131</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">humanoid (human)</set>
+			<set name="alignment">neutral</set>
+			<set name="ac">11 (leather armor)</set>
+			<set name="hp">32 (5d8 + 10)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">15</set>
+			<set name="dexterity">11</set>
+			<set name="constitution">14</set>
+			<set name="intelligence">10</set>
+			<set name="wisdom">10</set>
+			<set name="charisma">11</set>
+			<set name="skills">Intimidation +2</set>
+			<set name="senses">passive Perception 10</set>
+			<set name="languages">Common</set>
+			<set name="challenge">1/2</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+</elements>

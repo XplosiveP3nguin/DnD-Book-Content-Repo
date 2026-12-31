@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Optional Rules</name>
+		<description>Variant and optional rules from the Dungeon Master’s Guide (2014).</description>
+		<update version="0.0.1">
+			<file name="optional-rules.xml" url="https://raw.githubusercontent.com/XplosiveP3nguin/DnD-Build-Content-Repo/master/core/dungeon-masters-guide/dm/optional-rules.xml" />
+		</update>
+	</info>
+
+	<element name="Proficiency Dice" type="Rule" source="Dungeon Master’s Guide" id="ID_WOTC_DMG_RULE_PROFICIENCY_DICE">
+		<supports>DM Rule, Optional Rule</supports>
+		<description>
+			<p>Instead of adding the proficiency bonus, roll a die. If a feature doubles the bonus, roll it twice.</p>
+			<table><thead><tr><td>Level</td><td>Bonus</td><td>Die</td></tr></thead><tr><td>1st–4th</td><td>+2</td><td>1d4</td></tr><tr><td>5th–8th</td><td>+3</td><td>1d6</td></tr><tr><td>9th–12th</td><td>+4</td><td>1d8</td></tr><tr><td>13th–16th</td><td>+5</td><td>1d10</td></tr><tr><td>17th–20th</td><td>+6</td><td>1d12</td></tr></table>
+			<p><i>Source: Dungeon Master’s Guide, p. 263</i></p>
+		</description>
+	</element>
+
+	<element name="Skill Variants" type="Rule" source="Dungeon Master’s Guide" id="ID_WOTC_DMG_RULE_SKILL_VARIANTS">
+		<supports>DM Rule, Optional Rule</supports>
+		<description>
+			<p><b><i>Ability check proficiency.</i></b> No skills. Each character is proficient in all checks with two abilities: one from the class below, and one the DM ties to the background. One pick covers two choices of Expertise, and an extra skill proficiency becomes another ability.</p>
+			<table><thead><tr><td>Class</td><td>Ability</td></tr></thead><tr><td>Barbarian</td><td>Strength, Dexterity or Wisdom</td></tr><tr><td>Bard</td><td>Any</td></tr><tr><td>Cleric</td><td>Intelligence, Wisdom or Charisma</td></tr><tr><td>Druid</td><td>Intelligence or Wisdom</td></tr><tr><td>Fighter</td><td>Strength, Dexterity or Wisdom</td></tr><tr><td>Monk</td><td>Strength, Dexterity or Intelligence</td></tr><tr><td>Paladin</td><td>Strength, Wisdom or Charisma</td></tr><tr><td>Ranger</td><td>Strength, Dexterity or Wisdom</td></tr><tr><td>Rogue</td><td>Dexterity, Intelligence, Wisdom or Charisma</td></tr><tr><td>Sorcerer</td><td>Intelligence or Charisma</td></tr><tr><td>Warlock</td><td>Intelligence or Charisma</td></tr><tr><td>Wizard</td><td>Intelligence or Wisdom</td></tr></table>
+			<p><b><i>Background proficiency.</i></b> No skills or tools. The bonus applies to any check that the character’s background reasonably covers.</p>
+			<p><b><i>Personality trait proficiency.</i></b> No skills. The bonus applies to checks that fit a positive personality trait (at least four of them). A negative trait that gets in the way gives disadvantage.</p>
+			<p><i>Source: Dungeon Master’s Guide, p. 263–264</i></p>
+		</description>
+	</element>
+
+	<element name="Hero Points" type="Rule" source="Dungeon Master’s Guide" id="ID_WOTC_DMG_RULE_HERO_POINTS">
+		<supports>DM Rule, Optional Rule</supports>
+		<description>
+			<p>A character starts with 5. At each new level, unspent points are lost and the total becomes 5 + half the level.</p>
+			<p>After an attack roll, check or save, but before its result applies, spend one to add 1d6. Only one per roll. One can also turn a failed death save into a success.</p>
+			<p><i>Source: Dungeon Master’s Guide, p. 264</i></p>
+		</description>
+	</element>
+
+	<element name="Honor and Sanity Scores" type="Rule" source="Dungeon Master’s Guide" id="ID_WOTC_DMG_RULE_HONOR_AND_SANITY_SCORES">
+		<supports>DM Rule, Optional Rule</supports>
+		<description>
+			<p>Extra ability scores. Add an 11 to the standard array, 3 points to point buy, or one more roll for each. Monsters without them use Charisma for Honor and Wisdom for Sanity.</p>
+			<p><b><i>Honor.</i></b> Not raised by ability score increases. The DM can move it by 1 after an adventure, between 1 and 20. Used for etiquette, reputation, and judging another’s Honor. Saves avoid breaches of honor.</p>
+			<p><b><i>Sanity.</i></b> Used for forbidden lore and alien magic. Saves resist sights and minds from other realms, and spells that attack the mind. A failure can bring madness. Each long-term or indefinite madness lowers Sanity by 1, which <i>greater restoration</i> restores.</p>
+			<p><i>Source: Dungeon Master’s Guide, p. 264–266</i></p>
+		</description>
+	</element>
+
+	<element name="Fear and Horror" type="Rule" source="Dungeon Master’s Guide" id="ID_WOTC_DMG_RULE_FEAR_AND_HORROR">
+		<supports>DM Rule, Optional Rule</supports>
+		<description>
+			<p><b><i>Fear.</i></b> A Wisdom save against a DC the DM sets, or be frightened for 1 minute, repeating the save at the end of each turn.</p>
+			<p><b><i>Horror.</i></b> A Charisma save, or gain a short-term or long-term madness.</p>
+			<p><i>Source: Dungeon Master’s Guide, p. 266</i></p>
+		</description>
+	</element>
+
+	<element name="Healing Variants" type="Rule" source="Dungeon Master’s Guide" id="ID_WOTC_DMG_RULE_HEALING_VARIANTS">
+		<supports>DM Rule, Optional Rule</supports>
+		<description>
+			<p><b><i>Healer’s kit dependency.</i></b> After a short rest, no one can spend Hit Dice until a use of a healer’s kit is spent on them.</p>
+			<p><b><i>Healing surges.</i></b> As an action, once per short or long rest, spend up to half your Hit Dice to heal. A long rest restores all Hit Dice, and a short rest restores a quarter of your level (at least one).</p>
+			<p><b><i>Slow natural healing.</i></b> A long rest restores no hit points, but Hit Dice can be spent at its end.</p>
+			<p><i>Source: Dungeon Master’s Guide, p. 266–267</i></p>
+		</description>
+	</element>
+
+	<element name="Rest Variants" type="Rule" source="Dungeon Master’s Guide" id="ID_WOTC_DMG_RULE_REST_VARIANTS">
+		<supports>DM Rule, Optional Rule</supports>
+		<description>
+			<p><b><i>Epic heroism.</i></b> A short rest is 5 minutes and a long rest 1 hour. For spellcasters, a 1-hour rest might restore only half their slots, of 5th level or lower, with the rest needing 8 hours.</p>
+			<p><b><i>Gritty realism.</i></b> A short rest is 8 hours and a long rest 7 days.</p>
+			<p><i>Source: Dungeon Master’s Guide, p. 267</i></p>
+		</description>
+	</element>
+
+	<element name="Explosives" type="Rule" source="Dungeon Master’s Guide" id="ID_WOTC_DMG_RULE_EXPLOSIVES">
+		<supports>DM Rule, Optional Rule</supports>
+		<description>
+			<table><thead><tr><td>Item</td><td>Cost</td><td>Weight</td></tr></thead><tr><td>Bomb</td><td>150 gp</td><td>1 lb.</td></tr><tr><td>Gunpowder, keg</td><td>250 gp</td><td>20 lb.</td></tr><tr><td>Gunpowder, powder horn</td><td>35 gp</td><td>2 lb.</td></tr><tr><td>Dynamite (stick)</td><td>—</td><td>1 lb.</td></tr><tr><td>Grenade, fragmentation</td><td>—</td><td>1 lb.</td></tr><tr><td>Grenade, smoke</td><td>—</td><td>2 lb.</td></tr><tr><td>Grenade launcher</td><td>—</td><td>7 lb.</td></tr></table>
+			<p><b><i>Bomb.</i></b> Action: throw it up to 60 feet. Each creature within 5 feet must succeed on a DC 12 Dexterity save or take 3d6 fire damage.</p>
+			<p><b><i>Gunpowder.</i></b> If set alight, creatures within 10 feet take fire damage, 3d6 for a horn or 7d6 for a keg, halved with a DC 12 Dexterity save. An ounce flares for 1 round, with bright light for 30 feet and dim light for 30 more.</p>
+			<p><b><i>Dynamite.</i></b> Action: throw it up to 60 feet. Each creature within 5 feet makes a DC 12 Dexterity save, taking 3d6 bludgeoning damage or half as much on a success. Each extra stick tied on adds 1d6 (up to 10d6) and 5 feet of radius (up to 20). A longer fuse burns for 1 to 6 rounds.</p>
+			<p><b><i>Fragmentation grenade.</i></b> Thrown up to 60 feet, or 120 with a launcher. Each creature within 20 feet makes a DC 15 Dexterity save, taking 5d6 piercing damage or half as much on a success.</p>
+			<p><b><i>Smoke grenade.</i></b> After 1 round, it heavily obscures a 20-foot radius. A moderate wind clears it in 4 rounds, and a strong wind in 1.</p>
+			<p><i>Source: Dungeon Master’s Guide, p. 267–268</i></p>
+		</description>
+	</element>
+
+	<element name="Alien Technology" type="Rule" source="Dungeon Master’s Guide" id="ID_WOTC_DMG_RULE_ALIEN_TECHNOLOGY">
+		<supports>DM Rule, Optional Rule</supports>
+		<description>
+			<p>Understanding a strange device takes two successes for a simple one (a lighter, a revolver) or four for a complex one (a computer, a chainsaw), with Intelligence checks. Having seen or used something similar gives advantage. Four failures before a long rest may break it.</p>
+			<table><thead><tr><td>Check</td><td>Result</td></tr></thead><tr><td>9 or lower</td><td>One failure. A charge is wasted, and the next check has disadvantage</td></tr><tr><td>10–14</td><td>One failure</td></tr><tr><td>15–19</td><td>One success</td></tr><tr><td>20+</td><td>One success, and the next check has advantage</td></tr></table>
+			<p><i>Source: Dungeon Master’s Guide, p. 268</i></p>
+		</description>
+	</element>
+
+	<element name="Plot Points" type="Rule" source="Dungeon Master’s Guide" id="ID_WOTC_DMG_RULE_PLOT_POINTS">
+		<supports>DM Rule, Optional Rule</supports>
+		<description>
+			<p>Each player has 1 and can spend one per session. Once everyone has spent theirs, all regain 1. Pick one use:</p>
+			<ul><li>Add something to the scene that everyone, the DM included, must accept.</li><li>The same, but the player to the right adds a complication.</li><li>Take over as DM. The old DM’s character becomes an NPC.</li></ul>
+			<p><i>Source: Dungeon Master’s Guide, p. 269</i></p>
+		</description>
+	</element>
+
+	<element name="Initiative Variants" type="Rule" source="Dungeon Master’s Guide" id="ID_WOTC_DMG_RULE_INITIATIVE_VARIANTS">
+		<supports>DM Rule, Optional Rule</supports>
+		<description>
+			<p><b><i>Initiative score.</i></b> No roll: use 10 + Dexterity modifier.</p>
+			<p><b><i>Side initiative.</i></b> Each side rolls one d20, without modifiers. Everyone on the winning side goes first, in any order.</p>
+			<p><b><i>Speed factor.</i></b> Each round, everyone picks an action, then rolls initiative with these modifiers, each applied once. On its turn, a creature takes the action it picked or none.</p>
+			<table><thead><tr><td>Factor</td><td>Modifier</td></tr></thead><tr><td>Spellcasting</td><td>− the spell’s level</td></tr><tr><td>Heavy melee weapon</td><td>−2</td></tr><tr><td>Light or finesse melee weapon</td><td>+2</td></tr><tr><td>Two-handed melee weapon</td><td>−2</td></tr><tr><td>Loading ranged weapon</td><td>−5</td></tr><tr><td>Tiny creature</td><td>+5</td></tr><tr><td>Small</td><td>+2</td></tr><tr><td>Medium</td><td>+0</td></tr><tr><td>Large</td><td>−2</td></tr><tr><td>Huge</td><td>−5</td></tr><tr><td>Gargantuan</td><td>−8</td></tr></table>
+			<p><i>Source: Dungeon Master’s Guide, p. 270–271</i></p>
+		</description>
+	</element>
+
+	<element name="Action Options" type="Rule" source="Dungeon Master’s Guide" id="ID_WOTC_DMG_RULE_ACTION_OPTIONS">
+		<supports>DM Rule, Optional Rule</supports>
+		<description>
+			<p><b><i>Climb onto a bigger creature.</i></b> Action: a Strength (Athletics) or Dexterity (Acrobatics) check against its Dexterity (Acrobatics). On a win, you move into its space and cling on, move with it, and have advantage on attacks against it. Its space is difficult terrain for you. As an action, it can throw you off with a Strength (Athletics) check against either of those skills, at your choice.</p>
+			<p><b><i>Disarm.</i></b> An attack roll against the target’s Strength (Athletics) or Dexterity (Acrobatics) check. On a win, it drops an item and takes no damage. You have disadvantage if it holds the item in two or more hands. It has advantage if it is larger than you, or disadvantage if smaller.</p>
+			<p><b><i>Mark.</i></b> When you make a melee attack, you can mark the target. Until the end of your next turn, opportunity attacks you make against it have advantage and don’t use your reaction, though you must be able to take one. Only one opportunity attack per turn.</p>
+			<p><b><i>Overrun.</i></b> Action or bonus action: Strength (Athletics) against the same, with advantage if you are larger and disadvantage if smaller. On a win, you can move through its space once this turn.</p>
+			<p><b><i>Shove aside.</i></b> A shove with disadvantage on the check, to move the target 5 feet to another space within your reach.</p>
+			<p><b><i>Tumble.</i></b> Action or bonus action: Dexterity (Acrobatics) against the same. On a win, you can move through its space once this turn.</p>
+			<p><i>Source: Dungeon Master’s Guide, p. 271–272</i></p>
+		</description>
+	</element>
+
+	<element name="Hitting Cover" type="Rule" source="Dungeon Master’s Guide" id="ID_WOTC_DMG_RULE_HITTING_COVER">
+		<supports>DM Rule, Optional Rule</supports>
+		<description>
+			<p>If a ranged attack misses only because of cover, it hits the cover. If the cover is a creature, it is hit if the roll exceeds its AC.</p>
+			<p><i>Source: Dungeon Master’s Guide, p. 272</i></p>
+		</description>
+	</element>
+
+	<element name="Cleaving Through Creatures" type="Rule" source="Dungeon Master’s Guide" id="ID_WOTC_DMG_RULE_CLEAVING_THROUGH_CREATURES">
+		<supports>DM Rule, Optional Rule</supports>
+		<description>
+			<p>When a melee attack takes an undamaged creature to 0 hit points, extra damage carries over to another creature within reach that the same roll would hit. This repeats while each one was undamaged and drops to 0.</p>
+			<p><i>Source: Dungeon Master’s Guide, p. 272</i></p>
+		</description>
+	</element>
+
+	<element name="Lingering Injuries" type="Rule" source="Dungeon Master’s Guide" id="ID_WOTC_DMG_RULE_LINGERING_INJURIES">
+		<supports>DM Rule, Optional Rule</supports>
+		<description>
+			<p>Check when a creature takes a critical hit, drops to 0 hit points without dying, or fails a death save by 5 or more. A player can instead take the injury as a new flaw.</p>
+			<table><thead><tr><td>1d20</td><td>Injury</td></tr></thead><tr><td>1</td><td><b>Lose an eye.</b> Disadvantage on sight-based Wisdom (Perception) checks and ranged attacks. Blinded if none are left. <i>Regenerate</i> restores it</td></tr><tr><td>2</td><td><b>Lose an arm or hand.</b> You can hold only one object, and nothing in two hands. <i>Regenerate</i> restores it</td></tr><tr><td>3</td><td><b>Lose a foot or leg.</b> Speed halved, a cane or crutch is needed without a prosthesis, you fall prone after Dashing, and Dexterity checks to balance have disadvantage. <i>Regenerate</i> restores it</td></tr><tr><td>4</td><td><b>Limp.</b> Speed −5 feet. After Dashing, a DC 10 Dexterity save or fall prone. Magical healing removes it</td></tr><tr><td>5–7</td><td><b>Internal injury.</b> For each action in combat, a DC 15 Constitution save, or you lose the action and your reactions until your next turn. Magical healing or ten days of rest removes it</td></tr><tr><td>8–10</td><td><b>Broken ribs.</b> As internal injury, but DC 10</td></tr><tr><td>11–13</td><td><b>Horrible scar.</b> Disadvantage on Charisma (Persuasion) and advantage on Charisma (Intimidation). Healing magic of 6th level or higher removes it</td></tr><tr><td>14–16</td><td><b>Festering wound.</b> Hit point maximum −1 every 24 hours, and at 0 you die. Magical healing removes it, as do ten successful DC 15 Wisdom (Medicine) checks, one a day</td></tr><tr><td>17–20</td><td><b>Minor scar.</b> No effect. Healing magic of 6th level or higher removes it</td></tr></table>
+			<p><i>Source: Dungeon Master’s Guide, p. 272</i></p>
+		</description>
+	</element>
+
+	<element name="Massive Damage" type="Rule" source="Dungeon Master’s Guide" id="ID_WOTC_DMG_RULE_MASSIVE_DAMAGE">
+		<supports>DM Rule, Optional Rule</supports>
+		<description>
+			<p>A creature that takes damage from one source of at least half its hit point maximum must succeed on a DC 15 Constitution save or roll:</p>
+			<table><thead><tr><td>1d10</td><td>System shock</td></tr></thead><tr><td>1</td><td>Drops to 0 hit points</td></tr><tr><td>2–3</td><td>Drops to 0 hit points but is stable</td></tr><tr><td>4–5</td><td>Stunned until the end of its next turn</td></tr><tr><td>6–7</td><td>No reactions, and disadvantage on attack rolls and ability checks, until the end of its next turn</td></tr><tr><td>8–10</td><td>No reactions until the end of its next turn</td></tr></table>
+			<p><i>Source: Dungeon Master’s Guide, p. 273</i></p>
+		</description>
+	</element>
+
+	<element name="Morale" type="Rule" source="Dungeon Master’s Guide" id="ID_WOTC_DMG_RULE_MORALE">
+		<supports>DM Rule, Optional Rule</supports>
+		<description>
+			<p>A creature may flee when surprised, when first reduced to half its hit points, or when it can’t hurt its foes. A group may flee when all are surprised, when its leader falls or is gone, or when it is down to half with no losses on the other side.</p>
+			<p>It or its leader makes a DC 10 Wisdom save, with disadvantage or no chance against overwhelming odds. On a failure, it flees, or surrenders if it can’t.</p>
+			<p><i>Source: Dungeon Master’s Guide, p. 273</i></p>
+		</description>
+	</element>
+</elements>

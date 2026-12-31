@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Ships</name>
+		<description>Ship stat blocks and ship combat rules from Ghosts of Saltmarsh.</description>
+		<update version="0.0.1">
+			<file name="ships.xml" url="https://raw.githubusercontent.com/XplosiveP3nguin/DnD-Build-Content-Repo/master/supplements/ghosts-of-saltmarsh/dm/ships.xml" />
+		</update>
+	</info>
+
+	<element name="Galley [Vehicle]" type="Information" source="Ghosts of Saltmarsh" id="ID_WOTC_GOS_INFORMATION_GALLEY_VEHICLE_STATBLOCK">
+		<supports>DM Rule, Vehicle</supports>
+		<description>
+			<p><i>Gargantuan vehicle (130 ft. by 20 ft.)</i></p>
+			<ul><li><b>Creature Capacity:</b> 80 crew, 40 passengers</li><li><b>Cargo Capacity:</b> 150 tons</li><li><b>Travel Pace:</b> 4 miles per hour (96 miles per day)</li><li><b>AC:</b> 15</li><li><b>HP:</b> 500 (threshold 20)</li></ul>
+			<table><thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead><tr><td>24 (+7)</td><td>4 (−3)</td><td>20 (+5)</td><td>0</td><td>0</td><td>0</td></tr></table>
+			<ul><li><b>Damage Immunities:</b> poison, psychic</li><li><b>Condition Immunities:</b> blinded, charmed, deafened, exhaustion, frightened, incapacitated, paralyzed, petrified, poisoned, prone, stunned, unconscious</li></ul>
+			<p><b><i>Actions.</i></b> Three of these on its turn: fire ballistas, fire mangonels, or move with oars or sails (it can use its ram as part of the move). Only two with fewer than 40 crew, one with fewer than 20, and none with fewer than three.</p>
+			<table><thead><tr><td>Component</td><td>AC</td><td>Hit points</td><td>Details</td></tr></thead><tr><td>Hull</td><td>15</td><td>500 (threshold 20)</td><td></td></tr><tr><td>Control: helm</td><td>16</td><td>50</td><td>Move up to the speed of one of its movement components, with one 90-degree turn. If destroyed, the ship can’t turn</td></tr><tr><td>Movement: oars</td><td>12</td><td>100 (−5 ft. speed per 25 damage)</td><td>Speed 30 ft. Needs at least 40 crew</td></tr><tr><td>Movement: sails</td><td>12</td><td>100 (−10 ft. speed per 25 damage)</td><td>Speed 35 ft., 15 ft. into the wind, 50 ft. with the wind</td></tr><tr><td>Weapons: 4 ballistas</td><td>15</td><td>50 each</td><td><i>Ranged Weapon Attack:</i> +6 to hit, range 120/480 ft., one target. <i>Hit:</i> 16 (3d10) piercing damage.</td></tr><tr><td>Weapons: 2 mangonels</td><td>15</td><td>100 each</td><td><i>Ranged Weapon Attack:</i> +5 to hit, range 200/800 ft. (not within 60 feet), one target. <i>Hit:</i> 27 (5d10) bludgeoning damage.</td></tr><tr><td>Naval ram</td><td>20</td><td>100 (threshold 10)</td><td>Advantage on saves for crashing into a creature or object, and the ram takes the ship’s damage from it. Not when another vessel crashes into this one</td></tr></table>
+			<p><i>Source: Ghosts of Saltmarsh, p. 187</i></p>
+		</description>
+		<setters>
+			<set name="size">Gargantuan</set>
+			<set name="type">vehicle</set>
+			<set name="creature-capacity">80 crew, 40 passengers</set>
+			<set name="cargo-capacity">150 tons</set>
+			<set name="travel-pace">4 miles per hour (96 miles per day)</set>
+			<set name="ac">15</set>
+			<set name="hp">500 (threshold 20)</set>
+			<set name="strength">24</set>
+			<set name="dexterity">4</set>
+			<set name="constitution">20</set>
+			<set name="intelligence">0</set>
+			<set name="wisdom">0</set>
+			<set name="charisma">0</set>
+			<set name="immunities">poison, psychic</set>
+			<set name="conditionImmunities">blinded, charmed, deafened, exhaustion, frightened, incapacitated, paralyzed, petrified, poisoned, prone, stunned, unconscious</set>
+		</setters>
+	</element>
+
+	<element name="Keelboat [Vehicle]" type="Information" source="Ghosts of Saltmarsh" id="ID_WOTC_GOS_INFORMATION_KEELBOAT_VEHICLE_STATBLOCK">
+		<supports>DM Rule, Vehicle</supports>
+		<description>
+			<p><i>Gargantuan vehicle (60 ft. by 20 ft.)</i></p>
+			<ul><li><b>Creature Capacity:</b> 3 crew, 4 passengers</li><li><b>Cargo Capacity:</b> 0.5 tons</li><li><b>Travel Pace:</b> 3 miles per hour (72 miles per day)</li><li><b>AC:</b> 15</li><li><b>HP:</b> 100 (threshold 10)</li></ul>
+			<table><thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead><tr><td>16 (+3)</td><td>7 (−2)</td><td>13 (+1)</td><td>0</td><td>0</td><td>0</td></tr></table>
+			<ul><li><b>Damage Immunities:</b> poison, psychic</li><li><b>Condition Immunities:</b> blinded, charmed, deafened, exhaustion, frightened, incapacitated, paralyzed, petrified, poisoned, prone, stunned, unconscious</li></ul>
+			<p><b><i>Actions.</i></b> Two of these on its turn: fire the ballista, or move with oars or sails. Only one with one crew, and none without crew.</p>
+			<table><thead><tr><td>Component</td><td>AC</td><td>Hit points</td><td>Details</td></tr></thead><tr><td>Hull</td><td>15</td><td>100 (threshold 10)</td><td></td></tr><tr><td>Control: helm</td><td>12</td><td>50</td><td>Move up to the speed of one of its movement components, with one 90-degree turn. If destroyed, the ship can’t turn</td></tr><tr><td>Movement: oars</td><td>12</td><td>100 (−5 ft. speed per 25 damage)</td><td>Speed 20 ft.</td></tr><tr><td>Movement: sails</td><td>12</td><td>100 (−5 ft. speed per 20 damage)</td><td>Speed 25 ft., 15 ft. into the wind, 35 ft. with the wind</td></tr><tr><td>Weapon: ballista</td><td>15</td><td>50</td><td><i>Ranged Weapon Attack:</i> +6 to hit, range 120/480 ft., one target. <i>Hit:</i> 16 (3d10) piercing damage. Usually only if equipped for combat</td></tr></table>
+			<p><i>Source: Ghosts of Saltmarsh, p. 188</i></p>
+		</description>
+		<setters>
+			<set name="size">Gargantuan</set>
+			<set name="type">vehicle</set>
+			<set name="creature-capacity">3 crew, 4 passengers</set>
+			<set name="cargo-capacity">0.5 tons</set>
+			<set name="travel-pace">3 miles per hour (72 miles per day)</set>
+			<set name="ac">15</set>
+			<set name="hp">100 (threshold 10)</set>
+			<set name="strength">16</set>
+			<set name="dexterity">7</set>
+			<set name="constitution">13</set>
+			<set name="intelligence">0</set>
+			<set name="wisdom">0</set>
+			<set name="charisma">0</set>
+			<set name="immunities">poison, psychic</set>
+			<set name="conditionImmunities">blinded, charmed, deafened, exhaustion, frightened, incapacitated, paralyzed, petrified, poisoned, prone, stunned, unconscious</set>
+		</setters>
+	</element>
+
+	<element name="Longship [Vehicle]" type="Information" source="Ghosts of Saltmarsh" id="ID_WOTC_GOS_INFORMATION_LONGSHIP_VEHICLE_STATBLOCK">
+		<supports>DM Rule, Vehicle</supports>
+		<description>
+			<p><i>Gargantuan vehicle (70 ft. by 20 ft.)</i></p>
+			<ul><li><b>Creature Capacity:</b> 40 crew, 100 passengers</li><li><b>Cargo Capacity:</b> 10 tons</li><li><b>Travel Pace:</b> 5 miles per hour (120 miles per day)</li><li><b>AC:</b> 15</li><li><b>HP:</b> 300 (threshold 15)</li></ul>
+			<table><thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead><tr><td>20 (+5)</td><td>6 (−2)</td><td>17 (+3)</td><td>0</td><td>0</td><td>0</td></tr></table>
+			<ul><li><b>Damage Immunities:</b> poison, psychic</li><li><b>Condition Immunities:</b> blinded, charmed, deafened, exhaustion, frightened, incapacitated, paralyzed, petrified, poisoned, prone, stunned, unconscious</li></ul>
+			<p><b><i>Actions.</i></b> On its turn, it can move with oars or sails, but not without crew.</p>
+			<table><thead><tr><td>Component</td><td>AC</td><td>Hit points</td><td>Details</td></tr></thead><tr><td>Hull</td><td>15</td><td>300 (threshold 15)</td><td></td></tr><tr><td>Control: helm</td><td>16</td><td>50</td><td>Move up to the speed of one of its movement components, with one 90-degree turn. If destroyed, the ship can’t turn</td></tr><tr><td>Movement: oars</td><td>12</td><td>100 (−5 ft. speed per 25 damage)</td><td>Speed 20 ft. Needs at least 20 crew</td></tr><tr><td>Movement: sails</td><td>12</td><td>100 (−10 ft. speed per 25 damage)</td><td>Speed 45 ft., 15 ft. into the wind, 60 ft. with the wind</td></tr></table>
+			<p><i>Source: Ghosts of Saltmarsh, p. 190</i></p>
+		</description>
+		<setters>
+			<set name="size">Gargantuan</set>
+			<set name="type">vehicle</set>
+			<set name="creature-capacity">40 crew, 100 passengers</set>
+			<set name="cargo-capacity">10 tons</set>
+			<set name="travel-pace">5 miles per hour (120 miles per day)</set>
+			<set name="ac">15</set>
+			<set name="hp">300 (threshold 15)</set>
+			<set name="strength">20</set>
+			<set name="dexterity">6</set>
+			<set name="constitution">17</set>
+			<set name="intelligence">0</set>
+			<set name="wisdom">0</set>
+			<set name="charisma">0</set>
+			<set name="immunities">poison, psychic</set>
+			<set name="conditionImmunities">blinded, charmed, deafened, exhaustion, frightened, incapacitated, paralyzed, petrified, poisoned, prone, stunned, unconscious</set>
+		</setters>
+	</element>
+
+	<element name="Rowboat [Vehicle]" type="Information" source="Ghosts of Saltmarsh" id="ID_WOTC_GOS_INFORMATION_ROWBOAT_VEHICLE_STATBLOCK">
+		<supports>DM Rule, Vehicle</supports>
+		<description>
+			<p><i>Large vehicle (10 ft. by 5 ft.)</i></p>
+			<ul><li><b>Creature Capacity:</b> 2 crew, 2 passengers</li><li><b>Cargo Capacity:</b> 0.25 tons</li><li><b>Travel Pace:</b> 3 miles per hour (24 miles per day)</li><li><b>AC:</b> 11</li><li><b>HP:</b> 50</li></ul>
+			<table><thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead><tr><td>11 (+0)</td><td>8 (−1)</td><td>11 (+0)</td><td>0</td><td>0</td><td>0</td></tr></table>
+			<ul><li><b>Damage Immunities:</b> poison, psychic</li><li><b>Condition Immunities:</b> blinded, charmed, deafened, exhaustion, frightened, incapacitated, paralyzed, petrified, poisoned, prone, stunned, unconscious</li></ul>
+			<p><b><i>Actions.</i></b> On its turn, it can move with its oars, but not without crew.</p>
+			<table><thead><tr><td>Component</td><td>AC</td><td>Hit points</td><td>Details</td></tr></thead><tr><td>Hull</td><td>11</td><td>50</td><td></td></tr><tr><td>Control and movement: oars</td><td>12</td><td>25</td><td>Speed 15 ft., with one 90-degree turn. Without oars, its speed is 0</td></tr></table>
+			<p><i>Source: Ghosts of Saltmarsh, p. 190</i></p>
+		</description>
+		<setters>
+			<set name="size">Large</set>
+			<set name="type">vehicle</set>
+			<set name="creature-capacity">2 crew, 2 passengers</set>
+			<set name="cargo-capacity">0.25 tons</set>
+			<set name="travel-pace">3 miles per hour (24 miles per day)</set>
+			<set name="ac">11</set>
+			<set name="hp">50</set>
+			<set name="strength">11</set>
+			<set name="dexterity">8</set>
+			<set name="constitution">11</set>
+			<set name="intelligence">0</set>
+			<set name="wisdom">0</set>
+			<set name="charisma">0</set>
+			<set name="immunities">poison, psychic</set>
+			<set name="conditionImmunities">blinded, charmed, deafened, exhaustion, frightened, incapacitated, paralyzed, petrified, poisoned, prone, stunned, unconscious</set>
+		</setters>
+	</element>
+
+	<element name="Sailing Ship [Vehicle]" type="Information" source="Ghosts of Saltmarsh" id="ID_WOTC_GOS_INFORMATION_SAILING_SHIP_VEHICLE_STATBLOCK">
+		<supports>DM Rule, Vehicle</supports>
+		<description>
+			<p><i>Gargantuan vehicle (100 ft. by 20 ft.)</i></p>
+			<ul><li><b>Creature Capacity:</b> 30 crew, 20 passengers</li><li><b>Cargo Capacity:</b> 100 tons</li><li><b>Travel Pace:</b> 5 miles per hour (120 miles per day)</li><li><b>AC:</b> 15</li><li><b>HP:</b> 300 (threshold 15)</li></ul>
+			<table><thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead><tr><td>20 (+5)</td><td>7 (−2)</td><td>17 (+3)</td><td>0</td><td>0</td><td>0</td></tr></table>
+			<ul><li><b>Damage Immunities:</b> poison, psychic</li><li><b>Condition Immunities:</b> blinded, charmed, deafened, exhaustion, frightened, incapacitated, paralyzed, petrified, poisoned, prone, stunned, unconscious</li></ul>
+			<p><b><i>Actions.</i></b> Three of these on its turn: fire the ballista, fire the mangonel, or move with sails. Only two with fewer than 20 crew, one with fewer than ten, and none with fewer than three.</p>
+			<table><thead><tr><td>Component</td><td>AC</td><td>Hit points</td><td>Details</td></tr></thead><tr><td>Hull</td><td>15</td><td>300 (threshold 15)</td><td></td></tr><tr><td>Control: helm</td><td>18</td><td>50</td><td>Move up to the speed of its sails, with one 90-degree turn. If destroyed, the ship can’t turn</td></tr><tr><td>Movement: sails</td><td>12</td><td>100 (−5 ft. speed per 25 damage)</td><td>Speed 45 ft., 15 ft. into the wind, 60 ft. with the wind</td></tr><tr><td>Weapon: ballista</td><td>15</td><td>50</td><td><i>Ranged Weapon Attack:</i> +6 to hit, range 120/480 ft., one target. <i>Hit:</i> 16 (3d10) piercing damage.</td></tr><tr><td>Weapon: mangonel</td><td>15</td><td>100</td><td><i>Ranged Weapon Attack:</i> +5 to hit, range 200/800 ft. (not within 60 feet), one target. <i>Hit:</i> 27 (5d10) bludgeoning damage.</td></tr></table>
+			<p><i>Source: Ghosts of Saltmarsh, p. 192</i></p>
+		</description>
+		<setters>
+			<set name="size">Gargantuan</set>
+			<set name="type">vehicle</set>
+			<set name="creature-capacity">30 crew, 20 passengers</set>
+			<set name="cargo-capacity">100 tons</set>
+			<set name="travel-pace">5 miles per hour (120 miles per day)</set>
+			<set name="ac">15</set>
+			<set name="hp">300 (threshold 15)</set>
+			<set name="strength">20</set>
+			<set name="dexterity">7</set>
+			<set name="constitution">17</set>
+			<set name="intelligence">0</set>
+			<set name="wisdom">0</set>
+			<set name="charisma">0</set>
+			<set name="immunities">poison, psychic</set>
+			<set name="conditionImmunities">blinded, charmed, deafened, exhaustion, frightened, incapacitated, paralyzed, petrified, poisoned, prone, stunned, unconscious</set>
+		</setters>
+	</element>
+
+	<element name="Warship [Vehicle]" type="Information" source="Ghosts of Saltmarsh" id="ID_WOTC_GOS_INFORMATION_WARSHIP_VEHICLE_STATBLOCK">
+		<supports>DM Rule, Vehicle</supports>
+		<description>
+			<p><i>Gargantuan vehicle (100 ft. by 20 ft.)</i></p>
+			<ul><li><b>Creature Capacity:</b> 40 crew, 60 passengers</li><li><b>Cargo Capacity:</b> 200 tons</li><li><b>Travel Pace:</b> 4 miles per hour (96 miles per day)</li><li><b>AC:</b> 15</li><li><b>HP:</b> 500 (threshold 20)</li></ul>
+			<table><thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead><tr><td>20 (+5)</td><td>4 (−3)</td><td>20 (+5)</td><td>0</td><td>0</td><td>0</td></tr></table>
+			<ul><li><b>Damage Immunities:</b> poison, psychic</li><li><b>Condition Immunities:</b> blinded, charmed, deafened, exhaustion, frightened, incapacitated, paralyzed, petrified, poisoned, prone, stunned, unconscious</li></ul>
+			<p><b><i>Actions.</i></b> Three of these on its turn: fire ballistas, fire mangonels, or move with oars or sails (it can use its ram as part of the move). Only two with fewer than 20 crew, one with fewer than ten, and none with fewer than three.</p>
+			<table><thead><tr><td>Component</td><td>AC</td><td>Hit points</td><td>Details</td></tr></thead><tr><td>Hull</td><td>15</td><td>500 (threshold 20)</td><td></td></tr><tr><td>Control: helm</td><td>18</td><td>50</td><td>Move up to the speed of one of its movement components, with one 90-degree turn. If destroyed, the ship can’t turn</td></tr><tr><td>Movement: oars</td><td>12</td><td>100 (−5 ft. speed per 25 damage)</td><td>Speed 20 ft. Needs at least 20 crew</td></tr><tr><td>Movement: sails</td><td>12</td><td>100 (−10 ft. speed per 25 damage)</td><td>Speed 35 ft., 15 ft. into the wind, 50 ft. with the wind</td></tr><tr><td>Weapons: 2 ballistas</td><td>15</td><td>50 each</td><td><i>Ranged Weapon Attack:</i> +6 to hit, range 120/480 ft., one target. <i>Hit:</i> 16 (3d10) piercing damage.</td></tr><tr><td>Weapons: 2 mangonels</td><td>15</td><td>100 each</td><td><i>Ranged Weapon Attack:</i> +5 to hit, range 200/800 ft. (not within 60 feet), one target. <i>Hit:</i> 27 (5d10) bludgeoning damage.</td></tr><tr><td>Naval ram</td><td>20</td><td>100 (threshold 10)</td><td>Advantage on saves for crashing into a creature or object, and the ram takes the ship’s damage from it. Not when another vessel crashes into this one</td></tr></table>
+			<p><i>Source: Ghosts of Saltmarsh, p. 194</i></p>
+		</description>
+		<setters>
+			<set name="size">Gargantuan</set>
+			<set name="type">vehicle</set>
+			<set name="creature-capacity">40 crew, 60 passengers</set>
+			<set name="cargo-capacity">200 tons</set>
+			<set name="travel-pace">4 miles per hour (96 miles per day)</set>
+			<set name="ac">15</set>
+			<set name="hp">500 (threshold 20)</set>
+			<set name="strength">20</set>
+			<set name="dexterity">4</set>
+			<set name="constitution">20</set>
+			<set name="intelligence">0</set>
+			<set name="wisdom">0</set>
+			<set name="charisma">0</set>
+			<set name="immunities">poison, psychic</set>
+			<set name="conditionImmunities">blinded, charmed, deafened, exhaustion, frightened, incapacitated, paralyzed, petrified, poisoned, prone, stunned, unconscious</set>
+		</setters>
+	</element>
+
+	<element name="Ships in Combat" type="Rule" source="Ghosts of Saltmarsh" id="ID_WOTC_GOS_RULE_SHIPS_IN_COMBAT">
+		<supports>DM Rule, Vehicle</supports>
+		<description>
+			<p><b><i>Stat blocks.</i></b> A ship acts only through its crew, and the captain picks its actions, each once per turn. Each component has its own AC and hit points and is destroyed at 0. The ship is wrecked when its hull is. Damage below a threshold does nothing. A ship fails any check or save that uses a score of 0.</p>
+			<p><b><i>Initiative.</i></b> A ship rolls with its Dexterity, plus the crew’s quality score.</p>
+			<p><b><i>Take Aim.</i></b> Action for the captain, first mate or bosun: a ship’s weapon within 10 feet has advantage on its next attack roll before the end of the ship’s next turn.</p>
+			<p><b><i>Full Speed Ahead.</i></b> Action for the same officers on deck: the ship’s speed rises by 1d6 × 5 feet until the end of its next turn. It doesn’t stack.</p>
+			<p><b><i>Crew casualties.</i></b> For a spell’s area, you can roll 1d6 per spell level for how many crew it catches.</p>
+			<p><b><i>Travel.</i></b> Every 10 feet of speed lost to damage lowers the pace by 1 mile per hour and 24 miles per day.</p>
+			<p><b><i>Crashing.</i></b> If a ship enters the space of anything less than two sizes smaller than it, it makes a DC 10 Constitution save. On a failure, its hull takes damage by the size of what it hit, and it stops if that is one size smaller or larger. Otherwise it carries on, and what it hit moves aside. A creature hit makes a Dexterity save, DC 10 + the ship’s Strength modifier, taking damage by the ship’s size, or half as much on a success.</p>
+			<table><thead><tr><td>Size</td><td>Bludgeoning damage</td></tr></thead><tr><td>Small</td><td>1d6</td></tr><tr><td>Medium</td><td>1d10</td></tr><tr><td>Large</td><td>4d10</td></tr><tr><td>Huge</td><td>8d10</td></tr><tr><td>Gargantuan</td><td>16d10</td></tr></table>
+			<p><i>Source: Ghosts of Saltmarsh, p. 186–187, 198–199</i></p>
+		</description>
+	</element>
+</elements>

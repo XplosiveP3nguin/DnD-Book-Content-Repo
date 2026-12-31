@@ -1,0 +1,3119 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Monsters</name>
+		<description>Stat blocks from Icewind Dale: Rime of the Frostmaiden.</description>
+		<update version="0.0.1">
+			<file name="monsters.xml" url="https://raw.githubusercontent.com/XplosiveP3nguin/DnD-Build-Content-Repo/master/supplements/rime-of-the-frostmaiden/dm/monsters.xml" />
+		</update>
+	</info>
+
+	<element name="Auril (First Form)" type="Information" source="Icewind Dale: Rime of the Frostmaiden" id="ID_WOTC_IDROTF_INFORMATION_AURIL_FIRST_FORM_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium monstrosity, neutral evil</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 13</li>
+				<li><strong>Hit Points</strong> 95 (10d8 + 50)</li>
+				<li><strong>Speed</strong> 30 ft., fly 60 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>14 (+2)</td><td>16 (+3)</td><td>21 (+5)</td><td>24 (+7)</td><td>26 (+8)</td><td>28 (+9)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Saving Throws</strong> Con +9, Wis +12</li>
+				<li><strong>Skills</strong> Deception +13, Insight +12, Intimidation +13, Perception +16</li>
+				<li><strong>Damage Vulnerabilities</strong> radiant</li>
+				<li><strong>Damage Immunities</strong> cold, poison</li>
+				<li><strong>Condition Immunities</strong> charmed, exhaustion, frightened, paralyzed, petrified, poisoned, stunned</li>
+				<li><strong>Senses</strong> darkvision 120 ft., truesight 120 ft., passive Perception 26</li>
+				<li><strong>Languages</strong> all, telepathy 1,000 ft.</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 9 (5,000 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +4</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Divine Being.</em></strong> Auril can’t be surprised and can’t be changed into another form against her will.</li>
+				<li><strong><em>Divine Rejuvenation.</em></strong> When Auril drops to 0 hit points, her body melts away, and she instantly reappears in her second form in an unoccupied space within 60 feet of where she vanished. Her initiative count doesn’t change.</li>
+				<li><strong><em>Innate Spellcasting.</em></strong> Auril’s innate spellcasting ability is Charisma (spell save DC 21, +13 to hit with spell attacks). She can innately cast the following spells, requiring no material components:</li>
+				<li style="margin-left:1em">At will: <em>chromatic orb (cold orb only, see "Actions" below), detect magic, misty step</em></li>
+				<li style="margin-left:1em">2/day each: <em>control weather, detect thoughts, ice storm</em></li>
+				<li><strong><em>Legendary Resistance (2/Day in This Form).</em></strong> If Auril fails a saving throw, she can choose to succeed instead.</li>
+				<li><strong><em>Magic Resistance.</em></strong> Auril has advantage on saving throws Ne against spells and other magical effects.</li>
+				<li><strong><em>Unusual Nature.</em></strong> Auril doesn’t require air, food, drink, or sleep.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> Auril attacks twice with her talons.</li>
+				<li><strong><em>Talons.</em></strong> <em>Melee Weapon Attack:</em> +7 to hit, reach 5 ft., one target. <em>Hit:</em> 7 (1d8 + 3) piercing damage plus 3 (1d6) cold damage.</li>
+				<li><strong><em>Touch of Frost.</em></strong> <em>Melee Spell Attack:</em> +13 to hit, reach $ ft., one creature. <em>Hit:</em> 13 (3d8) cold damage, and the target can’t take reactions until the start of its next turn.</li>
+				<li><strong><em>Chromatic Orb.</em></strong> <em>Ranged Spell Attack:</em> +13 to hit, range 90 ft., one creature. <em>Hit:</em> 13 (3d8) cold damage.</li>
+			</ul>
+			<h4 style="margin-top:10px">Legendary Actions</h4>
+			<p>Auril can take 3 legendary actions, choosing from the options below. Only one legendary action option can be used at a time and only at the end of another creature’s turn. Auril regains spent legendary actions at the start of her turn.</p>
+			<ul class="unstyled">
+				<li><strong><em>Talons.</em></strong> Auril attacks once with her talons.</li>
+				<li><strong><em>Teleport.</em></strong> Auril teleports to an unoccupied space she can see within 30 feet of her.</li>
+				<li><strong><em>Touch of Frost (Costs 2 Actions).</em></strong> Auril uses Touch of Frost.</li>
+			</ul>
+			<p><em>Source: Icewind Dale: Rime of the Frostmaiden, p. 275</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">monstrosity</set>
+			<set name="alignment">neutral evil</set>
+			<set name="ac">13</set>
+			<set name="hp">95 (10d8 + 50)</set>
+			<set name="speed">30 ft., fly 60 ft.</set>
+			<set name="strength">14</set>
+			<set name="dexterity">16</set>
+			<set name="constitution">21</set>
+			<set name="intelligence">24</set>
+			<set name="wisdom">26</set>
+			<set name="charisma">28</set>
+			<set name="saves">Con +9, Wis +12</set>
+			<set name="skills">Deception +13, Insight +12, Intimidation +13, Perception +16</set>
+			<set name="vulnerabilities">radiant</set>
+			<set name="immunities">cold, poison</set>
+			<set name="conditionImmunities">charmed, exhaustion, frightened, paralyzed, petrified, poisoned, stunned</set>
+			<set name="senses">darkvision 120 ft., truesight 120 ft., passive Perception 26</set>
+			<set name="languages">all, telepathy 1,000 ft.</set>
+			<set name="challenge">9</set>
+			<set name="proficiency">4</set>
+		</setters>
+	</element>
+
+	<element name="Auril (Second Form)" type="Information" source="Icewind Dale: Rime of the Frostmaiden" id="ID_WOTC_IDROTF_INFORMATION_AURIL_SECOND_FORM_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Large elemental, neutral evil</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 16 (natural armor)</li>
+				<li><strong>Hit Points</strong> 136 (13d10 + 65)</li>
+				<li><strong>Speed</strong> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>16 (+3)</td><td>16 (+3)</td><td>21 (+5)</td><td>24 (+7)</td><td>26 (+8)</td><td>28 (+9)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Saving Throws</strong> Con +9, Wis +12</li>
+				<li><strong>Skills</strong> Deception +13, Insight +12, Intimidation +13, Perception +16</li>
+				<li><strong>Damage Vulnerabilities</strong> fire</li>
+				<li><strong>Damage Immunities</strong> cold, poison</li>
+				<li><strong>Condition Immunities</strong> charmed, exhaustion, frightened, paralyzed, petrified, poisoned, stunned</li>
+				<li><strong>Senses</strong> darkvision 120 ft., truesight 120 ft., passive Perception 26</li>
+				<li><strong>Languages</strong> all, telepathy 1,000 ft.</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 10 (5,900 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +4</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Divine Being.</em></strong> Auril can’t be surprised and can’t be changed into another form against her will.</li>
+				<li><strong><em>Divine Rejuvenation.</em></strong> When Auril drops to 0 hit points, her body collapses into shards of ice, and she instantly reappears in her third form in an unoccupied space within 60 feet of where she fell. Her initiative count doesn’t change.</li>
+				<li><strong><em>Legendary Resistance (2/Day in This Form).</em></strong> If Auril fails a saving throw, she can choose to succeed instead.</li>
+				<li><strong><em>Magic Resistance.</em></strong> Auril has advantage on saving throws against spells and other magical effects.</li>
+				<li><strong><em>Unusual Nature.</em></strong> Auril doesn’t require air, food, drink, or sleep.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> Auril attacks twice with her ice morningstar or hurls three ice darts.</li>
+				<li><strong><em>Ice Morningstar.</em></strong> <em>Melee Weapon Attack:</em> +7 to hit, reach 5 ft., one target. <em>Hit:</em> 7 (1d8 + 3) piercing damage plus 9 (2d8) cold damage.</li>
+				<li><strong><em>Ice Dart.</em></strong> <em>Ranged Weapon Attack:</em> +7 to hit, range 20/60 ft., one target. <em>Hit:</em> 5 (1d4 + 3) piercing damage plus 3 (1d6) cold damage.</li>
+				<li><strong><em>Cone of Cold (Recharges after a Short or Long Rest).</em></strong> Each creature in a 60-foot cone makes a DC 21 Constitution saving throw, taking 36 (8d8) cold damage on a failure, or half as much damage on a success.</li>
+				<li><strong><em>Create Ice Mephit (3/Day).</em></strong> Auril breaks an icicle from her body and hurls it into an unoccupied space she can see within 20 feet, where it becomes an <strong>ice mephit</strong>. The mephit acts right after her and obeys her commands.</li>
+				<li><strong><em>Ice Stasis (Recharge 5–6).</em></strong> Auril creates a gem-sized ice crystal that hovers in a space within 5 feet of her. One creature she can see within 60 feet of the crystal must succeed on a DC 21 Charisma saving throw or be trapped in it. If the save succeeds, the crystal shatters. A trapped creature is stunned, has total cover against anything outside the crystal, and takes 21 (6d6) cold damage at the start of each of its turns. It repeats the save at the end of each of its turns, freeing itself on a success, and it is also freed if the crystal is destroyed. The crystal is an immovable Tiny object with AC 18, 9 hit points, and immunity to all damage except fire. A freed creature appears in an unoccupied space of its choice within 30 feet of it.</li>
+			</ul>
+			<h4 style="margin-top:10px">Legendary Actions</h4>
+			<p>Auril can take 3 legendary actions, choosing from the options below. Only one legendary action option can be used at a time and only at the end of another creature’s turn. Auril regains spent legendary actions at the start of her turn.</p>
+			<ul class="unstyled">
+				<li><strong><em>Attack.</em></strong> Auril makes one weapon attack.</li>
+				<li><strong><em>Ice Flurry (Costs 2 Actions).</em></strong> Each creature within 30 feet takes 5 (2d4) piercing damage, and nonmagical open flames there are extinguished.</li>
+				<li><strong><em>Splinter (Costs 3 Actions).</em></strong> Auril uses Create Ice Mephit, or she causes one ice mephit she can see within 60 feet to explode and die. It doesn’t use its Death Burst. Instead, each creature within 10 feet of it makes a DC 21 Dexterity saving throw, taking 13 (3d8) piercing damage on a failure, or half as much damage on a success.</li>
+			</ul>
+			<p><em>Source: Icewind Dale: Rime of the Frostmaiden, p. 277</em></p>
+		</description>
+		<setters>
+			<set name="size">Large</set>
+			<set name="type">elemental</set>
+			<set name="alignment">neutral evil</set>
+			<set name="ac">16 (natural armor)</set>
+			<set name="hp">136 (13d10 + 65)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">16</set>
+			<set name="dexterity">16</set>
+			<set name="constitution">21</set>
+			<set name="intelligence">24</set>
+			<set name="wisdom">26</set>
+			<set name="charisma">28</set>
+			<set name="saves">Con +9, Wis +12</set>
+			<set name="skills">Deception +13, Insight +12, Intimidation +13, Perception +16</set>
+			<set name="vulnerabilities">fire</set>
+			<set name="immunities">cold, poison</set>
+			<set name="conditionImmunities">charmed, exhaustion, frightened, paralyzed, petrified, poisoned, stunned</set>
+			<set name="senses">darkvision 120 ft., truesight 120 ft., passive Perception 26</set>
+			<set name="languages">all, telepathy 1,000 ft.</set>
+			<set name="challenge">10</set>
+			<set name="proficiency">4</set>
+		</setters>
+	</element>
+
+	<element name="Auril (Third Form)" type="Information" source="Icewind Dale: Rime of the Frostmaiden" id="ID_WOTC_IDROTF_INFORMATION_AURIL_THIRD_FORM_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Small elemental, neutral evil</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 19 (natural armor)</li>
+				<li><strong>Hit Points</strong> 136 (16d6 + 80)</li>
+				<li><strong>Speed</strong> 0 ft., fly 30 ft. (hover)</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>1 (-5)</td><td>12 (+1)</td><td>21 (+5)</td><td>24 (+7)</td><td>26 (+8)</td><td>28 (+9)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Saving Throws</strong> Con +9, Wis +12</li>
+				<li><strong>Skills</strong> Deception +13, Insight +12, Intimidation +13, Perception +16</li>
+				<li><strong>Damage Vulnerabilities</strong> thunder</li>
+				<li><strong>Damage Immunities</strong> cold, poison</li>
+				<li><strong>Condition Immunities</strong> charmed, exhaustion, frightened, paralyzed, petrified, poisoned, prone, stunned</li>
+				<li><strong>Senses</strong> blindsight 120 ft. (blind beyond this radius), truesight -120 ft., passive Perception 26</li>
+				<li><strong>Languages</strong> all, telepathy 1,000 ft.</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 11 (7,200 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +4</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Divine Being.</em></strong> Auril can’t be surprised and can’t be changed into another form against her will.</li>
+				<li><strong><em>Divine Resurrection.</em></strong> When Auril drops to 0 hit points, her crystalline form shatters and her divine spark vanishes. She is dead until the next winter solstice, when she reappears at full health in a cold, remote location of her choosing.</li>
+				<li><strong><em>Frigid Aura.</em></strong> While Auril has at least 1 hit point in this form, each creature within 10 feet of her takes 10 cold damage at the start of each of her turns.</li>
+				<li><strong><em>Legendary Resistance (1/Day in This Form).</em></strong> If Auril fails a saving throw, she can choose to succeed instead.</li>
+				<li><strong><em>Magic Resistance.</em></strong> Auril has advantage on saving throws against spells and other magical effects.</li>
+				<li><strong><em>Unusual Nature.</em></strong> Auril doesn’t require air, food, drink, or sleep.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> Auril uses Polar Ray twice.</li>
+				<li><strong><em>Polar Ray.</em></strong> <em>Ranged Spell Attack:</em> +13 to hit, range 120 ft., one target. <em>Hit:</em> 14 (4d6) cold damage.</li>
+				<li><strong><em>Blizzard Veil.</em></strong> A magical blizzard fills a 30-foot-radius sphere centered on Auril and moves with her, heavily obscuring the area. It lasts until she drops to 0 hit points in this form, ends it (no action required), or loses concentration (as if concentrating on a spell).</li>
+			</ul>
+			<h4 style="margin-top:10px">Legendary Actions</h4>
+			<p>Auril can take 3 legendary actions, choosing from the options below. Only one legendary action option can be used at a time and only at the end of another creature’s turn. Auril regains spent legendary actions at the start of her turn.</p>
+			<ul class="unstyled">
+				<li><strong><em>Polar Ray.</em></strong> Auril uses Polar Ray.</li>
+				<li><strong><em>Intensify Aura (Costs 2 Actions).</em></strong> Auril’s Frigid Aura deals an extra 10 cold damage until the end of Auril’s next turn.</li>
+				<li><strong><em>Blinding Gleam (Costs 2 Actions).</em></strong> Each creature within 10 feet that can see Auril must succeed on a DC 17 Wisdom saving throw or be blinded for 1 minute. The target repeats the save at the end of each of its turns, ending the effect on a success.</li>
+			</ul>
+			<p><em>Source: Icewind Dale: Rime of the Frostmaiden, p. 278</em></p>
+		</description>
+		<setters>
+			<set name="size">Small</set>
+			<set name="type">elemental</set>
+			<set name="alignment">neutral evil</set>
+			<set name="ac">19 (natural armor)</set>
+			<set name="hp">136 (16d6 + 80)</set>
+			<set name="speed">0 ft., fly 30 ft. (hover)</set>
+			<set name="strength">1</set>
+			<set name="dexterity">12</set>
+			<set name="constitution">21</set>
+			<set name="intelligence">24</set>
+			<set name="wisdom">26</set>
+			<set name="charisma">28</set>
+			<set name="saves">Con +9, Wis +12</set>
+			<set name="skills">Deception +13, Insight +12, Intimidation +13, Perception +16</set>
+			<set name="vulnerabilities">thunder</set>
+			<set name="immunities">cold, poison</set>
+			<set name="conditionImmunities">charmed, exhaustion, frightened, paralyzed, petrified, poisoned, prone, stunned</set>
+			<set name="senses">blindsight 120 ft. (blind beyond this radius), truesight -120 ft., passive Perception 26</set>
+			<set name="languages">all, telepathy 1,000 ft.</set>
+			<set name="challenge">11</set>
+			<set name="proficiency">4</set>
+		</setters>
+	</element>
+
+	<element name="Avarice" type="Information" source="Icewind Dale: Rime of the Frostmaiden" id="ID_WOTC_IDROTF_INFORMATION_AVARICE_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium humanoid (tiefling), lawful evil</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 13 (16 with mage armor)</li>
+				<li><strong>Hit Points</strong> 84 (13d8 + 26)</li>
+				<li><strong>Speed</strong> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>8 (-1)</td><td>16 (+3)</td><td>14 (+2)</td><td>17 (+3)</td><td>10 (+0)</td><td>9 (-1)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Saving Throws</strong> Int +6, Wis +3</li>
+				<li><strong>Skills</strong> Arcana +6, History +6</li>
+				<li><strong>Damage Resistances</strong> cold (granted by staff of frost), fire</li>
+				<li><strong>Senses</strong> darkvision 60 ft., passive Perception 10</li>
+				<li><strong>Languages</strong> Common, Draconic, Infernal, Orc, Yeti</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 7 (2,900 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +3</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Icy Doom.</em></strong> When Avarice dies, her corpse freezes for 9 days, during which time it can’t be thawed, harmed by fire, animated, or raised from the dead.</li>
+				<li><strong><em>Special Equipment.</em></strong> Avarice wields a staff of frost with 10 charges (see “Actions” below).</li>
+				<li><strong><em>Spellcasting.</em></strong> Avarice is a 10th-level spellcaster. Her spellcasting ability is Intelligence (spell save DC 14; +6 to hit with spell attacks). She has the following wizard spells prepared:</li>
+				<li style="margin-left:1em">Cantrips (at will): <em>fire bolt (see "Actions" below), mage hand, message, minor illusion, prestidigitation</em></li>
+				<li style="margin-left:1em">1st level (4 slots): <em>detect magic, mage armor, magic missile</em></li>
+				<li style="margin-left:1em">2nd level (3 slots): <em>flaming sphere, knock, scorching ray</em></li>
+				<li style="margin-left:1em">3rd level (3 slots): <em>counterspell, fireball, fly</em></li>
+				<li style="margin-left:1em">4th level (3 slots): <em>banishment, fire shield, Rary’s telepathic bond</em></li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Fire Bolt (Cantrip).</em></strong> <em>Ranged Spell Attack:</em> +6 to hit, range 120 ft., one target. <em>Hit:</em> 11 (2d10) fire damage.</li>
+				<li><strong><em>Staff of Frost.</em></strong> While holding this staff, Avarice can expend its charges to cast one of these spells from it (spell save DC 14): <em>cone of cold</em> (5 charges), <em>fog cloud</em> (1 charge), <em>ice storm</em> (4 charges), or <em>wall of ice</em> (4 charges). The staff regains 1d6 + 4 charges daily at dawn. If its last charge is expended, roll a d20. On a 1, the staff turns to water and is destroyed.</li>
+			</ul>
+			<h4 style="margin-top:10px">Reactions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Banishing Rebuke (Recharges after a Long Rest).</em></strong> When a creature Avarice can see within 60 feet damages her, she can banish it to a frigid extradimensional prison for 1 minute. There, it is incapacitated and takes 5 (1d10) cold damage at the start of each of its turns. It makes a DC 14 Charisma saving throw at the end of each of its turns, returning on a success to the space it left or the nearest unoccupied space. A creature that dies in the prison is trapped there indefinitely.</li>
+			</ul>
+			<p><em>Source: Icewind Dale: Rime of the Frostmaiden, p. 270</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">humanoid (tiefling)</set>
+			<set name="alignment">lawful evil</set>
+			<set name="ac">13 (16 with mage armor)</set>
+			<set name="hp">84 (13d8 + 26)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">8</set>
+			<set name="dexterity">16</set>
+			<set name="constitution">14</set>
+			<set name="intelligence">17</set>
+			<set name="wisdom">10</set>
+			<set name="charisma">9</set>
+			<set name="saves">Int +6, Wis +3</set>
+			<set name="skills">Arcana +6, History +6</set>
+			<set name="resistances">cold (granted by staff of frost), fire</set>
+			<set name="senses">darkvision 60 ft., passive Perception 10</set>
+			<set name="languages">Common, Draconic, Infernal, Orc, Yeti</set>
+			<set name="challenge">7</set>
+			<set name="proficiency">3</set>
+		</setters>
+	</element>
+
+	<element name="Awakened White Moose" type="Information" source="Icewind Dale: Rime of the Frostmaiden" id="ID_WOTC_IDROTF_INFORMATION_AWAKENED_WHITE_MOOSE_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Large beast, neutral evil</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 11 (natural armor)</li>
+				<li><strong>Hit Points</strong> 68 (8d10 + 24)</li>
+				<li><strong>Speed</strong> 40 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>19 (+4)</td><td>11 (+0)</td><td>16 (+3)</td><td>10 (+0)</td><td>12 (+1)</td><td>6 (-2)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Senses</strong> passive Perception 11</li>
+				<li><strong>Languages</strong> Druidic</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 3 (700 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Charge.</em></strong> If the moose moves at least 20 feet straight toward a target and then hits it with an antlers attack on the same turn, the target takes an extra 9 (2d8) bludgeoning damage. If the target is a creature, it must succeed on a DC 14 Strength saving throw or be knocked prone.</li>
+				<li><strong><em>Sure-Footed.</em></strong> The moose has advantage on Strength and Dexterity saving throws made against effects that would knock it prone.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> The moose makes two attacks: one with its antlers and one with its hooves.</li>
+				<li><strong><em>Antlers.</em></strong> <em>Melee Weapon Attack:</em> +6 to hit, reach 5 ft., one target. <em>Hit:</em> 13 (2d8 + 4) piercing damage.</li>
+				<li><strong><em>Hooves.</em></strong> <em>Melee Weapon Attack:</em> +6 to hit, reach 5 ft., one target. <em>Hit:</em> 9 (2d4 + 4) bludgeoning damage.</li>
+			</ul>
+			<p><em>Source: Icewind Dale: Rime of the Frostmaiden, p. 82</em></p>
+		</description>
+		<setters>
+			<set name="size">Large</set>
+			<set name="type">beast</set>
+			<set name="alignment">neutral evil</set>
+			<set name="ac">11 (natural armor)</set>
+			<set name="hp">68 (8d10 + 24)</set>
+			<set name="speed">40 ft.</set>
+			<set name="strength">19</set>
+			<set name="dexterity">11</set>
+			<set name="constitution">16</set>
+			<set name="intelligence">10</set>
+			<set name="wisdom">12</set>
+			<set name="charisma">6</set>
+			<set name="senses">passive Perception 11</set>
+			<set name="languages">Druidic</set>
+			<set name="challenge">3</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Bjornhild Solvigsdottir" type="Information" source="Icewind Dale: Rime of the Frostmaiden" id="ID_WOTC_IDROTF_INFORMATION_BJORNHILD_SOLVIGSDOTTIR_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium humanoid (human), neutral evil</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 12 (hide armor)</li>
+				<li><strong>Hit Points</strong> 102 (12d8 + 48)</li>
+				<li><strong>Speed</strong> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>18 (+4)</td><td>11 (+0)</td><td>18 (+4)</td><td>14 (+2)</td><td>11 (+0)</td><td>14 (+2)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Skills</strong> Athletics +7, Intimidation +5, Survival +3</li>
+				<li><strong>Senses</strong> passive Perception 10</li>
+				<li><strong>Languages</strong> Common, Yeti</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 5 (1,800 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +3</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Auril’s Blessing (3/Day).</em></strong> When Bjornhild hits a creature with a weapon attack, the attack deals an extra 11 (2d10) cold damage.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> Bjornhild makes two melee attacks.</li>
+				<li><strong><em>Greataxe.</em></strong> <em>Melee Weapon Attack:</em> +7 to hit, reach 5 ft., one target. <em>Hit:</em> 10 (1d12 + 4) slashing damage, plus 11 (2d10) cold damage if Bjornhild uses Auril’s Blessing.</li>
+				<li><strong><em>Spear.</em></strong> <em>Melee or Ranged Weapon Attack:</em> +7 to hit, reach 5 ft. or range 20/60 ft., one target. <em>Hit:</em> 7 (1d6 + 4) piercing damage, or 8 (1d8 + 4) piercing damage if used with two hands to make a melee attack, plus 11 (2d10) cold damage if Bjornhild uses Auril’s Blessing.</li>
+			</ul>
+			<p><em>Source: Icewind Dale: Rime of the Frostmaiden, p. 306</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">humanoid (human)</set>
+			<set name="alignment">neutral evil</set>
+			<set name="ac">12 (hide armor)</set>
+			<set name="hp">102 (12d8 + 48)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">18</set>
+			<set name="dexterity">11</set>
+			<set name="constitution">18</set>
+			<set name="intelligence">14</set>
+			<set name="wisdom">11</set>
+			<set name="charisma">14</set>
+			<set name="skills">Athletics +7, Intimidation +5, Survival +3</set>
+			<set name="senses">passive Perception 10</set>
+			<set name="languages">Common, Yeti</set>
+			<set name="challenge">5</set>
+			<set name="proficiency">3</set>
+		</setters>
+	</element>
+
+	<element name="Chardalyn Berserker" type="Information" source="Icewind Dale: Rime of the Frostmaiden" id="ID_WOTC_IDROTF_INFORMATION_CHARDALYN_BERSERKER_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium fiend, chaotic evil</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 13 (hide armor)</li>
+				<li><strong>Hit Points</strong> 90 (12d8 + 36)</li>
+				<li><strong>Speed</strong> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>16 (+3)</td><td>12 (+1)</td><td>17 (+3)</td><td>9 (-1)</td><td>11 (+0)</td><td>9 (-1)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Skills</strong> Survival +4</li>
+				<li><strong>Senses</strong> passive Perception 10</li>
+				<li><strong>Languages</strong> any one language (usually Common)</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 4 (1,100 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Chardalyn Madness.</em></strong> At the start of each of its turns, the berserker rolls a d6. On a 1, it does nothing on its turn except speak to a nonexistent, evil master it has pledged to serve.</li>
+				<li><strong><em>Reckless.</em></strong> At the start of its turn, the berserker can gain advantage on all melee weapon attack rolls during that turn, but attack rolls against it have advantage until the start of its next turn.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> The berserker attacks three times with a melee weapon.</li>
+				<li><strong><em>Chardalyn Flail.</em></strong> <em>Melee Weapon Attack:</em> +5 to hit, reach 5 ft., one target. <em>Hit:</em> 7 (1d8 + 3) bludgeoning damage, and the target must succeed on a DC 13 Constitution saving throw or be poisoned until the end of its next turn.</li>
+				<li><strong><em>Chardalyn Javelin.</em></strong> <em>Melee or Ranged Weapon Attack:</em> +5 to hit, reach 5 ft. or range 30/120 ft., one target. <em>Hit:</em> 6 (1d6 + 3) piercing damage, and the target must succeed on a DC 13 Constitution saving throw or be poisoned until the end of its next turn.</li>
+			</ul>
+			<p><em>Source: Icewind Dale: Rime of the Frostmaiden, p. 280</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">fiend</set>
+			<set name="alignment">chaotic evil</set>
+			<set name="ac">13 (hide armor)</set>
+			<set name="hp">90 (12d8 + 36)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">16</set>
+			<set name="dexterity">12</set>
+			<set name="constitution">17</set>
+			<set name="intelligence">9</set>
+			<set name="wisdom">11</set>
+			<set name="charisma">9</set>
+			<set name="skills">Survival +4</set>
+			<set name="senses">passive Perception 10</set>
+			<set name="languages">any one language (usually Common)</set>
+			<set name="challenge">4</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Chardalyn Dragon" type="Information" source="Icewind Dale: Rime of the Frostmaiden" id="ID_WOTC_IDROTF_INFORMATION_CHARDALYN_DRAGON_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Huge construct, chaotic evil</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 17 (natural armor)</li>
+				<li><strong>Hit Points</strong> 147 (14d12 + 56)</li>
+				<li><strong>Speed</strong> 30 ft., fly 90 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>24 (+7)</td><td>11 (+0)</td><td>19 (+4)</td><td>10 (+0)</td><td>10 (+0)</td><td>3 (-4)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Saving Throws</strong> Str +11, Con +8</li>
+				<li><strong>Damage Resistances</strong> radiant; bludgeoning, piercing, and slashing that is nonmagical</li>
+				<li><strong>Damage Immunities</strong> cold, poison</li>
+				<li><strong>Condition Immunities</strong> charmed, exhaustion, frightened, paralyzed, petrified, poisoned</li>
+				<li><strong>Senses</strong> darkvision 120 ft., passive Perception 10</li>
+				<li><strong>Languages</strong> the languages known by its creator</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 11 (7,200 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +4</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Immutable Form.</em></strong> The dragon is immune to any spell or effect that would alter its form.</li>
+				<li><strong><em>Magic Resistance.</em></strong> The dragon has advantage on saving throws against spells and other magical effects.</li>
+				<li><strong><em>Siege Monster.</em></strong> The dragon deals double damage to objects and structures.</li>
+				<li><strong><em>Unusual Nature.</em></strong> The dragon doesn’t require air, food, drink, or sleep, and it gains no benefit from finishing a short or long rest.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> The dragon uses its Malevolent Presence. It then makes three attacks: two with its claws and one with its tail. If the dragon isn’t flying, it can also make one attack with its wings.</li>
+				<li><strong><em>Claw.</em></strong> <em>Melee Weapon Attack:</em> +11 to hit, reach 5 ft., one target. <em>Hit:</em> 14 (2d6 + 7) slashing damage.</li>
+				<li><strong><em>Tail.</em></strong> <em>Melee Weapon Attack:</em> +11 to hit, reach 10 ft., one target. <em>Hit:</em> 18 (2d10 + 7) bludgeoning damage.</li>
+				<li><strong><em>Wings.</em></strong> <em>Melee Weapon Attack:</em> +11 to hit, reach 10 ft., one target. <em>Hit:</em> 12 (2d4 + 7) bludgeoning damage.</li>
+				<li><strong><em>Malevolent Presence.</em></strong> Each creature within 30 feet with an Intelligence of 4 or more must succeed on a DC 16 Wisdom saving throw or be charmed by the dragon for 1 minute. The target repeats the save at the end of each of its turns, ending the effect on a success. A creature that succeeds, or for which the effect ends, is immune to this ability for 24 hours. On each of its turns, a creature charmed this way must move as close as it can to another creature or object the dragon mentally chooses and use its action to make a melee attack against it. If the dragon chooses no target, the creature can act normally.</li>
+				<li><strong><em>Radiant Breath (Recharge 5–6).</em></strong> The dragon exhales a ray of radiant energy in a 120-foot line that is 5 feet wide. Each creature in that line must make a DC 16 Dexterity saving throw, taking 31 (7d8) radiant damage on a failed save, or half as; much damage on a successful one.</li>
+			</ul>
+			<p><em>Source: Icewind Dale: Rime of the Frostmaiden, p. 281</em></p>
+		</description>
+		<setters>
+			<set name="size">Huge</set>
+			<set name="type">construct</set>
+			<set name="alignment">chaotic evil</set>
+			<set name="ac">17 (natural armor)</set>
+			<set name="hp">147 (14d12 + 56)</set>
+			<set name="speed">30 ft., fly 90 ft.</set>
+			<set name="strength">24</set>
+			<set name="dexterity">11</set>
+			<set name="constitution">19</set>
+			<set name="intelligence">10</set>
+			<set name="wisdom">10</set>
+			<set name="charisma">3</set>
+			<set name="saves">Str +11, Con +8</set>
+			<set name="resistances">radiant; bludgeoning, piercing, and slashing that is nonmagical</set>
+			<set name="immunities">cold, poison</set>
+			<set name="conditionImmunities">charmed, exhaustion, frightened, paralyzed, petrified, poisoned</set>
+			<set name="senses">darkvision 120 ft., passive Perception 10</set>
+			<set name="languages">the languages known by its creator</set>
+			<set name="challenge">11</set>
+			<set name="proficiency">4</set>
+		</setters>
+	</element>
+
+	<element name="Chwinga" type="Information" source="Icewind Dale: Rime of the Frostmaiden" id="ID_WOTC_IDROTF_INFORMATION_CHWINGA_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Tiny elemental, neutral</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 15</li>
+				<li><strong>Hit Points</strong> 5 (2d4)</li>
+				<li><strong>Speed</strong> 20 ft., climb 20 ft., swim 20 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>1 (-5)</td><td>20 (+5)</td><td>10 (+0)</td><td>14 (+2)</td><td>16 (+3)</td><td>16 (+3)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Skills</strong> Acrobatics +7, Perception +7, Stealth +7</li>
+				<li><strong>Senses</strong> blindsight 60 ft., passive Perception 17</li>
+				<li><strong>Languages</strong> —</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 0 (0 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Evasion.</em></strong> When the chwinga is subjected to an effect that allows it to make a Dexterity saving throw to take only half damage, it instead takes no damage if it succeeds on the saving throw, and only half damage if it fails.</li>
+				<li><strong><em>Innate Spellcasting.</em></strong> The chwinga’s innate spellcasting ability is Wisdom. It can innately cast the following spells, requiring no material or verbal components.</li>
+				<li style="margin-left:1em">At will: <em>druidcraft, guidance, pass without trace, resistance</em></li>
+				<li><strong><em>Unusual Nature.</em></strong> The chwinga doesn’t require air, food, or drink. When it dies, it turns into a handful of flower petals, a cloud of pollen, a stone statuette of its former self, a tiny sphere of smooth stone, or a puddle of fresh water (your choice).</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Magical Gift (1/Day).</em></strong> One humanoid the chwinga can see within 5 feet gains a supernatural charm of the DM’s choice (see the <em>Dungeon Master’s Guide</em>).</li>
+				<li><strong><em>Natural Shelter.</em></strong> The chwinga magically takes shelter inside a rock, a living plant, or a natural source of fresh water in its space. While inside, it can’t be targeted by any attack, spell, or other effect, and its blindsight isn’t impaired. It can use its action to emerge. If the shelter is destroyed, the chwinga is forced out into its space, unharmed.</li>
+			</ul>
+			<p><em>Source: Icewind Dale: Rime of the Frostmaiden, p. 282</em></p>
+		</description>
+		<setters>
+			<set name="size">Tiny</set>
+			<set name="type">elemental</set>
+			<set name="alignment">neutral</set>
+			<set name="ac">15</set>
+			<set name="hp">5 (2d4)</set>
+			<set name="speed">20 ft., climb 20 ft., swim 20 ft.</set>
+			<set name="strength">1</set>
+			<set name="dexterity">20</set>
+			<set name="constitution">10</set>
+			<set name="intelligence">14</set>
+			<set name="wisdom">16</set>
+			<set name="charisma">16</set>
+			<set name="skills">Acrobatics +7, Perception +7, Stealth +7</set>
+			<set name="senses">blindsight 60 ft., passive Perception 17</set>
+			<set name="languages">—</set>
+			<set name="challenge">0</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Coldlight Walker" type="Information" source="Icewind Dale: Rime of the Frostmaiden" id="ID_WOTC_IDROTF_INFORMATION_COLDLIGHT_WALKER_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium undead, chaotic evil</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 13 (natural armor)</li>
+				<li><strong>Hit Points</strong> 82 (11d8 + 33)</li>
+				<li><strong>Speed</strong> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>15 (+2)</td><td>10 (+0)</td><td>17 (+3)</td><td>8 (-1)</td><td>10 (+0)</td><td>8 (-1)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Saving Throws</strong> Int +2, Wis +3</li>
+				<li><strong>Damage Immunities</strong> cold</li>
+				<li><strong>Condition Immunities</strong> blinded, charmed, exhaustion, paralyzed, petrified, poisoned</li>
+				<li><strong>Senses</strong> darkvision 60 ft., passive Perception 10</li>
+				<li><strong>Languages</strong> —</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 5 (1,800 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +3</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Blinding Light.</em></strong> The walker sheds bright light in a 20-foot radius and dim light for an additional 20 feet. As a bonus action, it can force one creature it can see in the bright light to succeed on a DC 14 Constitution saving throw or be blinded until the start of the walker’s next turn.</li>
+				<li><strong><em>Icy Doom.</em></strong> A creature killed by the walker freezes for 9 days, during which it can’t be thawed, harmed by fire, animated, or raised from the dead.</li>
+				<li><strong><em>Unusual Nature.</em></strong> The walker doesn’t require air, food, drink, or sleep.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> The walker makes two attacks.</li>
+				<li><strong><em>Slam.</em></strong> <em>Melee Weapon Attack:</em> +5 to hit, reach 5 ft., one target. <em>Hit:</em> 11 (2d8 + 2) bludgeoning damage plus 14 (4d6) cold damage.</li>
+				<li><strong><em>Cold Ray.</em></strong> <em>Ranged Spell Attack:</em> +3 to hit, range 60 ft., one target. <em>Hit:</em> 25 (4d10 + 3) cold damage.</li>
+			</ul>
+			<p><em>Source: Icewind Dale: Rime of the Frostmaiden, p. 284</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">undead</set>
+			<set name="alignment">chaotic evil</set>
+			<set name="ac">13 (natural armor)</set>
+			<set name="hp">82 (11d8 + 33)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">15</set>
+			<set name="dexterity">10</set>
+			<set name="constitution">17</set>
+			<set name="intelligence">8</set>
+			<set name="wisdom">10</set>
+			<set name="charisma">8</set>
+			<set name="saves">Int +2, Wis +3</set>
+			<set name="immunities">cold</set>
+			<set name="conditionImmunities">blinded, charmed, exhaustion, paralyzed, petrified, poisoned</set>
+			<set name="senses">darkvision 60 ft., passive Perception 10</set>
+			<set name="languages">—</set>
+			<set name="challenge">5</set>
+			<set name="proficiency">3</set>
+		</setters>
+	</element>
+
+	<element name="Crag Cat" type="Information" source="Icewind Dale: Rime of the Frostmaiden" id="ID_WOTC_IDROTF_INFORMATION_CRAG_CAT_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Large monstrosity, unaligned</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 13</li>
+				<li><strong>Hit Points</strong> 34 (4d10 + 12)</li>
+				<li><strong>Speed</strong> 40 ft., climb 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>16 (+3)</td><td>17 (+3)</td><td>16 (+3)</td><td>4 (-3)</td><td>14 (+2)</td><td>8 (-1)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Skills</strong> Perception +4, Stealth +7</li>
+				<li><strong>Senses</strong> darkvision 60 ft., passive Perception 14</li>
+				<li><strong>Languages</strong> —</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 1 (200 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Nondetection.</em></strong> The cat can’t be targeted or detected by any divination magic or perceived through magical scrying sensors.</li>
+				<li><strong><em>Pounce.</em></strong> If the cat moves at least 20 feet straight toward a creature and then hits it with a claw attack on the same turn, that target must succeed on a DC 13 Strength saving throw or be knocked prone. If the target is prone, the cat can make one bite attack against it as a bonus action.</li>
+				<li><strong><em>Spell Turning.</em></strong> The cat has advantage on saves against any spell that targets only it (not an area). If the save succeeds and the spell is of 7th level or lower, the spell has no effect on the cat and targets the caster instead.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Bite.</em></strong> <em>Melee Weapon Attack:</em> +5 to hit, reach 5 ft., one target. <em>Hit:</em> 8 (1d10 + 3) piercing damage.</li>
+				<li><strong><em>Claw.</em></strong> <em>Melee Weapon Attack:</em> +5 to hit, reach 5 ft. one target. <em>Hit:</em> 7 (1d8 + 3) slashing damage.</li>
+			</ul>
+			<p><em>Source: Icewind Dale: Rime of the Frostmaiden, p. 285</em></p>
+		</description>
+		<setters>
+			<set name="size">Large</set>
+			<set name="type">monstrosity</set>
+			<set name="alignment">unaligned</set>
+			<set name="ac">13</set>
+			<set name="hp">34 (4d10 + 12)</set>
+			<set name="speed">40 ft., climb 30 ft.</set>
+			<set name="strength">16</set>
+			<set name="dexterity">17</set>
+			<set name="constitution">16</set>
+			<set name="intelligence">4</set>
+			<set name="wisdom">14</set>
+			<set name="charisma">8</set>
+			<set name="skills">Perception +4, Stealth +7</set>
+			<set name="senses">darkvision 60 ft., passive Perception 14</set>
+			<set name="languages">—</set>
+			<set name="challenge">1</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Demos Magen" type="Information" source="Icewind Dale: Rime of the Frostmaiden" id="ID_WOTC_IDROTF_INFORMATION_DEMOS_MAGEN_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium construct, unaligned</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 16 (chain mail)</li>
+				<li><strong>Hit Points</strong> 51 (6d8 + 24)</li>
+				<li><strong>Speed</strong> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>14 (+2)</td><td>14 (+2)</td><td>18 (+4)</td><td>10 (+0)</td><td>10 (+0)</td><td>7 (-2)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Damage Immunities</strong> poison</li>
+				<li><strong>Condition Immunities</strong> charmed, exhaustion, frightened, paralyzed, poisoned</li>
+				<li><strong>Senses</strong> passive Perception 10</li>
+				<li><strong>Languages</strong> understands the languages of its creator but can’t speak</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 2 (450 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Fiery End.</em></strong> If the magen dies, its body disintegrates in a harmless burst of fire and smoke, leaving behind anything it was; wearing or carrying.</li>
+				<li><strong><em>Magic Resistance.</em></strong> The magen has advantage on saving throws against spells and other magical effects.</li>
+				<li><strong><em>Unusual Nature.</em></strong> The magen doesn’t require air, food, drink, or sleep.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> The magen makes two melee attacks.</li>
+				<li><strong><em>Greatsword.</em></strong> <em>Melee Weapon Attack:</em> +4 to hit, reach 5 ft., one target. <em>Hit:</em> 9 (2d6 + 2) slashing damage.</li>
+				<li><strong><em>Light Crossbow.</em></strong> <em>Ranged Weapon Attack:</em> +4 to hit, range 80/320 ft., one target. <em>Hit:</em> 6 (1d8 + 2) piercing damage.</li>
+			</ul>
+			<p><em>Source: Icewind Dale: Rime of the Frostmaiden, p. 300</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">construct</set>
+			<set name="alignment">unaligned</set>
+			<set name="ac">16 (chain mail)</set>
+			<set name="hp">51 (6d8 + 24)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">14</set>
+			<set name="dexterity">14</set>
+			<set name="constitution">18</set>
+			<set name="intelligence">10</set>
+			<set name="wisdom">10</set>
+			<set name="charisma">7</set>
+			<set name="immunities">poison</set>
+			<set name="conditionImmunities">charmed, exhaustion, frightened, paralyzed, poisoned</set>
+			<set name="senses">passive Perception 10</set>
+			<set name="languages">understands the languages of its creator but can’t speak</set>
+			<set name="challenge">2</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Dzaan’s Simulacrum" type="Information" source="Icewind Dale: Rime of the Frostmaiden" id="ID_WOTC_IDROTF_INFORMATION_DZAANS_SIMULACRUM_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium construct, lawful evil</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 10</li>
+				<li><strong>Hit Points</strong> 24 (half of 9d8 + 9)</li>
+				<li><strong>Speed</strong> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>10 (+0)</td><td>11 (+0)</td><td>12 (+1)</td><td>16 (+3)</td><td>13 (+1)</td><td>15 (+2)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Saving Throws</strong> Int +5, Wis +3</li>
+				<li><strong>Skills</strong> Arcana +5, Deception +4, History +5</li>
+				<li><strong>Senses</strong> passive Perception 11</li>
+				<li><strong>Languages</strong> Abyssal, Common, Giant, Infernal</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 1 (200 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Spellcasting.</em></strong> The simulacrum is a 9th-level spellcaster. Its spellcasting ability is Intelligence (spell save DC 13, +5 to hit with spell attacks). It has the following wizard spells prepared:</li>
+				<li style="margin-left:1em">Cantrips (at will): <em>acid splash, light, minor illusion, shocking grasp</em></li>
+				<li style="margin-left:1em">1st level (2 slots): <em>detect magic, disguise self, magic missile</em></li>
+				<li style="margin-left:1em">2nd level (2 slots): <em>invisibility, levitate, phantasmal force</em></li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Shocking Grasp (Cantrip).</em></strong> <em>Melee Spell Attack:</em> +5 to hit, reach 5 ft., one creature (the attack roll has advantage if the target is wearing armor made of metal). <em>Hit:</em> 9 (2d8) lightning damage. The target can’t take reactions until the start of its next turn.</li>
+				<li><strong><em>Acid Splash (Cantrip).</em></strong> One creature the simulacrum can see within 60 feet, or two such creatures within 5 feet of each other, must succeed on a DC 13 Dexterity saving throw or take 7 (2d6) acid damage.</li>
+				<li><strong><em>Magic Missile (1st-Level Spell; Requires a Spell Slot).</em></strong> The simulacrum creates three darts of magical force. Each strikes one creature it can see within 120 feet, dealing 3 (1d4 + 1) force damage. If the simulacrum uses a 2nd-level spell slot, it creates one more dart.</li>
+			</ul>
+			<p><em>Source: Icewind Dale: Rime of the Frostmaiden, p. 270</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">construct</set>
+			<set name="alignment">lawful evil</set>
+			<set name="ac">10</set>
+			<set name="hp">24 (half of 9d8 + 9)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">10</set>
+			<set name="dexterity">11</set>
+			<set name="constitution">12</set>
+			<set name="intelligence">16</set>
+			<set name="wisdom">13</set>
+			<set name="charisma">15</set>
+			<set name="saves">Int +5, Wis +3</set>
+			<set name="skills">Arcana +5, Deception +4, History +5</set>
+			<set name="senses">passive Perception 11</set>
+			<set name="languages">Abyssal, Common, Giant, Infernal</set>
+			<set name="challenge">1</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Fox" type="Information" source="Icewind Dale: Rime of the Frostmaiden" id="ID_WOTC_IDROTF_INFORMATION_FOX_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Tiny beast, unaligned</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 13</li>
+				<li><strong>Hit Points</strong> 2 (1d4)</li>
+				<li><strong>Speed</strong> 30 ft., burrow 5 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>2 (-4)</td><td>16 (+3)</td><td>11 (+0)</td><td>3 (-4)</td><td>12 (+1)</td><td>6 (-2)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Skills</strong> Perception +3, Stealth +5</li>
+				<li><strong>Senses</strong> darkvision 60 ft., passive Perception 13</li>
+				<li><strong>Languages</strong> —</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 0 (10 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Keen Hearing.</em></strong> The fox has advantage on Wisdom (Perception) checks that rely on hearing.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Bite.</em></strong> <em>Melee Weapon Attack:</em> +5 to hit, reach 5 ft., one creature. <em>Hit:</em> piercing damage.</li>
+			</ul>
+			<p><em>Source: Icewind Dale: Rime of the Frostmaiden, p. 288</em></p>
+		</description>
+		<setters>
+			<set name="size">Tiny</set>
+			<set name="type">beast</set>
+			<set name="alignment">unaligned</set>
+			<set name="ac">13</set>
+			<set name="hp">2 (1d4)</set>
+			<set name="speed">30 ft., burrow 5 ft.</set>
+			<set name="strength">2</set>
+			<set name="dexterity">16</set>
+			<set name="constitution">11</set>
+			<set name="intelligence">3</set>
+			<set name="wisdom">12</set>
+			<set name="charisma">6</set>
+			<set name="skills">Perception +3, Stealth +5</set>
+			<set name="senses">darkvision 60 ft., passive Perception 13</set>
+			<set name="languages">—</set>
+			<set name="challenge">0</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Frost Druid" type="Information" source="Icewind Dale: Rime of the Frostmaiden" id="ID_WOTC_IDROTF_INFORMATION_FROST_DRUID_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium humanoid (human), any alignment</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 13 (hide armor)</li>
+				<li><strong>Hit Points</strong> 67 (9d8 + 27)</li>
+				<li><strong>Speed</strong> 30 ft., 40 ft. (wolf form only), burrow 5 ft. (fox form only), climb 30 ft. (goat form only), fly 60 ft. (owl form only)</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>12 (+1)</td><td>13 (+1)</td><td>16 (+3)</td><td>10 (+0)</td><td>16 (+3)</td><td>9 (-1)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Saving Throws</strong> Int +3, Wis +6</li>
+				<li><strong>Skills</strong> Nature +3, Perception +6, Survival +6</li>
+				<li><strong>Damage Resistances</strong> cold</li>
+				<li><strong>Senses</strong> darkvision 60 ft. (beast form only), passive Perception 16</li>
+				<li><strong>Languages</strong> Common, Druidic</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 5 (1,800 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +3</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Spellcasting (Humanoid Form Only).</em></strong> The druid is a 9th-level spellcaster. Its spellcasting ability is Wisdom (spell save DC 14; +6 to hit with spell attacks). It has the following druid spells prepared:</li>
+				<li style="margin-left:1em">Cantrips (at will): <em>druidcraft, guidance, resistance</em></li>
+				<li style="margin-left:1em">1st level (4 slots): <em>animal friendship, fog cloud, speak with animals</em></li>
+				<li style="margin-left:1em">2nd level (3 slots): <em>animal messenger, moonbeam, pass without trace</em></li>
+				<li style="margin-left:1em">3rd level (3 slots): <em>conjure animals, sleet storm, wind wall</em></li>
+				<li style="margin-left:1em">4th level (3 slots): <em>hallucinatory terrain, ice storm</em></li>
+				<li style="margin-left:1em">5th level (1 slot): <em>awaken</em></li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> The druid makes two melee attacks.</li>
+				<li><strong><em>Ice Sickle (Humanoid Form Only).</em></strong> <em>Melee Weapon Attack:</em> +4 to hit, reach 5 ft., one target. <em>Hit:</em> 3 (1d4 + 1) slashing damage plus 5 (2d4) cold damage.</li>
+				<li><strong><em>Maul (Beast Form Only).</em></strong> <em>Melee Weapon Attack:</em> +4 to hit, reach 5 ft., one target. <em>Hit:</em> 3 (1d4 + 1) piercing damage.</li>
+				<li><strong><em>Change Shape.</em></strong> The druid magically polymorphs into a fox, a mountain goat, an owl, or a wolf, or back into its humanoid form. Its equipment is absorbed or borne by the beast form (its choice). It reverts to its humanoid form when it dies. Its statistics are the same in each form, except where noted.</li>
+			</ul>
+			<p><em>Source: Icewind Dale: Rime of the Frostmaiden, p. 288</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">humanoid (human)</set>
+			<set name="alignment">any alignment</set>
+			<set name="ac">13 (hide armor)</set>
+			<set name="hp">67 (9d8 + 27)</set>
+			<set name="speed">30 ft., 40 ft. (wolf form only), burrow 5 ft. (fox form only), climb 30 ft. (goat form only), fly 60 ft. (owl form only)</set>
+			<set name="strength">12</set>
+			<set name="dexterity">13</set>
+			<set name="constitution">16</set>
+			<set name="intelligence">10</set>
+			<set name="wisdom">16</set>
+			<set name="charisma">9</set>
+			<set name="saves">Int +3, Wis +6</set>
+			<set name="skills">Nature +3, Perception +6, Survival +6</set>
+			<set name="resistances">cold</set>
+			<set name="senses">darkvision 60 ft. (beast form only), passive Perception 16</set>
+			<set name="languages">Common, Druidic</set>
+			<set name="challenge">5</set>
+			<set name="proficiency">3</set>
+		</setters>
+	</element>
+
+	<element name="Frost Giant Skeleton" type="Information" source="Icewind Dale: Rime of the Frostmaiden" id="ID_WOTC_IDROTF_INFORMATION_FROST_GIANT_SKELETON_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Huge undead, lawful evil</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 14 (armor scraps)</li>
+				<li><strong>Hit Points</strong> 102 (12d12 + 24)</li>
+				<li><strong>Speed</strong> 40 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>23 (+6)</td><td>9 (-1)</td><td>15 (+2)</td><td>6 (-2)</td><td>8 (-1)</td><td>5 (-3)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Damage Vulnerabilities</strong> bludgeoning</li>
+				<li><strong>Damage Immunities</strong> cold, poison</li>
+				<li><strong>Condition Immunities</strong> exhaustion, poisoned</li>
+				<li><strong>Senses</strong> darkvision 60 ft., passive Perception 9</li>
+				<li><strong>Languages</strong> understands Giant but can’t speak</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 6 (2,300 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +3</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Unusual Nature.</em></strong> The skeleton doesn’t require air, food, drink, or sleep.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> The skeleton makes two greataxe attacks.</li>
+				<li><strong><em>Greataxe.</em></strong> <em>Melee Weapon Attack:</em> +9 te hit, reach 10 ft., one target. <em>Hit:</em> 25 (3d12 + 6) slashing damage.</li>
+				<li><strong><em>Freezing Stare.</em></strong> The skeleton targets one creature it can see within 60 feet of it. The target must succeed on a DC 13 Constitution saving throw or take 35 (10d6) cold damage and be paralyzed until the end of its next turn.</li>
+			</ul>
+			<p><em>Source: Icewind Dale: Rime of the Frostmaiden, p. 289</em></p>
+		</description>
+		<setters>
+			<set name="size">Huge</set>
+			<set name="type">undead</set>
+			<set name="alignment">lawful evil</set>
+			<set name="ac">14 (armor scraps)</set>
+			<set name="hp">102 (12d12 + 24)</set>
+			<set name="speed">40 ft.</set>
+			<set name="strength">23</set>
+			<set name="dexterity">9</set>
+			<set name="constitution">15</set>
+			<set name="intelligence">6</set>
+			<set name="wisdom">8</set>
+			<set name="charisma">5</set>
+			<set name="vulnerabilities">bludgeoning</set>
+			<set name="immunities">cold, poison</set>
+			<set name="conditionImmunities">exhaustion, poisoned</set>
+			<set name="senses">darkvision 60 ft., passive Perception 9</set>
+			<set name="languages">understands Giant but can’t speak</set>
+			<set name="challenge">6</set>
+			<set name="proficiency">3</set>
+		</setters>
+	</element>
+
+	<element name="Galvan Magen" type="Information" source="Icewind Dale: Rime of the Frostmaiden" id="ID_WOTC_IDROTF_INFORMATION_GALVAN_MAGEN_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium construct, unaligned</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 14</li>
+				<li><strong>Hit Points</strong> 68 (8d8 + 32)</li>
+				<li><strong>Speed</strong> 30 ft., fly 30 ft. (hover)</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>10 (+0)</td><td>18 (+4)</td><td>18 (+4)</td><td>12 (+1)</td><td>10 (+0)</td><td>7 (-2)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Damage Immunities</strong> lightning, poison</li>
+				<li><strong>Condition Immunities</strong> charmed, exhaustion, frightened, paralyzed, poisoned</li>
+				<li><strong>Senses</strong> passive Perception 10</li>
+				<li><strong>Languages</strong> understands the languages of its creator but can’t speak</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 3 (700 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Fiery End.</em></strong> When the magen dies, its body disintegrates in a harmless burst of fire and smoke, leaving behind anything it was wearing or carrying.</li>
+				<li><strong><em>Magic Resistance.</em></strong> The magen has advantage on saving throws against spells and other magical effects.</li>
+				<li><strong><em>Unusual Nature.</em></strong> The magen doesn’t require air, food, drink, or sleep.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> The magen makes two Shocking Touch attacks.</li>
+				<li><strong><em>Shocking Touch.</em></strong> <em>Melee Spell Attack:</em> +6 to hit, reach 5 ft., one target (the magen has advantage on the attack roll if the target is wearing armor made of metal). <em>Hit:</em> 7 (1d6 + 4) lightning damage.</li>
+				<li><strong><em>Static Discharge (Recharge 5–6).</em></strong> Each creature in a line 60 feet long and 5 feet wide makes a DC 14 Dexterity saving throw (with disadvantage if it is wearing metal armor), taking 22 (4d10) lightning damage on a failure, or half as much damage on a success.</li>
+			</ul>
+			<p><em>Source: Icewind Dale: Rime of the Frostmaiden, p. 301</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">construct</set>
+			<set name="alignment">unaligned</set>
+			<set name="ac">14</set>
+			<set name="hp">68 (8d8 + 32)</set>
+			<set name="speed">30 ft., fly 30 ft. (hover)</set>
+			<set name="strength">10</set>
+			<set name="dexterity">18</set>
+			<set name="constitution">18</set>
+			<set name="intelligence">12</set>
+			<set name="wisdom">10</set>
+			<set name="charisma">7</set>
+			<set name="immunities">lightning, poison</set>
+			<set name="conditionImmunities">charmed, exhaustion, frightened, paralyzed, poisoned</set>
+			<set name="senses">passive Perception 10</set>
+			<set name="languages">understands the languages of its creator but can’t speak</set>
+			<set name="challenge">3</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Giant Walrus" type="Information" source="Icewind Dale: Rime of the Frostmaiden" id="ID_WOTC_IDROTF_INFORMATION_GIANT_WALRUS_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Huge beast, unaligned</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 9</li>
+				<li><strong>Hit Points</strong> 85 (9d12 + 27)</li>
+				<li><strong>Speed</strong> 20 ft., swim 40 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>22 (+6)</td><td>9 (-1)</td><td>16 (+3)</td><td>3 (-4)</td><td>11 (+0)</td><td>4 (-3)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Senses</strong> darkvision 60 ft., passive Perception 10</li>
+				<li><strong>Languages</strong> —</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 4 (1,100 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Hold Breath.</em></strong> The walrus can hold its breath for 30 minutes.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> The walrus makes two attacks: one with its body flop and one with its tusks.</li>
+				<li><strong><em>Body Flop.</em></strong> <em>Melee Weapon Attack:</em> +8 to hit, reach 5 ft., one target. <em>Hit:</em> 15 (2d8 + 6) bludgeoning damage.</li>
+				<li><strong><em>Tusks.</em></strong> <em>Melee Weapon Attack:</em> +8 to hit, reach 5 ft., one target. <em>Hit:</em> 16 (3d6 + 6) piercing damage.</li>
+			</ul>
+			<p><em>Source: Icewind Dale: Rime of the Frostmaiden, p. 312</em></p>
+		</description>
+		<setters>
+			<set name="size">Huge</set>
+			<set name="type">beast</set>
+			<set name="alignment">unaligned</set>
+			<set name="ac">9</set>
+			<set name="hp">85 (9d12 + 27)</set>
+			<set name="speed">20 ft., swim 40 ft.</set>
+			<set name="strength">22</set>
+			<set name="dexterity">9</set>
+			<set name="constitution">16</set>
+			<set name="intelligence">3</set>
+			<set name="wisdom">11</set>
+			<set name="charisma">4</set>
+			<set name="senses">darkvision 60 ft., passive Perception 10</set>
+			<set name="languages">—</set>
+			<set name="challenge">4</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Gnoll Vampire" type="Information" source="Icewind Dale: Rime of the Frostmaiden" id="ID_WOTC_IDROTF_INFORMATION_GNOLL_VAMPIRE_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium undead (shapechanger), chaotic evil</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 17 (natural armor)</li>
+				<li><strong>Hit Points</strong> 93 (11d8 + 44)</li>
+				<li><strong>Speed</strong> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>20 (+5)</td><td>18 (+4)</td><td>18 (+4)</td><td>6 (-2)</td><td>12 (+1)</td><td>9 (-1)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Saving Throws</strong> Dex +7, Con +7</li>
+				<li><strong>Damage Resistances</strong> necrotic; bludgeoning, piercing, and slashing damage from nonmagical attacks</li>
+				<li><strong>Senses</strong> darkvision 120 ft., passive Perception 11</li>
+				<li><strong>Languages</strong> Abyssal, Gnoll</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 8 (3,900 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +3</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Keen Smell.</em></strong> The vampire has advantage on Wisdom (Perception) checks that rely on smell.</li>
+				<li><strong><em>Rampage.</em></strong> When the vampire reduces a creature to 0 hit points with a melee attack on its turn, it can take a bonus action to move up to half its speed and make a bite attack.</li>
+				<li><strong><em>Regeneration.</em></strong> The vampire regains 10 hit points at the start of its turn if it has at least 1 hit point and isn’t in sunlight. If it takes radiant damage or damage from holy water, this trait doesn’t function at the start of its next turn.</li>
+				<li><strong><em>Shapechanger.</em></strong> If the vampire isn’t in sunlight, it can use its action to polymorph into a Large hyena or a Medium cloud of mist, or back into its true form. What it is wearing transforms with it, but nothing it is carrying does. It reverts to its true form if it dies. As a hyena, it can’t speak and has a walking speed of 50 feet; its other statistics, except its size, don’t change. As mist, it can’t take actions, speak, or manipulate objects. It is weightless, has a flying speed of 20 feet, can hover, and can enter a hostile creature’s space and stop there. It can pass through any space that air can without squeezing, but not through water. It has advantage on Strength, Dexterity, and Constitution saving throws and is immune to all nonmagical damage except the damage it takes from sunlight.</li>
+				<li><strong><em>Unusual Nature.</em></strong> The vampire doesn’t require air.</li>
+				<li><strong><em>Vampire Weaknesses.</em></strong> The vampire has these flaws: <strong>Enraged by Celestial.</strong> If it hears words spoken in Celestial, it must try to attack their source on its next turn. If they come from several sources in opposite directions, it is restrained; otherwise, it moves to attack the closest one. <strong>Repulsed by Perfume.</strong> It has disadvantage on melee attack rolls against a creature wearing perfume or carrying an open container of it. <strong>Stake to the Heart.</strong> If a wooden piercing weapon is driven into its heart while it is incapacitated, it is paralyzed until the stake is removed. <strong>Sunlight Hypersensitivity.</strong> It takes 20 radiant damage when it starts its turn in sunlight. While in sunlight, it has disadvantage on attack rolls and ability checks.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack (Vampire Form Only).</em></strong> The vampire makes two attacks: one with its bite and one with its claws.</li>
+				<li><strong><em>Bite (Hyena or Vampire Form Only).</em></strong> <em>Melee Weapon Attack:</em> +8 to hit, reach 5 ft., one creature. <em>Hit:</em> 12 (2d6 + 5) piercing damage plus 9 (2d8) necrotic damage. The target’s hit point maximum is reduced by the necrotic damage taken until it finishes a long rest, and the vampire regains that many hit points. The target dies if its maximum drops to 0.</li>
+				<li><strong><em>Claws (Vampire Form Only).</em></strong> <em>Melee Weapon Attack:</em> +8 to hit, reach 5 ft., one target. <em>Hit:</em> 10 (2d4 + 5) slashing damage.</li>
+				<li><strong><em>Frightful Cackle (Hyena or Vampire Form Only).</em></strong> Each creature of the vampire’s choice within 120 feet that can hear it must succeed on a DC 15 Wisdom saving throw or be frightened for 1 minute. The target repeats the save at the end of each of its turns, ending the effect on a success. A creature that succeeds, or for which the effect ends, is immune to this ability for 24 hours.</li>
+				<li><strong><em>Sickening Gaze (Hyena or Vampire Form Only).</em></strong> One humanoid within 30 feet that the vampire can see and that can see it must succeed on a DC 15 Constitution saving throw or be poisoned for 24 hours. A creature that succeeds is immune to this vampire’s Sickening Gaze for 24 hours.</li>
+			</ul>
+			<p><em>Source: Icewind Dale: Rime of the Frostmaiden, p. 290</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">undead (shapechanger)</set>
+			<set name="alignment">chaotic evil</set>
+			<set name="ac">17 (natural armor)</set>
+			<set name="hp">93 (11d8 + 44)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">20</set>
+			<set name="dexterity">18</set>
+			<set name="constitution">18</set>
+			<set name="intelligence">6</set>
+			<set name="wisdom">12</set>
+			<set name="charisma">9</set>
+			<set name="saves">Dex +7, Con +7</set>
+			<set name="resistances">necrotic; bludgeoning, piercing, and slashing damage from nonmagical attacks</set>
+			<set name="senses">darkvision 120 ft., passive Perception 11</set>
+			<set name="languages">Abyssal, Gnoll</set>
+			<set name="challenge">8</set>
+			<set name="proficiency">3</set>
+		</setters>
+	</element>
+
+	<element name="Gnome Ceremorph" type="Information" source="Icewind Dale: Rime of the Frostmaiden" id="ID_WOTC_IDROTF_INFORMATION_GNOME_CEREMORPH_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Small aberration, any alignment</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 16 (breastplate)</li>
+				<li><strong>Hit Points</strong> 58 (13d6 + 13)</li>
+				<li><strong>Speed</strong> 25 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>6 (-2)</td><td>14 (+2)</td><td>12 (+1)</td><td>19 (+4)</td><td>17 (+3)</td><td>17 (+3)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Saving Throws</strong> Int +7, Wis +6, Cha +6</li>
+				<li><strong>Skills</strong> Arcana +7, Deception +6, Insight +6, Perception +6, Persuasion +6, Stealth +5</li>
+				<li><strong>Senses</strong> darkvision 120 ft., passive Perception 16</li>
+				<li><strong>Languages</strong> Deep Speech, Gnomish, Undercommon, telepathy 120 ft.</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 5 (1,800 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +3</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Innate Spellcasting (Psionics).</em></strong> The ceremorph’s innate spellcasting ability is Intelligence (spell save DC 15). It can innately cast the following spells, requiring no components:</li>
+				<li style="margin-left:1em">At will: <em>detect thoughts, levitate</em></li>
+				<li style="margin-left:1em">1/day each: <em>dominate monster, plane shift (self only)</em></li>
+				<li><strong><em>Magic Resistance.</em></strong> The ceremorph has advantage on saving throws against spells and other magical effects.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Tentacles.</em></strong> <em>Melee Weapon Attack:</em> +7 to hit, reach 5 ft., one creature. <em>Hit:</em> 15 (2d10 + 4) psychic damage. A Medium or smaller target is grappled (escape DC 9) and must succeed on a DC 15 Intelligence saving throw or be stunned until this grapple ends.</li>
+				<li><strong><em>Extract Brain.</em></strong> <em>Melee Weapon Attack:</em> +7 to hit, reach 5 ft., one incapacitated humanoid grappled by the ceremorph. <em>Hit:</em> 55 (10d10) piercing damage. If this damage reduces the target to 0 hit points, the ceremorph kills it by extracting and devouring its brain.</li>
+				<li><strong><em>Laser Pistol.</em></strong> <em>Ranged Weapon Attack:</em> +5 to hit, range 40/120 ft., one target. <em>Hit:</em> 12 (3d6 + 2) radiant damage.</li>
+				<li><strong><em>Mind Blast (Recharge 5–6).</em></strong> The ceremorph magically emits psychic energy in a 60-foot cone. Each creature in that area must succeed on a DC 15 Intelligence saving throw or take 22 (4d8 + 4) psychic damage and be stunned for 1 minute. A creature can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success.</li>
+			</ul>
+			<p><em>Source: Icewind Dale: Rime of the Frostmaiden, p. 303</em></p>
+		</description>
+		<setters>
+			<set name="size">Small</set>
+			<set name="type">aberration</set>
+			<set name="alignment">any alignment</set>
+			<set name="ac">16 (breastplate)</set>
+			<set name="hp">58 (13d6 + 13)</set>
+			<set name="speed">25 ft.</set>
+			<set name="strength">6</set>
+			<set name="dexterity">14</set>
+			<set name="constitution">12</set>
+			<set name="intelligence">19</set>
+			<set name="wisdom">17</set>
+			<set name="charisma">17</set>
+			<set name="saves">Int +7, Wis +6, Cha +6</set>
+			<set name="skills">Arcana +7, Deception +6, Insight +6, Perception +6, Persuasion +6, Stealth +5</set>
+			<set name="senses">darkvision 120 ft., passive Perception 16</set>
+			<set name="languages">Deep Speech, Gnomish, Undercommon, telepathy 120 ft.</set>
+			<set name="challenge">5</set>
+			<set name="proficiency">3</set>
+		</setters>
+	</element>
+
+	<element name="Gnome Squidling" type="Information" source="Icewind Dale: Rime of the Frostmaiden" id="ID_WOTC_IDROTF_INFORMATION_GNOME_SQUIDLING_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Small aberration, unaligned</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 8</li>
+				<li><strong>Hit Points</strong> 10 (3d6)</li>
+				<li><strong>Speed</strong> 15 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>4 (-3)</td><td>7 (-2)</td><td>10 (+0)</td><td>4 (-3)</td><td>10 (+0)</td><td>3 (-4)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Senses</strong> darkvision 60 ft., passive Perception 10</li>
+				<li><strong>Languages</strong> understands Deep Speech and Gnomish but can’t speak, telepathy 60 ft.</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 1/2 (100 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Innate Spellcasting (Psionics).</em></strong> The squidling’s innate spellcasting ability is Intelligence (spell save DC 7). It can innately cast <em>levitate</em> at will, requiring no components.</li>
+				<li><strong><em>Magic Resistance.</em></strong> The squidling has advantage on saving throws against spells and other magical effects.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Tentacles.</em></strong> <em>Melee Weapon Attack:</em> +0 to hit, reach 5 ft., one creature. <em>Hit:</em> 5 (2d4) psychic damage. A Medium or smaller target is grappled (escape DC 7) and must succeed on a DC 7 Intelligence saving throw or be stunned until this grapple ends.</li>
+				<li><strong><em>Extract Brain.</em></strong> <em>Melee Weapon Attack:</em> +0 to hit, reach 5 ft., one incapacitated creature grappled by the squidling. <em>Hit:</em> 27 (5d10) piercing damage. If this damage reduces the target to 0 hit points, the squidling kills it by extracting and devouring its brain.</li>
+				<li><strong><em>Mind Tickle (Recharge 5–6).</em></strong> The squidling magically emits psychic energy in a 30-foot cone. Each creature in that area must succeed on a DC 7 Intelligence saving throw or take 2 (1d4) psychic damage and be stunned until the end of its next turn.</li>
+			</ul>
+			<p><em>Source: Icewind Dale: Rime of the Frostmaiden, p. 303</em></p>
+		</description>
+		<setters>
+			<set name="size">Small</set>
+			<set name="type">aberration</set>
+			<set name="alignment">unaligned</set>
+			<set name="ac">8</set>
+			<set name="hp">10 (3d6)</set>
+			<set name="speed">15 ft.</set>
+			<set name="strength">4</set>
+			<set name="dexterity">7</set>
+			<set name="constitution">10</set>
+			<set name="intelligence">4</set>
+			<set name="wisdom">10</set>
+			<set name="charisma">3</set>
+			<set name="senses">darkvision 60 ft., passive Perception 10</set>
+			<set name="languages">understands Deep Speech and Gnomish but can’t speak, telepathy 60 ft.</set>
+			<set name="challenge">1/2</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Goliath Warrior" type="Information" source="Icewind Dale: Rime of the Frostmaiden" id="ID_WOTC_IDROTF_INFORMATION_GOLIATH_WARRIOR_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium humanoid (goliath), any alignment</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 12 (hide armor)</li>
+				<li><strong>Hit Points</strong> 67 (9d8 + 27)</li>
+				<li><strong>Speed</strong> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>18 (+4)</td><td>11 (+0)</td><td>16 (+3)</td><td>10 (+0)</td><td>15 (+2)</td><td>10 (+0)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Skills</strong> Athletics +6, Perception +4, Survival +4</li>
+				<li><strong>Damage Resistances</strong> cold</li>
+				<li><strong>Senses</strong> passive Perception 14</li>
+				<li><strong>Languages</strong> Common, Giant</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 3 (700 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Mountain Born.</em></strong> The goliath is acclimated to high altitude, including elevations above 20,000 feet.</li>
+				<li><strong><em>Powerful Build.</em></strong> The goliath counts as one size larger when determining its carrying capacity and the weight it can push, drag, or lift.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> The goliath makes two attacks with its greataxe or hurls two javelins.</li>
+				<li><strong><em>Greataxe.</em></strong> <em>Melee Weapon Attack:</em> +6 to hit, reach 5 ft., one target. <em>Hit:</em> 10 (1d12 + 4) slashing damage.</li>
+				<li><strong><em>Javelin.</em></strong> <em>Melee or Ranged Weapon Attack:</em> +6 to hit, reach 5 ft. or range 30/120 ft., one target. <em>Hit:</em> 7 (1d6 + 4) piercing damage.</li>
+			</ul>
+			<h4 style="margin-top:10px">Reactions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Stone’s Endurance (Recharges after a Short or Long Rest).</em></strong> When the goliath takes damage, it reduces the damage taken by 9 (1d12 + 3).</li>
+			</ul>
+			<p><em>Source: Icewind Dale: Rime of the Frostmaiden, p. 292</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">humanoid (goliath)</set>
+			<set name="alignment">any alignment</set>
+			<set name="ac">12 (hide armor)</set>
+			<set name="hp">67 (9d8 + 27)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">18</set>
+			<set name="dexterity">11</set>
+			<set name="constitution">16</set>
+			<set name="intelligence">10</set>
+			<set name="wisdom">15</set>
+			<set name="charisma">10</set>
+			<set name="skills">Athletics +6, Perception +4, Survival +4</set>
+			<set name="resistances">cold</set>
+			<set name="senses">passive Perception 14</set>
+			<set name="languages">Common, Giant</set>
+			<set name="challenge">3</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Goliath Werebear" type="Information" source="Icewind Dale: Rime of the Frostmaiden" id="ID_WOTC_IDROTF_INFORMATION_GOLIATH_WEREBEAR_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium humanoid (goliath, shapechanger), neutral good</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 10</li>
+				<li><strong>Hit Points</strong> 161 (19d8 + 76)</li>
+				<li><strong>Speed</strong> 30 ft. (40 ft., swim 30 ft. in bear or hybrid form)</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>20 (+5)</td><td>10 (+0)</td><td>18 (+4)</td><td>10 (+0)</td><td>15 (+2)</td><td>10 (+0)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Skills</strong> Athletics +8, Perception +8, Survival +5</li>
+				<li><strong>Damage Vulnerabilities</strong> fire</li>
+				<li><strong>Damage Resistances</strong> cold</li>
+				<li><strong>Damage Immunities</strong> bludgeoning, piercing, and slashing from nonmagical weapons that aren’t silvered</li>
+				<li><strong>Senses</strong> passive Perception 18</li>
+				<li><strong>Languages</strong> Common, Giant (can’t speak in bear form)</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 8 (3,900 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +3</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Keen Smell.</em></strong> The werebear has advantage on Wisdom (Perception) checks that rely on smell.</li>
+				<li><strong><em>Mountain Born.</em></strong> The werebear is acclimated to high altitude, including elevations above 20,000 feet.</li>
+				<li><strong><em>Powerful Build (Humanoid Form Only).</em></strong> The werebear counts as one size larger when determining its carrying capacity and the weight it can push, drag, or lift.</li>
+				<li><strong><em>Shapechanger.</em></strong> The werebear can use its action to polymorph into a Large bear—humanoid hybrid or into a Large polar bear, or back into its goliath form. Its statistics, other than its size and AC, are the same in each form. Any equipment it is wearing or carrying isn’t transformed. It reverts to its true form if it dies.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> The werebear makes two melee attacks.</li>
+				<li><strong><em>Bite (Bear or Hybrid Form Only).</em></strong> <em>Melee Weapon Attack:</em> +8 to hit, reach 5 ft., one creature. <em>Hit:</em> 16 (2d10 + 5) piercing damage. If the target is a humanoid, it must succeed on a DC 15 Constitution saving throw or be cursed with werebear lycanthropy, as described in the Monster Manual.</li>
+				<li><strong><em>Claw (Bear or Hybrid Form Only).</em></strong> <em>Melee Weapon Attack:</em> +8 to hit, reach 5 ft., one target. <em>Hit:</em> 14 (2d8 + 5) slashing damage.</li>
+				<li><strong><em>Greataxe (Humanoid or Hybrid Form Only).</em></strong> <em>Melee Weapon Attack:</em> +8 to hit, reach 5 ft., one target. <em>Hit:</em> 11 (1d12 + 5) slashing damage.</li>
+			</ul>
+			<h4 style="margin-top:10px">Reactions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Stone’s Endurance (Recharges after a Short or Long Rest).</em></strong> When the werebear takes damage, it reduces the damage taken by 10 (1d12 + 4).</li>
+			</ul>
+			<p><em>Source: Icewind Dale: Rime of the Frostmaiden, p. 293</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">humanoid (goliath, shapechanger)</set>
+			<set name="alignment">neutral good</set>
+			<set name="ac">10</set>
+			<set name="hp">161 (19d8 + 76)</set>
+			<set name="speed">30 ft. (40 ft., swim 30 ft. in bear or hybrid form)</set>
+			<set name="strength">20</set>
+			<set name="dexterity">10</set>
+			<set name="constitution">18</set>
+			<set name="intelligence">10</set>
+			<set name="wisdom">15</set>
+			<set name="charisma">10</set>
+			<set name="skills">Athletics +8, Perception +8, Survival +5</set>
+			<set name="vulnerabilities">fire</set>
+			<set name="resistances">cold</set>
+			<set name="immunities">bludgeoning, piercing, and slashing from nonmagical weapons that aren’t silvered</set>
+			<set name="senses">passive Perception 18</set>
+			<set name="languages">Common, Giant (can’t speak in bear form)</set>
+			<set name="challenge">8</set>
+			<set name="proficiency">3</set>
+		</setters>
+	</element>
+
+	<element name="Grandolpha Muzgardt" type="Information" source="Icewind Dale: Rime of the Frostmaiden" id="ID_WOTC_IDROTF_INFORMATION_GRANDOLPHA_MUZGARDT_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium humanoid (dwarf), lawful evil</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 9</li>
+				<li><strong>Hit Points</strong> 59 (7d8 + 28)</li>
+				<li><strong>Speed</strong> 25 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>14 (+2)</td><td>9 (-1)</td><td>18 (+4)</td><td>13 (+1)</td><td>17 (+3)</td><td>16 (+3)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Damage Resistances</strong> poison</li>
+				<li><strong>Senses</strong> darkvision 120 ft., passive Perception 13</li>
+				<li><strong>Languages</strong> Common, Dwarvish, Undercommon</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 2 (450 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Duergar Resilience.</em></strong> Grandolpha has advantage on saving throws against poison, spells, and illusions, as well as to resist being charmed or paralyzed.</li>
+				<li><strong><em>Innate Spellcasting (Psionics).</em></strong> Grandolpha’s innate spellcasting ability is Wisdom (spell save DC 13). She can innately cast the following spells, requiring no material components:</li>
+				<li style="margin-left:1em">At will: <em>druidcraft, mending, poison spray (see "Actions" below)</em></li>
+				<li style="margin-left:1em">3/day each: <em>detect magic, enlarge/reduce (self only), faerie fire, invisibility (self only), polymorph, stoneskin (self only)</em></li>
+				<li><strong><em>Sunlight Sensitivity.</em></strong> While in sunlight, Grandolpha has disadvantage on attack rolls, as well as on Wisdom (Perception) checks that rely on sight.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Poison Spray (Cantrip).</em></strong> One creature Grandolpha can see within 10 feet must succeed on a DC 13 Constitution saving throw or take 13 (2d12) poison damage.</li>
+			</ul>
+			<p><em>Source: Icewind Dale: Rime of the Frostmaiden, p. 176</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">humanoid (dwarf)</set>
+			<set name="alignment">lawful evil</set>
+			<set name="ac">9</set>
+			<set name="hp">59 (7d8 + 28)</set>
+			<set name="speed">25 ft.</set>
+			<set name="strength">14</set>
+			<set name="dexterity">9</set>
+			<set name="constitution">18</set>
+			<set name="intelligence">13</set>
+			<set name="wisdom">17</set>
+			<set name="charisma">16</set>
+			<set name="resistances">poison</set>
+			<set name="senses">darkvision 120 ft., passive Perception 13</set>
+			<set name="languages">Common, Dwarvish, Undercommon</set>
+			<set name="challenge">2</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Gunvald Halraggson" type="Information" source="Icewind Dale: Rime of the Frostmaiden" id="ID_WOTC_IDROTF_INFORMATION_GUNVALD_HALRAGGSON_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium humanoid (human), neutral</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 13 (hide armor, shield)</li>
+				<li><strong>Hit Points</strong> 76 (9d8 + 36)</li>
+				<li><strong>Speed</strong> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>20 (+5)</td><td>8 (-1)</td><td>18 (+4)</td><td>9 (-1)</td><td>10 (+0)</td><td>16 (+3)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Skills</strong> Athletics +8, Intimidation +6, Survival +3</li>
+				<li><strong>Senses</strong> passive Perception 10</li>
+				<li><strong>Languages</strong> Common</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 5 (1,800 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +3</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Indomitable (3/Day).</em></strong> Gunvald can reroll a saving throw he fails. He must use the new roll.</li>
+				<li><strong><em>Menacing Blows (1/Turn).</em></strong> Gunvald deals an extra 6 (1d12) damage when he hits a target with a weapon attack. A creature must also succeed on a DC 14 Wisdom saving throw or be frightened until the start of Gunvald’s next turn.</li>
+				<li><strong><em>Second Wind (Recharges after a Short or Long Rest).</em></strong> As a bonus action, Gunvald can regain 15 hit points.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> Gunvald makes three melee attacks.</li>
+				<li><strong><em>Battleaxe.</em></strong> <em>Melee Weapon Attack:</em> +8 to hit, reach 5 ft., one target. <em>Hit:</em> 9 (1d8 + 5) slashing damage, or 10 (1d10 + 5) slashing damage when used with two hands, plus 6 (1d12) slashing damage if Gunvald uses Menacing Blows.</li>
+				<li><strong><em>Javelin.</em></strong> <em>Melee or Ranged Weapon Attack:</em> +8 to hit, range 30/120 ft., one target. <em>Hit:</em> 8 (1d6 + 5) piercing damage, plus 6 (1d12) piercing damage if Gunvald uses Menacing Blows.</li>
+			</ul>
+			<p><em>Source: Icewind Dale: Rime of the Frostmaiden, p. 305</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">humanoid (human)</set>
+			<set name="alignment">neutral</set>
+			<set name="ac">13 (hide armor, shield)</set>
+			<set name="hp">76 (9d8 + 36)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">20</set>
+			<set name="dexterity">8</set>
+			<set name="constitution">18</set>
+			<set name="intelligence">9</set>
+			<set name="wisdom">10</set>
+			<set name="charisma">16</set>
+			<set name="skills">Athletics +8, Intimidation +6, Survival +3</set>
+			<set name="senses">passive Perception 10</set>
+			<set name="languages">Common</set>
+			<set name="challenge">5</set>
+			<set name="proficiency">3</set>
+		</setters>
+	</element>
+
+	<element name="Hare" type="Information" source="Icewind Dale: Rime of the Frostmaiden" id="ID_WOTC_IDROTF_INFORMATION_HARE_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Tiny beast, unaligned</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 13</li>
+				<li><strong>Hit Points</strong> 1 (1d4 – 1)</li>
+				<li><strong>Speed</strong> 20 ft., burrow 5 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>1 (-5)</td><td>17 (+3)</td><td>9 (-1)</td><td>2 (-4)</td><td>11 (+0)</td><td>4 (-3)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Skills</strong> Perception +2, Stealth +5</li>
+				<li><strong>Senses</strong> passive Perception 12</li>
+				<li><strong>Languages</strong> —</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 0 (0 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Escape.</em></strong> The hare can take the Dash, Disengage, or Hide action as a bonus action on each of its turns.</li>
+			</ul>
+			<p><em>Source: Icewind Dale: Rime of the Frostmaiden, p. 294</em></p>
+		</description>
+		<setters>
+			<set name="size">Tiny</set>
+			<set name="type">beast</set>
+			<set name="alignment">unaligned</set>
+			<set name="ac">13</set>
+			<set name="hp">1 (1d4 – 1)</set>
+			<set name="speed">20 ft., burrow 5 ft.</set>
+			<set name="strength">1</set>
+			<set name="dexterity">17</set>
+			<set name="constitution">9</set>
+			<set name="intelligence">2</set>
+			<set name="wisdom">11</set>
+			<set name="charisma">4</set>
+			<set name="skills">Perception +2, Stealth +5</set>
+			<set name="senses">passive Perception 12</set>
+			<set name="languages">—</set>
+			<set name="challenge">0</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Hypnos Magen" type="Information" source="Icewind Dale: Rime of the Frostmaiden" id="ID_WOTC_IDROTF_INFORMATION_HYPNOS_MAGEN_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium construct, unaligned</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 12</li>
+				<li><strong>Hit Points</strong> 34 (4d8 + 16)</li>
+				<li><strong>Speed</strong> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>10 (+0)</td><td>14 (+2)</td><td>18 (+4)</td><td>14 (+2)</td><td>10 (+0)</td><td>7 (-2)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Damage Immunities</strong> poison</li>
+				<li><strong>Condition Immunities</strong> charmed, exhaustion, frightened, paralyzed, poisoned</li>
+				<li><strong>Senses</strong> passive Perception 10</li>
+				<li><strong>Languages</strong> understands the languages of its creator but can’t speak, telepathy 30 ft.</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 1 (200 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Fiery End.</em></strong> When the magen dies, its body disintegrates in a harmless burst of fire and smoke, leaving behind anything it was wearing or carrying.</li>
+				<li><strong><em>Magic Resistance.</em></strong> The magen has advantage on saving throws against spells and other magical effects.</li>
+				<li><strong><em>Unusual Nature.</em></strong> The magen doesn’t require air, food, drink, or sleep.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Psychic Lash.</em></strong> One creature the magen can see within 60 feet must succeed on a DC 12 Wisdom saving throw or take 11 (2d10) psychic damage.</li>
+				<li><strong><em>Suggestion.</em></strong> The magen casts <em>suggestion</em> (save DC 12), requiring no material components and using Intelligence as the spellcasting ability. The target must be a creature the magen can communicate with telepathically. On a successful save, it is immune to this magen’s <em>suggestion</em> for 24 hours.</li>
+			</ul>
+			<p><em>Source: Icewind Dale: Rime of the Frostmaiden, p. 301</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">construct</set>
+			<set name="alignment">unaligned</set>
+			<set name="ac">12</set>
+			<set name="hp">34 (4d8 + 16)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">10</set>
+			<set name="dexterity">14</set>
+			<set name="constitution">18</set>
+			<set name="intelligence">14</set>
+			<set name="wisdom">10</set>
+			<set name="charisma">7</set>
+			<set name="immunities">poison</set>
+			<set name="conditionImmunities">charmed, exhaustion, frightened, paralyzed, poisoned</set>
+			<set name="senses">passive Perception 10</set>
+			<set name="languages">understands the languages of its creator but can’t speak, telepathy 30 ft.</set>
+			<set name="challenge">1</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Ice Troll" type="Information" source="Icewind Dale: Rime of the Frostmaiden" id="ID_WOTC_IDROTF_INFORMATION_ICE_TROLL_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Large giant, chaotic evil</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 16 (natural armor)</li>
+				<li><strong>Hit Points</strong> 115 (10d10 + 60)</li>
+				<li><strong>Speed</strong> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>18 (+4)</td><td>8 (-1)</td><td>22 (+6)</td><td>7 (-2)</td><td>9 (-1)</td><td>7 (-2)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Skills</strong> Perception +2</li>
+				<li><strong>Damage Immunities</strong> cold</li>
+				<li><strong>Senses</strong> darkvision 60 ft., passive Perception 12</li>
+				<li><strong>Languages</strong> Giant</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 8 (3,900 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +3</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Cold Aura.</em></strong> While alive, the troll radiates bitter cold in a 10-foot radius. At the start of its turn, nonmagical flames there are extinguished. A creature that starts its turn within 10 feet of the troll takes 10 (3d6) cold damage.</li>
+				<li><strong><em>Keen Smell.</em></strong> The troll has advantage on Wisdom (Perception) checks that rely on smell.</li>
+				<li><strong><em>Regeneration.</em></strong> The troll regains 10 hit points at the start of each of its turns. If the troll takes acid or fire damage, this trait doesn’t function at the start of its next turn. The troll dies only if it starts its turn with 0 hit points and doesn’t regenerate.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> The troll makes three attacks: one with its bite and two with its claws.</li>
+				<li><strong><em>Bite.</em></strong> <em>Melee Weapon Attack:</em> +7 to hit, reach 5 ft., one target. <em>Hit:</em> 7 (1d6 + 4) piercing damage plus 9 (2d8) cold damage.</li>
+				<li><strong><em>Claw.</em></strong> <em>Melee Weapon Attack:</em> +7 to hit, reach 5 ft., one target. <em>Hit:</em> 11 (2d6 + 4) slashing damage plus 9 (2d8) cold damage. If the target takes any of the cold damage, it must succeed on a DC 15 Constitution saving throw or have disadvantage on attack rolls until the end of its next turn.</li>
+			</ul>
+			<p><em>Source: Icewind Dale: Rime of the Frostmaiden, p. 295</em></p>
+		</description>
+		<setters>
+			<set name="size">Large</set>
+			<set name="type">giant</set>
+			<set name="alignment">chaotic evil</set>
+			<set name="ac">16 (natural armor)</set>
+			<set name="hp">115 (10d10 + 60)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">18</set>
+			<set name="dexterity">8</set>
+			<set name="constitution">22</set>
+			<set name="intelligence">7</set>
+			<set name="wisdom">9</set>
+			<set name="charisma">7</set>
+			<set name="skills">Perception +2</set>
+			<set name="immunities">cold</set>
+			<set name="senses">darkvision 60 ft., passive Perception 12</set>
+			<set name="languages">Giant</set>
+			<set name="challenge">8</set>
+			<set name="proficiency">3</set>
+		</setters>
+	</element>
+
+	<element name="Icewind Kobold" type="Information" source="Icewind Dale: Rime of the Frostmaiden" id="ID_WOTC_IDROTF_INFORMATION_ICEWIND_KOBOLD_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Small humanoid (kobold), any alignment</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 14 (hide armor)</li>
+				<li><strong>Hit Points</strong> 9 (2d6 + 2)</li>
+				<li><strong>Speed</strong> 30 ft., climb 20 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>7 (-2)</td><td>15 (+2)</td><td>12 (+1)</td><td>8 (-1)</td><td>8 (-1)</td><td>8 (-1)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Saving Throws</strong> Dex +4, Con +3</li>
+				<li><strong>Skills</strong> Perception +1, Stealth +4, Survival +1</li>
+				<li><strong>Senses</strong> darkvision 60 ft., passive Perception 11</li>
+				<li><strong>Languages</strong> Common, Draconic</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 1/8 (25 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Pack Tactics.</em></strong> The kobold has advantage on an attack roll against a creature if at least one of the kobold’s allies is within 5 feet of the creature and the ally isn’t incapacitated.</li>
+				<li><strong><em>Sunlight Sensitivity.</em></strong> While in sunlight, the kobold has disadvantage on attack rolls, as well as on Wisdom (Perception) checks that rely on sight.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Dagger.</em></strong> <em>Melee or Ranged Weapon Attack:</em> +4 to hit, reach 5 ft. or range 20/60 ft., one target. <em>Hit:</em> 4 (1d4 + 2) piercing damage.</li>
+				<li><strong><em>Javelin.</em></strong> <em>Melee or Ranged Weapon Attack:</em> +0 to hit, reach 5 ft. or. range 30/120 ft., one target. <em>Hit:</em> 1 (1d6 - 2) piercing damage.</li>
+			</ul>
+			<p><em>Source: Icewind Dale: Rime of the Frostmaiden, p. 296</em></p>
+		</description>
+		<setters>
+			<set name="size">Small</set>
+			<set name="type">humanoid (kobold)</set>
+			<set name="alignment">any alignment</set>
+			<set name="ac">14 (hide armor)</set>
+			<set name="hp">9 (2d6 + 2)</set>
+			<set name="speed">30 ft., climb 20 ft.</set>
+			<set name="strength">7</set>
+			<set name="dexterity">15</set>
+			<set name="constitution">12</set>
+			<set name="intelligence">8</set>
+			<set name="wisdom">8</set>
+			<set name="charisma">8</set>
+			<set name="saves">Dex +4, Con +3</set>
+			<set name="skills">Perception +1, Stealth +4, Survival +1</set>
+			<set name="senses">darkvision 60 ft., passive Perception 11</set>
+			<set name="languages">Common, Draconic</set>
+			<set name="challenge">1/8</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Icewind Kobold Zombie" type="Information" source="Icewind Dale: Rime of the Frostmaiden" id="ID_WOTC_IDROTF_INFORMATION_ICEWIND_KOBOLD_ZOMBIE_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Small undead, neutral evil</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 9 (scraps of hide armor)</li>
+				<li><strong>Hit Points</strong> 19 (3d6 + 9)</li>
+				<li><strong>Speed</strong> 20 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>8 (-1)</td><td>6 (-2)</td><td>16 (+3)</td><td>3 (-4)</td><td>6 (-2)</td><td>3 (-4)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Saving Throws</strong> Wis +0</li>
+				<li><strong>Damage Immunities</strong> poison</li>
+				<li><strong>Condition Immunities</strong> poisoned</li>
+				<li><strong>Senses</strong> darkvision 60 ft., passive Perception 8</li>
+				<li><strong>Languages</strong> understands Common and Draconic but can’t speak</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 1/8 (25 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Undead Fortitude.</em></strong> If damage reduces the zombie to 0 hit points, it must make a Constitution saving throw with a DC of 5 + the damage taken, unless the damage is radiant or from a critical hit. On a success, the zombie drops to 1 hit point instead.</li>
+				<li><strong><em>Unusual Nature.</em></strong> The zombie doesn’t require air, food, drink, or sleep.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Javelin.</em></strong> <em>Melee Weapon Attack:</em> +1 to hit, reach 5 ft., one target. <em>Hit:</em> 2 (1d6 - 1) piercing damage.</li>
+			</ul>
+			<p><em>Source: Icewind Dale: Rime of the Frostmaiden, p. 297</em></p>
+		</description>
+		<setters>
+			<set name="size">Small</set>
+			<set name="type">undead</set>
+			<set name="alignment">neutral evil</set>
+			<set name="ac">9 (scraps of hide armor)</set>
+			<set name="hp">19 (3d6 + 9)</set>
+			<set name="speed">20 ft.</set>
+			<set name="strength">8</set>
+			<set name="dexterity">6</set>
+			<set name="constitution">16</set>
+			<set name="intelligence">3</set>
+			<set name="wisdom">6</set>
+			<set name="charisma">3</set>
+			<set name="saves">Wis +0</set>
+			<set name="immunities">poison</set>
+			<set name="conditionImmunities">poisoned</set>
+			<set name="senses">darkvision 60 ft., passive Perception 8</set>
+			<set name="languages">understands Common and Draconic but can’t speak</set>
+			<set name="challenge">1/8</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Isarr Kronenstrom" type="Information" source="Icewind Dale: Rime of the Frostmaiden" id="ID_WOTC_IDROTF_INFORMATION_ISARR_KRONENSTROM_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium humanoid (human), chaotic evil</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 15 (hide armor)</li>
+				<li><strong>Hit Points</strong> 117 (18d8 + 36)</li>
+				<li><strong>Speed</strong> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>16 (+3)</td><td>16 (+3)</td><td>15 (+2)</td><td>14 (+2)</td><td>15 (+2)</td><td>16 (+3)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Skills</strong> Athletics +6, Intimidation +6, Perception +5, Stealth +6, Survival +5</li>
+				<li><strong>Senses</strong> darkvision 60 ft., passive Perception 15</li>
+				<li><strong>Languages</strong> Common</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 8 (3,900 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +3</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Blood Frenzy.</em></strong> Isarr has advantage on melee attack rolls against any creature that doesn’t have all its hit points.</li>
+				<li><strong><em>Indomitable (3/Day).</em></strong> Isarr can reroll a saving throw he fails. He must use the new roll.</li>
+				<li><strong><em>Keen Hearing and Smell.</em></strong> Isarr has advantage on Wisdom (Perception) checks that rely on hearing or smell.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> Isarr makes three melee attacks.</li>
+				<li><strong><em>Sickle.</em></strong> <em>Melee Weapon Attack:</em> +6 to hit, reach 5 ft., one target. <em>Hit:</em> 5 (1d4 + 3) piercing damage, plus 13 (2d12) piercing damage if the target has no allies it can see within 10 feet of it.</li>
+				<li><strong><em>Heavy Crossbow.</em></strong> <em>Ranged Weapon Attack:</em> +6 to hit, range 100/400 ft., one target. <em>Hit:</em> 8 (1d10 + 3) piercing damage.</li>
+			</ul>
+			<p><em>Source: Icewind Dale: Rime of the Frostmaiden, p. 307</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">humanoid (human)</set>
+			<set name="alignment">chaotic evil</set>
+			<set name="ac">15 (hide armor)</set>
+			<set name="hp">117 (18d8 + 36)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">16</set>
+			<set name="dexterity">16</set>
+			<set name="constitution">15</set>
+			<set name="intelligence">14</set>
+			<set name="wisdom">15</set>
+			<set name="charisma">16</set>
+			<set name="skills">Athletics +6, Intimidation +6, Perception +5, Stealth +6, Survival +5</set>
+			<set name="senses">darkvision 60 ft., passive Perception 15</set>
+			<set name="languages">Common</set>
+			<set name="challenge">8</set>
+			<set name="proficiency">3</set>
+		</setters>
+	</element>
+
+	<element name="Jarund Elkhardt" type="Information" source="Icewind Dale: Rime of the Frostmaiden" id="ID_WOTC_IDROTF_INFORMATION_JARUND_ELKHARDT_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium humanoid (human), chaotic neutral</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 14 (hide armor, shield)</li>
+				<li><strong>Hit Points</strong> 104 (16d8 + 32)</li>
+				<li><strong>Speed</strong> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>18 (+4)</td><td>10 (+0)</td><td>15 (+2)</td><td>12 (+1)</td><td>14 (+2)</td><td>18 (+4)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Saving Throws</strong> Con +5, Wis +5</li>
+				<li><strong>Skills</strong> Athletics +7, Intimidation +7, Survival +5</li>
+				<li><strong>Senses</strong> passive Perception 12</li>
+				<li><strong>Languages</strong> Common, Dwarvish</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 5 (1,800 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +3</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Brute.</em></strong> A melee weapon deals one extra die of its damage when I Jarund hits with it (included in the attack).</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> Jarund makes three melee attacks.</li>
+				<li><strong><em>Warhammer.</em></strong> <em>Melee Weapon Attack:</em> +7 to hit, reach 5 ft., one target. <em>Hit:</em> 13 (2d8 + 4) bludgeoning damage, or 15 (2d10 + 4) bludgeoning damage when used with two hands.</li>
+				<li><strong><em>Shield.</em></strong> <em>Melee Weapon Attack:</em> +7 to hit, reach 5 ft., one creature. <em>Hit:</em> 11 (2d6 + 4) bludgeoning damage. Jarund pushes a Large or smaller target 5 feet away and moves into the space it left. If the target ends up within 5 feet of a creature friendly to Jarund, that creature can use its reaction to attack it.</li>
+				<li><strong><em>Javelin.</em></strong> <em>Melee or Ranged Weapon Attack:</em> +7 to hit, reach 5 ft. or range 30/120 ft., one target. <em>Hit:</em> 11 (2d6 + 4) piercing damage.</li>
+			</ul>
+			<p><em>Source: Icewind Dale: Rime of the Frostmaiden, p. 305</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">humanoid (human)</set>
+			<set name="alignment">chaotic neutral</set>
+			<set name="ac">14 (hide armor, shield)</set>
+			<set name="hp">104 (16d8 + 32)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">18</set>
+			<set name="dexterity">10</set>
+			<set name="constitution">15</set>
+			<set name="intelligence">12</set>
+			<set name="wisdom">14</set>
+			<set name="charisma">18</set>
+			<set name="saves">Con +5, Wis +5</set>
+			<set name="skills">Athletics +7, Intimidation +7, Survival +5</set>
+			<set name="senses">passive Perception 12</set>
+			<set name="languages">Common, Dwarvish</set>
+			<set name="challenge">5</set>
+			<set name="proficiency">3</set>
+		</setters>
+	</element>
+
+	<element name="Kingsport" type="Information" source="Icewind Dale: Rime of the Frostmaiden" id="ID_WOTC_IDROTF_INFORMATION_KINGSPORT_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium beast, unaligned</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 11</li>
+				<li><strong>Hit Points</strong> 5 (1d8 + 1)</li>
+				<li><strong>Speed</strong> 20 ft., swim 40 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>6 (-2)</td><td>12 (+1)</td><td>12 (+1)</td><td>10 (+0)</td><td>10 (+0)</td><td>4 (-3)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Senses</strong> blindsight 30 ft. (blind beyond this radius), passive Perception 10</li>
+				<li><strong>Languages</strong> Common</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 0 (10 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Hold Breath.</em></strong> Kingsport can hold its breath for 20 minutes.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Beak.</em></strong> <em>Melee Weapon Attack:</em> +3 to hit, reach 5 ft., one target. <em>Hit:</em> 3 (1d4 + 1) piercing damage.</li>
+			</ul>
+			<p><em>Source: Icewind Dale: Rime of the Frostmaiden, p. 243</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">beast</set>
+			<set name="alignment">unaligned</set>
+			<set name="ac">11</set>
+			<set name="hp">5 (1d8 + 1)</set>
+			<set name="speed">20 ft., swim 40 ft.</set>
+			<set name="strength">6</set>
+			<set name="dexterity">12</set>
+			<set name="constitution">12</set>
+			<set name="intelligence">10</set>
+			<set name="wisdom">10</set>
+			<set name="charisma">4</set>
+			<set name="senses">blindsight 30 ft. (blind beyond this radius), passive Perception 10</set>
+			<set name="languages">Common</set>
+			<set name="challenge">0</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Knucklehead Trout" type="Information" source="Icewind Dale: Rime of the Frostmaiden" id="ID_WOTC_IDROTF_INFORMATION_KNUCKLEHEAD_TROUT_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Small beast, unaligned</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 12</li>
+				<li><strong>Hit Points</strong> 7 (2d6)</li>
+				<li><strong>Speed</strong> 0 ft., swim 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>14 (+2)</td><td>14 (+2)</td><td>11 (+0)</td><td>1 (-5)</td><td>6 (-2)</td><td>1 (-5)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Senses</strong> darkvision 60 ft., passive Perception 8</li>
+				<li><strong>Languages</strong> —</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 0 (10 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Water Breathing.</em></strong> The trout can breathe only underwater.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Bite.</em></strong> <em>Melee Weapon Attack:</em> +4 to hit, reach 5 ft., one target. <em>Hit:</em> 4 (1d4 + 2) piercing damage.</li>
+				<li><strong><em>Tail.</em></strong> <em>Melee Weapon Attack:</em> +4 to hit, reach 5 ft., one target. <em>Hit:</em> 4 (1d4 + 2) bludgeoning damage.</li>
+			</ul>
+			<p><em>Source: Icewind Dale: Rime of the Frostmaiden, p. 295</em></p>
+		</description>
+		<setters>
+			<set name="size">Small</set>
+			<set name="type">beast</set>
+			<set name="alignment">unaligned</set>
+			<set name="ac">12</set>
+			<set name="hp">7 (2d6)</set>
+			<set name="speed">0 ft., swim 30 ft.</set>
+			<set name="strength">14</set>
+			<set name="dexterity">14</set>
+			<set name="constitution">11</set>
+			<set name="intelligence">1</set>
+			<set name="wisdom">6</set>
+			<set name="charisma">1</set>
+			<set name="senses">darkvision 60 ft., passive Perception 8</set>
+			<set name="languages">—</set>
+			<set name="challenge">0</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Kobold Vampire Spawn" type="Information" source="Icewind Dale: Rime of the Frostmaiden" id="ID_WOTC_IDROTF_INFORMATION_KOBOLD_VAMPIRE_SPAWN_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Small undead, neutral evil</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 14</li>
+				<li><strong>Hit Points</strong> 39 (6d6 + 18)</li>
+				<li><strong>Speed</strong> 30 ft., climb 20 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>10 (+0)</td><td>18 (+4)</td><td>16 (+3)</td><td>8 (-1)</td><td>8 (-1)</td><td>8 (-1)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Saving Throws</strong> Dex +6, Wis +1</li>
+				<li><strong>Skills</strong> Perception +1, Stealth +6</li>
+				<li><strong>Damage Resistances</strong> necrotic; bludgeoning, piercing, and slashing from nonmagical attacks</li>
+				<li><strong>Senses</strong> darkvision 60 ft., passive Perception 11</li>
+				<li><strong>Languages</strong> Common, Draconic</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 3 (700 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Pack Tactics.</em></strong> The vampire has advantage on an attack roll against a creature if at least one of the vampire’s allies is within 5 feet of the creature and the ally isn’t incapacitated.</li>
+				<li><strong><em>Regeneration.</em></strong> The vampire regains 10 hit points at the start of its turn if it has at least 1 hit point and isn’t in sunlight or running water. If it takes radiant damage or damage from holy water, this trait doesn’t function at the start of its next turn.</li>
+				<li><strong><em>Unusual Nature.</em></strong> The vampire doesn’t require air.</li>
+				<li><strong><em>Vampire Weaknesses.</em></strong> The vampire has these flaws: <strong>Forbiddance.</strong> It can’t enter a residence without an invitation from one of the occupants. <strong>Harmed by Running Water.</strong> It takes 20 acid damage when it starts its turn in running water. <strong>Stake to the Heart.</strong> It is destroyed if a wooden piercing weapon is driven into its heart while it is incapacitated in its resting place. <strong>Sunlight Hypersensitivity.</strong> It takes 20 radiant damage when it starts its turn in sunlight. While in sunlight, it has disadvantage on attack rolls and ability checks.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Bite.</em></strong> <em>Melee Weapon Attack:</em> +6 to hit, reach 5 ft., one creature. <em>Hit:</em> 6 (1d4 + 4) piercing damage plus 5 (2d4) necrotic damage. The target’s hit point maximum is reduced by the necrotic damage taken until it finishes a long rest, and the vampire regains that many hit points. The target dies if its maximum drops to 0.</li>
+			</ul>
+			<p><em>Source: Icewind Dale: Rime of the Frostmaiden, p. 297</em></p>
+		</description>
+		<setters>
+			<set name="size">Small</set>
+			<set name="type">undead</set>
+			<set name="alignment">neutral evil</set>
+			<set name="ac">14</set>
+			<set name="hp">39 (6d6 + 18)</set>
+			<set name="speed">30 ft., climb 20 ft.</set>
+			<set name="strength">10</set>
+			<set name="dexterity">18</set>
+			<set name="constitution">16</set>
+			<set name="intelligence">8</set>
+			<set name="wisdom">8</set>
+			<set name="charisma">8</set>
+			<set name="saves">Dex +6, Wis +1</set>
+			<set name="skills">Perception +1, Stealth +6</set>
+			<set name="resistances">necrotic; bludgeoning, piercing, and slashing from nonmagical attacks</set>
+			<set name="senses">darkvision 60 ft., passive Perception 11</set>
+			<set name="languages">Common, Draconic</set>
+			<set name="challenge">3</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Living Bigby’s Hand" type="Information" source="Icewind Dale: Rime of the Frostmaiden" id="ID_WOTC_IDROTF_INFORMATION_LIVING_BIGBYS_HAND_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Large construct, unaligned</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 20 (natural armor)</li>
+				<li><strong>Hit Points</strong> 52 (5d10 + 25)</li>
+				<li><strong>Speed</strong> 0 ft., fly 60 ft. (hover)</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>26 (+8)</td><td>10 (+0)</td><td>20 (+5)</td><td>1 (-5)</td><td>10 (+0)</td><td>1 (-5)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Saving Throws</strong> Dex +2, Wis +2</li>
+				<li><strong>Skills</strong> Perception +2, Stealth +2</li>
+				<li><strong>Damage Immunities</strong> poison</li>
+				<li><strong>Condition Immunities</strong> blinded, charmed, deafened, exhaustion, frightened, paralyzed, petrified, poisoned, unconscious</li>
+				<li><strong>Senses</strong> darkvision 60 ft., passive Perception 12</li>
+				<li><strong>Languages</strong> —</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 4 (1,100 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Magic Resistance.</em></strong> The living spell has advantage on saving throws against spells and other magical effects.</li>
+				<li><strong><em>Unusual Nature.</em></strong> The living spell doesn’t require air, food, drink, or sleep.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Force Fist.</em></strong> <em>Melee Spell Attack:</em> +10 to hit, reach 5 ft., one target. <em>Hit:</em> 26 (4d8 + 8) force damage. The living spell can move a Large or smaller creature up to 5 feet and move with it without provoking opportunity attacks.</li>
+				<li><strong><em>Grasping Hand.</em></strong> One Huge or smaller creature within 5 feet must succeed on a DC 15 Dexterity saving throw or be grappled (escape DC 15). Until the grapple ends, the target takes 15 (2d6 + 8) bludgeoning damage at the start of each of its turns. The living spell can grapple one creature at a time and can’t use Force Fist until the grapple ends.</li>
+			</ul>
+			<p><em>Source: Icewind Dale: Rime of the Frostmaiden, p. 298</em></p>
+		</description>
+		<setters>
+			<set name="size">Large</set>
+			<set name="type">construct</set>
+			<set name="alignment">unaligned</set>
+			<set name="ac">20 (natural armor)</set>
+			<set name="hp">52 (5d10 + 25)</set>
+			<set name="speed">0 ft., fly 60 ft. (hover)</set>
+			<set name="strength">26</set>
+			<set name="dexterity">10</set>
+			<set name="constitution">20</set>
+			<set name="intelligence">1</set>
+			<set name="wisdom">10</set>
+			<set name="charisma">1</set>
+			<set name="saves">Dex +2, Wis +2</set>
+			<set name="skills">Perception +2, Stealth +2</set>
+			<set name="immunities">poison</set>
+			<set name="conditionImmunities">blinded, charmed, deafened, exhaustion, frightened, paralyzed, petrified, poisoned, unconscious</set>
+			<set name="senses">darkvision 60 ft., passive Perception 12</set>
+			<set name="languages">—</set>
+			<set name="challenge">4</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Living Blade of Disaster" type="Information" source="Icewind Dale: Rime of the Frostmaiden" id="ID_WOTC_IDROTF_INFORMATION_LIVING_BLADE_OF_DISASTER_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Small construct, chaotic evil</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 14 (natural armor)</li>
+				<li><strong>Hit Points</strong> 67 (9d6 + 36)</li>
+				<li><strong>Speed</strong> 0 ft., fly 30 ft. (hover)</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>10 (+0)</td><td>16 (+3)</td><td>19 (+4)</td><td>6 (-2)</td><td>10 (+0)</td><td>3 (-4)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Damage Immunities</strong> poison; bludgeoning, piercing, and slashing from nonmagical attacks</li>
+				<li><strong>Condition Immunities</strong> blinded, deafened, exhaustion, grappled, paralyzed, petrified, poisoned, restrained, unconscious</li>
+				<li><strong>Senses</strong> darkvision 60 ft., passive Perception 10</li>
+				<li><strong>Languages</strong> —</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 8 (3,900 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +3</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Magic Resistance.</em></strong> The living spell has advantage on saving throws against spells and other magical effects.</li>
+				<li><strong><em>Unfettered.</em></strong> The living spell can move through any barrier, even a wall of magical force.</li>
+				<li><strong><em>Unusual Nature.</em></strong> The living spell doesn’t require air, food, drink, or sleep.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Force Blade.</em></strong> <em>Melee Spell Attack:</em> +6 to hit, reach 5 ft., one target. <em>Hit:</em> 26 (4d12) force damage. If the living spell rolled an 18 or higher on the d20, the attack is a critical hit that deals 78 (12d12) force damage instead.</li>
+			</ul>
+			<h4 style="margin-top:10px">Reactions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Preemptive Strike.</em></strong> The living spell makes a melee attack against a creature that starts its turn within 5 feet of the living spell.</li>
+			</ul>
+			<p><em>Source: Icewind Dale: Rime of the Frostmaiden, p. 299</em></p>
+		</description>
+		<setters>
+			<set name="size">Small</set>
+			<set name="type">construct</set>
+			<set name="alignment">chaotic evil</set>
+			<set name="ac">14 (natural armor)</set>
+			<set name="hp">67 (9d6 + 36)</set>
+			<set name="speed">0 ft., fly 30 ft. (hover)</set>
+			<set name="strength">10</set>
+			<set name="dexterity">16</set>
+			<set name="constitution">19</set>
+			<set name="intelligence">6</set>
+			<set name="wisdom">10</set>
+			<set name="charisma">3</set>
+			<set name="immunities">poison; bludgeoning, piercing, and slashing from nonmagical attacks</set>
+			<set name="conditionImmunities">blinded, deafened, exhaustion, grappled, paralyzed, petrified, poisoned, restrained, unconscious</set>
+			<set name="senses">darkvision 60 ft., passive Perception 10</set>
+			<set name="languages">—</set>
+			<set name="challenge">8</set>
+			<set name="proficiency">3</set>
+		</setters>
+	</element>
+
+	<element name="Living Demiplane" type="Information" source="Icewind Dale: Rime of the Frostmaiden" id="ID_WOTC_IDROTF_INFORMATION_LIVING_DEMIPLANE_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium construct, unaligned</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 10</li>
+				<li><strong>Hit Points</strong> 31 (7d8)</li>
+				<li><strong>Speed</strong> 30 ft., climb 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>1 (-5)</td><td>10 (+0)</td><td>10 (+0)</td><td>1 (-5)</td><td>10 (+0)</td><td>1 (-5)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Damage Immunities</strong> poison</li>
+				<li><strong>Condition Immunities</strong> blinded, deafened, charmed, exhaustion, frightened, grappled, paralyzed, petrified, poisoned, prone, restrained, stunned, unconscious</li>
+				<li><strong>Senses</strong> darkvision 60 ft., passive Perception 10</li>
+				<li><strong>Languages</strong> —</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 0 (0 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Dimensional Form.</em></strong> The living spell can enter another creature’s space and vice versa, and it can move through a space as narrow as 1 inch without squeezing. It can’t detach from a solid surface, such as a wall, ceiling, or floor. If it has no surface to attach to, it is destroyed (see Planar Destruction).</li>
+				<li><strong><em>Extradimensional Chamber.</em></strong> When the living spell enters another creature’s space (or vice versa) for the first time on a turn, that creature must succeed on a DC 10 Dexterity saving throw or be pulled into the living spell’s extradimensional space, a bare stone chamber 30 feet in every dimension. A creature too big to fit succeeds automatically. The air in the chamber never runs out. It has no exits, but magic that allows travel between planes, such as <em>plane shift</em>, can be used to escape. Creatures inside can’t see, target, or damage the living spell, but they can damage the room. Each 5-foot-square section of ceiling, wall, and floor has AC 17, 50 hit points, and immunity to poison, psychic, and nonmagical bludgeoning, piercing, and slashing damage. If any section drops to 0 hit points, the living spell and its chamber are destroyed.</li>
+				<li><strong><em>Magic Resistance.</em></strong> The living spell has advantage on saving throws against spells and other magical effects.</li>
+				<li><strong><em>Planar Destruction.</em></strong> The living spell is destroyed when it or a section of its extradimensional chamber drops to 0 hit points, or when it has no surface to attach to. The contents of the chamber are expelled as close to the living spell’s previous location as possible. Each creature appears in a random unoccupied space with what it is wearing or carrying.</li>
+				<li><strong><em>Unusual Nature.</em></strong> The living spell doesn’t require air, food, drink, or sleep.</li>
+			</ul>
+			<p><em>Source: Icewind Dale: Rime of the Frostmaiden, p. 299</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">construct</set>
+			<set name="alignment">unaligned</set>
+			<set name="ac">10</set>
+			<set name="hp">31 (7d8)</set>
+			<set name="speed">30 ft., climb 30 ft.</set>
+			<set name="strength">1</set>
+			<set name="dexterity">10</set>
+			<set name="constitution">10</set>
+			<set name="intelligence">1</set>
+			<set name="wisdom">10</set>
+			<set name="charisma">1</set>
+			<set name="immunities">poison</set>
+			<set name="conditionImmunities">blinded, deafened, charmed, exhaustion, frightened, grappled, paralyzed, petrified, poisoned, prone, restrained, stunned, unconscious</set>
+			<set name="senses">darkvision 60 ft., passive Perception 10</set>
+			<set name="languages">—</set>
+			<set name="challenge">0</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Mountain Goat" type="Information" source="Icewind Dale: Rime of the Frostmaiden" id="ID_WOTC_IDROTF_INFORMATION_MOUNTAIN_GOAT_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium beast, unaligned</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 11</li>
+				<li><strong>Hit Points</strong> 13 (2d8 + 4)</li>
+				<li><strong>Speed</strong> 40 ft., climb 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>14 (+2)</td><td>12 (+1)</td><td>14 (+2)</td><td>2 (-4)</td><td>10 (+0)</td><td>5 (-3)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Senses</strong> passive Perception 10</li>
+				<li><strong>Languages</strong> —</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 1/8 (25 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Charge.</em></strong> If the goat moves at least 20 feet straight toward a target and then hits it with a ram attack on the same turn, the target takes an extra 3 (1d6) bludgeoning damage. If the target is a creature, it must succeed on a DC 12 Strength saving throw or be knocked prone.</li>
+				<li><strong><em>Sure-Footed.</em></strong> The goat has advantage on Strength and Dexterity saving throws made against effects that would knock it prone.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Ram.</em></strong> <em>Melee Weapon Attack:</em> +4 to hit, reach 5 ft., one target. <em>Hit:</em> 5 (1d6 + 2) bludgeoning damage.</li>
+			</ul>
+			<p><em>Source: Icewind Dale: Rime of the Frostmaiden, p. 304</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">beast</set>
+			<set name="alignment">unaligned</set>
+			<set name="ac">11</set>
+			<set name="hp">13 (2d8 + 4)</set>
+			<set name="speed">40 ft., climb 30 ft.</set>
+			<set name="strength">14</set>
+			<set name="dexterity">12</set>
+			<set name="constitution">14</set>
+			<set name="intelligence">2</set>
+			<set name="wisdom">10</set>
+			<set name="charisma">5</set>
+			<set name="senses">passive Perception 10</set>
+			<set name="languages">—</set>
+			<set name="challenge">1/8</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Nass Lantomir’s Ghost" type="Information" source="Icewind Dale: Rime of the Frostmaiden" id="ID_WOTC_IDROTF_INFORMATION_NASS_LANTOMIRS_GHOST_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium undead, neutral evil</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 11</li>
+				<li><strong>Hit Points</strong> 45 (10d8)</li>
+				<li><strong>Speed</strong> 0 ft., fly 40 ft. (hover)</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>7 (-2)</td><td>13 (+1)</td><td>10 (+0)</td><td>17 (+3)</td><td>12 (+1)</td><td>17 (+3)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Damage Resistances</strong> acid, fire, lightning, thunder; bludgeoning, piercing, and slashing damage that isn’t magical</li>
+				<li><strong>Damage Immunities</strong> cold, necrotic, poison</li>
+				<li><strong>Condition Immunities</strong> charmed, exhaustion, frightened, grappled, paralyzed, petrified, poisoned, prone, restrained</li>
+				<li><strong>Senses</strong> darkvision 60 ft., passive Perception 11</li>
+				<li><strong>Languages</strong> Abyssal, Common, Draconic, Orc</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 6 (2,300 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +3</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Ethereal Sight.</em></strong> The ghost can see 60 feet into the Ethereal Plane when it is on the Material Plane, and vice versa.</li>
+				<li><strong><em>Incorporeal Movement.</em></strong> The ghost can move through other creatures and objects as if they were difficult terrain. It takes 5 (1d10) force damage if it ends its turn inside an object.</li>
+				<li><strong><em>Spellcasting.</em></strong> The ghost is a 6th-level spellcaster. Its spellcasting ability is Intelligence (spell save DC 14). The ghost has the following wizard spells prepared:</li>
+				<li style="margin-left:1em">Cantrips (at will): <em>mage hand, message, prestidigitation, ray of frost</em></li>
+				<li style="margin-left:1em">1st level (4 slots): <em>detect magic, thunderwave</em></li>
+				<li style="margin-left:1em">2nd level (3 slots)</li>
+				<li style="margin-left:1em">3rd level (3 slots): <em>counterspell</em></li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Withering Touch.</em></strong> <em>Melee Weapon Attack:</em> +6 to hit, reach 5 ft., one target. <em>Hit:</em> 17 (4d6 + 3) necrotic damage.</li>
+				<li><strong><em>Etherealness.</em></strong> The ghost enters the Ethereal Plane from the Material Plane, or vice versa. It is visible on the Material Plane while it is in the Border Ethereal, and vice versa, yet it can’t affect or be affected by anything on the other plane.</li>
+				<li><strong><em>Horrifying Visage.</em></strong> Each non-undead creature within 60 feet of the ghost that can see it must succeed on a DC 14 Wisdom saving throw or be frightened for 1 minute. If the save fails by 5 or more, the target also ages 1d4 × 10 years. A frightened target can repeat the saving throw at the end of each of its turns, ending the frightened condition on itself on a success. If the target’s saving throw is successful or the effect ends for it, the target is immune to this ghost’s Horrifying Visage for the next 24 hours. The aging effect can be reversed by a <em>greater restoration</em> spell, but only if it is cast within 24 hours.</li>
+				<li><strong><em>Possession (Recharge 6).</em></strong> One humanoid that the ghost can see within 5 feet of it must succeed on a DC 14 Charisma saving throw or be possessed by the ghost; the ghost then disappears, and the target is incapacitated and loses control of its body. The ghost now controls the body but doesn’t deprive the target of awareness. The ghost can’t be targeted by any attack, spell, or other effect, except ones that turn undead, and it retains its alignment, Intelligence, Wisdom, Charisma, and immunity to being charmed and frightened. it otherwise uses the possessed target’s statistics, but doesn’t gain access to the target’s knowledge, class features, or proficiencies. The possession lasts until the body drops to 0 hit points, the ghost ends it as a bonus action, or the ghost is turned or forced out by an effect like the <em>dispel evil and good</em> spell. When the possession ends, the ghost reappears in an unoccupied space within 5 feet of the body. The target is immune to this ghost’s Possession for 24 hours after succeeding on the saving throw or after the possession ends.</li>
+			</ul>
+			<p><em>Source: Icewind Dale: Rime of the Frostmaiden, p. 272</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">undead</set>
+			<set name="alignment">neutral evil</set>
+			<set name="ac">11</set>
+			<set name="hp">45 (10d8)</set>
+			<set name="speed">0 ft., fly 40 ft. (hover)</set>
+			<set name="strength">7</set>
+			<set name="dexterity">13</set>
+			<set name="constitution">10</set>
+			<set name="intelligence">17</set>
+			<set name="wisdom">12</set>
+			<set name="charisma">17</set>
+			<set name="resistances">acid, fire, lightning, thunder; bludgeoning, piercing, and slashing damage that isn’t magical</set>
+			<set name="immunities">cold, necrotic, poison</set>
+			<set name="conditionImmunities">charmed, exhaustion, frightened, grappled, paralyzed, petrified, poisoned, prone, restrained</set>
+			<set name="senses">darkvision 60 ft., passive Perception 11</set>
+			<set name="languages">Abyssal, Common, Draconic, Orc</set>
+			<set name="challenge">6</set>
+			<set name="proficiency">3</set>
+		</setters>
+	</element>
+
+	<element name="Prisoner 237" type="Information" source="Icewind Dale: Rime of the Frostmaiden" id="ID_WOTC_IDROTF_INFORMATION_PRISONER_237_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium humanoid (human), lawful evil</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 11</li>
+				<li><strong>Hit Points</strong> 32 (5d8 + 10)</li>
+				<li><strong>Speed</strong> 30 ft. (10 ft. while shackled)</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>9 (-1)</td><td>13 (+1)</td><td>14 (+2)</td><td>17 (+3)</td><td>10 (+0)</td><td>15 (+2)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Skills</strong> Arcana +5, Deception +4, Persuasion +4</li>
+				<li><strong>Senses</strong> passive Perception 10</li>
+				<li><strong>Languages</strong> Common, Draconic, Infernal, Orc</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 1 (200 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Spellcasting.</em></strong> Prisoner 237 is a 5th-level spellcaster. His spellcasting ability is Intelligence (spell save DC 13; +5 to hit with spell attacks). He has the following wizard spells prepared (he needs material components to cast <em>light</em>, <em>message</em>, <em>mage armor</em>, <em>arcane lock</em>, <em>detect thoughts</em>, <em>suggestion</em>, and <em>lightning bolt</em>):</li>
+				<li style="margin-left:1em">Cantrips (at will): <em>light, message, prestidigitation, shocking grasp (see “Actions” below)</em></li>
+				<li style="margin-left:1em">1st level (4 slots): <em>mage armor, shield, sleep</em></li>
+				<li style="margin-left:1em">2nd level (3 slots): <em>arcane lock, detect thoughts, suggestion</em></li>
+				<li style="margin-left:1em">3rd level (2 slots): <em>counterspell, lightning bolt</em></li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Shocking Grasp (Cantrip).</em></strong> <em>Melee Spell Attack:</em> +5 to hit (with advantage on the attack if the target is wearing armor made of metal), reach 5 ft., one creature. <em>Hit:</em> 9 (2d8) lightning damage, and the target can’t take reactions until the start of its next turn.</li>
+			</ul>
+			<p><em>Source: Icewind Dale: Rime of the Frostmaiden, p. 160</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">humanoid (human)</set>
+			<set name="alignment">lawful evil</set>
+			<set name="ac">11</set>
+			<set name="hp">32 (5d8 + 10)</set>
+			<set name="speed">30 ft. (10 ft. while shackled)</set>
+			<set name="strength">9</set>
+			<set name="dexterity">13</set>
+			<set name="constitution">14</set>
+			<set name="intelligence">17</set>
+			<set name="wisdom">10</set>
+			<set name="charisma">15</set>
+			<set name="skills">Arcana +5, Deception +4, Persuasion +4</set>
+			<set name="senses">passive Perception 10</set>
+			<set name="languages">Common, Draconic, Infernal, Orc</set>
+			<set name="challenge">1</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Seal" type="Information" source="Icewind Dale: Rime of the Frostmaiden" id="ID_WOTC_IDROTF_INFORMATION_SEAL_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium beast, unaligned</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 11</li>
+				<li><strong>Hit Points</strong> 9 (2d8)</li>
+				<li><strong>Speed</strong> 20 ft., swim 40 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>10 (+0)</td><td>12 (+1)</td><td>11 (+0)</td><td>3 (-4)</td><td>12 (+1)</td><td>5 (-3)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Senses</strong> darkvision 60 ft., passive Perception 11</li>
+				<li><strong>Languages</strong> —</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 0 (10 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Hold Breath.</em></strong> The seal can hold its breath for 15 minutes.</li>
+				<li><strong><em>Keen Smell.</em></strong> The seal has advantage on Wisdom (Perception) checks that rely on smell.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Bite.</em></strong> <em>Melee Weapon Attack:</em> +2 to hit, reach 5 ft., one target. <em>Hit:</em> 1 piercing damage.</li>
+			</ul>
+			<p><em>Source: Icewind Dale: Rime of the Frostmaiden, p. 308</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">beast</set>
+			<set name="alignment">unaligned</set>
+			<set name="ac">11</set>
+			<set name="hp">9 (2d8)</set>
+			<set name="speed">20 ft., swim 40 ft.</set>
+			<set name="strength">10</set>
+			<set name="dexterity">12</set>
+			<set name="constitution">11</set>
+			<set name="intelligence">3</set>
+			<set name="wisdom">12</set>
+			<set name="charisma">5</set>
+			<set name="senses">darkvision 60 ft., passive Perception 11</set>
+			<set name="languages">—</set>
+			<set name="challenge">0</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Sephek Kaltro" type="Information" source="Icewind Dale: Rime of the Frostmaiden" id="ID_WOTC_IDROTF_INFORMATION_SEPHEK_KALTRO_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium undead, neutral evil</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 12</li>
+				<li><strong>Hit Points</strong> 75 (10d8 + 30)</li>
+				<li><strong>Speed</strong> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>16 (+3)</td><td>14 (+2)</td><td>16 (+3)</td><td>11 (+0)</td><td>16 (+3)</td><td>18 (+4)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Skills</strong> Perception +5, Survival +5</li>
+				<li><strong>Damage Immunities</strong> cold</li>
+				<li><strong>Condition Immunities</strong> charmed, frightened</li>
+				<li><strong>Senses</strong> passive Perception 15</li>
+				<li><strong>Languages</strong> Common</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 3 (700 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Innate Spellcasting.</em></strong> Sephek can innately cast <em>misty step</em> up to three times per day, requiring no components. His innate spellcasting ability is Charisma.</li>
+				<li><strong><em>Cold Regeneration.</em></strong> If the temperature around him is 0 degrees Fahrenheit or lower, Sephek regains 5 hit points at the start of his turn. If he takes fire damage, this trait doesn’t function at the start of his next turn. He dies only if he starts his turn with 0 hit points and doesn’t regenerate.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> Sephek attacks twice with a weapon.</li>
+				<li><strong><em>Ice Longsword.</em></strong> <em>Melee Weapon Attack:</em> +5 to hit, reach 5 ft., one target. <em>Hit:</em> 7 (1d8 + 3) slashing damage, or 8 (1d10 + 3) slashing damage if Sephek uses the weapon with two hands, plus 5 (2d4) cold damage.</li>
+				<li><strong><em>Ice Dagger.</em></strong> <em>Ranged Weapon Attack:</em> +5 to hit, reach 5 ft. or range 20/60 ft., one target. <em>Hit:</em> 5 (1d4 + 3) piercing damage plus 5 (2d4) cold damage.</li>
+			</ul>
+			<p><em>Source: Icewind Dale: Rime of the Frostmaiden, p. 23</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">undead</set>
+			<set name="alignment">neutral evil</set>
+			<set name="ac">12</set>
+			<set name="hp">75 (10d8 + 30)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">16</set>
+			<set name="dexterity">14</set>
+			<set name="constitution">16</set>
+			<set name="intelligence">11</set>
+			<set name="wisdom">16</set>
+			<set name="charisma">18</set>
+			<set name="skills">Perception +5, Survival +5</set>
+			<set name="immunities">cold</set>
+			<set name="conditionImmunities">charmed, frightened</set>
+			<set name="senses">passive Perception 15</set>
+			<set name="languages">Common</set>
+			<set name="challenge">3</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Snow Golem" type="Information" source="Icewind Dale: Rime of the Frostmaiden" id="ID_WOTC_IDROTF_INFORMATION_SNOW_GOLEM_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium construct, unaligned</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 8</li>
+				<li><strong>Hit Points</strong> 39 (6d8 + 12)</li>
+				<li><strong>Speed</strong> 10 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>15 (+2)</td><td>6 (-2)</td><td>14 (+2)</td><td>1 (-5)</td><td>6 (-2)</td><td>1 (-5)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Damage Vulnerabilities</strong> fire</li>
+				<li><strong>Damage Immunities</strong> cold, poison; bludgeoning, piercing, and slashing from nonmagical attacks</li>
+				<li><strong>Condition Immunities</strong> charmed, exhaustion, frightened, paralyzed, petrified, poisoned</li>
+				<li><strong>Senses</strong> blindsight 60 ft. (blind beyond this radius), passive Perception 8</li>
+				<li><strong>Languages</strong> —</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 3 (700 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Cold Absorption.</em></strong> Whenever the golem is subjected to cold damage, it takes no damage and instead regains a number of hit points equal to the cold damage dealt.</li>
+				<li><strong><em>Immutable Form.</em></strong> The golem is immune to any spell or effect that would alter its form.</li>
+				<li><strong><em>Melt.</em></strong> While in an area of extreme heat, the golem loses 1d6 hit points at the start of each of its turns.</li>
+				<li><strong><em>Unusual Nature.</em></strong> The golem doesn’t require air, food, drink, or sleep.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> The golem makes three melee attacks.</li>
+				<li><strong><em>Slam.</em></strong> <em>Melee Weapon Attack:</em> +4 to hit, reach 5 ft., one target. <em>Hit:</em> 5 (1d6 + 2) bludgeoning damage plus 7 (2d6) cold damage.</li>
+				<li><strong><em>Snowball.</em></strong> <em>Ranged Weapon Attack:</em> +0 to hit, range 60 ft., one target. <em>Hit:</em> 9 (2d6 + 2) cold damage.</li>
+			</ul>
+			<p><em>Source: Icewind Dale: Rime of the Frostmaiden, p. 308</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">construct</set>
+			<set name="alignment">unaligned</set>
+			<set name="ac">8</set>
+			<set name="hp">39 (6d8 + 12)</set>
+			<set name="speed">10 ft.</set>
+			<set name="strength">15</set>
+			<set name="dexterity">6</set>
+			<set name="constitution">14</set>
+			<set name="intelligence">1</set>
+			<set name="wisdom">6</set>
+			<set name="charisma">1</set>
+			<set name="vulnerabilities">fire</set>
+			<set name="immunities">cold, poison; bludgeoning, piercing, and slashing from nonmagical attacks</set>
+			<set name="conditionImmunities">charmed, exhaustion, frightened, paralyzed, petrified, poisoned</set>
+			<set name="senses">blindsight 60 ft. (blind beyond this radius), passive Perception 8</set>
+			<set name="languages">—</set>
+			<set name="challenge">3</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Spellix Romwod" type="Information" source="Icewind Dale: Rime of the Frostmaiden" id="ID_WOTC_IDROTF_INFORMATION_SPELLIX_ROMWOD_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Small humanoid (gnome), chaotic neutral</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 14 (hide armor)</li>
+				<li><strong>Hit Points</strong> 33 (6d6 + 12)</li>
+				<li><strong>Speed</strong> 25 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>6 (-2)</td><td>15 (+2)</td><td>14 (+2)</td><td>15 (+2)</td><td>9 (-1)</td><td>16 (+3)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Skills</strong> Arcana +4, Deception +5, History +4</li>
+				<li><strong>Senses</strong> darkvision 60 ft., passive Perception 9</li>
+				<li><strong>Languages</strong> Common, Draconic, Elvish, Gnomish, Goblin</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 1/2 (100 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Gnome Cunning.</em></strong> Spellix has advantage on all Intelligence, Wisdom, and Charisma saving throws against magic.</li>
+				<li><strong><em>Innate Spellcasting.</em></strong> Spellix’s spellcasting ability is Charisma (spell save DC 13, +5 to hit with spell attacks). He can innately cast the following spells, requiring no material components:</li>
+				<li style="margin-left:1em">At will: <em>fire bolt (see “Actions” below), mage hand, shocking grasp (see “Actions” below)</em></li>
+				<li style="margin-left:1em">3/day: <em>silent image</em></li>
+				<li style="margin-left:1em">1/day each: <em>chromatic orb, crown of madness, shield</em></li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Shocking Grasp (Cantrip).</em></strong> <em>Melee Spell Attack:</em> +5 to hit (with advantage on the attack roll if the target is wearing armor made of metal), reach 5 ft., one creature. <em>Hit:</em> 4 (1d8) lightning damage, and the target can’t take reactions until the start of its next turn.</li>
+				<li><strong><em>Fire Bolt (Cantrip).</em></strong> <em>Ranged Spell Attack:</em> +5 to hit, range 120 ft., one target. <em>Hit:</em> 5 (1d10) fire damage. A flammable object hit by this spell ignites if it isn’t being worn or carried.</li>
+			</ul>
+			<p><em>Source: Icewind Dale: Rime of the Frostmaiden, p. 144</em></p>
+		</description>
+		<setters>
+			<set name="size">Small</set>
+			<set name="type">humanoid (gnome)</set>
+			<set name="alignment">chaotic neutral</set>
+			<set name="ac">14 (hide armor)</set>
+			<set name="hp">33 (6d6 + 12)</set>
+			<set name="speed">25 ft.</set>
+			<set name="strength">6</set>
+			<set name="dexterity">15</set>
+			<set name="constitution">14</set>
+			<set name="intelligence">15</set>
+			<set name="wisdom">9</set>
+			<set name="charisma">16</set>
+			<set name="skills">Arcana +4, Deception +5, History +4</set>
+			<set name="senses">darkvision 60 ft., passive Perception 9</set>
+			<set name="languages">Common, Draconic, Elvish, Gnomish, Goblin</set>
+			<set name="challenge">1/2</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Sperm Whale" type="Information" source="Icewind Dale: Rime of the Frostmaiden" id="ID_WOTC_IDROTF_INFORMATION_SPERM_WHALE_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Gargantuan beast, unaligned</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 13 (natural armor)</li>
+				<li><strong>Hit Points</strong> 189 (14d20 + 42)</li>
+				<li><strong>Speed</strong> 0 ft., swim 60 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>26 (+8)</td><td>8 (-1)</td><td>17 (+3)</td><td>3 (-4)</td><td>12 (+1)</td><td>5 (-3)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Senses</strong> blindsight 120 ft., passive Perception 11</li>
+				<li><strong>Languages</strong> —</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 8 (3,900 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +3</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Echolocation.</em></strong> The whale can’t use its blindsight while deafened.</li>
+				<li><strong><em>Hold Breath.</em></strong> The whale can hold its breath for 90 minutes.</li>
+				<li><strong><em>Keen Hearing.</em></strong> The whale has advantage on Wisdom (Perception) checks that rely on hearing.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> The whale makes two attacks: one with its bite and one with its tail.</li>
+				<li><strong><em>Bite.</em></strong> <em>Melee Weapon Attack:</em> +11 to hit, reach 5 ft., one target. <em>Hit:</em> 21 (3d8 + 8) piercing damage. If the target is a Large or smaller creature, it must succeed on a DC 14 Dexterity saving throw or be swallowed by the whale. A swallowed creature has total cover against attacks and other effects outside the whale, and it takes 3 (1d6) acid damage at the start of each of the whale’s turns. If the whale takes 30 damage or more on a single turn from a creature inside it, the whale must succeed on a DC 16 Constitution saving throw at the end of that turn or regurgitate all swallowed creatures, which fall prone in a space within 10 feet of the whale. If the whale dies, a swallowed creature can escape from the corpse by using 20 feet of movement, exiting prone.</li>
+				<li><strong><em>Tail.</em></strong> <em>Melee Weapon Attack:</em> +11 to hit, reach 15 ft., one target. <em>Hit:</em> 18 (3d6 + 8) bludgeoning damage, or 37 (6d6 + 16) bludgeoning damage if the target is an object.</li>
+			</ul>
+			<p><em>Source: Icewind Dale: Rime of the Frostmaiden, p. 309</em></p>
+		</description>
+		<setters>
+			<set name="size">Gargantuan</set>
+			<set name="type">beast</set>
+			<set name="alignment">unaligned</set>
+			<set name="ac">13 (natural armor)</set>
+			<set name="hp">189 (14d20 + 42)</set>
+			<set name="speed">0 ft., swim 60 ft.</set>
+			<set name="strength">26</set>
+			<set name="dexterity">8</set>
+			<set name="constitution">17</set>
+			<set name="intelligence">3</set>
+			<set name="wisdom">12</set>
+			<set name="charisma">5</set>
+			<set name="senses">blindsight 120 ft., passive Perception 11</set>
+			<set name="languages">—</set>
+			<set name="challenge">8</set>
+			<set name="proficiency">3</set>
+		</setters>
+	</element>
+
+	<element name="Spitting Mimic" type="Information" source="Icewind Dale: Rime of the Frostmaiden" id="ID_WOTC_IDROTF_INFORMATION_SPITTING_MIMIC_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Large monstrosity (shapechanger), neutral</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 14 (natural armor)</li>
+				<li><strong>Hit Points</strong> 85 (10d10 + 30)</li>
+				<li><strong>Speed</strong> 20 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>21 (+5)</td><td>12 (+1)</td><td>17 (+3)</td><td>9 (-1)</td><td>15 (+2)</td><td>10 (+0)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Skills</strong> Stealth +7</li>
+				<li><strong>Damage Immunities</strong> acid</li>
+				<li><strong>Condition Immunities</strong> prone</li>
+				<li><strong>Senses</strong> darkvision 60 ft., passive Perception 12</li>
+				<li><strong>Languages</strong> —</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 5 (1,800 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +3</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Shapechanger.</em></strong> The mimic can use its action to polymorph into an object or back into its true, amorphous form. Its statistics are the same in each form. Any equipment it is wearing or carrying isn’t transformed. It reverts to its true form if it dies.</li>
+				<li><strong><em>Adhesive (Object Form Only).</em></strong> The mimic adheres to anything that touches it. A Huge or smaller creature adhered to the mimic is also grappled by it (escape DC 16). Ability checks made to escape this grapple have disadvantage.</li>
+				<li><strong><em>False Appearance (Object Form Only).</em></strong> While the mimic remains motionless, it is indistinguishable from an ordinary object.</li>
+				<li><strong><em>Grappler.</em></strong> The mimic has advantage on attack rolls against any creature grappled by it.</li>
+				<li><strong><em>Magic Resistance.</em></strong> The mimic has advantage on saving throws against spells and other magical effects.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> The mimic attacks three times: twice with its pseudopods and once with its bite.</li>
+				<li><strong><em>Pseudopods.</em></strong> <em>Melee Weapon Attack:</em> +8 to hit, reach 10 ft., one target. <em>Hit:</em> 10 (1d10 + 5) bludgeoning damage. If the mimic is in object form, the target is subjected to its Adhesive trait.</li>
+				<li><strong><em>Bite.</em></strong> <em>Melee Weapon Attack:</em> +8 to hit, reach 5 ft., one creature. <em>Hit:</em> 10 (1d10 + 5) piercing damage plus 7 (2d6) acid damage.</li>
+				<li><strong><em>Spit Acid (Recharge 5–6).</em></strong> The mimic spits acid at one creature it can see within 30 feet of it. The target must make a DC 14 Dexterity saving throw, taking 32 (9d6 + 1) acid damage on failed save, or half as much damage on a successful one.</li>
+			</ul>
+			<p><em>Source: Icewind Dale: Rime of the Frostmaiden, p. 302</em></p>
+		</description>
+		<setters>
+			<set name="size">Large</set>
+			<set name="type">monstrosity (shapechanger)</set>
+			<set name="alignment">neutral</set>
+			<set name="ac">14 (natural armor)</set>
+			<set name="hp">85 (10d10 + 30)</set>
+			<set name="speed">20 ft.</set>
+			<set name="strength">21</set>
+			<set name="dexterity">12</set>
+			<set name="constitution">17</set>
+			<set name="intelligence">9</set>
+			<set name="wisdom">15</set>
+			<set name="charisma">10</set>
+			<set name="skills">Stealth +7</set>
+			<set name="immunities">acid</set>
+			<set name="conditionImmunities">prone</set>
+			<set name="senses">darkvision 60 ft., passive Perception 12</set>
+			<set name="languages">—</set>
+			<set name="challenge">5</set>
+			<set name="proficiency">3</set>
+		</setters>
+	</element>
+
+	<element name="Tomb Tapper" type="Information" source="Icewind Dale: Rime of the Frostmaiden" id="ID_WOTC_IDROTF_INFORMATION_TOMB_TAPPER_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Huge construct, lawful neutral</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 17 (natural armor)</li>
+				<li><strong>Hit Points</strong> 207 (18d12 + 90)</li>
+				<li><strong>Speed</strong> 30 ft., burrow 10 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>22 (+6)</td><td>10 (+0)</td><td>21 (+5)</td><td>14 (+2)</td><td>14 (+2)</td><td>11 (+0)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Skills</strong> Perception +6</li>
+				<li><strong>Damage Resistances</strong> lightning</li>
+				<li><strong>Damage Immunities</strong> cold, fire</li>
+				<li><strong>Condition Immunities</strong> charmed, frightened</li>
+				<li><strong>Senses</strong> blindsight 240 ft. (blind beyond this radius), passive Perception 16</li>
+				<li><strong>Languages</strong> understands Common and Undercommon but doesn’t speak, telepathy 60 ft.</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 10 (5,900 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +4</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Petrified Death.</em></strong> A tomb tapper reduced to 0 hit points turns into a lifeless stone statue. Anything it’s wearing or carrying is not transformed.</li>
+				<li><strong><em>Sense Magic.</em></strong> The tomb tapper senses magic within 30 feet and can use an action to pinpoint any creature, object, or area there that bears magic. This sense penetrates barriers but is blocked by a thin sheet of lead.</li>
+				<li><strong><em>Tunneler.</em></strong> The tomb tapper can burrow through solid rock at half its burrowing speed and leaves a 10-foot-wide, 20-foot-tall tunnel in its wake.</li>
+				<li><strong><em>Unusual Nature.</em></strong> The tomb tapper doesn’t require air or sleep.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> The tomb tapper makes two melee attacks with its sledgehammer or with its claws. If it hits the same creature with both claws, it can pull that creature within 5 feet of its mouth and make a bite attack against it.</li>
+				<li><strong><em>Bite.</em></strong> <em>Melee Weapon Attack:</em> +10 to hit, reach 5 ft., one target. <em>Hit:</em> 22 (3d10 + 6) slashing damage.</li>
+				<li><strong><em>Claw.</em></strong> <em>Melee Weapon Attack:</em> +10 to hit, reach 10 ft., one target. <em>Hit:</em> 16 (3d6 + 6) slashing damage.</li>
+				<li><strong><em>Sledgehammer.</em></strong> <em>Melee or Ranged Weapon Attack:</em> +10 to hit, reach 15 ft. or range 30/120 ft., one target. <em>Hit:</em> 27 (6d6 + 6) bludgeoning or force damage. The damage is of the tomb tapper’s choice. If thrown, the hammer returns to the tomb tapper at the end of its turn, landing at its feet if it doesn’t have a hand free.</li>
+			</ul>
+			<p><em>Source: Icewind Dale: Rime of the Frostmaiden, p. 310</em></p>
+		</description>
+		<setters>
+			<set name="size">Huge</set>
+			<set name="type">construct</set>
+			<set name="alignment">lawful neutral</set>
+			<set name="ac">17 (natural armor)</set>
+			<set name="hp">207 (18d12 + 90)</set>
+			<set name="speed">30 ft., burrow 10 ft.</set>
+			<set name="strength">22</set>
+			<set name="dexterity">10</set>
+			<set name="constitution">21</set>
+			<set name="intelligence">14</set>
+			<set name="wisdom">14</set>
+			<set name="charisma">11</set>
+			<set name="skills">Perception +6</set>
+			<set name="resistances">lightning</set>
+			<set name="immunities">cold, fire</set>
+			<set name="conditionImmunities">charmed, frightened</set>
+			<set name="senses">blindsight 240 ft. (blind beyond this radius), passive Perception 16</set>
+			<set name="languages">understands Common and Undercommon but doesn’t speak, telepathy 60 ft.</set>
+			<set name="challenge">10</set>
+			<set name="proficiency">4</set>
+		</setters>
+	</element>
+
+	<element name="Vellynne Harpell" type="Information" source="Icewind Dale: Rime of the Frostmaiden" id="ID_WOTC_IDROTF_INFORMATION_VELLYNNE_HARPELL_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium humanoid (human), neutral</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 13 (bracers of defense)</li>
+				<li><strong>Hit Points</strong> 67 (9d8 + 27)</li>
+				<li><strong>Speed</strong> 20 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>10 (+0)</td><td>12 (+1)</td><td>17 (+3)</td><td>18 (+4)</td><td>15 (+2)</td><td>13 (+1)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Saving Throws</strong> Int +6, Wis +4</li>
+				<li><strong>Skills</strong> Arcana +6, History +6</li>
+				<li><strong>Senses</strong> passive Perception 12</li>
+				<li><strong>Languages</strong> Common, Draconic, Dwarvish, Elvish, Orc</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 4 (1,100 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Special Equipment.</em></strong> Vellynne wears bracers of defense and carries a wand of magic missiles (see “Actions” below).</li>
+				<li><strong><em>Spellcasting.</em></strong> Vellynne is an 8th-level spellcaster. Her spellcasting ability is Intelligence (spell save DC 14, +6 to hit with spell attacks). She has the following wizard spells prepared:</li>
+				<li style="margin-left:1em">Cantrips (at will): <em>chill touch (see "Actions" below), light, mage hand, message, prestidigitation</em></li>
+				<li style="margin-left:1em">1st level (4 slots): <em>comprehend languages, detect magic, ray of sickness, Tasha’s hideous laughter</em></li>
+				<li style="margin-left:1em">2nd level (3 slots): <em>darkvision, hold person, ray of enfeeblement</em></li>
+				<li style="margin-left:1em">3rd level (3 slots): <em>animate dead, Leomund’s tiny hut, vampiric touch (see "Actions" below)</em></li>
+				<li style="margin-left:1em">4th level (2 slots): <em>arcane eye, blight</em></li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Vampiric Touch (3rd-Level Spell; Requires a Spell Slot).</em></strong> <em>Melee Spell Attack:</em> +6 to hit, reach 5 ft., one creature. <em>Hit:</em> 10 (3d6) necrotic damage. Vellynne regains hit points equal to half the necrotic damage dealt. If she uses a spell slot of 4th level or higher, the necrotic damage increases by 1d6 for each slot level above 3rd.</li>
+				<li><strong><em>Chill Touch (Cantrip).</em></strong> <em>Ranged Spell Attack:</em> +6 to hit, range 120 ft., one creature. <em>Hit:</em> 9 (2d8) necrotic damage, and the target can’t regain hit points until the start of Vellynne’s next turn.</li>
+				<li><strong><em>Wand of Magic Missiles.</em></strong> While holding this wand, Vellynne can expend 1 or more of its 7 charges to cast <em>magic missile</em> from it: 1 charge for the 1st-level version, plus one slot level for each additional charge. The wand regains 1d6 + 1 expended charges daily at dawn. If its last charge is expended, roll a d20. On a 1, the wand crumbles into ashes and is destroyed.</li>
+			</ul>
+			<p><em>Source: Icewind Dale: Rime of the Frostmaiden, p. 274</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">humanoid (human)</set>
+			<set name="alignment">neutral</set>
+			<set name="ac">13 (bracers of defense)</set>
+			<set name="hp">67 (9d8 + 27)</set>
+			<set name="speed">20 ft.</set>
+			<set name="strength">10</set>
+			<set name="dexterity">12</set>
+			<set name="constitution">17</set>
+			<set name="intelligence">18</set>
+			<set name="wisdom">15</set>
+			<set name="charisma">13</set>
+			<set name="saves">Int +6, Wis +4</set>
+			<set name="skills">Arcana +6, History +6</set>
+			<set name="senses">passive Perception 12</set>
+			<set name="languages">Common, Draconic, Dwarvish, Elvish, Orc</set>
+			<set name="challenge">4</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Verbeeg Longstrider" type="Information" source="Icewind Dale: Rime of the Frostmaiden" id="ID_WOTC_IDROTF_INFORMATION_VERBEEG_LONGSTRIDER_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Large giant, neutral</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 14 (hide armor)</li>
+				<li><strong>Hit Points</strong> 119 (14d10 + 42)</li>
+				<li><strong>Speed</strong> 50 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>19 (+4)</td><td>15 (+2)</td><td>16 (+3)</td><td>13 (+1)</td><td>14 (+2)</td><td>10 (+0)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Saving Throws</strong> Dex +5, Con +6, Wis +5</li>
+				<li><strong>Skills</strong> Animal Handling +5, Athletics +7, Stealth +5</li>
+				<li><strong>Senses</strong> passive Perception 12</li>
+				<li><strong>Languages</strong> Common, Giant</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 5 (1,800 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +3</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Innate Spellcasting.</em></strong> The verbeeg’s innate spellcasting ability is Wisdom. It can innately cast the following spells, requiring no components:</li>
+				<li style="margin-left:1em">1/day each: <em>animal messenger, fog cloud, freedom of movement, pass without trace, silence, water walk</em></li>
+				<li><strong><em>Simple Weapon Wielder.</em></strong> A simple weapon deals one extra die of its damage when the verbeeg hits with it (included in the attack).</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> The verbeeg makes two melee attacks.</li>
+				<li><strong><em>Spear.</em></strong> <em>Melee or Ranged Weapon Attack:</em> +7 to hit, reach 5 ft. or range 20/60 ft., one target. <em>Hit:</em> 14 (3d6 + 4) piercing damage, or 17 (3d8 + 4) piercing damage if used to make a ranged attack or used with two hands to make a melee attack.</li>
+				<li><strong><em>Sling.</em></strong> <em>Ranged Weapon Attack:</em> +5 to hit, range 30/120 ft., one target. <em>Hit:</em> 9 (3d4 + 2) bludgeoning damage. If the target is a creature, it must succeed on a DC 15 Constitution saving throw or be stunned until the end of its next turn.</li>
+			</ul>
+			<p><em>Source: Icewind Dale: Rime of the Frostmaiden, p. 311</em></p>
+		</description>
+		<setters>
+			<set name="size">Large</set>
+			<set name="type">giant</set>
+			<set name="alignment">neutral</set>
+			<set name="ac">14 (hide armor)</set>
+			<set name="hp">119 (14d10 + 42)</set>
+			<set name="speed">50 ft.</set>
+			<set name="strength">19</set>
+			<set name="dexterity">15</set>
+			<set name="constitution">16</set>
+			<set name="intelligence">13</set>
+			<set name="wisdom">14</set>
+			<set name="charisma">10</set>
+			<set name="saves">Dex +5, Con +6, Wis +5</set>
+			<set name="skills">Animal Handling +5, Athletics +7, Stealth +5</set>
+			<set name="senses">passive Perception 12</set>
+			<set name="languages">Common, Giant</set>
+			<set name="challenge">5</set>
+			<set name="proficiency">3</set>
+		</setters>
+	</element>
+
+	<element name="Verbeeg Marauder" type="Information" source="Icewind Dale: Rime of the Frostmaiden" id="ID_WOTC_IDROTF_INFORMATION_VERBEEG_MARAUDER_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Large giant, neutral evil</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 14 (hide armor, shield)</li>
+				<li><strong>Hit Points</strong> 85 (10d10 + 30)</li>
+				<li><strong>Speed</strong> 40 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>19 (+4)</td><td>11 (+0)</td><td>16 (+3)</td><td>11 (+0)</td><td>10 (+0)</td><td>9 (-1)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Saving Throws</strong> Dex +2, Con +5</li>
+				<li><strong>Skills</strong> Animal Handling +2, Athletics +6, Stealth +2</li>
+				<li><strong>Senses</strong> passive Perception 10</li>
+				<li><strong>Languages</strong> Common, Giant</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 4 (1,100 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Simple Weapon Wielder.</em></strong> A simple weapon deals one extra die of its damage when the verbeeg hits with it (included in the attack).</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> The verbeeg makes two melee attacks.</li>
+				<li><strong><em>Spear.</em></strong> <em>Melee or Ranged Weapon Attack:</em> +6 to hit, reach 5 ft. or range 20/60 ft., one target. <em>Hit:</em> 14 (3d6 + 4) piercing damage, or 17 (3d8 + 4) piercing damage if used to make a ranged attack or used with two hands to make a melee attack.</li>
+			</ul>
+			<p><em>Source: Icewind Dale: Rime of the Frostmaiden, p. 311</em></p>
+		</description>
+		<setters>
+			<set name="size">Large</set>
+			<set name="type">giant</set>
+			<set name="alignment">neutral evil</set>
+			<set name="ac">14 (hide armor, shield)</set>
+			<set name="hp">85 (10d10 + 30)</set>
+			<set name="speed">40 ft.</set>
+			<set name="strength">19</set>
+			<set name="dexterity">11</set>
+			<set name="constitution">16</set>
+			<set name="intelligence">11</set>
+			<set name="wisdom">10</set>
+			<set name="charisma">9</set>
+			<set name="saves">Dex +2, Con +5</set>
+			<set name="skills">Animal Handling +2, Athletics +6, Stealth +2</set>
+			<set name="senses">passive Perception 10</set>
+			<set name="languages">Common, Giant</set>
+			<set name="challenge">4</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Walrus" type="Information" source="Icewind Dale: Rime of the Frostmaiden" id="ID_WOTC_IDROTF_INFORMATION_WALRUS_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Large beast, unaligned</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 9</li>
+				<li><strong>Hit Points</strong> 22 (3d10 + 6)</li>
+				<li><strong>Speed</strong> 20 ft., swim 40 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>15 (+2)</td><td>9 (-1)</td><td>14 (+2)</td><td>3 (-4)</td><td>11 (+0)</td><td>4 (-3)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Senses</strong> passive Perception 10</li>
+				<li><strong>Languages</strong> —</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 1/4 (50 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Hold Breath.</em></strong> The walrus can hold its breath for 10 minutes.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Tusks.</em></strong> <em>Melee Weapon Attack:</em> +4 to hit, reach 5 ft., one target. <em>Hit:</em> 7 (2d4 + 2) piercing damage.</li>
+			</ul>
+			<p><em>Source: Icewind Dale: Rime of the Frostmaiden, p. 312</em></p>
+		</description>
+		<setters>
+			<set name="size">Large</set>
+			<set name="type">beast</set>
+			<set name="alignment">unaligned</set>
+			<set name="ac">9</set>
+			<set name="hp">22 (3d10 + 6)</set>
+			<set name="speed">20 ft., swim 40 ft.</set>
+			<set name="strength">15</set>
+			<set name="dexterity">9</set>
+			<set name="constitution">14</set>
+			<set name="intelligence">3</set>
+			<set name="wisdom">11</set>
+			<set name="charisma">4</set>
+			<set name="senses">passive Perception 10</set>
+			<set name="languages">—</set>
+			<set name="challenge">1/4</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Xardorok Sunblight" type="Information" source="Icewind Dale: Rime of the Frostmaiden" id="ID_WOTC_IDROTF_INFORMATION_XARDOROK_SUNBLIGHT_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium humanoid (dwarf), lawful evil</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 16 (chain mail)</li>
+				<li><strong>Hit Points</strong> 93 (11d8 + 44)</li>
+				<li><strong>Speed</strong> 25 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>16 (+3)</td><td>11 (+0)</td><td>18 (+4)</td><td>12 (+1)</td><td>13 (+1)</td><td>18 (+4)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Saving Throws</strong> Wis +4, Cha +7</li>
+				<li><strong>Skills</strong> Arcana +4, Deception +7, Intimidation +7</li>
+				<li><strong>Damage Resistances</strong> poison</li>
+				<li><strong>Senses</strong> darkvision 120 ft., passive Perception 11</li>
+				<li><strong>Languages</strong> Dwarvish, Undercommon</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 5 (1,800 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +3</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Duergar Resilience.</em></strong> Xardorok has advantage on saving throws against poison, spells, and illusions, as well as to resist being charmed or paralyzed.</li>
+				<li><strong><em>Innate Spellcasting.</em></strong> Xardorok’s innate spellcasting ability is Charisma (spell save DC 15, +7 to hit with spell attacks). He can innately cast the following spells, requiring no material components:</li>
+				<li style="margin-left:1em">At will: <em>eldritch blast (see "Actions" below), mage hand</em></li>
+				<li style="margin-left:1em">1/day each: <em>hold person, suggestion</em></li>
+				<li><strong><em>Sunlight Sensitivity.</em></strong> While in sunlight, Xardorok has disadvantage on attack rolls, as well as on Wisdom (Perception) checks that rely on sight.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> Xardorok attacks twice with a weapon or casts <em>eldritch blast</em> twice.</li>
+				<li><strong><em>Spiked Gauntlet.</em></strong> <em>Melee Weapon Attack:</em> +6 to hit, reach 5 ft., one target. <em>Hit:</em> 5 (1d4 + 3) piercing damage, or 8 (2d4 + 3) piercing damage while Xardorok is enlarged.</li>
+				<li><strong><em>Eldritch Blast (Cantrip).</em></strong> <em>Ranged Spell Attack:</em> +7 to hit, range 120 ft., one creature. <em>Hit:</em> 9 (1d10 + 4) force damage.</li>
+				<li><strong><em>Enlarge (Recharges after a Short or Long Rest).</em></strong> For 1 minute, Xardorok magically increases in size, along with anything he is wearing or carrying. While enlarged, Xardorok is Large, doubles his damage dice on Strength-based weapon attacks (included in his attacks), and makes Strength checks and Strength saving throws with advantage. If Xardorok lacks the room to become Large, he attains the maximum size possible in the space available.</li>
+				<li><strong><em>Invisibility (Recharge 4–6).</em></strong> Xardorok magically turns invisible until he attacks, he casts a spell, he uses his Enlarge, or his concentration is broken (as if concentrating on a spell). Any equipment Xardorok wears or carries is invisible with him.</li>
+			</ul>
+			<h4 style="margin-top:10px">Reactions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Hellish Rebuke (2/Day).</em></strong> When a creature Xardorok can see within 60 feet damages him, that creature makes a DC 15 Dexterity saving throw, taking 16 (3d10) fire damage on a failure, or half as much damage on a success.</li>
+			</ul>
+			<p><em>Source: Icewind Dale: Rime of the Frostmaiden, p. 287</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">humanoid (dwarf)</set>
+			<set name="alignment">lawful evil</set>
+			<set name="ac">16 (chain mail)</set>
+			<set name="hp">93 (11d8 + 44)</set>
+			<set name="speed">25 ft.</set>
+			<set name="strength">16</set>
+			<set name="dexterity">11</set>
+			<set name="constitution">18</set>
+			<set name="intelligence">12</set>
+			<set name="wisdom">13</set>
+			<set name="charisma">18</set>
+			<set name="saves">Wis +4, Cha +7</set>
+			<set name="skills">Arcana +4, Deception +7, Intimidation +7</set>
+			<set name="resistances">poison</set>
+			<set name="senses">darkvision 120 ft., passive Perception 11</set>
+			<set name="languages">Dwarvish, Undercommon</set>
+			<set name="challenge">5</set>
+			<set name="proficiency">3</set>
+		</setters>
+	</element>
+
+	<element name="Yeti Tyke" type="Information" source="Icewind Dale: Rime of the Frostmaiden" id="ID_WOTC_IDROTF_INFORMATION_YETI_TYKE_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Small monstrosity, chaotic evil</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 11 (natural armor)</li>
+				<li><strong>Hit Points</strong> 9 (2d6 + 2)</li>
+				<li><strong>Speed</strong> 20 ft., climb 20 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>10 (+0)</td><td>11 (+0)</td><td>12 (+1)</td><td>6 (-2)</td><td>8 (-1)</td><td>5 (-3)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Damage Immunities</strong> cold</li>
+				<li><strong>Senses</strong> darkvision 60 ft., passive Perception 9</li>
+				<li><strong>Languages</strong> understands Yeti but can’t speak</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 1/8 (25 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Keen Smell.</em></strong> The yeti has advantage on Wisdom (Perception) checks that rely on smell.</li>
+				<li><strong><em>Snow Camouflage.</em></strong> The yeti has advantage on Dexterity (Stealth) checks made to hide in snowy terrain.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Claw.</em></strong> <em>Melee Weapon Attack:</em> +2 to hit, reach 5 ft., one target. <em>Hit:</em> 2 (1d4) slashing damage plus 2 (1d4) cold damage.</li>
+			</ul>
+			<p><em>Source: Icewind Dale: Rime of the Frostmaiden, p. 313</em></p>
+		</description>
+		<setters>
+			<set name="size">Small</set>
+			<set name="type">monstrosity</set>
+			<set name="alignment">chaotic evil</set>
+			<set name="ac">11 (natural armor)</set>
+			<set name="hp">9 (2d6 + 2)</set>
+			<set name="speed">20 ft., climb 20 ft.</set>
+			<set name="strength">10</set>
+			<set name="dexterity">11</set>
+			<set name="constitution">12</set>
+			<set name="intelligence">6</set>
+			<set name="wisdom">8</set>
+			<set name="charisma">5</set>
+			<set name="immunities">cold</set>
+			<set name="senses">darkvision 60 ft., passive Perception 9</set>
+			<set name="languages">understands Yeti but can’t speak</set>
+			<set name="challenge">1/8</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+</elements>

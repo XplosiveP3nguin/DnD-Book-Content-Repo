@@ -1,0 +1,386 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Monsters</name>
+		<description>Stat blocks from Arcana Unleashed: Deadfall.</description>
+		<update version="0.0.1">
+			<file name="monsters.xml" url="https://raw.githubusercontent.com/XplosiveP3nguin/DnD-Build-Content-Repo/master/supplements/arcana-unleashed-deadfall/dm/monsters.xml" />
+		</update>
+	</info>
+
+	<element name="Abveku" type="Information" source="Arcana Unleashed: Deadfall" id="ID_AUD_INFORMATION_ABVEKU_STATBLOCK">
+		<description>
+			<h4 style="margin-top:0px" />
+			<p style="margin-bottom:5px"><i>Medium Fiend (Demon), Chaotic Evil</i></p>
+			<ul class="unstyled mb">
+				<li style="margin-bottom:-1em"><b>AC</b> 17</li>
+				<li style="text-align:right; margin-top:-1em"><b>Initiative</b> +11 (21)</li>
+				<li><b>HP</b> 209 (22d8 + 110)</li>
+				<li><b>Speed</b> 40 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:2px;margin-bottom:10px">
+				<tr style="font-size:8px"><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td></tr>
+				<tr><td><b>STR</b></td><td>16</td><td>+3</td><td>+8</td><td><b>DEX</b></td><td>22</td><td>+6</td><td>+11</td><td><b>CON</b></td><td>20</td><td>+5</td><td>+5</td></tr>
+				<tr><td><b>INT</b></td><td>17</td><td>+3</td><td>+8</td><td><b>WIS</b></td><td>18</td><td>+4</td><td>+9</td><td><b>CHA</b></td><td>15</td><td>+2</td><td>+2</td></tr>
+			</table>
+			<ul class="unstyled mb">
+				<li><b>Skills</b> Acrobatics +11, Perception +9, Stealth +16</li>
+				<li><b>Resistances</b> Cold, Fire, Lightning</li>
+				<li><b>Immunities</b> Poison; Exhaustion, Poisoned</li>
+				<li><b>Senses</b> Passive Perception 19</li>
+				<li><b>Languages</b> Abyssal; telepathy 120 ft.</li>
+				<li><b>CR</b> 14 (XP 11,500; PB +5)</li>
+			</ul>
+			<h4 style="margin-top:5px">Traits</h4>
+				<p><b><i>Demonic Restoration.</i></b> If the abveku dies outside the Abyss, its body dissolves into ichor, and it gains a new body instantly, reviving with all its Hit Points somewhere in the Abyss.</p>
+				<p><b><i>Magic Resistance.</i></b> The abveku has Advantage on saving throws against spells and other magical effects.</p>
+			<h4 style="margin-top:5px">Actions</h4>
+				<p><b><i>Multiattack.</i></b> The abveku makes four Scything Claw attacks and uses Mesmerizing Dance if available.</p>
+				<p><b><i>Scything Claw.</i></b> <i>Melee Attack Roll:</i> +11, reach 10 ft. <i>Hit:</i> 19 (3d8 + 6) Slashing damage.</p>
+				<p><b><i>Mesmerizing Dance (Recharge 5–6).</i></b> <i>Wisdom Saving Throw:</i> DC 18, each creature in a 20-foot Emanation originating from the abveku. <i>Failure:</i> The target has the Paralyzed condition and repeats the save at the end of each of its turns, ending the effect on itself on a success. After 1 minute, it succeeds automatically.</p>
+			<h4 style="margin-top:5px">Bonus Actions</h4>
+				<p><b><i>Shadow Stealth.</i></b> While in Dim Light or Darkness, the abveku takes the Hide action.</p>
+			<h4 style="margin-top:5px">Reactions</h4>
+				<p><b><i>Parry.</i></b> <i>Trigger:</i> The abveku is hit by a melee attack roll while holding a weapon. <i>Response:</i> The abveku adds 5 to its AC against that attack, possibly causing it to miss.</p>
+			<p><i>Source: Arcana Unleashed: Deadfall, p. 209</i></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">Fiend (Demon)</set>
+			<set name="alignment">Chaotic Evil</set>
+			<set name="ac">17</set>
+			<set name="initiative">+11</set>
+			<set name="hp">209 (22d8 + 110)</set>
+			<set name="speed">40 ft.</set>
+			<set name="strength">16</set>
+			<set name="dexterity">22</set>
+			<set name="constitution">20</set>
+			<set name="intelligence">17</set>
+			<set name="wisdom">18</set>
+			<set name="charisma">15</set>
+			<set name="saves">Str +8, Dex +11, Int +8, Wis +9</set>
+			<set name="skills">Acrobatics +11, Perception +9, Stealth +16</set>
+			<set name="resistances">Cold, Fire, Lightning</set>
+			<set name="immunities">Poison; Exhaustion, Poisoned</set>
+			<set name="senses">Passive Perception 19</set>
+			<set name="languages">Abyssal; telepathy 120 ft.</set>
+			<set name="challenge">14</set>
+			<set name="proficiency">5</set>
+		</setters>
+	</element>
+
+	<element name="Rendelith" type="Information" source="Arcana Unleashed: Deadfall" id="ID_AUD_INFORMATION_RENDELITH_STATBLOCK">
+		<description>
+			<h4 style="margin-top:0px" />
+			<p style="margin-bottom:5px"><i>Large Fiend (Demon), Chaotic Evil</i></p>
+			<ul class="unstyled mb">
+				<li style="margin-bottom:-1em"><b>AC</b> 20</li>
+				<li style="text-align:right; margin-top:-1em"><b>Initiative</b> +7 (17)</li>
+				<li><b>HP</b> 294 (31d10 + 124)</li>
+				<li><b>Speed</b> 50 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:2px;margin-bottom:10px">
+				<tr style="font-size:8px"><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td></tr>
+				<tr><td><b>STR</b></td><td>25</td><td>+7</td><td>+13</td><td><b>DEX</b></td><td>12</td><td>+1</td><td>+7</td><td><b>CON</b></td><td>19</td><td>+4</td><td>+10</td></tr>
+				<tr><td><b>INT</b></td><td>20</td><td>+5</td><td>+5</td><td><b>WIS</b></td><td>17</td><td>+3</td><td>+9</td><td><b>CHA</b></td><td>18</td><td>+4</td><td>+4</td></tr>
+			</table>
+			<ul class="unstyled mb">
+				<li><b>Resistances</b> Cold, Fire, Lightning</li>
+				<li><b>Immunities</b> Poison; Poisoned</li>
+				<li><b>Senses</b> Passive Perception 19</li>
+				<li><b>Languages</b> Abyssal; telepathy 120 ft.</li>
+				<li><b>CR</b> 18 (XP 20,000; PB +6)</li>
+			</ul>
+			<h4 style="margin-top:5px">Traits</h4>
+				<p><b><i>Demonic Restoration.</i></b> If the rendelith dies outside the Abyss, its body turns to gravel, and it gains a new body instantly, reviving with all its Hit Points somewhere in the Abyss.</p>
+				<p><b><i>Magic Resistance.</i></b> The rendelith has Advantage on saving throws against spells and other magical effects.</p>
+				<p><b><i>Siege Monster.</i></b> The rendelith deals double damage to objects and structures.</p>
+			<h4 style="margin-top:5px">Actions</h4>
+				<p><b><i>Multiattack.</i></b> The rendelith makes two Stone Hammer attacks and uses Spellcasting to cast <i>Shatter</i> (level 6 version).</p>
+				<p><b><i>Stone Hammer.</i></b> <i>Melee or Ranged Attack Roll:</i> +13, reach 10 ft. or range 120 ft. <i>Hit:</i> 21 (4d6 + 7) Bludgeoning damage. If the target is a Large or smaller creature, it has the Prone condition. If it already has that condition, it takes an extra 7 (2d6) Bludgeoning damage instead. <i>Hit or Miss:</i> The hammer returns to the rendelith’s hand after a ranged attack.</p>
+				<p><b><i>Spellcasting.</i></b> The rendelith casts one of the following spells, requiring no Material components and using Intelligence as the spellcasting ability (spell save DC 19):</p>
+				<p style="text-indent: -1em; margin-left: 1em; margin-top: 0px"><b>At Will: </b><i>Move Earth, Passwall, Shatter (level 6 version), Wall of Stone</i></p>
+			<h4 style="margin-top:5px">Bonus Actions</h4>
+				<p><b><i>Quick Fortifications (Recharge 5–6).</i></b> The rendelith uses Spellcasting to cast <i>Move Earth</i> or <i>Wall of Stone</i>.</p>
+			<p><i>Source: Arcana Unleashed: Deadfall, p. 211</i></p>
+		</description>
+		<setters>
+			<set name="size">Large</set>
+			<set name="type">Fiend (Demon)</set>
+			<set name="alignment">Chaotic Evil</set>
+			<set name="ac">20</set>
+			<set name="initiative">+7</set>
+			<set name="hp">294 (31d10 + 124)</set>
+			<set name="speed">50 ft.</set>
+			<set name="strength">25</set>
+			<set name="dexterity">12</set>
+			<set name="constitution">19</set>
+			<set name="intelligence">20</set>
+			<set name="wisdom">17</set>
+			<set name="charisma">18</set>
+			<set name="saves">Str +13, Dex +7, Con +10, Wis +9</set>
+			<set name="resistances">Cold, Fire, Lightning</set>
+			<set name="immunities">Poison; Poisoned</set>
+			<set name="senses">Passive Perception 19</set>
+			<set name="languages">Abyssal; telepathy 120 ft.</set>
+			<set name="challenge">18</set>
+			<set name="proficiency">6</set>
+		</setters>
+	</element>
+
+	<element name="Sarrukh Tyrant" type="Information" source="Arcana Unleashed: Deadfall" id="ID_AUD_INFORMATION_SARRUKH_TYRANT_STATBLOCK">
+		<description>
+			<h4 style="margin-top:0px" />
+			<p style="margin-bottom:5px"><i>Medium Monstrosity, Neutral Evil</i></p>
+			<ul class="unstyled mb">
+				<li style="margin-bottom:-1em"><b>AC</b> 19</li>
+				<li style="text-align:right; margin-top:-1em"><b>Initiative</b> +8 (18)</li>
+				<li><b>HP</b> 256 (27d8 + 135)</li>
+				<li><b>Speed</b> 40 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:2px;margin-bottom:10px">
+				<tr style="font-size:8px"><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td></tr>
+				<tr><td><b>STR</b></td><td>22</td><td>+6</td><td>+6</td><td><b>DEX</b></td><td>15</td><td>+2</td><td>+8</td><td><b>CON</b></td><td>20</td><td>+5</td><td>+5</td></tr>
+				<tr><td><b>INT</b></td><td>23</td><td>+6</td><td>+12</td><td><b>WIS</b></td><td>19</td><td>+4</td><td>+10</td><td><b>CHA</b></td><td>18</td><td>+4</td><td>+10</td></tr>
+			</table>
+			<ul class="unstyled mb">
+				<li><b>Skills</b> Arcana +12, Perception +10</li>
+				<li><b>Immunities</b> Fire; Charmed, Frightened</li>
+				<li><b>Senses</b> Passive Perception 20</li>
+				<li><b>Languages</b> Common, Draconic; telepathy 120 ft.</li>
+				<li><b>CR</b> 17 (XP 18,000; PB +6)</li>
+			</ul>
+			<h4 style="margin-top:5px">Traits</h4>
+				<p><b><i>Legendary Resistance (3/Day).</i></b> If the sarrukh fails a saving throw, it can choose to succeed instead.</p>
+				<p><b><i>Magic Resistance.</i></b> The sarrukh has Advantage on saving throws against spells and other magical effects.</p>
+			<h4 style="margin-top:5px">Actions</h4>
+				<p><b><i>Multiattack.</i></b> The sarrukh makes two attacks, using Bite or Fearsome Fauchard in any combination.</p>
+				<p><b><i>Bite.</i></b> <i>Melee Attack Roll:</i> +12, reach 5 ft. <i>Hit:</i> 13 (2d6 + 6) Piercing damage plus 13 (3d8) Poison damage.</p>
+				<p><b><i>Fearsome Fauchard.</i></b> <i>Melee or Ranged Attack Roll:</i> +12, reach 5 ft. or range 20/60 ft. <i>Hit:</i> 17 (2d10 + 6) Piercing damage. If the target is a creature, it has the Frightened condition. If it already has that condition, it takes an extra 10 (3d6) Psychic damage. <i>Hit or Miss:</i> The fauchard returns to the sarrukh’s hand after a ranged attack.</p>
+				<p><b><i>Spellcasting.</i></b> The sarrukh casts one of the following spells, requiring no Material components and using Intelligence as the spellcasting ability (spell save DC 20):</p>
+				<p style="text-indent: -1em; margin-left: 1em; margin-top: 0px; margin-bottom:-15px"><b>At Will: </b><i>Detect Magic, Invisibility, Polymorph</i></p>
+				<p style="text-indent: -1em; margin-left: 1em"><b>2/Day Each: </b><i>Fireball (level 5 version), Scrying, Teleport, Wall of Force</i></p>
+			<h4 style="margin-top:5px">Reactions</h4>
+				<p><b><i>Shape Control.</i></b> <i>Trigger:</i> A creature the sarrukh can see shape-shifts. <i>Response:</i> The sarrukh stops the change, or picks the new form from those the creature could take.</p>
+			<h4 style="margin-top:5px">Legendary Actions</h4>
+				<p class="flavor" style="margin-bottom: 5px">Legendary Action Uses: 3. Immediately after another creature’s turn, the sarrukh can expend a use to take one of the following actions. The sarrukh regains all expended uses at the start of each of its turns.</p>
+				<p><b><i>Fearsome Glance.</i></b> <i>Wisdom Saving Throw:</i> DC 20, one creature the sarrukh can see within 30 feet. <i>Failure:</i> 18 (4d8) Psychic damage, and the target has the Frightened condition. <i>Success:</i> Half damage only.</p>
+				<p><b><i>Slither.</i></b> The sarrukh moves up to half its Speed without provoking Opportunity Attacks, and it makes one Bite attack.</p>
+				<p><b><i>Twisted Transformation.</i></b> The sarrukh uses Spellcasting to cast <i>Polymorph</i>. A target that fails its save also has the Stunned condition until the end of its next turn. The sarrukh can’t take this action again until the start of its next turn.</p>
+			<p><i>Source: Arcana Unleashed: Deadfall, p. 213</i></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">Monstrosity</set>
+			<set name="alignment">Neutral Evil</set>
+			<set name="ac">19</set>
+			<set name="initiative">+8</set>
+			<set name="hp">256 (27d8 + 135)</set>
+			<set name="speed">40 ft.</set>
+			<set name="strength">22</set>
+			<set name="dexterity">15</set>
+			<set name="constitution">20</set>
+			<set name="intelligence">23</set>
+			<set name="wisdom">19</set>
+			<set name="charisma">18</set>
+			<set name="saves">Dex +8, Int +12, Wis +10, Cha +10</set>
+			<set name="skills">Arcana +12, Perception +10</set>
+			<set name="immunities">Fire; Charmed, Frightened</set>
+			<set name="senses">Passive Perception 20</set>
+			<set name="languages">Common, Draconic; telepathy 120 ft.</set>
+			<set name="challenge">17</set>
+			<set name="proficiency">6</set>
+		</setters>
+	</element>
+
+	<element name="Arisen Sarrukh" type="Information" source="Arcana Unleashed: Deadfall" id="ID_AUD_INFORMATION_ARISEN_SARRUKH_STATBLOCK">
+		<description>
+			<h4 style="margin-top:0px" />
+			<p style="margin-bottom:5px"><i>Medium Undead, Neutral Evil</i></p>
+			<ul class="unstyled mb">
+				<li style="margin-bottom:-1em"><b>AC</b> 18</li>
+				<li style="text-align:right; margin-top:-1em"><b>Initiative</b> +9 (19)</li>
+				<li><b>HP</b> 273 (26d8 + 156)</li>
+				<li><b>Speed</b> 40 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:2px;margin-bottom:10px">
+				<tr style="font-size:8px"><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td></tr>
+				<tr><td><b>STR</b></td><td>23</td><td>+6</td><td>+12</td><td><b>DEX</b></td><td>17</td><td>+3</td><td>+9</td><td><b>CON</b></td><td>22</td><td>+6</td><td>+12</td></tr>
+				<tr><td><b>INT</b></td><td>18</td><td>+4</td><td>+4</td><td><b>WIS</b></td><td>17</td><td>+3</td><td>+9</td><td><b>CHA</b></td><td>18</td><td>+4</td><td>+4</td></tr>
+			</table>
+			<ul class="unstyled mb">
+				<li><b>Skills</b> Perception +9, Stealth +12</li>
+				<li><b>Immunities</b> Fire, Necrotic, Poison; Charmed, Exhaustion, Frightened, Poisoned</li>
+				<li><b>Gear</b> Trident</li>
+				<li><b>Senses</b> Passive Perception 19</li>
+				<li><b>Languages</b> Common, Draconic; telepathy 120 ft.</li>
+				<li><b>CR</b> 18 (XP 20,000; PB +6)</li>
+			</ul>
+			<h4 style="margin-top:5px">Traits</h4>
+				<p><b><i>Legendary Resistance (3/Day).</i></b> If the sarrukh fails a saving throw, it can choose to succeed instead.</p>
+				<p><b><i>Magic Resistance.</i></b> The sarrukh has Advantage on saving throws against spells and other magical effects.</p>
+			<h4 style="margin-top:5px">Actions</h4>
+				<p><b><i>Multiattack.</i></b> The sarrukh makes three attacks, using Trident or Necrotic Spit in any combination.</p>
+				<p><b><i>Trident.</i></b> <i>Melee Attack Roll:</i> +12, reach 10 ft. <i>Hit:</i> 33 (6d8 + 6) Piercing damage.</p>
+				<p><b><i>Necrotic Spit.</i></b> <i>Ranged Attack Roll:</i> +12, range 90 ft. <i>Hit:</i> 11 (2d10) Poison damage plus 22 (4d10) Necrotic damage.</p>
+			<h4 style="margin-top:5px">Bonus Actions</h4>
+				<p><b><i>Venomous Teleport (Recharge 5–6).</i></b> The sarrukh teleports up to 120 feet to an unoccupied space it can see. <i>Constitution Saving Throw:</i> DC 20, each creature within 10 feet of the space it left or the space it arrives in (sarrukh’s choice). <i>Failure:</i> 22 (4d10) Poison damage. <i>Success:</i> Half damage.</p>
+			<h4 style="margin-top:5px">Reactions</h4>
+				<p><b><i>Shape Control.</i></b> <i>Trigger:</i> A creature the sarrukh can see shape-shifts. <i>Response:</i> The sarrukh stops the change, or picks the new form from those the creature could take.</p>
+			<p><i>Source: Arcana Unleashed: Deadfall, p. 214</i></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">Undead</set>
+			<set name="alignment">Neutral Evil</set>
+			<set name="ac">18</set>
+			<set name="initiative">+9</set>
+			<set name="hp">273 (26d8 + 156)</set>
+			<set name="speed">40 ft.</set>
+			<set name="strength">23</set>
+			<set name="dexterity">17</set>
+			<set name="constitution">22</set>
+			<set name="intelligence">18</set>
+			<set name="wisdom">17</set>
+			<set name="charisma">18</set>
+			<set name="saves">Str +12, Dex +9, Con +12, Wis +9</set>
+			<set name="skills">Perception +9, Stealth +12</set>
+			<set name="immunities">Fire, Necrotic, Poison; Charmed, Exhaustion, Frightened, Poisoned</set>
+			<set name="gear">Trident</set>
+			<set name="senses">Passive Perception 19</set>
+			<set name="languages">Common, Draconic; telepathy 120 ft.</set>
+			<set name="challenge">18</set>
+			<set name="proficiency">6</set>
+		</setters>
+	</element>
+
+	<element name="Szass Tam" type="Information" source="Arcana Unleashed: Deadfall" id="ID_AUD_INFORMATION_SZASS_TAM_STATBLOCK">
+		<description>
+			<h4 style="margin-top:0px" />
+			<p style="margin-bottom:5px"><i>Medium Undead (Wizard), Lawful Evil</i></p>
+			<ul class="unstyled mb">
+				<li style="margin-bottom:-1em"><b>AC</b> 20</li>
+				<li style="text-align:right; margin-top:-1em"><b>Initiative</b> +16 (26)</li>
+				<li><b>HP</b> 397 (53d8 + 159)</li>
+				<li><b>Speed</b> 30 ft., Fly 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:2px;margin-bottom:10px">
+				<tr style="font-size:8px"><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td></tr>
+				<tr><td><b>STR</b></td><td>12</td><td>+1</td><td>+1</td><td><b>DEX</b></td><td>14</td><td>+2</td><td>+9</td><td><b>CON</b></td><td>16</td><td>+3</td><td>+10</td></tr>
+				<tr><td><b>INT</b></td><td>23</td><td>+6</td><td>+13</td><td><b>WIS</b></td><td>18</td><td>+4</td><td>+11</td><td><b>CHA</b></td><td>19</td><td>+4</td><td>+4</td></tr>
+			</table>
+			<ul class="unstyled mb">
+				<li><b>Skills</b> Arcana +20, Insight +11, Investigation +13, Perception +11</li>
+				<li><b>Resistances</b> Cold, Lightning</li>
+				<li><b>Immunities</b> Necrotic, Poison; Charmed, Exhaustion, Frightened, Paralyzed, Poisoned</li>
+				<li><b>Gear</b> Component Pouch</li>
+				<li><b>Senses</b> Passive Perception 21</li>
+				<li><b>Languages</b> All</li>
+				<li><b>CR</b> 23 (XP 50,000, or 62,000 in lair; PB +7)</li>
+			</ul>
+			<h4 style="margin-top:5px">Traits</h4>
+				<p><b><i>Legendary Resistance (4/Day, or 5/Day in Lair).</i></b> If Szass Tam fails a saving throw, he can choose to succeed instead.</p>
+				<p><b><i>Spirit Jar.</i></b> If destroyed while he has a spirit jar, Szass Tam re-forms in 1d10 days in an unoccupied space in his lair, with all his Hit Points.</p>
+			<h4 style="margin-top:5px">Actions</h4>
+				<p><b><i>Multiattack.</i></b> Szass Tam makes three attacks, using Paralyzing Touch or Soul-Draining Ray in any combination. He can replace two attacks with a use of Spellcasting to cast <i>Finger of Death</i>.</p>
+				<p><b><i>Paralyzing Touch.</i></b> <i>Melee Attack Roll:</i> +13, reach 5 ft. <i>Hit:</i> 16 (3d6 + 6) Cold damage, and the target has the Paralyzed condition until the start of Szass Tam’s next turn.</p>
+				<p><b><i>Soul-Draining Ray.</i></b> <i>Ranged Attack Roll:</i> +13, range 120 ft. <i>Hit:</i> 25 (3d12 + 6) Necrotic damage, and the target has Disadvantage on attack rolls and saving throws until the end of its next turn.</p>
+				<p><b><i>Spellcasting.</i></b> Szass Tam casts one of the following spells, using Intelligence as the spellcasting ability (spell save DC 21, +13 to hit with spell attacks):</p>
+				<p style="text-indent: -1em; margin-left: 1em; margin-top: 0px; margin-bottom:-15px"><b>At Will: </b><i>Detect Magic, Detect Thoughts, Finger of Death, Fireball (level 8 version), Lightning Bolt (level 8 version), Mage Hand, Prestidigitation</i></p>
+				<p style="text-indent: -1em; margin-left: 1em; margin-bottom:-15px"><b>2/Day Each: </b><i>Animate Dead, Dimension Door, Plane Shift</i></p>
+				<p style="text-indent: -1em; margin-left: 1em"><b>1/Day Each: </b><i>Power Word Kill, Project Image, Scrying, Sending</i></p>
+			<h4 style="margin-top:5px">Reactions</h4>
+				<p><b><i>Protective Magic.</i></b> Szass Tam casts <i>Counterspell</i> or <i>Shield</i> in response to the spell’s trigger, using the same spellcasting ability as Spellcasting.</p>
+			<h4 style="margin-top:5px">Legendary Actions</h4>
+				<p class="flavor" style="margin-bottom: 5px">Legendary Action Uses: 3 (4 in Lair). Immediately after another creature’s turn, Szass Tam can expend a use to take one of the following actions. Szass Tam regains all expended uses at the start of each of his turns.</p>
+				<p><b><i>Deathly Teleport.</i></b> Szass Tam teleports up to 60 feet to an unoccupied space he can see, and each creature within 10 feet of the space he left takes 13 (3d8) Necrotic damage.</p>
+				<p><b><i>Disrupt Life.</i></b> <i>Constitution Saving Throw:</i> DC 21, each creature that isn’t an Undead in a 20-foot Emanation originating from Szass Tam. <i>Failure:</i> 14 (4d6) Necrotic damage, and the target’s Hit Point maximum decreases by the damage taken. <i>Success:</i> Half damage only. <i>Failure or Success:</i> Szass Tam can’t take this action again until the start of his next turn.</p>
+				<p><b><i>Withering Magic.</i></b> Szass Tam casts <i>Blight</i> or <i>Dispel Magic</i>, using the same spellcasting ability as Spellcasting.</p>
+			<p><i>Source: Arcana Unleashed: Deadfall, p. 217</i></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">Undead (Wizard)</set>
+			<set name="alignment">Lawful Evil</set>
+			<set name="ac">20</set>
+			<set name="initiative">+16</set>
+			<set name="hp">397 (53d8 + 159)</set>
+			<set name="speed">30 ft., Fly 30 ft.</set>
+			<set name="strength">12</set>
+			<set name="dexterity">14</set>
+			<set name="constitution">16</set>
+			<set name="intelligence">23</set>
+			<set name="wisdom">18</set>
+			<set name="charisma">19</set>
+			<set name="saves">Dex +9, Con +10, Int +13, Wis +11</set>
+			<set name="skills">Arcana +20, Insight +11, Investigation +13, Perception +11</set>
+			<set name="resistances">Cold, Lightning</set>
+			<set name="immunities">Necrotic, Poison; Charmed, Exhaustion, Frightened, Paralyzed, Poisoned</set>
+			<set name="gear">Component Pouch</set>
+			<set name="senses">Passive Perception 21</set>
+			<set name="languages">All</set>
+			<set name="challenge">23</set>
+			<set name="proficiency">7</set>
+		</setters>
+	</element>
+
+	<element name="Xelnene Thrul" type="Information" source="Arcana Unleashed: Deadfall" id="ID_AUD_INFORMATION_XELNENE_THRUL_STATBLOCK">
+		<description>
+			<h4 style="margin-top:0px" />
+			<p style="margin-bottom:5px"><i>Medium Humanoid (Wizard), Neutral Good</i></p>
+			<ul class="unstyled mb">
+				<li style="margin-bottom:-1em"><b>AC</b> 17</li>
+				<li style="text-align:right; margin-top:-1em"><b>Initiative</b> +10 (20)</li>
+				<li><b>HP</b> 208 (32d8 + 64)</li>
+				<li><b>Speed</b> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:2px;margin-bottom:10px">
+				<tr style="font-size:8px"><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td></tr>
+				<tr><td><b>STR</b></td><td>10</td><td>+0</td><td>+0</td><td><b>DEX</b></td><td>18</td><td>+4</td><td>+4</td><td><b>CON</b></td><td>15</td><td>+2</td><td>+8</td></tr>
+				<tr><td><b>INT</b></td><td>21</td><td>+5</td><td>+11</td><td><b>WIS</b></td><td>16</td><td>+3</td><td>+9</td><td><b>CHA</b></td><td>19</td><td>+4</td><td>+4</td></tr>
+			</table>
+			<ul class="unstyled mb">
+				<li><b>Skills</b> Arcana +17, History +11, Perception +9, Persuasion +10</li>
+				<li><b>Gear</b> Orb</li>
+				<li><b>Senses</b> Passive Perception 19</li>
+				<li><b>Languages</b> Celestial, Common, Draconic, Infernal</li>
+				<li><b>CR</b> 17 (XP 18,000; PB +6)</li>
+			</ul>
+			<h4 style="margin-top:5px">Traits</h4>
+				<p><b><i>Evocation Sculptor.</i></b> When Thrul casts a spell that creates an area of effect, she can pick herself and up to five other creatures she can see. They succeed automatically on their saves against the spell, and take no damage if a success would normally mean half damage.</p>
+				<p><b><i>Magic Resistance.</i></b> Thrul has Advantage on saving throws against spells and other magical effects.</p>
+			<h4 style="margin-top:5px">Actions</h4>
+				<p><b><i>Multiattack.</i></b> Thrul makes four Arcane Burst attacks. She can replace two attacks with a use of Spellcasting to cast <i>Fireball</i> (level 5 version) or <i>Lightning Bolt</i> (level 5 version).</p>
+				<p><b><i>Arcane Burst.</i></b> <i>Melee or Ranged Attack Roll:</i> +11, reach 5 ft. or range 120 ft. <i>Hit:</i> 32 (5d10 + 5) Force damage.</p>
+				<p><b><i>Spellcasting.</i></b> Thrul casts one of the following spells, using Intelligence as the spellcasting ability (spell save DC 19):</p>
+				<p style="text-indent: -1em; margin-left: 1em; margin-top: 0px; margin-bottom:-15px"><b>At Will: </b><i>Alter Self, Detect Magic, Fireball (level 5 version), Illusory Script, Lightning Bolt (level 5 version), Mage Armor (included in AC), Mage Hand, Prestidigitation</i></p>
+				<p style="text-indent: -1em; margin-left: 1em; margin-bottom:-15px"><b>2/Day Each: </b><i>Demiplane, Modify Memory, Scrying, Sending, Teleport</i></p>
+				<p style="text-indent: -1em; margin-left: 1em"><b>1/Day Each: </b><i>Chain Lightning, Sunburst</i></p>
+			<h4 style="margin-top:5px">Reactions</h4>
+				<p><b><i>Protective Magic (3/Day).</i></b> Thrul casts <i>Counterspell</i> or <i>Shield</i> in response to the spell’s trigger, using the same spellcasting ability as Spellcasting.</p>
+			<p><i>Source: Arcana Unleashed: Deadfall, p. 219</i></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">Humanoid (Wizard)</set>
+			<set name="alignment">Neutral Good</set>
+			<set name="ac">17</set>
+			<set name="initiative">+10</set>
+			<set name="hp">208 (32d8 + 64)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">10</set>
+			<set name="dexterity">18</set>
+			<set name="constitution">15</set>
+			<set name="intelligence">21</set>
+			<set name="wisdom">16</set>
+			<set name="charisma">19</set>
+			<set name="saves">Con +8, Int +11, Wis +9</set>
+			<set name="skills">Arcana +17, History +11, Perception +9, Persuasion +10</set>
+			<set name="gear">Orb</set>
+			<set name="senses">Passive Perception 19</set>
+			<set name="languages">Celestial, Common, Draconic, Infernal</set>
+			<set name="challenge">17</set>
+			<set name="proficiency">6</set>
+		</setters>
+	</element>
+</elements>

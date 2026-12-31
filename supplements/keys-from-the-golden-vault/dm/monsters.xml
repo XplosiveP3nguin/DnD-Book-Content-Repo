@@ -1,0 +1,502 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Monsters</name>
+		<description>Stat blocks from Keys From The Golden Vault.</description>
+		<update version="0.0.1">
+			<file name="monsters.xml" url="https://raw.githubusercontent.com/XplosiveP3nguin/DnD-Build-Content-Repo/master/supplements/keys-from-the-golden-vault/dm/monsters.xml" />
+		</update>
+	</info>
+
+	<element name="Charmayne Daymore" type="Information" source="Keys From The Golden Vault" id="ID_WOTC_KFTGV_INFORMATION_CHARMAYNE_DAYMORE_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium Elemental (Wizard), Neutral Evil</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 12 (15 with mage armor)</li>
+				<li><strong>Hit Points</strong> 123 (19d8 + 38)</li>
+				<li><strong>Speed</strong> 30 ft., fly 30 ft. (hover)</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>8 (-1)</td><td>14 (+2)</td><td>15 (+2)</td><td>20 (+5)</td><td>14 (+2)</td><td>16 (+3)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Saving Throws</strong> Int +9, Wis +6, Cha +7</li>
+				<li><strong>Skills</strong> Arcana +9, Deception +7, Perception +6</li>
+				<li><strong>Damage Immunities</strong> fire</li>
+				<li><strong>Senses</strong> passive Perception 16</li>
+				<li><strong>Languages</strong> Common, Draconic, Elvish, Ignan</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 10 (5,900 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +4</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Legendary Resistance (3/Day).</em></strong> If Charmayne fails a saving throw, she can choose to succeed instead.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> Charmayne makes three Ashen Burst attacks. She can replace one of these attacks with one use of Spellcasting.</li>
+				<li><strong><em>Ashen Burst.</em></strong> <em>Melee or Ranged Spell Attack:</em> +9 to hit, reach 5 ft. or range 60 ft., one target. <em>Hit:</em> 17 (5d6) fire damage.</li>
+				<li><strong><em>Cinder Spite (Recharge 5–6).</em></strong> Each creature in a 20-foot-radius sphere centered on a point Charmayne can see within 120 feet makes a DC 17 Dexterity saving throw, taking 35 (10d6) fire damage on a failure, or half as much damage on a success. A Humanoid reduced to 0 hit points by this damage dies and turns into a Tiny charcoal figurine.</li>
+				<li><strong><em>Spellcasting.</em></strong> Charmayne casts one of the following spells, using Intelligence as the spellcasting ability (spell save DC 17):</li>
+				<li style="margin-left:1em">At will: <em>dancing lights, mage hand</em></li>
+				<li style="margin-left:1em">3/day: <em>mage armor</em></li>
+				<li style="margin-left:1em">1/day each: <em>dispel magic, invisibility, polymorph</em></li>
+			</ul>
+			<h4 style="margin-top:10px">Reactions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Three Reactions.</em></strong> Charmayne can take up to three reactions per round but only one per turn.</li>
+				<li><strong><em>Elemental Rebuke.</em></strong> When hit by an attack, Charmayne deals 10 (3d6) fire damage to the attacker. She then teleports with anything she is wearing or carrying up to 30 feet to an unoccupied space she can see.</li>
+				<li><strong><em>Fiery Counterspell.</em></strong> Charmayne interrupts a creature she can see within 60 feet that is casting a spell. A spell of 4th level or lower fails. For a spell of 5th level or higher, she makes an Intelligence check (DC 10 + the spell’s level), and the spell fails on a success. If the spell fails, the caster takes 10 (3d6) fire damage.</li>
+			</ul>
+			<p><em>Source: Keys From The Golden Vault, p. 159</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">Elemental (Wizard)</set>
+			<set name="alignment">Neutral Evil</set>
+			<set name="ac">12 (15 with mage armor)</set>
+			<set name="hp">123 (19d8 + 38)</set>
+			<set name="speed">30 ft., fly 30 ft. (hover)</set>
+			<set name="strength">8</set>
+			<set name="dexterity">14</set>
+			<set name="constitution">15</set>
+			<set name="intelligence">20</set>
+			<set name="wisdom">14</set>
+			<set name="charisma">16</set>
+			<set name="saves">Int +9, Wis +6, Cha +7</set>
+			<set name="skills">Arcana +9, Deception +7, Perception +6</set>
+			<set name="immunities">fire</set>
+			<set name="senses">passive Perception 16</set>
+			<set name="languages">Common, Draconic, Elvish, Ignan</set>
+			<set name="challenge">10</set>
+			<set name="proficiency">4</set>
+		</setters>
+	</element>
+
+	<element name="Clockwork Defender" type="Information" source="Keys From The Golden Vault" id="ID_WOTC_KFTGV_INFORMATION_CLOCKWORK_DEFENDER_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium Construct, Unaligned</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 17 (natural armor)</li>
+				<li><strong>Hit Points</strong> 42 (5d8 + 20)</li>
+				<li><strong>Speed</strong> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>16 (+3)</td><td>15 (+2)</td><td>18 (+4)</td><td>3 (-4)</td><td>14 (+2)</td><td>1 (-5)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Skills</strong> Perception +6, Stealth +4</li>
+				<li><strong>Damage Immunities</strong> poison</li>
+				<li><strong>Condition Immunities</strong> charmed, exhaustion, frightened, paralyzed, petrified, poisoned</li>
+				<li><strong>Senses</strong> passive Perception 16</li>
+				<li><strong>Languages</strong> understands the languages of its creator but can’t speak</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 1 (200 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Unusual Nature.</em></strong> The defender doesn’t need air, food, drink, or sleep.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Electrified Bite.</em></strong> <em>Melee Weapon Attack:</em> +5 to hit, reach 5 ft., one target. <em>Hit:</em> 7 (1d8 + 3) piercing damage plus 7 (2d6) lightning damage. If the target is a creature, it must succeed on a DC 13 Strength saving throw or be grappled (escape DC 13). It takes the damage again at the start of each of the defender’s turns. The defender can have only one creature grappled this way at a time and can’t make Electrified Bite attacks while grappling.</li>
+			</ul>
+			<h4 style="margin-top:10px">Bonus Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Light Beam.</em></strong> The defender emits bright light from its eyes in a 60-foot cone, or it shuts off this light.</li>
+			</ul>
+			<p><em>Source: Keys From The Golden Vault, p. 85</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">Construct</set>
+			<set name="alignment">Unaligned</set>
+			<set name="ac">17 (natural armor)</set>
+			<set name="hp">42 (5d8 + 20)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">16</set>
+			<set name="dexterity">15</set>
+			<set name="constitution">18</set>
+			<set name="intelligence">3</set>
+			<set name="wisdom">14</set>
+			<set name="charisma">1</set>
+			<set name="skills">Perception +6, Stealth +4</set>
+			<set name="immunities">poison</set>
+			<set name="conditionImmunities">charmed, exhaustion, frightened, paralyzed, petrified, poisoned</set>
+			<set name="senses">passive Perception 16</set>
+			<set name="languages">understands the languages of its creator but can’t speak</set>
+			<set name="challenge">1</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Clockwork Observer" type="Information" source="Keys From The Golden Vault" id="ID_WOTC_KFTGV_INFORMATION_CLOCKWORK_OBSERVER_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Tiny Construct, Unaligned</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 14 (natural armor)</li>
+				<li><strong>Hit Points</strong> 7 (2d4 + 2)</li>
+				<li><strong>Speed</strong> 0 ft., fly 30 ft. (hover)</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>1 (-5)</td><td>16 (+3)</td><td>13 (+1)</td><td>3 (-4)</td><td>15 (+2)</td><td>1 (-5)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Skills</strong> Perception +6</li>
+				<li><strong>Damage Immunities</strong> poison</li>
+				<li><strong>Condition Immunities</strong> charmed, exhaustion, frightened, paralyzed, petrified, poisoned</li>
+				<li><strong>Senses</strong> darkvision 60 ft., passive Perception 16</li>
+				<li><strong>Languages</strong> understands the languages of its creator but can’t speak</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 0 (0 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Flyby.</em></strong> The observer doesn’t provoke opportunity attacks when it flies out of an enemy’s reach.</li>
+				<li><strong><em>Telepathic Bond.</em></strong> While the observer is within 1 mile of its creator, it can magically convey what it sees to its creator, and the two can communicate telepathically.</li>
+				<li><strong><em>Unusual Nature.</em></strong> The observer doesn’t need air, food, drink, or sleep.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Shriek.</em></strong> Until the start of its next turn or until it drops to 0 hit points, the observer emits a mechanical shriek that can be heard within 300 feet.</li>
+			</ul>
+			<p><em>Source: Keys From The Golden Vault, p. 85</em></p>
+		</description>
+		<setters>
+			<set name="size">Tiny</set>
+			<set name="type">Construct</set>
+			<set name="alignment">Unaligned</set>
+			<set name="ac">14 (natural armor)</set>
+			<set name="hp">7 (2d4 + 2)</set>
+			<set name="speed">0 ft., fly 30 ft. (hover)</set>
+			<set name="strength">1</set>
+			<set name="dexterity">16</set>
+			<set name="constitution">13</set>
+			<set name="intelligence">3</set>
+			<set name="wisdom">15</set>
+			<set name="charisma">1</set>
+			<set name="skills">Perception +6</set>
+			<set name="immunities">poison</set>
+			<set name="conditionImmunities">charmed, exhaustion, frightened, paralyzed, petrified, poisoned</set>
+			<set name="senses">darkvision 60 ft., passive Perception 16</set>
+			<set name="languages">understands the languages of its creator but can’t speak</set>
+			<set name="challenge">0</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Fragment of Krokulmar" type="Information" source="Keys From The Golden Vault" id="ID_WOTC_KFTGV_INFORMATION_FRAGMENT_OF_KROKULMAR_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Tiny Aberration, Chaotic Evil</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 13</li>
+				<li><strong>Hit Points</strong> 10 (3d4 + 3)</li>
+				<li><strong>Speed</strong> 0 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>4 (-3)</td><td>16 (+3)</td><td>12 (+1)</td><td>16 (+3)</td><td>16 (+3)</td><td>16 (+3)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Skills</strong> Arcana +7, History +7, Persuasion +7, Stealth +7</li>
+				<li><strong>Damage Immunities</strong> psychic</li>
+				<li><strong>Senses</strong> darkvision 60 ft., passive Perception 13</li>
+				<li><strong>Languages</strong> Deep Speech, telepathy 60 ft.</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 0 (10 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Psionic Revitalization.</em></strong> One creature in the fragment’s space that has 0 hit points regains 10 hit points, and each creature within 10 feet of it takes 3 (1d6) psychic damage.</li>
+				<li><strong><em>Squirming Dodge.</em></strong> Until the start of the fragment’s next turn, attack rolls against the fragment have disadvantage, and the fragment makes saving throws with advantage.</li>
+			</ul>
+			<p><em>Source: Keys From The Golden Vault, p. 53</em></p>
+		</description>
+		<setters>
+			<set name="size">Tiny</set>
+			<set name="type">Aberration</set>
+			<set name="alignment">Chaotic Evil</set>
+			<set name="ac">13</set>
+			<set name="hp">10 (3d4 + 3)</set>
+			<set name="speed">0 ft.</set>
+			<set name="strength">4</set>
+			<set name="dexterity">16</set>
+			<set name="constitution">12</set>
+			<set name="intelligence">16</set>
+			<set name="wisdom">16</set>
+			<set name="charisma">16</set>
+			<set name="skills">Arcana +7, History +7, Persuasion +7, Stealth +7</set>
+			<set name="immunities">psychic</set>
+			<set name="senses">darkvision 60 ft., passive Perception 13</set>
+			<set name="languages">Deep Speech, telepathy 60 ft.</set>
+			<set name="challenge">0</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Markos Delphi" type="Information" source="Keys From The Golden Vault" id="ID_WOTC_KFTGV_INFORMATION_MARKOS_DELPHI_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium Humanoid (Human, Warlock), Chaotic Neutral</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 12 (15 with mage armor)</li>
+				<li><strong>Hit Points</strong> 44 (8d8 + 8)</li>
+				<li><strong>Speed</strong> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>8 (-1)</td><td>15 (+2)</td><td>12 (+1)</td><td>17 (+3)</td><td>13 (+1)</td><td>16 (+3)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Saving Throws</strong> Wis +3, Cha +5</li>
+				<li><strong>Skills</strong> Arcana +7, History +7, Perception +3</li>
+				<li><strong>Damage Immunities</strong> psychic</li>
+				<li><strong>Senses</strong> darkvision 60 ft., passive Perception 13</li>
+				<li><strong>Languages</strong> Common, Celestial, Deep Speech</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 3 (700 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> Markos makes two Ceremonial Blade attacks, two Psychic Orb attacks, or one of each.</li>
+				<li><strong><em>Ceremonial Blade.</em></strong> <em>Melee Weapon Attack:</em> +4 to hit, reach 5 ft., one target. <em>Hit:</em> 5 (1d6 + 2) piercing damage plus 3 (1d6) poison damage. If the target is a creature, it must succeed on a DC 13 Constitution saving throw or be poisoned for 1 minute. The target repeats the save at the end of each of its turns, ending the effect on a success.</li>
+				<li><strong><em>Psychic Orb.</em></strong> <em>Ranged Spell Attack:</em> +5 to hit, range 60 ft., one creature. <em>Hit:</em> 10 (2d6 + 3) psychic damage.</li>
+				<li><strong><em>Spellcasting.</em></strong> Markos casts one of the following spells, requiring no material components and using Charisma as the spellcasting ability (spell save DC 13):</li>
+				<li style="margin-left:1em">1/day each: <em>arms of Hadar, charm person, mage armor</em></li>
+			</ul>
+			<h4 style="margin-top:10px">Bonus Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Swap Space.</em></strong> One Medium or Small creature Markos can see within 30 feet must succeed on a DC 13 Constitution saving throw or teleport with any equipment it is wearing or carrying, exchanging positions with Markos.</li>
+			</ul>
+			<p><em>Source: Keys From The Golden Vault, p. 53</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">Humanoid (Human, Warlock)</set>
+			<set name="alignment">Chaotic Neutral</set>
+			<set name="ac">12 (15 with mage armor)</set>
+			<set name="hp">44 (8d8 + 8)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">8</set>
+			<set name="dexterity">15</set>
+			<set name="constitution">12</set>
+			<set name="intelligence">17</set>
+			<set name="wisdom">13</set>
+			<set name="charisma">16</set>
+			<set name="saves">Wis +3, Cha +5</set>
+			<set name="skills">Arcana +7, History +7, Perception +3</set>
+			<set name="immunities">psychic</set>
+			<set name="senses">darkvision 60 ft., passive Perception 13</set>
+			<set name="languages">Common, Celestial, Deep Speech</set>
+			<set name="challenge">3</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Prisoner 13" type="Information" source="Keys From The Golden Vault" id="ID_WOTC_KFTGV_INFORMATION_PRISONER_13_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium Humanoid (Owarf, Monk), Neutral Evil</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 17 (Mountain Tattoo)</li>
+				<li><strong>Hit Points</strong> 102 (12d8 + 48)</li>
+				<li><strong>Speed</strong> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>15 (+2)</td><td>17 (+3)</td><td>18 (+4)</td><td>16 (+3)</td><td>14 (+2)</td><td>16 (+3)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Saving Throws</strong> Con +7, Wis +5</li>
+				<li><strong>Skills</strong> Athletics +5, Deception +9, Insight +5, Perception +5, Stealth +6</li>
+				<li><strong>Damage Resistances</strong> poison</li>
+				<li><strong>Damage Immunities</strong> psychic</li>
+				<li><strong>Condition Immunities</strong> charmed</li>
+				<li><strong>Senses</strong> darkvision 60 ft., passive Perception 15</li>
+				<li><strong>Languages</strong> Common, Dwarvish, Elvish, thieves’ cant, Undercommon</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 5 (1,800 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +3</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Antimagic Susceptibility.</em></strong> In an area of antimagic, Prisoner 13’s tattoos and reactions don’t function, her AC becomes 13, she loses her immunity to psychic damage and the charmed condition, and her Tattooed Strike becomes a melee attack that deals 7 (1d8 + 3) bludgeoning damage on a hit.</li>
+				<li><strong><em>Mind link Tattoos.</em></strong> Prisoner 13 has telepathic links with dozens of agents and can communicate telepathically with each one while they are both on the same plane of existence.</li>
+				<li><strong><em>Mountain Tattoo.</em></strong> Prisoner 13’s AC includes her Constitution modifier.</li>
+				<li><strong><em>Shroud Tattoo.</em></strong> Prisoner 13 can’t be targeted by divination spells or any feature that would read her thoughts, and she can’t be perceived through magical scrying sensors. She can’t be contacted telepathically unless she allows it.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> Prisoner 13 makes two Tattooed Strike attacks.</li>
+				<li><strong><em>Tattooed Strike.</em></strong> <em>Melee or Ranged Weapon Attack:</em> +6 to hit, reach 5 ft. or range 60 ft., one target. <em>Hit:</em> 12 (2d8 + 3) force damage.</li>
+				<li><strong><em>Firestorm Tattoo (Recharge 5–6).</em></strong> Flame erupts from the tattoo across Prisoner 13’s back. Each other creature within 20 feet makes a DC 15 Dexterity saving throw. On a failure, it takes 13 (3d8) fire damage and is knocked prone. On a success, it takes half the damage only.</li>
+				<li><strong><em>River Tattoo.</em></strong> Prisoner 13 magically ends any effects causing the grappled or restrained condition on herself and slips out of any nonmagical restraints.</li>
+			</ul>
+			<h4 style="margin-top:10px">Reactions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Readiness.</em></strong> When a creature Prisoner 13 can see within 60 feet ends its turn, Prisoner 13 makes one Tattooed Strike attack or uses River Tattoo. She can then move up to her speed without provoking opportunity attacks.</li>
+			</ul>
+			<p><em>Source: Keys From The Golden Vault, p. 68</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">Humanoid (Owarf, Monk)</set>
+			<set name="alignment">Neutral Evil</set>
+			<set name="ac">17 (Mountain Tattoo)</set>
+			<set name="hp">102 (12d8 + 48)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">15</set>
+			<set name="dexterity">17</set>
+			<set name="constitution">18</set>
+			<set name="intelligence">16</set>
+			<set name="wisdom">14</set>
+			<set name="charisma">16</set>
+			<set name="saves">Con +7, Wis +5</set>
+			<set name="skills">Athletics +5, Deception +9, Insight +5, Perception +5, Stealth +6</set>
+			<set name="resistances">poison</set>
+			<set name="immunities">psychic</set>
+			<set name="conditionImmunities">charmed</set>
+			<set name="senses">darkvision 60 ft., passive Perception 15</set>
+			<set name="languages">Common, Dwarvish, Elvish, thieves’ cant, Undercommon</set>
+			<set name="challenge">5</set>
+			<set name="proficiency">3</set>
+		</setters>
+	</element>
+
+	<element name="Sythian Skalderang" type="Information" source="Keys From The Golden Vault" id="ID_WOTC_KFTGV_INFORMATION_SYTHIAN_SKALDERANG_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium Humanoid (Bard, Tiefling), Chaotic Evil</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 15 (Graz’zt’s Gift)</li>
+				<li><strong>Hit Points</strong> 99 (18d8 + 18)</li>
+				<li><strong>Speed</strong> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>10 (+0)</td><td>15 (+2)</td><td>13 (+1)</td><td>14 (+2)</td><td>11 (+0)</td><td>16 (+3)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Saving Throws</strong> Dex +5, Wis +3</li>
+				<li><strong>Skills</strong> Arcana +5, Deception +6, Performance +6</li>
+				<li><strong>Damage Resistances</strong> fire</li>
+				<li><strong>Senses</strong> darkvision 60 ft., passive Perception 10</li>
+				<li><strong>Languages</strong> Abyssal, Common</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 7 (2,900 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +3</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Fear of Frogs and Toads.</em></strong> Sythian is frightened while he is within 20 feet of a frog or a toad (of any size) that he can see.</li>
+				<li><strong><em>Graz’zt’s Gift.</em></strong> Sythian’s AC includes his Charisma modifier.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> Sythian makes two Poisoned Shortsword or Poisoned Dart attacks and uses Whispers of Azzagrat.</li>
+				<li><strong><em>Poisoned Shortsword.</em></strong> <em>Melee Weapon Attack:</em> +5 to hit, reach 5 ft., one target. <em>Hit:</em> 5 (1d6 + 2) piercing damage plus 5 (1d10) poison damage.</li>
+				<li><strong><em>Poisoned Dart.</em></strong> <em>Ranged Weapon Attack:</em> +5 to hit, range 20/60 ft., one target. <em>Hit:</em> 4 (1d4 + 2) piercing damage plus 5 (1d10) poison damage.</li>
+				<li><strong><em>Spellcasting.</em></strong> Sythian casts one of the following spells, using Charisma as the spellcasting ability (spell save DC 14):</li>
+				<li style="margin-left:1em">At will: <em>mage hand, prestidigitation</em></li>
+				<li style="margin-left:1em">1/day each: <em>charm person, faerie fire, unseen servant</em></li>
+				<li><strong><em>Whispers of Azzagrat.</em></strong> Each creature in a 15-foot cube originating from Sythian makes a DC 14 Wisdom saving throw. On a failure, it takes 18 (4d8) psychic damage and is incapacitated until the end of its next turn. On a success, it takes half the damage only.</li>
+			</ul>
+			<h4 style="margin-top:10px">Reactions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Fiendish Rebuke (3/Day).</em></strong> Right after a creature within 5 feet hits Sythian with an attack roll, it makes a DC 14 Constitution saving throw, taking 14 (4d6) fire damage on a failure, or half as much damage on a success.</li>
+			</ul>
+			<p><em>Source: Keys From The Golden Vault, p. 117</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">Humanoid (Bard, Tiefling)</set>
+			<set name="alignment">Chaotic Evil</set>
+			<set name="ac">15 (Graz’zt’s Gift)</set>
+			<set name="hp">99 (18d8 + 18)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">10</set>
+			<set name="dexterity">15</set>
+			<set name="constitution">13</set>
+			<set name="intelligence">14</set>
+			<set name="wisdom">11</set>
+			<set name="charisma">16</set>
+			<set name="saves">Dex +5, Wis +3</set>
+			<set name="skills">Arcana +5, Deception +6, Performance +6</set>
+			<set name="resistances">fire</set>
+			<set name="senses">darkvision 60 ft., passive Perception 10</set>
+			<set name="languages">Abyssal, Common</set>
+			<set name="challenge">7</set>
+			<set name="proficiency">3</set>
+		</setters>
+	</element>
+
+	<element name="Tixie Tockworth" type="Information" source="Keys From The Golden Vault" id="ID_WOTC_KFTGV_INFORMATION_TIXIE_TOCKWORTH_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Small Humanoid (Gnome), Chaotic Evil</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 17 (natural armor, shield)</li>
+				<li><strong>Hit Points</strong> 75 (10d6 + 40)</li>
+				<li><strong>Speed</strong> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>16 (+3)</td><td>13 (+1)</td><td>18 (+4)</td><td>17 (+3)</td><td>9 (-1)</td><td>10 (+0)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Saving Throws</strong> Int +6, Wis +2</li>
+				<li><strong>Skills</strong> Arcana +9, Perception +2</li>
+				<li><strong>Senses</strong> truesight 60 ft., passive Perception 12</li>
+				<li><strong>Languages</strong> Common, Gnomish, Terran, Undercommon</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 7 (2,900 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +3</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Force Field.</em></strong> A magical force field with 15 hit points surrounds the force field and regains all its hit points at the start of each of her turns. It ceases to function if she drops to 0 hit points. Damage she takes is subtracted from the field’s hit points first. Each time the field regains hit points, the grappled, restrained, and stunned conditions end on her.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> Tockworth makes three Shortsword or Lightning Discharge attacks.</li>
+				<li><strong><em>Shortsword.</em></strong> <em>Melee Weapon Attack:</em> +6 to hit, reach 5 ft., one target. <em>Hit:</em> 6 (1d6 + 3) piercing damage plus 10 (3d6) force damage.</li>
+				<li><strong><em>Lightning Discharge.</em></strong> <em>Ranged Spell Attack:</em> +6 to hit, range60 ft., one creature. <em>Hit:</em> 16 (3d10) lightning damage.</li>
+				<li><strong><em>Spellcasting.</em></strong> Tockworth casts one of the following spells, requiring no material components and using Intelligence as the spellcasting ability (spell save DC 14):</li>
+				<li style="margin-left:1em">At will: <em>nondetection (self only)</em></li>
+				<li style="margin-left:1em">2/day: <em>dimension door</em></li>
+				<li style="margin-left:1em">1/day each: <em>blindness/deafness, blur</em></li>
+			</ul>
+			<h4 style="margin-top:10px">Bonus Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Scalding Steam (Recharge 5–6).</em></strong> Each creature in a 15-foot cone makes a DC 15 Dexterity saving throw, taking 10 (3d6) fire damage on a failure, or half as much damage on a success.</li>
+			</ul>
+			<p><em>Source: Keys From The Golden Vault, p. 85</em></p>
+		</description>
+		<setters>
+			<set name="size">Small</set>
+			<set name="type">Humanoid (Gnome)</set>
+			<set name="alignment">Chaotic Evil</set>
+			<set name="ac">17 (natural armor, shield)</set>
+			<set name="hp">75 (10d6 + 40)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">16</set>
+			<set name="dexterity">13</set>
+			<set name="constitution">18</set>
+			<set name="intelligence">17</set>
+			<set name="wisdom">9</set>
+			<set name="charisma">10</set>
+			<set name="saves">Int +6, Wis +2</set>
+			<set name="skills">Arcana +9, Perception +2</set>
+			<set name="senses">truesight 60 ft., passive Perception 12</set>
+			<set name="languages">Common, Gnomish, Terran, Undercommon</set>
+			<set name="challenge">7</set>
+			<set name="proficiency">3</set>
+		</setters>
+	</element>
+</elements>

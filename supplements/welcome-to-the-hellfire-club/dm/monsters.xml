@@ -1,0 +1,745 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Monsters</name>
+		<description>Stat blocks from Stranger Things: Welcome to the Hellfire Club.</description>
+		<update version="0.0.1">
+			<file name="monsters.xml" url="https://raw.githubusercontent.com/XplosiveP3nguin/DnD-Build-Content-Repo/master/supplements/welcome-to-the-hellfire-club/dm/monsters.xml" />
+		</update>
+	</info>
+
+	<element name="Cultist of Demogorgon" type="Information" source="Stranger Things: Welcome to the Hellfire Club" id="ID_STHC_INFORMATION_CULTIST_OF_DEMOGORGON_STATBLOCK">
+		<description>
+			<h4 style="margin-top:0px" />
+			<p style="margin-bottom:5px"><i>Medium or Small Humanoid, Chaotic Evil</i></p>
+			<ul class="unstyled mb">
+				<li style="margin-bottom:-1em"><b>AC</b> 12</li>
+				<li style="text-align:right; margin-top:-1em"><b>Initiative</b> +2 (12)</li>
+				<li><b>HP</b> 9 (2d8)</li>
+				<li><b>Speed</b> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:2px;margin-bottom:10px">
+				<tr style="font-size:8px"><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td></tr>
+				<tr><td><b>STR</b></td><td>11</td><td>+0</td><td>+0</td><td><b>DEX</b></td><td>14</td><td>+2</td><td>+2</td><td><b>CON</b></td><td>10</td><td>+0</td><td>+0</td></tr>
+				<tr><td><b>INT</b></td><td>10</td><td>+0</td><td>+0</td><td><b>WIS</b></td><td>11</td><td>+0</td><td>+2</td><td><b>CHA</b></td><td>10</td><td>+0</td><td>+0</td></tr>
+			</table>
+			<ul class="unstyled mb">
+				<li><b>Skills</b> Deception +2, Religion +2</li>
+				<li><b>Senses</b> Passive Perception 10</li>
+				<li><b>Languages</b> Common</li>
+				<li><b>CR</b> 1/8 (XP 25; PB +2)</li>
+			</ul>
+			<h4 style="margin-top:5px">Actions</h4>
+				<p><b><i>Ritual Sickle.</i></b> <i>Melee Attack Roll:</i> +4, reach 5 ft. <i>Hit:</i> 4 (1d4 + 2) Slashing damage plus 1 Necrotic damage.</p>
+			<p><i>Source: Stranger Things: Welcome to the Hellfire Club, p. stat blocks</i></p>
+		</description>
+		<setters>
+			<set name="size">Medium or Small</set>
+			<set name="type">Humanoid</set>
+			<set name="alignment">Chaotic Evil</set>
+			<set name="ac">12</set>
+			<set name="initiative">+2</set>
+			<set name="hp">9 (2d8)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">11</set>
+			<set name="dexterity">14</set>
+			<set name="constitution">10</set>
+			<set name="intelligence">10</set>
+			<set name="wisdom">11</set>
+			<set name="charisma">10</set>
+			<set name="saves">Wis +2</set>
+			<set name="skills">Deception +2, Religion +2</set>
+			<set name="senses">Passive Perception 10</set>
+			<set name="languages">Common</set>
+			<set name="challenge">1/8</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Corrupted Rat" type="Information" source="Stranger Things: Welcome to the Hellfire Club" id="ID_STHC_INFORMATION_CORRUPTED_RAT_STATBLOCK">
+		<description>
+			<h4 style="margin-top:0px" />
+			<p style="margin-bottom:5px"><i>Tiny Monstrosity, Unaligned</i></p>
+			<ul class="unstyled mb">
+				<li style="margin-bottom:-1em"><b>AC</b> 10</li>
+				<li style="text-align:right; margin-top:-1em"><b>Initiative</b> +0 (10)</li>
+				<li><b>HP</b> 1 (1d4 – 1)</li>
+				<li><b>Speed</b> 20 ft., Climb 20 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:2px;margin-bottom:10px">
+				<tr style="font-size:8px"><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td></tr>
+				<tr><td><b>STR</b></td><td>2</td><td>−4</td><td>−4</td><td><b>DEX</b></td><td>11</td><td>+0</td><td>+0</td><td><b>CON</b></td><td>9</td><td>−1</td><td>−1</td></tr>
+				<tr><td><b>INT</b></td><td>2</td><td>−4</td><td>−4</td><td><b>WIS</b></td><td>11</td><td>+0</td><td>+0</td><td><b>CHA</b></td><td>4</td><td>−3</td><td>−3</td></tr>
+			</table>
+			<ul class="unstyled mb">
+				<li><b>Skills</b> Perception +2, Stealth +2</li>
+				<li><b>Senses</b> Darkvision 30 ft.; Passive Perception 11</li>
+				<li><b>Languages</b> None</li>
+				<li><b>CR</b> 0 (XP 10; PB +2)</li>
+			</ul>
+			<h4 style="margin-top:5px">Traits</h4>
+				<p><b><i>Agile.</i></b> The rat doesn’t provoke Opportunity Attacks when it moves out of an enemy’s reach.</p>
+				<p><b><i>Death Burst.</i></b> The rat explodes when it dies. <i>Constitution Saving Throw:</i> DC 9, each creature in a 5-foot Emanation originating from the rat. <i>Failure:</i> 1 Acid damage.</p>
+			<h4 style="margin-top:5px">Actions</h4>
+				<p><b><i>Bite.</i></b> <i>Melee Attack Roll:</i> +2, reach 5 ft. <i>Hit:</i> 1 Piercing damage.</p>
+			<p><i>Source: Stranger Things: Welcome to the Hellfire Club, p. stat blocks</i></p>
+		</description>
+		<setters>
+			<set name="size">Tiny</set>
+			<set name="type">Monstrosity</set>
+			<set name="alignment">Unaligned</set>
+			<set name="ac">10</set>
+			<set name="initiative">+0</set>
+			<set name="hp">1 (1d4 - 1)</set>
+			<set name="speed">20 ft., Climb 20 ft.</set>
+			<set name="strength">2</set>
+			<set name="dexterity">11</set>
+			<set name="constitution">9</set>
+			<set name="intelligence">2</set>
+			<set name="wisdom">11</set>
+			<set name="charisma">4</set>
+			<set name="skills">Perception +2, Stealth +2</set>
+			<set name="senses">Darkvision 30 ft.; Passive Perception 11</set>
+			<set name="languages">None</set>
+			<set name="challenge">0</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Dardew" type="Information" source="Stranger Things: Welcome to the Hellfire Club" id="ID_STHC_INFORMATION_DARDEW_STATBLOCK">
+		<description>
+			<h4 style="margin-top:0px" />
+			<p style="margin-bottom:5px"><i>Medium Fiend, Chaotic Neutral</i></p>
+			<ul class="unstyled mb">
+				<li style="margin-bottom:-1em"><b>AC</b> 19</li>
+				<li style="text-align:right; margin-top:-1em"><b>Initiative</b> +4 (14)</li>
+				<li><b>HP</b> 105 (14d8 + 42)</li>
+				<li><b>Speed</b> 30 ft., Fly 60 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:2px;margin-bottom:10px">
+				<tr style="font-size:8px"><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td></tr>
+				<tr><td><b>STR</b></td><td>18</td><td>+4</td><td>+4</td><td><b>DEX</b></td><td>18</td><td>+4</td><td>+4</td><td><b>CON</b></td><td>16</td><td>+3</td><td>+3</td></tr>
+				<tr><td><b>INT</b></td><td>14</td><td>+2</td><td>+5</td><td><b>WIS</b></td><td>12</td><td>+1</td><td>+1</td><td><b>CHA</b></td><td>16</td><td>+3</td><td>+6</td></tr>
+			</table>
+			<ul class="unstyled mb">
+				<li><b>Skills</b> Deception +6, Perception +4, Performance +9</li>
+				<li><b>Resistances</b> Cold, Fire, Lightning, Poison</li>
+				<li><b>Immunities</b> Poisoned</li>
+				<li><b>Senses</b> Darkvision 120 ft.; Passive Perception 14</li>
+				<li><b>Languages</b> Abyssal, Common, Infernal</li>
+				<li><b>CR</b> 5 (XP 1,800; PB +3)</li>
+			</ul>
+			<h4 style="margin-top:5px">Actions</h4>
+				<p><b><i>Multiattack.</i></b> Dardew makes two attacks, using Fiery Claw or Power Chord in any combination.</p>
+				<p><b><i>Fiery Claw.</i></b> <i>Melee Attack Roll:</i> +7, reach 5 ft. <i>Hit:</i> 8 (1d8 + 4) Slashing damage plus 7 (2d6) Fire damage.</p>
+				<p><b><i>Power Chord.</i></b> <i>Constitution Saving Throw:</i> DC 14, one creature Dardew can see within 120 feet. <i>Failure:</i> 13 (3d6 + 3) Thunder damage.</p>
+			<h4 style="margin-top:5px">Bonus Actions</h4>
+				<p><b><i>Silver Tongue.</i></b> <i>Charisma Saving Throw:</i> DC 14, one creature Dardew can see within 60 feet. <i>Failure:</i> The target has the Charmed condition until the start of Dardew’s next turn.</p>
+			<p><i>Source: Stranger Things: Welcome to the Hellfire Club, p. stat blocks</i></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">Fiend</set>
+			<set name="alignment">Chaotic Neutral</set>
+			<set name="ac">19</set>
+			<set name="initiative">+4</set>
+			<set name="hp">105 (14d8 + 42)</set>
+			<set name="speed">30 ft., Fly 60 ft.</set>
+			<set name="strength">18</set>
+			<set name="dexterity">18</set>
+			<set name="constitution">16</set>
+			<set name="intelligence">14</set>
+			<set name="wisdom">12</set>
+			<set name="charisma">16</set>
+			<set name="saves">Int +5, Cha +6</set>
+			<set name="skills">Deception +6, Perception +4, Performance +9</set>
+			<set name="resistances">Cold, Fire, Lightning, Poison</set>
+			<set name="immunities">Poisoned</set>
+			<set name="senses">Darkvision 120 ft.; Passive Perception 14</set>
+			<set name="languages">Abyssal, Common, Infernal</set>
+			<set name="challenge">5</set>
+			<set name="proficiency">3</set>
+		</setters>
+	</element>
+
+	<element name="Demobat" type="Information" source="Stranger Things: Welcome to the Hellfire Club" id="ID_STHC_INFORMATION_DEMOBAT_STATBLOCK">
+		<description>
+			<h4 style="margin-top:0px" />
+			<p style="margin-bottom:5px"><i>Tiny Fiend (Demon), Chaotic Evil</i></p>
+			<ul class="unstyled mb">
+				<li style="margin-bottom:-1em"><b>AC</b> 13</li>
+				<li style="text-align:right; margin-top:-1em"><b>Initiative</b> +3 (13)</li>
+				<li><b>HP</b> 21 (6d4 + 6)</li>
+				<li><b>Speed</b> 10 ft., Fly 40 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:2px;margin-bottom:10px">
+				<tr style="font-size:8px"><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td></tr>
+				<tr><td><b>STR</b></td><td>4</td><td>−3</td><td>−3</td><td><b>DEX</b></td><td>16</td><td>+3</td><td>+3</td><td><b>CON</b></td><td>12</td><td>+1</td><td>+1</td></tr>
+				<tr><td><b>INT</b></td><td>2</td><td>−4</td><td>−4</td><td><b>WIS</b></td><td>10</td><td>+0</td><td>+0</td><td><b>CHA</b></td><td>6</td><td>−2</td><td>−2</td></tr>
+			</table>
+			<ul class="unstyled mb">
+				<li><b>Resistances</b> Cold, Lightning</li>
+				<li><b>Immunities</b> Poison; Poisoned</li>
+				<li><b>Senses</b> Blindsight 60 ft.; Passive Perception 10</li>
+				<li><b>Languages</b> None</li>
+				<li><b>CR</b> 1/2 (XP 100; PB +2)</li>
+			</ul>
+			<h4 style="margin-top:5px">Actions</h4>
+				<p><b><i>Bite.</i></b> <i>Melee Attack Roll:</i> +5 (with Advantage if the target is Grappled by a Demobat), reach 5 ft. <i>Hit:</i> 10 (2d6 + 3) Piercing damage.</p>
+				<p><b><i>Tentacles.</i></b> <i>Melee Attack Roll:</i> +5, reach 5 ft. <i>Hit:</i> 7 (1d8 + 3) Slashing damage. If the target is a Medium or smaller creature, it has the Grappled condition (escape DC 13) from all four tentacles.</p>
+			<p><i>Source: Stranger Things: Welcome to the Hellfire Club, p. stat blocks</i></p>
+		</description>
+		<setters>
+			<set name="size">Tiny</set>
+			<set name="type">Fiend (Demon)</set>
+			<set name="alignment">Chaotic Evil</set>
+			<set name="ac">13</set>
+			<set name="initiative">+3</set>
+			<set name="hp">21 (6d4 + 6)</set>
+			<set name="speed">10 ft., Fly 40 ft.</set>
+			<set name="strength">4</set>
+			<set name="dexterity">16</set>
+			<set name="constitution">12</set>
+			<set name="intelligence">2</set>
+			<set name="wisdom">10</set>
+			<set name="charisma">6</set>
+			<set name="resistances">Cold, Lightning</set>
+			<set name="immunities">Poison; Poisoned</set>
+			<set name="senses">Blindsight 60 ft.; Passive Perception 10</set>
+			<set name="languages">None</set>
+			<set name="challenge">1/2</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Demodog" type="Information" source="Stranger Things: Welcome to the Hellfire Club" id="ID_STHC_INFORMATION_DEMODOG_STATBLOCK">
+		<description>
+			<h4 style="margin-top:0px" />
+			<p style="margin-bottom:5px"><i>Small Fiend (Demon), Chaotic Evil</i></p>
+			<ul class="unstyled mb">
+				<li style="margin-bottom:-1em"><b>AC</b> 14</li>
+				<li style="text-align:right; margin-top:-1em"><b>Initiative</b> +2 (12)</li>
+				<li><b>HP</b> 27 (6d6 + 6)</li>
+				<li><b>Speed</b> 50 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:2px;margin-bottom:10px">
+				<tr style="font-size:8px"><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td></tr>
+				<tr><td><b>STR</b></td><td>16</td><td>+3</td><td>+3</td><td><b>DEX</b></td><td>15</td><td>+2</td><td>+2</td><td><b>CON</b></td><td>12</td><td>+1</td><td>+1</td></tr>
+				<tr><td><b>INT</b></td><td>6</td><td>−2</td><td>−2</td><td><b>WIS</b></td><td>12</td><td>+1</td><td>+1</td><td><b>CHA</b></td><td>6</td><td>−2</td><td>−2</td></tr>
+			</table>
+			<ul class="unstyled mb">
+				<li><b>Skills</b> Stealth +4</li>
+				<li><b>Resistances</b> Cold, Lightning</li>
+				<li><b>Immunities</b> Poison; Poisoned</li>
+				<li><b>Senses</b> Blindsight 60 ft.; Passive Perception 11</li>
+				<li><b>Languages</b> None</li>
+				<li><b>CR</b> 1 (XP 200; PB +2)</li>
+			</ul>
+			<h4 style="margin-top:5px">Traits</h4>
+				<p><b><i>Pack Tactics.</i></b> The demodog has Advantage on an attack roll against a creature if at least one of its allies is within 5 feet of the creature and the ally doesn’t have the Incapacitated condition.</p>
+			<h4 style="margin-top:5px">Actions</h4>
+				<p><b><i>Bite.</i></b> <i>Melee Attack Roll:</i> +5, reach 5 ft. <i>Hit:</i> 8 (1d10 + 3) Piercing damage. If the target is a Medium or smaller creature, it has the Prone condition.</p>
+			<p><i>Source: Stranger Things: Welcome to the Hellfire Club, p. stat blocks</i></p>
+		</description>
+		<setters>
+			<set name="size">Small</set>
+			<set name="type">Fiend (Demon)</set>
+			<set name="alignment">Chaotic Evil</set>
+			<set name="ac">14</set>
+			<set name="initiative">+2</set>
+			<set name="hp">27 (6d6 + 6)</set>
+			<set name="speed">50 ft.</set>
+			<set name="strength">16</set>
+			<set name="dexterity">15</set>
+			<set name="constitution">12</set>
+			<set name="intelligence">6</set>
+			<set name="wisdom">12</set>
+			<set name="charisma">6</set>
+			<set name="skills">Stealth +4</set>
+			<set name="resistances">Cold, Lightning</set>
+			<set name="immunities">Poison; Poisoned</set>
+			<set name="senses">Blindsight 60 ft.; Passive Perception 11</set>
+			<set name="languages">None</set>
+			<set name="challenge">1</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Demodragon" type="Information" source="Stranger Things: Welcome to the Hellfire Club" id="ID_STHC_INFORMATION_DEMODRAGON_STATBLOCK">
+		<description>
+			<h4 style="margin-top:0px" />
+			<p style="margin-bottom:5px"><i>Huge Fiend (Demon), Chaotic Evil</i></p>
+			<ul class="unstyled mb">
+				<li style="margin-bottom:-1em"><b>AC</b> 16</li>
+				<li style="text-align:right; margin-top:-1em"><b>Initiative</b> +3 (13)</li>
+				<li><b>HP</b> 102 (12d12 + 24)</li>
+				<li><b>Speed</b> 40 ft., Fly 60 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:2px;margin-bottom:10px">
+				<tr style="font-size:8px"><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td></tr>
+				<tr><td><b>STR</b></td><td>19</td><td>+4</td><td>+4</td><td><b>DEX</b></td><td>10</td><td>+0</td><td>+0</td><td><b>CON</b></td><td>15</td><td>+2</td><td>+5</td></tr>
+				<tr><td><b>INT</b></td><td>8</td><td>−1</td><td>−1</td><td><b>WIS</b></td><td>12</td><td>+1</td><td>+4</td><td><b>CHA</b></td><td>10</td><td>+0</td><td>+0</td></tr>
+			</table>
+			<ul class="unstyled mb">
+				<li><b>Resistances</b> Acid, Cold, Lightning</li>
+				<li><b>Immunities</b> Poison; Charmed, Frightened, Poisoned</li>
+				<li><b>Senses</b> Blindsight 120 ft.; Passive Perception 11</li>
+				<li><b>Languages</b> None</li>
+				<li><b>CR</b> 5 (XP 1,800; PB +3)</li>
+			</ul>
+			<h4 style="margin-top:5px">Traits</h4>
+				<p><b><i>Baleful Presence.</i></b> Sources of light in a 120-foot Emanation originating from the demodragon flicker wildly. Any nonmagical source of Bright Light there sheds Dim Light instead.</p>
+				<p><b><i>Regeneration.</i></b> The demodragon regains 10 Hit Points at the start of each of its turns if it has at least 1 Hit Point.</p>
+			<h4 style="margin-top:5px">Actions</h4>
+				<p><b><i>Multiattack.</i></b> The demodragon makes two Bite attacks.</p>
+				<p><b><i>Bite.</i></b> <i>Melee Attack Roll:</i> +7, reach 10 ft. <i>Hit:</i> 11 (2d6 + 4) Piercing damage plus 4 (1d8) Acid damage.</p>
+				<p><b><i>Acid Breath (Recharge 5–6).</i></b> <i>Dexterity Saving Throw:</i> DC 13, each creature in a 30-foot-long, 5-foot-wide Line. <i>Failure:</i> 22 (4d10) Acid damage. <i>Success:</i> Half damage.</p>
+			<p><i>Source: Stranger Things: Welcome to the Hellfire Club, p. stat blocks</i></p>
+		</description>
+		<setters>
+			<set name="size">Huge</set>
+			<set name="type">Fiend (Demon)</set>
+			<set name="alignment">Chaotic Evil</set>
+			<set name="ac">16</set>
+			<set name="initiative">+3</set>
+			<set name="hp">102 (12d12 + 24)</set>
+			<set name="speed">40 ft., Fly 60 ft.</set>
+			<set name="strength">19</set>
+			<set name="dexterity">10</set>
+			<set name="constitution">15</set>
+			<set name="intelligence">8</set>
+			<set name="wisdom">12</set>
+			<set name="charisma">10</set>
+			<set name="saves">Con +5, Wis +4</set>
+			<set name="resistances">Acid, Cold, Lightning</set>
+			<set name="immunities">Poison; Charmed, Frightened, Poisoned</set>
+			<set name="senses">Blindsight 120 ft.; Passive Perception 11</set>
+			<set name="languages">None</set>
+			<set name="challenge">5</set>
+			<set name="proficiency">3</set>
+		</setters>
+	</element>
+
+	<element name="Demogorgon Spawn" type="Information" source="Stranger Things: Welcome to the Hellfire Club" id="ID_STHC_INFORMATION_DEMOGORGON_SPAWN_STATBLOCK">
+		<description>
+			<h4 style="margin-top:0px" />
+			<p style="margin-bottom:5px"><i>Medium Fiend (Demon), Chaotic Evil</i></p>
+			<ul class="unstyled mb">
+				<li style="margin-bottom:-1em"><b>AC</b> 15</li>
+				<li style="text-align:right; margin-top:-1em"><b>Initiative</b> +2 (12)</li>
+				<li><b>HP</b> 44 (8d8 + 8)</li>
+				<li><b>Speed</b> 40 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:2px;margin-bottom:10px">
+				<tr style="font-size:8px"><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td></tr>
+				<tr><td><b>STR</b></td><td>17</td><td>+3</td><td>+3</td><td><b>DEX</b></td><td>15</td><td>+2</td><td>+2</td><td><b>CON</b></td><td>13</td><td>+1</td><td>+1</td></tr>
+				<tr><td><b>INT</b></td><td>8</td><td>−1</td><td>−1</td><td><b>WIS</b></td><td>12</td><td>+1</td><td>+1</td><td><b>CHA</b></td><td>7</td><td>−2</td><td>−2</td></tr>
+			</table>
+			<ul class="unstyled mb">
+				<li><b>Skills</b> Perception +3, Stealth +4</li>
+				<li><b>Resistances</b> Cold, Lightning</li>
+				<li><b>Immunities</b> Poison; Charmed, Frightened, Poisoned</li>
+				<li><b>Senses</b> Blindsight 60 ft.; Passive Perception 13</li>
+				<li><b>Languages</b> None</li>
+				<li><b>CR</b> 2 (XP 450; PB +2)</li>
+			</ul>
+			<h4 style="margin-top:5px">Traits</h4>
+				<p><b><i>Baleful Presence.</i></b> Sources of light in a 60-foot Emanation originating from the spawn flicker wildly. Any nonmagical source of Bright Light there sheds Dim Light instead.</p>
+				<p><b><i>Regeneration.</i></b> The spawn regains 5 Hit Points at the start of each of its turns if it has at least 1 Hit Point.</p>
+				<p><b><i>Running Leap.</i></b> With a 10-foot running start, the spawn can Long Jump up to 30 feet.</p>
+			<h4 style="margin-top:5px">Actions</h4>
+				<p><b><i>Multiattack.</i></b> The spawn makes two Claw attacks.</p>
+				<p><b><i>Claw.</i></b> <i>Melee Attack Roll:</i> +5, reach 10 ft. <i>Hit:</i> 6 (1d6 + 3) Slashing damage.</p>
+				<p><b><i>Bite.</i></b> <i>Melee Attack Roll:</i> +5, reach 5 ft. <i>Hit:</i> 5 (1d4 + 3) Piercing damage. If the target is a Medium or smaller creature, it has the Grappled condition (escape DC 13), and it has the Blinded condition while Grappled.</p>
+			<p><i>Source: Stranger Things: Welcome to the Hellfire Club, p. stat blocks</i></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">Fiend (Demon)</set>
+			<set name="alignment">Chaotic Evil</set>
+			<set name="ac">15</set>
+			<set name="initiative">+2</set>
+			<set name="hp">44 (8d8 + 8)</set>
+			<set name="speed">40 ft.</set>
+			<set name="strength">17</set>
+			<set name="dexterity">15</set>
+			<set name="constitution">13</set>
+			<set name="intelligence">8</set>
+			<set name="wisdom">12</set>
+			<set name="charisma">7</set>
+			<set name="skills">Perception +3, Stealth +4</set>
+			<set name="resistances">Cold, Lightning</set>
+			<set name="immunities">Poison; Charmed, Frightened, Poisoned</set>
+			<set name="senses">Blindsight 60 ft.; Passive Perception 13</set>
+			<set name="languages">None</set>
+			<set name="challenge">2</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Flizzlebin" type="Information" source="Stranger Things: Welcome to the Hellfire Club" id="ID_STHC_INFORMATION_FLIZZLEBIN_STATBLOCK">
+		<description>
+			<h4 style="margin-top:0px" />
+			<p style="margin-bottom:5px"><i>Small Humanoid (Gnome), Chaotic Good</i></p>
+			<ul class="unstyled mb">
+				<li style="margin-bottom:-1em"><b>AC</b> 12</li>
+				<li style="text-align:right; margin-top:-1em"><b>Initiative</b> +2 (12)</li>
+				<li><b>HP</b> 38 (7d6 + 14)</li>
+				<li><b>Speed</b> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:2px;margin-bottom:10px">
+				<tr style="font-size:8px"><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td></tr>
+				<tr><td><b>STR</b></td><td>8</td><td>−1</td><td>−1</td><td><b>DEX</b></td><td>14</td><td>+2</td><td>+2</td><td><b>CON</b></td><td>15</td><td>+2</td><td>+2</td></tr>
+				<tr><td><b>INT</b></td><td>16</td><td>+3</td><td>+3</td><td><b>WIS</b></td><td>10</td><td>+0</td><td>+0</td><td><b>CHA</b></td><td>12</td><td>+1</td><td>+1</td></tr>
+			</table>
+			<ul class="unstyled mb">
+				<li><b>Skills</b> Arcana +5, Stealth +4</li>
+				<li><b>Senses</b> Darkvision 60 ft.; Passive Perception 10</li>
+				<li><b>Languages</b> Common, Dwarvish, Gnomish</li>
+				<li><b>CR</b> 1 (XP 200; PB +2)</li>
+			</ul>
+			<h4 style="margin-top:5px">Traits</h4>
+				<p><b><i>Magic Resistance.</i></b> Flizzlebin has Advantage on saving throws against spells and other magical effects.</p>
+				<p><b><i>Ventriloquist.</i></b> Flizzlebin can make his voice come from anywhere within 1 mile of himself.</p>
+			<h4 style="margin-top:5px">Actions</h4>
+				<p><b><i>Dazzling Confetti.</i></b> <i>Melee or Ranged Attack Roll:</i> +5, reach 5 ft. or range 60 ft. <i>Hit:</i> 10 (2d6 + 3) Radiant damage.</p>
+				<p><b><i>Vanishing Trick (3/Day).</i></b> Flizzlebin has the Invisible condition for 10 minutes. This ends early when he makes an attack roll, deals damage, has the Incapacitated condition, or loses his hat.</p>
+			<h4 style="margin-top:5px">Reactions</h4>
+				<p><b><i>Distracting Glitter.</i></b> <i>Trigger:</i> Flizzlebin is hit by an attack roll. <i>Response:</i> Flizzlebin adds 2 to his AC against that attack, possibly causing it to miss.</p>
+			<p><i>Source: Stranger Things: Welcome to the Hellfire Club, p. stat blocks</i></p>
+		</description>
+		<setters>
+			<set name="size">Small</set>
+			<set name="type">Humanoid (Gnome)</set>
+			<set name="alignment">Chaotic Good</set>
+			<set name="ac">12</set>
+			<set name="initiative">+2</set>
+			<set name="hp">38 (7d6 + 14)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">8</set>
+			<set name="dexterity">14</set>
+			<set name="constitution">15</set>
+			<set name="intelligence">16</set>
+			<set name="wisdom">10</set>
+			<set name="charisma">12</set>
+			<set name="skills">Arcana +5, Stealth +4</set>
+			<set name="senses">Darkvision 60 ft.; Passive Perception 10</set>
+			<set name="languages">Common, Dwarvish, Gnomish</set>
+			<set name="challenge">1</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Giant Corrupted Rat" type="Information" source="Stranger Things: Welcome to the Hellfire Club" id="ID_STHC_INFORMATION_GIANT_CORRUPTED_RAT_STATBLOCK">
+		<description>
+			<h4 style="margin-top:0px" />
+			<p style="margin-bottom:5px"><i>Small Monstrosity, Unaligned</i></p>
+			<ul class="unstyled mb">
+				<li style="margin-bottom:-1em"><b>AC</b> 13</li>
+				<li style="text-align:right; margin-top:-1em"><b>Initiative</b> +3 (13)</li>
+				<li><b>HP</b> 18 (4d6 + 4)</li>
+				<li><b>Speed</b> 30 ft., Climb 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:2px;margin-bottom:10px">
+				<tr style="font-size:8px"><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td></tr>
+				<tr><td><b>STR</b></td><td>7</td><td>−2</td><td>−2</td><td><b>DEX</b></td><td>16</td><td>+3</td><td>+3</td><td><b>CON</b></td><td>12</td><td>+1</td><td>+1</td></tr>
+				<tr><td><b>INT</b></td><td>2</td><td>−4</td><td>−4</td><td><b>WIS</b></td><td>10</td><td>+0</td><td>+0</td><td><b>CHA</b></td><td>4</td><td>−3</td><td>−3</td></tr>
+			</table>
+			<ul class="unstyled mb">
+				<li><b>Skills</b> Perception +12, Stealth +5</li>
+				<li><b>Senses</b> Darkvision 60 ft.; Passive Perception 12</li>
+				<li><b>Languages</b> None</li>
+				<li><b>CR</b> 1/2 (XP 100; PB +2)</li>
+			</ul>
+			<h4 style="margin-top:5px">Traits</h4>
+				<p><b><i>Death Burst.</i></b> The rat explodes when it dies. <i>Constitution Saving Throw:</i> DC 11, each creature in a 5-foot Emanation originating from the rat. <i>Failure:</i> 5 (2d4) Acid damage. <i>Success:</i> Half damage.</p>
+			<h4 style="margin-top:5px">Actions</h4>
+				<p><b><i>Bite.</i></b> <i>Melee Attack Roll:</i> +5, reach 5 ft. <i>Hit:</i> 6 (1d6 + 3) Piercing damage plus 5 (2d4) Acid damage.</p>
+			<p><i>Source: Stranger Things: Welcome to the Hellfire Club, p. stat blocks</i></p>
+		</description>
+		<setters>
+			<set name="size">Small</set>
+			<set name="type">Monstrosity</set>
+			<set name="alignment">Unaligned</set>
+			<set name="ac">13</set>
+			<set name="initiative">+3</set>
+			<set name="hp">18 (4d6 + 4)</set>
+			<set name="speed">30 ft., Climb 30 ft.</set>
+			<set name="strength">7</set>
+			<set name="dexterity">16</set>
+			<set name="constitution">12</set>
+			<set name="intelligence">2</set>
+			<set name="wisdom">10</set>
+			<set name="charisma">4</set>
+			<set name="skills">Perception +12, Stealth +5</set>
+			<set name="senses">Darkvision 60 ft.; Passive Perception 12</set>
+			<set name="languages">None</set>
+			<set name="challenge">1/2</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Imp Trickster" type="Information" source="Stranger Things: Welcome to the Hellfire Club" id="ID_STHC_INFORMATION_IMP_TRICKSTER_STATBLOCK">
+		<description>
+			<h4 style="margin-top:0px" />
+			<p style="margin-bottom:5px"><i>Tiny Fiend (Devil), Lawful Evil</i></p>
+			<ul class="unstyled mb">
+				<li style="margin-bottom:-1em"><b>AC</b> 13</li>
+				<li style="text-align:right; margin-top:-1em"><b>Initiative</b> +3 (13)</li>
+				<li><b>HP</b> 21 (6d4 + 6)</li>
+				<li><b>Speed</b> 20 ft., Climb 20 ft., Fly 40 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:2px;margin-bottom:10px">
+				<tr style="font-size:8px"><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td></tr>
+				<tr><td><b>STR</b></td><td>6</td><td>−2</td><td>−2</td><td><b>DEX</b></td><td>17</td><td>+3</td><td>+3</td><td><b>CON</b></td><td>13</td><td>+1</td><td>+1</td></tr>
+				<tr><td><b>INT</b></td><td>11</td><td>+0</td><td>+0</td><td><b>WIS</b></td><td>12</td><td>+1</td><td>+1</td><td><b>CHA</b></td><td>14</td><td>+2</td><td>+2</td></tr>
+			</table>
+			<ul class="unstyled mb">
+				<li><b>Skills</b> Deception +4, Insight +3, Stealth +5</li>
+				<li><b>Resistances</b> Cold</li>
+				<li><b>Immunities</b> Fire, Poison; Poisoned</li>
+				<li><b>Senses</b> Darkvision 120 ft.; Passive Perception 11</li>
+				<li><b>Languages</b> Common, Infernal</li>
+				<li><b>CR</b> 1 (XP 200; PB +2)</li>
+			</ul>
+			<h4 style="margin-top:5px">Traits</h4>
+				<p><b><i>Magic Resistance.</i></b> The imp has Advantage on saving throws against spells and other magical effects.</p>
+			<h4 style="margin-top:5px">Actions</h4>
+				<p><b><i>Sting.</i></b> <i>Melee Attack Roll:</i> +5, reach 5 ft. <i>Hit:</i> 6 (1d6 + 3) Piercing damage plus 7 (2d6) Poison damage.</p>
+				<p><b><i>Invisibility.</i></b> The imp has the Invisible condition for 1 minute. This ends early when it makes an attack roll, deals damage, or has the Incapacitated condition.</p>
+				<p><b><i>Shape-Shift.</i></b> The imp shape-shifts to look like a rat (Speed 20 ft.), a raven (20 ft., Fly 60 ft.), or a spider (20 ft., Climb 20 ft.), or returns to its true form. Its game statistics are the same in each form apart from Speed. Equipment it is wearing or carrying isn’t transformed.</p>
+			<p><i>Source: Stranger Things: Welcome to the Hellfire Club, p. stat blocks</i></p>
+		</description>
+		<setters>
+			<set name="size">Tiny</set>
+			<set name="type">Fiend (Devil)</set>
+			<set name="alignment">Lawful Evil</set>
+			<set name="ac">13</set>
+			<set name="initiative">+3</set>
+			<set name="hp">21 (6d4 + 6)</set>
+			<set name="speed">20 ft., Climb 20 ft., Fly 40 ft.</set>
+			<set name="strength">6</set>
+			<set name="dexterity">17</set>
+			<set name="constitution">13</set>
+			<set name="intelligence">11</set>
+			<set name="wisdom">12</set>
+			<set name="charisma">14</set>
+			<set name="skills">Deception +4, Insight +3, Stealth +5</set>
+			<set name="resistances">Cold</set>
+			<set name="immunities">Fire, Poison; Poisoned</set>
+			<set name="senses">Darkvision 120 ft.; Passive Perception 11</set>
+			<set name="languages">Common, Infernal</set>
+			<set name="challenge">1</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Korex" type="Information" source="Stranger Things: Welcome to the Hellfire Club" id="ID_STHC_INFORMATION_KOREX_STATBLOCK">
+		<description>
+			<h4 style="margin-top:0px" />
+			<p style="margin-bottom:5px"><i>Medium Humanoid (Elf), Chaotic Evil</i></p>
+			<ul class="unstyled mb">
+				<li style="margin-bottom:-1em"><b>AC</b> 13</li>
+				<li style="text-align:right; margin-top:-1em"><b>Initiative</b> +3 (13)</li>
+				<li><b>HP</b> 52 (8d8 + 16)</li>
+				<li><b>Speed</b> 40 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:2px;margin-bottom:10px">
+				<tr style="font-size:8px"><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td></tr>
+				<tr><td><b>STR</b></td><td>13</td><td>+1</td><td>+1</td><td><b>DEX</b></td><td>16</td><td>+3</td><td>+3</td><td><b>CON</b></td><td>14</td><td>+2</td><td>+2</td></tr>
+				<tr><td><b>INT</b></td><td>8</td><td>−1</td><td>−1</td><td><b>WIS</b></td><td>12</td><td>+1</td><td>+1</td><td><b>CHA</b></td><td>15</td><td>+2</td><td>+2</td></tr>
+			</table>
+			<ul class="unstyled mb">
+				<li><b>Skills</b> Perception +3, Performance +4, Stealth +5</li>
+				<li><b>Immunities</b> Poison; Poisoned</li>
+				<li><b>Gear</b> Pipes of Pestilence</li>
+				<li><b>Senses</b> Darkvision 120 ft.; Passive Perception 13</li>
+				<li><b>Languages</b> Common, Elvish</li>
+				<li><b>CR</b> 2 (XP 450; PB +2)</li>
+			</ul>
+			<h4 style="margin-top:5px">Traits</h4>
+				<p><b><i>Sewer Speech.</i></b> Korex can understand Monstrosities and speak with them.</p>
+			<h4 style="margin-top:5px">Actions</h4>
+				<p><b><i>Rancid Knife.</i></b> <i>Melee Attack Roll:</i> +5, reach 5 ft. <i>Hit:</i> 8 (2d4 + 3) Piercing damage plus 7 (2d6) Poison damage, and the target has the Poisoned condition until the start of Korex’s next turn.</p>
+				<p><b><i>Entrancing Pipes.</i></b> <i>Wisdom Saving Throw:</i> DC 12, one creature Korex can see within 120 feet. <i>Failure:</i> 14 (4d6) Psychic damage, and the target has the Charmed condition until the start of Korex’s next turn. <i>Success:</i> Half damage only.</p>
+			<h4 style="margin-top:5px">Bonus Actions</h4>
+				<p><b><i>Skitter.</i></b> Korex takes the Dash or Disengage action.</p>
+			<p><i>Source: Stranger Things: Welcome to the Hellfire Club, p. stat blocks</i></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">Humanoid (Elf)</set>
+			<set name="alignment">Chaotic Evil</set>
+			<set name="ac">13</set>
+			<set name="initiative">+3</set>
+			<set name="hp">52 (8d8 + 16)</set>
+			<set name="speed">40 ft.</set>
+			<set name="strength">13</set>
+			<set name="dexterity">16</set>
+			<set name="constitution">14</set>
+			<set name="intelligence">8</set>
+			<set name="wisdom">12</set>
+			<set name="charisma">15</set>
+			<set name="skills">Perception +3, Performance +4, Stealth +5</set>
+			<set name="immunities">Poison; Poisoned</set>
+			<set name="gear">Pipes of Pestilence</set>
+			<set name="senses">Darkvision 120 ft.; Passive Perception 13</set>
+			<set name="languages">Common, Elvish</set>
+			<set name="challenge">2</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Rilly June" type="Information" source="Stranger Things: Welcome to the Hellfire Club" id="ID_STHC_INFORMATION_RILLY_JUNE_STATBLOCK">
+		<description>
+			<h4 style="margin-top:0px" />
+			<p style="margin-bottom:5px"><i>Small Humanoid (Halfling), Neutral</i></p>
+			<ul class="unstyled mb">
+				<li style="margin-bottom:-1em"><b>AC</b> 12</li>
+				<li style="text-align:right; margin-top:-1em"><b>Initiative</b> +2 (12)</li>
+				<li><b>HP</b> 13 (3d6 + 3)</li>
+				<li><b>Speed</b> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:2px;margin-bottom:10px">
+				<tr style="font-size:8px"><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td></tr>
+				<tr><td><b>STR</b></td><td>14</td><td>+2</td><td>+2</td><td><b>DEX</b></td><td>14</td><td>+2</td><td>+2</td><td><b>CON</b></td><td>13</td><td>+1</td><td>+1</td></tr>
+				<tr><td><b>INT</b></td><td>10</td><td>+0</td><td>+0</td><td><b>WIS</b></td><td>13</td><td>+1</td><td>+3</td><td><b>CHA</b></td><td>10</td><td>+0</td><td>+0</td></tr>
+			</table>
+			<ul class="unstyled mb">
+				<li><b>Skills</b> Nature +2, Perception +3, Survival +3</li>
+				<li><b>Senses</b> Passive Perception 13</li>
+				<li><b>Languages</b> Common, Halfling</li>
+				<li><b>CR</b> 1/2 (XP 100; PB +2)</li>
+			</ul>
+			<h4 style="margin-top:5px">Actions</h4>
+				<p><b><i>Multiattack.</i></b> Rilly June makes two Hayfork attacks.</p>
+				<p><b><i>Hayfork.</i></b> <i>Melee Attack Roll:</i> +4, reach 5 ft. <i>Hit:</i> 6 (1d8 + 2) Piercing damage.</p>
+				<p><b><i>G’wan, Git! (1/Day).</i></b> <i>Wisdom Saving Throw:</i> DC 11, one creature Rilly June can see within 60 feet. <i>Failure:</i> 10 (3d6) Psychic damage, and the target has the Frightened condition until the end of its next turn. <i>Success:</i> Half damage only.</p>
+			<p><i>Source: Stranger Things: Welcome to the Hellfire Club, p. stat blocks</i></p>
+		</description>
+		<setters>
+			<set name="size">Small</set>
+			<set name="type">Humanoid (Halfling)</set>
+			<set name="alignment">Neutral</set>
+			<set name="ac">12</set>
+			<set name="initiative">+2</set>
+			<set name="hp">13 (3d6 + 3)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">14</set>
+			<set name="dexterity">14</set>
+			<set name="constitution">13</set>
+			<set name="intelligence">10</set>
+			<set name="wisdom">13</set>
+			<set name="charisma">10</set>
+			<set name="saves">Wis +3</set>
+			<set name="skills">Nature +2, Perception +3, Survival +3</set>
+			<set name="senses">Passive Perception 13</set>
+			<set name="languages">Common, Halfling</set>
+			<set name="challenge">1/2</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Swarm of Corrupted Rats" type="Information" source="Stranger Things: Welcome to the Hellfire Club" id="ID_STHC_INFORMATION_SWARM_OF_CORRUPTED_RATS_STATBLOCK">
+		<description>
+			<h4 style="margin-top:0px" />
+			<p style="margin-bottom:5px"><i>Medium Swarm of Tiny Monstrosities, Unaligned</i></p>
+			<ul class="unstyled mb">
+				<li style="margin-bottom:-1em"><b>AC</b> 12</li>
+				<li style="text-align:right; margin-top:-1em"><b>Initiative</b> +2 (12)</li>
+				<li><b>HP</b> 27 (6d8)</li>
+				<li><b>Speed</b> 30 ft., Climb 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:2px;margin-bottom:10px">
+				<tr style="font-size:8px"><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td></tr>
+				<tr><td><b>STR</b></td><td>9</td><td>−1</td><td>−1</td><td><b>DEX</b></td><td>14</td><td>+2</td><td>+4</td><td><b>CON</b></td><td>10</td><td>+0</td><td>+0</td></tr>
+				<tr><td><b>INT</b></td><td>2</td><td>−4</td><td>−4</td><td><b>WIS</b></td><td>11</td><td>+0</td><td>+0</td><td><b>CHA</b></td><td>4</td><td>−3</td><td>−3</td></tr>
+			</table>
+			<ul class="unstyled mb">
+				<li><b>Resistances</b> Bludgeoning, Piercing, Slashing</li>
+				<li><b>Immunities</b> Charmed, Frightened, Grappled, Paralyzed, Petrified, Prone, Restrained, Stunned</li>
+				<li><b>Senses</b> Darkvision 30 ft.; Passive Perception 10</li>
+				<li><b>Languages</b> None</li>
+				<li><b>CR</b> 1 (XP 200; PB +2)</li>
+			</ul>
+			<h4 style="margin-top:5px">Traits</h4>
+				<p><b><i>Death Burst.</i></b> The swarm explodes when it dies. <i>Constitution Saving Throw:</i> DC 10, each creature in a 10-foot Emanation originating from the swarm. <i>Failure:</i> 5 (2d4) Acid damage. <i>Success:</i> Half damage.</p>
+				<p><b><i>Swarm.</i></b> The swarm can occupy another creature’s space and vice versa, and the swarm can move through any opening large enough for a Tiny rat. The swarm can’t regain Hit Points.</p>
+			<h4 style="margin-top:5px">Actions</h4>
+				<p><b><i>Bite.</i></b> <i>Melee Attack Roll:</i> +4, reach 5 ft. <i>Hit:</i> 7 (2d4 + 2) Piercing damage, or 4 (1d4 + 2) Piercing damage if the swarm is Bloodied.</p>
+			<p><i>Source: Stranger Things: Welcome to the Hellfire Club, p. stat blocks</i></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">Swarm of Tiny Monstrosities</set>
+			<set name="alignment">Unaligned</set>
+			<set name="ac">12</set>
+			<set name="initiative">+2</set>
+			<set name="hp">27 (6d8)</set>
+			<set name="speed">30 ft., Climb 30 ft.</set>
+			<set name="strength">9</set>
+			<set name="dexterity">14</set>
+			<set name="constitution">10</set>
+			<set name="intelligence">2</set>
+			<set name="wisdom">11</set>
+			<set name="charisma">4</set>
+			<set name="saves">Dex +4</set>
+			<set name="resistances">Bludgeoning, Piercing, Slashing</set>
+			<set name="immunities">Charmed, Frightened, Grappled, Paralyzed, Petrified, Prone, Restrained, Stunned</set>
+			<set name="senses">Darkvision 30 ft.; Passive Perception 10</set>
+			<set name="languages">None</set>
+			<set name="challenge">1</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Vine Blight Tangler" type="Information" source="Stranger Things: Welcome to the Hellfire Club" id="ID_STHC_INFORMATION_VINE_BLIGHT_TANGLER_STATBLOCK">
+		<description>
+			<h4 style="margin-top:0px" />
+			<p style="margin-bottom:5px"><i>Medium Plant, Neutral Evil</i></p>
+			<ul class="unstyled mb">
+				<li style="margin-bottom:-1em"><b>AC</b> 12</li>
+				<li style="text-align:right; margin-top:-1em"><b>Initiative</b> −1 (9)</li>
+				<li><b>HP</b> 19 (3d8 + 6)</li>
+				<li><b>Speed</b> 20 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:2px;margin-bottom:10px">
+				<tr style="font-size:8px"><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td></tr>
+				<tr><td><b>STR</b></td><td>15</td><td>+2</td><td>+2</td><td><b>DEX</b></td><td>8</td><td>−1</td><td>−1</td><td><b>CON</b></td><td>14</td><td>+2</td><td>+2</td></tr>
+				<tr><td><b>INT</b></td><td>5</td><td>−3</td><td>−3</td><td><b>WIS</b></td><td>10</td><td>+0</td><td>+0</td><td><b>CHA</b></td><td>3</td><td>−4</td><td>−4</td></tr>
+			</table>
+			<ul class="unstyled mb">
+				<li><b>Skills</b> Stealth +1</li>
+				<li><b>Immunities</b> Deafened</li>
+				<li><b>Senses</b> Blindsight 60 ft.; Passive Perception 10</li>
+				<li><b>Languages</b> Common</li>
+				<li><b>CR</b> 1/2 (XP 100; PB +2)</li>
+			</ul>
+			<h4 style="margin-top:5px">Actions</h4>
+				<p><b><i>Constricting Vine.</i></b> <i>Melee Attack Roll:</i> +4, reach 10 ft. <i>Hit:</i> 7 (1d10 + 2) Bludgeoning damage. If the target is a Large or smaller creature, it has the Grappled condition (escape DC 12) from one of three vines.</p>
+				<p><b><i>Entangling Vines (Recharge 5–6).</i></b> <i>Strength Saving Throw:</i> DC 12, each enemy in a 10-foot-radius Sphere centered on a point within 60 feet of the blight. <i>Failure:</i> The target has the Restrained condition until the start of the blight’s next turn.</p>
+			<p><i>Source: Stranger Things: Welcome to the Hellfire Club, p. stat blocks</i></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">Plant</set>
+			<set name="alignment">Neutral Evil</set>
+			<set name="ac">12</set>
+			<set name="initiative">-1</set>
+			<set name="hp">19 (3d8 + 6)</set>
+			<set name="speed">20 ft.</set>
+			<set name="strength">15</set>
+			<set name="dexterity">8</set>
+			<set name="constitution">14</set>
+			<set name="intelligence">5</set>
+			<set name="wisdom">10</set>
+			<set name="charisma">3</set>
+			<set name="skills">Stealth +1</set>
+			<set name="immunities">Deafened</set>
+			<set name="senses">Blindsight 60 ft.; Passive Perception 10</set>
+			<set name="languages">Common</set>
+			<set name="challenge">1/2</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+</elements>

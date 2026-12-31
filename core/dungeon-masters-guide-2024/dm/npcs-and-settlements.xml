@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>NPCs and Settlements</name>
+		<description>NPC, loyalty, renown, reward and settlement tables from the Dungeon Master’s Guide (2024).</description>
+		<update version="0.0.1">
+			<file name="npcs-and-settlements.xml" url="https://raw.githubusercontent.com/XplosiveP3nguin/DnD-Build-Content-Repo/master/core/dungeon-masters-guide-2024/dm/npcs-and-settlements.xml" />
+		</update>
+	</info>
+
+	<element name="NPC Names" type="Rule" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_RULE_NPC_NAMES">
+		<supports>DM Rule, NPC</supports>
+		<description>
+			<p>Roll 1d6 for the style, then 1d12 for each half of the name. <i>The styles and dice follow the book. The names are new, written for this file.</i></p>
+			<p><b>1: Common</b></p><table><thead><tr><td>1d12</td><td>Given name</td><td>Surname</td></tr></thead><tr><td>1</td><td>Aldren</td><td>Ashdown</td></tr><tr><td>2</td><td>Bessa</td><td>Barrowby</td></tr><tr><td>3</td><td>Corwin</td><td>Coldwater</td></tr><tr><td>4</td><td>Delia</td><td>Farrier</td></tr><tr><td>5</td><td>Emrys</td><td>Greyhill</td></tr><tr><td>6</td><td>Faye</td><td>Hartwell</td></tr><tr><td>7</td><td>Garrett</td><td>Longfellow</td></tr><tr><td>8</td><td>Hesta</td><td>Millbrook</td></tr><tr><td>9</td><td>Ivo</td><td>Oakhurst</td></tr><tr><td>10</td><td>Marlow</td><td>Rivers</td></tr><tr><td>11</td><td>Nerys</td><td>Thatcher</td></tr><tr><td>12</td><td>Tobin</td><td>Winterbourne</td></tr></table>
+			<p><b>2: Guttural</b></p><table><thead><tr><td>1d12</td><td>Given name</td><td>Surname</td></tr></thead><tr><td>1</td><td>Agruk</td><td>Brakkur</td></tr><tr><td>2</td><td>Bzorn</td><td>Drozhk</td></tr><tr><td>3</td><td>Druzha</td><td>Gorrhak</td></tr><tr><td>4</td><td>Ghoric</td><td>Grumvak</td></tr><tr><td>5</td><td>Hrugga</td><td>Khazrok</td></tr><tr><td>6</td><td>Jurzok</td><td>Mourgul</td></tr><tr><td>7</td><td>Korgath</td><td>Narzhug</td></tr><tr><td>8</td><td>Mograk</td><td>Rukkhan</td></tr><tr><td>9</td><td>Rhazgul</td><td>Skarvog</td></tr><tr><td>10</td><td>Skurra</td><td>Thurzak</td></tr><tr><td>11</td><td>Ughrim</td><td>Urghast</td></tr><tr><td>12</td><td>Vorzha</td><td>Zorgrim</td></tr></table>
+			<p><b>3: Lyrical</b></p><table><thead><tr><td>1d12</td><td>Given name</td><td>Surname</td></tr></thead><tr><td>1</td><td>Aelwen</td><td>Amberleaf</td></tr><tr><td>2</td><td>Caladris</td><td>Dawnwhisper</td></tr><tr><td>3</td><td>Elarion</td><td>Evenlight</td></tr><tr><td>4</td><td>Faelina</td><td>Galathiel</td></tr><tr><td>5</td><td>Ilyndra</td><td>Larksong</td></tr><tr><td>6</td><td>Laeriel</td><td>Moonpetal</td></tr><tr><td>7</td><td>Miravel</td><td>Nightbreeze</td></tr><tr><td>8</td><td>Naelith</td><td>Rainsinger</td></tr><tr><td>9</td><td>Orialis</td><td>Silmarien</td></tr><tr><td>10</td><td>Selenne</td><td>Starwillow</td></tr><tr><td>11</td><td>Thalorien</td><td>Velloria</td></tr><tr><td>12</td><td>Ysolinde</td><td>Windmere</td></tr></table>
+			<p><b>4: Monosyllabic</b></p><table><thead><tr><td>1d12</td><td>Given name</td><td>Surname</td></tr></thead><tr><td>1</td><td>Bram</td><td>Black</td></tr><tr><td>2</td><td>Cade</td><td>Brand</td></tr><tr><td>3</td><td>Drell</td><td>Crane</td></tr><tr><td>4</td><td>Fenn</td><td>Flood</td></tr><tr><td>5</td><td>Gorm</td><td>Frost</td></tr><tr><td>6</td><td>Hale</td><td>Grim</td></tr><tr><td>7</td><td>Joss</td><td>Hood</td></tr><tr><td>8</td><td>Kell</td><td>Marsh</td></tr><tr><td>9</td><td>Lorn</td><td>Quill</td></tr><tr><td>10</td><td>Pike</td><td>Steel</td></tr><tr><td>11</td><td>Rill</td><td>Thorne</td></tr><tr><td>12</td><td>Thane</td><td>Voss</td></tr></table>
+			<p><b>5: Sinister</b></p><table><thead><tr><td>1d12</td><td>Given name</td><td>Surname</td></tr></thead><tr><td>1</td><td>Belmorra</td><td>Ashgrave</td></tr><tr><td>2</td><td>Crovane</td><td>Bleakmoor</td></tr><tr><td>3</td><td>Draven</td><td>Coffinsworth</td></tr><tr><td>4</td><td>Malachar</td><td>Direthorn</td></tr><tr><td>5</td><td>Mortissa</td><td>Duskmantle</td></tr><tr><td>6</td><td>Noctis</td><td>Graves</td></tr><tr><td>7</td><td>Ravenna</td><td>Hollowheart</td></tr><tr><td>8</td><td>Sable</td><td>Nightshade</td></tr><tr><td>9</td><td>Severin</td><td>Ravencroft</td></tr><tr><td>10</td><td>Umbrel</td><td>Shroud</td></tr><tr><td>11</td><td>Vesper</td><td>Vilethorn</td></tr><tr><td>12</td><td>Zareth</td><td>Wormwood</td></tr></table>
+			<p><b>6: Whimsical</b></p><table><thead><tr><td>1d12</td><td>Given name</td><td>Surname</td></tr></thead><tr><td>1</td><td>Bibble</td><td>Applecrank</td></tr><tr><td>2</td><td>Button</td><td>Buttercup</td></tr><tr><td>3</td><td>Figgin</td><td>Crumpet</td></tr><tr><td>4</td><td>Jinks</td><td>Dandywhistle</td></tr><tr><td>5</td><td>Mopsy</td><td>Featherfoot</td></tr><tr><td>6</td><td>Nettle</td><td>Honeypot</td></tr><tr><td>7</td><td>Noodle</td><td>Muddlestone</td></tr><tr><td>8</td><td>Pip</td><td>Picklebarrel</td></tr><tr><td>9</td><td>Sprocket</td><td>Snickersnap</td></tr><tr><td>10</td><td>Tansy</td><td>Teakettle</td></tr><tr><td>11</td><td>Twill</td><td>Tumbledown</td></tr><tr><td>12</td><td>Wobbly</td><td>Wigglesworth</td></tr></table>
+			<p><i>Source: Dungeon Master’s Guide (2024), p. 85</i></p>
+		</description>
+	</element>
+
+	<element name="NPC Appearance" type="Rule" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_RULE_NPC_APPEARANCE">
+		<supports>DM Rule, NPC</supports>
+		<description>
+			<table><thead><tr><td>1d12</td><td>Feature</td></tr></thead><tr><td>1</td><td>Striking jewelry</td></tr><tr><td>2</td><td>Flamboyant, outlandish, formal or ragged clothes</td></tr><tr><td>3</td><td>An elegant mobility aid (wheelchair, brace or cane)</td></tr><tr><td>4</td><td>An obvious scar</td></tr><tr><td>5</td><td>Unusual or mismatched eyes</td></tr><tr><td>6</td><td>Tattoos or piercings</td></tr><tr><td>7</td><td>A birthmark</td></tr><tr><td>8</td><td>An unusual hair color</td></tr><tr><td>9</td><td>Bald, or braided hair or beard</td></tr><tr><td>10</td><td>A distinctive nose</td></tr><tr><td>11</td><td>A stooped or rigid posture</td></tr><tr><td>12</td><td>Exceptional beauty or ugliness</td></tr></table>
+			<p><i>Source: Dungeon Master’s Guide (2024), p. 86</i></p>
+		</description>
+	</element>
+
+	<element name="NPC Secrets" type="Rule" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_RULE_NPC_SECRETS">
+		<supports>DM Rule, NPC</supports>
+		<description>
+			<table><thead><tr><td>1d10</td><td>Secret</td></tr></thead><tr><td>1</td><td>In disguise, or hiding part of their appearance</td></tr><tr><td>2</td><td>Planning, committing or covering up a crime</td></tr><tr><td>3</td><td>Threatened with harm to themselves or their family unless they obey</td></tr><tr><td>4</td><td>Under a magical compulsion, such as <i>Geas</i> or a curse</td></tr><tr><td>5</td><td>Seriously ill or in terrible pain</td></tr><tr><td>6</td><td>Blames themselves for a death or misfortune</td></tr><tr><td>7</td><td>Nearly ruined financially</td></tr><tr><td>8</td><td>Desperately lonely or secretly in love</td></tr><tr><td>9</td><td>Has a powerful ambition</td></tr><tr><td>10</td><td>Deeply unhappy</td></tr></table>
+			<p><i>Source: Dungeon Master’s Guide (2024), p. 88</i></p>
+		</description>
+	</element>
+
+	<element name="NPC Party Members" type="Rule" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_RULE_NPC_PARTY_MEMBERS">
+		<supports>DM Rule, NPC</supports>
+		<description>
+			<p>Use a stat block with a CR of at most half the characters’ level. They don’t gain XP or grow stronger.</p>
+			<p><b><i>Loyalty Score (optional).</i></b> Runs from 0 to 20 and is kept secret. The maximum is the highest Charisma score in the party, and it starts at half that.</p>
+			<ul><li><b>+1d4</b> when the party helps with a personal goal, treats the NPC very well or rescues them.</li><li><b>−1d4</b> when the party acts against the NPC’s alignment or personality.</li><li><b>−2d4</b> when the party abuses, misleads or endangers the NPC for selfish reasons.</li></ul>
+			<table><thead><tr><td>Score</td><td>Meaning</td></tr></thead><tr><td>10 or higher</td><td>Risks anything for the party</td></tr><tr><td>Between 1 and 10</td><td>Shakily faithful</td></tr><tr><td>0</td><td>Leaves, or works against the party in secret</td></tr></table>
+			<p><b><i>Crews.</i></b> Track a ship’s crew the same way. If at least half drop to 0 on a voyage, they mutiny.</p>
+			<p><i>Source: Dungeon Master’s Guide (2024), p. 88–89</i></p>
+		</description>
+	</element>
+
+	<element name="Renown" type="Rule" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_RULE_RENOWN">
+		<supports>DM Rule, Renown</supports>
+		<description>
+			<p>An optional score, starting at 0, for a character’s or party’s standing with one group. It never drops below 0.</p>
+			<ul><li><b>+1</b> for advancing the group’s interests.</li><li><b>+2</b> for a mission it assigned or that directly benefits it, or <b>+3 or 4</b> for a hugely important one.</li><li><b>+1</b> for spending 10 × the current score in days on minor tasks between adventures (needs a score of 1+).</li><li>Serious offenses reduce it, as the DM decides.</li></ul>
+			<table><thead><tr><td>Score</td><td>Possible benefits</td></tr></thead><tr><td>3+</td><td>Members are Friendly by default and give food and lodging in need. A contact, a safe house or a discount on gear</td></tr><tr><td>10+</td><td>Potions and Scrolls for sale, a favor, or backup on dangerous missions</td></tr><tr><td>50</td><td>A small army, a Rare magic item, a helpful spellcaster, or giving missions to lower ranks</td></tr></table>
+			<p><b>Level-based renown</b></p><table><thead><tr><td>Renown Score</td><td>Same as character level</td></tr></thead><tr><td>1</td><td>1</td></tr><tr><td>3</td><td>3</td></tr><tr><td>10</td><td>5</td></tr><tr><td>25</td><td>11</td></tr><tr><td>50</td><td>17</td></tr></table>
+			<p><i>Source: Dungeon Master’s Guide (2024), p. 92</i></p>
+		</description>
+	</element>
+
+	<element name="Marks of Prestige" type="Rule" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_RULE_MARKS_OF_PRESTIGE">
+		<supports>DM Rule, Reward</supports>
+		<description>
+			<p><b><i>Fortification.</i></b> The giver usually keeps the land and can take it back. Upkeep per day: 50 GP for a fortified outpost or watchtower, 100 GP for a keep or small castle, 400 GP for a large castle or fortress.</p>
+			<p><b><i>Letter of recommendation.</i></b> Opens doors where the writer is respected.</p>
+			<p><b><i>Medal.</i></b> No set benefit, but it affects how people react.</p>
+			<p><b><i>Parcel of land.</i></b> Can be built on and inherited, but not sold or traded without permission.</p>
+			<p><b><i>Special favor or right.</i></b> A promise to call in, or a legal privilege that can be revoked.</p>
+			<p><b><i>Title.</i></b> May come with land, and can be passed on or stripped.</p>
+			<p><b><i>Training.</i></b> 30 days with a trainer gives proficiency in a skill or tool, or a language.</p>
+			<p><i>Source: Dungeon Master’s Guide (2024), p. 80–81</i></p>
+		</description>
+	</element>
+
+	<element name="Settlements by Size" type="Rule" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_RULE_SETTLEMENTS_BY_SIZE">
+		<supports>DM Rule, Settlement</supports>
+		<description>
+			<table><thead><tr><td>Settlement</td><td>Population</td><td>Most expensive item for sale</td></tr></thead><tr><td>Village</td><td>Up to 500</td><td>20 GP</td></tr><tr><td>Town</td><td>501–5,000</td><td>2,000 GP</td></tr><tr><td>City</td><td>5,001 or more</td><td>200,000 GP</td></tr></table>
+			<p><i>Source: Dungeon Master’s Guide (2024), p. 93</i></p>
+		</description>
+	</element>
+
+	<element name="Settlement Tables" type="Rule" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_RULE_SETTLEMENT_TABLES">
+		<supports>DM Rule, Settlement</supports>
+		<description>
+			<table><thead><tr><td>1d20</td><td>Defining trait</td></tr></thead><tr><td>1–2</td><td>Fortified outer wall</td></tr><tr><td>3–4</td><td>Many gardens, parks and greenery</td></tr><tr><td>5–6</td><td>Mud, filth and litter</td></tr><tr><td>7–8</td><td>A sprawling cemetery</td></tr><tr><td>9–10</td><td>Lingering fog</td></tr><tr><td>11–12</td><td>Noise and smoke from forges</td></tr><tr><td>13</td><td>Canals and bridges</td></tr><tr><td>14</td><td>Cliffs on one or more sides</td></tr><tr><td>15–16</td><td>Clean streets and tidy buildings</td></tr><tr><td>17–18</td><td>Ancient ruins inside the settlement</td></tr><tr><td>19–20</td><td>An impressive structure, such as a keep, temple, stone circle or ziggurat</td></tr></table>
+			<table><thead><tr><td>1d20</td><td>Known for</td></tr></thead><tr><td>1</td><td>Food</td></tr><tr><td>2</td><td>Rudeness</td></tr><tr><td>3</td><td>Friendliness</td></tr><tr><td>4</td><td>Artists or writers</td></tr><tr><td>5</td><td>A great hero or savior</td></tr><tr><td>6</td><td>Flowers</td></tr><tr><td>7</td><td>A seasonal festival</td></tr><tr><td>8</td><td>Hauntings</td></tr><tr><td>9</td><td>Spellcasters</td></tr><tr><td>10</td><td>Decadence</td></tr><tr><td>11</td><td>Piety</td></tr><tr><td>12</td><td>Gambling</td></tr><tr><td>13</td><td>Godlessness</td></tr><tr><td>14</td><td>Education</td></tr><tr><td>15</td><td>Wine</td></tr><tr><td>16</td><td>High fashion</td></tr><tr><td>17</td><td>Political intrigue</td></tr><tr><td>18</td><td>Powerful guilds</td></tr><tr><td>19</td><td>Patriotism</td></tr><tr><td>20</td><td>Ancient ruins</td></tr></table>
+			<table><thead><tr><td>1d12</td><td>Current calamity</td></tr></thead><tr><td>1</td><td>Monsters have moved in</td></tr><tr><td>2</td><td>Someone important died, perhaps murdered</td></tr><tr><td>3</td><td>Rival guilds or gangs are close to war</td></tr><tr><td>4</td><td>Plague or famine has started riots</td></tr><tr><td>5</td><td>Monsters attack anyone near the settlement</td></tr><tr><td>6</td><td>Trade disputes cause hardship</td></tr><tr><td>7</td><td>A natural disaster is coming</td></tr><tr><td>8</td><td>A prophecy of doom has everyone on edge</td></tr><tr><td>9</td><td>Locals are being drafted for a war</td></tr><tr><td>10</td><td>Political or religious conflict may turn violent</td></tr><tr><td>11</td><td>The settlement is under siege</td></tr><tr><td>12</td><td>A scandal threatens powerful families</td></tr></table>
+			<table><thead><tr><td>1d12</td><td>Local leader</td></tr></thead><tr><td>1</td><td>Respected, fair leader or council</td></tr><tr><td>2</td><td>Feared tyrant</td></tr><tr><td>3</td><td>Coward controlled by others</td></tr><tr><td>4</td><td>Illegitimate leader, causing unrest</td></tr><tr><td>5</td><td>Powerful monster</td></tr><tr><td>6</td><td>Mysterious, anonymous conspirators</td></tr><tr><td>7</td><td>Contested leadership, with open fighting</td></tr><tr><td>8</td><td>A council too bitter to decide anything</td></tr><tr><td>9</td><td>Fool</td></tr><tr><td>10</td><td>Dying leader with a disputed succession</td></tr><tr><td>11</td><td>Iron-willed and respected leader or council</td></tr><tr><td>12</td><td>Religious leader or council</td></tr></table>
+			<p><i>Source: Dungeon Master’s Guide (2024), p. 93–94</i></p>
+		</description>
+	</element>
+
+	<element name="Tavern Names" type="Rule" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_RULE_TAVERN_NAMES">
+		<supports>DM Rule, Settlement</supports>
+		<description>
+			<p>Roll 1d20 for each half. <i>The dice follow the book. The names are new, written for this file.</i></p>
+			<table><thead><tr><td>1d20</td><td>First part</td><td>Second part</td></tr></thead><tr><td>1</td><td>The Crooked</td><td>Anchor</td></tr><tr><td>2</td><td>The Sleeping</td><td>Badger</td></tr><tr><td>3</td><td>The Blue</td><td>Candle</td></tr><tr><td>4</td><td>The Rusty</td><td>Cauldron</td></tr><tr><td>5</td><td>The Merry</td><td>Cockatrice</td></tr><tr><td>6</td><td>The Broken</td><td>Crown</td></tr><tr><td>7</td><td>The Singing</td><td>Fiddler</td></tr><tr><td>8</td><td>The Hungry</td><td>Fox</td></tr><tr><td>9</td><td>The Lucky</td><td>Griffin</td></tr><tr><td>10</td><td>The Old</td><td>Hound</td></tr><tr><td>11</td><td>The Painted</td><td>Kettle</td></tr><tr><td>12</td><td>The Quiet</td><td>Knight</td></tr><tr><td>13</td><td>The Salty</td><td>Lantern</td></tr><tr><td>14</td><td>The Wayward</td><td>Mule</td></tr><tr><td>15</td><td>The Gallant</td><td>Oak</td></tr><tr><td>16</td><td>The One-Eyed</td><td>Raven</td></tr><tr><td>17</td><td>The Humble</td><td>Sailor</td></tr><tr><td>18</td><td>The Midnight</td><td>Sparrow</td></tr><tr><td>19</td><td>The Bronze</td><td>Troll</td></tr><tr><td>20</td><td>The Last</td><td>Wheel</td></tr></table>
+			<p><i>Source: Dungeon Master’s Guide (2024), p. 94</i></p>
+		</description>
+	</element>
+
+	<element name="Random Shops" type="Rule" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_RULE_RANDOM_SHOPS">
+		<supports>DM Rule, Settlement</supports>
+		<description>
+			<table><thead><tr><td>1d20</td><td>Shop</td></tr></thead><tr><td>1</td><td>Pawnshop</td></tr><tr><td>2</td><td>Apothecary</td></tr><tr><td>3</td><td>Grocer</td></tr><tr><td>4</td><td>Delicatessen</td></tr><tr><td>5</td><td>Potter</td></tr><tr><td>6</td><td>Undertaker</td></tr><tr><td>7</td><td>Bookstore</td></tr><tr><td>8</td><td>Moneylender</td></tr><tr><td>9</td><td>Armorer</td></tr><tr><td>10</td><td>Chandler</td></tr><tr><td>11</td><td>Smithy</td></tr><tr><td>12</td><td>Carpenter</td></tr><tr><td>13</td><td>Weaver</td></tr><tr><td>14</td><td>Jeweler</td></tr><tr><td>15</td><td>Baker</td></tr><tr><td>16</td><td>Mapmaker</td></tr><tr><td>17</td><td>Tailor</td></tr><tr><td>18</td><td>Ropemaker</td></tr><tr><td>19</td><td>Mason</td></tr><tr><td>20</td><td>Scribe</td></tr></table>
+			<p><i>Source: Dungeon Master’s Guide (2024), p. 94</i></p>
+		</description>
+	</element>
+</elements>

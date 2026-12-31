@@ -1,0 +1,258 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Dungeon Master’s Tools</name>
+		<description>Sidekicks, parleying, supernatural regions, magical phenomena and natural hazards from Tasha’s Cauldron of Everything.</description>
+		<update version="0.0.1">
+			<file name="dm-tools.xml" url="https://raw.githubusercontent.com/XplosiveP3nguin/DnD-Build-Content-Repo/master/supplements/tashas-cauldron-of-everything/dm/dm-tools.xml" />
+		</update>
+	</info>
+
+	<element name="Sidekicks" type="Rule" source="Tasha’s Cauldron of Everything" id="ID_WOTC_TCOE_RULE_SIDEKICKS">
+		<supports>DM Rule, Sidekick</supports>
+		<description>
+			<p>Any creature of CR 1/2 or lower that is a friend of at least one character. It gains levels in one sidekick class, Expert, Spellcaster or Warrior, on top of its stat block. Count it as a character when judging encounters.</p>
+			<p><b><i>Level.</i></b> It starts at the group’s average level, and gains a level whenever that average rises.</p>
+			<p><b><i>Hit points.</i></b> For each level gained, one Hit Die of its own size plus its Constitution modifier (at least 1). At 0 hit points, it makes death saves like a character.</p>
+			<p><b><i>Proficiency bonus.</i></b> Set by its class level. Whenever it rises by 1, so do the attack bonuses and save DCs in its stat block.</p>
+			<p><b><i>Ability scores.</i></b> When an improvement raises a modifier, update everything in the stat block that uses it.</p>
+			<p><i>Source: Tasha’s Cauldron of Everything, p. 142</i></p>
+		</description>
+	</element>
+
+	<element name="Sidekick: Expert" type="Rule" source="Tasha’s Cauldron of Everything" id="ID_WOTC_TCOE_RULE_SIDEKICK_EXPERT">
+		<supports>DM Rule, Sidekick</supports>
+		<description>
+			<p>Needs at least one language it can speak.</p>
+			<table><thead><tr><td>Level</td><td>Proficiency</td><td>Features</td></tr></thead><tr><td>1st</td><td>+2</td><td>Bonus Proficiencies, Helpful</td></tr><tr><td>2nd</td><td>+2</td><td>Cunning Action</td></tr><tr><td>3rd</td><td>+2</td><td>Expertise</td></tr><tr><td>4th</td><td>+2</td><td>Ability Score Improvement</td></tr><tr><td>5th</td><td>+3</td><td>—</td></tr><tr><td>6th</td><td>+3</td><td>Coordinated Strike</td></tr><tr><td>7th</td><td>+3</td><td>Evasion</td></tr><tr><td>8th</td><td>+3</td><td>Ability Score Improvement</td></tr><tr><td>9th</td><td>+4</td><td>—</td></tr><tr><td>10th</td><td>+4</td><td>Ability Score Improvement</td></tr><tr><td>11th</td><td>+4</td><td>Inspiring Help (1d6)</td></tr><tr><td>12th</td><td>+4</td><td>Ability Score Improvement</td></tr><tr><td>13th</td><td>+5</td><td>—</td></tr><tr><td>14th</td><td>+5</td><td>Reliable Talent</td></tr><tr><td>15th</td><td>+5</td><td>Expertise</td></tr><tr><td>16th</td><td>+5</td><td>Ability Score Improvement</td></tr><tr><td>17th</td><td>+6</td><td>—</td></tr><tr><td>18th</td><td>+6</td><td>Sharp Mind</td></tr><tr><td>19th</td><td>+6</td><td>Ability Score Improvement</td></tr><tr><td>20th</td><td>+6</td><td>Inspiring Help (2d6)</td></tr></table>
+			<p><b><i>Bonus Proficiencies.</i></b> One save: Dexterity, Intelligence or Charisma. Five skills. Light armor. If it is a humanoid or has a simple or martial weapon in its stat block, all simple weapons and two tools too.</p>
+			<p><b><i>Helpful.</i></b> It can Help as a bonus action.</p>
+			<p><b><i>Cunning Action.</i></b> It can Dash, Disengage or Hide as a bonus action.</p>
+			<p><b><i>Expertise.</i></b> Double proficiency bonus for two of its skills, and two more at 15th level.</p>
+			<p><b><i>Ability Score Improvement.</i></b> At levels 4, 8, 10, 12, 16 and 19, raise one score by 2 or two scores by 1, to a maximum of 20.</p>
+			<p><b><i>Coordinated Strike.</i></b> When it uses Helpful to aid an attack, the target can be up to 30 feet away. The next time the sidekick hits that target before the end of the turn, it deals 2d6 extra damage of the attack’s type.</p>
+			<p><b><i>Evasion.</i></b> On a Dexterity save for half damage, it takes none on a success and half on a failure, unless incapacitated.</p>
+			<p><b><i>Inspiring Help.</i></b> Whoever it helps also adds 1d6 to the d20 roll, or 2d6 from 20th level. For an attack, they can add it to the damage against one target instead.</p>
+			<p><b><i>Reliable Talent.</i></b> On an ability check that uses its whole proficiency bonus, a d20 roll of 9 or lower counts as 10.</p>
+			<p><b><i>Sharp Mind.</i></b> One more save: Intelligence, Wisdom or Charisma.</p>
+			<p><i>Source: Tasha’s Cauldron of Everything, p. 142–144</i></p>
+		</description>
+	</element>
+
+	<element name="Sidekick: Spellcaster" type="Rule" source="Tasha’s Cauldron of Everything" id="ID_WOTC_TCOE_RULE_SIDEKICK_SPELLCASTER">
+		<supports>DM Rule, Sidekick</supports>
+		<description>
+			<p>Needs at least one language it can speak.</p>
+			<table><thead><tr><td>Level</td><td>Proficiency</td><td>Features</td><td>Cantrips</td><td>Spells known</td><td>1st</td><td>2nd</td><td>3rd</td><td>4th</td><td>5th</td></tr></thead><tr><td>1st</td><td>+2</td><td>Bonus Proficiencies, Spellcasting</td><td>2</td><td>1</td><td>2</td><td>—</td><td>—</td><td>—</td><td>—</td></tr><tr><td>2nd</td><td>+2</td><td>—</td><td>2</td><td>2</td><td>2</td><td>—</td><td>—</td><td>—</td><td>—</td></tr><tr><td>3rd</td><td>+2</td><td>—</td><td>2</td><td>3</td><td>3</td><td>—</td><td>—</td><td>—</td><td>—</td></tr><tr><td>4th</td><td>+2</td><td>Ability Score Improvement</td><td>3</td><td>3</td><td>3</td><td>—</td><td>—</td><td>—</td><td>—</td></tr><tr><td>5th</td><td>+3</td><td>—</td><td>3</td><td>4</td><td>4</td><td>2</td><td>—</td><td>—</td><td>—</td></tr><tr><td>6th</td><td>+3</td><td>Potent Cantrips</td><td>3</td><td>4</td><td>4</td><td>2</td><td>—</td><td>—</td><td>—</td></tr><tr><td>7th</td><td>+3</td><td>—</td><td>3</td><td>5</td><td>4</td><td>3</td><td>—</td><td>—</td><td>—</td></tr><tr><td>8th</td><td>+3</td><td>Ability Score Improvement</td><td>3</td><td>5</td><td>4</td><td>3</td><td>—</td><td>—</td><td>—</td></tr><tr><td>9th</td><td>+4</td><td>—</td><td>3</td><td>6</td><td>4</td><td>3</td><td>2</td><td>—</td><td>—</td></tr><tr><td>10th</td><td>+4</td><td>—</td><td>4</td><td>6</td><td>4</td><td>3</td><td>2</td><td>—</td><td>—</td></tr><tr><td>11th</td><td>+4</td><td>—</td><td>4</td><td>7</td><td>4</td><td>3</td><td>3</td><td>—</td><td>—</td></tr><tr><td>12th</td><td>+4</td><td>Ability Score Improvement</td><td>4</td><td>7</td><td>4</td><td>3</td><td>3</td><td>—</td><td>—</td></tr><tr><td>13th</td><td>+5</td><td>—</td><td>4</td><td>8</td><td>4</td><td>3</td><td>3</td><td>1</td><td>—</td></tr><tr><td>14th</td><td>+5</td><td>Empowered Spells</td><td>4</td><td>8</td><td>4</td><td>3</td><td>3</td><td>1</td><td>—</td></tr><tr><td>15th</td><td>+5</td><td>—</td><td>4</td><td>9</td><td>4</td><td>3</td><td>3</td><td>2</td><td>—</td></tr><tr><td>16th</td><td>+5</td><td>Ability Score Improvement</td><td>4</td><td>9</td><td>4</td><td>3</td><td>3</td><td>2</td><td>—</td></tr><tr><td>17th</td><td>+6</td><td>—</td><td>4</td><td>10</td><td>4</td><td>3</td><td>3</td><td>3</td><td>1</td></tr><tr><td>18th</td><td>+6</td><td>Ability Score Improvement</td><td>4</td><td>10</td><td>4</td><td>3</td><td>3</td><td>3</td><td>1</td></tr><tr><td>19th</td><td>+6</td><td>—</td><td>4</td><td>11</td><td>4</td><td>3</td><td>3</td><td>3</td><td>2</td></tr><tr><td>20th</td><td>+6</td><td>Focused Casting</td><td>4</td><td>11</td><td>4</td><td>3</td><td>3</td><td>3</td><td>2</td></tr></table>
+			<p><b><i>Bonus Proficiencies.</i></b> One save: Wisdom, Intelligence or Charisma. Two skills from Arcana, History, Insight, Investigation, Medicine, Performance, Persuasion and Religion. Light armor. If it is a humanoid or has a simple or martial weapon in its stat block, all simple weapons too.</p>
+			<p><b><i>Spellcasting.</i></b> Replaces any Spellcasting trait it had. Pick a role:</p>
+			<table><thead><tr><td>Role</td><td>Spell list</td><td>Ability</td><td>Focus</td></tr></thead><tr><td>Mage</td><td>Wizard</td><td>Intelligence</td><td>Arcane focus</td></tr><tr><td>Healer</td><td>Cleric and druid</td><td>Wisdom</td><td>Holy symbol</td></tr><tr><td>Prodigy</td><td>Bard and warlock</td><td>Charisma</td><td>Arcane focus or musical instrument</td></tr></table>
+			<p>Slots return after a long rest. New spells must be of a level it has slots for, and at each level it can swap one spell it knows. Save DC is 8 + proficiency + ability modifier, and spell attacks use proficiency + ability modifier.</p>
+			<p><b><i>Ability Score Improvement.</i></b> At levels 4, 8, 12, 16 and 18, raise one score by 2 or two scores by 1, to a maximum of 20.</p>
+			<p><b><i>Potent Cantrips.</i></b> Adds its spellcasting modifier to cantrip damage.</p>
+			<p><b><i>Empowered Spells.</i></b> Choose a school. When it casts a spell of that school with a slot, it adds its spellcasting modifier to the damage or healing roll.</p>
+			<p><b><i>Focused Casting.</i></b> Damage can’t break its concentration.</p>
+			<p><i>Source: Tasha’s Cauldron of Everything, p. 144–146</i></p>
+		</description>
+	</element>
+
+	<element name="Sidekick: Warrior" type="Rule" source="Tasha’s Cauldron of Everything" id="ID_WOTC_TCOE_RULE_SIDEKICK_WARRIOR">
+		<supports>DM Rule, Sidekick</supports>
+		<description>
+			<table><thead><tr><td>Level</td><td>Proficiency</td><td>Features</td></tr></thead><tr><td>1st</td><td>+2</td><td>Bonus Proficiencies, Martial Role</td></tr><tr><td>2nd</td><td>+2</td><td>Second Wind (1 use)</td></tr><tr><td>3rd</td><td>+2</td><td>Improved Critical</td></tr><tr><td>4th</td><td>+2</td><td>Ability Score Improvement</td></tr><tr><td>5th</td><td>+3</td><td>—</td></tr><tr><td>6th</td><td>+3</td><td>Extra Attack (1 extra)</td></tr><tr><td>7th</td><td>+3</td><td>Battle Readiness</td></tr><tr><td>8th</td><td>+3</td><td>Ability Score Improvement</td></tr><tr><td>9th</td><td>+4</td><td>—</td></tr><tr><td>10th</td><td>+4</td><td>Improved Defense</td></tr><tr><td>11th</td><td>+4</td><td>Indomitable (1 use)</td></tr><tr><td>12th</td><td>+4</td><td>Ability Score Improvement</td></tr><tr><td>13th</td><td>+5</td><td>—</td></tr><tr><td>14th</td><td>+5</td><td>Ability Score Improvement</td></tr><tr><td>15th</td><td>+5</td><td>Extra Attack (2 extra)</td></tr><tr><td>16th</td><td>+5</td><td>Ability Score Improvement</td></tr><tr><td>17th</td><td>+6</td><td>—</td></tr><tr><td>18th</td><td>+6</td><td>Indomitable (2 uses)</td></tr><tr><td>19th</td><td>+6</td><td>Ability Score Improvement</td></tr><tr><td>20th</td><td>+6</td><td>Second Wind (2 uses)</td></tr></table>
+			<p><b><i>Bonus Proficiencies.</i></b> One save: Strength, Dexterity or Constitution. Two skills from Acrobatics, Animal Handling, Athletics, Intimidation, Nature, Perception and Survival. All armor. If it is a humanoid or has a simple or martial weapon in its stat block, shields and all simple and martial weapons too.</p>
+			<p><b><i>Martial Role: Attacker.</i></b> +2 to all attack rolls.</p>
+			<p><b><i>Martial Role: Defender.</i></b> As a reaction, it gives disadvantage on the attack roll of a creature it can see within 5 feet that is attacking someone else.</p>
+			<p><b><i>Second Wind.</i></b> Bonus action: regain 1d10 + its level in hit points. Once per short or long rest, or twice from 20th level.</p>
+			<p><b><i>Improved Critical.</i></b> Critical hits on 19 or 20.</p>
+			<p><b><i>Ability Score Improvement.</i></b> At levels 4, 8, 12, 14, 16 and 19, raise one score by 2 or two scores by 1, to a maximum of 20.</p>
+			<p><b><i>Extra Attack.</i></b> Two attacks with the Attack action, or three from 15th level. It can use this or Multiattack on a turn, not both.</p>
+			<p><b><i>Battle Readiness.</i></b> Advantage on initiative.</p>
+			<p><b><i>Improved Defense.</i></b> +1 AC.</p>
+			<p><b><i>Indomitable.</i></b> Reroll a failed save and use the new roll. Once per long rest, or twice from 18th level.</p>
+			<p><i>Source: Tasha’s Cauldron of Everything, p. 146–147</i></p>
+		</description>
+	</element>
+
+	<element name="Parleying: Monster Research" type="Rule" source="Tasha’s Cauldron of Everything" id="ID_WOTC_TCOE_RULE_PARLEYING_MONSTER_RESEARCH">
+		<supports>DM Rule, Monster</supports>
+		<description>
+			<p>A check to learn what a creature wants has a DC of 10 + its CR. Offering it gives advantage on checks to communicate with the creature.</p>
+			<table><thead><tr><td>Type</td><td>Skills</td></tr></thead><tr><td>Aberration, construct</td><td>Arcana</td></tr><tr><td>Beast</td><td>Animal Handling, Nature or Survival</td></tr><tr><td>Celestial, fiend, undead</td><td>Arcana or Religion</td></tr><tr><td>Dragon</td><td>Arcana, History or Nature</td></tr><tr><td>Elemental, fey</td><td>Arcana or Nature</td></tr><tr><td>Giant, humanoid</td><td>History</td></tr><tr><td>Monstrosity, plant</td><td>Nature or Survival</td></tr><tr><td>Ooze</td><td>Arcana or Survival</td></tr></table>
+			<p><i>Source: Tasha’s Cauldron of Everything, p. 148</i></p>
+		</description>
+	</element>
+
+	<element name="Parleying: What Monsters Want" type="Rule" source="Tasha’s Cauldron of Everything" id="ID_WOTC_TCOE_RULE_PARLEYING_WHAT_MONSTERS_WANT">
+		<supports>DM Rule, Monster</supports>
+		<description>
+			<table><thead><tr><td>Type</td><td>1</td><td>2</td><td>3</td><td>4</td></tr></thead><tr><td>Aberration</td><td>A rare creature’s brain or organs</td><td>Flattery</td><td>Secrets or lore it doesn’t know</td><td>You accept a strange living graft</td></tr><tr><td>Beast</td><td>Fresh meat</td><td>A soothing tune</td><td>Bright beads, cloth, feathers or string</td><td>An old stuffed toy or soft trinket</td></tr><tr><td>Celestial</td><td>A tale of a hero</td><td>An oath to do three good deeds before dawn</td><td>A beaten tyrant’s crown</td><td>A holy relic or family heirloom</td></tr><tr><td>Construct</td><td>Oil for its joints</td><td>A magic item with charges, as fuel</td><td>A vessel of elemental power</td><td>Adamantine or mithral parts</td></tr><tr><td>Dragon</td><td>Gold or gems</td><td>Anything from a rival’s hoard</td><td>An antique handed down three generations or more</td><td>A flattering picture of itself</td></tr><tr><td>Elemental</td><td>A gem worth 50 gp or more, to eat</td><td>A very pure sample of an element</td><td>A way home</td><td>A dance from its home plane</td></tr><tr><td>Fey</td><td>The memory of your first kiss</td><td>The color of your eyes</td><td>Something you treasure</td><td>A sublime poem</td></tr><tr><td>Fiend</td><td>Your soul</td><td>A defiled holy object</td><td>The blood of a loved one, alive or newly dead</td><td>A sacred promise broken before it</td></tr><tr><td>Giant</td><td>A dwarf admitting that giants are better crafters</td><td>A strong working animal</td><td>Barrels of ale</td><td>Treasure stolen from a rival</td></tr><tr><td>Humanoid</td><td>A promise to find a lost cultural treasure</td><td>A friendly contest</td><td>Something it has lost</td><td>A foe’s secrets or weaknesses</td></tr><tr><td>Monstrosity</td><td>Scraps of its last meal picked out</td><td>Its favorite food</td><td>Its rival driven off</td><td>A copy of its mating dance</td></tr><tr><td>Ooze</td><td>A vial of putrid liquid</td><td>A foul-smelling cloth</td><td>Bones or metal to absorb</td><td>A gallon of fizzy liquid</td></tr><tr><td>Plant</td><td>A pound of mulch</td><td>Spring water touched by the Feywild</td><td>Its territory cleared of weeds</td><td>Your axes and fire-making gear destroyed</td></tr><tr><td>Undead</td><td>A vial of blood</td><td>A memento of its past</td><td>Help to sun-proof its tomb</td><td>An unfinished task from its life</td></tr></table>
+			<p><i>Source: Tasha’s Cauldron of Everything, p. 148–149</i></p>
+		</description>
+	</element>
+
+	<element name="Supernatural Regions" type="Rule" source="Tasha’s Cauldron of Everything" id="ID_WOTC_TCOE_RULE_SUPERNATURAL_REGIONS">
+		<supports>DM Rule, Supernatural Region</supports>
+		<description>
+			<p>Roll on a region’s table when it suits the story, or when:</p>
+			<ul><li>the party first enters</li><li>a creature loses more than half its hit points</li><li>a creature casts a spell of 1st level or higher or activates a magic item</li><li>a creature is very loud or draws attention</li><li>the party spends 30 minutes in the region</li></ul>
+			<p><i>Source: Tasha’s Cauldron of Everything, p. 150</i></p>
+		</description>
+	</element>
+
+	<element name="Region: Blessed Radiance" type="Rule" source="Tasha’s Cauldron of Everything" id="ID_WOTC_TCOE_RULE_REGION_BLESSED_RADIANCE">
+		<supports>DM Rule, Supernatural Region</supports>
+		<description>
+			<p>Also roll when a creature saves against a fiend or undead, is the target of a cleric or paladin spell of 3rd level or higher, scores a critical hit against a fiend or undead, or triumphs in a righteous cause.</p>
+			<table><thead><tr><td>1d100</td><td>Effect</td></tr></thead><tr><td>01–06</td><td>Golden light fills a cylinder (20-foot radius, 40 feet high) around a character. They and their friends in it have <i>divine favor</i> for 1 hour</td></tr><tr><td>07–12</td><td>A 10-foot-radius burst around a random creature. Undead take 3d6 radiant damage, and others regain 3d6 hit points</td></tr><tr><td>13–18</td><td>Aberrations, fiends and undead have disadvantage on attack rolls and ability checks for 24 hours</td></tr><tr><td>19–24</td><td>Anyone carrying the holy symbol of a god from a non-evil plane has advantage on saves for 24 hours</td></tr><tr><td>25–30</td><td>A character’s melee attacks deal 2d6 extra radiant damage for 1 minute</td></tr><tr><td>31–36</td><td>A character’s nonmagical weapon becomes a <i>mace of disruption</i> in its properties for 24 hours</td></tr><tr><td>37–42</td><td>A <b>flying sword</b> that deals radiant damage appears within 60 feet of an aberration, fiend or undead, always knows where it is, and fights it until either drops to 0 hit points</td></tr><tr><td>43–48</td><td>A character hears celestial voices and can ask one question, as <i>commune</i></td></tr><tr><td>49–54</td><td>Aberrations, fiends and undead glow crimson for 1 minute, with dim light for 10 feet. Attacks by those who see them have advantage, and invisibility doesn’t help them</td></tr><tr><td>55–60</td><td>A 30-foot-radius burst around an aberration, fiend or undead. DC 15 Constitution save or 4d6 radiant damage and blinded. Half damage only on a success</td></tr><tr><td>61–66</td><td>A character and two others they choose have <i>bless</i> for 1 minute</td></tr><tr><td>67–72</td><td>A thundering voice in Celestial. DC 15 Constitution save: 2d10 temporary hit points on a success, deafened for 1 minute on a failure</td></tr><tr><td>73–78</td><td>For 1 hour, a character can cast <i>lesser restoration</i> or <i>greater restoration</i> as an action, without a slot or material components</td></tr><tr><td>79–84</td><td><i>Hallow</i> (DC 17), with an extra effect of the DM’s choice, covers the region for 24 hours</td></tr><tr><td>85–90</td><td>An angelic voice. DC 15 Wisdom save or grovel, as <i>command</i></td></tr><tr><td>91–95</td><td>A character gains resistance to necrotic damage for good. Reroll if this came up before</td></tr><tr><td>96–00</td><td>A character can use Divine Intervention once within 7 days, and it works. Reroll if this came up before</td></tr></table>
+			<p><i>Source: Tasha’s Cauldron of Everything, p. 150–151</i></p>
+		</description>
+	</element>
+
+	<element name="Region: Far Realm" type="Rule" source="Tasha’s Cauldron of Everything" id="ID_WOTC_TCOE_RULE_REGION_FAR_REALM">
+		<supports>DM Rule, Supernatural Region</supports>
+		<description>
+			<p>Also roll when a warlock of the Great Old One rolls a 1 or 20 on a check, attack or save, when the characters rest there, or when a creature reads an eldritch tome for over an hour.</p>
+			<table><thead><tr><td>1d100</td><td>Effect</td></tr></thead><tr><td>01–09</td><td>A structure whispers. Each creature within 60 feet that hears must succeed on a DC 12 Wisdom save or be charmed, walk to it by a safe path, and be incapacitated there. It repeats the save when damaged and every hour</td></tr><tr><td>10–18</td><td>An elder evil takes notice. A creature that finishes a rest must succeed on a DC 12 Charisma save or gain nothing from it, and finds strange patterns nearby</td></tr><tr><td>19–27</td><td>Plants and animals turn hostile. Roll 1d6. 1–2: <i>insect plague</i> on a random creature. 3–4: 1d4 <b>swarms of ravens</b> and 1d4 <b>swarms of rats</b>. 5–6: a <b>treant</b> in forest or a <b>galeb duhr</b> among rocks</td></tr><tr><td>28–36</td><td>Distance stops making sense. Ranged attacks have disadvantage and half range</td></tr><tr><td>37–45</td><td>The land turns to eyes, flesh and mouths, and 1d4 + 5 <b>gibbering mouthers</b> attack</td></tr><tr><td>46–54</td><td>Murmurs trouble a random creature. At the start of its turn, a DC 13 Intelligence save, or it uses its action for a melee attack on the nearest creature it can see, or to babble if none is in reach</td></tr><tr><td>55–63</td><td>Limbs erupt in a 30-foot sphere around a random creature. DC 14 Dexterity save or 3d6 bludgeoning damage and restrained. Ending a turn there deals 3d6 bludgeoning damage. An action and a DC 14 Strength or Dexterity check free a creature</td></tr><tr><td>64–72</td><td>No one can leave. They walk in circles for 2d10 hours, then each must succeed on a DC 10 Constitution save or gain 1 level of exhaustion</td></tr><tr><td>73–79</td><td>A random creature must succeed on a DC 14 Wisdom save or be charmed, and spends 1 hour copying unholy designs unless restrained. When it finishes, a <b>death slaad</b> appears within 30 feet and attacks everyone</td></tr><tr><td>80–85</td><td>The land forms words. Reading them takes a DC 20 Intelligence (Arcana) check: <i>contact other plane</i> on a success, or a failed save against <i>confusion</i> until the end of its next turn</td></tr><tr><td>86–90</td><td>Round things seem horribly wrong. A random creature that starts its turn there must succeed on a DC 14 Intelligence save or spend the turn trying to destroy them</td></tr><tr><td>91–95</td><td>Weeping eyes open on objects. While they last, the characters can’t surprise anyone there. Any damage closes one. Reroll if this came up before</td></tr><tr><td>96–00</td><td>A rift, like <i>gate</i>, leads through the Far Realm to a random plane. Entering deals 10d10 psychic damage. It closes after 2d10 + 2 hours</td></tr></table>
+			<p><i>Source: Tasha’s Cauldron of Everything, p. 152–153</i></p>
+		</description>
+	</element>
+
+	<element name="Region: Haunted" type="Rule" source="Tasha’s Cauldron of Everything" id="ID_WOTC_TCOE_RULE_REGION_HAUNTED">
+		<supports>DM Rule, Supernatural Region</supports>
+		<description>
+			<p>Also roll when a creature is frightened or alone, several can’t see, an ominous hour such as midnight comes, or a ghost or similar creature threatens the party.</p>
+			<table><thead><tr><td>1d100</td><td>Effect</td></tr></thead><tr><td>01–05</td><td>A violent thunderstorm that lasts until the party leaves</td></tr><tr><td>06–10</td><td>A building has <i>guards and wards</i> (DC 13) for 24 hours</td></tr><tr><td>11–15</td><td>An ordinary object comes alive for 1 minute to whisper a warning or threaten to tell a character’s secret</td></tr><tr><td>16–20</td><td>For 24 hours, bright light is only dim, and dim light sources give none</td></tr><tr><td>21–25</td><td>The temperature drops 10°F an hour for 1d6 hours</td></tr><tr><td>26–30</td><td>A random creature’s shadow acts on its own for 24 hours</td></tr><tr><td>31–35</td><td>After the next sunset, the sun doesn’t rise for 36 hours</td></tr><tr><td>36–40</td><td>During the night, a sleeping creature vanishes and reappears a foot below where it lay. A DC 13 Strength (Athletics) check frees it</td></tr><tr><td>41–45</td><td><i>Levitate</i> (DC 15) on a random creature for 1 minute</td></tr><tr><td>46–50</td><td>A harmless but unsettling <b>ghost</b> follows a random creature for 24 hours, or until it drops to 0 hit points</td></tr><tr><td>51–55</td><td>A character’s looks change for 24 hours to echo the place’s history</td></tr><tr><td>56–60</td><td>For 24 hours, any humanoid killed there rises as a <b>skeleton</b> after 1d10 minutes</td></tr><tr><td>61–65</td><td>For 24 hours, spilled blood forms short messages or grim pictures</td></tr><tr><td>66–70</td><td>A spirit enters a character’s weapon, making it a sentient magic item until they leave</td></tr><tr><td>71–75</td><td>A spirit answers one question from a character, as <i>augury</i></td></tr><tr><td>76–80</td><td>During the night, a sleeping character sees a grim fate from the place’s past, as <i>dream</i></td></tr><tr><td>81–85</td><td>A coffin or other small closed space feels evil. The first to open it rolls a die. Even: frightened of all creatures for 24 hours. Odd: an avatar of death attacks, as the Skull card of a <i>deck of many things</i></td></tr><tr><td>86–90</td><td>For 24 hours, healing from spells leaves scars that only <i>greater restoration</i> or <i>wish</i> removes</td></tr><tr><td>91–95</td><td>For 24 hours, a glowing wisp hangs over a corpse or grave. Whoever holds it in a container can cast <i>resurrection</i> once without components</td></tr><tr><td>96–00</td><td>For 1 minute, mist heavily obscures a 50-foot radius around a random creature. Each creature that starts its turn there must succeed on a DC 10 Constitution save or gain 1 level of exhaustion, which can’t be removed while in the mist. Wind doesn’t clear it</td></tr></table>
+			<p><i>Source: Tasha’s Cauldron of Everything, p. 154–155</i></p>
+		</description>
+	</element>
+
+	<element name="Region: Infested" type="Rule" source="Tasha’s Cauldron of Everything" id="ID_WOTC_TCOE_RULE_REGION_INFESTED">
+		<supports>DM Rule, Supernatural Region</supports>
+		<description>
+			<p>Also roll when webs, hives or nests are disturbed, when a creature attacks a swarm of insects or a Small or larger insect, or when a rest begins.</p>
+			<table><thead><tr><td>1d100</td><td>Effect</td></tr></thead><tr><td>01–05</td><td>Loud buzzing for 24 hours. Except for very loud noise, creatures hear only what is within 10 feet</td></tr><tr><td>06–10</td><td>Bugs swarm over everything, and no one can rest there for 24 hours</td></tr><tr><td>11–15</td><td>Glowing flies cover a random creature for 1 minute: dim light for 10 feet, advantage on attacks by those who see it, and no benefit from being invisible</td></tr><tr><td>16–20</td><td>Termites burst from the ground with bones and a treasure of the DM’s choice</td></tr><tr><td>21–25</td><td>A cricket with a <b>cat</b>’s statistics follows a random creature like a pet for 24 hours</td></tr><tr><td>26–30</td><td>1d4 + 2 glowing grubs appear within 30 feet. Eating one works as a <i>potion of healing</i></td></tr><tr><td>31–35</td><td>A bright moth’s dust. DC 16 Constitution save or charmed by all creatures for 1 hour</td></tr><tr><td>36–45</td><td>Webbing makes the region difficult terrain</td></tr><tr><td>46–50</td><td>Crunchy shells for 1 hour: disadvantage on Dexterity (Stealth) checks to move over them</td></tr><tr><td>51–55</td><td>A huge maggot bursts within 10 feet, with <i>grease</i> (DC 13) on a 10-foot square for 1 minute</td></tr><tr><td>56–60</td><td>A quicksand pit opens under a random creature</td></tr><tr><td>61–65</td><td>A random creature must succeed on a DC 16 Constitution save or catch sight rot</td></tr><tr><td>66–70</td><td>Stinking bugs cover the ground. Anyone who breathes and moves faster than half speed must succeed on a DC 16 Constitution save or be poisoned, with speed 0, until the start of its next turn</td></tr><tr><td>71–75</td><td>A character must succeed on a DC 15 Wisdom save or become a <b>giant spider</b> for 1 hour, as <i>polymorph</i></td></tr><tr><td>76–80</td><td>A random creature must succeed on a DC 16 Constitution save or have silverfish in its gear. By its next rest, they destroy one random nonmagical paper item</td></tr><tr><td>81–85</td><td>A random creature must succeed on a DC 16 Constitution save or have a tapeworm, and gains nothing from food until treated as for a disease. Creatures immune to disease succeed</td></tr><tr><td>86–90</td><td>Mites: anyone in medium or heavy armor has disadvantage on attack rolls, checks and saves for 24 hours</td></tr><tr><td>91–95</td><td>When a random creature next dresses after a long rest, a DC 16 Constitution save or 11 (2d10) poison damage from spiders in its clothes</td></tr><tr><td>96–00</td><td>Bloodsucking insects for 1d6 hours. Every hour, each creature not immune to disease must succeed on a DC 10 Constitution save or gain 1 level of exhaustion</td></tr></table>
+			<p><i>Source: Tasha’s Cauldron of Everything, p. 156–157</i></p>
+		</description>
+	</element>
+
+	<element name="Region: Mirror Zone" type="Rule" source="Tasha’s Cauldron of Everything" id="ID_WOTC_TCOE_RULE_REGION_MIRROR_ZONE">
+		<supports>DM Rule, Supernatural Region</supports>
+		<description>
+			<p>Also roll when a creature breaks a mirror, teleports or impersonates someone, or when an illusion appears.</p>
+			<table><thead><tr><td>1d100</td><td>Effect</td></tr></thead><tr><td>01–06</td><td>For 24 hours, creatures show features not their own, with advantage on Charisma (Deception) checks and checks to disguise themselves</td></tr><tr><td>07–12</td><td><i>Hallucinatory terrain</i> (DC 15) changes the land</td></tr><tr><td>13–18</td><td>A random creature has <i>blink</i> for 1 minute</td></tr><tr><td>19–24</td><td>Creatures have no reflection until they leave. Wisdom (Insight) checks against them have disadvantage, as do their Charisma (Persuasion) checks against anyone who notices</td></tr><tr><td>25–34</td><td>The reflections of 1d4 creatures attack. Use <b>shadows</b> that are fey and vulnerable to bludgeoning instead of radiant damage</td></tr><tr><td>35–40</td><td>A character has <i>mirror image</i>, with images that sometimes act on their own</td></tr><tr><td>41–46</td><td>For 24 hours, piercing and slashing hits cause bleeding: 1d4 hit points at the start of each turn, and 1d4 more for each further hit. An action and a DC 10 Wisdom (Medicine) check stops it, as does magical healing. Constructs and undead are immune</td></tr><tr><td>47–52</td><td>Anyone who touches their reflection in something they aren’t wearing or carrying can cast <i>misty step</i> at once</td></tr><tr><td>53–58</td><td>A character can cast <i>scrying</i> (DC 17) once within 24 hours, with a mirror in place of components</td></tr><tr><td>59–64</td><td>A random creature’s skin turns to mirror for 24 hours: advantage on saves against spells, and spell attacks against it have disadvantage</td></tr><tr><td>65–70</td><td>A mirror-bladed longsword or shortsword, a <i>sword of wounding</i>, appears within 60 feet of a random creature. It shatters after an attack roll of 1 or 20</td></tr><tr><td>71–76</td><td>For 24 hours, anyone who hits and damages a creature must succeed on a DC 13 Charisma save or take half as much as force damage</td></tr><tr><td>77–82</td><td>Two mirrored disks, 6 feet across, for 1 minute, one of them within 30 feet of the party. Stepping through one leads out of the other</td></tr><tr><td>83–88</td><td>A character’s reflection answers one question, as <i>divination</i></td></tr><tr><td>89–94</td><td>Mirror shards fly for 1 minute. On initiative count 20, they attack a random creature: +6 to hit, 10 (3d6) slashing damage</td></tr><tr><td>95–00</td><td>An exact double of a random creature appears within 30 feet and tries to kill it. It vanishes after 1 hour, or shatters with its gear if it dies</td></tr></table>
+			<p><i>Source: Tasha’s Cauldron of Everything, p. 158–159</i></p>
+		</description>
+	</element>
+
+	<element name="Region: Psychic Resonance" type="Rule" source="Tasha’s Cauldron of Everything" id="ID_WOTC_TCOE_RULE_REGION_PSYCHIC_RESONANCE">
+		<supports>DM Rule, Supernatural Region</supports>
+		<description>
+			<p>Also roll when a creature goes through powerful emotion, takes more psychic damage than its Constitution score, is charmed or frightened, or communicates by telepathy.</p>
+			<table><thead><tr><td>1d100</td><td>Effect</td></tr></thead><tr><td>01–06</td><td>A random creature can cast <i>detect thoughts</i> (DC 13, Intelligence) once within 24 hours, without components</td></tr><tr><td>07–12</td><td>A random creature has <i>mind blank</i> for 24 hours</td></tr><tr><td>13–18</td><td>Loose objects fly for 1 minute. On initiative count 20, a random creature must succeed on a DC 15 Dexterity save or take 2d4 bludgeoning damage</td></tr><tr><td>19–24</td><td>For 1 hour, Intelligence checks to recall information use double proficiency bonus</td></tr><tr><td>25–34</td><td>Humanoids have headaches and nosebleeds: disadvantage on Wisdom (Perception) checks for 1 hour</td></tr><tr><td>35–40</td><td>Within 1 minute, a random creature can use a bonus action once to attack a mind it can see. DC 14 Intelligence save or 4d10 psychic damage</td></tr><tr><td>41–46</td><td>Nightmares. A creature that finishes a rest must succeed on a DC 10 Wisdom save or gain nothing from it</td></tr><tr><td>47–52</td><td>For 1 hour, everyone has telepathy with creatures they can see within 60 feet, and those with a language can answer</td></tr><tr><td>53–58</td><td>For 1 hour, a random creature has advantage on Wisdom (Perception) checks to find creatures within 120 feet, even behind total cover</td></tr><tr><td>59–64</td><td>For 1 hour, disadvantage on Intelligence checks and on Constitution saves to keep concentration</td></tr><tr><td>65–70</td><td>A random creature overhears stray thoughts: advantage on Wisdom (Insight) checks for 1 hour</td></tr><tr><td>71–76</td><td>A random creature can cast <i>telekinesis</i> (DC 15, Intelligence) once within 24 hours, without components</td></tr><tr><td>77–82</td><td>Everyone has resistance to psychic damage for 1 hour</td></tr><tr><td>83–88</td><td>For 1 minute, on initiative count 20, a random creature must succeed on a DC 15 Intelligence save or take 2d6 psychic damage</td></tr><tr><td>89–94</td><td>Joy fills a random creature for 1 minute: advantage on Intelligence, Wisdom and Charisma saves, and disadvantage on attack rolls</td></tr><tr><td>95–00</td><td>Every beast there gains Intelligence 10, if it was lower, and speaks Common and Sylvan, for good</td></tr></table>
+			<p><i>Source: Tasha’s Cauldron of Everything, p. 160–161</i></p>
+		</description>
+	</element>
+
+	<element name="Region: Unraveling Magic" type="Rule" source="Tasha’s Cauldron of Everything" id="ID_WOTC_TCOE_RULE_REGION_UNRAVELING_MAGIC">
+		<supports>DM Rule, Supernatural Region</supports>
+		<description>
+			<p>Also roll when an item’s charges or a spell slot are spent, or when a dragon, fey or elemental of CR 5 or higher dies.</p>
+			<table><thead><tr><td>1d100</td><td>Effect</td></tr></thead><tr><td>01–05</td><td>Magic items except artifacts lose their magic for 1 hour. Attunement then returns</td></tr><tr><td>06–10</td><td>Dead magic zone for 1 hour, as <i>antimagic field</i></td></tr><tr><td>11–15</td><td>A random creature must succeed on a DC 15 Dexterity save or be held in <i>Otiluke’s resilient sphere</i> for 1 minute</td></tr><tr><td>16–20</td><td>A random creature regains one spent spell slot of a random level</td></tr><tr><td>21–25</td><td>For 1 minute, on initiative count 20, a random creature takes 2d4 damage. Roll 1d6 for the type: acid, cold, fire, force, lightning or thunder</td></tr><tr><td>26–30</td><td>A character must succeed on a DC 15 Wisdom save or become a <b>blink dog</b> for 1 hour, as <i>polymorph</i></td></tr><tr><td>31–35</td><td>A random creature loses a spell slot of a random level in harmless sparks</td></tr><tr><td>36–40</td><td>Fire freezes into ice that glows blue and as bright. Extreme cold for 1 day</td></tr><tr><td>41–45</td><td>A random spellcaster is a focus for 1 hour. At the end of each of its turns, others within 10 feet make a Dexterity save against its spell DC or take 1d6 force damage</td></tr><tr><td>46–50</td><td><i>Flaming sphere</i> (DC 15) appears within 5 feet of the party for 1 minute, and moves 30 feet toward the nearest creature on initiative count 20</td></tr><tr><td>51–55</td><td>Nonmagical weapons become +1 magic weapons for 1 hour</td></tr><tr><td>56–60</td><td>A random creature has resistance to force damage and −10 feet speed for 24 hours</td></tr><tr><td>61–65</td><td>Each character learns a wizard cantrip of their choice for 1d8 days</td></tr><tr><td>66–70</td><td>A random creature sparks for 1 hour: bright light for 10 feet and dim light for 10 more, and its touch deals 1d6 force damage</td></tr><tr><td>71–75</td><td>Lightning arcs between two creatures within 30 feet of each other. Each creature in the line makes a DC 13 Dexterity save, taking 4d6 lightning damage or half as much on a success</td></tr><tr><td>76–80</td><td><i>Reverse gravity</i> (DC 18) for 1 minute under a random creature</td></tr><tr><td>81–85</td><td>On initiative count 20, two random creatures make DC 15 Charisma saves. If either fails, they swap places</td></tr><tr><td>86–90</td><td>A random creature breaks spells for 1 hour. Anyone casting within 20 feet must succeed on a DC 15 save with their spellcasting ability or the spell is wasted</td></tr><tr><td>91–95</td><td>Within 24 hours, the first caster to target another creature must succeed on a DC 11 save with their spellcasting ability or be the target instead</td></tr><tr><td>96–00</td><td>A random creature can cast <i>wish</i> once within 1 minute. Reroll if this came up in the last 24 hours</td></tr></table>
+			<p><i>Source: Tasha’s Cauldron of Everything, p. 161–163</i></p>
+		</description>
+	</element>
+
+	<element name="Eldritch Storms" type="Rule" source="Tasha’s Cauldron of Everything" id="ID_WOTC_TCOE_RULE_ELDRITCH_STORMS">
+		<supports>DM Rule, Hazard</supports>
+		<description>
+			<p><b><i>Flaywind.</i></b> Lasts 1d4 × 10 hours. Heavily obscured. A creature exposed to it takes 1d4 slashing damage at the start of each of its turns. It leaves 4d6 feet of sand. A DC 15 Intelligence (Arcana or Nature) or Wisdom (Survival) check gives a minute’s warning.</p>
+			<p><b><i>Flame storm.</i></b> Lasts 2d4 minutes. A creature caught in it takes 2d6 fire damage at the start of each of its turns. It lights loose flammable objects, and gives disadvantage on Wisdom (Perception) checks and ranged attack rolls.</p>
+			<p><b><i>Necrotic tempest.</i></b> Lasts 1d4 hours. At the end of each minute, an exposed creature that isn’t a construct or undead must succeed on a DC 13 Constitution save or take 3d6 necrotic damage. Those who die rise as <b>skeletons</b> or <b>zombies</b> after 1d10 minutes. Crops wither, and wells are undrinkable for 1d4 days.</p>
+			<p><b><i>Thrym’s howl.</i></b> Lasts 2d10 hours. Extreme cold and heavily obscured, with disadvantage on ranged attack rolls and Wisdom (Perception) checks. A creature exposed at the start of its turn takes 2d6 cold damage and can’t regain hit points until it spends 1 hour somewhere warm. Those who die freeze solid. Creatures immune to cold damage are unaffected and can see in it.</p>
+			<p><i>Source: Tasha’s Cauldron of Everything, p. 163–164</i></p>
+		</description>
+	</element>
+
+	<element name="Emotional Echoes" type="Rule" source="Tasha’s Cauldron of Everything" id="ID_WOTC_TCOE_RULE_EMOTIONAL_ECHOES">
+		<supports>DM Rule, Hazard</supports>
+		<description>
+			<p>Once per day, a creature that shows even a hint of the place’s emotion is targeted by <i>suggestion</i> (DC 16) for 24 hours, to stay and act on it.</p>
+			<table><thead><tr><td>Emotion</td><td>Found in</td><td>Urge</td></tr></thead><tr><td>Boldness</td><td>Battlefields, echoing canyons</td><td>Shout hidden truths, act out victories</td></tr><tr><td>Doubt</td><td>Cliffs, deserts</td><td>Hesitate, distrust their own ability</td></tr><tr><td>Fear</td><td>Caves, ruins</td><td>Voice their deepest fears</td></tr><tr><td>Hatred</td><td>Volcanic regions</td><td>Scream and destroy</td></tr><tr><td>Inspiration</td><td>Memorials, natural wonders</td><td>Create art and obsess over it</td></tr><tr><td>Joy</td><td>Glens, flowering fields</td><td>Dance, relax, sing</td></tr><tr><td>Love</td><td>Beaches, orchards</td><td>Confess love, list favorite things</td></tr><tr><td>Sorrow</td><td>Ruins, swamps</td><td>Sob and confess regrets</td></tr></table>
+			<p><i>Source: Tasha’s Cauldron of Everything, p. 164</i></p>
+		</description>
+	</element>
+
+	<element name="Enchanted Springs" type="Rule" source="Tasha’s Cauldron of Everything" id="ID_WOTC_TCOE_RULE_ENCHANTED_SPRINGS">
+		<supports>DM Rule, Hazard</supports>
+		<description>
+			<p>Bottled water loses its magic unless the vial was blessed by whatever enchanted the spring.</p>
+			<table><thead><tr><td>1d12</td><td>Effect</td></tr></thead><tr><td>1</td><td>Touch or drink: <i>bless</i> for 1 hour</td></tr><tr><td>2</td><td>Bathe: golden feathers give +1 AC without armor for 1d4 days</td></tr><tr><td>3</td><td>Touch or drink: sings every sentence, with advantage on Charisma checks, for 24 hours</td></tr><tr><td>4</td><td>Bathe: <i>greater restoration</i>, and golden skin, hair and eyes for 1d4 days</td></tr><tr><td>5</td><td>Bathe: <i>spider climb</i> for 24 hours</td></tr><tr><td>6</td><td>Touch or drink: grows its favorite animal’s tail for 24 hours</td></tr><tr><td>7</td><td>Touch or drink (Intelligence 6+): advantage on Wisdom (Insight) checks and one <i>detect thoughts</i>, until cast or for 24 hours</td></tr><tr><td>8</td><td>Bathe: 1d10 sweet-smelling flowers grow on its head for 7 days</td></tr><tr><td>9</td><td>Touch or drink: 1d4 eyestalks for 1d4 days, which see all around and give advantage on Wisdom (Perception) checks by sight</td></tr><tr><td>10</td><td>Bathe: a sinister voice for 24 hours, with advantage on Charisma (Intimidation) and disadvantage on Charisma (Deception and Persuasion)</td></tr><tr><td>11</td><td>Touch or drink: donkey ears for 1d4 days, with advantage on Wisdom (Perception) checks by hearing</td></tr><tr><td>12</td><td>Bathe: a third eye with truesight 60 ft. for 24 hours</td></tr></table>
+			<p><i>Source: Tasha’s Cauldron of Everything, p. 165–166</i></p>
+		</description>
+	</element>
+
+	<element name="Magic Mushrooms" type="Rule" source="Tasha’s Cauldron of Everything" id="ID_WOTC_TCOE_RULE_MAGIC_MUSHROOMS">
+		<supports>DM Rule, Hazard</supports>
+		<description>
+			<p>When eaten:</p>
+			<table><thead><tr><td>1d10</td><td>Effect</td></tr></thead><tr><td>1</td><td>Skin changes color for good, until <i>greater restoration</i> or similar. Roll 1d4: purple with yellow blotches, orange with tiger stripes, green with red squiggles, or pink with yellow spots</td></tr><tr><td>2</td><td><i>Enlarge/reduce</i> for 1 hour, with an equal chance of either</td></tr><tr><td>3</td><td>Regains 5d8 + 20 hit points</td></tr><tr><td>4</td><td>Can only cluck, but speaks with chickens, for 1 hour or until <i>remove curse</i></td></tr><tr><td>5</td><td>Speaks and understands all languages for 1d4 days</td></tr><tr><td>6</td><td><i>Telepathy</i> for 24 hours</td></tr><tr><td>7</td><td><i>Speak with plants</i> for 8 hours</td></tr><tr><td>8</td><td>Casts <i>time stop</i> at once, without components, using Constitution</td></tr><tr><td>9</td><td>Casts <i>detect thoughts</i> at once, without components, using Constitution</td></tr><tr><td>10</td><td>Mist from its eyes and ears: <i>fog cloud</i> centered on it for 1 hour</td></tr></table>
+			<p><i>Source: Tasha’s Cauldron of Everything, p. 166</i></p>
+		</description>
+	</element>
+
+	<element name="Mimic Colonies" type="Rule" source="Tasha’s Cauldron of Everything" id="ID_WOTC_TCOE_RULE_MIMIC_COLONIES">
+		<supports>DM Rule, Monster</supports>
+		<description>
+			<p>Within 10 miles of a colony, any mimic has telepathy 120 ft. and speaks Common and Undercommon, or two other languages. Count a hostile colony as one more creature of CR 2.</p>
+			<p><b><i>Lair actions.</i></b> On initiative count 20 (losing ties), one of these, never the same twice in a row:</p>
+			<ul><li>Up to three creatures within 300 feet must succeed on a DC 15 Strength save or have speed 0 until count 20 of the next round. Those that fail by 5 or more are restrained instead.</li><li>The colony uses the Help action for a creature within 300 feet.</li><li>Up to three creatures within 300 feet must succeed on a DC 15 Dexterity save or take 13 (3d8) acid damage.</li><li>It reshapes up to a 15-foot cube of nonmagical, lifeless material that it touches, for 1 hour.</li></ul>
+			<p><i>Source: Tasha’s Cauldron of Everything, p. 167–168</i></p>
+		</description>
+	</element>
+
+	<element name="Primal Fruit" type="Rule" source="Tasha’s Cauldron of Everything" id="ID_WOTC_TCOE_RULE_PRIMAL_FRUIT">
+		<supports>DM Rule, Hazard</supports>
+		<description>
+			<p>A plant full of primal magic bears 1d6 fruit a week, each potent for 1 week, even juiced or cooked. Eating one is an action. <i>Identify</i> shows the benefit but not any curse or side effect.</p>
+			<table><thead><tr><td>1d8</td><td>Effect</td></tr></thead><tr><td>1</td><td>Regains 3d8 + 4 hit points. Its skin sheds bright light for 5 feet and dim light for 5 more for 1 hour</td></tr><tr><td>2</td><td>For 1 hour, advantage on Strength attack rolls, checks and saves. Then 1 level of exhaustion</td></tr><tr><td>3</td><td>Hit points and maximum rise by 2d10 until the end of a long rest. Then a DC 15 Charisma save or random lycanthropy</td></tr><tr><td>4</td><td>Resistance to one damage type of the DM’s choice for 1 hour</td></tr><tr><td>5</td><td><i>Death ward</i> for 8 hours, and a DC 13 Constitution save or poisoned for as long</td></tr><tr><td>6</td><td>Advantage on saves against spells for 1 hour</td></tr><tr><td>7</td><td>For 1d4 days, no need for food, drink or sleep, immune to magical sleep, and disadvantage on Wisdom (Perception) checks</td></tr><tr><td>8</td><td>Telepathy with creatures it can see within 120 feet for 24 hours</td></tr></table>
+			<p><i>Source: Tasha’s Cauldron of Everything, p. 168–169</i></p>
+		</description>
+	</element>
+
+	<element name="Unearthly Roads" type="Rule" source="Tasha’s Cauldron of Everything" id="ID_WOTC_TCOE_RULE_UNEARTHLY_ROADS">
+		<supports>DM Rule, Travel</supports>
+		<description>
+			<p>A magical path between two places, on one world or two planes. On it, 1 mile of travel covers 21 miles. Some move, or open only with a key:</p>
+			<table><thead><tr><td>1d6</td><td>Key</td></tr></thead><tr><td>1</td><td>Throw a silver orb through an ancient arch</td></tr><tr><td>2</td><td>Spill a pint of humanoid blood</td></tr><tr><td>3</td><td>Call a certain archfey’s name three times</td></tr><tr><td>4</td><td>Wear the regalia of a lost dynasty</td></tr><tr><td>5</td><td>Give up a memory of joy for good</td></tr><tr><td>6</td><td>Be descended from a legendary hero</td></tr></table>
+			<p><i>Source: Tasha’s Cauldron of Everything, p. 169</i></p>
+		</description>
+	</element>
+
+	<element name="Avalanches" type="Rule" source="Tasha’s Cauldron of Everything" id="ID_WOTC_TCOE_RULE_AVALANCHES">
+		<supports>DM Rule, Hazard</supports>
+		<description>
+			<p>Usually 300 feet wide, 150 feet long and 30 feet thick. Everyone nearby rolls initiative. On counts 10 and 0, it moves 300 feet until it can go no farther.</p>
+			<p>Creatures in its space move with it, fall prone, and make a DC 15 Strength save, taking 1d10 bludgeoning damage or half as much on a success.</p>
+			<p><b><i>Buried.</i></b> When it stops, a creature in it is blinded and restrained, with total cover, and gains 1 level of exhaustion per 5 minutes. It can dig itself out with an action and a DC 15 Strength (Athletics) check, but not after failing three times. Someone else can free it in 1 minute.</p>
+			<p><i>Source: Tasha’s Cauldron of Everything, p. 169–170</i></p>
+		</description>
+	</element>
+
+	<element name="Falling into Water or onto a Creature" type="Rule" source="Tasha’s Cauldron of Everything" id="ID_WOTC_TCOE_RULE_FALLING_INTO_WATER_OR_ONTO_A_CREATURE">
+		<supports>DM Rule, Hazard</supports>
+		<description>
+			<p><b><i>Into water.</i></b> As a reaction, a DC 15 Strength (Athletics) or Dexterity (Acrobatics) check halves the damage.</p>
+			<p><b><i>Onto a creature.</i></b> Unless either is Tiny, the creature below must succeed on a DC 15 Dexterity save or share the falling damage evenly, and fall prone unless it is two or more sizes larger.</p>
+			<p><i>Source: Tasha’s Cauldron of Everything, p. 170</i></p>
+		</description>
+	</element>
+
+	<element name="Spells as Natural Hazards" type="Rule" source="Tasha’s Cauldron of Everything" id="ID_WOTC_TCOE_RULE_SPELLS_AS_NATURAL_HAZARDS">
+		<supports>DM Rule, Hazard</supports>
+		<description>
+			<table><thead><tr><td>Hazard</td><td>Spell</td></tr></thead><tr><td>Ball lightning</td><td><i>Chromatic orb</i></td></tr><tr><td>Blizzard</td><td><i>Cone of cold, ice storm, sleet storm</i></td></tr><tr><td>Earthquake</td><td><i>Earthquake</i></td></tr><tr><td>Falling debris</td><td><i>Conjure barrage, conjure volley</i></td></tr><tr><td>Flood</td><td><i>Control water, tsunami</i></td></tr><tr><td>Fog, smoke</td><td><i>Fog cloud</i></td></tr><tr><td>Lava bomb</td><td><i>Fireball, produce flame</i></td></tr><tr><td>Lightning</td><td><i>Call lightning, lightning bolt</i></td></tr><tr><td>Meteor</td><td><i>Fireball, meteor swarm</i></td></tr><tr><td>Mirage</td><td><i>Hallucinatory terrain</i></td></tr><tr><td>Pyroclastic flow</td><td><i>Incendiary cloud</i></td></tr><tr><td>Radiation</td><td><i>Blight, circle of death</i></td></tr><tr><td>St. Elmo’s fire</td><td><i>Faerie fire</i></td></tr><tr><td>Swamp gas</td><td><i>Dancing lights</i></td></tr><tr><td>Tidal wave</td><td><i>Tsunami</i></td></tr><tr><td>Toxic eruption</td><td><i>Acid splash</i></td></tr><tr><td>Toxic gas</td><td><i>Cloudkill, stinking cloud</i></td></tr><tr><td>Thunder</td><td><i>Thunderwave</i></td></tr><tr><td>Volcanic lightning</td><td><i>Storm of vengeance</i></td></tr><tr><td>Whirlpool</td><td><i>Control water</i></td></tr><tr><td>Wildfire</td><td><i>Fire storm, wall of fire</i></td></tr><tr><td>Windstorm</td><td><i>Gust of wind</i></td></tr></table>
+			<p><i>Source: Tasha’s Cauldron of Everything, p. 170</i></p>
+		</description>
+	</element>
+</elements>

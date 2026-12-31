@@ -1,0 +1,202 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Infernal War Machines</name>
+		<description>Infernal war machine stat blocks and rules from Baldur’s Gate: Descent into Avernus.</description>
+		<update version="0.0.1">
+			<file name="infernal-war-machines.xml" url="https://raw.githubusercontent.com/XplosiveP3nguin/DnD-Build-Content-Repo/master/supplements/descent-into-avernus/dm/infernal-war-machines.xml" />
+		</update>
+	</info>
+
+	<element name="Devil’s Ride [Vehicle]" type="Information" source="Baldur’s Gate: Descent into Avernus" id="ID_WOTC_BGDIA_INFORMATION_DEVILS_RIDE_VEHICLE_STATBLOCK">
+		<supports>DM Rule, Vehicle</supports>
+		<description>
+			<p><i>Large vehicle (500 lb.)</i></p>
+			<ul><li><b>Creature Capacity:</b> 1 Medium creature</li><li><b>Cargo Capacity:</b> 100 lb.</li><li><b>AC:</b> 23 (19 while motionless)</li><li><b>HP:</b> 30 (damage threshold 5, mishap threshold 10)</li><li><b>Speed:</b> 120 ft.</li></ul>
+			<table><thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead><tr><td>14 (+2)</td><td>18 (+4)</td><td>12 (+1)</td><td>0</td><td>0</td><td>0</td></tr></table>
+			<ul><li><b>Damage Immunities:</b> fire, poison, psychic</li><li><b>Condition Immunities:</b> blinded, charmed, deafened, frightened, paralyzed, petrified, poisoned, stunned, unconscious</li></ul>
+			<p><b><i>Jump.</i></b> After moving 30 feet in a straight line, it can clear a gap of up to 60 feet, each foot costing a foot of movement.</p>
+			<p><b><i>Prone Deficiency.</i></b> If it falls prone, it can’t right itself and is incapacitated until pulled upright.</p>
+			<p><b><i>Stunt.</i></b> After moving at least 10 feet in a straight line, the driver can spend 10 feet of movement on a stunt, with a DC 10 Dexterity check using the bike’s Dexterity. On a failure, no more stunts until the driver’s next turn. Failing by 5 or more, bike and riders fall prone and stop dead.</p>
+			<p><b><i>Helm (1 crew, half cover).</i></b> Drive and steer.</p>
+			<p><b><i>Reaction: Juke.</i></b> If it can move, the driver can use a reaction to give it advantage on a Dexterity save.</p>
+			<p><i>Source: Baldur’s Gate: Descent into Avernus, p. 218</i></p>
+		</description>
+		<setters>
+			<set name="size">Large</set>
+			<set name="type">vehicle</set>
+			<set name="creature-capacity">1 Medium creature</set>
+			<set name="cargo-capacity">100 lb.</set>
+			<set name="ac">23 (19 while motionless)</set>
+			<set name="hp">30 (damage threshold 5, mishap threshold 10)</set>
+			<set name="speed">120 ft.</set>
+			<set name="strength">14</set>
+			<set name="dexterity">18</set>
+			<set name="constitution">12</set>
+			<set name="intelligence">0</set>
+			<set name="wisdom">0</set>
+			<set name="charisma">0</set>
+			<set name="immunities">fire, poison, psychic</set>
+			<set name="conditionImmunities">blinded, charmed, deafened, frightened, paralyzed, petrified, poisoned, stunned, unconscious</set>
+		</setters>
+	</element>
+
+	<element name="Tormentor [Vehicle]" type="Information" source="Baldur’s Gate: Descent into Avernus" id="ID_WOTC_BGDIA_INFORMATION_TORMENTOR_VEHICLE_STATBLOCK">
+		<supports>DM Rule, Vehicle</supports>
+		<description>
+			<p><i>Huge vehicle (3,000 lb.)</i></p>
+			<ul><li><b>Creature Capacity:</b> 4 Medium creatures</li><li><b>Cargo Capacity:</b> 500 lb.</li><li><b>AC:</b> 21 (19 while motionless)</li><li><b>HP:</b> 60 (damage threshold 10, mishap threshold 20)</li><li><b>Speed:</b> 100 ft.</li></ul>
+			<table><thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead><tr><td>16 (+3)</td><td>14 (+2)</td><td>14 (+2)</td><td>0</td><td>0</td><td>0</td></tr></table>
+			<ul><li><b>Damage Immunities:</b> fire, poison, psychic</li><li><b>Condition Immunities:</b> blinded, charmed, deafened, frightened, paralyzed, petrified, poisoned, stunned, unconscious</li></ul>
+			<p><b><i>Crushing Wheels.</i></b> It can move through the space of any Medium or smaller creature, which must succeed on a DC 13 Dexterity save or take 11 (2d10) bludgeoning damage and fall prone. If it was already prone, it takes 11 (2d10) more. Only once per turn against each creature.</p>
+			<p><b><i>Prone Deficiency.</i></b> If it rolls over and falls prone, it can’t right itself and is incapacitated until flipped upright.</p>
+			<p><b><i>Magic Weapons.</i></b> Its weapon attacks are magical.</p>
+			<p><b><i>Raking Scythes.</i></b> When it first comes within 5 feet of a creature that isn’t prone, or another vehicle, on a turn, it can deal 13 (2d10 + 2) slashing damage. A DC 13 Dexterity save by the creature or the vehicle’s driver avoids it.</p>
+			<p><b><i>Helm (1 crew, three-quarters cover).</i></b> Drive and steer.</p>
+			<p><b><i>Harpoon Flinger (1 crew, half cover).</i></b> 10 harpoons. <i>Ranged Weapon Attack:</i> +7 to hit, range 120 ft., one target. <i>Hit:</i> 11 (2d8 + 2) piercing damage.</p>
+			<p><b><i>Reaction: Juke.</i></b> If it can move, the driver can use a reaction to give it advantage on a Dexterity save.</p>
+			<p><i>Source: Baldur’s Gate: Descent into Avernus, p. 218</i></p>
+		</description>
+		<setters>
+			<set name="size">Huge</set>
+			<set name="type">vehicle</set>
+			<set name="creature-capacity">4 Medium creatures</set>
+			<set name="cargo-capacity">500 lb.</set>
+			<set name="ac">21 (19 while motionless)</set>
+			<set name="hp">60 (damage threshold 10, mishap threshold 20)</set>
+			<set name="speed">100 ft.</set>
+			<set name="strength">16</set>
+			<set name="dexterity">14</set>
+			<set name="constitution">14</set>
+			<set name="intelligence">0</set>
+			<set name="wisdom">0</set>
+			<set name="charisma">0</set>
+			<set name="immunities">fire, poison, psychic</set>
+			<set name="conditionImmunities">blinded, charmed, deafened, frightened, paralyzed, petrified, poisoned, stunned, unconscious</set>
+		</setters>
+	</element>
+
+	<element name="Demon Grinder [Vehicle]" type="Information" source="Baldur’s Gate: Descent into Avernus" id="ID_WOTC_BGDIA_INFORMATION_DEMON_GRINDER_VEHICLE_STATBLOCK">
+		<supports>DM Rule, Vehicle</supports>
+		<description>
+			<p><i>Gargantuan vehicle (12,000 lb.)</i></p>
+			<ul><li><b>Creature Capacity:</b> 8 Medium creatures</li><li><b>Cargo Capacity:</b> 1 ton</li><li><b>AC:</b> 19</li><li><b>HP:</b> 200 (damage threshold 10, mishap threshold 20)</li><li><b>Speed:</b> 100 ft.</li></ul>
+			<table><thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead><tr><td>18 (+4)</td><td>10 (+0)</td><td>18 (+4)</td><td>0</td><td>0</td><td>0</td></tr></table>
+			<ul><li><b>Damage Immunities:</b> fire, poison, psychic</li><li><b>Condition Immunities:</b> blinded, charmed, deafened, frightened, paralyzed, petrified, poisoned, stunned, unconscious</li></ul>
+			<p><b><i>Crushing Wheels.</i></b> It can move through the space of any Large or smaller creature, which must succeed on a DC 11 Dexterity save or take 22 (4d10) bludgeoning damage and fall prone. If it was already prone, it takes 22 (4d10) more. Only once per turn against each creature.</p>
+			<p><b><i>Magic Weapons.</i></b> Its weapon attacks are magical.</p>
+			<p><b><i>Prone Deficiency.</i></b> If it rolls over and falls prone, it can’t right itself and is incapacitated until flipped upright.</p>
+			<p><b><i>Helm (1 crew, three-quarters cover).</i></b> Drive and steer.</p>
+			<p><b><i>Chomper (1 crew, half cover).</i></b> <i>Melee Weapon Attack:</i> +9 to hit, reach 5 ft., one target. <i>Hit:</i> 25 (6d6 + 4) piercing damage. A target reduced to 0 hit points is ground up, along with its nonmagical items.</p>
+			<p><b><i>Wrecking Ball (1 crew, half cover).</i></b> <i>Melee Weapon Attack:</i> +9 to hit, reach 15 ft., one target. <i>Hit:</i> 40 (8d8 + 4) bludgeoning damage, doubled against objects and structures.</p>
+			<p><b><i>2 Harpoon Flingers (1 crew each, half cover).</i></b> 10 harpoons each. <i>Ranged Weapon Attack:</i> +5 to hit, range 120 ft., one target. <i>Hit:</i> 9 (2d8) piercing damage.</p>
+			<p><i>Source: Baldur’s Gate: Descent into Avernus, p. 219</i></p>
+		</description>
+		<setters>
+			<set name="size">Gargantuan</set>
+			<set name="type">vehicle</set>
+			<set name="creature-capacity">8 Medium creatures</set>
+			<set name="cargo-capacity">1 ton</set>
+			<set name="ac">19</set>
+			<set name="hp">200 (damage threshold 10, mishap threshold 20)</set>
+			<set name="speed">100 ft.</set>
+			<set name="strength">18</set>
+			<set name="dexterity">10</set>
+			<set name="constitution">18</set>
+			<set name="intelligence">0</set>
+			<set name="wisdom">0</set>
+			<set name="charisma">0</set>
+			<set name="immunities">fire, poison, psychic</set>
+			<set name="conditionImmunities">blinded, charmed, deafened, frightened, paralyzed, petrified, poisoned, stunned, unconscious</set>
+		</setters>
+	</element>
+
+	<element name="Scavenger [Vehicle]" type="Information" source="Baldur’s Gate: Descent into Avernus" id="ID_WOTC_BGDIA_INFORMATION_SCAVENGER_VEHICLE_STATBLOCK">
+		<supports>DM Rule, Vehicle</supports>
+		<description>
+			<p><i>Huge vehicle (9,000 lb.)</i></p>
+			<ul><li><b>Creature Capacity:</b> 8 Medium creatures</li><li><b>Cargo Capacity:</b> 2 tons</li><li><b>AC:</b> 20 (19 while motionless)</li><li><b>HP:</b> 150 (damage threshold 10, mishap threshold 20)</li><li><b>Speed:</b> 100 ft.</li></ul>
+			<table><thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead><tr><td>20 (+5)</td><td>12 (+1)</td><td>20 (+5)</td><td>0</td><td>0</td><td>0</td></tr></table>
+			<ul><li><b>Damage Immunities:</b> fire, poison, psychic</li><li><b>Condition Immunities:</b> blinded, charmed, deafened, frightened, paralyzed, petrified, poisoned, stunned, unconscious</li></ul>
+			<p><b><i>Crushing Wheels.</i></b> It can move through the space of any Large or smaller creature, which must succeed on a DC 12 Dexterity save or take 16 (3d10) bludgeoning damage and fall prone. If it was already prone, it takes 16 (3d10) more. Only once per turn against each creature.</p>
+			<p><b><i>Magic Weapons.</i></b> Its weapon attacks are magical.</p>
+			<p><b><i>Prone Deficiency.</i></b> If it rolls over and falls prone, it can’t right itself and is incapacitated until flipped upright.</p>
+			<p><b><i>Helm (1 crew, three-quarters cover).</i></b> Drive and steer.</p>
+			<p><b><i>Grappling Claw (1 crew, half cover).</i></b> <i>Melee Weapon Attack:</i> +10 to hit, reach 15 ft., one target. <i>Hit:</i> The target is grappled (escape DC 12), and restrained if a creature. It holds one target at a time, and the operator can release it as a bonus action.</p>
+			<p><b><i>2 Harpoon Flingers (1 crew each, half cover).</i></b> 10 harpoons. <i>Ranged Weapon Attack:</i> +6 to hit, range 120 ft., one target. <i>Hit:</i> 10 (2d8 + 1) piercing damage.</p>
+			<p><i>Source: Baldur’s Gate: Descent into Avernus, p. 219</i></p>
+		</description>
+		<setters>
+			<set name="size">Huge</set>
+			<set name="type">vehicle</set>
+			<set name="creature-capacity">8 Medium creatures</set>
+			<set name="cargo-capacity">2 tons</set>
+			<set name="ac">20 (19 while motionless)</set>
+			<set name="hp">150 (damage threshold 10, mishap threshold 20)</set>
+			<set name="speed">100 ft.</set>
+			<set name="strength">20</set>
+			<set name="dexterity">12</set>
+			<set name="constitution">20</set>
+			<set name="intelligence">0</set>
+			<set name="wisdom">0</set>
+			<set name="charisma">0</set>
+			<set name="immunities">fire, poison, psychic</set>
+			<set name="conditionImmunities">blinded, charmed, deafened, frightened, paralyzed, petrified, poisoned, stunned, unconscious</set>
+		</setters>
+	</element>
+
+	<element name="Infernal War Machine Rules" type="Rule" source="Baldur’s Gate: Descent into Avernus" id="ID_WOTC_BGDIA_RULE_INFERNAL_WAR_MACHINE_RULES">
+		<supports>DM Rule, Vehicle</supports>
+		<description>
+			<p><b><i>Armor Class.</i></b> 19 + Dexterity modifier. While it isn’t moving, attacks against it have advantage.</p>
+			<p><b><i>Zeros.</i></b> It fails any check or save that uses a score of 0.</p>
+			<p><b><i>Damage threshold.</i></b> Damage below it does nothing.</p>
+			<p><b><i>0 hit points.</i></b> It is wrecked beyond repair, and the souls in its furnace go free.</p>
+			<p><b><i>Antimagic.</i></b> Its engine, furnace and weapons don’t work in an antimagic field.</p>
+			<p><b><i>Opportunity attacks.</i></b> It provokes them, against the vehicle or anyone in reach on or in it without total cover.</p>
+			<p><b><i>Stations.</i></b> One creature each, using its own action, and each station’s action once until the start of that creature’s next turn.</p>
+			<p><b><i>Driving.</i></b> With the engine on, an action moves it up to its speed or stops it. Without a new order, it keeps its course and speed until it hits something. Without a driver, it fails Dexterity saves. A driver proficient with land vehicles adds proficiency to its checks and saves.</p>
+			<p><b><i>Bonus actions.</i></b> Start or stop the engine, make it Dash or Disengage, or feed the furnace.</p>
+			<p><b><i>Soul fuel.</i></b> One <i>soul coin</i> runs it for 24 hours per charge left in the coin.</p>
+			<p><b><i>Demon ichor.</i></b> A flask gives +30 feet speed for 1 minute. At the start of each of the driver’s turns, a 1 on a d20 causes a Furnace Rupture.</p>
+			<p><b><i>Crashing.</i></b> Against something solid or a vehicle of its size or larger, it stops dead. Both take 1d6 bludgeoning damage per 10 feet moved since its last turn (up to 20d6), if that reaches its damage threshold. Everyone aboard makes a DC 15 Strength save, taking the same damage or half as much on a success.</p>
+			<p><b><i>Hitting creatures.</i></b> A creature can use a reaction to make a DC 10 Dexterity save and get clear, or take 1d6 bludgeoning damage per 10 feet moved (up to 20d6). The vehicle carries on if it is at least two sizes larger. If not, it crashes.</p>
+			<p><b><i>Falling.</i></b> Vehicle and riders take normal falling damage and land prone.</p>
+			<p><i>Source: Baldur’s Gate: Descent into Avernus, p. 216–217, 221</i></p>
+		</description>
+	</element>
+
+	<element name="Infernal War Machine Mishaps" type="Rule" source="Baldur’s Gate: Descent into Avernus" id="ID_WOTC_BGDIA_RULE_INFERNAL_WAR_MACHINE_MISHAPS">
+		<supports>DM Rule, Vehicle</supports>
+		<description>
+			<p>Roll when it takes damage from one source that reaches its mishap threshold while moving, or fails a check by more than 5.</p>
+			<table><thead><tr><td>1d20</td><td>Mishap</td><td>Repair DC</td></tr></thead><tr><td>1</td><td><b>Engine Flare.</b> Anyone who starts a turn aboard takes 10 (3d6) fire damage</td><td>15 (Dex)</td></tr><tr><td>2–4</td><td><b>Locked Steering.</b> Straight lines only, and it fails Dexterity checks and saves</td><td>15 (Str)</td></tr><tr><td>5–7</td><td><b>Furnace Rupture.</b> Speed −30 feet</td><td>15 (Str)</td></tr><tr><td>8–10</td><td><b>Weapon Malfunction.</b> One weapon can’t be used</td><td>20 (Str)</td></tr><tr><td>11–13</td><td><b>Blinding Smoke.</b> The helm is heavily obscured, and anyone in it is blinded</td><td>15 (Dex)</td></tr><tr><td>14–16</td><td><b>Shedding Armor.</b> Damage threshold −10</td><td>15 (Str)</td></tr><tr><td>17–19</td><td><b>Damaged Axle.</b> Disadvantage on its Dexterity checks, and on checks and attack rolls by everyone aboard</td><td>20 (Dex)</td></tr><tr><td>20</td><td><b>Flip.</b> It falls prone and stops. Anyone clinging to the outside must succeed on a DC 20 Strength save or be thrown up to 20 feet and land prone. Anyone inside falls prone and must succeed on a DC 15 Strength save or take 10 (3d6) bludgeoning damage</td><td>None</td></tr></table>
+			<p><b><i>Repairs.</i></b> By someone in reach with the right tools who isn’t at a station. Proficiency with the tools applies.</p>
+			<ul><li><b>End a mishap.</b> An action and the check above, with disadvantage if the vehicle is moving.</li><li><b>Remove a level of exhaustion.</b> 1 hour, stationary, with spare parts and a DC 15 Intelligence check.</li><li><b>Restore 2d4 + 2 hit points.</b> 1 hour, stationary, with spare parts and a DC 15 Dexterity check.</li></ul>
+			<p><b><i>Exhaustion.</i></b> It can gain exhaustion, which only repairs remove. At level 6 it drops to 0 hit points.</p>
+			<p><i>Source: Baldur’s Gate: Descent into Avernus, p. 220</i></p>
+		</description>
+	</element>
+
+	<element name="Infernal War Machine Upgrades" type="Rule" source="Baldur’s Gate: Descent into Avernus" id="ID_WOTC_BGDIA_RULE_INFERNAL_WAR_MACHINE_UPGRADES">
+		<supports>DM Rule, Vehicle</supports>
+		<description>
+			<p><b><i>Weapon stations.</i></b> Each replaces one it has. All need 1 crew and give half cover.</p>
+			<ul><li><b>Acidic Bile Sprayer (Recharge 5–6).</b> 30-foot cone, DC 12 Dexterity save, 40 (9d8) acid damage or half as much on a success. A creature reduced to 0 hit points dissolves.</li><li><b>Flamethrower.</b> Line 60 feet long and 5 feet wide, DC 15 Dexterity save, 18 (4d8) fire damage or half as much on a success. It lights loose flammable objects.</li><li><b>Infernal Screamer.</b> A creature within 120 feet that the operator can see makes a DC 15 Wisdom save, taking 26 (4d12) psychic damage or half as much on a success.</li><li><b>Styx Sprayer (3 uses, refilled at the Styx).</b> <i>Ranged Spell Attack:</i> +5 to hit, range 30 ft., one creature. <i>Hit:</i> <i>feeblemind</i> (DC 20). After 30 days, only divine intervention can undo it.</li></ul>
+			<p><b><i>Armor.</i></b> One at a time:</p>
+			<ul><li><b>Canian Armor.</b> AC 22 + Dexterity modifier, immunity to cold damage and extreme cold.</li><li><b>Gilded Death Armor.</b> Resistance to bludgeoning, piercing and slashing damage.</li><li><b>Soul Spike Armor.</b> Any creature except a devil that dies within 30 feet has its soul trapped on a spike and can’t be raised. Destroying the vehicle or the spike (AC 19, 15 hit points, resistant to all but radiant) or casting <i>remove curse</i> on the spike frees it.</li></ul>
+			<p><b><i>Gadgets.</i></b> Bonus action by the driver, once per 24 hours:</p>
+			<ul><li><b>Necrotic Smoke Screen.</b> A 30-foot cube in front or behind, heavily obscured for 1 minute. A creature that enters for the first time on a turn or starts its turn there takes 21 (6d6) necrotic damage. Strong wind clears it.</li><li><b>Teleporter.</b> The vehicle and all in contact with it teleport up to 300 feet to a space the driver can see.</li></ul>
+			<p><i>Source: Baldur’s Gate: Descent into Avernus, p. 221–222</i></p>
+		</description>
+	</element>
+
+	<element name="Avernus Chase Complications" type="Rule" source="Baldur’s Gate: Descent into Avernus" id="ID_WOTC_BGDIA_RULE_AVERNUS_CHASE_COMPLICATIONS">
+		<supports>DM Rule, Chase</supports>
+		<description>
+			<p>A vehicle can Dash as often as its Constitution modifier allows. Failing a complication’s check by 5 or more causes a mishap.</p>
+			<table><thead><tr><td>1d20</td><td>Complication</td></tr></thead><tr><td>1–2</td><td>A creature of Avernus joins the chase</td></tr><tr><td>3</td><td>Fire tornado. DC 15 Dexterity save, or everyone aboard without total cover makes a DC 18 Dexterity save, taking 99 (18d10) fire damage or half as much on a success</td></tr><tr><td>4</td><td>Dust blinds everyone without total cover or goggles until the start of their next turn</td></tr><tr><td>5</td><td>Rock pillars. A DC 15 Dexterity check gives three-quarters cover against other vehicles until the driver’s next turn</td></tr><tr><td>6</td><td>Herd of lesser fiends. DC 15 Strength or Dexterity check, or 30 feet of difficult terrain</td></tr><tr><td>7</td><td>10-foot drop. Anyone unsecured outside must succeed on a DC 15 Dexterity save or fall off</td></tr><tr><td>8</td><td>Uneven ground. DC 10 Dexterity check, or 60 feet of difficult terrain</td></tr><tr><td>9</td><td>Wrecks. If it Dashes this turn, a DC 10 Dexterity check, or it crashes into one</td></tr><tr><td>10</td><td>The ground gives way. DC 10 Dexterity save, or it stops and falls prone. Either way, anyone unsecured outside must succeed on a DC 20 Strength save or be thrown up to 20 feet and land prone</td></tr><tr><td>11–20</td><td>No complication</td></tr></table>
+			<p><i>Source: Baldur’s Gate: Descent into Avernus, p. 222</i></p>
+		</description>
+	</element>
+</elements>

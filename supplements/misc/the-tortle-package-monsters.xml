@@ -1,0 +1,282 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Monsters</name>
+		<description>Stat blocks from The Tortle Package.</description>
+		<update version="0.0.1">
+			<file name="the-tortle-package-monsters.xml" url="https://raw.githubusercontent.com/XplosiveP3nguin/DnD-Build-Content-Repo/master/supplements/misc/the-tortle-package-monsters.xml" />
+		</update>
+	</info>
+
+	<element name="Decapus" type="Information" source="The Tortle Package" id="ID_WOTC_TTP_INFORMATION_DECAPUS_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Large monstrosity, unaligned</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 14 (natural)</li>
+				<li><strong>Hit Points</strong> 75 (10d10 + 20)</li>
+				<li><strong>Speed</strong> 15 ft., climb 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>15 (+2)</td><td>14 (+2)</td><td>14 (+2)</td><td>4 (-3)</td><td>10 (+0)</td><td>7 (-2)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Skills</strong> Athletics +4, Perception +2, Stealth +4</li>
+				<li><strong>Senses</strong> darkvision 60 ft., passive Perception 12</li>
+				<li><strong>Languages</strong> —</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 4 (1,100 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Marine Decapus.</em></strong> A marine variety exists that has a swimming speed of 30 feet and can breathe only underwater.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> The decapus makes two attacks: one with its bite and one with its tentacles.</li>
+				<li><strong><em>Bite.</em></strong> <em>Melee Weapon Attack:</em> +4 to hit, reach 5 ft., one creature grappled by the decapus. <em>Hit:</em> 7 (2d4 + 2) piercing damage.</li>
+				<li><strong><em>Tentacles.</em></strong> <em>Melee Weapon Attack:</em> +4 to hit, reach 10 ft., one target. <em>Hit:</em> 24 (9d4 + 2) bludgeoning damage, or 14 (5d4 + 2) bludgeoning damage if the decapus is grappling a creature other than the target or if the decapus is on the ground or floor. The target is also grappled (escape DC 14) unless the decapus is already grappling a creature. Until this grapple ends, the target is restrained.</li>
+			</ul>
+			<p><em>Source: The Tortle Package, p. 21</em></p>
+		</description>
+		<setters>
+			<set name="size">Large</set>
+			<set name="type">monstrosity</set>
+			<set name="alignment">unaligned</set>
+			<set name="ac">14 (natural)</set>
+			<set name="hp">75 (10d10 + 20)</set>
+			<set name="speed">15 ft., climb 30 ft.</set>
+			<set name="strength">15</set>
+			<set name="dexterity">14</set>
+			<set name="constitution">14</set>
+			<set name="intelligence">4</set>
+			<set name="wisdom">10</set>
+			<set name="charisma">7</set>
+			<set name="skills">Athletics +4, Perception +2, Stealth +4</set>
+			<set name="senses">darkvision 60 ft., passive Perception 12</set>
+			<set name="languages">—</set>
+			<set name="challenge">4</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Geonid" type="Information" source="The Tortle Package" id="ID_WOTC_TTP_INFORMATION_GEONID_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Small elemental, neutral</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 17 (natural)</li>
+				<li><strong>Hit Points</strong> 26 (4d6 + 12)</li>
+				<li><strong>Speed</strong> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>12 (+1)</td><td>10 (+0)</td><td>16 (+3)</td><td>9 (-1)</td><td>14 (+2)</td><td>11 (+0)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Skills</strong> Perception +4, Stealth +2</li>
+				<li><strong>Senses</strong> darkvision 60 ft., tremorsense 30 ft., passive Perception 14</li>
+				<li><strong>Languages</strong> Terran</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 1/4 (50 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Boulder Guise.</em></strong> While fully withdrawn into its shell, the geonid can’t see and is indistinguishable from a small boulder.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Club.</em></strong> <em>Melee Weapon Attack:</em> +3 to hit, reach 5 ft., one target. <em>Hit:</em> 3 (1d4 + 1) bludgeoning damage.</li>
+				<li><strong><em>Stone Tell.</em></strong> The geonid touches a stone object or surface and learns the types of creatures that have been within 10 feet of it in the past 24 hours and the number of each type, but not their identities.</li>
+			</ul>
+			<p><em>Source: The Tortle Package, p. 22</em></p>
+		</description>
+		<setters>
+			<set name="size">Small</set>
+			<set name="type">elemental</set>
+			<set name="alignment">neutral</set>
+			<set name="ac">17 (natural)</set>
+			<set name="hp">26 (4d6 + 12)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">12</set>
+			<set name="dexterity">10</set>
+			<set name="constitution">16</set>
+			<set name="intelligence">9</set>
+			<set name="wisdom">14</set>
+			<set name="charisma">11</set>
+			<set name="skills">Perception +4, Stealth +2</set>
+			<set name="senses">darkvision 60 ft., tremorsense 30 ft., passive Perception 14</set>
+			<set name="languages">Terran</set>
+			<set name="challenge">1/4</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Topi" type="Information" source="The Tortle Package" id="ID_WOTC_TTP_INFORMATION_TOPI_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Small undead, chaotic evil</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 13 (natural)</li>
+				<li><strong>Hit Points</strong> 13 (3d6 + 3)</li>
+				<li><strong>Speed</strong> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>7 (-2)</td><td>15 (+2)</td><td>12 (+1)</td><td>6 (-2)</td><td>10 (+0)</td><td>5 (-3)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Damage Resistances</strong> bludgeoning</li>
+				<li><strong>Damage Immunities</strong> poison</li>
+				<li><strong>Condition Immunities</strong> poisoned</li>
+				<li><strong>Senses</strong> darkvision 60 ft., passive Perception 10</li>
+				<li><strong>Languages</strong> understands the languages it knew in life but can’t speak</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 1/2 (100 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Turn Resistance.</em></strong> The topi has advantage on saving throws against any effect that turns undead.</li>
+				<li><strong><em>Undead Fortitude.</em></strong> If damage reduces the topi to 0 hit points, it must make a Constitution saving throw with a DC of 5 + the damage taken, unless the damage is radiant or from a critical hit. On a success, the topi drops to 1 hit point instead.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Venomous Claws.</em></strong> <em>Melee Weapon Attack:</em> +4 to hit, reach 5 ft., one target. <em>Hit:</em> 4 (1d4 + 2) slashing damage plus 2 (1d4) poison damage, and the target must succeed on a DC 11 Constitution saving throw or be poisoned until the end of its next turn.</li>
+			</ul>
+			<p><em>Source: The Tortle Package, p. 22</em></p>
+		</description>
+		<setters>
+			<set name="size">Small</set>
+			<set name="type">undead</set>
+			<set name="alignment">chaotic evil</set>
+			<set name="ac">13 (natural)</set>
+			<set name="hp">13 (3d6 + 3)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">7</set>
+			<set name="dexterity">15</set>
+			<set name="constitution">12</set>
+			<set name="intelligence">6</set>
+			<set name="wisdom">10</set>
+			<set name="charisma">5</set>
+			<set name="resistances">bludgeoning</set>
+			<set name="immunities">poison</set>
+			<set name="conditionImmunities">poisoned</set>
+			<set name="senses">darkvision 60 ft., passive Perception 10</set>
+			<set name="languages">understands the languages it knew in life but can’t speak</set>
+			<set name="challenge">1/2</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Tortle" type="Information" source="The Tortle Package" id="ID_WOTC_TTP_INFORMATION_TORTLE_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium humanoid (tortle), lawful good</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 17 (natural)</li>
+				<li><strong>Hit Points</strong> 22 (4d8 + 4)</li>
+				<li><strong>Speed</strong> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>15 (+2)</td><td>10 (+0)</td><td>12 (+1)</td><td>11 (+0)</td><td>13 (+1)</td><td>12 (+1)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Skills</strong> Athletics +4, Survival +3</li>
+				<li><strong>Senses</strong> passive Perception 11</li>
+				<li><strong>Languages</strong> Aquan, Common</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 1/4 (50 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Hold Breath.</em></strong> The tortle can hold its breath for 1 hour.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Claws.</em></strong> <em>Melee Weapon Attack:</em> +4 to hit, reach 5 ft., one target. <em>Hit:</em> 4 (1d4 + 2) slashing damage.</li>
+				<li><strong><em>Quarterstaff.</em></strong> <em>Melee Weapon Attack:</em> +4 to hit, reach 5 ft., one target. <em>Hit:</em> 5 (1d6 + 2) bludgeoning damage, or 6 (1d8 + 2) bludgeoning damage when used with two hands.</li>
+				<li><strong><em>Light Crossbow.</em></strong> <em>Ranged Weapon Attack:</em> +2 to hit, range 80/320 ft., one target. <em>Hit:</em> 4 (1d8) piercing damage.</li>
+				<li><strong><em>Shell Defense.</em></strong> The tortle withdraws into its shell. Until it emerges, it gains a +4 bonus to AC and has advantage on Strength and Constitution saving throws. While in its shell, it is prone, its speed is 0 and can’t increase, it has disadvantage on Dexterity saving throws, it can’t take reactions, and the only action it can take is a bonus action to emerge.</li>
+			</ul>
+			<p><em>Source: The Tortle Package, p. 23</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">humanoid (tortle)</set>
+			<set name="alignment">lawful good</set>
+			<set name="ac">17 (natural)</set>
+			<set name="hp">22 (4d8 + 4)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">15</set>
+			<set name="dexterity">10</set>
+			<set name="constitution">12</set>
+			<set name="intelligence">11</set>
+			<set name="wisdom">13</set>
+			<set name="charisma">12</set>
+			<set name="skills">Athletics +4, Survival +3</set>
+			<set name="senses">passive Perception 11</set>
+			<set name="languages">Aquan, Common</set>
+			<set name="challenge">1/4</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Tortle Druid" type="Information" source="The Tortle Package" id="ID_WOTC_TTP_INFORMATION_TORTLE_DRUID_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium humanoid (tortle), lawful neutral</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 17 (natural)</li>
+				<li><strong>Hit Points</strong> 33 (6d8 + 6)</li>
+				<li><strong>Speed</strong> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>14 (+2)</td><td>10 (+0)</td><td>12 (+1)</td><td>11 (+0)</td><td>15 (+2)</td><td>12 (+1)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Skills</strong> Animal Handling +4, Nature +2, Survival +4</li>
+				<li><strong>Senses</strong> passive Perception 12</li>
+				<li><strong>Languages</strong> Aquan, Common</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 2 (450 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Hold Breath.</em></strong> The tortle can hold its breath for 1 hour.</li>
+				<li><strong><em>Spellcasting.</em></strong> The tortle is a 4th-level spellcaster. Its spellcasting ability is Wisdom (spell save DC 12, +4 to hit with spell attacks). It has the following druid spells prepared:</li>
+				<li style="margin-left:1em">Cantrips (at will): <em>druidcraft, guidance, produce flame</em></li>
+				<li style="margin-left:1em">1st level (4 slots): <em>animal friendship, cure wounds, speak with animals, thunderwave</em></li>
+				<li style="margin-left:1em">2nd level (3 slots): <em>darkvision, hold person</em></li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Claws.</em></strong> <em>Melee Weapon Attack:</em> +4 to hit, reach 5 ft., one target. <em>Hit:</em> 4 (1d4 + 2) slashing damage.</li>
+				<li><strong><em>Quarterstaff.</em></strong> <em>Melee Weapon Attack:</em> +4 to hit, reach 5 ft., one target. <em>Hit:</em> 5 (1d6 + 2) bludgeoning damage, or 6 (1d8 + 2) bludgeoning damage when used with two hands.</li>
+				<li><strong><em>Shell Defense.</em></strong> The tortle withdraws into its shell. Until it emerges, it gains a +4 bonus to AC and has advantage on Strength and Constitution saving throws. While in its shell, it is prone, its speed is 0 and can’t increase, it has disadvantage on Dexterity saving throws, it can’t take reactions, and the only action it can take is a bonus action to emerge.</li>
+			</ul>
+			<p><em>Source: The Tortle Package, p. 23</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">humanoid (tortle)</set>
+			<set name="alignment">lawful neutral</set>
+			<set name="ac">17 (natural)</set>
+			<set name="hp">33 (6d8 + 6)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">14</set>
+			<set name="dexterity">10</set>
+			<set name="constitution">12</set>
+			<set name="intelligence">11</set>
+			<set name="wisdom">15</set>
+			<set name="charisma">12</set>
+			<set name="skills">Animal Handling +4, Nature +2, Survival +4</set>
+			<set name="senses">passive Perception 12</set>
+			<set name="languages">Aquan, Common</set>
+			<set name="challenge">2</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+</elements>

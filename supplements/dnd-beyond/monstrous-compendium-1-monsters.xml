@@ -1,0 +1,632 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Monsters</name>
+		<description>Stat blocks from Monstrous Compendium Volume One: Spelljammer Creatures.</description>
+		<update version="0.0.1">
+			<file name="monstrous-compendium-1-monsters.xml" url="https://raw.githubusercontent.com/XplosiveP3nguin/DnD-Build-Content-Repo/master/supplements/dnd-beyond/monstrous-compendium-1-monsters.xml" />
+		</update>
+	</info>
+
+	<element name="Asteroid Spider" type="Information" source="Monstrous Compendium Volume One: Spelljammer Creatures" id="ID_WOTC_MCV1_INFORMATION_ASTEROID_SPIDER_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Gargantuan Monstrosity, Typically Neutral Evil</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 17 (natural armor)</li>
+				<li><strong>Hit Points</strong> 348 (24d20 + 96)</li>
+				<li><strong>Speed</strong> 60 ft., fly 60 ft. (hover)</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>26 (+8)</td><td>10 (+0)</td><td>18 (+4)</td><td>17 (+3)</td><td>13 (+1)</td><td>12 (+1)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Saving Throws</strong> Con +9, Wis +6</li>
+				<li><strong>Skills</strong> Perception +11, Stealth +5</li>
+				<li><strong>Senses</strong> darkvision 120 ft., blindsight 120 ft. while the spider’s eyes are closed, passive Perception 21</li>
+				<li><strong>Languages</strong> —</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 15 (13,000 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +5</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>False Appearance.</em></strong> If the spider is motionless with its eyes and mouth closed and its legs wrapped around its body when combat starts, it has advantage on its initiative roll. A creature that hasn’t seen it move or act must succeed on a DC 18 Intelligence (Investigation) check to tell that it isn’t an asteroid.</li>
+				<li><strong><em>Legendary Resistance (3/Day).</em></strong> If the spider fails a saving throw, it can choose to succeed instead.</li>
+				<li><strong><em>Unusual Nature.</em></strong> The spider doesn’t require air.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> The spider makes two Web Strand attacks, uses Reel, and makes two Bite attacks.</li>
+				<li><strong><em>Bite.</em></strong> <em>Melee Weapon Attack:</em> +13 to hit, reach 10 ft., one target. <em>Hit:</em> 21 (3d8 + 8) piercing damage plus 10 (3d6) acid damage.</li>
+				<li><strong><em>Web Strand.</em></strong> <em>Ranged Weapon Attack:</em> +13 to hit, reach 120 ft., one creature. <em>Hit:</em> The target is grappled (escape DC 18). The strand has AC 12, 20 hit points, vulnerability to fire damage, and immunity to bludgeoning, poison, and psychic damage. The spider can grapple up to six creatures at a time with its strands.</li>
+				<li><strong><em>Reel.</em></strong> The spider pulls each creature it is grappling up to 60 feet straight toward itself.</li>
+			</ul>
+			<h4 style="margin-top:10px">Bonus Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Snare Ship (1/Day).</em></strong> The spider weaves a magical web around a spelljamming ship it can see within 120 feet. For 1 minute, the web suppresses the magic of any <em>spelljamming helm</em> aboard, and the ship’s decks and other surfaces that aren’t enclosed are difficult terrain. Damage can’t harm the web, but casting <em>dispel magic</em> (DC 18) destroys it.</li>
+			</ul>
+			<p><em>Source: Monstrous Compendium Volume One: Spelljammer Creatures, p. 3</em></p>
+		</description>
+		<setters>
+			<set name="size">Gargantuan</set>
+			<set name="type">Monstrosity</set>
+			<set name="alignment">Typically Neutral Evil</set>
+			<set name="ac">17 (natural armor)</set>
+			<set name="hp">348 (24d20 + 96)</set>
+			<set name="speed">60 ft., fly 60 ft. (hover)</set>
+			<set name="strength">26</set>
+			<set name="dexterity">10</set>
+			<set name="constitution">18</set>
+			<set name="intelligence">17</set>
+			<set name="wisdom">13</set>
+			<set name="charisma">12</set>
+			<set name="saves">Con +9, Wis +6</set>
+			<set name="skills">Perception +11, Stealth +5</set>
+			<set name="senses">darkvision 120 ft., blindsight 120 ft. while the spider’s eyes are closed, passive Perception 21</set>
+			<set name="languages">—</set>
+			<set name="challenge">15</set>
+			<set name="proficiency">5</set>
+		</setters>
+	</element>
+
+	<element name="Clockwork Horror" type="Information" source="Monstrous Compendium Volume One: Spelljammer Creatures" id="ID_WOTC_MCV1_INFORMATION_CLOCKWORK_HORROR_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Small Construct, Typically Lawful Evil</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 18 (natural armor)</li>
+				<li><strong>Hit Points</strong> 60 (8d6 + 32)</li>
+				<li><strong>Speed</strong> 30 ft., climb 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>14 (+2)</td><td>14 (+2)</td><td>18 (+4)</td><td>13 (+1)</td><td>14 (+2)</td><td>10 (+0)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Saving Throws</strong> Str +4, Wis +4</li>
+				<li><strong>Skills</strong> Perception +6</li>
+				<li><strong>Damage Immunities</strong> lightning, poison</li>
+				<li><strong>Condition Immunities</strong> blinded, charmed, deafened, exhaustion, frightened, paralyzed, petrified, poisoned</li>
+				<li><strong>Senses</strong> darkvision 120 ft., passive Perception 16</li>
+				<li><strong>Languages</strong> Thri-kreen, Ziklight</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 2 (450 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Shutdown.</em></strong> If targeted by <em>dispel magic</em>, the horror must succeed on a Constitution saving throw against the caster’s spell save DC or fall unconscious for 1 minute or until it takes any damage.</li>
+				<li><strong><em>Unusual Nature.</em></strong> The horror doesn’t require air, food, drink, or sleep.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> The horror makes one Bite attack and two Rotating Saw attacks, or it makes two Lightning Jolt attacks.</li>
+				<li><strong><em>Bite.</em></strong> <em>Melee Weapon Attack:</em> +4 to hit, reach 5 ft., one target. <em>Hit:</em> 6 (1d8 + 2) piercing damage.</li>
+				<li><strong><em>Rotating Saw.</em></strong> <em>Melee Weapon Attack:</em> +4 to hit, reach 5 ft., one target. <em>Hit:</em> 4 (1d4 + 2) slashing damage.</li>
+				<li><strong><em>Lightning Jolt.</em></strong> <em>Ranged Spell Attack:</em> +4 to hit, range 120 ft., one target. <em>Hit:</em> 7 (1d10 + 2) lightning damage.</li>
+				<li><strong><em>Spelljamming Helm Interface.</em></strong> The horror attaches to a <em>spelljamming helm</em> it can see within 5 feet and attunes to it instantly, ending any other creature’s attunement to it. The horror can operate the helm even though it isn’t a spellcaster. It can detach as a bonus action, which ends its attunement.</li>
+			</ul>
+			<p><em>Source: Monstrous Compendium Volume One: Spelljammer Creatures, p. 4</em></p>
+		</description>
+		<setters>
+			<set name="size">Small</set>
+			<set name="type">Construct</set>
+			<set name="alignment">Typically Lawful Evil</set>
+			<set name="ac">18 (natural armor)</set>
+			<set name="hp">60 (8d6 + 32)</set>
+			<set name="speed">30 ft., climb 30 ft.</set>
+			<set name="strength">14</set>
+			<set name="dexterity">14</set>
+			<set name="constitution">18</set>
+			<set name="intelligence">13</set>
+			<set name="wisdom">14</set>
+			<set name="charisma">10</set>
+			<set name="saves">Str +4, Wis +4</set>
+			<set name="skills">Perception +6</set>
+			<set name="immunities">lightning, poison</set>
+			<set name="conditionImmunities">blinded, charmed, deafened, exhaustion, frightened, paralyzed, petrified, poisoned</set>
+			<set name="senses">darkvision 120 ft., passive Perception 16</set>
+			<set name="languages">Thri-kreen, Ziklight</set>
+			<set name="challenge">2</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Eldritch Lich" type="Information" source="Monstrous Compendium Volume One: Spelljammer Creatures" id="ID_WOTC_MCV1_INFORMATION_ELDRITCH_LICH_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium Undead, Typically Neutral Evil</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 17 (natural armor)</li>
+				<li><strong>Hit Points</strong> 165 (22d8 + 66)</li>
+				<li><strong>Speed</strong> 30 ft., fly 30 ft. (hover)</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>11 (+0)</td><td>18 (+4)</td><td>16 (+3)</td><td>19 (+4)</td><td>14 (+2)</td><td>12 (+1)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Saving Throws</strong> Int +9, Wis +7</li>
+				<li><strong>Skills</strong> Arcana +14, Perception +7</li>
+				<li><strong>Damage Resistances</strong> necrotic, poison</li>
+				<li><strong>Condition Immunities</strong> charmed, exhaustion, frightened, paralyzed, poisoned</li>
+				<li><strong>Senses</strong> truesight 120 ft., passive Perception 17</li>
+				<li><strong>Languages</strong> Common, Deep Speech, telepathy 120 ft.</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 15 (13,000 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +5</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Far Realm Parasite.</em></strong> The lich’s soul is held in a wormlike parasite inside its torso. When the lich dies, it implodes into the parasite, which vanishes into the Far Realm. After 2d4 days, the lich reappears within 1d4 miles of where it died. If it died inside a <em>magic circle</em> cast to contain Undead, it reappears as an <strong>otyugh</strong> with all its memories instead.</li>
+				<li><strong><em>Legendary Resistance (4/Day).</em></strong> If the lich fails a saving throw, it can choose to succeed instead.</li>
+				<li><strong><em>Unusual Nature.</em></strong> The lich doesn’t need air, food, drink, or sleep.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> The lich makes one Parasitic Tentacle attack or uses Spellcasting. It also uses Psychic Whisper twice.</li>
+				<li><strong><em>Parasitic Tentacle.</em></strong> <em>Melee Weapon Attack:</em> +9 to hit, reach 10 ft., one creature. <em>Hit:</em> 25 (6d6 + 4) piercing damage plus 25 (6d6 + 4) necrotic damage, and the target must succeed on a DC 17 Constitution saving throw or be poisoned. It repeats the save at the end of each of its turns, ending the effect on a success. On its third failed save, the target dies and dissolves into a <strong>gibbering mouther</strong> that obeys the lich and uses the target’s initiative.</li>
+				<li><strong><em>Psychic Whisper.</em></strong> One creature the lich can see within 120 feet must succeed on a DC 17 Wisdom saving throw or take 25 (6d6 + 4) psychic damage and be stunned until the end of the lich’s next turn.</li>
+				<li><strong><em>Spellcasting.</em></strong> The lich casts one of the following spells, using Intelligence as the spellcasting ability (spell save DC 17):</li>
+				<li style="margin-left:1em">At will: <em>detect magic, mage hand, prestidigitation</em></li>
+				<li style="margin-left:1em">2/day each: <em>dispel magic, hunger of Hadar, lightning bolt</em></li>
+				<li style="margin-left:1em">1/day each: <em>arcane eye, dimension door, plane shift (self only)</em></li>
+			</ul>
+			<h4 style="margin-top:10px">Reactions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Far Realm Step.</em></strong> Right after taking damage, the lich magically teleports with anything it is wearing or carrying up to 60 feet to an unoccupied space it can see.</li>
+			</ul>
+			<p><em>Source: Monstrous Compendium Volume One: Spelljammer Creatures, p. 6</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">Undead</set>
+			<set name="alignment">Typically Neutral Evil</set>
+			<set name="ac">17 (natural armor)</set>
+			<set name="hp">165 (22d8 + 66)</set>
+			<set name="speed">30 ft., fly 30 ft. (hover)</set>
+			<set name="strength">11</set>
+			<set name="dexterity">18</set>
+			<set name="constitution">16</set>
+			<set name="intelligence">19</set>
+			<set name="wisdom">14</set>
+			<set name="charisma">12</set>
+			<set name="saves">Int +9, Wis +7</set>
+			<set name="skills">Arcana +14, Perception +7</set>
+			<set name="resistances">necrotic, poison</set>
+			<set name="conditionImmunities">charmed, exhaustion, frightened, paralyzed, poisoned</set>
+			<set name="senses">truesight 120 ft., passive Perception 17</set>
+			<set name="languages">Common, Deep Speech, telepathy 120 ft.</set>
+			<set name="challenge">15</set>
+			<set name="proficiency">5</set>
+		</setters>
+	</element>
+
+	<element name="Fractine" type="Information" source="Monstrous Compendium Volume One: Spelljammer Creatures" id="ID_WOTC_MCV1_INFORMATION_FRACTINE_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Large Construct, Typically Neutral</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 14 (natural armor)</li>
+				<li><strong>Hit Points</strong> 110 (13d10 + 39)</li>
+				<li><strong>Speed</strong> 0 ft., fly 60 ft. (hover)</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>1 (-5)</td><td>13 (+1)</td><td>16 (+3)</td><td>18 (+4)</td><td>18 (+4)</td><td>11 (+0)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Skills</strong> Perception +8</li>
+				<li><strong>Condition Immunities</strong> blinded, charmed, deafened, exhaustion, frightened, grappled, paralyzed, petrified, poisoned, prone, restrained, stunned</li>
+				<li><strong>Senses</strong> blindsight 360 ft. (blind beyond this radius), passive Perception 18</li>
+				<li><strong>Languages</strong> —</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 9 (5,000 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +4</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Magic Resistance.</em></strong> The fractine has advantage on saving throws against spells and other magical effects.</li>
+				<li><strong><em>Scrying Focus.</em></strong> A spellcaster within 5 feet of the fractine can use it as a substitute focus for <em>scrying</em> or similar magic.</li>
+				<li><strong><em>Two-Dimensionality.</em></strong> The fractine can occupy another creature’s space and vice versa, and it can move through creatures and objects as if they were difficult terrain. It takes 5 (1d10) force damage if it ends its turn inside an object.</li>
+				<li><strong><em>Unusual Nature.</em></strong> The fractine doesn’t require air, drink, or sleep.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Extradimensional Touch.</em></strong> <em>Melee Spell Attack:</em> +5 to hit, reach 5 ft., one target. <em>Hit:</em> 28 (8d6) force damage.</li>
+			</ul>
+			<h4 style="margin-top:10px">Bonus Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Imprison.</em></strong> One creature of the fractine’s size or smaller in its space must succeed on a DC 16 Dexterity saving throw or be imprisoned in a demiplane, with a distorted image of it showing on the fractine’s surface. The demiplane moves with the fractine, has indestructible, opaque walls, and is just big enough for the prisoner, which doesn’t suffer from hunger or thirst. No one else can enter it, and the fractine can’t be harmed from inside. The fractine can hold one creature at a time and can release it as a bonus action. The creature is also freed if the fractine drops to 0 hit points or if it uses magic that allows planar travel, such as <em>plane shift</em>. It reappears in the unoccupied space nearest to the fractine.</li>
+			</ul>
+			<h4 style="margin-top:10px">Reactions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Mirrored Damage.</em></strong> When a creature the fractine can see within 120 feet damages it, that creature makes a DC 16 Constitution saving throw, taking 28 (8d6) force damage on a failure, or half as much damage on a success.</li>
+				<li><strong><em>Split.</em></strong> When the fractine is Large, has at least 10 hit points left, and takes bludgeoning, piercing, slashing, or thunder damage, it splits into two Medium fractines in its space, each with half its hit points, rounded down. Any creature in its demiplane is released into the unoccupied space nearest to them.</li>
+			</ul>
+			<p><em>Source: Monstrous Compendium Volume One: Spelljammer Creatures, p. 7</em></p>
+		</description>
+		<setters>
+			<set name="size">Large</set>
+			<set name="type">Construct</set>
+			<set name="alignment">Typically Neutral</set>
+			<set name="ac">14 (natural armor)</set>
+			<set name="hp">110 (13d10 + 39)</set>
+			<set name="speed">0 ft., fly 60 ft. (hover)</set>
+			<set name="strength">1</set>
+			<set name="dexterity">13</set>
+			<set name="constitution">16</set>
+			<set name="intelligence">18</set>
+			<set name="wisdom">18</set>
+			<set name="charisma">11</set>
+			<set name="skills">Perception +8</set>
+			<set name="conditionImmunities">blinded, charmed, deafened, exhaustion, frightened, grappled, paralyzed, petrified, poisoned, prone, restrained, stunned</set>
+			<set name="senses">blindsight 360 ft. (blind beyond this radius), passive Perception 18</set>
+			<set name="languages">—</set>
+			<set name="challenge">9</set>
+			<set name="proficiency">4</set>
+		</setters>
+	</element>
+
+	<element name="Gadabout" type="Information" source="Monstrous Compendium Volume One: Spelljammer Creatures" id="ID_WOTC_MCV1_INFORMATION_GADABOUT_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium Plant, Unaligned</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 11 (natural armor)</li>
+				<li><strong>Hit Points</strong> 11 (2d8 + 2)</li>
+				<li><strong>Speed</strong> 10 ft., fly 60 ft. (hover)</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>12 (+1)</td><td>10 (+0)</td><td>14 (+2)</td><td>1 (-5)</td><td>6 (-2)</td><td>1 (-5)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Damage Vulnerabilities</strong> fire</li>
+				<li><strong>Condition Immunities</strong> blinded, charmed, deafened, exhaustion, frightened, paralyzed, petrified</li>
+				<li><strong>Senses</strong> blindsight 10 ft. (blind beyond this radius), passive Perception 8</li>
+				<li><strong>Languages</strong> —</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 1/8 (25 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Air Envelope.</em></strong> While it has at least 1 hit point, the gadabout can surround itself with an air envelope in a vacuum. The air sustains the gadabout and one other creature in its space indefinitely.</li>
+				<li><strong><em>Unusual Nature.</em></strong> The gadabout doesn’t require food or sleep.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> The gadabout makes two Branch attacks.</li>
+				<li><strong><em>Branch.</em></strong> <em>Melee Weapon Attack:</em> +3 to hit, reach 5 ft., one target. <em>Hit:</em> 3 (1d4 + 1) slashing damage.</li>
+				<li><strong><em>Wrap.</em></strong> The gadabout enters the space of a willing Medium or Small creature within 5 feet and wraps its branches around it. The target is grappled (escape DC 0), and if it tries to escape, the gadabout uses its reaction to move to the nearest unoccupied space. While grappled this way, the target decides where the gadabout moves on the gadabout’s turns and moves with it.</li>
+			</ul>
+			<p><em>Source: Monstrous Compendium Volume One: Spelljammer Creatures, p. 8</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">Plant</set>
+			<set name="alignment">Unaligned</set>
+			<set name="ac">11 (natural armor)</set>
+			<set name="hp">11 (2d8 + 2)</set>
+			<set name="speed">10 ft., fly 60 ft. (hover)</set>
+			<set name="strength">12</set>
+			<set name="dexterity">10</set>
+			<set name="constitution">14</set>
+			<set name="intelligence">1</set>
+			<set name="wisdom">6</set>
+			<set name="charisma">1</set>
+			<set name="vulnerabilities">fire</set>
+			<set name="conditionImmunities">blinded, charmed, deafened, exhaustion, frightened, paralyzed, petrified</set>
+			<set name="senses">blindsight 10 ft. (blind beyond this radius), passive Perception 8</set>
+			<set name="languages">—</set>
+			<set name="challenge">1/8</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Goon Balloon" type="Information" source="Monstrous Compendium Volume One: Spelljammer Creatures" id="ID_WOTC_MCV1_INFORMATION_GOON_BALLOON_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium Aberration, Typically Chaotic Evil</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 10</li>
+				<li><strong>Hit Points</strong> 6 (1d8 + 2)</li>
+				<li><strong>Speed</strong> 20 ft., climb 20 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>10 (+0)</td><td>11 (+0)</td><td>14 (+2)</td><td>11 (+0)</td><td>14 (+2)</td><td>4 (-3)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Saving Throws</strong> Con +4, Wis +4</li>
+				<li><strong>Skills</strong> Perception +6</li>
+				<li><strong>Damage Vulnerabilities</strong> piercing</li>
+				<li><strong>Senses</strong> darkvision 60 ft., passive Perception 16</li>
+				<li><strong>Languages</strong> Deep Speech</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 1/8 (25 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Burst.</em></strong> When the goon balloon drops to 0 hit points, it bursts and releases gas in a 10-foot-radius sphere centered on itself. Each creature there must succeed on a DC 12 Constitution saving throw or be poisoned for 1 minute. A poisoned creature repeats the save at the end of each of its turns, ending the effect on a success.</li>
+				<li><strong><em>Unusual Nature.</em></strong> The goon balloon doesn’t require air, food, or drink.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> The goon balloon makes two Claw attacks.</li>
+				<li><strong><em>Claw.</em></strong> <em>Melee Weapon Attack:</em> +2 to hit, reach 5 ft., one target. <em>Hit:</em> 3 (1d6) slashing damage.</li>
+				<li><strong><em>Scintillating Eye.</em></strong> One creature the goon balloon can see within 30 feet makes a DC 12 Wisdom saving throw against the magical light of its eyes, taking 6 (1d12) psychic damage on a failure, or half as much damage on a success.</li>
+			</ul>
+			<h4 style="margin-top:10px">Bonus Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Float.</em></strong> The goon balloon moves up to 20 feet vertically in one direction without provoking opportunity attacks. If it ends this movement in the air, it hovers. It can’t be knocked prone while airborne.</li>
+			</ul>
+			<p><em>Source: Monstrous Compendium Volume One: Spelljammer Creatures, p. 9</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">Aberration</set>
+			<set name="alignment">Typically Chaotic Evil</set>
+			<set name="ac">10</set>
+			<set name="hp">6 (1d8 + 2)</set>
+			<set name="speed">20 ft., climb 20 ft.</set>
+			<set name="strength">10</set>
+			<set name="dexterity">11</set>
+			<set name="constitution">14</set>
+			<set name="intelligence">11</set>
+			<set name="wisdom">14</set>
+			<set name="charisma">4</set>
+			<set name="saves">Con +4, Wis +4</set>
+			<set name="skills">Perception +6</set>
+			<set name="vulnerabilities">piercing</set>
+			<set name="senses">darkvision 60 ft., passive Perception 16</set>
+			<set name="languages">Deep Speech</set>
+			<set name="challenge">1/8</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Nightmare Beast" type="Information" source="Monstrous Compendium Volume One: Spelljammer Creatures" id="ID_WOTC_MCV1_INFORMATION_NIGHTMARE_BEAST_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Gargantuan Monstrosity, Typically Chaotic Evil</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 17 (natural armor)</li>
+				<li><strong>Hit Points</strong> 232 (15d20 + 75)</li>
+				<li><strong>Speed</strong> 30 ft., climb 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>26 (+8)</td><td>10 (+0)</td><td>21 (+5)</td><td>9 (-1)</td><td>12 (+1)</td><td>15 (+2)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Senses</strong> darkvision 120 ft., passive Perception 11</li>
+				<li><strong>Languages</strong> understands the languages of its creator but can’t speak</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 16 (15,000 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +5</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Legendary Resistance (2/Day).</em></strong> If the beast fails a saving throw, it can choose to succeed instead.</li>
+				<li><strong><em>Siege Monster.</em></strong> The beast deals double damage to objects and structures.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> The beast makes two Claw attacks and one Tusk attack.</li>
+				<li><strong><em>Claw.</em></strong> <em>Melee Weapon Attack:</em> +13 to hit, reach 15 ft., one target. <em>Hit:</em> 14 (1d12 + 8) slashing damage, and if the target is a creature, it must succeed on a DC 21 Strength saving throw or be knocked prone.</li>
+				<li><strong><em>Tusk.</em></strong> <em>Melee Weapon Attack:</em> +13 to hit, reach 15 ft., one target. <em>Hit:</em> 17 (2d8 + 8) slashing damage.</li>
+				<li><strong><em>Disintegration Gaze (Recharge 5–6).</em></strong> One creature the beast can see within 60 feet makes a DC 18 Constitution saving throw, taking 75 (10d6 + 40) force damage on a failure, or half as much damage on a success. If this magic reduces the target to 0 hit points, the target is disintegrated, leaving only ash and what it was wearing or carrying.</li>
+			</ul>
+			<h4 style="margin-top:10px">Bonus Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Teleport (2/Day).</em></strong> The beast magically teleports with anything it is wearing or carrying up to 120 feet to an unoccupied space it can see.</li>
+			</ul>
+			<h4 style="margin-top:10px">Legendary Actions</h4>
+			<p>The beast can take 3 legendary actions, choosing from the options below. Only one legendary action option can be used at a time and only at the end of another creature’s turn. The beast regains spent legendary actions at the start of its turn.</p>
+			<ul class="unstyled">
+				<li><strong><em>Tusk Attack.</em></strong> The beast makes one Tusk attack.</li>
+				<li><strong><em>Charge (Costs 2 Actions).</em></strong> The beast moves up to its speed without provoking opportunity attacks, then makes two Tusk attacks.</li>
+				<li><strong><em>Frightful Howl (Costs 2 Actions).</em></strong> The beast howls and exhales magical fear gas in a 120-foot cone. Each creature there must succeed on a DC 18 Wisdom saving throw or be frightened of the beast for 1 minute. A creature repeats the save at the end of each of its turns, ending the effect on a success.</li>
+			</ul>
+			<p><em>Source: Monstrous Compendium Volume One: Spelljammer Creatures, p. 10</em></p>
+		</description>
+		<setters>
+			<set name="size">Gargantuan</set>
+			<set name="type">Monstrosity</set>
+			<set name="alignment">Typically Chaotic Evil</set>
+			<set name="ac">17 (natural armor)</set>
+			<set name="hp">232 (15d20 + 75)</set>
+			<set name="speed">30 ft., climb 30 ft.</set>
+			<set name="strength">26</set>
+			<set name="dexterity">10</set>
+			<set name="constitution">21</set>
+			<set name="intelligence">9</set>
+			<set name="wisdom">12</set>
+			<set name="charisma">15</set>
+			<set name="senses">darkvision 120 ft., passive Perception 11</set>
+			<set name="languages">understands the languages of its creator but can’t speak</set>
+			<set name="challenge">16</set>
+			<set name="proficiency">5</set>
+		</setters>
+	</element>
+
+	<element name="Puppeteer Parasite" type="Information" source="Monstrous Compendium Volume One: Spelljammer Creatures" id="ID_WOTC_MCV1_INFORMATION_PUPPETEER_PARASITE_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Tiny Aberration, Typically Neutral Evil</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 15 (natural armor)</li>
+				<li><strong>Hit Points</strong> 71 (11d4 + 44)</li>
+				<li><strong>Speed</strong> 10 ft., fly 30 ft. (hover)</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>2 (-4)</td><td>15 (+2)</td><td>18 (+4)</td><td>16 (+3)</td><td>10 (+0)</td><td>3 (-4)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Saving Throws</strong> Dex +4, Con +6, Wis +2</li>
+				<li><strong>Skills</strong> Stealth +4</li>
+				<li><strong>Damage Vulnerabilities</strong> radiant</li>
+				<li><strong>Damage Resistances</strong> fire, necrotic, poison</li>
+				<li><strong>Condition Immunities</strong> charmed, frightened, poisoned</li>
+				<li><strong>Senses</strong> blindsight 60 ft. (blind beyond this radius), passive Perception 10</li>
+				<li><strong>Languages</strong> telepathy 30 ft.</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 3 (700 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Unusual Nature.</em></strong> The parasite doesn’t require air or sleep.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Cling.</em></strong> <em>Melee Weapon Attack:</em> +4 to hit, reach 5 ft., one creature. <em>Hit:</em> 12 (3d6 + 2) necrotic damage, and the parasite attaches to the target. While attached, it can’t make Cling attacks, and it can detach itself by spending 5 feet of movement. A creature that can reach the parasite can use an action to detach it with a successful DC 14 Strength check.</li>
+				<li><strong><em>Consume Life.</em></strong> The parasite deals 12 (3d6 + 2) necrotic damage to one creature it is attached to that isn’t a Construct or an Undead and regains hit points equal to the damage taken.</li>
+			</ul>
+			<h4 style="margin-top:10px">Bonus Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Suggestion (Psionics; 1/Day).</em></strong> The parasite casts <em>suggestion</em>, requiring no spell components and using Intelligence as the spellcasting ability (spell save DC 13).</li>
+			</ul>
+			<p><em>Source: Monstrous Compendium Volume One: Spelljammer Creatures, p. 11</em></p>
+		</description>
+		<setters>
+			<set name="size">Tiny</set>
+			<set name="type">Aberration</set>
+			<set name="alignment">Typically Neutral Evil</set>
+			<set name="ac">15 (natural armor)</set>
+			<set name="hp">71 (11d4 + 44)</set>
+			<set name="speed">10 ft., fly 30 ft. (hover)</set>
+			<set name="strength">2</set>
+			<set name="dexterity">15</set>
+			<set name="constitution">18</set>
+			<set name="intelligence">16</set>
+			<set name="wisdom">10</set>
+			<set name="charisma">3</set>
+			<set name="saves">Dex +4, Con +6, Wis +2</set>
+			<set name="skills">Stealth +4</set>
+			<set name="vulnerabilities">radiant</set>
+			<set name="resistances">fire, necrotic, poison</set>
+			<set name="conditionImmunities">charmed, frightened, poisoned</set>
+			<set name="senses">blindsight 60 ft. (blind beyond this radius), passive Perception 10</set>
+			<set name="languages">telepathy 30 ft.</set>
+			<set name="challenge">3</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Star Lancer" type="Information" source="Monstrous Compendium Volume One: Spelljammer Creatures" id="ID_WOTC_MCV1_INFORMATION_STAR_LANCER_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Large Celestial, Typically Neutral</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 15 (natural armor)</li>
+				<li><strong>Hit Points</strong> 60 (8d10 + 16)</li>
+				<li><strong>Speed</strong> 0 ft., fly 50 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>18 (+4)</td><td>15 (+2)</td><td>15 (+2)</td><td>10 (+0)</td><td>13 (+1)</td><td>8 (-1)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Saving Throws</strong> Dex +4, Con +4</li>
+				<li><strong>Skills</strong> Perception +3, Stealth +4</li>
+				<li><strong>Damage Resistances</strong> radiant</li>
+				<li><strong>Senses</strong> passive Perception 13</li>
+				<li><strong>Languages</strong> Celestial, telepathy 120 ft.</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 2 (450 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Flyby.</em></strong> The star lancer doesn’t provoke opportunity attacks when it flies out of an enemy’s reach.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Horn.</em></strong> <em>Melee Weapon Attack:</em> +6 to hit, reach 5 ft., one target. <em>Hit:</em> 7 (1d6 + 4) piercing damage. If the star lancer moved at least 20 feet straight toward the target right before the hit, the target takes an extra 10 (3d6) piercing damage.</li>
+				<li><strong><em>Invisibility Cloak (3/Day).</em></strong> The star lancer and one rider of its choice, with anything they are wearing or carrying, magically turn invisible until the star lancer or a rider attacks or casts a spell, or until the star lancer’s concentration ends (as if concentrating on a spell).</li>
+			</ul>
+			<p><em>Source: Monstrous Compendium Volume One: Spelljammer Creatures, p. 12</em></p>
+		</description>
+		<setters>
+			<set name="size">Large</set>
+			<set name="type">Celestial</set>
+			<set name="alignment">Typically Neutral</set>
+			<set name="ac">15 (natural armor)</set>
+			<set name="hp">60 (8d10 + 16)</set>
+			<set name="speed">0 ft., fly 50 ft.</set>
+			<set name="strength">18</set>
+			<set name="dexterity">15</set>
+			<set name="constitution">15</set>
+			<set name="intelligence">10</set>
+			<set name="wisdom">13</set>
+			<set name="charisma">8</set>
+			<set name="saves">Dex +4, Con +4</set>
+			<set name="skills">Perception +3, Stealth +4</set>
+			<set name="resistances">radiant</set>
+			<set name="senses">passive Perception 13</set>
+			<set name="languages">Celestial, telepathy 120 ft.</set>
+			<set name="challenge">2</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Yggdrasti" type="Information" source="Monstrous Compendium Volume One: Spelljammer Creatures" id="ID_WOTC_MCV1_INFORMATION_YGGDRASTI_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Gargantuan Plant, Unaligned</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 15 (natural armor)</li>
+				<li><strong>Hit Points</strong> 112 (9d20 + 18)</li>
+				<li><strong>Speed</strong> 30 ft., fly 60 ft. (hover)</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>20 (+5)</td><td>10 (+0)</td><td>15 (+2)</td><td>3 (-4)</td><td>10 (+0)</td><td>3 (-4)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Damage Vulnerabilities</strong> fire</li>
+				<li><strong>Damage Resistances</strong> bludgeoning, piercing</li>
+				<li><strong>Damage Immunities</strong> lightning</li>
+				<li><strong>Condition Immunities</strong> blinded, deafened, exhaustion</li>
+				<li><strong>Senses</strong> blindsight 120 ft. (blind beyond this radius), passive Perception 10</li>
+				<li><strong>Languages</strong> —</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 7 (2,900 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +3</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Cavities.</em></strong> The yggdrasti’s trunk has 1d4 + 2 separate cavities, each holding one Medium, two Small, or eight Tiny creatures. A creature in a cavity has three-quarters cover against anything that originates outside it.</li>
+				<li><strong><em>False Appearance.</em></strong> If the yggdrasti is motionless and rooted in the ground when combat starts, it has advantage on its initiative roll. A creature that hasn’t seen it move or act must succeed on a DC 18 Intelligence (Investigation) check to tell that it isn’t a dead tree.</li>
+				<li><strong><em>Lightning Conduit.</em></strong> When the yggdrasti is subjected to lightning damage, it takes none. The damage is divided evenly among all creatures it is grappling, and the yggdrasti regains one use of Lightning Discharge.</li>
+				<li><strong><em>Unusual Nature.</em></strong> The yggdrasti doesn’t require air or sleep.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> The yggdrasti makes two Root attacks and uses Lightning Discharge (if available).</li>
+				<li><strong><em>Root.</em></strong> <em>Melee Weapon Attack:</em> +8 to hit, reach 20 ft., one target. <em>Hit:</em> 12 (2d6 + 5) bludgeoning damage, and if the target is a creature, it is grappled (escape DC 15). The yggdrasti has four roots, each of which can grapple one target.</li>
+				<li><strong><em>Lightning Discharge (3/Day).</em></strong> One creature within 120 feet makes a DC 13 Dexterity saving throw, taking 31 (7d8) lightning damage on a failure, or half as much damage on a success.</li>
+			</ul>
+			<p><em>Source: Monstrous Compendium Volume One: Spelljammer Creatures, p. 13</em></p>
+		</description>
+		<setters>
+			<set name="size">Gargantuan</set>
+			<set name="type">Plant</set>
+			<set name="alignment">Unaligned</set>
+			<set name="ac">15 (natural armor)</set>
+			<set name="hp">112 (9d20 + 18)</set>
+			<set name="speed">30 ft., fly 60 ft. (hover)</set>
+			<set name="strength">20</set>
+			<set name="dexterity">10</set>
+			<set name="constitution">15</set>
+			<set name="intelligence">3</set>
+			<set name="wisdom">10</set>
+			<set name="charisma">3</set>
+			<set name="vulnerabilities">fire</set>
+			<set name="resistances">bludgeoning, piercing</set>
+			<set name="immunities">lightning</set>
+			<set name="conditionImmunities">blinded, deafened, exhaustion</set>
+			<set name="senses">blindsight 120 ft. (blind beyond this radius), passive Perception 10</set>
+			<set name="languages">—</set>
+			<set name="challenge">7</set>
+			<set name="proficiency">3</set>
+		</setters>
+	</element>
+</elements>

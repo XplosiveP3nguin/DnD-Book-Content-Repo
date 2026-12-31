@@ -1,0 +1,307 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Running the Game</name>
+		<description>Objects, mobs, chases, siege equipment, diseases and madness from the Dungeon Master’s Guide (2014).</description>
+		<update version="0.0.1">
+			<file name="running-the-game.xml" url="https://raw.githubusercontent.com/XplosiveP3nguin/DnD-Build-Content-Repo/master/core/dungeon-masters-guide/dm/running-the-game.xml" />
+		</update>
+	</info>
+
+	<element name="Object Statistics" type="Rule" source="Dungeon Master’s Guide" id="ID_WOTC_DMG_RULE_OBJECT_STATISTICS">
+		<supports>DM Rule</supports>
+		<description>
+			<table><thead><tr><td>Substance</td><td>AC</td></tr></thead><tr><td>Cloth, paper or rope</td><td>11</td></tr><tr><td>Crystal, glass or ice</td><td>13</td></tr><tr><td>Wood or bone</td><td>15</td></tr><tr><td>Stone</td><td>17</td></tr><tr><td>Iron or steel</td><td>19</td></tr><tr><td>Mithral</td><td>21</td></tr><tr><td>Adamantine</td><td>23</td></tr></table>
+			<p><b>Hit points</b></p><table><thead><tr><td>Size</td><td>Fragile</td><td>Resilient</td></tr></thead><tr><td>Tiny (bottle, lock)</td><td>2 (1d4)</td><td>5 (2d4)</td></tr><tr><td>Small (chest, lute)</td><td>3 (1d6)</td><td>10 (3d6)</td></tr><tr><td>Medium (barrel, chandelier)</td><td>4 (1d8)</td><td>18 (4d8)</td></tr><tr><td>Large (cart, 10-foot-square window)</td><td>5 (1d10)</td><td>27 (5d10)</td></tr></table>
+			<p>Split Huge and Gargantuan objects into Large or smaller sections. Objects are immune to poison and psychic damage. With a damage threshold, damage below it does nothing.</p>
+			<p><i>Source: Dungeon Master’s Guide, p. 246–247</i></p>
+		</description>
+	</element>
+
+	<element name="Improvising Damage (2014)" type="Rule" source="Dungeon Master’s Guide" id="ID_WOTC_DMG_RULE_IMPROVISING_DAMAGE_2014">
+		<supports>DM Rule</supports>
+		<description>
+			<table><thead><tr><td>Dice</td><td>Examples</td></tr></thead><tr><td>1d10</td><td>Hot coals, a falling bookcase, a poison needle</td></tr><tr><td>2d10</td><td>A lightning strike, a fire pit</td></tr><tr><td>4d10</td><td>Rubble in a collapsing tunnel, a vat of acid</td></tr><tr><td>10d10</td><td>Crushing walls, whirling steel blades, wading through lava</td></tr><tr><td>18d10</td><td>Being submerged in lava, a crashing flying fortress</td></tr><tr><td>24d10</td><td>A vortex of elemental fire, the jaws of a godlike or moon-sized creature</td></tr></table>
+			<p>The Trap Severity table shows how dangerous each is at a given level.</p>
+			<p><i>Source: Dungeon Master’s Guide, p. 249</i></p>
+		</description>
+	</element>
+
+	<element name="Targets in Areas of Effect (2014)" type="Rule" source="Dungeon Master’s Guide" id="ID_WOTC_DMG_RULE_TARGETS_IN_AREAS_OF_EFFECT_2014">
+		<supports>DM Rule</supports>
+		<description>
+			<p>Without a grid, divide and round up. Adjust by 1d3 for how bunched up they are.</p>
+			<table><thead><tr><td>Area</td><td>Targets</td></tr></thead><tr><td>Cone</td><td>Size ÷ 10</td></tr><tr><td>Cube or square</td><td>Size ÷ 5</td></tr><tr><td>Cylinder, sphere or circle</td><td>Radius ÷ 5</td></tr><tr><td>Line</td><td>Length ÷ 30</td></tr></table>
+			<p><i>Source: Dungeon Master’s Guide, p. 249</i></p>
+		</description>
+	</element>
+
+	<element name="Mob Attacks (2014)" type="Rule" source="Dungeon Master’s Guide" id="ID_WOTC_DMG_RULE_MOB_ATTACKS_2014">
+		<supports>DM Rule</supports>
+		<description>
+			<p>Subtract the attack bonus from the target’s AC to find the lowest d20 roll that hits. Then, instead of rolling, one hits for every so many attackers:</p>
+			<table><thead><tr><td>Roll needed</td><td>Attackers per hit</td></tr></thead><tr><td>1–5</td><td>1</td></tr><tr><td>6–12</td><td>2</td></tr><tr><td>13–14</td><td>3</td></tr><tr><td>15–16</td><td>4</td></tr><tr><td>17–18</td><td>5</td></tr><tr><td>19</td><td>10</td></tr><tr><td>20</td><td>20</td></tr></table>
+			<p>If they deal different damage, the one that deals the most hits. A creature with several attacks at the same bonus hits once with each. There are no critical hits.</p>
+			<p><i>Source: Dungeon Master’s Guide, p. 250</i></p>
+		</description>
+	</element>
+
+	<element name="Creature Size on a Grid" type="Rule" source="Dungeon Master’s Guide" id="ID_WOTC_DMG_RULE_CREATURE_SIZE_ON_A_GRID">
+		<supports>DM Rule</supports>
+		<description>
+			<table><thead><tr><td>Size</td><td>Squares</td><td>Hexes</td></tr></thead><tr><td>Tiny</td><td>4 per square</td><td>4 per hex</td></tr><tr><td>Small or Medium</td><td>1</td><td>1</td></tr><tr><td>Large</td><td>4 (2 by 2)</td><td>3</td></tr><tr><td>Huge</td><td>9 (3 by 3)</td><td>7</td></tr><tr><td>Gargantuan</td><td>16 (4 by 4) or more</td><td>12 or more</td></tr></table>
+			<p><i>Source: Dungeon Master’s Guide, p. 251</i></p>
+		</description>
+	</element>
+
+	<element name="Flanking" type="Rule" source="Dungeon Master’s Guide" id="ID_WOTC_DMG_RULE_FLANKING">
+		<supports>DM Rule, Optional Rule</supports>
+		<description>
+			<p>A creature and an ally on opposite sides or corners of an enemy’s space, both next to it, have advantage on melee attack rolls against it. Neither can flank if it can’t see the enemy or is incapacitated.</p>
+			<p><b><i>Hexes.</i></b> The two need 2 hexes between them around a Medium or smaller enemy, 4 around a Large one, 5 around Huge and 6 around Gargantuan.</p>
+			<p><i>Source: Dungeon Master’s Guide, p. 251</i></p>
+		</description>
+	</element>
+
+	<element name="Diagonals" type="Rule" source="Dungeon Master’s Guide" id="ID_WOTC_DMG_RULE_DIAGONALS">
+		<supports>DM Rule, Optional Rule</supports>
+		<description>
+			<p>Along diagonal moves and ranges, the first square counts as 5 feet, the second as 10, and so on in turn, even with straight moves in between.</p>
+			<p><i>Source: Dungeon Master’s Guide, p. 252</i></p>
+		</description>
+	</element>
+
+	<element name="Facing" type="Rule" source="Dungeon Master’s Guide" id="ID_WOTC_DMG_RULE_FACING">
+		<supports>DM Rule, Optional Rule</supports>
+		<description>
+			<p>A creature has front, side and rear arcs, and can change facing when it ends its move or as a reaction to another creature’s move. It can target only creatures in its front and side arcs. Attacks from its rear arc have advantage. A shield helps only against attacks from the front and its own side.</p>
+			<p><i>Source: Dungeon Master’s Guide, p. 252</i></p>
+		</description>
+	</element>
+
+	<element name="Chases (2014)" type="Rule" source="Dungeon Master’s Guide" id="ID_WOTC_DMG_RULE_CHASES_2014">
+		<supports>DM Rule, Chase</supports>
+		<description>
+			<p>Everyone rolls initiative. Track the distance from the quarry to the nearest pursuer, the lead.</p>
+			<p><b><i>Dashing.</i></b> Each participant can Dash 3 + Constitution modifier times. Every Dash after that needs a DC 10 Constitution check at the end of the turn, or it gains one level of exhaustion. At level 5 it drops out. A short or long rest removes exhaustion gained in the chase.</p>
+			<p><b><i>Attacks.</i></b> Attacks and spells work as normal, but participants don’t provoke opportunity attacks from each other.</p>
+			<p><b><i>Escape.</i></b> At the end of each round, each quarry makes a Dexterity (Stealth) check. If it beats the highest passive Perception among the pursuers, it escapes. The check fails if the lead never lost sight of it.</p>
+			<table><thead><tr><td>Factor</td><td>Check has</td></tr></thead><tr><td>Many things to hide behind</td><td>Advantage</td></tr><tr><td>Very crowded or noisy area</td><td>Advantage</td></tr><tr><td>Few things to hide behind</td><td>Disadvantage</td></tr><tr><td>Uncrowded or quiet area</td><td>Disadvantage</td></tr><tr><td>The lead is a ranger or proficient in Survival</td><td>Disadvantage</td></tr></table>
+			<p><b><i>Complications.</i></b> Each participant rolls a d20 at the end of its turn. On 1 to 10, a complication affects the next participant in initiative order. Either of them can spend inspiration to cancel it.</p>
+			<p><i>Source: Dungeon Master’s Guide, p. 252–253</i></p>
+		</description>
+	</element>
+
+	<element name="Urban Chase Complications (2014)" type="Rule" source="Dungeon Master’s Guide" id="ID_WOTC_DMG_RULE_URBAN_CHASE_COMPLICATIONS_2014">
+		<supports>DM Rule, Chase</supports>
+		<description>
+			<table><thead><tr><td>1d20</td><td>Complication</td></tr></thead><tr><td>1</td><td><b>Large obstacle</b>, such as a cart. DC 15 Dexterity (Acrobatics) check or it counts as 10 feet of difficult terrain</td></tr><tr><td>2</td><td><b>Crowd.</b> DC 10 Strength (Athletics) or Dexterity (Acrobatics) check or 10 feet of difficult terrain</td></tr><tr><td>3</td><td><b>Window or barrier.</b> DC 10 Strength save to smash through, or bounce off and fall prone</td></tr><tr><td>4</td><td><b>Maze of crates.</b> DC 10 Dexterity (Acrobatics) or Intelligence check or 10 feet of difficult terrain</td></tr><tr><td>5</td><td><b>Slippery ground.</b> DC 10 Dexterity save or fall prone</td></tr><tr><td>6</td><td><b>Fighting dogs.</b> DC 10 Dexterity (Acrobatics) check or take 1d4 piercing damage and 5 feet of difficult terrain</td></tr><tr><td>7</td><td><b>Brawl.</b> DC 15 Strength (Athletics), Dexterity (Acrobatics) or Charisma (Intimidation) check or take 2d4 bludgeoning damage and 10 feet of difficult terrain</td></tr><tr><td>8</td><td><b>Beggar.</b> DC 10 check with the same choices, or toss a coin, or 5 feet of difficult terrain</td></tr><tr><td>9</td><td><b>Overzealous guard.</b> If you move 20 feet or more this turn, it makes an opportunity attack with a spear (+3, 1d6 + 1 piercing)</td></tr><tr><td>10</td><td><b>Sharp turn.</b> DC 10 Dexterity save or take 1d4 bludgeoning damage</td></tr><tr><td>11–20</td><td>No complication</td></tr></table>
+			<p><i>Source: Dungeon Master’s Guide, p. 254</i></p>
+		</description>
+	</element>
+
+	<element name="Wilderness Chase Complications (2014)" type="Rule" source="Dungeon Master’s Guide" id="ID_WOTC_DMG_RULE_WILDERNESS_CHASE_COMPLICATIONS_2014">
+		<supports>DM Rule, Chase</supports>
+		<description>
+			<table><thead><tr><td>1d20</td><td>Complication</td></tr></thead><tr><td>1</td><td><b>Brush.</b> DC 10 Strength (Athletics) or Dexterity (Acrobatics) check or 5 feet of difficult terrain</td></tr><tr><td>2</td><td><b>Uneven ground.</b> DC 10 Dexterity (Acrobatics) check or 10 feet of difficult terrain</td></tr><tr><td>3</td><td><b>Swarm of insects.</b> It makes an opportunity attack (+3, 4d4 piercing)</td></tr><tr><td>4</td><td><b>Stream, ravine or rocks.</b> DC 10 Strength (Athletics) or Dexterity (Acrobatics) check or 10 feet of difficult terrain</td></tr><tr><td>5</td><td><b>Blowing sand, snow or pollen.</b> DC 10 Constitution save or blinded until the end of your turn, with your speed halved</td></tr><tr><td>6</td><td><b>Sudden drop.</b> DC 10 Dexterity save or fall 1d4 × 5 feet</td></tr><tr><td>7</td><td><b>Hunter’s snare.</b> DC 15 Dexterity save or be caught in a net and restrained</td></tr><tr><td>8</td><td><b>Stampede.</b> DC 10 Dexterity save or take 1d4 bludgeoning and 1d4 piercing damage</td></tr><tr><td>9</td><td><b>Razorvine.</b> DC 15 Dexterity save or use 10 feet of movement, or take 1d10 slashing damage</td></tr><tr><td>10</td><td><b>A local creature</b> of the DM’s choice chases you</td></tr><tr><td>11–20</td><td>No complication</td></tr></table>
+			<p><i>Source: Dungeon Master’s Guide, p. 254</i></p>
+		</description>
+	</element>
+
+	<element name="Ballista (2014)" type="Rule" source="Dungeon Master’s Guide" id="ID_WOTC_DMG_SIEGE_BALLISTA">
+		<supports>DM Rule, Siege Equipment</supports>
+		<description>
+			<p><i>Large object</i></p>
+			<ul><li><b>Armor Class:</b> 15</li><li><b>Hit Points:</b> 50</li><li><b>Damage Immunities:</b> poison, psychic</li></ul>
+			<p>One action each to load, aim and fire.</p>
+			<p><b><i>Bolt.</i></b> <i>Ranged Weapon Attack:</i> +6 to hit, range 120/480 ft., one target. <i>Hit:</i> 16 (3d10) piercing damage.</p>
+			<p><i>Source: Dungeon Master’s Guide, p. 255</i></p>
+		</description>
+		<setters>
+			<set name="size">Large</set>
+			<set name="ac">15</set>
+			<set name="hp">50</set>
+			<set name="immunities">poison, psychic</set>
+		</setters>
+	</element>
+
+	<element name="Cannon (2014)" type="Rule" source="Dungeon Master’s Guide" id="ID_WOTC_DMG_SIEGE_CANNON">
+		<supports>DM Rule, Siege Equipment</supports>
+		<description>
+			<p><i>Large object</i></p>
+			<ul><li><b>Armor Class:</b> 19</li><li><b>Hit Points:</b> 75</li><li><b>Damage Immunities:</b> poison, psychic</li></ul>
+			<p>One action each to load, aim and fire.</p>
+			<p><b><i>Cannon Ball.</i></b> <i>Ranged Weapon Attack:</i> +6 to hit, range 600/2,400 ft., one target. <i>Hit:</i> 44 (8d10) bludgeoning damage.</p>
+			<p><i>Source: Dungeon Master’s Guide, p. 255</i></p>
+		</description>
+		<setters>
+			<set name="size">Large</set>
+			<set name="ac">19</set>
+			<set name="hp">75</set>
+			<set name="immunities">poison, psychic</set>
+		</setters>
+	</element>
+
+	<element name="Suspended Cauldron (2014)" type="Rule" source="Dungeon Master’s Guide" id="ID_WOTC_DMG_SIEGE_SUSPENDED_CAULDRON">
+		<supports>DM Rule, Siege Equipment</supports>
+		<description>
+			<p><i>Large object</i></p>
+			<ul><li><b>Armor Class:</b> 19</li><li><b>Hit Points:</b> 20</li><li><b>Damage Immunities:</b> poison, psychic</li></ul>
+			<p>Three actions to fill and one to tip.</p>
+			<p><b><i>Boiling Oil.</i></b> Each creature in the 10-foot square directly below makes a DC 15 Dexterity save, taking 10 (3d6) fire damage on a failure or half as much on a success.</p>
+			<p><i>Source: Dungeon Master’s Guide, p. 255</i></p>
+		</description>
+		<setters>
+			<set name="size">Large</set>
+			<set name="ac">19</set>
+			<set name="hp">20</set>
+			<set name="immunities">poison, psychic</set>
+		</setters>
+	</element>
+
+	<element name="Mangonel (2014)" type="Rule" source="Dungeon Master’s Guide" id="ID_WOTC_DMG_SIEGE_MANGONEL">
+		<supports>DM Rule, Siege Equipment</supports>
+		<description>
+			<p><i>Large object</i></p>
+			<ul><li><b>Armor Class:</b> 15</li><li><b>Hit Points:</b> 100</li><li><b>Damage Immunities:</b> poison, psychic</li></ul>
+			<p>Two actions to load, two to aim and one to fire. It can hit targets behind cover.</p>
+			<p><b><i>Mangonel Stone.</i></b> <i>Ranged Weapon Attack:</i> +5 to hit, range 200/800 ft. (not within 60 feet), one target. <i>Hit:</i> 27 (5d10) bludgeoning damage.</p>
+			<p><i>Source: Dungeon Master’s Guide, p. 255</i></p>
+		</description>
+		<setters>
+			<set name="size">Large</set>
+			<set name="ac">15</set>
+			<set name="hp">100</set>
+			<set name="immunities">poison, psychic</set>
+		</setters>
+	</element>
+
+	<element name="Ram (2014)" type="Rule" source="Dungeon Master’s Guide" id="ID_WOTC_DMG_SIEGE_RAM">
+		<supports>DM Rule, Siege Equipment</supports>
+		<description>
+			<p><i>Large object</i></p>
+			<ul><li><b>Armor Class:</b> 15</li><li><b>Hit Points:</b> 100</li><li><b>Damage Immunities:</b> poison, psychic</li></ul>
+			<p>Needs at least four Medium creatures, who have total cover from above.</p>
+			<p><b><i>Ram.</i></b> <i>Melee Weapon Attack:</i> +8 to hit, reach 5 ft., one object. <i>Hit:</i> 16 (3d10) bludgeoning damage.</p>
+			<p><i>Source: Dungeon Master’s Guide, p. 255</i></p>
+		</description>
+		<setters>
+			<set name="size">Large</set>
+			<set name="ac">15</set>
+			<set name="hp">100</set>
+			<set name="immunities">poison, psychic</set>
+		</setters>
+	</element>
+
+	<element name="Siege Tower (2014)" type="Rule" source="Dungeon Master’s Guide" id="ID_WOTC_DMG_SIEGE_SIEGE_TOWER">
+		<supports>DM Rule, Siege Equipment</supports>
+		<description>
+			<p><i>Gargantuan object</i></p>
+			<ul><li><b>Armor Class:</b> 15</li><li><b>Hit Points:</b> 200</li><li><b>Damage Immunities:</b> poison, psychic</li></ul>
+			<p>Pushed or pulled by soldiers or beasts. Medium or smaller creatures can use it to reach the top of walls up to 40 feet high. Creatures inside have total cover from attacks outside.</p>
+			<p><i>Source: Dungeon Master’s Guide, p. 256</i></p>
+		</description>
+		<setters>
+			<set name="size">Gargantuan</set>
+			<set name="ac">15</set>
+			<set name="hp">200</set>
+			<set name="immunities">poison, psychic</set>
+		</setters>
+	</element>
+
+	<element name="Trebuchet (2014)" type="Rule" source="Dungeon Master’s Guide" id="ID_WOTC_DMG_SIEGE_TREBUCHET">
+		<supports>DM Rule, Siege Equipment</supports>
+		<description>
+			<p><i>Huge object</i></p>
+			<ul><li><b>Armor Class:</b> 15</li><li><b>Hit Points:</b> 150</li><li><b>Damage Immunities:</b> poison, psychic</li></ul>
+			<p>Two actions to load, two to aim and one to fire. It can hit targets behind cover.</p>
+			<p><b><i>Trebuchet Stone.</i></b> <i>Ranged Weapon Attack:</i> +5 to hit, range 300/1,200 ft. (not within 60 feet), one target. <i>Hit:</i> 44 (8d10) bludgeoning damage.</p>
+			<p><i>Source: Dungeon Master’s Guide, p. 256</i></p>
+		</description>
+		<setters>
+			<set name="size">Huge</set>
+			<set name="ac">15</set>
+			<set name="hp">150</set>
+			<set name="immunities">poison, psychic</set>
+		</setters>
+	</element>
+
+	<element name="Cackle Fever" type="Rule" source="Dungeon Master’s Guide" id="ID_WOTC_DMG_RULE_CACKLE_FEVER">
+		<supports>DM Rule, Disease</supports>
+		<description>
+			<p>Affects humanoids except gnomes. After 1d4 hours: fever, confusion, and one level of exhaustion that lasts until cured.</p>
+			<p><b><i>Mad laughter.</i></b> Any great stress, including combat, damage, fear or a nightmare, calls for a DC 13 Constitution save. On a failure, the creature takes 5 (1d10) psychic damage and is incapacitated with laughter for 1 minute, repeating the save at the end of each of its turns.</p>
+			<p><b><i>Spreading.</i></b> A humanoid that starts its turn within 10 feet of someone laughing this way must succeed on a DC 10 Constitution save or be infected. On a success, it is immune to that creature’s laughter for 24 hours.</p>
+			<p><b><i>Recovery.</i></b> After each long rest, a DC 13 Constitution save. Each success lowers the DC of this save and the laughter save by 1d6, and at 0 the disease ends. After three failures, the creature gains an indefinite madness.</p>
+			<p><i>Source: Dungeon Master’s Guide, p. 257</i></p>
+		</description>
+	</element>
+
+	<element name="Sewer Plague" type="Rule" source="Dungeon Master’s Guide" id="ID_WOTC_DMG_RULE_SEWER_PLAGUE">
+		<supports>DM Rule, Disease</supports>
+		<description>
+			<p>From the bite of a carrier or contact with contaminated filth: a humanoid must succeed on a DC 11 Constitution save or be infected.</p>
+			<p>After 1d4 days, it has one level of exhaustion, regains half as many hit points from Hit Dice, and regains none from a long rest.</p>
+			<p>After each long rest, a DC 11 Constitution save: one more level of exhaustion on a failure, one fewer on a success. It recovers when a success takes the exhaustion below 1.</p>
+			<p><i>Source: Dungeon Master’s Guide, p. 257</i></p>
+		</description>
+	</element>
+
+	<element name="Sight Rot" type="Rule" source="Dungeon Master’s Guide" id="ID_WOTC_DMG_RULE_SIGHT_ROT">
+		<supports>DM Rule, Disease</supports>
+		<description>
+			<p>A beast or humanoid that drinks tainted water must succeed on a DC 15 Constitution save or be infected.</p>
+			<p>After a day, −1 to attack rolls and ability checks that rely on sight, worsening by 1 after each long rest. At −5, the victim is blinded until magic such as <i>lesser restoration</i> or <i>heal</i> restores its sight.</p>
+			<p><b><i>Cure.</i></b> With an hour and proficiency with an herbalism kit, one eyebright flower makes a dose of ointment. A dose before a long rest stops the disease worsening after that rest, and three doses cure it.</p>
+			<p><i>Source: Dungeon Master’s Guide, p. 257</i></p>
+		</description>
+	</element>
+
+	<element name="Poison Types and Harvesting" type="Rule" source="Dungeon Master’s Guide" id="ID_WOTC_DMG_RULE_POISON_TYPES_AND_HARVESTING">
+		<supports>DM Rule</supports>
+		<description>
+			<p><b><i>Contact.</i></b> Stays potent on an object until touched or washed off, and affects bare skin.</p>
+			<p><b><i>Ingested.</i></b> Takes a full dose. A partial one may give advantage on the save or deal half damage.</p>
+			<p><b><i>Inhaled.</i></b> Affects creatures in a 5-foot cube, then disperses. Holding your breath doesn’t help.</p>
+			<p><b><i>Injury.</i></b> Stays on a weapon or trap until it deals piercing or slashing damage or is washed off.</p>
+			<p><b><i>Harvesting.</i></b> From a dead or incapacitated creature: 1d6 minutes, then a DC 20 Intelligence (Nature) check, which proficiency with a poisoner’s kit also applies to. A success gives one dose. Failing by 5 or more exposes the character to the poison.</p>
+			<p><i>Source: Dungeon Master’s Guide, p. 257–258</i></p>
+		</description>
+	</element>
+
+	<element name="Madness" type="Rule" source="Dungeon Master’s Guide" id="ID_WOTC_DMG_RULE_MADNESS">
+		<supports>DM Rule, Madness</supports>
+		<description>
+			<p>Usually resisted with a Wisdom or Charisma save.</p>
+			<p><b><i>Cures.</i></b> <i>Calm emotions</i> suppresses madness. <i>Lesser restoration</i> cures short-term and long-term madness, and <i>remove curse</i> or <i>dispel evil and good</i> may too. Indefinite madness needs <i>greater restoration</i> or stronger magic.</p>
+			<p><i>Source: Dungeon Master’s Guide, p. 258–260</i></p>
+		</description>
+	</element>
+
+	<element name="Short-Term Madness" type="Rule" source="Dungeon Master’s Guide" id="ID_WOTC_DMG_RULE_SHORT_TERM_MADNESS">
+		<supports>DM Rule, Madness</supports>
+		<description>
+			<p>Lasts 1d10 minutes.</p>
+			<table><thead><tr><td>1d100</td><td>Effect</td></tr></thead><tr><td>01–20</td><td>Withdraws and is paralyzed, until it takes any damage</td></tr><tr><td>21–30</td><td>Incapacitated, screaming, laughing or weeping</td></tr><tr><td>31–40</td><td>Frightened, and must use its action and movement to flee the source</td></tr><tr><td>41–50</td><td>Babbles, and can’t speak normally or cast spells</td></tr><tr><td>51–60</td><td>Must use its action each round to attack the nearest creature</td></tr><tr><td>61–70</td><td>Hallucinates, with disadvantage on ability checks</td></tr><tr><td>71–75</td><td>Does whatever it is told, if not obviously self-destructive</td></tr><tr><td>76–80</td><td>An urge to eat something strange, such as dirt or slime</td></tr><tr><td>81–90</td><td>Stunned</td></tr><tr><td>91–00</td><td>Unconscious</td></tr></table>
+			<p><i>Source: Dungeon Master’s Guide, p. 259</i></p>
+		</description>
+	</element>
+
+	<element name="Long-Term Madness" type="Rule" source="Dungeon Master’s Guide" id="ID_WOTC_DMG_RULE_LONG_TERM_MADNESS">
+		<supports>DM Rule, Madness</supports>
+		<description>
+			<p>Lasts 1d10 × 10 hours.</p>
+			<table><thead><tr><td>1d100</td><td>Effect</td></tr></thead><tr><td>01–10</td><td>Compelled to repeat an act, such as washing hands or counting coins</td></tr><tr><td>11–20</td><td>Hallucinates, with disadvantage on ability checks</td></tr><tr><td>21–30</td><td>Paranoid, with disadvantage on Wisdom and Charisma checks</td></tr><tr><td>31–40</td><td>Loathes something, usually the source, as the antipathy effect of <i>antipathy/sympathy</i></td></tr><tr><td>41–45</td><td>Believes it is under the effect of a potion the DM chooses</td></tr><tr><td>46–55</td><td>Attached to a lucky charm, with disadvantage on attacks, checks and saves while more than 30 feet from it</td></tr><tr><td>56–65</td><td>Blinded (25%) or deafened (75%)</td></tr><tr><td>66–75</td><td>Tremors or tics, with disadvantage on attacks, checks and saves that use Strength or Dexterity</td></tr><tr><td>76–85</td><td>Partial amnesia: keeps its abilities but knows no one, and nothing from before the madness</td></tr><tr><td>86–90</td><td>Whenever it takes damage, a DC 15 Wisdom save or the effect of a failed save against <i>confusion</i> for 1 minute</td></tr><tr><td>91–95</td><td>Can’t speak</td></tr><tr><td>96–00</td><td>Unconscious, and can’t be woken</td></tr></table>
+			<p><i>Source: Dungeon Master’s Guide, p. 260</i></p>
+		</description>
+	</element>
+
+	<element name="Indefinite Madness" type="Rule" source="Dungeon Master’s Guide" id="ID_WOTC_DMG_RULE_INDEFINITE_MADNESS">
+		<supports>DM Rule, Madness</supports>
+		<description>
+			<p>A flaw that lasts until cured.</p>
+			<table><thead><tr><td>1d100</td><td>Flaw</td></tr></thead><tr><td>01–15</td><td>Drinks to stay sane</td></tr><tr><td>16–25</td><td>Keeps whatever it finds</td></tr><tr><td>26–30</td><td>Copies someone it knows, down to dress, manner and name</td></tr><tr><td>31–35</td><td>Bends the truth or lies to seem interesting</td></tr><tr><td>36–45</td><td>Cares only about one goal</td></tr><tr><td>46–50</td><td>Finds it hard to care about anything</td></tr><tr><td>51–55</td><td>Hates being judged</td></tr><tr><td>56–70</td><td>Thinks itself the best at everything</td></tr><tr><td>71–80</td><td>Sure that powerful enemies and their agents are always watching</td></tr><tr><td>81–85</td><td>Trusts only a friend nobody else can see</td></tr><tr><td>86–95</td><td>Can’t take anything seriously, least of all serious things</td></tr><tr><td>96–00</td><td>Discovers it enjoys killing</td></tr></table>
+			<p><i>Source: Dungeon Master’s Guide, p. 260</i></p>
+		</description>
+	</element>
+</elements>

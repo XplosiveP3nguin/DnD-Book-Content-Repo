@@ -1,0 +1,517 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Dungeon Master’s Tools</name>
+		<description>Falling, sleep, tools, encounter building, traps and downtime from Xanathar’s Guide to Everything.</description>
+		<update version="0.0.1">
+			<file name="dm-tools.xml" url="https://raw.githubusercontent.com/XplosiveP3nguin/DnD-Build-Content-Repo/master/supplements/xanathars-guide-to-everything/dm/dm-tools.xml" />
+		</update>
+	</info>
+
+	<element name="Simultaneous Effects" type="Rule" source="Xanathar’s Guide to Everything" id="ID_WOTC_XGTE_RULE_SIMULTANEOUS_EFFECTS">
+		<supports>DM Rule</supports>
+		<description>
+			<p>If several things happen at once on a creature’s turn, whoever controls that creature picks the order.</p>
+			<p><i>Source: Xanathar’s Guide to Everything, p. 77</i></p>
+		</description>
+	</element>
+
+	<element name="Falling Options" type="Rule" source="Xanathar’s Guide to Everything" id="ID_WOTC_XGTE_RULE_FALLING_OPTIONS">
+		<supports>DM Rule</supports>
+		<description>
+			<p><b><i>Rate of falling.</i></b> A long fall drops you up to 500 feet at once, then up to 500 feet more at the end of each of your later turns.</p>
+			<p><b><i>Flying creatures.</i></b> Subtract a falling flier’s current flying speed from the distance before working out damage. With the rate of falling rule, one that starts a later turn still falling and prone can spend half its flying speed to stop the fall.</p>
+			<p><i>Source: Xanathar’s Guide to Everything, p. 77</i></p>
+		</description>
+	</element>
+
+	<element name="Sleep" type="Rule" source="Xanathar’s Guide to Everything" id="ID_WOTC_XGTE_RULE_SLEEP">
+		<supports>DM Rule</supports>
+		<description>
+			<p><b><i>Waking.</i></b> A natural sleeper wakes on taking any damage, when someone uses an action to shake it, or at a sudden loud noise. Normal speech wakes one with a passive Perception of 15+ if the area is otherwise silent. Whispers within 10 feet wake one with 20+.</p>
+			<p><b><i>Sleeping in armor.</i></b> After a long rest in medium or heavy armor, you regain only a quarter of your spent Hit Dice (at least one), and your exhaustion doesn’t go down.</p>
+			<p><b><i>Going without a long rest.</i></b> At the end of each 24 hours without one, a DC 10 Constitution save or one level of exhaustion. The DC rises by 5 for each 24 hours after the first, and resets after a long rest.</p>
+			<p><i>Source: Xanathar’s Guide to Everything, p. 77–78</i></p>
+		</description>
+	</element>
+
+	<element name="Adamantine Weapons" type="Rule" source="Xanathar’s Guide to Everything" id="ID_WOTC_XGTE_RULE_ADAMANTINE_WEAPONS">
+		<supports>DM Rule</supports>
+		<description>
+			<p>Any hit on an object with an adamantine weapon or ammunition is a critical hit. Adamantine adds 500 gp to the cost of a melee weapon or ten pieces of ammunition.</p>
+			<p><i>Source: Xanathar’s Guide to Everything, p. 78</i></p>
+		</description>
+	</element>
+
+	<element name="Tying Knots" type="Rule" source="Xanathar’s Guide to Everything" id="ID_WOTC_XGTE_RULE_TYING_KNOTS">
+		<supports>DM Rule</supports>
+		<description>
+			<p>The one tying makes an Intelligence (Sleight of Hand) check. The total is the DC to untie it, with Intelligence (Sleight of Hand), or slip out of it, with Dexterity (Acrobatics).</p>
+			<p><i>Source: Xanathar’s Guide to Everything, p. 78</i></p>
+		</description>
+	</element>
+
+	<element name="Tool Uses and DCs" type="Rule" source="Xanathar’s Guide to Everything" id="ID_WOTC_XGTE_RULE_TOOL_USES_AND_DCS">
+		<supports>DM Rule</supports>
+		<description>
+			<p>If a check fits both a skill and a tool that a character is proficient with, consider giving advantage, or a bit extra on a success.</p>
+			<table><thead><tr><td>Tool</td><td>Activities and DCs</td><td>Also</td></tr></thead><tr><td>Alchemist’s supplies</td><td>Puff of thick smoke 10, identify a poison 10, identify a substance 15, start a fire 15, neutralize acid 20</td><td>Long rest: make one dose of acid, alchemist’s fire, antitoxin, oil, perfume or soap, for half its value in raw materials</td></tr><tr><td>Brewer’s supplies</td><td>Detect poison or impurities in a drink 10, identify alcohol 15, ignore the effects of alcohol 20</td><td>Purify 6 gallons of water in a long rest, or 1 in a short rest</td></tr><tr><td>Calligrapher’s supplies</td><td>Identify the writer of nonmagical script 10, tell the writer’s state of mind 15, spot forged text 15, forge a signature 20</td><td>Intelligence check to learn a map’s age and hidden messages</td></tr><tr><td>Carpenter’s tools</td><td>Build a simple wooden structure 10, design a complex one 15, find a weak point in a wooden wall 15, pry apart a door 20</td><td></td></tr><tr><td>Cartographer’s tools</td><td>Tell a map’s age and origin 10, estimate direction and distance to a landmark 15, spot a fake map 15, fill in a missing part 20</td><td></td></tr><tr><td>Cobbler’s tools</td><td>Tell a shoe’s age and origin 10, find a hidden compartment in a heel 15</td><td></td></tr><tr><td>Cook’s utensils</td><td>Typical meal 10, duplicate a meal 10, spot poison or impurities in food 15, gourmet meal 15</td><td></td></tr><tr><td>Disguise kit</td><td>Cover injuries or marks 10, spot a disguise 15, copy a humanoid’s appearance 20</td><td></td></tr><tr><td>Forgery kit</td><td>Mimic handwriting 15, duplicate a wax seal 20</td><td></td></tr><tr><td>Gaming set</td><td>Catch a cheat 15, read an opponent’s personality 15</td><td></td></tr><tr><td>Glassblower’s tools</td><td>Identify the source of glass 10, tell what a glass object held 20</td><td></td></tr><tr><td>Herbalism kit</td><td>Find plants 15, identify poison 20</td><td></td></tr><tr><td>Jeweler’s tools</td><td>Change a gem’s look 15, tell a gem’s history 20</td><td>Identify gems and their value at a glance</td></tr><tr><td>Leatherworker’s tools</td><td>Change a leather item’s look 10, tell its history 20</td><td></td></tr><tr><td>Mason’s tools</td><td>Chisel a small hole in a stone wall 10, find a weak point in one 15</td><td>Double damage to stone and brick structures</td></tr><tr><td>Musical instrument</td><td>Identify a tune 10, improvise a tune 20</td><td></td></tr><tr><td>Navigator’s tools</td><td>Plot a course 10, find your position on a chart 15</td><td></td></tr><tr><td>Painter’s supplies</td><td>Accurate portrait 10, painting with a hidden message 20</td><td></td></tr><tr><td>Poisoner’s kit</td><td>Spot a poisoned object 10, tell a poison’s effects 20</td><td></td></tr><tr><td>Potter’s tools</td><td>Tell what a vessel held 10, make a usable pot 15, find a weak point in ceramic 20</td><td></td></tr><tr><td>Smith’s tools</td><td>Sharpen a dull blade 10, repair a suit of armor 15, sunder a nonmagical metal object 15</td><td>Restore 10 hit points an hour to a damaged metal object, with a hot enough flame</td></tr><tr><td>Thieves’ tools</td><td>Pick a lock or disable a trap: varies</td><td>Short rest: set a trap from what you have. Your check is the DC to find or disable it, and it deals damage to suit its materials or half your check</td></tr><tr><td>Tinker’s tools</td><td>Temporarily repair a device 10, repair an item in half the time 15, improvise a temporary item from scraps 20</td><td>Restore 10 hit points an hour to a damaged object, with the raw materials</td></tr><tr><td>Vehicles (land or water)</td><td>Navigate rough terrain or water 10, assess a vehicle 15, take a tight corner at speed 20</td><td>Add your proficiency bonus to the AC and saves of a vehicle you pilot</td></tr><tr><td>Weaver’s tools</td><td>Repurpose cloth 10, mend a hole 10, tailor an outfit 15</td><td></td></tr><tr><td>Woodcarver’s tools</td><td>Small figurine 10, intricate pattern 15</td><td></td></tr></table>
+			<p><i>Source: Xanathar’s Guide to Everything, p. 78–85</i></p>
+		</description>
+	</element>
+
+	<element name="Encounter Building (Xanathar’s)" type="Rule" source="Xanathar’s Guide to Everything" id="ID_WOTC_XGTE_RULE_ENCOUNTER_BUILDING_XANATHARS">
+		<supports>DM Rule, Encounter</supports>
+		<description>
+			<p>An alternative to XP thresholds. For an easier fight, treat the party as a third smaller. For a deadlier one, treat it as up to half as large again.</p>
+			<p><b><i>One legendary monster.</i></b> The best CR for a party of that size. Add 1 or 2 for more danger, or take off 3 or more for an easy fight.</p>
+			<table><thead><tr><td>Level</td><td>6 characters</td><td>5 characters</td><td>4 characters</td></tr></thead><tr><td>1</td><td>2</td><td>2</td><td>1</td></tr><tr><td>2</td><td>4</td><td>3</td><td>2</td></tr><tr><td>3</td><td>5</td><td>4</td><td>3</td></tr><tr><td>4</td><td>6</td><td>5</td><td>4</td></tr><tr><td>5</td><td>9</td><td>8</td><td>7</td></tr><tr><td>6</td><td>10</td><td>9</td><td>8</td></tr><tr><td>7</td><td>11</td><td>10</td><td>9</td></tr><tr><td>8</td><td>12</td><td>11</td><td>10</td></tr><tr><td>9</td><td>13</td><td>12</td><td>11</td></tr><tr><td>10</td><td>14</td><td>13</td><td>12</td></tr><tr><td>11</td><td>15</td><td>14</td><td>13</td></tr><tr><td>12</td><td>17</td><td>16</td><td>15</td></tr><tr><td>13</td><td>18</td><td>17</td><td>16</td></tr><tr><td>14</td><td>19</td><td>18</td><td>17</td></tr><tr><td>15</td><td>20</td><td>19</td><td>18</td></tr><tr><td>16</td><td>21</td><td>20</td><td>19</td></tr><tr><td>17</td><td>22</td><td>21</td><td>20</td></tr><tr><td>18</td><td>22</td><td>21</td><td>20</td></tr><tr><td>19</td><td>23</td><td>22</td><td>21</td></tr><tr><td>20</td><td>24</td><td>23</td><td>22</td></tr></table>
+			<p><i>Source: Xanathar’s Guide to Everything, p. 88–89</i></p>
+		</description>
+	</element>
+
+	<element name="Encounter Building: Several Monsters" type="Rule" source="Xanathar’s Guide to Everything" id="ID_WOTC_XGTE_RULE_ENCOUNTER_BUILDING_SEVERAL_MONSTERS">
+		<supports>DM Rule, Encounter</supports>
+		<description>
+			<p>Characters to monsters: 3:1 means one monster is a match for three characters of that level, and 1:2 means one character is a match for two monsters. For CRs too low for the table, use 1:12. With mixed levels, match each group or use the average level.</p>
+			<table><thead><tr><td>Level</td><td>1/8</td><td>1/4</td><td>1/2</td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td></tr></thead><tr><td>1st</td><td>1:2</td><td>1:1</td><td>3:1</td><td>5:1</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr><tr><td>2nd</td><td>1:3</td><td>1:2</td><td>1:1</td><td>3:1</td><td>6:1</td><td>—</td><td>—</td><td>—</td><td>—</td></tr><tr><td>3rd</td><td>1:5</td><td>1:2</td><td>1:1</td><td>2:1</td><td>4:1</td><td>6:1</td><td>—</td><td>—</td><td>—</td></tr><tr><td>4th</td><td>1:8</td><td>1:4</td><td>1:2</td><td>1:1</td><td>2:1</td><td>4:1</td><td>6:1</td><td>—</td><td>—</td></tr><tr><td>5th</td><td>1:12</td><td>1:8</td><td>1:4</td><td>1:2</td><td>1:1</td><td>2:1</td><td>3:1</td><td>5:1</td><td>6:1</td></tr></table>
+			<table><thead><tr><td>Level</td><td>1/8</td><td>1/4</td><td>1/2</td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td><td>8</td><td>9</td><td>10</td></tr></thead><tr><td>6th</td><td>1:12</td><td>1:9</td><td>1:5</td><td>1:2</td><td>1:1</td><td>2:1</td><td>2:1</td><td>4:1</td><td>5:1</td><td>6:1</td><td>—</td><td>—</td><td>—</td></tr><tr><td>7th</td><td>1:12</td><td>1:12</td><td>1:6</td><td>1:3</td><td>1:1</td><td>1:1</td><td>2:1</td><td>3:1</td><td>4:1</td><td>5:1</td><td>—</td><td>—</td><td>—</td></tr><tr><td>8th</td><td>1:12</td><td>1:12</td><td>1:7</td><td>1:4</td><td>1:2</td><td>1:1</td><td>2:1</td><td>3:1</td><td>3:1</td><td>4:1</td><td>6:1</td><td>—</td><td>—</td></tr><tr><td>9th</td><td>1:12</td><td>1:12</td><td>1:8</td><td>1:4</td><td>1:2</td><td>1:1</td><td>1:1</td><td>2:1</td><td>3:1</td><td>4:1</td><td>5:1</td><td>6:1</td><td>—</td></tr><tr><td>10th</td><td>1:12</td><td>1:12</td><td>1:10</td><td>1:5</td><td>1:2</td><td>1:1</td><td>1:1</td><td>2:1</td><td>2:1</td><td>3:1</td><td>4:1</td><td>5:1</td><td>6:1</td></tr></table>
+			<table><thead><tr><td>Level</td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td><td>8</td><td>9</td><td>10</td><td>11</td><td>12</td><td>13</td><td>14</td><td>15</td></tr></thead><tr><td>11th</td><td>1:6</td><td>1:3</td><td>1:2</td><td>1:1</td><td>2:1</td><td>2:1</td><td>2:1</td><td>3:1</td><td>4:1</td><td>5:1</td><td>6:1</td><td>—</td><td>—</td><td>—</td><td>—</td></tr><tr><td>12th</td><td>1:8</td><td>1:3</td><td>1:2</td><td>1:1</td><td>1:1</td><td>2:1</td><td>2:1</td><td>3:1</td><td>3:1</td><td>4:1</td><td>5:1</td><td>6:1</td><td>—</td><td>—</td><td>—</td></tr><tr><td>13th</td><td>1:9</td><td>1:4</td><td>1:2</td><td>1:2</td><td>1:1</td><td>1:1</td><td>2:1</td><td>2:1</td><td>3:1</td><td>3:1</td><td>4:1</td><td>5:1</td><td>6:1</td><td>—</td><td>—</td></tr><tr><td>14th</td><td>1:10</td><td>1:4</td><td>1:3</td><td>1:2</td><td>1:1</td><td>1:1</td><td>2:1</td><td>2:1</td><td>3:1</td><td>3:1</td><td>4:1</td><td>4:1</td><td>5:1</td><td>6:1</td><td>—</td></tr><tr><td>15th</td><td>1:12</td><td>1:5</td><td>1:3</td><td>1:2</td><td>1:1</td><td>1:1</td><td>1:1</td><td>2:1</td><td>2:1</td><td>3:1</td><td>3:1</td><td>4:1</td><td>5:1</td><td>5:1</td><td>6:1</td></tr></table>
+			<table><thead><tr><td>Level</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td><td>8</td><td>9</td><td>10</td><td>11</td><td>12</td><td>13</td><td>14</td><td>15</td><td>16</td><td>17</td><td>18</td><td>19</td><td>20</td></tr></thead><tr><td>16th</td><td>1:5</td><td>1:3</td><td>1:2</td><td>1:1</td><td>1:1</td><td>1:1</td><td>2:1</td><td>2:1</td><td>2:1</td><td>3:1</td><td>4:1</td><td>4:1</td><td>5:1</td><td>5:1</td><td>6:1</td><td>—</td><td>—</td><td>—</td><td>—</td></tr><tr><td>17th</td><td>1:7</td><td>1:4</td><td>1:3</td><td>1:2</td><td>1:1</td><td>1:1</td><td>1:1</td><td>2:1</td><td>2:1</td><td>2:1</td><td>3:1</td><td>3:1</td><td>4:1</td><td>4:1</td><td>5:1</td><td>6:1</td><td>—</td><td>—</td><td>—</td></tr><tr><td>18th</td><td>1:7</td><td>1:5</td><td>1:3</td><td>1:2</td><td>1:1</td><td>1:1</td><td>1:1</td><td>2:1</td><td>2:1</td><td>2:1</td><td>3:1</td><td>3:1</td><td>4:1</td><td>4:1</td><td>5:1</td><td>6:1</td><td>6:1</td><td>—</td><td>—</td></tr><tr><td>19th</td><td>1:8</td><td>1:5</td><td>1:3</td><td>1:2</td><td>1:2</td><td>1:1</td><td>1:1</td><td>1:1</td><td>2:1</td><td>2:1</td><td>2:1</td><td>3:1</td><td>3:1</td><td>4:1</td><td>4:1</td><td>5:1</td><td>6:1</td><td>6:1</td><td>—</td></tr><tr><td>20th</td><td>1:9</td><td>1:6</td><td>1:4</td><td>1:2</td><td>1:2</td><td>1:1</td><td>1:1</td><td>1:1</td><td>1:1</td><td>2:1</td><td>2:1</td><td>2:1</td><td>3:1</td><td>3:1</td><td>4:1</td><td>4:1</td><td>5:1</td><td>5:1</td><td>6:1</td></tr></table>
+			<p><i>Source: Xanathar’s Guide to Everything, p. 88–90</i></p>
+		</description>
+	</element>
+
+	<element name="Quick Matchups" type="Rule" source="Xanathar’s Guide to Everything" id="ID_WOTC_XGTE_RULE_QUICK_MATCHUPS">
+		<supports>DM Rule, Encounter</supports>
+		<description>
+			<p>CR to use for one, two or four monsters per character.</p>
+			<table><thead><tr><td>Level</td><td>1 monster</td><td>2 monsters</td><td>4 monsters</td></tr></thead><tr><td>1</td><td>1/4</td><td>1/8</td><td>—</td></tr><tr><td>2</td><td>1/2</td><td>1/4</td><td>—</td></tr><tr><td>3</td><td>1/2</td><td>1/4</td><td>1/8</td></tr><tr><td>4</td><td>1</td><td>1/2</td><td>1/4</td></tr><tr><td>5</td><td>2</td><td>1</td><td>1/2</td></tr><tr><td>6</td><td>2</td><td>1</td><td>1/2</td></tr><tr><td>7</td><td>3</td><td>1</td><td>1/2</td></tr><tr><td>8</td><td>3</td><td>2</td><td>1</td></tr><tr><td>9</td><td>4</td><td>2</td><td>1</td></tr><tr><td>10</td><td>4</td><td>2</td><td>1</td></tr><tr><td>11</td><td>4</td><td>3</td><td>2</td></tr><tr><td>12</td><td>5</td><td>3</td><td>2</td></tr><tr><td>13</td><td>6</td><td>4</td><td>2</td></tr><tr><td>14</td><td>6</td><td>4</td><td>2</td></tr><tr><td>15</td><td>7</td><td>4</td><td>3</td></tr><tr><td>16</td><td>7</td><td>4</td><td>3</td></tr><tr><td>17</td><td>8</td><td>5</td><td>3</td></tr><tr><td>18</td><td>8</td><td>5</td><td>3</td></tr><tr><td>19</td><td>9</td><td>6</td><td>4</td></tr><tr><td>20</td><td>10</td><td>6</td><td>4</td></tr></table>
+			<p><i>Source: Xanathar’s Guide to Everything, p. 91</i></p>
+		</description>
+	</element>
+
+	<element name="Monster Personality and Relationships" type="Rule" source="Xanathar’s Guide to Everything" id="ID_WOTC_XGTE_RULE_MONSTER_PERSONALITY_AND_RELATIONSHIPS">
+		<supports>DM Rule, Encounter</supports>
+		<description>
+			<table><thead><tr><td>1d8</td><td>Personality</td></tr></thead><tr><td>1</td><td>Cowardly, and looking to surrender</td></tr><tr><td>2</td><td>Greedy for treasure</td></tr><tr><td>3</td><td>Brags, but runs from danger</td></tr><tr><td>4</td><td>Fanatic, ready to die</td></tr><tr><td>5</td><td>Poorly trained and easily rattled</td></tr><tr><td>6</td><td>Brave, and stands its ground</td></tr><tr><td>7</td><td>Taunts its enemies</td></tr><tr><td>8</td><td>Bully who won’t believe it can lose</td></tr></table>
+			<table><thead><tr><td>1d6</td><td>Relationship</td></tr></thead><tr><td>1</td><td>Has a rival, and wants a random ally to suffer</td></tr><tr><td>2</td><td>Abused by the others, so it hangs back and betrays them when it can</td></tr><tr><td>3</td><td>Worshiped, and its allies will die for it</td></tr><tr><td>4</td><td>An outcast, ignored by its allies</td></tr><tr><td>5</td><td>An outcast by choice, who cares only for itself</td></tr><tr><td>6</td><td>Seen as a bully, and its allies want it beaten</td></tr></table>
+			<p><i>Source: Xanathar’s Guide to Everything, p. 91</i></p>
+		</description>
+	</element>
+
+	<element name="Trap Numbers (Xanathar’s)" type="Rule" source="Xanathar’s Guide to Everything" id="ID_WOTC_XGTE_RULE_TRAP_NUMBERS_XANATHARS">
+		<supports>DM Rule, Trap</supports>
+		<description>
+			<table><thead><tr><td>Danger</td><td>Save or check DC</td><td>Attack bonus</td></tr></thead><tr><td>Moderate</td><td>10</td><td>+5</td></tr><tr><td>Dangerous</td><td>15</td><td>+8</td></tr><tr><td>Deadly</td><td>20</td><td>+12</td></tr></table>
+			<p><b>Damage (use d6s in place of d10s if it hits several creatures)</b></p><table><thead><tr><td>Level</td><td>Moderate</td><td>Dangerous</td><td>Deadly</td></tr></thead><tr><td>1–4</td><td>5 (1d10)</td><td>11 (2d10)</td><td>22 (4d10)</td></tr><tr><td>5–10</td><td>11 (2d10)</td><td>22 (4d10)</td><td>55 (10d10)</td></tr><tr><td>11–16</td><td>22 (4d10)</td><td>55 (10d10)</td><td>99 (18d10)</td></tr><tr><td>17–20</td><td>55 (10d10)</td><td>99 (18d10)</td><td>132 (24d10)</td></tr></table>
+			<p><b>Matching spell level</b></p><table><thead><tr><td>Level</td><td>Moderate</td><td>Dangerous</td><td>Deadly</td></tr></thead><tr><td>1–4</td><td>Cantrip</td><td>1st</td><td>2nd</td></tr><tr><td>5–10</td><td>1st</td><td>3rd</td><td>6th</td></tr><tr><td>11–16</td><td>3rd</td><td>6th</td><td>9th</td></tr><tr><td>17–20</td><td>6th</td><td>9th</td><td>9th + 5th</td></tr></table>
+			<p><b><i>Spotting the trigger.</i></b> DC 20 for most, 15 if crude and 25 if very cunning.</p>
+			<p><i>Source: Xanathar’s Guide to Everything, p. 116–117</i></p>
+		</description>
+	</element>
+
+	<element name="Complex Traps" type="Rule" source="Xanathar’s Guide to Everything" id="ID_WOTC_XGTE_RULE_COMPLEX_TRAPS">
+		<supports>DM Rule, Trap</supports>
+		<description>
+			<p>They act on initiative count 20, 10 or both, after any creature on the same count. Active elements work on the trap’s turns. Constant elements affect creatures that end their turn in an area, usually with the same DC or attack bonus and half the damage. Dynamic elements change as the trap runs.</p>
+			<p><b><i>Disabling.</i></b> Usually three successes for each element. The first might lower its DC or attack bonus, the second halve its damage, and the third end it. After one character succeeds, no one else can try the same check on that element until the end of that character’s next turn.</p>
+			<p><b>For disabling or surviving it</b></p><table><thead><tr><td>Trap level</td><td>XP</td></tr></thead><tr><td>1–4</td><td>650</td></tr><tr><td>5–10</td><td>3,850</td></tr><tr><td>11–16</td><td>11,100</td></tr><tr><td>17–20</td><td>21,500</td></tr></table>
+			<p><i>Source: Xanathar’s Guide to Everything, p. 118–123</i></p>
+		</description>
+	</element>
+
+	<element name="Bear Trap [Trap]" type="Rule" source="Xanathar’s Guide to Everything" id="ID_WOTC_XGTE_TRAP_BEAR_TRAP">
+		<supports>DM Rule, Trap</supports>
+		<description>
+			<p><i>Simple trap (level 1–4, dangerous threat)</i></p>
+			<p><b><i>Trigger.</i></b> A creature steps on it.</p>
+			<p><b><i>Effect.</i></b> +8 to hit the creature, for 5 (1d10) piercing damage, and its speed becomes 0 until it or an adjacent creature succeeds on a DC 15 Strength check. Its attacks can’t have advantage or disadvantage.</p>
+			<p><b><i>Countermeasures.</i></b> DC 10 Wisdom (Perception) to spot. DC 10 Dexterity with thieves’ tools to disable.</p>
+			<p><i>Source: Xanathar’s Guide to Everything, p. 114</i></p>
+		</description>
+		<setters>
+			<set name="kind">simple</set>
+			<set name="level">1–4</set>
+			<set name="threat">dangerous</set>
+		</setters>
+	</element>
+
+	<element name="Crossbow Trap [Trap]" type="Rule" source="Xanathar’s Guide to Everything" id="ID_WOTC_XGTE_TRAP_CROSSBOW_TRAP">
+		<supports>DM Rule, Trap</supports>
+		<description>
+			<p><i>Simple trap (level 1–4, dangerous threat)</i></p>
+			<p><b><i>Trigger.</i></b> A creature walks through the trip wire.</p>
+			<p><b><i>Effect.</i></b> Two attacks at +8 against the creature, each for 5 (1d10) piercing damage. Its attacks can’t have advantage or disadvantage.</p>
+			<p><b><i>Countermeasures.</i></b> DC 15 Wisdom (Perception) to spot the wire. DC 15 Dexterity with thieves’ tools to disable. A total of 5 or lower sets it off.</p>
+			<p><i>Source: Xanathar’s Guide to Everything, p. 114</i></p>
+		</description>
+		<setters>
+			<set name="kind">simple</set>
+			<set name="level">1–4</set>
+			<set name="threat">dangerous</set>
+		</setters>
+	</element>
+
+	<element name="Falling Portcullis [Trap]" type="Rule" source="Xanathar’s Guide to Everything" id="ID_WOTC_XGTE_TRAP_FALLING_PORTCULLIS">
+		<supports>DM Rule, Trap</supports>
+		<description>
+			<p><i>Simple trap (level 1–4, moderate threat)</i></p>
+			<p><b><i>Trigger.</i></b> A creature steps on the pressure plate.</p>
+			<p><b><i>Effect.</i></b> An iron portcullis drops and blocks an exit or passage.</p>
+			<p><b><i>Countermeasures.</i></b> DC 20 Wisdom (Perception) to spot the plate. DC 20 Dexterity with thieves’ tools to disable. A total of 5 or lower sets it off.</p>
+			<p><i>Source: Xanathar’s Guide to Everything, p. 114</i></p>
+		</description>
+		<setters>
+			<set name="kind">simple</set>
+			<set name="level">1–4</set>
+			<set name="threat">moderate</set>
+		</setters>
+	</element>
+
+	<element name="Fiery Blast [Trap]" type="Rule" source="Xanathar’s Guide to Everything" id="ID_WOTC_XGTE_TRAP_FIERY_BLAST">
+		<supports>DM Rule, Trap</supports>
+		<description>
+			<p><i>Simple trap (level 5–10, dangerous threat)</i></p>
+			<p><b><i>Trigger.</i></b> Anyone steps on the mosaic without openly wearing the right holy symbol.</p>
+			<p><b><i>Effect.</i></b> A 15-foot cube of fire. Each creature in it makes a DC 15 Dexterity save, taking 24 (7d6) fire damage or half as much on a success.</p>
+			<p><b><i>Countermeasures.</i></b> DC 15 Wisdom (Perception) to spot ash and burn marks. DC 15 Intelligence (Religion) to deface a key rune within reach, which destroys the trap, or sets it off on a failure. <i>Dispel magic</i> (DC 15) destroys it.</p>
+			<p><i>Source: Xanathar’s Guide to Everything, p. 114</i></p>
+		</description>
+		<setters>
+			<set name="kind">simple</set>
+			<set name="level">5–10</set>
+			<set name="threat">dangerous</set>
+		</setters>
+	</element>
+
+	<element name="Net Trap [Trap]" type="Rule" source="Xanathar’s Guide to Everything" id="ID_WOTC_XGTE_TRAP_NET_TRAP">
+		<supports>DM Rule, Trap</supports>
+		<description>
+			<p><i>Simple trap (level 1–4, dangerous threat)</i></p>
+			<p><b><i>Trigger.</i></b> The trip wire breaks.</p>
+			<p><b><i>Effect.</i></b> A net falls on a 10-foot square and a bell rings. Each creature fully inside must succeed on a DC 15 Dexterity save or be restrained. An action and a DC 10 Strength check free a creature, as does dealing 5 slashing damage to the net (AC 10, 20 hp).</p>
+			<p><b><i>Countermeasures.</i></b> DC 15 Wisdom (Perception) to spot the wire and net. DC 15 Dexterity with thieves’ tools to disable. A failure sets it off.</p>
+			<p><i>Source: Xanathar’s Guide to Everything, p. 114–115</i></p>
+		</description>
+		<setters>
+			<set name="kind">simple</set>
+			<set name="level">1–4</set>
+			<set name="threat">dangerous</set>
+		</setters>
+	</element>
+
+	<element name="Pit Trap [Trap]" type="Rule" source="Xanathar’s Guide to Everything" id="ID_WOTC_XGTE_TRAP_PIT_TRAP">
+		<supports>DM Rule, Trap</supports>
+		<description>
+			<p><i>Simple trap (level 1–4, moderate threat)</i></p>
+			<p><b><i>Trigger.</i></b> Anyone steps on the canvas.</p>
+			<p><b><i>Effect.</i></b> DC 10 Dexterity save or fall 10 feet, taking 3 (1d6) bludgeoning damage.</p>
+			<p><b><i>Countermeasures.</i></b> DC 10 Wisdom (Perception) to spot the canvas and the safe 1-foot ledge around it.</p>
+			<p><i>Source: Xanathar’s Guide to Everything, p. 115</i></p>
+		</description>
+		<setters>
+			<set name="kind">simple</set>
+			<set name="level">1–4</set>
+			<set name="threat">moderate</set>
+		</setters>
+	</element>
+
+	<element name="Poison Needle [Trap]" type="Rule" source="Xanathar’s Guide to Everything" id="ID_WOTC_XGTE_TRAP_POISON_NEEDLE">
+		<supports>DM Rule, Trap</supports>
+		<description>
+			<p><i>Simple trap (level 1–4, deadly threat)</i></p>
+			<p><b><i>Trigger.</i></b> Anyone tries to pick or open the lock.</p>
+			<p><b><i>Effect.</i></b> DC 20 Constitution save. On a failure, 14 (4d6) poison damage, and poisoned for 10 minutes and paralyzed while poisoned. On a success, half damage only.</p>
+			<p><b><i>Countermeasures.</i></b> DC 20 Wisdom (Perception) to spot, only when inspecting the lock. DC 20 Dexterity with thieves’ tools to disable. A total of 10 or lower sets it off.</p>
+			<p><i>Source: Xanathar’s Guide to Everything, p. 115</i></p>
+		</description>
+		<setters>
+			<set name="kind">simple</set>
+			<set name="level">1–4</set>
+			<set name="threat">deadly</set>
+		</setters>
+	</element>
+
+	<element name="Scything Blade [Trap]" type="Rule" source="Xanathar’s Guide to Everything" id="ID_WOTC_XGTE_TRAP_SCYTHING_BLADE">
+		<supports>DM Rule, Trap</supports>
+		<description>
+			<p><i>Simple trap (level 5–10, dangerous threat)</i></p>
+			<p><b><i>Trigger.</i></b> The lever is pulled.</p>
+			<p><b><i>Effect.</i></b> Each Medium or larger creature in an area 5 feet wide and 20 feet long makes a DC 15 Dexterity save, taking 14 (4d6) slashing damage or half as much on a success.</p>
+			<p><b><i>Countermeasures.</i></b> The lever isn’t hidden. DC 15 Wisdom (Perception) to spot scrapes and bloodstains. DC 15 Dexterity with thieves’ tools to disable the lever.</p>
+			<p><i>Source: Xanathar’s Guide to Everything, p. 115</i></p>
+		</description>
+		<setters>
+			<set name="kind">simple</set>
+			<set name="level">5–10</set>
+			<set name="threat">dangerous</set>
+		</setters>
+	</element>
+
+	<element name="Sleep of Ages [Trap]" type="Rule" source="Xanathar’s Guide to Everything" id="ID_WOTC_XGTE_TRAP_SLEEP_OF_AGES">
+		<supports>DM Rule, Trap</supports>
+		<description>
+			<p><i>Simple trap (level 11–16, deadly threat)</i></p>
+			<p><b><i>Trigger.</i></b> Someone steps on the pressure plate.</p>
+			<p><b><i>Effect.</i></b> Casts <i>sleep</i> centered on the plate, with a 9th-level slot.</p>
+			<p><b><i>Countermeasures.</i></b> DC 20 Wisdom (Perception) to spot the plate. DC 20 Intelligence (Arcana) within 5 feet to disable. A total of 10 or lower sets it off. <i>Dispel magic</i> (DC 19) destroys it.</p>
+			<p><i>Source: Xanathar’s Guide to Everything, p. 115</i></p>
+		</description>
+		<setters>
+			<set name="kind">simple</set>
+			<set name="level">11–16</set>
+			<set name="threat">deadly</set>
+		</setters>
+	</element>
+
+	<element name="Path of Blades [Trap]" type="Rule" source="Xanathar’s Guide to Everything" id="ID_WOTC_XGTE_TRAP_PATH_OF_BLADES">
+		<supports>DM Rule, Trap</supports>
+		<description>
+			<p><i>Complex trap (level 1–4, dangerous threat)</i></p>
+			<p>A hallway 20 feet wide and 160 feet long. The floor from 80 to 130 feet is difficult terrain.</p>
+			<p><b><i>Trigger.</i></b> Active while any creature that isn’t undead is in the hallway.</p>
+			<p><b><i>Initiative.</i></b> 20 and 10.</p>
+			<p><b><i>Whirling Blades (20).</i></b> +5 to hit each creature in the first 80 feet, for 11 (2d10) slashing damage.</p>
+			<p><b><i>Crushing Pillars (10).</i></b> Each creature in the next 50 feet makes a DC 15 Dexterity save. On a failure, 11 (2d10) bludgeoning damage and prone. On a success, half damage only.</p>
+			<p><b><i>Rune of Fear (10).</i></b> Each creature in the last 30 feet must succeed on a DC 15 Wisdom save or be frightened, and must use its reaction to move its speed toward the pillars. It can’t move closer to the far end until it uses an action and succeeds on a DC 15 Wisdom save, which ends the effect.</p>
+			<p><b><i>Dynamic: Blades Accelerate.</i></b> Each miss gives the blades +2 to hit and 3 (1d6) more damage, until they hit.</p>
+			<p><b><i>Dynamic: Rune’s Defense.</i></b> Each success against the rune adds 5 (1d10) to the damage of the blades and pillars and 1 to the rune’s DC.</p>
+			<p><b><i>Constant.</i></b> A creature that ends its turn in the blades’ area is attacked: +5 to hit, 5 (1d10) slashing damage. One that ends its turn within 30 feet of the far end makes the rune’s save.</p>
+			<p><b><i>Stopping the blades.</i></b> They stop at an attack bonus of −8. Each of these lowers it by 2: destroying a blade, or a DC 15 Dexterity check with thieves’ tools in their area. To hit a blade (AC 15, 15 hit points), ready an attack. It has advantage on its attack against you, which it makes first. As an action, a DC 15 Intelligence (Investigation) check gives the blades disadvantage against you while you aren’t incapacitated.</p>
+			<p><b><i>Stopping the pillars.</i></b> Nothing does.</p>
+			<p><b><i>Stopping the rune.</i></b> Three DC 15 Intelligence (Arcana) checks, each an action at the end of the hall, one character at a time. Or three castings of <i>dispel magic</i> (DC 13).</p>
+			<p><i>Source: Xanathar’s Guide to Everything, p. 118–119</i></p>
+		</description>
+		<setters>
+			<set name="kind">complex</set>
+			<set name="level">1–4</set>
+			<set name="threat">dangerous</set>
+		</setters>
+	</element>
+
+	<element name="Sphere of Crushing Doom [Trap]" type="Rule" source="Xanathar’s Guide to Everything" id="ID_WOTC_XGTE_TRAP_SPHERE_OF_CRUSHING_DOOM">
+		<supports>DM Rule, Trap</supports>
+		<description>
+			<p><i>Complex trap (level 5–10, deadly threat)</i></p>
+			<p>A hallway 10 feet wide and 150 feet long slopes down to a door at the south end.</p>
+			<p><b><i>Trigger.</i></b> The door is opened. A steel sphere comes out of a portal at the top, rolls down, and is sent back up by a second portal.</p>
+			<p><b><i>Initiative.</i></b> 10.</p>
+			<p><b><i>Sphere (10).</i></b> Each creature in its path makes a DC 20 Strength save. On a failure, 22 (4d10) bludgeoning damage and prone. On a success, half damage only. Objects in the way take maximum damage.</p>
+			<p><b><i>Dynamic: Speed Kills.</i></b> After each of its turns, its damage rises by 11 (2d10). At 55 (10d10) or more, it acts on 20 and 10.</p>
+			<p><b><i>Stopping the sphere.</i></b> A <i>wall of force</i>, or any object that survives the damage.</p>
+			<p><b><i>Disrupting a portal.</i></b> Three DC 20 Intelligence (Arcana) checks. Use an action to study a set of runes, then another to deface them. Each success lowers the damage by 11 (2d10). Or three castings of <i>dispel magic</i> (DC 19) on one set. Without the south portal, the sphere stops against the wall and blocks the door.</p>
+			<p><i>Source: Xanathar’s Guide to Everything, p. 119–120</i></p>
+		</description>
+		<setters>
+			<set name="kind">complex</set>
+			<set name="level">5–10</set>
+			<set name="threat">deadly</set>
+		</setters>
+	</element>
+
+	<element name="Poisoned Tempest [Trap]" type="Rule" source="Xanathar’s Guide to Everything" id="ID_WOTC_XGTE_TRAP_POISONED_TEMPEST">
+		<supports>DM Rule, Trap</supports>
+		<description>
+			<p><i>Complex trap (level 11–16, deadly threat)</i></p>
+			<p>A room 60 feet on a side, with a stone door in each wall and a serpent statue in each corner. Each statue has ruby eyes worth 200 gp apiece.</p>
+			<p><b><i>Trigger.</i></b> A ruby is pried out.</p>
+			<p><b><i>Initiative.</i></b> 20 and 10.</p>
+			<p><b><i>Locked Doors (20).</i></b> The first time only, the four doors slam and lock by magic.</p>
+			<p><b><i>Poison Gas (20).</i></b> Each creature in the room makes a DC 20 Constitution save, taking 33 (6d10) poison damage or half as much on a success.</p>
+			<p><b><i>Tempest (10).</i></b> Roll:</p>
+			<table><thead><tr><td>1d6</td><td>Effect</td></tr></thead><tr><td>1</td><td>Disadvantage on Intelligence and Wisdom checks in the room until the next Tempest</td></tr><tr><td>2</td><td>If anyone holds an open flame, it explodes and goes out. Each creature makes a DC 20 Dexterity save, taking 22 (4d10) fire damage or half as much on a success</td></tr><tr><td>3</td><td>Disadvantage on Strength and Dexterity checks in the room until the next Tempest</td></tr><tr><td>4</td><td>Each creature must succeed on a DC 20 Strength save or fall prone</td></tr><tr><td>5</td><td>Smoke limits sight to 1 foot until the next Tempest</td></tr><tr><td>6</td><td>Each creature makes the Poison Gas save again</td></tr></table>
+			<p><b><i>Dynamic: Increased Potency.</i></b> The gas deals 11 (2d10) more damage each round, up to 55 (10d10).</p>
+			<p><b><i>Opening a door.</i></b> Four checks, each an action: DC 20 Wisdom (Perception) to find the lock, DC 20 Intelligence (Arcana) to disable the force around it (<i>dispel magic</i> doesn’t work), DC 20 Dexterity with thieves’ tools to pick it, and DC 20 Strength (Athletics) to push the door open.</p>
+			<p><b><i>Blocking a statue.</i></b> DC 20 Dexterity with thieves’ tools, or DC 15 Strength to stuff it with a cloak. This lowers the gas damage by 5 (1d10) while someone stays beside it. Blocking all four ends the trap. Breaking a statue instead (AC 17, 20 hit points, resistant to fire, piercing and slashing, immune to poison and psychic, or a DC 20 Strength check) raises the damage by 5 (1d10).</p>
+			<p><i>Source: Xanathar’s Guide to Everything, p. 120–121</i></p>
+		</description>
+		<setters>
+			<set name="kind">complex</set>
+			<set name="level">11–16</set>
+			<set name="threat">deadly</set>
+		</setters>
+	</element>
+
+	<element name="Downtime Activities (Xanathar’s)" type="Rule" source="Xanathar’s Guide to Everything" id="ID_WOTC_XGTE_RULE_DOWNTIME_ACTIVITIES_XANATHARS">
+		<supports>DM Rule, Downtime</supports>
+		<description>
+			<p>Most take a workweek: 5 days of at least 8 hours, not always in a row. If spread over more than twice that time, expect extra complications and perhaps double the cost.</p>
+			<p><b><i>Rivals.</i></b> NPCs who work against the characters between adventures, each with goals, assets and plans that move on over time.</p>
+			<p><i>Source: Xanathar’s Guide to Everything, p. 123–126</i></p>
+		</description>
+	</element>
+
+	<element name="Buying a Magic Item" type="Rule" source="Xanathar’s Guide to Everything" id="ID_WOTC_XGTE_RULE_BUYING_A_MAGIC_ITEM">
+		<supports>DM Rule, Downtime</supports>
+		<description>
+			<p><b><i>Cost.</i></b> A workweek and 100 gp, which covers a wealthy lifestyle.</p>
+			<p><b><i>Check.</i></b> Charisma (Persuasion), +1 per extra workweek and +1 per extra 100 gp, up to +10. The DM may apply −10 in a low magic campaign, and double prices, or +10 in a high magic one. The character can roll on the table for the result or for any lower one.</p>
+			<table><thead><tr><td>Total</td><td>Items for sale</td></tr></thead><tr><td>1–5</td><td>1d6 times on Table A</td></tr><tr><td>6–10</td><td>1d4 times on Table B</td></tr><tr><td>11–15</td><td>1d4 times on Table C</td></tr><tr><td>16–20</td><td>1d4 times on Table D</td></tr><tr><td>21–25</td><td>1d4 times on Table E</td></tr><tr><td>26–30</td><td>1d4 times on Table F</td></tr><tr><td>31–35</td><td>1d4 times on Table G</td></tr><tr><td>36–40</td><td>1d4 times on Table H</td></tr><tr><td>41+</td><td>1d4 times on Table I</td></tr></table>
+			<table><thead><tr><td>Rarity</td><td>Price (half for consumables)</td></tr></thead><tr><td>Common</td><td>(1d6 + 1) × 10 gp</td></tr><tr><td>Uncommon</td><td>1d6 × 100 gp</td></tr><tr><td>Rare</td><td>2d10 × 1,000 gp</td></tr><tr><td>Very rare</td><td>(1d4 + 1) × 10,000 gp</td></tr><tr><td>Legendary</td><td>2d6 × 25,000 gp</td></tr></table>
+			<p><b><i>A specific item.</i></b> If the DM allows it, it is for sale on 10+ if common, 15+ uncommon, 20+ rare, 25+ very rare or 30+ legendary.</p>
+			<table><thead><tr><td>1d12</td><td>Complication (* may involve a rival)</td></tr></thead><tr><td>1</td><td>A fake planted by an enemy*</td></tr><tr><td>2</td><td>Stolen by the party’s enemies*</td></tr><tr><td>3</td><td>Cursed by a god</td></tr><tr><td>4</td><td>Its first owner will kill to get it back, and enemies spread news of the sale*</td></tr><tr><td>5</td><td>At the center of a dark prophecy</td></tr><tr><td>6</td><td>The seller is murdered before the sale*</td></tr><tr><td>7</td><td>The seller is a devil after a bargain</td></tr><tr><td>8</td><td>It is the key to freeing something evil</td></tr><tr><td>9</td><td>A rival bidder doubles the price*</td></tr><tr><td>10</td><td>It is an enslaved, intelligent being</td></tr><tr><td>11</td><td>It is tied to a cult</td></tr><tr><td>12</td><td>Enemies spread rumors that it is an evil artifact*</td></tr></table>
+			<p><i>Source: Xanathar’s Guide to Everything, p. 126</i></p>
+		</description>
+	</element>
+
+	<element name="Carousing (Xanathar’s)" type="Rule" source="Xanathar’s Guide to Everything" id="ID_WOTC_XGTE_RULE_CAROUSING_XANATHARS">
+		<supports>DM Rule, Downtime</supports>
+		<description>
+			<p><b><i>Cost.</i></b> A workweek and 10 gp among the lower class, 50 gp among the middle class or 250 gp among the upper class. The upper class also needs the noble background, good contacts, or a disguise kit and Deception.</p>
+			<table><thead><tr><td>Charisma (Persuasion)</td><td>Result</td></tr></thead><tr><td>1–5</td><td>A hostile contact</td></tr><tr><td>6–10</td><td>No new contacts</td></tr><tr><td>11–15</td><td>One allied contact</td></tr><tr><td>16–20</td><td>Two allied contacts</td></tr><tr><td>21+</td><td>Three allied contacts</td></tr></table>
+			<p>An ally helps once, without risking its life. A hostile contact hinders, short of crime or violence.</p>
+			<p><i>Source: Xanathar’s Guide to Everything, p. 126–127</i></p>
+		</description>
+	</element>
+
+	<element name="Crafting an Item (Xanathar’s)" type="Rule" source="Xanathar’s Guide to Everything" id="ID_WOTC_XGTE_RULE_CRAFTING_AN_ITEM_XANATHARS">
+		<supports>DM Rule, Downtime</supports>
+		<description>
+			<p>A magic item needs a formula, an exotic ingredient, and proficiency with a fitting tool or in Arcana. The ingredient usually means facing a creature of the CR below.</p>
+			<table><thead><tr><td>Rarity</td><td>Workweeks</td><td>Cost</td><td>Ingredient CR</td></tr></thead><tr><td>Common</td><td>1</td><td>50 gp</td><td>1–3</td></tr><tr><td>Uncommon</td><td>2</td><td>200 gp</td><td>4–8</td></tr><tr><td>Rare</td><td>10</td><td>2,000 gp</td><td>9–12</td></tr><tr><td>Very rare</td><td>25</td><td>20,000 gp</td><td>13–18</td></tr><tr><td>Legendary</td><td>50</td><td>100,000 gp</td><td>19+</td></tr></table>
+			<p>Halve the time and cost for consumables.</p>
+			<p><b><i>Potions of healing.</i></b> Need only proficiency with an herbalism kit:</p>
+			<table><thead><tr><td>Potion</td><td>Time</td><td>Cost</td></tr></thead><tr><td>Healing</td><td>1 day</td><td>25 gp</td></tr><tr><td>Greater healing</td><td>1 workweek</td><td>100 gp</td></tr><tr><td>Superior healing</td><td>3 workweeks</td><td>1,000 gp</td></tr><tr><td>Supreme healing</td><td>4 workweeks</td><td>10,000 gp</td></tr></table>
+			<p><b><i>Complications.</i></b> 10 percent chance per five workweeks. * may involve a rival.</p>
+			<table><thead><tr><td>1d6</td><td>Complication</td></tr></thead><tr><td>1</td><td>Rumors that your work is unstable and dangerous*</td></tr><tr><td>2</td><td>Your tools are stolen, so you must buy more*</td></tr><tr><td>3</td><td>A local wizard insists on watching</td></tr><tr><td>4</td><td>A powerful noble won’t take no for an answer*</td></tr><tr><td>5</td><td>A dwarf clan accuses you of stealing its secrets*</td></tr><tr><td>6</td><td>A competitor says your work is shoddy*</td></tr></table>
+			<p><i>Source: Xanathar’s Guide to Everything, p. 128–130</i></p>
+		</description>
+	</element>
+
+	<element name="Crime" type="Rule" source="Xanathar’s Guide to Everything" id="ID_WOTC_XGTE_RULE_CRIME">
+		<supports>DM Rule, Downtime</supports>
+		<description>
+			<p><b><i>Cost.</i></b> One week and at least 25 gp to scout targets. Then choose a DC, which sets the haul.</p>
+			<table><thead><tr><td>DC</td><td>Haul</td></tr></thead><tr><td>10</td><td>50 gp from a struggling merchant</td></tr><tr><td>15</td><td>100 gp from a prosperous merchant</td></tr><tr><td>20</td><td>200 gp from a noble</td></tr><tr><td>25</td><td>1,000 gp from one of the richest people in town</td></tr></table>
+			<p><b><i>Checks.</i></b> Dexterity (Stealth), Dexterity with thieves’ tools, and one of Intelligence (Investigation), Wisdom (Perception) or Charisma (Deception).</p>
+			<table><thead><tr><td>Successes</td><td>Result</td></tr></thead><tr><td>0</td><td>Caught. A fine equal to the haul, and one week in jail per 25 gp of it</td></tr><tr><td>1</td><td>The heist fails, but you escape, with a complication</td></tr><tr><td>2</td><td>Half the haul</td></tr><tr><td>3</td><td>The full haul</td></tr></table>
+			<table><thead><tr><td>1d8</td><td>Complication (* may involve a rival)</td></tr></thead><tr><td>1</td><td>A bounty equal to your haul for information*</td></tr><tr><td>2</td><td>A stranger threatens to expose you unless you do a service*</td></tr><tr><td>3</td><td>Your victim is ruined</td></tr><tr><td>4</td><td>Someone who knows is arrested for something else*</td></tr><tr><td>5</td><td>The loot is one easily recognized item that you can’t sell here</td></tr><tr><td>6</td><td>Your victim was protected by a crime lord who wants revenge</td></tr><tr><td>7</td><td>Your victim calls in a favor, and the guard doubles its efforts</td></tr><tr><td>8</td><td>Your victim asks one of your companions to solve the crime</td></tr></table>
+			<p><i>Source: Xanathar’s Guide to Everything, p. 130</i></p>
+		</description>
+	</element>
+
+	<element name="Gambling" type="Rule" source="Xanathar’s Guide to Everything" id="ID_WOTC_XGTE_RULE_GAMBLING">
+		<supports>DM Rule, Downtime</supports>
+		<description>
+			<p><b><i>Cost.</i></b> A workweek and a stake of 10 gp to 1,000 gp, or more if the DM allows.</p>
+			<p><b><i>Checks.</i></b> Wisdom (Insight), Charisma (Deception) and Charisma (Intimidation), a separate DC of 5 + 2d10 for each. A gaming set proficiency can replace the skill.</p>
+			<table><thead><tr><td>Successes</td><td>Result</td></tr></thead><tr><td>0</td><td>Lose the stake and owe as much again</td></tr><tr><td>1</td><td>Lose half the stake</td></tr><tr><td>2</td><td>Win 1½ times the stake</td></tr><tr><td>3</td><td>Win double the stake</td></tr></table>
+			<p><b><i>Complications.</i></b> 10 percent chance per workweek. * may involve a rival.</p>
+			<table><thead><tr><td>1d6</td><td>Complication</td></tr></thead><tr><td>1</td><td>Accused of cheating, rightly or not*</td></tr><tr><td>2</td><td>Jailed in a raid*</td></tr><tr><td>3</td><td>A noble loses badly and swears revenge*</td></tr><tr><td>4</td><td>You won from a thieves’ guild member, and the guild wants its money back</td></tr><tr><td>5</td><td>A crime boss insists that you play only at their place</td></tr><tr><td>6</td><td>A high-stakes gambler insists on a game</td></tr></table>
+			<p><i>Source: Xanathar’s Guide to Everything, p. 130–131</i></p>
+		</description>
+	</element>
+
+	<element name="Pit Fighting" type="Rule" source="Xanathar’s Guide to Everything" id="ID_WOTC_XGTE_RULE_PIT_FIGHTING">
+		<supports>DM Rule, Downtime</supports>
+		<description>
+			<p><b><i>Cost.</i></b> A workweek.</p>
+			<p><b><i>Checks.</i></b> Strength (Athletics), Dexterity (Acrobatics), and Constitution plus a roll of your largest Hit Die, which isn’t spent, a separate DC of 5 + 2d10 for each. An attack roll with one of your weapons can replace one of the skill checks.</p>
+			<table><thead><tr><td>Successes</td><td>Winnings</td></tr></thead><tr><td>0</td><td>Nothing</td></tr><tr><td>1</td><td>50 gp</td></tr><tr><td>2</td><td>100 gp</td></tr><tr><td>3</td><td>200 gp</td></tr></table>
+			<p><b><i>Complications.</i></b> 10 percent chance per workweek. * may involve a rival.</p>
+			<table><thead><tr><td>1d6</td><td>Complication</td></tr></thead><tr><td>1</td><td>An opponent swears revenge*</td></tr><tr><td>2</td><td>A crime boss offers to pay you to lose*</td></tr><tr><td>3</td><td>You beat a popular champion, and the crowd turns on you</td></tr><tr><td>4</td><td>You beat a noble’s servant, and the house takes offense*</td></tr><tr><td>5</td><td>Accused of cheating, which hurts your reputation either way*</td></tr><tr><td>6</td><td>You nearly kill an opponent by accident</td></tr></table>
+			<p><i>Source: Xanathar’s Guide to Everything, p. 131</i></p>
+		</description>
+	</element>
+
+	<element name="Relaxation" type="Rule" source="Xanathar’s Guide to Everything" id="ID_WOTC_XGTE_RULE_RELAXATION">
+		<supports>DM Rule, Downtime</supports>
+		<description>
+			<p>One week at a modest lifestyle or better. You have advantage on saves to recover from long-acting diseases and poisons. At the end, end one effect that stops you regaining hit points, or restore one reduced ability score, unless a spell or ongoing magic caused it.</p>
+			<p><i>Source: Xanathar’s Guide to Everything, p. 131</i></p>
+		</description>
+	</element>
+
+	<element name="Religious Service" type="Rule" source="Xanathar’s Guide to Everything" id="ID_WOTC_XGTE_RULE_RELIGIOUS_SERVICE">
+		<supports>DM Rule, Downtime</supports>
+		<description>
+			<p><b><i>Cost.</i></b> A workweek at a temple that shares your beliefs.</p>
+			<table><thead><tr><td>Intelligence (Religion) or Charisma (Persuasion)</td><td>Result</td></tr></thead><tr><td>1–10</td><td>Nothing</td></tr><tr><td>11–20</td><td>One favor</td></tr><tr><td>21+</td><td>Two favors</td></tr></table>
+			<p>Spend a favor for help or support, or for half price on cleric spellcasting. The DM can also spend one on an omen, a vision or a minor miracle. You can hold up to 1 + Charisma modifier (at least one).</p>
+			<p><b><i>Complications.</i></b> 10 percent chance per workweek. * may involve a rival.</p>
+			<table><thead><tr><td>1d6</td><td>Complication</td></tr></thead><tr><td>1</td><td>You offend a priest*</td></tr><tr><td>2</td><td>You blaspheme by accident</td></tr><tr><td>3</td><td>A secret sect in the temple invites you to join</td></tr><tr><td>4</td><td>Another temple tries to recruit you as a spy*</td></tr><tr><td>5</td><td>The elders ask you to take up a holy quest</td></tr><tr><td>6</td><td>You discover that someone important worships fiends</td></tr></table>
+			<p><i>Source: Xanathar’s Guide to Everything, p. 131–132</i></p>
+		</description>
+	</element>
+
+	<element name="Research" type="Rule" source="Xanathar’s Guide to Everything" id="ID_WOTC_XGTE_RULE_RESEARCH">
+		<supports>DM Rule, Downtime</supports>
+		<description>
+			<p><b><i>Cost.</i></b> A workweek, at least 50 gp, and a library or sage.</p>
+			<p><b><i>Check.</i></b> Intelligence, +1 per 100 gp beyond the first 100, up to +6. A very good library or sage gives advantage.</p>
+			<table><thead><tr><td>Total</td><td>Result</td></tr></thead><tr><td>1–5</td><td>Nothing</td></tr><tr><td>6–10</td><td>One piece of lore</td></tr><tr><td>11–20</td><td>Two pieces of lore</td></tr><tr><td>21+</td><td>Three pieces of lore</td></tr></table>
+			<p>Each piece is one true statement about the subject.</p>
+			<p><b><i>Complications.</i></b> 10 percent chance per workweek. * may involve a rival.</p>
+			<table><thead><tr><td>1d6</td><td>Complication</td></tr></thead><tr><td>1</td><td>You damage a rare book</td></tr><tr><td>2</td><td>You offend a sage, who wants an extravagant gift*</td></tr><tr><td>3</td><td>The book was cursed</td></tr><tr><td>4</td><td>A sage pesters you with strange theories*</td></tr><tr><td>5</td><td>You are banned from a library until you make amends*</td></tr><tr><td>6</td><td>You learn something useful, but only by promising a dangerous favor</td></tr></table>
+			<p><i>Source: Xanathar’s Guide to Everything, p. 132–133</i></p>
+		</description>
+	</element>
+
+	<element name="Scribing a Spell Scroll (Xanathar’s)" type="Rule" source="Xanathar’s Guide to Everything" id="ID_WOTC_XGTE_RULE_SCRIBING_A_SPELL_SCROLL_XANATHARS">
+		<supports>DM Rule, Downtime</supports>
+		<description>
+			<p>Needs proficiency in Arcana, the spell’s material components, and the spell known or prepared. A cantrip works as if cast at 1st level.</p>
+			<table><thead><tr><td>Spell level</td><td>Time</td><td>Cost</td></tr></thead><tr><td>Cantrip</td><td>1 day</td><td>15 gp</td></tr><tr><td>1st</td><td>1 day</td><td>25 gp</td></tr><tr><td>2nd</td><td>3 days</td><td>250 gp</td></tr><tr><td>3rd</td><td>1 workweek</td><td>500 gp</td></tr><tr><td>4th</td><td>2 workweeks</td><td>2,500 gp</td></tr><tr><td>5th</td><td>4 workweeks</td><td>5,000 gp</td></tr><tr><td>6th</td><td>8 workweeks</td><td>15,000 gp</td></tr><tr><td>7th</td><td>16 workweeks</td><td>25,000 gp</td></tr><tr><td>8th</td><td>32 workweeks</td><td>50,000 gp</td></tr><tr><td>9th</td><td>48 workweeks</td><td>250,000 gp</td></tr></table>
+			<p><b><i>Complications.</i></b> 10 percent chance per workweek. * may involve a rival.</p>
+			<table><thead><tr><td>1d6</td><td>Complication</td></tr></thead><tr><td>1</td><td>You buy the last of the rare ink, which angers a wizard</td></tr><tr><td>2</td><td>A good priest accuses you of dark magic*</td></tr><tr><td>3</td><td>A wizard presses you to sell the scroll</td></tr><tr><td>4</td><td>The scroll holds a random spell of the same level</td></tr><tr><td>5</td><td>The parchment has a faint map on it</td></tr><tr><td>6</td><td>A thief tries to break in*</td></tr></table>
+			<p><i>Source: Xanathar’s Guide to Everything, p. 133</i></p>
+		</description>
+	</element>
+
+	<element name="Selling a Magic Item (Xanathar’s)" type="Rule" source="Xanathar’s Guide to Everything" id="ID_WOTC_XGTE_RULE_SELLING_A_MAGIC_ITEM_XANATHARS">
+		<supports>DM Rule, Downtime</supports>
+		<description>
+			<p><b><i>Cost.</i></b> A workweek and 25 gp, for one item at a time.</p>
+			<table><thead><tr><td>Rarity</td><td>Base price (half for consumables)</td></tr></thead><tr><td>Common</td><td>100 gp</td></tr><tr><td>Uncommon</td><td>400 gp</td></tr><tr><td>Rare</td><td>4,000 gp</td></tr><tr><td>Very rare</td><td>40,000 gp</td></tr><tr><td>Legendary</td><td>200,000 gp</td></tr></table>
+			<table><thead><tr><td>Charisma (Persuasion)</td><td>Offer</td></tr></thead><tr><td>1–10</td><td>50% of the base price</td></tr><tr><td>11–20</td><td>100%</td></tr><tr><td>21+</td><td>150%</td></tr></table>
+			<p>You can turn an offer down and try again another week.</p>
+			<p><b><i>Complications.</i></b> 10 percent chance per workweek. * may involve a rival.</p>
+			<table><thead><tr><td>1d6</td><td>Complication</td></tr></thead><tr><td>1</td><td>An enemy buys it to use against you*</td></tr><tr><td>2</td><td>A thieves’ guild tries to steal it*</td></tr><tr><td>3</td><td>A foe claims it is a fake*</td></tr><tr><td>4</td><td>A sorcerer claims it as a birthright</td></tr><tr><td>5</td><td>Its last owner, or their friends, vow to take it back</td></tr><tr><td>6</td><td>The buyer is murdered before the sale*</td></tr></table>
+			<p><i>Source: Xanathar’s Guide to Everything, p. 133–134</i></p>
+		</description>
+	</element>
+
+	<element name="Training (Xanathar’s)" type="Rule" source="Xanathar’s Guide to Everything" id="ID_WOTC_XGTE_RULE_TRAINING_XANATHARS">
+		<supports>DM Rule, Downtime</supports>
+		<description>
+			<p>A language or tool takes ten workweeks, less your Intelligence modifier if it is positive, at 25 gp a workweek.</p>
+			<p><b><i>Complications.</i></b> 10 percent chance per ten workweeks. * may involve a rival.</p>
+			<table><thead><tr><td>1d6</td><td>Complication</td></tr></thead><tr><td>1</td><td>Your teacher vanishes, and finding another takes a workweek*</td></tr><tr><td>2</td><td>You learn odd, old-fashioned methods</td></tr><tr><td>3</td><td>Your teacher is a spy*</td></tr><tr><td>4</td><td>Your teacher is a wanted criminal</td></tr><tr><td>5</td><td>Your teacher is cruel</td></tr><tr><td>6</td><td>Your teacher needs help with a threat</td></tr></table>
+			<p><i>Source: Xanathar’s Guide to Everything, p. 134</i></p>
+		</description>
+	</element>
+
+	<element name="Work" type="Rule" source="Xanathar’s Guide to Everything" id="ID_WOTC_XGTE_RULE_WORK">
+		<supports>DM Rule, Downtime</supports>
+		<description>
+			<p><b><i>Cost.</i></b> A workweek.</p>
+			<table><thead><tr><td>Strength (Athletics), Dexterity (Acrobatics), Intelligence with tools, Charisma (Performance) or Charisma with an instrument</td><td>Earns</td></tr></thead><tr><td>9 or lower</td><td>A poor lifestyle for the week</td></tr><tr><td>10–14</td><td>A modest lifestyle</td></tr><tr><td>15–20</td><td>A comfortable lifestyle</td></tr><tr><td>21+</td><td>A comfortable lifestyle and 25 gp</td></tr></table>
+			<p><b><i>Complications.</i></b> 10 percent chance per workweek. * may involve a rival.</p>
+			<table><thead><tr><td>1d6</td><td>Complication</td></tr></thead><tr><td>1</td><td>A difficult customer or coworker costs you one category of wages*</td></tr><tr><td>2</td><td>Your employer can’t pay you*</td></tr><tr><td>3</td><td>A well-connected coworker dislikes you*</td></tr><tr><td>4</td><td>Your employer is tied to a cult or crime</td></tr><tr><td>5</td><td>Criminals extort the business*</td></tr><tr><td>6</td><td>You get a name for laziness, with disadvantage on this activity’s checks for six workweeks*</td></tr></table>
+			<p><i>Source: Xanathar’s Guide to Everything, p. 134</i></p>
+		</description>
+	</element>
+
+	<element name="Magic Items by Tier and Rarity" type="Rule" source="Xanathar’s Guide to Everything" id="ID_WOTC_XGTE_RULE_MAGIC_ITEMS_BY_TIER_AND_RARITY">
+		<supports>DM Rule, Treasure</supports>
+		<description>
+			<p>How many items a party typically gets. Minor items are those on the <i>Dungeon Master’s Guide</i> Tables A to E, and major items those on F to I.</p>
+			<table><thead><tr><td>Level</td><td>Minor</td><td>Major</td><td>All</td></tr></thead><tr><td>1–4</td><td>9</td><td>2</td><td>11</td></tr><tr><td>5–10</td><td>28</td><td>6</td><td>34</td></tr><tr><td>11–16</td><td>24</td><td>6</td><td>30</td></tr><tr><td>17–20</td><td>19</td><td>6</td><td>25</td></tr><tr><td>Total</td><td>80</td><td>20</td><td>100</td></tr></table>
+			<p><b>Minor items</b></p><table><thead><tr><td>Level or CR</td><td>Common</td><td>Uncommon</td><td>Rare</td><td>Very rare</td><td>Legendary</td></tr></thead><tr><td>1–4</td><td>6</td><td>2</td><td>1</td><td>0</td><td>0</td></tr><tr><td>5–10</td><td>10</td><td>12</td><td>5</td><td>1</td><td>0</td></tr><tr><td>11–16</td><td>3</td><td>6</td><td>9</td><td>5</td><td>1</td></tr><tr><td>17+</td><td>0</td><td>0</td><td>4</td><td>9</td><td>6</td></tr><tr><td>Total</td><td>19</td><td>20</td><td>19</td><td>15</td><td>7</td></tr></table>
+			<p><b>Major items</b></p><table><thead><tr><td>Level or CR</td><td>Uncommon</td><td>Rare</td><td>Very rare</td><td>Legendary</td></tr></thead><tr><td>1–4</td><td>2</td><td>0</td><td>0</td><td>0</td></tr><tr><td>5–10</td><td>5</td><td>1</td><td>0</td><td>0</td></tr><tr><td>11–16</td><td>1</td><td>2</td><td>2</td><td>1</td></tr><tr><td>17+</td><td>0</td><td>1</td><td>2</td><td>3</td></tr><tr><td>Total</td><td>8</td><td>4</td><td>4</td><td>4</td></tr></table>
+			<p><b><i>Without a dawn.</i></b> Where there is no dawn, the DM picks a time every 24 hours when items recharge.</p>
+			<p><i>Source: Xanathar’s Guide to Everything, p. 135, 144</i></p>
+		</description>
+	</element>
+
+	<element name="Shared Campaign Treasure Points" type="Rule" source="Xanathar’s Guide to Everything" id="ID_WOTC_XGTE_RULE_SHARED_CAMPAIGN_TREASURE_POINTS">
+		<supports>DM Rule, Treasure</supports>
+		<description>
+			<p>For campaigns with several DMs. Characters earn 1 point per 2 hours of a level 1–10 adventure or per 1 hour of a level 11–20 one, going by its expected length, and 1 more for playing above their tier. They spend points at the end of a session.</p>
+			<table><thead><tr><td>Magic item table</td><td>Tiers</td><td>Points</td></tr></thead><tr><td>A</td><td>1–4</td><td>4</td></tr><tr><td>B</td><td>1–4</td><td>4</td></tr><tr><td>C</td><td>1–4</td><td>4</td></tr><tr><td>D</td><td>2–4</td><td>8</td></tr><tr><td>E</td><td>3–4</td><td>8</td></tr><tr><td>F</td><td>1–4</td><td>8</td></tr><tr><td>G</td><td>2–4</td><td>10</td></tr><tr><td>H</td><td>3–4</td><td>10</td></tr><tr><td>I</td><td>3–4</td><td>12</td></tr></table>
+			<table><thead><tr><td>Level gained</td><td>Lifestyle</td><td>Reward</td></tr></thead><tr><td>2–4</td><td>Modest</td><td>75 gp</td></tr><tr><td>5–10</td><td>Comfortable</td><td>150 gp</td></tr><tr><td>11–16</td><td>Wealthy</td><td>550 gp</td></tr><tr><td>17–20</td><td>Aristocratic</td><td>5,500 gp</td></tr></table>
+			<p><i>Source: Xanathar’s Guide to Everything, p. 174</i></p>
+		</description>
+	</element>
+</elements>
