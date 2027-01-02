@@ -48,6 +48,10 @@
 			<description level="3">On a Melee weapon hit: +1d6 damage, and the creature has Disadvantage on its next attack roll before your next turn. [GHPG24]</description>
 			<description level="15">On a Melee weapon hit: +3d6 damage, and the creature has Disadvantage on all attack rolls until the end of your next turn. [GHPG24]</description>
 		</sheet>
+		<app>
+			<hit name="Close Quarters" dice="1d6" with="melee" requirements="!ID_GHPG24_ARCHETYPE_FEATURE_MONSTER_HUNTER_CARVER_GUILD_DEADLY_REDIRECT">It takes your Reaction, and is of the weapon’s type.</hit>
+			<hit name="Close Quarters" dice="3d6" with="melee" requirements="ID_GHPG24_ARCHETYPE_FEATURE_MONSTER_HUNTER_CARVER_GUILD_DEADLY_REDIRECT">It takes your Reaction, and is of the weapon’s type.</hit>
+		</app>
 	</element>
 
 	<element name="Level 7: True Grit" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_MONSTER_HUNTER_CARVER_GUILD_TRUE_GRIT">

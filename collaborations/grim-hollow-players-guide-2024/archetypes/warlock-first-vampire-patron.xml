@@ -36,6 +36,10 @@
 		<sheet alt="Drain Life" action="Bonus Action">
 			<description>After the Attack or Magic action, an Unarmed Strike deals 1d6 + {{charisma:modifier}} Necrotic. Expend a Pact slot: +1d8 and +1d8 per slot level, and regain that much HP. [GHPG24]</description>
 		</sheet>
+		<app>
+			<weapon name="Drain Life" dice="1d6" type="necrotic" ability="charisma" damage-ability="charisma" unarmed="true">As a Bonus Action after the Attack or Magic action.</weapon>
+			<also name="Drain Life with a slot" dice="1d8" type="necrotic" gives="damage">Roll it once, and once more for each level of the slot. You regain Hit Points equal to all the damage dealt.</also>
+		</app>
 	</element>
 
 	<element name="Level 3: Nocturnal Predator" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_WARLOCK_FIRST_VAMPIRE_PATRON_NOCTURNAL_PREDATOR">

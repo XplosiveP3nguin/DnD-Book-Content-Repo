@@ -26,6 +26,12 @@
 		<sheet action="Bonus Action" usage="{{transformation:uses}}/Short Rest">
 			<description>For 1 minute: Chitinous Shell (+2 AC, –10 ft. Speed), Eldritch Limbs (1d8 attacks, one as a Bonus Action), or Slimy Form (Dash as a Bonus Action, Resistance to Acid, Fire, and Cold). [GHPG24]</description>
 		</sheet>
+		<app>
+			<switch name="Chitinous Shell" minutes="1" ac="2" speed="-10">Only while not in Heavy armor.</switch>
+			<switch name="Slimy Form" minutes="1" resist="Acid, Cold, Fire">You have Advantage on checks to escape a grapple, and can Dash as a Bonus Action.</switch>
+			<switch name="Eldritch Limbs" minutes="1">You can attack with them in place of your other attacks, or once as a Bonus Action.</switch>
+			<weapon name="Eldritch Limbs" dice="1d8" type="bludgeoning, piercing or slashing" properties="Finesse">While you have them. You choose the damage type when they appear. They aren’t weapons or Unarmed Strikes.</weapon>
+		</app>
 	</element>
 
 	<element name="Unstable Form (Flaw)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_ABERRANT_HORROR_UNSTABLE_FORM_FLAW">
@@ -38,6 +44,23 @@
 		<sheet>
 			<description>After a Long Rest that follows a day on which you took damage, roll 1d100 on the Unstable Form table. [GHPG24]</description>
 		</sheet>
+		<rules>
+			<stat name="unstable form:temp hp" value="transformation:stage" />
+			<stat name="unstable form:temp hp" value="transformation:stage" />
+			<stat name="unstable form:temp hp" value="transformation:stage" />
+			<stat name="unstable form:temp hp" value="transformation:stage" />
+		</rules>
+		<app>
+			<also name="Unstable Form" dice="1d100">Look up the roll on the table for your stage, then switch on what it gives.</also>
+			<switch name="Unstable: every roll" harmful="true" minutes="1440" disadvantage="all">Until you finish another Long Rest.</switch>
+			<switch name="Unstable: slow" harmful="true" minutes="1440" speed="-15">Until you finish another Long Rest. Your Speeds can’t be increased.</switch>
+			<switch name="Unstable: dull senses" harmful="true" minutes="1440" disadvantage="Perception">Until you finish another Long Rest.</switch>
+			<switch name="Unstable: frail" harmful="true" minutes="1440" disadvantage="Constitution saves">Until you finish another Long Rest.</switch>
+			<switch name="Unstable: clumsy" harmful="true" minutes="1440" disadvantage="Dexterity checks, Dexterity saves">Until you finish another Long Rest.</switch>
+			<switch name="Unstable: quick" minutes="1440" speed="5">Until you finish another Long Rest.</switch>
+			<switch name="Unstable: tough" minutes="1440" temp-hp="unstable form:temp hp">Until you finish another Long Rest.</switch>
+			<switch name="Unstable: clinging to life" minutes="1440" advantage="death saves">Until you finish another Long Rest.</switch>
+		</app>
 	</element>
 
 	<element name="Stage 1" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_ABERRANT_HORROR_STAGE_1">
@@ -72,6 +95,10 @@
 		<sheet>
 			<description>Eldritch Limbs: Piercing can hurl a barb (20/60, 2d6), Bludgeoning deals +1d8 with Slow, and Slashing deals +1d8 with Graze. [GHPG24]</description>
 		</sheet>
+		<app>
+			<weapon name="Eldritch Limbs barb" dice="2d6" type="piercing" range="20/60" properties="Finesse, Thrown">With piercing limbs.</weapon>
+			<hit name="Efficient Killer" dice="1d8" type="bludgeoning or slashing" with="Eldritch Limbs">With bludgeoning limbs, which also have Slow, or slashing limbs, which have Graze.</hit>
+		</app>
 	</element>
 
 	<element name="Writhing Tendrils" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_ABERRANT_HORROR_WRITHING_TENDRILS">
@@ -175,6 +202,9 @@
 		<sheet>
 			<description>Once per turn on an Eldritch Limbs hit: +1d6 damage per slot level. Any 6 knocks the target Prone. [GHPG24]</description>
 		</sheet>
+		<app>
+			<also dice="1d6" type="acid, cold, fire, force, lightning or thunder" gives="damage">Once per turn, on a hit with your Eldritch Limbs. Roll it once for each level of the slot. If any shows a 6, the target falls Prone.</also>
+		</app>
 	</element>
 
 	<element name="Poison Tendrils" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_ABERRANT_HORROR_POISON_TENDRILS">

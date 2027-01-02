@@ -279,6 +279,14 @@
 		<sheet alt="Expert Strike">
 			<description>Add {{intelligence:modifier}} to weapon and Unarmed Strike attack and damage rolls. [GHPG24]</description>
 		</sheet>
+		<rules>
+			<stat name="melee:attack" value="intelligence:modifier" alt="Expert Strike" />
+			<stat name="melee:damage" value="intelligence:modifier" alt="Expert Strike" />
+			<stat name="ranged:attack" value="intelligence:modifier" alt="Expert Strike" />
+			<stat name="ranged:damage" value="intelligence:modifier" alt="Expert Strike" />
+			<stat name="unarmed:attack" value="intelligence:modifier" alt="Expert Strike" />
+			<stat name="unarmed:damage" value="intelligence:modifier" alt="Expert Strike" />
+		</rules>
 	</element>
 
 	<element name="Level 6: Improved Monster Grimoire" type="Class Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_CLASS_FEATURE_MONSTER_HUNTER_IMPROVED_MONSTER_GRIMOIRE">

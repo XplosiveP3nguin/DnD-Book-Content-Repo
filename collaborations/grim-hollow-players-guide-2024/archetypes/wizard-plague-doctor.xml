@@ -52,6 +52,9 @@
 			<description level="3">A dose restores 1d8 HP per slot level; level 3+ also ends Poisoned. [GHPG24]</description>
 			<description level="14">A dose restores 1d8 HP per slot level + 2d8; level 3+ also ends Poisoned. [GHPG24]</description>
 		</sheet>
+		<app>
+			<also name="Good Medicine, for each slot level" dice="1d8" gives="healing">For whoever drinks it. Roll it once for each level of the slot.</also>
+		</app>
 	</element>
 
 	<element name="Level 6: Bad Medicine" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_WIZARD_PLAGUE_DOCTOR_BAD_MEDICINE">
@@ -65,6 +68,10 @@
 			<description level="6">Throw a dose up to 30 ft.: creatures within 10 ft. make a Con save or suffer one chosen effect for 1 minute. [GHPG24]</description>
 			<description level="14">Throw a dose up to 30 ft.: creatures within 10 ft. make a Con save with Disadvantage or suffer one chosen effect for 1 minute. Acid damage +2d8. [GHPG24]</description>
 		</sheet>
+		<app>
+			<also name="Bad Medicine: first damage each turn" dice="1d4" type="necrotic" gives="damage" />
+			<also name="Bad Medicine: each action, Bonus Action or Reaction" dice="1d6" type="poison" gives="damage" />
+		</app>
 	</element>
 
 	<element name="Level 10: Breathe It In" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_WIZARD_PLAGUE_DOCTOR_BREATHE_IT_IN">
@@ -83,5 +90,9 @@
 			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 104</i></p>
 		</description>
 		<sheet display="false" />
+		<app>
+			<also name="Medicinal Master" beside="Good Medicine" dice="2d8" gives="healing" />
+			<also name="Medicinal Master" beside="Bad Medicine" dice="2d8" type="acid" gives="damage">When it deals Acid damage. Targets have Disadvantage on the save.</also>
+		</app>
 	</element>
 </elements>

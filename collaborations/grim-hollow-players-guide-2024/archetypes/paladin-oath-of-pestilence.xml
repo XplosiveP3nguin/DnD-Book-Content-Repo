@@ -46,6 +46,10 @@
 		<sheet alt="Entropic Infection" action="Action">
 			<description>Channel Divinity: for 1 minute, a creature within 30 ft. takes +2d6 Necrotic damage when you damage it and loses Necrotic Resistance and Immunity. Con save each turn to end. [GHPG24]</description>
 		</sheet>
+		<app>
+			<switch minutes="1" target="true">The creature loses Resistance and Immunity to Necrotic damage. It ends early if it makes a DC {{paladin:spellcasting:dc}} Constitution save at the end of its turn.</switch>
+			<also name="Entropic Infection: your damage" dice="2d6" type="necrotic" gives="damage">When you deal damage to the infected creature.</also>
+		</app>
 	</element>
 
 	<element name="Level 3: Oath of Pestilence Spells" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_PALADIN_OATH_OF_PESTILENCE_OATH_OF_PESTILENCE_SPELLS">
@@ -88,6 +92,9 @@
 		<sheet alt="Disgusting Resilience">
 			<description>When you drop to 0 HP, spend Hit Dice to reduce the damage by their total. If killed, creatures within 20 ft.: Con save, 8d6 Necrotic, half on a success. [GHPG24]</description>
 		</sheet>
+		<app>
+			<also dice="8d6" type="necrotic" gives="damage">Only if you are killed: creatures within 20 feet, half on a DC {{paladin:spellcasting:dc}} Constitution save. Roll the Hit Dice you spend to stay up yourself.</also>
+		</app>
 	</element>
 
 	<element name="Level 20: Plaguebringer" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_PALADIN_OATH_OF_PESTILENCE_PLAGUEBRINGER">

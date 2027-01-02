@@ -26,6 +26,10 @@
 		<sheet action="Bonus Action">
 			<description>Spend your vessel’s charge: regain a slot (level {{transformation:stage}} or lower), give Disadvantage on the next save against your spell, or add {{transformation:stage}}d6 Necrotic damage or healing to your next spell. [GHPG24]</description>
 		</sheet>
+		<app>
+			<also name="Lich Magica: damage" dice="{{transformation:stage}}d6" type="necrotic" gives="damage">To one creature your next spell damages, before the end of your next turn.</also>
+			<also name="Lich Magica: healing" dice="{{transformation:stage}}d6" gives="healing">More from your next spell, before the end of your next turn.</also>
+		</app>
 	</element>
 
 	<element name="Memori Lichdom" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_LICH_MEMORI_LICHDOM">
@@ -111,6 +115,10 @@
 		<sheet>
 			<description>When your spell kills a creature with a soul: regain {{transformation:stage}}d6 HP, or a creature within 10 ft. of it takes {{transformation:stage}}d6 Poison damage or gains 1 Exhaustion. [GHPG24]</description>
 		</sheet>
+		<app>
+			<also name="Life Force" dice="{{transformation:stage}}d6" gives="healing" to="self">When you kill a creature with a soul with a spell.</also>
+			<also name="Corrupting Magic: poison" dice="{{transformation:stage}}d6" type="poison" gives="damage">In place of Life Force: a creature within 10 feet of the one you killed.</also>
+		</app>
 	</element>
 
 	<element name="Hideous Appearance (Flaw)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_LICH_HIDEOUS_APPEARANCE_FLAW">
@@ -163,6 +171,9 @@
 		<sheet action="Reaction">
 			<description>Spend your vessel’s charge: your Undead drops to 1 HP instead of 0, moves, and attacks with Advantage. Your Undead within 5 ft. have Advantage on attacks. [GHPG24]</description>
 		</sheet>
+		<app>
+			<also>Undead you control through this transformation have Advantage on attack rolls within 5 feet of you.</also>
+		</app>
 	</element>
 
 	<element name="Unholy Healing" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_LICH_UNHOLY_HEALING">

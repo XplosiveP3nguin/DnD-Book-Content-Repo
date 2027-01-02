@@ -33,6 +33,10 @@
 		<sheet>
 			<description>Unarmed strike: 1d4 + {{strength:modifier}} piercing damage. [BET]</description>
 		</sheet>
+		<app>
+			<weapon name="Bite" dice="1d4" type="piercing" unarmed="true" requirements="!ID_BET_RACIAL_TRAIT_BEARFOLK_HERITAGE_JAWS_OF_DEATH" />
+			<weapon name="Bite" dice="1d6" type="piercing" unarmed="true" requirements="ID_BET_RACIAL_TRAIT_BEARFOLK_HERITAGE_JAWS_OF_DEATH" />
+		</app>
 	</element>
 
 	<element name="Sunlight Sensitivity" type="Racial Trait" source="Book of Ebon Tides" id="ID_BET_RACIAL_TRAIT_DARAKHUL_SUNLIGHT_SENSITIVITY">

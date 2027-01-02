@@ -65,6 +65,9 @@
 		<sheet alt="Synchronized Response">
 			<description>For 1 minute after consuming a portion, Reaction attacks deal +1d6 damage. [GHPG24]</description>
 		</sheet>
+		<app>
+			<hit name="Synchronized Response" dice="1d6" with="weapons, unarmed">On an attack you make as a Reaction, for 1 minute after you consume a portion. Of the attack’s own type.</hit>
+		</app>
 	</element>
 
 	<element name="Level 10: Gnawing Hunger" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_MONSTER_HUNTER_DEVOURER_GUILD_GNAWING_HUNGER">
@@ -99,5 +102,8 @@
 		<sheet alt="Acquired Taste">
 			<description>For 1 minute after consuming a portion, Advantage on Reaction attacks. One more portion per Long Rest. [GHPG24]</description>
 		</sheet>
+		<app>
+			<advantage on="attacks" when="as a Reaction, for 1 minute after you consume a portion" />
+		</app>
 	</element>
 </elements>

@@ -13,6 +13,9 @@
 		<sheet>
 			<description>Unarmed strike: 1d6 + {{strength:modifier}} piercing damage. [BET]</description>
 		</sheet>
+		<app>
+			<weapon name="Bite" dice="1d6" type="piercing" unarmed="true" />
+		</app>
 	</element>
 
 	<element name="Natural Armor" type="Racial Trait" source="Book of Ebon Tides" id="ID_BET_RACIAL_TRAIT_BEARFOLK_NATURAL_ARMOR">
@@ -93,6 +96,9 @@
 		<sheet action="Bonus Action">
 			<description>In dim light or darkness: take the Hide action. Advantage on Stealth checks there. [BET]</description>
 		</sheet>
+		<app>
+			<advantage on="Stealth" when="in dim light or darkness" />
+		</app>
 	</element>
 
 	<element name="Shadowborn Bearfolk" type="Sub Race" source="Book of Ebon Tides" id="ID_BET_SUB_RACE_SHADOWBORN_BEARFOLK">

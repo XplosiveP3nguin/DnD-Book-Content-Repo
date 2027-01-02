@@ -56,6 +56,15 @@
 		<sheet alt="Rite of the Blood Moon" action="Bonus Action">
 			<description>Expend a Wild Shape use. For 10 minutes: Temporary HP equal to 3 × your Druid level, +10 ft. Speed, Dash as a Bonus Action, +1d6 Necrotic damage on weapon and Unarmed Strike hits (2d6 from level 10). [GHPG24]</description>
 		</sheet>
+		<rules>
+			<stat name="blood moon:temp hp" value="level:druid" />
+			<stat name="blood moon:temp hp" value="level:druid" />
+			<stat name="blood moon:temp hp" value="level:druid" />
+		</rules>
+		<app>
+			<switch name="Blood Moon" minutes="10" temp-hp="blood moon:temp hp" speed="10" damage-type="necrotic" damage-with="weapons" damage="1d6" requirements="!ID_GHPG24_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_BLOOD_BLOOD_LUST">You can Dash as a Bonus Action.</switch>
+			<switch name="Blood Moon" minutes="10" temp-hp="blood moon:temp hp" speed="10" damage-type="necrotic" damage-with="weapons" damage="2d6" resist="Bludgeoning, Piercing, Slashing" requirements="ID_GHPG24_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_BLOOD_BLOOD_LUST">You can Dash as a Bonus Action.</switch>
+		</app>
 	</element>
 
 	<element name="Level 6: Blood Boon" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_BLOOD_BLOOD_BOON">
