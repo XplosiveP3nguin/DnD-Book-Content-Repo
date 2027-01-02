@@ -53,7 +53,7 @@
 			<ul><li><b><i>Red Resilience.</i></b> You gain Temporary Hit Points equal to three times your Druid level.</li><li><b><i>Speed Increased.</i></b> Your Speed increases by 10 feet, and you can take the Dash action as a Bonus Action.</li><li><b><i>Violent Strikes.</i></b> Your weapons and Unarmed Strikes deal an extra 1d6 Necrotic damage.</li></ul>
 			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 70</i></p>
 		</description>
-		<sheet alt="Rite of the Blood Moon" action="Bonus Action">
+		<sheet alt="Rite of the Blood Moon" action="Bonus Action" usage="Wild Shape">
 			<description>Expend a Wild Shape use. For 10 minutes: Temporary HP equal to 3 × your Druid level, +10 ft. Speed, Dash as a Bonus Action, +1d6 Necrotic damage on weapon and Unarmed Strike hits (2d6 from level 10). [GHPG24]</description>
 		</sheet>
 		<rules>
@@ -62,8 +62,9 @@
 			<stat name="blood moon:temp hp" value="level:druid" />
 		</rules>
 		<app>
-			<switch name="Blood Moon" minutes="10" temp-hp="blood moon:temp hp" speed="10" damage-type="necrotic" damage-with="weapons" damage="1d6" requirements="!ID_GHPG24_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_BLOOD_BLOOD_LUST">You can Dash as a Bonus Action.</switch>
-			<switch name="Blood Moon" minutes="10" temp-hp="blood moon:temp hp" speed="10" damage-type="necrotic" damage-with="weapons" damage="2d6" resist="Bludgeoning, Piercing, Slashing" requirements="ID_GHPG24_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_BLOOD_BLOOD_LUST">You can Dash as a Bonus Action.</switch>
+			<switch name="Blood Moon" minutes="10" speed="10" damage-type="necrotic" damage="1d6" requirements="!ID_GHPG24_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_BLOOD_BLOOD_LUST">You can Dash as a Bonus Action.</switch>
+			<switch name="Blood Moon" minutes="10" speed="10" damage-type="necrotic" damage="2d6" resist="Bludgeoning, Piercing, Slashing" requirements="ID_GHPG24_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_BLOOD_BLOOD_LUST">You can Dash as a Bonus Action.</switch>
+			<also name="Red Resilience" dice="{{blood moon:temp hp}}" gives="temp-hp" to="self">As the Blood Moon begins.</also>
 		</app>
 	</element>
 

@@ -62,6 +62,16 @@
 		<sheet alt="Bruised Ego">
 			<description>When you expend a Focus Point, gain {{wisdom:modifier}} (min 1) Temporary HP, doubled while Bloodied. [GHPG24]</description>
 		</sheet>
+		<app>
+			<also dice="{{bruised ego}}" gives="temp-hp" to="self">When you expend a Focus Point.</also>
+			<also name="Bruised Ego (Bloodied)" dice="{{bruised ego:bloodied}}" gives="temp-hp" to="self">When you expend a Focus Point.</also>
+		</app>
+		<rules>
+			<stat name="bruised ego" value="1" bonus="base" />
+			<stat name="bruised ego" value="wisdom:modifier" bonus="base" />
+			<stat name="bruised ego:bloodied" value="bruised ego" />
+			<stat name="bruised ego:bloodied" value="bruised ego" />
+		</rules>
 	</element>
 
 	<element name="Level 6: Irrational Retaliation" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_PRIDE_IRRATIONAL_RETALIATION">

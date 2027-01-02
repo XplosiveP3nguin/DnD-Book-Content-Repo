@@ -28,6 +28,12 @@
 		<sheet action="Bonus Action" usage="{{transformation:stage}}/Short Rest">
 			<description>Fly Speed equal to your Speed for 1 hour (not in Heavy armor). [GHPG24]</description>
 		</sheet>
+		<app>
+			<switch minutes="60" fly="angelic wings:fly">Not in Heavy armor.</switch>
+		</app>
+		<rules>
+			<stat name="angelic wings:fly" value="speed" />
+		</rules>
 	</element>
 
 	<element name="Holy Strikes" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_SERAPH_HOLY_STRIKES">
@@ -157,9 +163,11 @@
 			<description>With wings out: a weapon attack on you or an ally within 5 ft. has Disadvantage; share the damage if it hits the ally. +10 ft. Fly Speed. [GHPG24]</description>
 		</sheet>
 		<app>
-			<advantage on="checks" when="to avoid or escape being Grappled" />
-			<also name="Protective Wings" beside="Angelic Wings">Your Fly Speed is 10 feet higher.</also>
+			<advantage on="saves, checks" when="to avoid or escape being Grappled" />
 		</app>
+		<rules>
+			<stat name="angelic wings:fly" value="10" />
+		</rules>
 	</element>
 
 	<element name="Bow of Celestial Judgement" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_SERAPH_BOW_OF_CELESTIAL_JUDGEMENT">

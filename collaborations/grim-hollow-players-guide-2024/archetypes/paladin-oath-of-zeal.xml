@@ -31,9 +31,12 @@
 			<p>As a Bonus Action, you expend a use of Channel Divinity to mark a creature you can see within 30 feet for 1 minute. Your weapons and Unarmed Strikes score a Critical Hit against it on a 19 or 20. When it starts its turn, you can take a Reaction to make a melee attack against it if it is in reach.</p>
 			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 82</i></p>
 		</description>
-		<sheet alt="Mark of the Heretic" action="Bonus Action">
+		<sheet alt="Mark of the Heretic" action="Bonus Action" usage="Channel Divinity">
 			<description>Channel Divinity: mark a creature within 30 ft. for 1 minute. You crit on 19–20 against it, and can attack it as a Reaction when it starts its turn in reach. [GHPG24]</description>
 		</sheet>
+		<app>
+			<switch minutes="1" target="true" critical="19">On your weapons and Unarmed Strikes. When it starts its turn in your reach, you can use your Reaction to attack it.</switch>
+		</app>
 	</element>
 
 	<element name="Level 3: Oath of Zeal Spells" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_PALADIN_OATH_OF_ZEAL_OATH_OF_ZEAL_SPELLS">

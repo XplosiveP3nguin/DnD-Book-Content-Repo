@@ -14,6 +14,10 @@
 		<sheet action="Bonus Action" usage="{{transformation:uses}}/Long Rest">
 			<description>Become amorphous for 1 minute: move through 1-inch gaps; immune to Grappled and Restrained. Blindsight 30 ft. [GHPG24]</description>
 		</sheet>
+		<app>
+			<switch minutes="1" immune="Grappled, Restrained" requirements="!ID_GHPG24_TRANSFORMATION_OOZE_CORROSIVE_MEMBRANE,!ID_GHPG24_TRANSFORMATION_OOZE_ENGULF">You can move through a 1-inch gap.</switch>
+			<switch minutes="10" immune="Grappled, Restrained" requirements="ID_GHPG24_TRANSFORMATION_OOZE_CORROSIVE_MEMBRANE||ID_GHPG24_TRANSFORMATION_OOZE_ENGULF">You can move through a 1-inch gap.</switch>
+		</app>
 	</element>
 
 	<element name="Mutable Corpus" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_OOZE_MUTABLE_CORPUS">
