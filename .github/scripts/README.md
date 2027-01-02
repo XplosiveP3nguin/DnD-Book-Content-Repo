@@ -38,7 +38,7 @@ For each `<file>` in those blocks:
 
 | Rule | Description |
 |------|-------------|
-| Prefix | `url` must start with `https://raw.githubusercontent.com/XplosiveP3nguin/DnD-Build-Content-Repo/master/` unless overridden (see below). |
+| Prefix | `url` must start with `https://raw.githubusercontent.com/XplosiveP3nguin/DnD-Book-Content-Repo/master/` unless overridden (see below). |
 | Basename | `name` must match the filename in the URL path after that prefix. |
 | Exists on disk | The URL path must point to a file present in the PR checkout (no HTTP fetch; unmerged PRs are validated locally). |
 | Self-reference | In `<update>`, the URL path must be the same as the containing file’s repo-relative path. |
