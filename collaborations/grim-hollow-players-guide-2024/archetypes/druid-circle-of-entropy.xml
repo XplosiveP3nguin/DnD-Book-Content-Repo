@@ -50,16 +50,18 @@
 			<ul><li><b><i>All Things Pass.</i></b> You have Advantage on attack rolls against Bloodied creatures.</li><li><b><i>Inexorable Onslaught.</i></b> You attack twice with the Attack action.</li><li><b><i>Ironskin Armor.</i></b> Your base AC becomes 17 plus your Wisdom modifier (minimum of +1) if it is lower.</li></ul>
 			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 71</i></p>
 		</description>
-		<sheet alt="Ruin Incarnate" action="Bonus Action">
+		<sheet alt="Ruin Incarnate" action="Bonus Action" usage="Wild Shape">
 			<description>Expend a Wild Shape use. For 10 minutes: Advantage against Bloodied creatures, two attacks with the Attack action, and AC 17 + {{wisdom:modifier}} (min +1) if yours is lower. [GHPG24]</description>
 		</sheet>
 		<rules>
 			<stat name="many roads:bonus" value="wisdom:modifier" bonus="base" />
 			<stat name="many roads:bonus" value="1" bonus="base" />
+			<stat name="ruin incarnate:ac" value="17" />
+			<stat name="ruin incarnate:ac" value="many roads:bonus" />
 		</rules>
 		<app>
-			<switch name="Ruin Incarnate" minutes="10" requirements="!ID_GHPG24_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_ENTROPY_MANY_ROADS_TO_RUIN">You have Advantage on attack rolls against Bloodied creatures, attack twice with the Attack action, and your base AC is 17 plus your Wisdom modifier if it was lower.</switch>
-			<switch name="Ruin Incarnate" minutes="10" roll="{{many roads:bonus}}" on="Strength saves, Dexterity saves" requirements="ID_GHPG24_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_ENTROPY_MANY_ROADS_TO_RUIN">You have Advantage on attack rolls against Bloodied creatures, attack twice with the Attack action, and your base AC is 17 plus your Wisdom modifier if it was lower. Your weapons and Unarmed Strikes can deal Acid, Cold, Fire, Lightning or Necrotic damage.</switch>
+			<switch name="Ruin Incarnate" minutes="10" ac-least="ruin incarnate:ac" requirements="!ID_GHPG24_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_ENTROPY_MANY_ROADS_TO_RUIN">You have Advantage on attack rolls against Bloodied creatures and attack twice with the Attack action.</switch>
+			<switch name="Ruin Incarnate" minutes="10" ac-least="ruin incarnate:ac" roll="{{many roads:bonus}}" on="Strength saves, Dexterity saves" requirements="ID_GHPG24_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_ENTROPY_MANY_ROADS_TO_RUIN">You have Advantage on attack rolls against Bloodied creatures and attack twice with the Attack action. Your weapons and Unarmed Strikes can deal Acid, Cold, Fire, Lightning or Necrotic damage.</switch>
 		</app>
 	</element>
 
