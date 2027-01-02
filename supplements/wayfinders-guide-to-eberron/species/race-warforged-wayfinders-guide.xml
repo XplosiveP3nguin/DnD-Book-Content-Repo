@@ -1,0 +1,228 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Warforged (Wayfinder’s Guide)</name>
+		<description>Personal-use Aurora content for Wayfinder’s Guide to Eberron. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Warforged Resilience" type="Racial Trait" source="Wayfinder’s Guide to Eberron" id="ID_WGTE_RACIAL_TRAIT_WARFORGED_WAYFINDERS_GUIDE_WARFORGED_RESILIENCE">
+		<description>
+			<p>You have advantage on saves against being poisoned, and resistance to poison damage.</p>
+			<p class="indent">You are immune to disease, and don’t need to eat, drink, breathe, or sleep. Magic can’t put you to sleep, and lack of rest doesn’t cause you exhaustion.</p>
+			<p><i>Source: Wayfinder’s Guide to Eberron, p. 68</i></p>
+		</description>
+		<sheet>
+			<description>Advantage on saves against being poisoned. No need to eat, drink, breathe, or sleep. Immune to disease and magical sleep. [WGTE]</description>
+		</sheet>
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_POISON" />
+		</rules>
+	</element>
+
+	<element name="Sentry’s Rest" type="Racial Trait" source="Wayfinder’s Guide to Eberron" id="ID_WGTE_RACIAL_TRAIT_WARFORGED_WAYFINDERS_GUIDE_SENTRYS_REST">
+		<description>
+			<p>For at least 6 hours of a long rest, you must be motionless and inactive. You seem inert, but can see and hear as normal.</p>
+			<p><i>Source: Wayfinder’s Guide to Eberron, p. 68</i></p>
+		</description>
+		<sheet display="false" />
+	</element>
+
+	<element name="Integrated Protection" type="Racial Trait" source="Wayfinder’s Guide to Eberron" id="ID_WGTE_RACIAL_TRAIT_WARFORGED_WAYFINDERS_GUIDE_INTEGRATED_PROTECTION">
+		<description>
+			<p>You gain nothing from worn armor, but can use a shield. When you finish a long rest, choose one mode for which you qualify:</p>
+			<table><thead><tr><td>Mode</td><td>Needs</td><td>Armor Class</td></tr></thead><tr><td>Darkwood Core (unarmored)</td><td>—</td><td>11 + your Dexterity modifier, plus your proficiency bonus if you are proficient with light armor</td></tr><tr><td>Composite Plating (armor)</td><td>Medium armor proficiency</td><td>13 + your Dexterity modifier (maximum of 2) + your proficiency bonus</td></tr><tr><td>Heavy Plating (armor)</td><td>Heavy armor proficiency</td><td>16 + your proficiency bonus, with disadvantage on Stealth checks</td></tr></table>
+			<p><i>Source: Wayfinder’s Guide to Eberron, p. 68</i></p>
+		</description>
+		<sheet>
+			<description>Choose a defensive mode when you finish a long rest. Worn armor gives no benefit. [WGTE]</description>
+		</sheet>
+		<rules>
+			<select type="Racial Trait" name="Integrated Protection" supports="Integrated Protection Mode" />
+		</rules>
+	</element>
+
+	<element name="Warforged (Wayfinder’s Guide)" type="Race" source="Wayfinder’s Guide to Eberron" id="ID_WGTE_RACE_WARFORGED_WAYFINDERS_GUIDE">
+		<description>
+			<p class="flavor">You were built for the Last War. Now it is over, and what you are for is up to you.</p>
+			<p class="indent">You are a living construct of wood and metal. This is the 2018 draft of the warforged, with a subrace for each kind of design. Later books dropped the subraces.</p>
+			<div element="ID_WGTE_RACIAL_TRAIT_WARFORGED_WAYFINDERS_GUIDE_WARFORGED_RESILIENCE" />
+			<div element="ID_WGTE_RACIAL_TRAIT_WARFORGED_WAYFINDERS_GUIDE_SENTRYS_REST" />
+			<div element="ID_WGTE_RACIAL_TRAIT_WARFORGED_WAYFINDERS_GUIDE_INTEGRATED_PROTECTION" />
+			<p><i>Source: Wayfinder’s Guide to Eberron, p. 68</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="constitution" value="1" requirements="!(ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI||ID_INTERNAL_GRANTS_BACKGROUND_ASI)" />
+			<select type="Ability Score Improvement" name="Custom Ability Score Improvement +1 (Warforged (Wayfinder’s Guide))" supports="Custom Ability Score Increase 1" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI,!ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<stat name="innate speed" value="30" bonus="base" />
+			<grant type="Size" id="ID_SIZE_MEDIUM" />
+			<grant type="Language" id="ID_LANGUAGE_COMMON" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<select type="Language" name="Customized Language (Warforged (Wayfinder’s Guide))" supports="Custom Race Language" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<grant type="Racial Trait" id="ID_WGTE_RACIAL_TRAIT_WARFORGED_WAYFINDERS_GUIDE_WARFORGED_RESILIENCE" />
+			<grant type="Racial Trait" id="ID_WGTE_RACIAL_TRAIT_WARFORGED_WAYFINDERS_GUIDE_SENTRYS_REST" />
+			<grant type="Racial Trait" id="ID_WGTE_RACIAL_TRAIT_WARFORGED_WAYFINDERS_GUIDE_INTEGRATED_PROTECTION" />
+			<select type="Sub Race" name="Warforged (Wayfinder’s Guide) Subrace" supports="Warforged Design" />
+		</rules>
+	</element>
+
+	<element name="Specialized Design" type="Racial Trait" source="Wayfinder’s Guide to Eberron" id="ID_WGTE_RACIAL_TRAIT_ENVOY_SPECIALIZED_DESIGN">
+		<description>
+			<p>You gain proficiency with one skill and one tool, and learn one language.</p>
+			<p><i>Source: Wayfinder’s Guide to Eberron, p. 69</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Proficiency" name="Skill (Specialized Design)" supports="Skill" />
+			<select type="Proficiency" name="Tool (Specialized Design)" supports="Tool" />
+			<select type="Language" name="Language (Specialized Design)" supports="Standard||Exotic" />
+		</rules>
+	</element>
+
+	<element name="Integrated Tool" type="Racial Trait" source="Wayfinder’s Guide to Eberron" id="ID_WGTE_RACIAL_TRAIT_ENVOY_INTEGRATED_TOOL">
+		<description>
+			<p>Choose a tool you are proficient with. It is built into your body, and your proficiency bonus is doubled for checks with it. You need your hands free to use it.</p>
+			<p><i>Source: Wayfinder’s Guide to Eberron, p. 69</i></p>
+		</description>
+		<sheet>
+			<description>Your proficiency bonus is doubled for checks with your built-in tool. [WGTE]</description>
+		</sheet>
+	</element>
+
+	<element name="Envoy" type="Sub Race" source="Wayfinder’s Guide to Eberron" id="ID_WGTE_SUB_RACE_ENVOY">
+		<supports>Warforged Design</supports>
+		<description>
+			<p>You were built for a special purpose, and your form may be one of a kind.</p>
+			<div element="ID_WGTE_RACIAL_TRAIT_ENVOY_SPECIALIZED_DESIGN" />
+			<div element="ID_WGTE_RACIAL_TRAIT_ENVOY_INTEGRATED_TOOL" />
+			<p><i>Source: Wayfinder’s Guide to Eberron, p. 69</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Increase +1 (Envoy)" supports="Custom Ability Score Increase 1" requirements="!(ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI||ID_INTERNAL_GRANTS_BACKGROUND_ASI)" />
+			<select type="Ability Score Improvement" name="Ability Score Increase +1 (Envoy)" supports="Custom Ability Score Increase 1" requirements="!(ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI||ID_INTERNAL_GRANTS_BACKGROUND_ASI)" />
+			<select type="Ability Score Improvement" name="Custom Ability Score Improvement +1 (Envoy)" supports="Custom Ability Score Increase 1" number="2" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI,!ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<grant type="Racial Trait" id="ID_WGTE_RACIAL_TRAIT_ENVOY_SPECIALIZED_DESIGN" />
+			<grant type="Racial Trait" id="ID_WGTE_RACIAL_TRAIT_ENVOY_INTEGRATED_TOOL" />
+		</rules>
+	</element>
+
+	<element name="Iron Fists" type="Racial Trait" source="Wayfinder’s Guide to Eberron" id="ID_WGTE_RACIAL_TRAIT_JUGGERNAUT_IRON_FISTS">
+		<description>
+			<p>Your unarmed strikes can deal 1d4 + your Strength modifier bludgeoning damage.</p>
+			<p><i>Source: Wayfinder’s Guide to Eberron, p. 70</i></p>
+		</description>
+		<sheet>
+			<description>Unarmed strikes deal 1d4+{{strength:modifier}} bludgeoning damage. [WGTE]</description>
+		</sheet>
+	</element>
+
+	<element name="Powerful Build" type="Racial Trait" source="Wayfinder’s Guide to Eberron" id="ID_WGTE_RACIAL_TRAIT_JUGGERNAUT_POWERFUL_BUILD">
+		<description>
+			<p>You count as one size larger for carrying, pushing, dragging, and lifting.</p>
+			<p><i>Source: Wayfinder’s Guide to Eberron, p. 70</i></p>
+		</description>
+		<sheet display="false" />
+	</element>
+
+	<element name="Juggernaut" type="Sub Race" source="Wayfinder’s Guide to Eberron" id="ID_WGTE_SUB_RACE_JUGGERNAUT">
+		<supports>Warforged Design</supports>
+		<description>
+			<p>You were built big, to win by force.</p>
+			<div element="ID_WGTE_RACIAL_TRAIT_JUGGERNAUT_IRON_FISTS" />
+			<div element="ID_WGTE_RACIAL_TRAIT_JUGGERNAUT_POWERFUL_BUILD" />
+			<p><i>Source: Wayfinder’s Guide to Eberron, p. 70</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="strength" value="2" requirements="!(ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI||ID_INTERNAL_GRANTS_BACKGROUND_ASI)" />
+			<select type="Ability Score Improvement" name="Custom Ability Score Improvement +2 (Juggernaut)" supports="Custom Ability Score Increase 2" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI,!ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<grant type="Racial Trait" id="ID_WGTE_RACIAL_TRAIT_JUGGERNAUT_IRON_FISTS" />
+			<grant type="Racial Trait" id="ID_WGTE_RACIAL_TRAIT_JUGGERNAUT_POWERFUL_BUILD" />
+		</rules>
+	</element>
+
+	<element name="Swift" type="Racial Trait" source="Wayfinder’s Guide to Eberron" id="ID_WGTE_RACIAL_TRAIT_SKIRMISHER_SWIFT">
+		<description>
+			<p>Your walking speed increases by 5 feet.</p>
+			<p><i>Source: Wayfinder’s Guide to Eberron, p. 70</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="innate speed:misc" value="5" />
+		</rules>
+	</element>
+
+	<element name="Light Step" type="Racial Trait" source="Wayfinder’s Guide to Eberron" id="ID_WGTE_RACIAL_TRAIT_SKIRMISHER_LIGHT_STEP">
+		<description>
+			<p>When you travel alone for an hour or more, you can move stealthily at a normal pace.</p>
+			<p><i>Source: Wayfinder’s Guide to Eberron, p. 70</i></p>
+		</description>
+		<sheet display="false" />
+	</element>
+
+	<element name="Skirmisher" type="Sub Race" source="Wayfinder’s Guide to Eberron" id="ID_WGTE_SUB_RACE_SKIRMISHER">
+		<supports>Warforged Design</supports>
+		<description>
+			<p>You were built lean and quick, to scout the edges of the battle.</p>
+			<div element="ID_WGTE_RACIAL_TRAIT_SKIRMISHER_SWIFT" />
+			<div element="ID_WGTE_RACIAL_TRAIT_SKIRMISHER_LIGHT_STEP" />
+			<p><i>Source: Wayfinder’s Guide to Eberron, p. 70</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="dexterity" value="2" requirements="!(ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI||ID_INTERNAL_GRANTS_BACKGROUND_ASI)" />
+			<select type="Ability Score Improvement" name="Custom Ability Score Improvement +2 (Skirmisher)" supports="Custom Ability Score Increase 2" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI,!ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<grant type="Racial Trait" id="ID_WGTE_RACIAL_TRAIT_SKIRMISHER_SWIFT" />
+			<grant type="Racial Trait" id="ID_WGTE_RACIAL_TRAIT_SKIRMISHER_LIGHT_STEP" />
+		</rules>
+	</element>
+
+	<element name="Darkwood Core" type="Racial Trait" source="Wayfinder’s Guide to Eberron" id="ID_WGTE_RACIAL_TRAIT_WARFORGED_WAYFINDERS_GUIDE_DARKWOOD_CORE">
+		<supports>Integrated Protection Mode</supports>
+		<description>
+			<p>Your AC is 11 + your Dexterity modifier. If you are proficient with light armor, add your proficiency bonus.</p>
+			<p><i>Source: Wayfinder’s Guide to Eberron, p. 69</i></p>
+		</description>
+		<rules>
+			<stat name="ac:darkwood core" value="11" bonus="base" />
+			<stat name="ac:darkwood core" value="dexterity:modifier" bonus="primary ability" />
+			<stat name="ac:darkwood core" value="proficiency" bonus="proficiency" requirements="ID_PROFICIENCY_ARMOR_PROFICIENCY_LIGHT_ARMOR" />
+			<stat name="ac:calculation" value="ac:darkwood core" bonus="calculation" alt="Darkwood Core" />
+		</rules>
+	</element>
+
+	<element name="Composite Plating" type="Racial Trait" source="Wayfinder’s Guide to Eberron" id="ID_WGTE_RACIAL_TRAIT_WARFORGED_WAYFINDERS_GUIDE_COMPOSITE_PLATING">
+		<supports>Integrated Protection Mode</supports>
+		<requirements>ID_PROFICIENCY_ARMOR_PROFICIENCY_MEDIUM_ARMOR</requirements>
+		<description>
+			<p>Your AC is 13 + your Dexterity modifier (maximum of 2) + your proficiency bonus. It counts as armor.</p>
+			<p><i>Source: Wayfinder’s Guide to Eberron, p. 69</i></p>
+		</description>
+		<rules>
+			<stat name="ac:composite plating" value="11" bonus="base" />
+			<stat name="ac:composite plating" value="1" requirements="[dex:8]" />
+			<stat name="ac:composite plating" value="1" requirements="[dex:10]" />
+			<stat name="ac:composite plating" value="1" requirements="[dex:12]" />
+			<stat name="ac:composite plating" value="1" requirements="[dex:14]" />
+			<stat name="ac:composite plating" value="proficiency" bonus="proficiency" />
+			<stat name="ac:calculation" value="ac:composite plating" bonus="calculation" alt="Composite Plating" />
+		</rules>
+	</element>
+
+	<element name="Heavy Plating" type="Racial Trait" source="Wayfinder’s Guide to Eberron" id="ID_WGTE_RACIAL_TRAIT_WARFORGED_WAYFINDERS_GUIDE_HEAVY_PLATING">
+		<supports>Integrated Protection Mode</supports>
+		<requirements>ID_PROFICIENCY_ARMOR_PROFICIENCY_HEAVY_ARMOR</requirements>
+		<description>
+			<p>Your AC is 16 + your proficiency bonus. You have disadvantage on Dexterity (Stealth) checks. It counts as armor.</p>
+			<p><i>Source: Wayfinder’s Guide to Eberron, p. 69</i></p>
+		</description>
+		<sheet>
+			<description>Disadvantage on Dexterity (Stealth) checks. [WGTE]</description>
+		</sheet>
+		<rules>
+			<stat name="ac:heavy plating" value="16" bonus="base" />
+			<stat name="ac:heavy plating" value="proficiency" bonus="proficiency" />
+			<stat name="ac:calculation" value="ac:heavy plating" bonus="calculation" alt="Heavy Plating" />
+		</rules>
+	</element>
+</elements>

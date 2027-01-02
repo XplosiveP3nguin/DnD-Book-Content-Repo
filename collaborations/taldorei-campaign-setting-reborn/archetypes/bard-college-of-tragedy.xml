@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>College of Tragedy</name>
+		<description>Personal-use Aurora content for Tal’Dorei Campaign Setting Reborn. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="College of Tragedy" type="Archetype" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_ARCHETYPE_BARD_COLLEGE_OF_TRAGEDY">
+		<supports>Bard College</supports>
+		<description>
+			<p class="flavor">Not every story ends well, and you know how to use the ones that don’t.</p>
+			<div element="ID_TCSR_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_TRAGEDY_POETRY_IN_MISERY" />
+			<div element="ID_TCSR_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_TRAGEDY_SORROWFUL_FATE" />
+			<div element="ID_TCSR_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_TRAGEDY_TALE_OF_HUBRIS" />
+			<div element="ID_TCSR_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_TRAGEDY_IMPENDING_MISFORTUNE" />
+			<div element="ID_TCSR_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_TRAGEDY_NIMBUS_OF_PATHOS" />
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 167</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_TCSR_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_TRAGEDY_POETRY_IN_MISERY" level="3" />
+			<grant type="Archetype Feature" id="ID_TCSR_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_TRAGEDY_SORROWFUL_FATE" level="3" />
+			<grant type="Archetype Feature" id="ID_TCSR_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_TRAGEDY_TALE_OF_HUBRIS" level="6" />
+			<grant type="Archetype Feature" id="ID_TCSR_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_TRAGEDY_IMPENDING_MISFORTUNE" level="6" />
+			<grant type="Archetype Feature" id="ID_TCSR_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_TRAGEDY_NIMBUS_OF_PATHOS" level="14" />
+		</rules>
+	</element>
+
+	<element name="Poetry in Misery" type="Archetype Feature" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_TRAGEDY_POETRY_IN_MISERY">
+		<description>
+			<p>When you or an ally within 30 feet of you rolls a 1 on the d20 for an attack roll, ability check, or saving throw, you can use your reaction to regain one expended use of Bardic Inspiration.</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 167</i></p>
+		</description>
+		<sheet action="Reaction">
+			<description>When you or an ally within 30 ft. rolls a 1 on an attack roll, check, or save, regain one use of Bardic Inspiration. [TCSR]</description>
+		</sheet>
+	</element>
+
+	<element name="Sorrowful Fate" type="Archetype Feature" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_TRAGEDY_SORROWFUL_FATE">
+		<description>
+			<p>When you or an ally you can see forces a creature to make a saving throw, you can expend one use of Bardic Inspiration to make it a Charisma save instead. If the creature fails, roll the Bardic Inspiration die. It takes that much psychic damage and is plagued by regret for 1 minute. If it drops to 0 hit points in that time and can speak, it must utter darkly poetic last words.</p>
+			<p class="indent">You can’t use this again until you finish a short or long rest.</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 167</i></p>
+		</description>
+		<sheet usage="1/Short Rest">
+			<description>When you or an ally forces a save, expend a Bardic Inspiration to make it a Charisma save. On a failure, the target also takes psychic damage equal to the die. [TCSR]</description>
+		</sheet>
+	</element>
+
+	<element name="Tale of Hubris" type="Archetype Feature" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_TRAGEDY_TALE_OF_HUBRIS">
+		<description>
+			<p>When a creature scores a critical hit against you or an ally you can see within 60 feet, you can use your reaction and expend one use of Bardic Inspiration to target the attacker. For 1 minute, or until it suffers a critical hit, weapon attacks against it score a critical hit on a roll of 18–20. At 14th level, this becomes 17–20.</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 167</i></p>
+		</description>
+		<sheet action="Reaction">
+			<description level="6">When a creature crits you or an ally within 60 ft., expend a Bardic Inspiration: weapon attacks against it crit on 18–20 for 1 minute or until it suffers a crit. [TCSR]</description>
+			<description level="14">When a creature crits you or an ally within 60 ft., expend a Bardic Inspiration: weapon attacks against it crit on 17–20 for 1 minute or until it suffers a crit. [TCSR]</description>
+		</sheet>
+	</element>
+
+	<element name="Impending Misfortune" type="Archetype Feature" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_TRAGEDY_IMPENDING_MISFORTUNE">
+		<description>
+			<p>When you make an attack roll or saving throw, you can gain a +10 bonus to it. Your next attack roll or saving throw then takes a −10 penalty, which disappears if you finish a short or long rest first. You can’t use this again until you finish a short or long rest or are reduced to 0 hit points.</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 167</i></p>
+		</description>
+		<sheet usage="1/Short Rest">
+			<description>+10 to an attack roll or save; your next attack roll or save takes −10. Also recharges when you are reduced to 0 HP. [TCSR]</description>
+		</sheet>
+	</element>
+
+	<element name="Nimbus of Pathos" type="Archetype Feature" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_TRAGEDY_NIMBUS_OF_PATHOS">
+		<description>
+			<p>As an action, you touch a willing creature. For 1 minute, it has these effects:</p>
+			<ul><li>It has a +4 bonus to AC, and advantage on attack rolls and saving throws.</li><li>When it hits with a weapon or spell attack, the target takes an extra 1d10 radiant damage.</li><li>Weapon attacks against it score a critical hit on a roll of 18–20.</li></ul>
+			<p class="indent">When this ends, the creature drops to 0 hit points and is dying. You can’t use this again until you finish a long rest.</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 168</i></p>
+		</description>
+		<sheet action="Action" usage="1/Long Rest">
+			<description>Touch a willing creature. For 1 minute: +4 AC, advantage on attacks and saves, +1d10 radiant on hits, but weapon attacks crit it on 18–20. It then drops to 0 HP and is dying. [TCSR]</description>
+		</sheet>
+	</element>
+</elements>

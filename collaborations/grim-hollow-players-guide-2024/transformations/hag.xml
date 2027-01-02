@@ -1,0 +1,321 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Hag Transformation</name>
+		<description>Personal-use Aurora content for Grim Hollow: The Player’s Guide (2024 Rules). Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Hag Form" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_HAG_HAG_FORM">
+		<supports>GHPG24 Hag Granted Boon</supports>
+		<description>
+			<p>You are also Fey. Without armor, your AC is 13 plus your Dexterity modifier. You gain proficiency in Strength, Intelligence, or Charisma saves.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 147</i></p>
+		</description>
+		<sheet>
+			<description>You are also Fey. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<stat name="ac:hag form" value="13" bonus="base" />
+			<stat name="ac:hag form" value="dexterity:modifier" bonus="primary ability" />
+			<stat name="ac:calculation" value="ac:hag form" bonus="calculation" equipped="[armor:none]" alt="Hag Form" />
+			<select type="Proficiency" name="Hag Form (Saving Throw)" supports="ID_PROFICIENCY_SAVINGTHROW_STRENGTH|ID_PROFICIENCY_SAVINGTHROW_INTELLIGENCE|ID_PROFICIENCY_SAVINGTHROW_CHARISMA" />
+		</rules>
+	</element>
+
+	<element name="The Green Sisterhood" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_HAG_THE_GREEN_SISTERHOOD">
+		<supports>GHPG24 Hag Boon, GHPG24 Hag Boon 1</supports>
+		<description>
+			<ul><li>You have Darkvision 60 feet, or 60 feet more.</li><li>You breathe air and water.</li><li>You can mimic animal sounds and humanoid voices. A Study action and a Wisdom (Insight) check (DC 8 plus your Charisma modifier plus your Transformation Stage) exposes it.</li></ul>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 147</i></p>
+		</description>
+		<sheet>
+			<description>Breathe air and water. Mimic sounds and voices (Insight DC 8 + {{charisma:modifier}} + {{transformation:stage}}). [GHPG24]</description>
+		</sheet>
+		<rules>
+			<grant type="Vision" id="ID_VISION_DARKVISION" />
+		</rules>
+	</element>
+
+	<element name="The Red Sisterhood" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_HAG_THE_RED_SISTERHOOD">
+		<supports>GHPG24 Hag Boon, GHPG24 Hag Boon 1</supports>
+		<description>
+			<ul><li>You have Darkvision 60 feet.</li><li>You gain proficiency in Deception and Persuasion, or Expertise where you already have it.</li><li>Nothing can change your form, and an illusion can disguise you only by making you Invisible.</li></ul>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 147</i></p>
+		</description>
+		<sheet>
+			<description>Your form can’t be changed. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<grant type="Vision" id="ID_VISION_DARKVISION" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_DECEPTION" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_PERSUASION" />
+		</rules>
+	</element>
+
+	<element name="The Sea Sisterhood" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_HAG_THE_SEA_SISTERHOOD">
+		<supports>GHPG24 Hag Boon, GHPG24 Hag Boon 1</supports>
+		<description>
+			<ul><li>You have Darkvision 60 feet.</li><li>You breathe air and water, and have a Swim Speed equal to your Speed, or 10 feet more if you had one.</li><li>As a Magic action, a creature you can see within 30 feet must succeed on a Wisdom save (DC 8 plus your Charisma modifier plus your Transformation Stage) or take 1d8 Psychic damage per Transformation Stage.</li></ul>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 147</i></p>
+		</description>
+		<sheet action="Action">
+			<description>A creature within 30 ft.: DC 8 + {{charisma:modifier}} + {{transformation:stage}} Wis save or {{transformation:stage}}d8 Psychic damage. Breathe air and water. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<grant type="Vision" id="ID_VISION_DARKVISION" />
+			<stat name="innate speed:swim" value="innate speed" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Hideous Appearance (Flaw)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_HAG_HIDEOUS_APPEARANCE_FLAW">
+		<supports>GHPG24 Hag Flaw</supports>
+		<description>
+			<p>Your body shows your sisterhood: withered and warty (Green), blood red with slit pupils (Red), or slimy and scaled (Sea). Most creatures that see it turn Hostile unless the GM decides otherwise, and you have Disadvantage on Persuasion checks. The first time you see your reflection after a Short or Long Rest, you must succeed on a DC 18 Wisdom save or gain 1 Exhaustion level.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 147</i></p>
+		</description>
+		<sheet>
+			<description>Your body shows your sisterhood: withered and warty (Green), blood red with slit pupils (Red), or slimy and scaled (Sea). Most creatures that see it turn Hostile unless the GM decides otherwise, and you have Disadvantage on Persuasion checks. The first time you see your reflection after a Short or Long Rest, you must succeed on a DC 18 Wisdom save or gain 1 Exhaustion level. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Stage 1" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_HAG_STAGE_1">
+		<supports>GHPG24 Hag Stage</supports>
+		<description>
+			<p>Hag, Stage 1.</p>
+			<div element="ID_GHPG24_TRANSFORMATION_HAG_HAG_FORM" />
+			<div element="ID_GHPG24_TRANSFORMATION_HAG_HIDEOUS_APPEARANCE_FLAW" />
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 147</i></p>
+		</description>
+		<rules>
+			<stat name="transformation:dc" value="8" bonus="base" />
+			<stat name="transformation:dc" value="proficiency" />
+			<stat name="transformation:uses" value="proficiency" bonus="base" />
+			<stat name="transformation:stage" value="1" />
+			<stat name="transformation:dc" value="1" />
+			<stat name="transformation:uses" value="1" />
+			<grant type="Racial Trait" id="ID_GHPG24_TRANSFORMATION_HAG_HAG_FORM" />
+			<grant type="Racial Trait" id="ID_GHPG24_TRANSFORMATION_HAG_HIDEOUS_APPEARANCE_FLAW" />
+			<select type="Racial Trait" name="Stage 1 Boon (Hag)" supports="GHPG24 Hag Boon 1" />
+		</rules>
+	</element>
+
+	<element name="Adept of the Green Sisterhood" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_HAG_ADEPT_OF_THE_GREEN_SISTERHOOD">
+		<supports>GHPG24 Hag Boon, GHPG24 Hag Boon 2</supports>
+		<requirements>ID_GHPG24_TRANSFORMATION_HAG_THE_GREEN_SISTERHOOD</requirements>
+		<description>
+			<p><b><i>Prerequisite.</i></b> The Green Sisterhood</p>
+			<p class="indent">You gain a Claw attack that deals 1d6 plus your Strength or Dexterity modifier Slashing damage. You are proficient with it. It isn’t an Unarmed Strike.</p>
+			<p class="indent">As a Magic action, you can cast <i>Invisibility</i> without a spell slot a number of times equal to your Transformation Stage per Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 148</i></p>
+		</description>
+		<sheet action="Action" usage="{{transformation:stage}}/Long Rest">
+			<description>Cast Invisibility without a slot. Claw attack: 1d6 + Str or Dex Slashing damage. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_INVISIBILITY" />
+		</rules>
+	</element>
+
+	<element name="Adept of the Red Sisterhood" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_HAG_ADEPT_OF_THE_RED_SISTERHOOD">
+		<supports>GHPG24 Hag Boon, GHPG24 Hag Boon 2</supports>
+		<requirements>ID_GHPG24_TRANSFORMATION_HAG_THE_RED_SISTERHOOD</requirements>
+		<description>
+			<p><b><i>Prerequisite.</i></b> The Red Sisterhood</p>
+			<p class="indent">You gain a Claw attack that deals 1d6 plus your Strength or Dexterity modifier Slashing damage. You are proficient with it. It isn’t an Unarmed Strike.</p>
+			<p class="indent">As a Magic action, you can cast <i>Charm Person</i> without a spell slot a number of times equal to your Transformation Stage per Long Rest. The save DC is 12 plus your Transformation Stage.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 148</i></p>
+		</description>
+		<sheet action="Action" usage="{{transformation:stage}}/Long Rest">
+			<description>Cast Charm Person without a slot (DC 12 + {{transformation:stage}}). Claw attack: 1d6 + Str or Dex Slashing damage. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_CHARM_PERSON" />
+		</rules>
+	</element>
+
+	<element name="Adept of the Sea Sisterhood" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_HAG_ADEPT_OF_THE_SEA_SISTERHOOD">
+		<supports>GHPG24 Hag Boon, GHPG24 Hag Boon 2</supports>
+		<requirements>ID_GHPG24_TRANSFORMATION_HAG_THE_SEA_SISTERHOOD</requirements>
+		<description>
+			<p><b><i>Prerequisite.</i></b> The Sea Sisterhood</p>
+			<p class="indent">You gain a Claw attack that deals 1d6 plus your Strength or Dexterity modifier Slashing damage. You are proficient with it. It isn’t an Unarmed Strike.</p>
+			<p class="indent">As a Magic action, you can cast <i>Disguise Self</i> without a spell slot a number of times equal to your Transformation Stage per Long Rest. The save DC is 12 plus your Transformation Stage.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 148</i></p>
+		</description>
+		<sheet action="Action" usage="{{transformation:stage}}/Long Rest">
+			<description>Cast Disguise Self without a slot (DC 12 + {{transformation:stage}}). Claw attack: 1d6 + Str or Dex Slashing damage. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_DISGUISE_SELF" />
+		</rules>
+	</element>
+
+	<element name="Iron Sensitivity (Flaw)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_HAG_IRON_SENSITIVITY_FLAW">
+		<supports>GHPG24 Hag Flaw</supports>
+		<description>
+			<p>After each Short or Long Rest, the first time an iron or steel weapon damages you, you must succeed on a DC 15 Constitution save or be Stunned until the end of your next turn.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 148</i></p>
+		</description>
+		<sheet>
+			<description>After each Short or Long Rest, the first time an iron or steel weapon damages you, you must succeed on a DC 15 Constitution save or be Stunned until the end of your next turn. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Stage 2" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_HAG_STAGE_2">
+		<supports>GHPG24 Hag Stage</supports>
+		<description>
+			<p>Hag, Stage 2. You also have everything from the stages before it.</p>
+			<div element="ID_GHPG24_TRANSFORMATION_HAG_IRON_SENSITIVITY_FLAW" />
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 148</i></p>
+		</description>
+		<rules>
+			<grant type="Racial Trait" id="ID_GHPG24_TRANSFORMATION_HAG_STAGE_1" />
+			<stat name="transformation:stage" value="1" />
+			<stat name="transformation:dc" value="1" />
+			<stat name="transformation:uses" value="1" />
+			<grant type="Racial Trait" id="ID_GHPG24_TRANSFORMATION_HAG_IRON_SENSITIVITY_FLAW" />
+			<select type="Racial Trait" name="Stage 2 Boon (Hag)" supports="GHPG24 Hag Boon 2" />
+		</rules>
+	</element>
+
+	<element name="Master of the Green Sisterhood" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_HAG_MASTER_OF_THE_GREEN_SISTERHOOD">
+		<supports>GHPG24 Hag Boon, GHPG24 Hag Boon 3</supports>
+		<requirements>ID_GHPG24_TRANSFORMATION_HAG_ADEPT_OF_THE_GREEN_SISTERHOOD</requirements>
+		<description>
+			<p><b><i>Prerequisite.</i></b> Adept of the Green Sisterhood</p>
+			<ul><li>With the Attack action, you can make one more Claw attack. Your Claws deal an extra 1d6 Poison damage.</li><li>You learn to create either a Hag Eye or a Gasdra companion, in a ritual of four hours and 200 GP. You can have only one at a time.</li><li>Once per Long Rest as a Magic action, you can recover a spell slot by spending Hit Dice equal to its level, up to a third of your character level, rounded up.</li></ul>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 148</i></p>
+		</description>
+		<sheet action="Action" usage="1/Long Rest">
+			<description>Spend Hit Dice to recover a slot of that level (max a third of your level, rounded up). One more Claw attack with the Attack action; Claws deal +1d6 Poison. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<select type="Companion" name="Gasdra (optional)" supports="Grim Hollow Gasdra" optional="true" />
+		</rules>
+	</element>
+
+	<element name="Master of the Red Sisterhood" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_HAG_MASTER_OF_THE_RED_SISTERHOOD">
+		<supports>GHPG24 Hag Boon, GHPG24 Hag Boon 3</supports>
+		<requirements>ID_GHPG24_TRANSFORMATION_HAG_ADEPT_OF_THE_RED_SISTERHOOD</requirements>
+		<description>
+			<p><b><i>Prerequisite.</i></b> Adept of the Red Sisterhood</p>
+			<ul><li>With the Attack action, you can make one more Claw attack. Your Claws deal an extra 1d4 Psychic damage, and you regain as many Hit Points.</li><li>A creature under your magical influence that hears you for 1 minute must succeed on a Charisma save (DC 14 plus your Transformation Stage) or forget, once it ends, that magic was used. Once per Short or Long Rest.</li><li>As a Bonus Action, you can expend a Hit Die to cast <i>Charm Person</i>.</li></ul>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 148</i></p>
+		</description>
+		<sheet action="Bonus Action">
+			<description>Expend a Hit Die to cast Charm Person. One more Claw attack with the Attack action; Claws deal +1d4 Psychic and heal you as much. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Master of the Sea Sisterhood" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_HAG_MASTER_OF_THE_SEA_SISTERHOOD">
+		<supports>GHPG24 Hag Boon, GHPG24 Hag Boon 3</supports>
+		<requirements>ID_GHPG24_TRANSFORMATION_HAG_ADEPT_OF_THE_SEA_SISTERHOOD</requirements>
+		<description>
+			<p><b><i>Prerequisite.</i></b> Adept of the Sea Sisterhood</p>
+			<ul><li>With the Attack action, you can make one more Claw attack. Your Claws deal an extra 1d6 Slashing damage.</li><li>As a Bonus Action once per Short or Long Rest, a Beast or Humanoid within 30 feet that can see your true form must succeed on a Wisdom save (DC 14 plus your Charisma modifier) or be Frightened until the start of its next turn. On a success, it is immune for 24 hours.</li><li>As a Magic action, you expend and roll a Hit Die to let a creature you touch breathe water for that many minutes.</li></ul>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 148</i></p>
+		</description>
+		<sheet action="Bonus Action" usage="1/Short Rest">
+			<description>A Beast or Humanoid within 30 ft.: DC 14 + {{charisma:modifier}} Wis save or Frightened. One more Claw attack with the Attack action; Claws deal +1d6 Slashing. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Purity’s Pain (Flaw)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_HAG_PURITYS_PAIN_FLAW">
+		<supports>GHPG24 Hag Flaw</supports>
+		<description>
+			<p>While you can see a pure act or object (your GM decides), you take 3d6 plus your Charisma modifier Psychic damage at the start of each of your turns, and can’t use Hag boons until your next turn. The first time after a Short or Long Rest, you must also succeed on a DC 18 Wisdom save or be Frightened while you can see it.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 148</i></p>
+		</description>
+		<sheet>
+			<description>While you can see a pure act or object (your GM decides), you take 3d6 plus your Charisma modifier Psychic damage at the start of each of your turns, and can’t use Hag boons until your next turn. The first time after a Short or Long Rest, you must also succeed on a DC 18 Wisdom save or be Frightened while you can see it. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Stage 3" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_HAG_STAGE_3">
+		<supports>GHPG24 Hag Stage</supports>
+		<description>
+			<p>Hag, Stage 3. You also have everything from the stages before it.</p>
+			<div element="ID_GHPG24_TRANSFORMATION_HAG_PURITYS_PAIN_FLAW" />
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 148</i></p>
+		</description>
+		<rules>
+			<grant type="Racial Trait" id="ID_GHPG24_TRANSFORMATION_HAG_STAGE_2" />
+			<stat name="transformation:stage" value="1" />
+			<stat name="transformation:dc" value="1" />
+			<stat name="transformation:uses" value="1" />
+			<grant type="Racial Trait" id="ID_GHPG24_TRANSFORMATION_HAG_PURITYS_PAIN_FLAW" />
+			<select type="Racial Trait" name="Stage 3 Boon (Hag)" supports="GHPG24 Hag Boon 3" />
+		</rules>
+	</element>
+
+	<element name="Evil Eye" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_HAG_EVIL_EYE">
+		<supports>GHPG24 Hag Boon, GHPG24 Hag Boon 4</supports>
+		<description>
+			<p>As a Magic action once per Long Rest, a Bloodied Beast or Humanoid within 30 feet that can see your true form makes a Wisdom save (DC 14 plus your Charisma modifier). On a failure, it drops to 0 Hit Points. On a success, it takes 6d8 Psychic damage.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 149</i></p>
+		</description>
+		<sheet action="Action" usage="1/Long Rest">
+			<description>A Bloodied Beast or Humanoid within 30 ft.: DC 14 + {{charisma:modifier}} Wis save or drop to 0 HP; 6d8 Psychic on a success. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Grandmother’s Curse" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_HAG_GRANDMOTHERS_CURSE">
+		<supports>GHPG24 Hag Boon, GHPG24 Hag Boon 4</supports>
+		<description>
+			<p>You learn one Shadowsteel curse. It is always prepared, doesn’t count against your prepared spells, and can be cast once per day without a slot or components.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 149</i></p>
+		</description>
+		<sheet usage="1/Day">
+			<description>Cast your Shadowsteel curse without a slot or components. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<select type="Spell" name="Grandmother’s Curse" supports="Shadowsteel Curse" />
+		</rules>
+	</element>
+
+	<element name="Arch-Crone’s Hunger (Flaw)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_HAG_ARCH_CRONES_HUNGER_FLAW">
+		<supports>GHPG24 Hag Flaw</supports>
+		<description>
+			<p>You must eat something strange, cursed, or vile every day, such as the flesh of sapient creatures, magical ingredients, the pain of others, or a cursed tome. Otherwise, you gain 1 Exhaustion level that stays until you do. If you are forced to eat normal food, you must succeed on a DC 18 Constitution save or vomit and gain 1 Exhaustion level.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 149</i></p>
+		</description>
+		<sheet>
+			<description>You must eat something strange, cursed, or vile every day, such as the flesh of sapient creatures, magical ingredients, the pain of others, or a cursed tome. Otherwise, you gain 1 Exhaustion level that stays until you do. If you are forced to eat normal food, you must succeed on a DC 18 Constitution save or vomit and gain 1 Exhaustion level. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Stage 4" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_HAG_STAGE_4">
+		<supports>GHPG24 Hag Stage</supports>
+		<description>
+			<p>Hag, Stage 4. You also have everything from the stages before it.</p>
+			<div element="ID_GHPG24_TRANSFORMATION_HAG_ARCH_CRONES_HUNGER_FLAW" />
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 149</i></p>
+		</description>
+		<rules>
+			<grant type="Racial Trait" id="ID_GHPG24_TRANSFORMATION_HAG_STAGE_3" />
+			<stat name="transformation:stage" value="1" />
+			<stat name="transformation:dc" value="1" />
+			<stat name="transformation:uses" value="1" />
+			<grant type="Racial Trait" id="ID_GHPG24_TRANSFORMATION_HAG_ARCH_CRONES_HUNGER_FLAW" />
+			<select type="Racial Trait" name="Stage 4 Boon (Hag)" supports="GHPG24 Hag Boon 4" />
+		</rules>
+	</element>
+
+	<element name="Hag Transformation" type="Item" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ITEM_HAG_TRANSFORMATION">
+		<description>
+			<p><i>Equip this item to become one, and choose your stage. It stays hidden from the inventory on the character sheet.</i></p>
+			<p class="indent">Your GM decides when a transformation starts and when you reach a new stage, tied to an event in the story. As a guide: Stage 1 at character levels 1–4, Stage 2 at 5–10, Stage 3 at 11–16, and Stage 4 at 17–20.</p>
+			<table><thead><tr><td>Stage</td><td>Boons</td><td>Flaw</td></tr></thead><tr><td>1</td><td>Hag Form; choose 1 of The Green Sisterhood, The Red Sisterhood, The Sea Sisterhood</td><td>Hideous Appearance</td></tr><tr><td>2</td><td>choose 1 of Adept of the Green Sisterhood, Adept of the Red Sisterhood, Adept of the Sea Sisterhood</td><td>Iron Sensitivity</td></tr><tr><td>3</td><td>choose 1 of Master of the Green Sisterhood, Master of the Red Sisterhood, Master of the Sea Sisterhood</td><td>Purity’s Pain</td></tr><tr><td>4</td><td>choose 1 of Evil Eye, Grandmother’s Curse</td><td>Arch-Crone’s Hunger</td></tr></table>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 147</i></p>
+		</description>
+		<setters>
+			<set name="keywords">Grim Hollow, transformation, hag</set>
+			<set name="category">Additional Feature</set>
+			<set name="slot">misc</set>
+			<set name="inventory-hidden">true</set>
+		</setters>
+		<rules>
+			<select type="Racial Trait" name="Transformation Stage (Hag)" supports="GHPG24 Hag Stage" />
+		</rules>
+	</element>
+</elements>

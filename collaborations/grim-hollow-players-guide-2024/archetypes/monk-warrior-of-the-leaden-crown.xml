@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Warrior of the Leaden Crown</name>
+		<description>Personal-use Aurora content for Grim Hollow: The Player’s Guide (2024 Rules). Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Warrior of the Leaden Crown" type="Archetype" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_MONK_WARRIOR_OF_THE_LEADEN_CROWN">
+		<supports>Monk Subclass</supports>
+		<description>
+			<p class="flavor">Kings, seraphs, daemons: all heavier than they look, until you push.</p>
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_THE_LEADEN_CROWN_SUBTLE_HAND" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_THE_LEADEN_CROWN_PSIONIC_PROWESS" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_THE_LEADEN_CROWN_UNSUBTLE_STRIKE" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_THE_LEADEN_CROWN_PSYCHIC_CRUSH" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_THE_LEADEN_CROWN_PSIONIC_MASTERY" />
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 77</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_THE_LEADEN_CROWN_SUBTLE_HAND" level="3" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_THE_LEADEN_CROWN_PSIONIC_PROWESS" level="3" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_THE_LEADEN_CROWN_UNSUBTLE_STRIKE" level="6" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_THE_LEADEN_CROWN_PSYCHIC_CRUSH" level="11" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_THE_LEADEN_CROWN_PSIONIC_MASTERY" level="17" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Subtle Hand" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_THE_LEADEN_CROWN_SUBTLE_HAND">
+		<description>
+			<p>During your turn, your Unarmed Strikes have 5 feet more reach, and ones made as part of the Attack action can deal Psychic damage.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 77</i></p>
+		</description>
+		<sheet alt="Subtle Hand">
+			<description>On your turn: +5 ft. Unarmed Strike reach, and Psychic damage if you like with the Attack action. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 3: Psionic Prowess" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_THE_LEADEN_CROWN_PSIONIC_PROWESS">
+		<description>
+			<p>You know <i>Mage Hand</i>, cast without Verbal or Somatic components, with the hand Invisible if you like. As a Magic action, you can expend 1 Focus Point to cast <i>Detect Evil and Good</i> or <i>Protection from Evil and Good</i>, or 2 Focus Points to cast <i>Hold Person</i>, <i>Levitate</i>, or <i>Shatter</i>. You use Wisdom and no Material components.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 77</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_MAGE_HAND" /><div element="ID_WOTC_PHB24_SPELL_DETECT_EVIL_AND_GOOD" /><div element="ID_WOTC_PHB24_SPELL_PROTECTION_FROM_EVIL_AND_GOOD" /><div element="ID_WOTC_PHB24_SPELL_HOLD_PERSON" /><div element="ID_WOTC_PHB24_SPELL_LEVITATE" /><div element="ID_WOTC_PHB24_SPELL_SHATTER" /></div>
+		</description>
+		<sheet alt="Psionic Prowess" action="Action">
+			<description>1 Focus Point: Detect Evil and Good or Protection from Evil and Good. 2 Focus Points: Hold Person, Levitate, or Shatter. Wisdom; no Material components. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_MAGE_HAND" />
+		</rules>
+	</element>
+
+	<element name="Level 6: Unsubtle Strike" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_THE_LEADEN_CROWN_UNSUBTLE_STRIKE">
+		<description>
+			<p>Once on each of your turns when you hit with an Unarmed Strike or Monk weapon, you can force a Strength save against your Focus save DC. On a failure, you move the target up to 10 feet toward or away from you.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 77</i></p>
+		</description>
+		<sheet alt="Unsubtle Strike">
+			<description>Once per turn on a hit: Str save or moved up to 10 ft. toward or away from you. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 11: Psychic Crush" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_THE_LEADEN_CROWN_PSYCHIC_CRUSH">
+		<description>
+			<p>Each Unarmed Strike hit gives the creature a Pressure Point. It loses them all after 1 minute or when another creature gains one from you. As a Bonus Action, you can expend 1 Focus Point to crush a creature that has any. It loses them and makes a Strength save against your Focus save DC. On a failure, it takes 1d8 Force damage per Pressure Point and is Restrained until the end of your next turn. On a success, it takes half the damage only.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 77</i></p>
+		</description>
+		<sheet alt="Psychic Crush" action="Bonus Action" usage="1 Focus Point">
+			<description>Crush a creature with your Pressure Points (one per Unarmed Strike hit): Str save, 1d8 Force per point and Restrained, or half damage. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 17: Psionic Mastery" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_THE_LEADEN_CROWN_PSIONIC_MASTERY">
+		<description>
+			<p>As a Magic action, you can spend 5 Focus Points to cast <i>Dispel Evil and Good</i>, <i>Hold Monster</i>, <i>Telekinesis</i>, or <i>Wall of Force</i>, using Wisdom and no Material components.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 77</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_DISPEL_EVIL_AND_GOOD" /><div element="ID_WOTC_PHB24_SPELL_HOLD_MONSTER" /><div element="ID_WOTC_PHB24_SPELL_TELEKINESIS" /><div element="ID_WOTC_PHB24_SPELL_WALL_OF_FORCE" /></div>
+		</description>
+		<sheet alt="Psionic Mastery" action="Action" usage="5 Focus Points">
+			<description>Cast Dispel Evil and Good, Hold Monster, Telekinesis, or Wall of Force. Wisdom; no Material components. [GHPG24]</description>
+		</sheet>
+	</element>
+</elements>

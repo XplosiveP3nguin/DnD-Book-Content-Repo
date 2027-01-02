@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Monsters</name>
+		<description>Stat blocks from Creature Components: Tome of Beasts.</description>
+		<update version="0.0.1">
+			<file name="monsters.xml" url="https://raw.githubusercontent.com/XplosiveP3nguin/DnD-Build-Content-Repo/master/collaborations/creature-components-tome-of-beasts/dm/monsters.xml" />
+		</update>
+	</info>
+
+	<element name="Aspect of the Horsemen" type="Information" source="Creature Components: Tome of Beasts" id="ID_CCTOB_INFORMATION_ASPECT_OF_THE_HORSEMEN_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium fey, lawful neutral</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 20 (plate, shield)</li>
+				<li><strong>Hit Points</strong> 68 (8d8 + 32)</li>
+				<li><strong>Speed</strong> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>20 (+5)</td><td>11 (+0)</td><td>19 (+4)</td><td>14 (+2)</td><td>16 (+3)</td><td>16 (+3)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Saving Throws</strong> Dex +3, Wis +6</li>
+				<li><strong>Skills</strong> Arcana +5, Athletics +8, History +5, Perception +6</li>
+				<li><strong>Damage Resistances</strong> bludgeoning, piercing, and slashing damage from nonmagical weapons</li>
+				<li><strong>Damage Immunities</strong> lightning, poison</li>
+				<li><strong>Condition Immunities</strong> exhaustion, paralyzed, poisoned</li>
+				<li><strong>Senses</strong> passive Perception 16</li>
+				<li><strong>Languages</strong> Celestial, Common, Infernal, telepathy 100 ft.</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 6 (2,300 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +3</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Magic Resistance.</em></strong> The aspect has advantage on saving throws against spells and other magical effects.</li>
+				<li><strong><em>Quick Draw.</em></strong> The aspect can switch between its lance and longsword as a bonus action.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> The aspect makes two lance or longsword attacks.</li>
+				<li><strong><em>Lance.</em></strong> <em>Melee Weapon Attack:</em> +8 to hit, reach 10 ft., one target. <em>Hit:</em> 11 (1d12 + 5) piercing damage. It has disadvantage against a target within 5 feet.</li>
+				<li><strong><em>Longsword.</em></strong> <em>Melee Weapon Attack:</em> +8 to hit, reach 5 ft., one target. <em>Hit:</em> 9 (1d8 + 5) slashing damage, or 10 (1d10 + 5) slashing damage if used with two hands.</li>
+			</ul>
+			<p><em>Source: Creature Components: Tome of Beasts, p. 11</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">fey</set>
+			<set name="alignment">lawful neutral</set>
+			<set name="ac">20 (plate, shield)</set>
+			<set name="hp">68 (8d8 + 32)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">20</set>
+			<set name="dexterity">11</set>
+			<set name="constitution">19</set>
+			<set name="intelligence">14</set>
+			<set name="wisdom">16</set>
+			<set name="charisma">16</set>
+			<set name="saves">Dex +3, Wis +6</set>
+			<set name="skills">Arcana +5, Athletics +8, History +5, Perception +6</set>
+			<set name="resistances">bludgeoning, piercing, and slashing damage from nonmagical weapons</set>
+			<set name="immunities">lightning, poison</set>
+			<set name="conditionImmunities">exhaustion, paralyzed, poisoned</set>
+			<set name="senses">passive Perception 16</set>
+			<set name="languages">Celestial, Common, Infernal, telepathy 100 ft.</set>
+			<set name="challenge">6</set>
+			<set name="proficiency">3</set>
+		</setters>
+	</element>
+</elements>

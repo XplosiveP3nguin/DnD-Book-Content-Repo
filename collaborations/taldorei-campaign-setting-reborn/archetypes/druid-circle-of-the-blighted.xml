@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Circle of the Blighted</name>
+		<description>Personal-use Aurora content for Tal’Dorei Campaign Setting Reborn. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Circle of the Blighted" type="Archetype" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_ARCHETYPE_DRUID_CIRCLE_OF_THE_BLIGHTED">
+		<supports>Druid Circle</supports>
+		<description>
+			<p class="flavor">The land you are bound to was corrupted, and it is changing you with it.</p>
+			<div element="ID_TCSR_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_THE_BLIGHTED_DEFILE_GROUND" />
+			<div element="ID_TCSR_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_THE_BLIGHTED_BLIGHTED_SHAPE" />
+			<div element="ID_TCSR_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_THE_BLIGHTED_CALL_OF_THE_SHADOWSEEDS" />
+			<div element="ID_TCSR_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_THE_BLIGHTED_FOUL_CONJURATION" />
+			<div element="ID_TCSR_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_THE_BLIGHTED_INCARNATION_OF_CORRUPTION" />
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 171</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_TCSR_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_THE_BLIGHTED_DEFILE_GROUND" level="2" />
+			<grant type="Archetype Feature" id="ID_TCSR_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_THE_BLIGHTED_BLIGHTED_SHAPE" level="2" />
+			<grant type="Archetype Feature" id="ID_TCSR_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_THE_BLIGHTED_CALL_OF_THE_SHADOWSEEDS" level="6" />
+			<grant type="Archetype Feature" id="ID_TCSR_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_THE_BLIGHTED_FOUL_CONJURATION" level="10" />
+			<grant type="Archetype Feature" id="ID_TCSR_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_THE_BLIGHTED_INCARNATION_OF_CORRUPTION" level="14" />
+		</rules>
+	</element>
+
+	<element name="Defile Ground" type="Archetype Feature" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_THE_BLIGHTED_DEFILE_GROUND">
+		<description>
+			<p>As a bonus action, you corrupt ground or water in a 10-foot radius around a point within 60 feet for 1 minute. It is difficult terrain for creatures hostile to you, and a creature there takes an extra 1d4 necrotic damage the first time on a turn that an attack or spell damages it. Flying creatures are unaffected. You can move the area up to 30 feet as a bonus action.</p>
+			<p class="indent">At 10th level, the radius is 20 feet and the extra damage is 1d6. At 14th level, it is 1d8. You can’t use this again until you finish a short or long rest.</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 172</i></p>
+		</description>
+		<sheet action="Bonus Action" usage="1/Short Rest">
+			<description level="2">Corrupt a 10-ft. radius within 60 ft. for 1 minute (move it 30 ft. as a bonus action). Difficult terrain for enemies; creatures damaged there take +1d4 necrotic once per turn. [TCSR]</description>
+			<description level="10">Corrupt a 20-ft. radius within 60 ft. for 1 minute (move it 30 ft. as a bonus action). Difficult terrain for enemies; creatures damaged there take +1d6 necrotic once per turn. [TCSR]</description>
+			<description level="14">Corrupt a 20-ft. radius within 60 ft. for 1 minute (move it 30 ft. as a bonus action). Difficult terrain for enemies; creatures damaged there take +1d8 necrotic once per turn. [TCSR]</description>
+		</sheet>
+	</element>
+
+	<element name="Blighted Shape" type="Archetype Feature" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_THE_BLIGHTED_BLIGHTED_SHAPE">
+		<description>
+			<p>You gain proficiency in Intimidation. While in Wild Shape, you have a +2 bonus to AC and darkvision out to 60 feet, or 60 feet more if the form already has it.</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 172</i></p>
+		</description>
+		<sheet>
+			<description>In Wild Shape: +2 AC and 60 ft. of darkvision (or +60 ft.). [TCSR]</description>
+		</sheet>
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_INTIMIDATION" />
+		</rules>
+	</element>
+
+	<element name="Call of the Shadowseeds" type="Archetype Feature" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_THE_BLIGHTED_CALL_OF_THE_SHADOWSEEDS">
+		<description>
+			<p>When a creature that isn’t an undead or construct takes damage in your Defile Ground, you can use your reaction to summon a blighted sapling in an unoccupied space within 5 feet of it. As part of the reaction, the sapling can attack a creature within 5 feet of it. It then acts on your initiative and obeys your verbal commands. It lasts until it drops to 0 hit points, you finish a long rest, or you summon another. You can do this a number of times equal to your proficiency bonus per long rest.</p>
+			<p class="indent"><b><i>Blighted Sapling.</i></b> Medium plant. AC 10 + PB (natural armor), hit points equal to twice your druid level, speed 30 ft.</p>
+			<table><thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead><tr><td>8 (-1)</td><td>13 (+1)</td><td>12 (+1)</td><td>4 (-3)</td><td>8 (-1)</td><td>3 (-4)</td></tr></table>
+			<p class="indent">Vulnerable to fire. Resistant to necrotic and poison. Immune to the blinded, deafened, and poisoned conditions. Blindsight 60 ft. (blind beyond), passive Perception 9. Understands your languages but can’t speak.</p>
+			<p class="indent"><b><i>Claws.</i></b> Melee Weapon Attack: your spell attack modifier to hit, reach 5 ft., one target. Hit: 2d4 + PB piercing damage. From 14th level, it makes two claw attacks with Multiattack.</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 172</i></p>
+		</description>
+		<sheet action="Reaction" usage="{{proficiency}}/Long Rest">
+			<description>When a creature (not undead or construct) takes damage in Defile Ground, summon a blighted sapling within 5 ft. of it, which can attack at once: your spell attack to hit, 2d4 + {{proficiency}} piercing. AC 10 + {{proficiency}}, HP twice your druid level. [TCSR]</description>
+		</sheet>
+	</element>
+
+	<element name="Foul Conjuration" type="Archetype Feature" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_THE_BLIGHTED_FOUL_CONJURATION">
+		<description>
+			<p>Beasts, fey, and plants that your spells or class features summon or create, your sapling included, gain these traits:</p>
+			<p class="indent"><b><i>Blighted Resilience.</i></b> Immunity to necrotic and poison damage and the poisoned condition.</p>
+			<p class="indent"><b><i>Toxic Demise.</i></b> When it drops to 0 hit points, it explodes. Each creature within 5 feet must succeed on a Constitution save against your spell save DC or take necrotic damage. You can also use an action to make a summoned creature explode, killing it.</p>
+			<table><thead><tr><td>Creature’s CR</td><td>Necrotic damage</td></tr></thead><tr><td>1/4 or lower</td><td>1d4</td></tr><tr><td>1/2</td><td>1d6</td></tr><tr><td>1 or higher</td><td>A number of d8s equal to its CR</td></tr><tr><td>No CR</td><td>A number of d6s equal to your proficiency bonus</td></tr></table>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 172</i></p>
+		</description>
+		<sheet>
+			<description>Beasts, fey, and plants you summon are immune to necrotic, poison, and being poisoned. They explode at 0 HP (or as an action): creatures within 5 ft. make a Con save or take necrotic damage by CR (1/4 or lower 1d4, 1/2 1d6, 1+ CR × d8, none {{proficiency}}d6). [TCSR]</description>
+		</sheet>
+	</element>
+
+	<element name="Incarnation of Corruption" type="Archetype Feature" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_THE_BLIGHTED_INCARNATION_OF_CORRUPTION">
+		<description>
+			<p>You have resistance to necrotic damage and a +2 bonus to AC. When you start your turn in your Defile Ground, you can use a bonus action to gain temporary hit points equal to your proficiency bonus.</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 173</i></p>
+		</description>
+		<sheet action="Bonus Action">
+			<description>When you start your turn in your Defile Ground, gain {{proficiency}} temporary HP. [TCSR]</description>
+		</sheet>
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_NECROTIC" />
+			<stat name="ac:misc" value="2" />
+		</rules>
+	</element>
+</elements>

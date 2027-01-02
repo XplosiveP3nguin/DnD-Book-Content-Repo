@@ -1,0 +1,241 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Aberrant Horror Transformation</name>
+		<description>Personal-use Aurora content for Grim Hollow: The Player’s Guide (2024 Rules). Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Aberrant Form" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_ABERRANT_HORROR_ABERRANT_FORM">
+		<supports>GHPG24 Aberrant Horror Granted Boon</supports>
+		<description>
+			<p>You are also an Aberration. The first time you become Bloodied after a Short or Long Rest, you gain Temporary Hit Points equal to your Proficiency Bonus plus your Transformation Stage.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 135</i></p>
+		</description>
+		<sheet usage="1/Short Rest">
+			<description>When you become Bloodied, gain {{transformation:uses}} Temporary HP. You are also an Aberration. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Aberrant Mutation" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_ABERRANT_HORROR_ABERRANT_MUTATION">
+		<supports>GHPG24 Aberrant Horror Granted Boon</supports>
+		<description>
+			<p>As a Bonus Action, you take on one mutation for 1 minute. You can do this a number of times equal to your Proficiency Bonus plus your Transformation Stage per Short or Long Rest. A Bonus Action ends it early or swaps it, which costs another use.</p>
+			<ul><li><b><i>Chitinous Shell.</i></b> +2 AC while not in Heavy armor, and your Speed is reduced by 10 feet.</li><li><b><i>Eldritch Limbs.</i></b> One or both arms become limbs you can attack with in place of attacks of the Attack action, or once as a Bonus Action. You are proficient, use Strength or Dexterity, and deal 1d8 Bludgeoning, Piercing, or Slashing damage (chosen each time you manifest them). They can’t hold anything, and aren’t weapons or Unarmed Strikes.</li><li><b><i>Slimy Form.</i></b> Advantage on checks to escape a grapple, Dash as a Bonus Action, and Resistance to Acid, Fire, and Cold damage.</li></ul>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 135</i></p>
+		</description>
+		<sheet action="Bonus Action" usage="{{transformation:uses}}/Short Rest">
+			<description>For 1 minute: Chitinous Shell (+2 AC, –10 ft. Speed), Eldritch Limbs (1d8 attacks, one as a Bonus Action), or Slimy Form (Dash as a Bonus Action, Resistance to Acid, Fire, and Cold). [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Unstable Form (Flaw)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_ABERRANT_HORROR_UNSTABLE_FORM_FLAW">
+		<supports>GHPG24 Aberrant Horror Flaw</supports>
+		<description>
+			<p>When you finish a Long Rest after an adventuring day in which you took damage, roll 1d100 for your stage. The mutation lasts until you finish another Long Rest.</p>
+			<table><thead><tr><td>Stage 1</td><td>Stage 2</td><td>Stage 3</td><td>Stage 4</td><td>Effect</td></tr></thead><tr><td>—</td><td>—</td><td>—</td><td>01–02</td><td>You die. No spell below level 5 can bring you back.</td></tr><tr><td>—</td><td>—</td><td>01</td><td>03–04</td><td>Your Hit Point maximum is halved.</td></tr><tr><td>—</td><td>01</td><td>02–03</td><td>05–06</td><td>Disadvantage on all D20 Tests.</td></tr><tr><td>01–05</td><td>02–03</td><td>04–06</td><td>07–24</td><td>You gain 2 Exhaustion levels.</td></tr><tr><td>06–10</td><td>04–06</td><td>07–24</td><td>25–32</td><td>After rolling Initiative, you are Stunned until the end of your first turn.</td></tr><tr><td>11–15</td><td>07–24</td><td>25–32</td><td>33–40</td><td>All your Speeds are 15 feet lower and can’t be increased.</td></tr><tr><td>16–24</td><td>25–32</td><td>33–40</td><td>41–48</td><td>You can’t take Reactions.</td></tr><tr><td>25–32</td><td>33–40</td><td>41–48</td><td>49–56</td><td>Disadvantage on Wisdom (Perception) checks.</td></tr><tr><td>33–40</td><td>41–48</td><td>49–56</td><td>57–64</td><td>Disadvantage on Constitution saves.</td></tr><tr><td>41–48</td><td>49–56</td><td>57–64</td><td>65–79</td><td>Disadvantage on Dexterity checks and saves.</td></tr><tr><td>49–56</td><td>57–64</td><td>65–79</td><td>80–87</td><td>You don’t add your Constitution modifier to Hit Dice spent to regain Hit Points.</td></tr><tr><td>57–64</td><td>65–79</td><td>80–87</td><td>88–93</td><td>You can say only one word per turn. Spellcasting isn’t affected.</td></tr><tr><td>65–79</td><td>80–87</td><td>88–93</td><td>94–100</td><td>No effect.</td></tr><tr><td>80–87</td><td>88–93</td><td>94–100</td><td>—</td><td>Your Speed increases by 5 feet.</td></tr><tr><td>88–93</td><td>94–100</td><td>—</td><td>—</td><td>You start the day with 4 Temporary Hit Points per Transformation Stage.</td></tr><tr><td>94–100</td><td>—</td><td>—</td><td>—</td><td>Advantage on Death Saving Throws.</td></tr></table>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 135</i></p>
+		</description>
+		<sheet>
+			<description>After a Long Rest that follows a day on which you took damage, roll 1d100 on the Unstable Form table. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Stage 1" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_ABERRANT_HORROR_STAGE_1">
+		<supports>GHPG24 Aberrant Horror Stage</supports>
+		<description>
+			<p>Aberrant Horror, Stage 1.</p>
+			<div element="ID_GHPG24_TRANSFORMATION_ABERRANT_HORROR_ABERRANT_FORM" />
+			<div element="ID_GHPG24_TRANSFORMATION_ABERRANT_HORROR_ABERRANT_MUTATION" />
+			<div element="ID_GHPG24_TRANSFORMATION_ABERRANT_HORROR_UNSTABLE_FORM_FLAW" />
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 135</i></p>
+		</description>
+		<rules>
+			<stat name="transformation:dc" value="8" bonus="base" />
+			<stat name="transformation:dc" value="proficiency" />
+			<stat name="transformation:uses" value="proficiency" bonus="base" />
+			<stat name="transformation:stage" value="1" />
+			<stat name="transformation:dc" value="1" />
+			<stat name="transformation:uses" value="1" />
+			<grant type="Racial Trait" id="ID_GHPG24_TRANSFORMATION_ABERRANT_HORROR_ABERRANT_FORM" />
+			<grant type="Racial Trait" id="ID_GHPG24_TRANSFORMATION_ABERRANT_HORROR_ABERRANT_MUTATION" />
+			<grant type="Racial Trait" id="ID_GHPG24_TRANSFORMATION_ABERRANT_HORROR_UNSTABLE_FORM_FLAW" />
+		</rules>
+	</element>
+
+	<element name="Efficient Killer" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_ABERRANT_HORROR_EFFICIENT_KILLER">
+		<supports>GHPG24 Aberrant Horror Boon, GHPG24 Aberrant Horror Boon 2</supports>
+		<description>
+			<p>Your Eldritch Limbs gain a benefit by damage type:</p>
+			<ul><li><b><i>Piercing.</i></b> You can replace an attack with a hurled barb: range 20/60, Finesse, Thrown, 2d6 Piercing damage.</li><li><b><i>Bludgeoning.</i></b> +1d8 damage and the Slow mastery property.</li><li><b><i>Slashing.</i></b> +1d8 damage and the Graze mastery property.</li></ul>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 135</i></p>
+		</description>
+		<sheet>
+			<description>Eldritch Limbs: Piercing can hurl a barb (20/60, 2d6), Bludgeoning deals +1d8 with Slow, and Slashing deals +1d8 with Graze. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Writhing Tendrils" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_ABERRANT_HORROR_WRITHING_TENDRILS">
+		<supports>GHPG24 Aberrant Horror Boon, GHPG24 Aberrant Horror Boon 2</supports>
+		<description>
+			<p>As a Bonus Action, tendrils sprout from you for 1 minute, or until you retract them with a Bonus Action. You can do this a number of times equal to your Proficiency Bonus per Short or Long Rest. While you have them:</p>
+			<ul><li>When a creature moves within 5 feet, you can take a Reaction to push it. Unless it succeeds on a Strength save (DC 8 plus your Proficiency Bonus plus your Transformation Stage), it is pushed 5 feet and its Speed is 0 until the start of your next turn.</li><li>You can Disengage as a Bonus Action.</li><li>When you are targeted by a melee attack, you can take a Reaction to give that creature Disadvantage on all melee attacks that turn.</li></ul>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 136</i></p>
+		</description>
+		<sheet action="Bonus Action" usage="{{proficiency}}/Short Rest">
+			<description>For 1 minute: Disengage as a Bonus Action. Reactions: push a creature that comes within 5 ft. (DC {{transformation:dc}} Str save), or give a melee attacker Disadvantage this turn. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Hideous Appearance (Flaw)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_ABERRANT_HORROR_HIDEOUS_APPEARANCE_FLAW">
+		<supports>GHPG24 Aberrant Horror Flaw</supports>
+		<description>
+			<p>Your body has become something horrific. You can take on your old appearance, but stress can reveal you: becoming Bloodied, concentrating on a spell, falling Unconscious, entering hallowed ground, or choosing to. The GM can then call for a Constitution save (DC 13 at Stage 2, 16 at Stage 3, 20 at Stage 4). On a failure, your true form shows. Non-evil creatures that see it turn Hostile unless the GM decides otherwise.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 135</i></p>
+		</description>
+		<sheet>
+			<description>You can disguise your true form. Under stress, a Con save (DC 13, 16, or 20 by stage) or it shows, and non-evil creatures turn Hostile. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Stage 2" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_ABERRANT_HORROR_STAGE_2">
+		<supports>GHPG24 Aberrant Horror Stage</supports>
+		<description>
+			<p>Aberrant Horror, Stage 2. You also have everything from the stages before it.</p>
+			<div element="ID_GHPG24_TRANSFORMATION_ABERRANT_HORROR_HIDEOUS_APPEARANCE_FLAW" />
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 135</i></p>
+		</description>
+		<rules>
+			<grant type="Racial Trait" id="ID_GHPG24_TRANSFORMATION_ABERRANT_HORROR_STAGE_1" />
+			<stat name="transformation:stage" value="1" />
+			<stat name="transformation:dc" value="1" />
+			<stat name="transformation:uses" value="1" />
+			<grant type="Racial Trait" id="ID_GHPG24_TRANSFORMATION_ABERRANT_HORROR_HIDEOUS_APPEARANCE_FLAW" />
+			<select type="Racial Trait" name="Stage 2 Boon (Aberrant Horror)" supports="GHPG24 Aberrant Horror Boon 2" />
+		</rules>
+	</element>
+
+	<element name="Terrifying Visage" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_ABERRANT_HORROR_TERRIFYING_VISAGE">
+		<supports>GHPG24 Aberrant Horror Boon, GHPG24 Aberrant Horror Boon 3</supports>
+		<description>
+			<p>When you use Aberrant Mutation or Writhing Tendrils, one creature within 30 feet that can see you must succeed on a Wisdom save (DC 8 plus your Proficiency Bonus plus your Transformation Stage) or be Frightened for 1 minute. On a success, it is immune for 24 hours.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 136</i></p>
+		</description>
+		<sheet>
+			<description>When you use Aberrant Mutation or Writhing Tendrils, a creature within 30 ft.: DC {{transformation:dc}} Wis save or Frightened for 1 minute. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Constricting Tendrils" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_ABERRANT_HORROR_CONSTRICTING_TENDRILS">
+		<supports>GHPG24 Aberrant Horror Boon, GHPG24 Aberrant Horror Boon 3</supports>
+		<requirements>ID_GHPG24_TRANSFORMATION_ABERRANT_HORROR_WRITHING_TENDRILS</requirements>
+		<description>
+			<p><b><i>Prerequisite.</i></b> Writhing Tendrils</p>
+			<p class="indent">While your tendrils are active, you can use a Bonus Action to grab a creature within 5 feet. It must succeed on a Strength or Dexterity save (DC 8 plus your Proficiency Bonus plus your Transformation Stage) or be Restrained. It can use an action for a Strength (Athletics) check against the same DC to escape. This ends if you are Incapacitated, move, retract the tendrils, or use them for something else.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 137</i></p>
+		</description>
+		<sheet action="Bonus Action">
+			<description>With tendrils active, a creature within 5 ft.: DC {{transformation:dc}} Str or Dex save or Restrained. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Unstable Existence (Flaw)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_ABERRANT_HORROR_UNSTABLE_EXISTENCE_FLAW">
+		<supports>GHPG24 Aberrant Horror Flaw</supports>
+		<description>
+			<p>When you roll a 1 or 2 on a save against a spell, your Hideous Appearance shows, and you roll again on the Unstable Form table. Keep the lower result.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 136</i></p>
+		</description>
+		<sheet>
+			<description>When you roll a 1 or 2 on a save against a spell, your Hideous Appearance shows, and you roll again on the Unstable Form table. Keep the lower result. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Stage 3" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_ABERRANT_HORROR_STAGE_3">
+		<supports>GHPG24 Aberrant Horror Stage</supports>
+		<description>
+			<p>Aberrant Horror, Stage 3. You also have everything from the stages before it.</p>
+			<div element="ID_GHPG24_TRANSFORMATION_ABERRANT_HORROR_UNSTABLE_EXISTENCE_FLAW" />
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 136</i></p>
+		</description>
+		<rules>
+			<grant type="Racial Trait" id="ID_GHPG24_TRANSFORMATION_ABERRANT_HORROR_STAGE_2" />
+			<stat name="transformation:stage" value="1" />
+			<stat name="transformation:dc" value="1" />
+			<stat name="transformation:uses" value="1" />
+			<grant type="Racial Trait" id="ID_GHPG24_TRANSFORMATION_ABERRANT_HORROR_UNSTABLE_EXISTENCE_FLAW" />
+			<select type="Racial Trait" name="Stage 3 Boon (Aberrant Horror)" supports="GHPG24 Aberrant Horror Boon 3" />
+		</rules>
+	</element>
+
+	<element name="Eldritch Aberration" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_ABERRANT_HORROR_ELDRITCH_ABERRATION">
+		<supports>GHPG24 Aberrant Horror Boon, GHPG24 Aberrant Horror Boon 4</supports>
+		<description>
+			<p>Once per turn when you hit with your Eldritch Limbs, you can expend a spell slot to deal an extra 1d6 Acid, Cold, Fire, Force, Lightning, or Thunder damage per slot level. If any of these dice shows a 6, the target falls Prone. This needs spell slots.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 137</i></p>
+		</description>
+		<sheet>
+			<description>Once per turn on an Eldritch Limbs hit: +1d6 damage per slot level. Any 6 knocks the target Prone. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Poison Tendrils" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_ABERRANT_HORROR_POISON_TENDRILS">
+		<supports>GHPG24 Aberrant Horror Boon, GHPG24 Aberrant Horror Boon 4</supports>
+		<requirements>ID_GHPG24_TRANSFORMATION_ABERRANT_HORROR_WRITHING_TENDRILS</requirements>
+		<description>
+			<p><b><i>Prerequisite.</i></b> Writhing Tendrils</p>
+			<p class="indent">You have Resistance to Poison damage and are immune to the Poisoned condition. While your tendrils are active, a creature you choose that starts its turn within 5 feet takes 3d6 Poison damage unless it succeeds on a Constitution save (DC 8 plus your Proficiency Bonus plus your Transformation Stage).</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 137</i></p>
+		</description>
+		<sheet>
+			<description>Immune to Poisoned. With tendrils active, creatures starting turns within 5 ft.: DC {{transformation:dc}} Con save or 3d6 Poison damage. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_POISON" />
+		</rules>
+	</element>
+
+	<element name="Entropic Abomination (Flaw)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_ABERRANT_HORROR_ENTROPIC_ABOMINATION_FLAW">
+		<supports>GHPG24 Aberrant Horror Flaw</supports>
+		<description>
+			<p>This replaces Unstable Existence. Each time you fail a save, and the first time you become Bloodied after a Long Rest, you roll on the Unstable Form table and keep the lower result.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 137</i></p>
+		</description>
+		<sheet>
+			<description>This replaces Unstable Existence. Each time you fail a save, and the first time you become Bloodied after a Long Rest, you roll on the Unstable Form table and keep the lower result. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Stage 4" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_ABERRANT_HORROR_STAGE_4">
+		<supports>GHPG24 Aberrant Horror Stage</supports>
+		<description>
+			<p>Aberrant Horror, Stage 4. You also have everything from the stages before it.</p>
+			<div element="ID_GHPG24_TRANSFORMATION_ABERRANT_HORROR_ENTROPIC_ABOMINATION_FLAW" />
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 137</i></p>
+		</description>
+		<rules>
+			<grant type="Racial Trait" id="ID_GHPG24_TRANSFORMATION_ABERRANT_HORROR_STAGE_3" />
+			<stat name="transformation:stage" value="1" />
+			<stat name="transformation:dc" value="1" />
+			<stat name="transformation:uses" value="1" />
+			<grant type="Racial Trait" id="ID_GHPG24_TRANSFORMATION_ABERRANT_HORROR_ENTROPIC_ABOMINATION_FLAW" />
+			<select type="Racial Trait" name="Stage 4 Boon (Aberrant Horror)" supports="GHPG24 Aberrant Horror Boon 4" />
+		</rules>
+	</element>
+
+	<element name="Aberrant Horror Transformation" type="Item" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ITEM_ABERRANT_HORROR_TRANSFORMATION">
+		<description>
+			<p><i>Equip this item to become one, and choose your stage. It stays hidden from the inventory on the character sheet.</i></p>
+			<p class="indent">Your GM decides when a transformation starts and when you reach a new stage, tied to an event in the story. As a guide: Stage 1 at character levels 1–4, Stage 2 at 5–10, Stage 3 at 11–16, and Stage 4 at 17–20.</p>
+			<table><thead><tr><td>Stage</td><td>Boons</td><td>Flaw</td></tr></thead><tr><td>1</td><td>Aberrant Form, Aberrant Mutation</td><td>Unstable Form</td></tr><tr><td>2</td><td>choose 1 of Efficient Killer, Writhing Tendrils</td><td>Hideous Appearance</td></tr><tr><td>3</td><td>choose 1 of Terrifying Visage, Constricting Tendrils</td><td>Unstable Existence</td></tr><tr><td>4</td><td>choose 1 of Eldritch Aberration, Poison Tendrils</td><td>Entropic Abomination</td></tr></table>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 135</i></p>
+		</description>
+		<setters>
+			<set name="keywords">Grim Hollow, transformation, aberrant horror</set>
+			<set name="category">Additional Feature</set>
+			<set name="slot">misc</set>
+			<set name="inventory-hidden">true</set>
+		</setters>
+		<rules>
+			<select type="Racial Trait" name="Transformation Stage (Aberrant Horror)" supports="GHPG24 Aberrant Horror Stage" />
+		</rules>
+	</element>
+</elements>

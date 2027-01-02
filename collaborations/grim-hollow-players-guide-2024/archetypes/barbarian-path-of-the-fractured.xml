@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Path of the Fractured</name>
+		<description>Personal-use Aurora content for Grim Hollow: The Player’s Guide (2024 Rules). Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Path of the Fractured" type="Archetype" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_BARBARIAN_PATH_OF_THE_FRACTURED">
+		<supports>Barbarian Subclass</supports>
+		<description>
+			<p class="flavor">One body, two tenants, and only one of them has manners.</p>
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_FRACTURED_FACE_OF_RAGE" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_FRACTURED_MASK_OF_CIVILITY" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_FRACTURED_BRAINS_AND_BRAWN" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_FRACTURED_CUNNING_AND_BRUTAL" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_FRACTURED_BETTER_HALF" />
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 60</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_FRACTURED_FACE_OF_RAGE" level="3" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_FRACTURED_MASK_OF_CIVILITY" level="3" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_FRACTURED_BRAINS_AND_BRAWN" level="6" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_FRACTURED_CUNNING_AND_BRUTAL" level="10" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_FRACTURED_BETTER_HALF" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Face of Rage" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_FRACTURED_FACE_OF_RAGE">
+		<description>
+			<p>When you activate your Rage, your face and body distort, and creatures that haven’t seen the change don’t recognize you. While raging:</p>
+			<ul><li>Your Unarmed Strike can deal 1d8 damage instead of its normal damage, and any Unarmed Strike damage can be Force.</li><li>When you hit with an Unarmed Strike, you can push the target 10 feet or force a Constitution save (DC 8 + your Strength modifier + your Proficiency Bonus). On a failure, it falls Prone.</li><li>You count as one size larger for Grapples, and your Unarmed Strikes have 5 feet more reach.</li></ul>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 60</i></p>
+		</description>
+		<sheet alt="Face of Rage">
+			<description>While raging: 1d8 Unarmed Strikes (Force if you like) with +5 ft. reach. On a hit, push 10 ft. or DC {{face of rage:dc}} Con save or Prone. One size larger for Grapples. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<stat name="face of rage:dc" value="8" bonus="base" />
+			<stat name="face of rage:dc" value="proficiency" bonus="proficiency" />
+			<stat name="face of rage:dc" value="strength:modifier" bonus="ability" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Mask of Civility" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_FRACTURED_MASK_OF_CIVILITY">
+		<description>
+			<p>You gain proficiency in Arcana, History, Investigation, Medicine, Nature, Persuasion, or Religion. You also gain proficiency with one type of Artisan’s Tools or learn one language.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 60</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Proficiency" name="Mask of Civility (Skill)" supports="ID_PROFICIENCY_SKILL_ARCANA|ID_PROFICIENCY_SKILL_HISTORY|ID_PROFICIENCY_SKILL_INVESTIGATION|ID_PROFICIENCY_SKILL_MEDICINE|ID_PROFICIENCY_SKILL_NATURE|ID_PROFICIENCY_SKILL_PERSUASION|ID_PROFICIENCY_SKILL_RELIGION" />
+			<select type="Archetype Feature" name="Mask of Civility" supports="Fractured Mask of Civility" />
+		</rules>
+	</element>
+
+	<element name="Level 6: Brains and Brawn" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_FRACTURED_BRAINS_AND_BRAWN">
+		<description>
+			<p>While not raging, you have Resistance to Psychic damage. While raging, you have Resistance to every type except Force and Psychic.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 60</i></p>
+		</description>
+		<sheet alt="Brains and Brawn">
+			<description>Not raging: Resistance to Psychic damage. Raging: Resistance to all damage except Force and Psychic. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 10: Cunning and Brutal" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_FRACTURED_CUNNING_AND_BRUTAL">
+		<description>
+			<p>While not raging, you can take the Disengage or Help action as a Bonus Action. While raging, your Unarmed Strikes score a Critical Hit on a 19 or 20.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 60</i></p>
+		</description>
+		<sheet alt="Cunning and Brutal">
+			<description>Not raging: Disengage or Help as a Bonus Action. Raging: Unarmed Strikes crit on 19–20. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: Better Half" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_FRACTURED_BETTER_HALF">
+		<description>
+			<p>When you drop to 0 Hit Points without dying outright, you can drop to 1 instead and gain Temporary Hit Points equal to half your Hit Point maximum for 1 minute. Your Rage ends if it was active, or activates if it wasn’t, even with no uses left. You can do this once per Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 60</i></p>
+		</description>
+		<sheet alt="Better Half" usage="1/Long Rest">
+			<description>When you drop to 0 HP, drop to 1 instead and gain Temporary HP equal to half your maximum for 1 minute. Rage switches on or off. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Artisan’s Tools" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_FRACTURED_ARTISANS_TOOLS">
+		<supports>Fractured Mask of Civility</supports>
+		<compendium display="false" />
+		<description>
+			<p>You gain one tool proficiency.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 60</i></p>
+		</description>
+		<rules>
+			<select type="Proficiency" name="Mask of Civility (Artisan’s Tools)" supports="Artisan tools" />
+		</rules>
+	</element>
+
+	<element name="Language" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_FRACTURED_LANGUAGE">
+		<supports>Fractured Mask of Civility</supports>
+		<compendium display="false" />
+		<description>
+			<p>You gain one language.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 60</i></p>
+		</description>
+		<rules>
+			<select type="Language" name="Mask of Civility (Language)" supports="Standard||Exotic||Rare" />
+		</rules>
+	</element>
+</elements>

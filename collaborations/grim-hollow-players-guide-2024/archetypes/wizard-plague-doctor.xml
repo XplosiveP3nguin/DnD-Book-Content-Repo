@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Plague Doctor</name>
+		<description>Personal-use Aurora content for Grim Hollow: The Player’s Guide (2024 Rules). Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Plague Doctor" type="Archetype" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_WIZARD_PLAGUE_DOCTOR">
+		<supports>Wizard Subclass</supports>
+		<description>
+			<p class="flavor">Take two of these and call me if you’re alive in the morning.</p>
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_WIZARD_PLAGUE_DOCTOR_POTION_CRAFT" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_WIZARD_PLAGUE_DOCTOR_GOOD_MEDICINE" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_WIZARD_PLAGUE_DOCTOR_BAD_MEDICINE" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_WIZARD_PLAGUE_DOCTOR_BREATHE_IT_IN" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_WIZARD_PLAGUE_DOCTOR_MEDICINAL_MASTER" />
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 104</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_WIZARD_PLAGUE_DOCTOR_POTION_CRAFT" level="3" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_WIZARD_PLAGUE_DOCTOR_GOOD_MEDICINE" level="3" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_WIZARD_PLAGUE_DOCTOR_BAD_MEDICINE" level="6" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_WIZARD_PLAGUE_DOCTOR_BREATHE_IT_IN" level="10" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_WIZARD_PLAGUE_DOCTOR_MEDICINAL_MASTER" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Potion Craft" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_WIZARD_PLAGUE_DOCTOR_POTION_CRAFT">
+		<description>
+			<p>You gain proficiency in Medicine and with the Herbalism Kit and Alchemist’s Supplies.</p>
+			<p class="indent"><b><i>Crafting.</i></b> With either tool, in 10 minutes or after a Short or Long Rest, you can prepare magical potions. For each, expend a spell slot and choose a spell from your spellbook, of that level or lower, that targets only one creature.</p>
+			<p class="indent"><b><i>Consuming.</i></b> As a Bonus Action, a creature can drink the potion or give it to a creature within 5 feet, which becomes the spell’s target as if you had cast it. The drinker holds any Concentration. Potions last until you finish a Long Rest or use this feature again.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 104</i></p>
+		</description>
+		<sheet alt="Potion Craft">
+			<description>10 minutes, or a Short or Long Rest: expend slots to bottle single-target spells from your spellbook. Drinking one is a Bonus Action. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_MEDICINE" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_TOOL_PROFICIENCY_HERBALISM_KIT" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_TOOL_PROFICIENCY_ALCHEMISTS_SUPPLIES" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Good Medicine" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_WIZARD_PLAGUE_DOCTOR_GOOD_MEDICINE">
+		<description>
+			<p>When you craft a potion, you can expend a slot to make a dose of Good Medicine instead. As a Bonus Action, you can drink it or give it to a creature within 5 feet, which regains 1d8 Hit Points per slot level. A level 3+ slot also ends the Poisoned condition.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 104</i></p>
+		</description>
+		<sheet alt="Good Medicine" action="Bonus Action">
+			<description level="3">A dose restores 1d8 HP per slot level; level 3+ also ends Poisoned. [GHPG24]</description>
+			<description level="14">A dose restores 1d8 HP per slot level + 2d8; level 3+ also ends Poisoned. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 6: Bad Medicine" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_WIZARD_PLAGUE_DOCTOR_BAD_MEDICINE">
+		<description>
+			<p>When you craft a potion, you can expend a slot to make a dose of Bad Medicine instead, with one of these effects per slot level:</p>
+			<ul><li>The creature is Poisoned.</li><li>Its Speed is halved.</li><li>It takes an extra 1d4 Necrotic damage the first time it takes damage each turn.</li><li>It takes 1d6 Poison damage each time it takes an action, Bonus Action, or Reaction.</li><li>It takes Acid damage equal to the slot’s level at the start of each of its turns.</li></ul>
+			<p class="indent">As a Magic action, you throw a dose at a point within 30 feet. Creatures within 10 feet of it must succeed on a Constitution save against your spell save DC or suffer one of the chosen effects for 1 minute. On its turn, a creature can use an action to repeat the save.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 104</i></p>
+		</description>
+		<sheet alt="Bad Medicine" action="Action">
+			<description level="6">Throw a dose up to 30 ft.: creatures within 10 ft. make a Con save or suffer one chosen effect for 1 minute. [GHPG24]</description>
+			<description level="14">Throw a dose up to 30 ft.: creatures within 10 ft. make a Con save with Disadvantage or suffer one chosen effect for 1 minute. Acid damage +2d8. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 10: Breathe It In" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_WIZARD_PLAGUE_DOCTOR_BREATHE_IT_IN">
+		<description>
+			<p>After you take Necrotic or Poison damage, you gain Temporary Hit Points equal to it. You are immune to the Poisoned condition.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 104</i></p>
+		</description>
+		<sheet alt="Breathe It In">
+			<description>After taking Necrotic or Poison damage, gain that much Temporary HP. Immune to Poisoned. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: Medicinal Master" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_WIZARD_PLAGUE_DOCTOR_MEDICINAL_MASTER">
+		<description>
+			<p>Good Medicine restores 2d8 more Hit Points. When Bad Medicine deals Acid damage, it deals 2d8 more, and targets have Disadvantage on the save.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 104</i></p>
+		</description>
+		<sheet display="false" />
+	</element>
+</elements>

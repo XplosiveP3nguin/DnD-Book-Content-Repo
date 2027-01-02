@@ -1,0 +1,291 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Lich Transformation</name>
+		<description>Personal-use Aurora content for Grim Hollow: The Player’s Guide (2024 Rules). Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Undead Form" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_LICH_UNDEAD_FORM">
+		<supports>GHPG24 Lich Granted Boon</supports>
+		<description>
+			<p>You are also Undead, and can’t be left out of Turn Undead. You don’t age, and need no air, food, drink, or sleep.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 151</i></p>
+		</description>
+		<sheet>
+			<description>You are also Undead. You don’t age, breathe, eat, drink, or sleep. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Lich Magica" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_LICH_LICH_MAGICA">
+		<supports>GHPG24 Lich Boon, GHPG24 Lich Boon 1</supports>
+		<description>
+			<p>As a Bonus Action, you spend your soul vessel’s charge on one of these:</p>
+			<ul><li>Regain a spell slot of your Transformation Stage or lower.</li><li>The next save against one of your spells before the end of your next turn has Disadvantage.</li><li>Your next spell before the end of your next turn deals an extra 1d6 Necrotic damage per Transformation Stage to one creature it damages.</li><li>Your next spell before the end of your next turn restores an extra 1d6 Hit Points per Transformation Stage.</li></ul>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 151</i></p>
+		</description>
+		<sheet action="Bonus Action">
+			<description>Spend your vessel’s charge: regain a slot (level {{transformation:stage}} or lower), give Disadvantage on the next save against your spell, or add {{transformation:stage}}d6 Necrotic damage or healing to your next spell. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Memori Lichdom" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_LICH_MEMORI_LICHDOM">
+		<supports>GHPG24 Lich Boon, GHPG24 Lich Boon 1</supports>
+		<description>
+			<p>While your soul vessel is charged, your weapon attacks and Unarmed Strikes:</p>
+			<ul><li>Count as magical.</li><li>Have Advantage when made as a Reaction.</li><li>Let you, after dealing damage, use a Bonus Action that turn to spend and roll a Hit Die and deal that much Necrotic damage to one target.</li></ul>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 151</i></p>
+		</description>
+		<sheet action="Bonus Action">
+			<description>While your vessel is charged: after dealing weapon or Unarmed Strike damage, spend a Hit Die to deal its roll as Necrotic damage. Reaction attacks have Advantage. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Soul Vessel (Flaw)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_LICH_SOUL_VESSEL_FLAW">
+		<supports>GHPG24 Lich Flaw</supports>
+		<description>
+			<p>Your soul is in an object no larger than 1 cubic foot: AC 18, Hit Points 10 × your character level, Immunity to Poison, Psychic, and nonmagical Bludgeoning, Piercing, and Slashing damage, and Resistance to Cold, Fire, Lightning, Necrotic, Thunder, and magical Bludgeoning, Piercing, and Slashing damage.</p>
+			<p class="indent"><b><i>Charging.</i></b> It is charged while it holds a soul, one at a time, from a creature whose CR is at least half your character level. Holding the vessel, you take a Magic action within 1 minute of the creature’s death, or a Reaction to it, with the body within 60 feet. You can do this twice per Transformation Stage per Long Rest. The creature can’t be revived until its soul is released.</p>
+			<p class="indent"><b><i>Losing It.</i></b> At 0 Hit Points, it is destroyed. You make another over a Long Rest. Without one, you gain none of its benefits, and have Disadvantage on your first D20 Test after each Short or Long Rest.</p>
+			<p class="indent"><b><i>Death.</i></b> If you are killed with a charged vessel on the same plane, the charge is spent and you return to life as by <i>Resurrection</i> within 5 feet of it after 1 day. If it isn’t charged, this takes 7 days.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 151</i></p>
+		</description>
+		<sheet usage="{{soul vessel:uses}}/Long Rest">
+			<description>Capture a soul (CR at least half your level) within 60 ft. to charge your vessel (AC 18, HP 10 × your level). If you die, you return near it after 1 day if charged, 7 if not. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<stat name="soul vessel:uses" value="transformation:stage" bonus="base" />
+			<stat name="soul vessel:uses" value="transformation:stage" />
+		</rules>
+	</element>
+
+	<element name="Stage 1" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_LICH_STAGE_1">
+		<supports>GHPG24 Lich Stage</supports>
+		<description>
+			<p>Lich, Stage 1.</p>
+			<div element="ID_GHPG24_TRANSFORMATION_LICH_UNDEAD_FORM" />
+			<div element="ID_GHPG24_TRANSFORMATION_LICH_SOUL_VESSEL_FLAW" />
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 151</i></p>
+		</description>
+		<rules>
+			<stat name="transformation:dc" value="8" bonus="base" />
+			<stat name="transformation:dc" value="proficiency" />
+			<stat name="transformation:uses" value="proficiency" bonus="base" />
+			<stat name="transformation:stage" value="1" />
+			<stat name="transformation:dc" value="1" />
+			<stat name="transformation:uses" value="1" />
+			<grant type="Racial Trait" id="ID_GHPG24_TRANSFORMATION_LICH_UNDEAD_FORM" />
+			<grant type="Racial Trait" id="ID_GHPG24_TRANSFORMATION_LICH_SOUL_VESSEL_FLAW" />
+			<select type="Racial Trait" name="Stage 1 Boon (Lich)" supports="GHPG24 Lich Boon 1" />
+		</rules>
+	</element>
+
+	<element name="Acolyte of Undeath" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_LICH_ACOLYTE_OF_UNDEATH">
+		<supports>GHPG24 Lich Boon, GHPG24 Lich Boon 2</supports>
+		<description>
+			<p>When you reduce a Humanoid to 0 Hit Points and it dies, you can take a Reaction to turn it into a Zombie under your control. You can have three. They act on their own Initiative and follow your verbal commands.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 152</i></p>
+		</description>
+		<sheet action="Reaction">
+			<description>A Humanoid you kill becomes a Zombie under your control (three at most). [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Binding Curse" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_LICH_BINDING_CURSE">
+		<supports>GHPG24 Lich Boon, GHPG24 Lich Boon 2</supports>
+		<description>
+			<p>As a Bonus Action, a creature within 30 feet that can see you must succeed on a Charisma save (DC 12 plus your Transformation Stage), or for 1 minute it can’t move more than 30 feet from you, and your weapon attacks and Unarmed Strikes deal it an extra 2d6 Necrotic damage. Three times per Short or Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 152</i></p>
+		</description>
+		<sheet action="Bonus Action" usage="3/Short Rest">
+			<description>A creature within 30 ft.: DC 12 + {{transformation:stage}} Cha save, or for 1 minute it can’t move over 30 ft. from you and your attacks deal it +2d6 Necrotic damage. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Corrupting Magic" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_LICH_CORRUPTING_MAGIC">
+		<supports>GHPG24 Lich Boon, GHPG24 Lich Boon 2</supports>
+		<description>
+			<p>When you kill a creature with a spell, other than a Construct, an Undead, or one without a soul, choose one effect:</p>
+			<ul><li><b><i>Life Force.</i></b> You regain 1d6 Hit Points per Transformation Stage.</li><li><b><i>Poison.</i></b> A creature within 10 feet of it takes 1d6 Poison damage per Transformation Stage.</li><li><b><i>Exhaustion.</i></b> A creature within 10 feet of it gains one Exhaustion level, one at most from this.</li></ul>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 152</i></p>
+		</description>
+		<sheet>
+			<description>When your spell kills a creature with a soul: regain {{transformation:stage}}d6 HP, or a creature within 10 ft. of it takes {{transformation:stage}}d6 Poison damage or gains 1 Exhaustion. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Hideous Appearance (Flaw)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_LICH_HIDEOUS_APPEARANCE_FLAW">
+		<supports>GHPG24 Lich Flaw</supports>
+		<description>
+			<p>You are withered, sunken-eyed, and smell of death. You can take on your old appearance, but stress can reveal you: becoming Bloodied, concentrating on a spell, falling Unconscious, entering hallowed ground, or choosing to. The GM can then call for a Constitution save (DC 13 at Stage 2, 16 at Stage 3, 20 at Stage 4). On a failure, your true form shows. Non-evil creatures that see it turn Hostile unless the GM decides otherwise.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 152</i></p>
+		</description>
+		<sheet>
+			<description>You can disguise your true form. Under stress, a Con save (DC 13, 16, or 20 by stage) or it shows, and non-evil creatures turn Hostile. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Stage 2" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_LICH_STAGE_2">
+		<supports>GHPG24 Lich Stage</supports>
+		<description>
+			<p>Lich, Stage 2. You also have everything from the stages before it.</p>
+			<div element="ID_GHPG24_TRANSFORMATION_LICH_HIDEOUS_APPEARANCE_FLAW" />
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 152</i></p>
+		</description>
+		<rules>
+			<grant type="Racial Trait" id="ID_GHPG24_TRANSFORMATION_LICH_STAGE_1" />
+			<stat name="transformation:stage" value="1" />
+			<stat name="transformation:dc" value="1" />
+			<stat name="transformation:uses" value="1" />
+			<grant type="Racial Trait" id="ID_GHPG24_TRANSFORMATION_LICH_HIDEOUS_APPEARANCE_FLAW" />
+			<select type="Racial Trait" name="Stage 2 Boon (Lich)" supports="GHPG24 Lich Boon 2" />
+		</rules>
+	</element>
+
+	<element name="Eldritch Concentration" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_LICH_ELDRITCH_CONCENTRATION">
+		<supports>GHPG24 Lich Boon, GHPG24 Lich Boon 3</supports>
+		<description>
+			<p>When you cast a Concentration spell while concentrating on another, you can spend your vessel’s charge to keep both and gain 1 Exhaustion level. Casting a third, or losing Concentration, ends both. Once per Short or Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 152</i></p>
+		</description>
+		<sheet usage="1/Short Rest">
+			<description>Spend your vessel’s charge to concentrate on two spells, gaining 1 Exhaustion. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Master of Undeath" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_LICH_MASTER_OF_UNDEATH">
+		<supports>GHPG24 Lich Boon, GHPG24 Lich Boon 3</supports>
+		<requirements>ID_GHPG24_TRANSFORMATION_LICH_ACOLYTE_OF_UNDEATH</requirements>
+		<description>
+			<p><b><i>Prerequisite.</i></b> Acolyte of Undeath</p>
+			<p class="indent">Undead you control through this transformation have Advantage on attack rolls within 5 feet of you. When one drops to 0 Hit Points, except by Radiant damage, you can take a Reaction and spend your vessel’s charge to leave it at 1. It can then move its full Speed and take the Attack action with Advantage.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 152</i></p>
+		</description>
+		<sheet action="Reaction">
+			<description>Spend your vessel’s charge: your Undead drops to 1 HP instead of 0, moves, and attacks with Advantage. Your Undead within 5 ft. have Advantage on attacks. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Unholy Healing" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_LICH_UNHOLY_HEALING">
+		<supports>GHPG24 Lich Boon, GHPG24 Lich Boon 3</supports>
+		<description>
+			<p>While your vessel is charged, you can take a Magic action to regain 10 Hit Points at the start of each of your turns for 1 minute. The charge stays. Three times per Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 152</i></p>
+		</description>
+		<sheet action="Action" usage="3/Long Rest">
+			<description>With a charged vessel, regain 10 HP at the start of each of your turns for 1 minute. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Necromantic Dystrophia (Flaw)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_LICH_NECROMANTIC_DYSTROPHIA_FLAW">
+		<supports>GHPG24 Lich Flaw</supports>
+		<description>
+			<p>While your soul vessel isn’t charged, you can’t Dash, Dodge, Disengage, or take Reactions, you have Disadvantage on Constitution saves, and you can’t disguise your Hideous Appearance.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 152</i></p>
+		</description>
+		<sheet>
+			<description>While your soul vessel isn’t charged, you can’t Dash, Dodge, Disengage, or take Reactions, you have Disadvantage on Constitution saves, and you can’t disguise your Hideous Appearance. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Stage 3" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_LICH_STAGE_3">
+		<supports>GHPG24 Lich Stage</supports>
+		<description>
+			<p>Lich, Stage 3. You also have everything from the stages before it.</p>
+			<div element="ID_GHPG24_TRANSFORMATION_LICH_NECROMANTIC_DYSTROPHIA_FLAW" />
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 152</i></p>
+		</description>
+		<rules>
+			<grant type="Racial Trait" id="ID_GHPG24_TRANSFORMATION_LICH_STAGE_2" />
+			<stat name="transformation:stage" value="1" />
+			<stat name="transformation:dc" value="1" />
+			<stat name="transformation:uses" value="1" />
+			<grant type="Racial Trait" id="ID_GHPG24_TRANSFORMATION_LICH_NECROMANTIC_DYSTROPHIA_FLAW" />
+			<select type="Racial Trait" name="Stage 3 Boon (Lich)" supports="GHPG24 Lich Boon 3" />
+		</rules>
+	</element>
+
+	<element name="Eldritch Omniscience" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_LICH_ELDRITCH_OMNISCIENCE">
+		<supports>GHPG24 Lich Boon, GHPG24 Lich Boon 4</supports>
+		<description>
+			<p>You can know and prepare 4 more spells. After each Short or Long Rest, you gain 1 extra spell slot of any level you choose. When your spell kills a creature, you can draw its soul into your vessel without an action.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 153</i></p>
+		</description>
+		<sheet>
+			<description>4 more spells known and prepared. One extra slot of any level after each rest. Souls of creatures your spells kill enter your vessel without an action. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Lord of Undeath" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_LICH_LORD_OF_UNDEATH">
+		<supports>GHPG24 Lich Boon, GHPG24 Lich Boon 4</supports>
+		<requirements>ID_GHPG24_TRANSFORMATION_LICH_MASTER_OF_UNDEATH</requirements>
+		<description>
+			<p><b><i>Prerequisite.</i></b> Master of Undeath</p>
+			<p class="indent">Acolyte of Undeath can create a Ghoul instead of a Zombie.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 153</i></p>
+		</description>
+		<sheet>
+			<description>Acolyte of Undeath can create Ghouls. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Soul-Shattering Attack" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_LICH_SOUL_SHATTERING_ATTACK">
+		<supports>GHPG24 Lich Boon, GHPG24 Lich Boon 4</supports>
+		<description>
+			<p>After you make a weapon attack or Unarmed Strike, you can spend your vessel’s charge to add the CR of the soul in it to the attack and damage rolls. If the creature dies, that soul recharges the vessel. You can do this 4 plus your Proficiency Bonus times per Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 153</i></p>
+		</description>
+		<sheet usage="{{soul shattering:uses}}/Long Rest">
+			<description>Spend your vessel’s charge to add its soul’s CR to an attack and its damage. A kill recharges it. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<stat name="soul shattering:uses" value="4" bonus="base" />
+			<stat name="soul shattering:uses" value="proficiency" />
+		</rules>
+	</element>
+
+	<element name="Weight of the Ages (Flaw)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_LICH_WEIGHT_OF_THE_AGES_FLAW">
+		<supports>GHPG24 Lich Flaw</supports>
+		<description>
+			<p>If your soul vessel drops to 0 Hit Points, you die at once, crumble to dust, and your soul is lost.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 153</i></p>
+		</description>
+		<sheet>
+			<description>If your soul vessel drops to 0 Hit Points, you die at once, crumble to dust, and your soul is lost. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Stage 4" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_LICH_STAGE_4">
+		<supports>GHPG24 Lich Stage</supports>
+		<description>
+			<p>Lich, Stage 4. You also have everything from the stages before it.</p>
+			<div element="ID_GHPG24_TRANSFORMATION_LICH_WEIGHT_OF_THE_AGES_FLAW" />
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 153</i></p>
+		</description>
+		<rules>
+			<grant type="Racial Trait" id="ID_GHPG24_TRANSFORMATION_LICH_STAGE_3" />
+			<stat name="transformation:stage" value="1" />
+			<stat name="transformation:dc" value="1" />
+			<stat name="transformation:uses" value="1" />
+			<grant type="Racial Trait" id="ID_GHPG24_TRANSFORMATION_LICH_WEIGHT_OF_THE_AGES_FLAW" />
+			<select type="Racial Trait" name="Stage 4 Boon (Lich)" supports="GHPG24 Lich Boon 4" />
+		</rules>
+	</element>
+
+	<element name="Lich Transformation" type="Item" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ITEM_LICH_TRANSFORMATION">
+		<description>
+			<p><i>Equip this item to become one, and choose your stage. It stays hidden from the inventory on the character sheet.</i></p>
+			<p class="indent">Your GM decides when a transformation starts and when you reach a new stage, tied to an event in the story. As a guide: Stage 1 at character levels 1–4, Stage 2 at 5–10, Stage 3 at 11–16, and Stage 4 at 17–20.</p>
+			<table><thead><tr><td>Stage</td><td>Boons</td><td>Flaw</td></tr></thead><tr><td>1</td><td>Undead Form; choose 1 of Lich Magica, Memori Lichdom</td><td>Soul Vessel</td></tr><tr><td>2</td><td>choose 1 of Acolyte of Undeath, Binding Curse, Corrupting Magic</td><td>Hideous Appearance</td></tr><tr><td>3</td><td>choose 1 of Eldritch Concentration, Master of Undeath, Unholy Healing</td><td>Necromantic Dystrophia</td></tr><tr><td>4</td><td>choose 1 of Eldritch Omniscience, Lord of Undeath, Soul-Shattering Attack</td><td>Weight of the Ages</td></tr></table>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 151</i></p>
+		</description>
+		<setters>
+			<set name="keywords">Grim Hollow, transformation, lich</set>
+			<set name="category">Additional Feature</set>
+			<set name="slot">misc</set>
+			<set name="inventory-hidden">true</set>
+		</setters>
+		<rules>
+			<select type="Racial Trait" name="Transformation Stage (Lich)" supports="GHPG24 Lich Stage" />
+		</rules>
+	</element>
+</elements>

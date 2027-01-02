@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>College of Shadow</name>
+		<description>Personal-use Aurora content for Book of Ebon Tides. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="College of Shadow" type="Archetype" source="Book of Ebon Tides" id="ID_BET_ARCHETYPE_BARD_COLLEGE_OF_SHADOW">
+		<supports>Bard College</supports>
+		<description>
+			<p class="flavor">The dark frightens everyone. You have learned to play to that.</p>
+			<div element="ID_BET_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_SHADOW_DANCING_SHADOWS" />
+			<div element="ID_BET_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_SHADOW_FEAR_OF_THE_DARK" />
+			<div element="ID_BET_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_SHADOW_SHADE_STEP" />
+			<div element="ID_BET_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_SHADOW_NIGHT_MUSIC" />
+			<p><i>Source: Book of Ebon Tides, p. 43</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_BET_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_SHADOW_DANCING_SHADOWS" level="3" />
+			<grant type="Archetype Feature" id="ID_BET_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_SHADOW_FEAR_OF_THE_DARK" level="3" />
+			<grant type="Archetype Feature" id="ID_BET_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_SHADOW_SHADE_STEP" level="6" />
+			<grant type="Archetype Feature" id="ID_BET_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_SHADOW_NIGHT_MUSIC" level="14" />
+		</rules>
+	</element>
+
+	<element name="Dancing Shadows" type="Archetype Feature" source="Book of Ebon Tides" id="ID_BET_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_SHADOW_DANCING_SHADOWS">
+		<description>
+			<p>As a bonus action, you expend a Bardic Inspiration to fill a 20-foot-radius sphere around you with shifting shadows for 1 minute, or until you are incapacitated or die. It moves with you and spreads around corners. You and your allies inside have half cover. Creatures outside have disadvantage on Perception checks to notice anything inside, even with darkvision, unless they don’t rely on sight. It dispels light from spells of 2nd level or lower that it overlaps.</p>
+			<p><i>Source: Book of Ebon Tides, p. 43</i></p>
+		</description>
+		<sheet action="Bonus Action" usage="1 Bardic Inspiration">
+			<description>20-ft.-radius shadows around you for 1 minute: half cover for you and allies inside, and disadvantage on Perception checks from outside. [BET]</description>
+		</sheet>
+	</element>
+
+	<element name="Fear of the Dark" type="Archetype Feature" source="Book of Ebon Tides" id="ID_BET_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_SHADOW_FEAR_OF_THE_DARK">
+		<description>
+			<p>In dim light or darkness, you and allies who can see you have advantage against fear effects, and hostile creatures that can see you have disadvantage against them.</p>
+			<p><i>Source: Book of Ebon Tides, p. 43</i></p>
+		</description>
+		<sheet>
+			<description>In dim light or darkness: you and allies who see you have advantage against fear effects. Hostile creatures that see you have disadvantage. [BET]</description>
+		</sheet>
+	</element>
+
+	<element name="Shade Step" type="Archetype Feature" source="Book of Ebon Tides" id="ID_BET_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_SHADOW_SHADE_STEP">
+		<description>
+			<p>Right after a creature adds one of your Bardic Inspiration dice to a check, attack roll, or save, it can teleport up to 30 feet to a space it can see. This doesn’t provoke opportunity attacks.</p>
+			<p><i>Source: Book of Ebon Tides, p. 43</i></p>
+		</description>
+		<sheet>
+			<description>After using your Bardic Inspiration die, a creature can teleport up to 30 ft. to a space it can see. [BET]</description>
+		</sheet>
+	</element>
+
+	<element name="Night Music" type="Archetype Feature" source="Book of Ebon Tides" id="ID_BET_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_SHADOW_NIGHT_MUSIC">
+		<description>
+			<p>When you cast a spell, you can use your reaction to target a number of creatures within 60 feet up to your Charisma modifier (minimum 1) that saw and heard you cast it. Each must succeed on a Charisma save against your spell save DC or be frightened for 1 minute, repeating the save at the end of each of its turns. You can do this once per short or long rest.</p>
+			<p><i>Source: Book of Ebon Tides, p. 43</i></p>
+		</description>
+		<sheet action="Reaction" usage="1/Short Rest">
+			<description>When you cast a spell, up to {{charisma:modifier}} (minimum 1) creatures within 60 ft. that saw and heard it: Charisma save vs. your spell save DC or frightened for 1 minute. [BET]</description>
+		</sheet>
+	</element>
+</elements>

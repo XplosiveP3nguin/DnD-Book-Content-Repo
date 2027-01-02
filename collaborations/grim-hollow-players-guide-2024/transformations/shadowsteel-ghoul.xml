@@ -1,0 +1,331 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Shadowsteel Ghoul Transformation</name>
+		<description>Personal-use Aurora content for Grim Hollow: The Player’s Guide (2024 Rules). Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Shadowsteel Curser" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_SHADOWSTEEL_GHOUL_SHADOWSTEEL_CURSER">
+		<supports>GHPG24 Shadowsteel Ghoul Boon, GHPG24 Shadowsteel Ghoul Boon 1</supports>
+		<description>
+			<p>You gain the Shadowsteel Adept feat if you don’t have it. Your Shadowsteel curses take half the time to cast, and their save DC increases by 1.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 171</i></p>
+		</description>
+		<sheet>
+			<description>Shadowsteel curses: half the casting time, +1 save DC. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<grant type="Feat" id="ID_GHPG24_FEAT_SHADOWSTEEL_ADEPT" />
+		</rules>
+	</element>
+
+	<element name="Shadowsteel Weapon" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_SHADOWSTEEL_GHOUL_SHADOWSTEEL_WEAPON">
+		<supports>GHPG24 Shadowsteel Ghoul Boon, GHPG24 Shadowsteel Ghoul Boon 1</supports>
+		<description>
+			<p>During a Long Rest, you imbue a Melee weapon within reach. It counts as magical. When you reduce a creature to 0 Hit Points with it, you gain 1d8 Temporary Hit Points for 1 hour. You can imbue another, which ends this on the first.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 171</i></p>
+		</description>
+		<sheet>
+			<description>When your Shadowsteel weapon reduces a creature to 0 HP, gain 1d8 Temporary HP for 1 hour. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Debilitating Magic (Flaw)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_SHADOWSTEEL_GHOUL_DEBILITATING_MAGIC_FLAW">
+		<supports>GHPG24 Shadowsteel Ghoul Flaw</supports>
+		<description>
+			<p>Choose one ability score. It is reduced by 2.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 171</i></p>
+		</description>
+		<sheet>
+			<description>Choose one ability score. It is reduced by 2. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<select type="Racial Trait" name="Debilitating Magic" supports="GHPG24 Debilitating Magic" />
+		</rules>
+	</element>
+
+	<element name="Stage 1" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_SHADOWSTEEL_GHOUL_STAGE_1">
+		<supports>GHPG24 Shadowsteel Ghoul Stage</supports>
+		<description>
+			<p>Shadowsteel Ghoul, Stage 1.</p>
+			<div element="ID_GHPG24_TRANSFORMATION_SHADOWSTEEL_GHOUL_DEBILITATING_MAGIC_FLAW" />
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 171</i></p>
+		</description>
+		<rules>
+			<stat name="transformation:dc" value="8" bonus="base" />
+			<stat name="transformation:dc" value="proficiency" />
+			<stat name="transformation:uses" value="proficiency" bonus="base" />
+			<stat name="transformation:stage" value="1" />
+			<stat name="transformation:dc" value="1" />
+			<stat name="transformation:uses" value="1" />
+			<grant type="Racial Trait" id="ID_GHPG24_TRANSFORMATION_SHADOWSTEEL_GHOUL_DEBILITATING_MAGIC_FLAW" />
+			<select type="Racial Trait" name="Stage 1 Boon (Shadowsteel Ghoul)" supports="GHPG24 Shadowsteel Ghoul Boon 1" />
+		</rules>
+	</element>
+
+	<element name="Magic Resistance" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_SHADOWSTEEL_GHOUL_MAGIC_RESISTANCE">
+		<supports>GHPG24 Shadowsteel Ghoul Boon, GHPG24 Shadowsteel Ghoul Boon 2</supports>
+		<description>
+			<p>You have Advantage on saves against spells.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 171</i></p>
+		</description>
+		<sheet>
+			<description>Advantage on saves against spells. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Shadowsteel Absorption" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_SHADOWSTEEL_GHOUL_SHADOWSTEEL_ABSORPTION">
+		<supports>GHPG24 Shadowsteel Ghoul Boon, GHPG24 Shadowsteel Ghoul Boon 2</supports>
+		<description>
+			<p>Without armor, you have +1 to AC.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 171</i></p>
+		</description>
+		<rules>
+			<stat name="ac:misc" value="1" equipped="[armor:none]" />
+		</rules>
+	</element>
+
+	<element name="Shadowsteel Caster" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_SHADOWSTEEL_GHOUL_SHADOWSTEEL_CASTER">
+		<supports>GHPG24 Shadowsteel Ghoul Boon, GHPG24 Shadowsteel Ghoul Boon 2</supports>
+		<requirements>ID_GHPG24_TRANSFORMATION_SHADOWSTEEL_GHOUL_SHADOWSTEEL_CURSER</requirements>
+		<description>
+			<p><b><i>Prerequisite.</i></b> Shadowsteel Curser</p>
+			<p class="indent">You gain the Shadowsteel Master feat if you don’t have it. When you cast a spell with a slot and a Shadowsteel component, you can spend a Hit Die to regain the slot, up to a level of twice your Transformation Stage. You can do this a number of times equal to your spellcasting ability modifier per Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 171</i></p>
+		</description>
+		<sheet>
+			<description>Spend a Hit Die to regain a slot used with a Shadowsteel component (level up to 2 × your stage), a number of times equal to your spellcasting modifier per Long Rest. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<grant type="Feat" id="ID_GHPG24_FEAT_SHADOWSTEEL_MASTER" />
+		</rules>
+	</element>
+
+	<element name="Shadowsteel Weapon Master" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_SHADOWSTEEL_GHOUL_SHADOWSTEEL_WEAPON_MASTER">
+		<supports>GHPG24 Shadowsteel Ghoul Boon, GHPG24 Shadowsteel Ghoul Boon 2</supports>
+		<requirements>ID_GHPG24_TRANSFORMATION_SHADOWSTEEL_GHOUL_SHADOWSTEEL_WEAPON</requirements>
+		<description>
+			<p><b><i>Prerequisite.</i></b> Shadowsteel Weapon</p>
+			<p class="indent">Your Shadowsteel weapon has +4 to damage rolls.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 171</i></p>
+		</description>
+		<sheet>
+			<description>+4 damage with your Shadowsteel weapon. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Friendless (Flaw)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_SHADOWSTEEL_GHOUL_FRIENDLESS_FLAW">
+		<supports>GHPG24 Shadowsteel Ghoul Flaw</supports>
+		<description>
+			<p>Humanoids and Beasts can’t count you as an ally, no living creature can be Friendly toward you, and you have Disadvantage on Charisma checks.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 171</i></p>
+		</description>
+		<sheet>
+			<description>Humanoids and Beasts can’t count you as an ally, no living creature can be Friendly toward you, and you have Disadvantage on Charisma checks. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Stage 2" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_SHADOWSTEEL_GHOUL_STAGE_2">
+		<supports>GHPG24 Shadowsteel Ghoul Stage</supports>
+		<description>
+			<p>Shadowsteel Ghoul, Stage 2. You also have everything from the stages before it.</p>
+			<div element="ID_GHPG24_TRANSFORMATION_SHADOWSTEEL_GHOUL_FRIENDLESS_FLAW" />
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 171</i></p>
+		</description>
+		<rules>
+			<grant type="Racial Trait" id="ID_GHPG24_TRANSFORMATION_SHADOWSTEEL_GHOUL_STAGE_1" />
+			<stat name="transformation:stage" value="1" />
+			<stat name="transformation:dc" value="1" />
+			<stat name="transformation:uses" value="1" />
+			<grant type="Racial Trait" id="ID_GHPG24_TRANSFORMATION_SHADOWSTEEL_GHOUL_FRIENDLESS_FLAW" />
+			<select type="Racial Trait" name="Stage 2 Boon (Shadowsteel Ghoul)" supports="GHPG24 Shadowsteel Ghoul Boon 2" number="2" />
+		</rules>
+	</element>
+
+	<element name="Cursed Claw" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_SHADOWSTEEL_GHOUL_CURSED_CLAW">
+		<supports>GHPG24 Shadowsteel Ghoul Granted Boon</supports>
+		<description>
+			<p>You gain a Claw attack using Strength or Dexterity that deals 2d6 plus that modifier. You can use it twice with an Attack action, or once as a Bonus Action. A creature hit must succeed on a Constitution save (DC 8 plus your Constitution modifier plus your Proficiency Bonus) or suffer a random Shadowsteel curse at Stage 1, unless it already has one.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 172</i></p>
+		</description>
+		<sheet action="Bonus Action">
+			<description>Claw: 2d6 + Str or Dex; twice with the Attack action or once as a Bonus Action. DC {{cursed claw:dc}} Con save or a random Shadowsteel curse (Stage 1). [GHPG24]</description>
+		</sheet>
+		<rules>
+			<stat name="cursed claw:dc" value="8" bonus="base" />
+			<stat name="cursed claw:dc" value="proficiency" bonus="proficiency" />
+			<stat name="cursed claw:dc" value="constitution:modifier" bonus="ability" />
+		</rules>
+	</element>
+
+	<element name="Healing Resistance (Flaw)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_SHADOWSTEEL_GHOUL_HEALING_RESISTANCE_FLAW">
+		<supports>GHPG24 Shadowsteel Ghoul Flaw</supports>
+		<description>
+			<p>Whenever you regain Hit Points, you regain half as many, except at the end of a Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 172</i></p>
+		</description>
+		<sheet>
+			<description>Whenever you regain Hit Points, you regain half as many, except at the end of a Long Rest. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Stage 3" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_SHADOWSTEEL_GHOUL_STAGE_3">
+		<supports>GHPG24 Shadowsteel Ghoul Stage</supports>
+		<description>
+			<p>Shadowsteel Ghoul, Stage 3. You also have everything from the stages before it.</p>
+			<div element="ID_GHPG24_TRANSFORMATION_SHADOWSTEEL_GHOUL_CURSED_CLAW" />
+			<div element="ID_GHPG24_TRANSFORMATION_SHADOWSTEEL_GHOUL_HEALING_RESISTANCE_FLAW" />
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 172</i></p>
+		</description>
+		<rules>
+			<grant type="Racial Trait" id="ID_GHPG24_TRANSFORMATION_SHADOWSTEEL_GHOUL_STAGE_2" />
+			<stat name="transformation:stage" value="1" />
+			<stat name="transformation:dc" value="1" />
+			<stat name="transformation:uses" value="1" />
+			<grant type="Racial Trait" id="ID_GHPG24_TRANSFORMATION_SHADOWSTEEL_GHOUL_CURSED_CLAW" />
+			<grant type="Racial Trait" id="ID_GHPG24_TRANSFORMATION_SHADOWSTEEL_GHOUL_HEALING_RESISTANCE_FLAW" />
+		</rules>
+	</element>
+
+	<element name="Shadowsteel Arcane Vessel" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_SHADOWSTEEL_GHOUL_SHADOWSTEEL_ARCANE_VESSEL">
+		<supports>GHPG24 Shadowsteel Ghoul Boon, GHPG24 Shadowsteel Ghoul Boon 4</supports>
+		<requirements>ID_GHPG24_TRANSFORMATION_SHADOWSTEEL_GHOUL_SHADOWSTEEL_CASTER</requirements>
+		<description>
+			<p><b><i>Prerequisite.</i></b> Shadowsteel Caster</p>
+			<p class="indent">When you cast a spell with a slot, one target within 60 feet has Disadvantage on its save, or you have Advantage on the spell attack roll. You can do this a number of times equal to your Proficiency Bonus per Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 172</i></p>
+		</description>
+		<sheet usage="{{proficiency}}/Long Rest">
+			<description>A spell cast with a slot: one target within 60 ft. has Disadvantage on the save, or you have Advantage on the attack roll. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Shadowsteel Fury" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_SHADOWSTEEL_GHOUL_SHADOWSTEEL_FURY">
+		<supports>GHPG24 Shadowsteel Ghoul Boon, GHPG24 Shadowsteel Ghoul Boon 4</supports>
+		<description>
+			<p>When you use the Attack action with your Shadowsteel weapon or Cursed Claw, you can attack once more with it as a Bonus Action. On a hit, the target must succeed on a Constitution save (DC 8 plus the ability modifier used plus your Transformation Stage) or gain 1 Exhaustion level.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 172</i></p>
+		</description>
+		<sheet action="Bonus Action">
+			<description>After attacking with your Shadowsteel weapon or Claw, attack again. On a hit: Con save (DC 8 + the modifier used + {{transformation:stage}}) or 1 Exhaustion. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Shadowsteel Explosion (Flaw)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_SHADOWSTEEL_GHOUL_SHADOWSTEEL_EXPLOSION_FLAW">
+		<supports>GHPG24 Shadowsteel Ghoul Flaw</supports>
+		<description>
+			<p>The first time you are Bloodied or reduced to 0 Hit Points after a Short or Long Rest, all living creatures within 60 feet make a DC 20 Constitution save. On a failure, a creature takes 4d10 Force damage and is Stunned until the end of its next turn. On a success, it takes half the damage only.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 172</i></p>
+		</description>
+		<sheet>
+			<description>The first time you are Bloodied or reduced to 0 Hit Points after a Short or Long Rest, all living creatures within 60 feet make a DC 20 Constitution save. On a failure, a creature takes 4d10 Force damage and is Stunned until the end of its next turn. On a success, it takes half the damage only. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Stage 4" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_SHADOWSTEEL_GHOUL_STAGE_4">
+		<supports>GHPG24 Shadowsteel Ghoul Stage</supports>
+		<description>
+			<p>Shadowsteel Ghoul, Stage 4. You also have everything from the stages before it.</p>
+			<div element="ID_GHPG24_TRANSFORMATION_SHADOWSTEEL_GHOUL_SHADOWSTEEL_EXPLOSION_FLAW" />
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 172</i></p>
+		</description>
+		<rules>
+			<grant type="Racial Trait" id="ID_GHPG24_TRANSFORMATION_SHADOWSTEEL_GHOUL_STAGE_3" />
+			<stat name="transformation:stage" value="1" />
+			<stat name="transformation:dc" value="1" />
+			<stat name="transformation:uses" value="1" />
+			<grant type="Racial Trait" id="ID_GHPG24_TRANSFORMATION_SHADOWSTEEL_GHOUL_SHADOWSTEEL_EXPLOSION_FLAW" />
+			<select type="Racial Trait" name="Stage 4 Boon (Shadowsteel Ghoul)" supports="GHPG24 Shadowsteel Ghoul Boon 4" />
+		</rules>
+	</element>
+
+	<element name="Shadowsteel Ghoul Transformation" type="Item" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ITEM_SHADOWSTEEL_GHOUL_TRANSFORMATION">
+		<description>
+			<p><i>Equip this item to become one, and choose your stage. It stays hidden from the inventory on the character sheet.</i></p>
+			<p class="indent">Your GM decides when a transformation starts and when you reach a new stage, tied to an event in the story. As a guide: Stage 1 at character levels 1–4, Stage 2 at 5–10, Stage 3 at 11–16, and Stage 4 at 17–20.</p>
+			<table><thead><tr><td>Stage</td><td>Boons</td><td>Flaw</td></tr></thead><tr><td>1</td><td>choose 1 of Shadowsteel Curser, Shadowsteel Weapon</td><td>Debilitating Magic</td></tr><tr><td>2</td><td>choose 2 of Magic Resistance, Shadowsteel Absorption, Shadowsteel Caster, Shadowsteel Weapon Master</td><td>Friendless</td></tr><tr><td>3</td><td>Cursed Claw</td><td>Healing Resistance</td></tr><tr><td>4</td><td>choose 1 of Shadowsteel Arcane Vessel, Shadowsteel Fury</td><td>Shadowsteel Explosion</td></tr></table>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 171</i></p>
+		</description>
+		<setters>
+			<set name="keywords">Grim Hollow, transformation, shadowsteel ghoul</set>
+			<set name="category">Additional Feature</set>
+			<set name="slot">misc</set>
+			<set name="inventory-hidden">true</set>
+		</setters>
+		<rules>
+			<select type="Racial Trait" name="Transformation Stage (Shadowsteel Ghoul)" supports="GHPG24 Shadowsteel Ghoul Stage" />
+		</rules>
+	</element>
+
+	<element name="Strength –2" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_SHADOWSTEEL_GHOUL_MINUS_STRENGTH">
+		<supports>GHPG24 Debilitating Magic</supports>
+		<compendium display="false" />
+		<description>
+			<p>Your Strength is reduced by 2.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 171</i></p>
+		</description>
+		<rules>
+			<stat name="strength" value="-2" />
+		</rules>
+	</element>
+
+	<element name="Dexterity –2" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_SHADOWSTEEL_GHOUL_MINUS_DEXTERITY">
+		<supports>GHPG24 Debilitating Magic</supports>
+		<compendium display="false" />
+		<description>
+			<p>Your Dexterity is reduced by 2.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 171</i></p>
+		</description>
+		<rules>
+			<stat name="dexterity" value="-2" />
+		</rules>
+	</element>
+
+	<element name="Constitution –2" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_SHADOWSTEEL_GHOUL_MINUS_CONSTITUTION">
+		<supports>GHPG24 Debilitating Magic</supports>
+		<compendium display="false" />
+		<description>
+			<p>Your Constitution is reduced by 2.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 171</i></p>
+		</description>
+		<rules>
+			<stat name="constitution" value="-2" />
+		</rules>
+	</element>
+
+	<element name="Intelligence –2" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_SHADOWSTEEL_GHOUL_MINUS_INTELLIGENCE">
+		<supports>GHPG24 Debilitating Magic</supports>
+		<compendium display="false" />
+		<description>
+			<p>Your Intelligence is reduced by 2.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 171</i></p>
+		</description>
+		<rules>
+			<stat name="intelligence" value="-2" />
+		</rules>
+	</element>
+
+	<element name="Wisdom –2" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_SHADOWSTEEL_GHOUL_MINUS_WISDOM">
+		<supports>GHPG24 Debilitating Magic</supports>
+		<compendium display="false" />
+		<description>
+			<p>Your Wisdom is reduced by 2.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 171</i></p>
+		</description>
+		<rules>
+			<stat name="wisdom" value="-2" />
+		</rules>
+	</element>
+
+	<element name="Charisma –2" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_SHADOWSTEEL_GHOUL_MINUS_CHARISMA">
+		<supports>GHPG24 Debilitating Magic</supports>
+		<compendium display="false" />
+		<description>
+			<p>Your Charisma is reduced by 2.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 171</i></p>
+		</description>
+		<rules>
+			<stat name="charisma" value="-2" />
+		</rules>
+	</element>
+</elements>

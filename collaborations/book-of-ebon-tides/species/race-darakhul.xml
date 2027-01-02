@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Darakhul</name>
+		<description>Personal-use Aurora content for Book of Ebon Tides. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Hunger for Flesh" type="Racial Trait" source="Book of Ebon Tides" id="ID_BET_RACIAL_TRAIT_DARAKHUL_HUNGER_FOR_FLESH">
+		<description>
+			<p>You must eat 1 pound of raw meat each day or suffer starvation. After 24 hours without it, you gain one level of exhaustion. While you have any from this trait, you can’t regain hit points or lose exhaustion until you spend 1 hour eating 10 pounds of raw meat.</p>
+			<p><i>Source: Book of Ebon Tides, p. 24</i></p>
+		</description>
+		<sheet>
+			<description>Eat 1 lb. of raw meat each day, or gain one level of exhaustion. [BET]</description>
+		</sheet>
+	</element>
+
+	<element name="Imperfect Undeath" type="Racial Trait" source="Book of Ebon Tides" id="ID_BET_RACIAL_TRAIT_DARAKHUL_IMPERFECT_UNDEATH">
+		<description>
+			<p>You are humanoid, but effects that target undead, such as Turn Undead, affect you too. Healing spells work on you. Magic that raises the dead returns you as a darakhul; <i>true resurrection</i> or <i>wish</i> can restore you to your old race.</p>
+			<p><i>Source: Book of Ebon Tides, p. 26</i></p>
+		</description>
+		<sheet>
+			<description>Effects that target undead also affect you. Healing spells work on you as normal. [BET]</description>
+		</sheet>
+	</element>
+
+	<element name="Powerful Jaw" type="Racial Trait" source="Book of Ebon Tides" id="ID_BET_RACIAL_TRAIT_DARAKHUL_POWERFUL_JAW">
+		<description>
+			<p>Your bite is a natural weapon for unarmed strikes, dealing 1d4 + your Strength modifier piercing damage.</p>
+			<p><i>Source: Book of Ebon Tides, p. 26</i></p>
+		</description>
+		<sheet>
+			<description>Unarmed strike: 1d4 + {{strength:modifier}} piercing damage. [BET]</description>
+		</sheet>
+	</element>
+
+	<element name="Sunlight Sensitivity" type="Racial Trait" source="Book of Ebon Tides" id="ID_BET_RACIAL_TRAIT_DARAKHUL_SUNLIGHT_SENSITIVITY">
+		<description>
+			<p>You have disadvantage on attack rolls, and on Perception checks that rely on sight, when you, your target, or what you are trying to see is in direct sunlight.</p>
+			<p><i>Source: Book of Ebon Tides, p. 26</i></p>
+		</description>
+		<sheet>
+			<description>Disadvantage on attack rolls and sight-based Perception checks when you, your target, or what you look at is in direct sunlight. [BET]</description>
+		</sheet>
+	</element>
+
+	<element name="Undead Resilience" type="Racial Trait" source="Book of Ebon Tides" id="ID_BET_RACIAL_TRAIT_DARAKHUL_UNDEAD_RESILIENCE">
+		<description>
+			<p>You have resistance to necrotic and poison damage, immunity to disease, and advantage on saves against being charmed or poisoned. After a short rest, you lose one level of exhaustion if you ate at least 1 pound of raw meat in the last 24 hours.</p>
+			<p><i>Source: Book of Ebon Tides, p. 26</i></p>
+		</description>
+		<sheet>
+			<description>Immune to disease. Advantage on saves against being charmed or poisoned. Short rest: lose one level of exhaustion if you ate raw meat in the last 24 hours. [BET]</description>
+		</sheet>
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_NECROTIC" />
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_POISON" />
+		</rules>
+	</element>
+
+	<element name="Undead Vitality" type="Racial Trait" source="Book of Ebon Tides" id="ID_BET_RACIAL_TRAIT_DARAKHUL_UNDEAD_VITALITY">
+		<description>
+			<p>You don’t breathe or sleep. Instead, you lie dormant and semiconscious for 6 hours a day, with disadvantage on Perception checks. This counts as 8 hours of sleep.</p>
+			<p><i>Source: Book of Ebon Tides, p. 26</i></p>
+		</description>
+		<sheet>
+			<description>You don’t need to breathe or sleep. 6 hours dormant counts as 8 hours of sleep. [BET]</description>
+		</sheet>
+	</element>
+
+	<element name="Darakhul" type="Race" source="Book of Ebon Tides" id="ID_BET_RACE_DARAKHUL">
+		<description>
+			<p class="flavor">You died of ghoul fever, and got up again. The hunger came with you, and so did some of who you were.</p>
+			<p class="indent"><b><i>Ability Score Increase.</i></b> +1 Constitution.</p>
+			<p class="indent"><b><i>Age.</i></b> No darakhul is known to have died of old age.</p>
+			<p class="indent"><b><i>Size and Speed.</i></b> Set by your heritage.</p>
+			<p class="indent"><b><i>Darkvision.</i></b> 60 feet.</p>
+			<p class="indent"><b><i>Languages.</i></b> Darakhul, Umbral, and one tied to your heritage.</p>
+			<p class="indent"><b><i>Heritage.</i></b> Choose what you were before, as your subrace. The book gives two; <i>Tome of Heroes</i> has more.</p>
+			<div element="ID_BET_RACIAL_TRAIT_DARAKHUL_HUNGER_FOR_FLESH" />
+			<div element="ID_BET_RACIAL_TRAIT_DARAKHUL_IMPERFECT_UNDEATH" />
+			<div element="ID_BET_RACIAL_TRAIT_DARAKHUL_POWERFUL_JAW" />
+			<div element="ID_BET_RACIAL_TRAIT_DARAKHUL_SUNLIGHT_SENSITIVITY" />
+			<div element="ID_BET_RACIAL_TRAIT_DARAKHUL_UNDEAD_RESILIENCE" />
+			<div element="ID_BET_RACIAL_TRAIT_DARAKHUL_UNDEAD_VITALITY" />
+			<p><i>Source: Book of Ebon Tides, p. 24</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="constitution" value="1" requirements="!(ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI||ID_INTERNAL_GRANTS_BACKGROUND_ASI)" />
+			<select type="Ability Score Improvement" name="Custom Ability Score Improvement +1 (Darakhul)" supports="Custom Ability Score Increase 1" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI,!ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<stat name="innate speed" value="30" bonus="base" />
+			<grant type="Vision" id="ID_VISION_DARKVISION" />
+			<grant type="Language" id="ID_BET_LANGUAGE_DARAKHUL" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<grant type="Language" id="ID_BET_LANGUAGE_UMBRAL" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<select type="Language" name="Customized Language (Darakhul)" supports="Custom Race Language" number="2" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<grant type="Racial Trait" id="ID_BET_RACIAL_TRAIT_DARAKHUL_HUNGER_FOR_FLESH" />
+			<grant type="Racial Trait" id="ID_BET_RACIAL_TRAIT_DARAKHUL_IMPERFECT_UNDEATH" />
+			<grant type="Racial Trait" id="ID_BET_RACIAL_TRAIT_DARAKHUL_POWERFUL_JAW" />
+			<grant type="Racial Trait" id="ID_BET_RACIAL_TRAIT_DARAKHUL_SUNLIGHT_SENSITIVITY" />
+			<grant type="Racial Trait" id="ID_BET_RACIAL_TRAIT_DARAKHUL_UNDEAD_RESILIENCE" />
+			<grant type="Racial Trait" id="ID_BET_RACIAL_TRAIT_DARAKHUL_UNDEAD_VITALITY" />
+			<select type="Sub Race" name="Darakhul Subrace" supports="Darakhul" />
+		</rules>
+	</element>
+
+	<element name="Jaws of Death" type="Racial Trait" source="Book of Ebon Tides" id="ID_BET_RACIAL_TRAIT_BEARFOLK_HERITAGE_JAWS_OF_DEATH">
+		<description>
+			<p>Your bite deals 1d6 + your Strength modifier piercing damage.</p>
+			<p><i>Source: Book of Ebon Tides, p. 26</i></p>
+		</description>
+		<sheet>
+			<description>Your bite deals 1d6 + {{strength:modifier}} piercing damage instead. [BET]</description>
+		</sheet>
+	</element>
+
+	<element name="Undead Fortitude" type="Racial Trait" source="Book of Ebon Tides" id="ID_BET_RACIAL_TRAIT_BEARFOLK_HERITAGE_UNDEAD_FORTITUDE">
+		<description>
+			<p>Once per long rest when you drop to 0 hit points without being killed outright, you can drop to 1 instead.</p>
+			<p><i>Source: Book of Ebon Tides, p. 26</i></p>
+		</description>
+		<sheet usage="1/Long Rest">
+			<description>When you drop to 0 HP but aren’t killed outright, drop to 1 instead. [BET]</description>
+		</sheet>
+	</element>
+
+	<element name="Bearfolk Heritage" type="Sub Race" source="Book of Ebon Tides" id="ID_BET_SUB_RACE_BEARFOLK_HERITAGE">
+		<supports>Darakhul</supports>
+		<description>
+			<p>You were a bearfolk, and your strength stayed.</p>
+			<p class="indent"><b><i>Ability Score Increase.</i></b> +2 Strength.</p>
+			<p class="indent"><b><i>Size.</i></b> Medium.</p>
+			<p class="indent"><b><i>Speed.</i></b> 30 feet.</p>
+			<p class="indent"><b><i>Language.</i></b> Common or Umbral. (You already know Umbral as a darakhul, so you gain Common here.)</p>
+			<div element="ID_BET_RACIAL_TRAIT_BEARFOLK_HERITAGE_JAWS_OF_DEATH" />
+			<div element="ID_BET_RACIAL_TRAIT_BEARFOLK_HERITAGE_UNDEAD_FORTITUDE" />
+			<p><i>Source: Book of Ebon Tides, p. 26</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="strength" value="2" requirements="!(ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI||ID_INTERNAL_GRANTS_BACKGROUND_ASI)" />
+			<select type="Ability Score Improvement" name="Custom Ability Score Improvement +2 (Bearfolk Heritage)" supports="Custom Ability Score Increase 2" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI,!ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<grant type="Size" id="ID_SIZE_MEDIUM" />
+			<grant type="Language" id="ID_LANGUAGE_COMMON" />
+			<grant type="Racial Trait" id="ID_BET_RACIAL_TRAIT_BEARFOLK_HERITAGE_JAWS_OF_DEATH" />
+			<grant type="Racial Trait" id="ID_BET_RACIAL_TRAIT_BEARFOLK_HERITAGE_UNDEAD_FORTITUDE" />
+		</rules>
+	</element>
+
+	<element name="Dark Deed" type="Racial Trait" source="Book of Ebon Tides" id="ID_BET_RACIAL_TRAIT_SHADOW_GOBLIN_HERITAGE_DARK_DEED">
+		<description>
+			<p>As an action, you target a creature you can see within 30 feet. If it can see and hear you, it must succeed on a Wisdom save (DC 10 + your Charisma modifier) or be frightened of you until the end of its turn.</p>
+			<p><i>Source: Book of Ebon Tides, p. 26</i></p>
+		</description>
+		<sheet action="Action">
+			<description>A creature within 30 ft.: DC {{dark deed:dc}} Wisdom save or frightened of you until the end of its turn. [BET]</description>
+		</sheet>
+		<rules>
+			<stat name="dark deed:dc" value="10" bonus="base" />
+			<stat name="dark deed:dc" value="charisma:modifier" bonus="ability" />
+		</rules>
+	</element>
+
+	<element name="Shadow Goblin Heritage" type="Sub Race" source="Book of Ebon Tides" id="ID_BET_SUB_RACE_SHADOW_GOBLIN_HERITAGE">
+		<supports>Darakhul</supports>
+		<description>
+			<p>You were a shadow goblin, and your jokes have only grown darker.</p>
+			<p class="indent"><b><i>Ability Score Increase.</i></b> +2 Dexterity.</p>
+			<p class="indent"><b><i>Size.</i></b> Small.</p>
+			<p class="indent"><b><i>Speed.</i></b> 30 feet.</p>
+			<p class="indent"><b><i>Language.</i></b> Goblin (and Umbral).</p>
+			<div element="ID_BET_RACIAL_TRAIT_SHADOW_GOBLIN_HERITAGE_DARK_DEED" />
+			<p><i>Source: Book of Ebon Tides, p. 26</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="dexterity" value="2" requirements="!(ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI||ID_INTERNAL_GRANTS_BACKGROUND_ASI)" />
+			<select type="Ability Score Improvement" name="Custom Ability Score Improvement +2 (Shadow Goblin Heritage)" supports="Custom Ability Score Increase 2" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI,!ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<grant type="Size" id="ID_SIZE_SMALL" />
+			<grant type="Language" id="ID_LANGUAGE_GOBLIN" />
+			<grant type="Racial Trait" id="ID_BET_RACIAL_TRAIT_SHADOW_GOBLIN_HERITAGE_DARK_DEED" />
+		</rules>
+	</element>
+</elements>

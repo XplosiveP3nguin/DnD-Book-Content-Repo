@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Eldritch Domain</name>
+		<description>Personal-use Aurora content for Grim Hollow: The Player’s Guide (2024 Rules). Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Eldritch Domain" type="Archetype" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_CLERIC_ELDRITCH_DOMAIN">
+		<supports>Cleric Subclass</supports>
+		<description>
+			<p class="flavor">Something answered your prayers. It wasn’t who you asked.</p>
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_CLERIC_ELDRITCH_DOMAIN_ELDRITCH_DOMAIN_SPELLS" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_CLERIC_ELDRITCH_DOMAIN_ELDRITCH_CONTAGION" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_CLERIC_ELDRITCH_DOMAIN_PROPHECY_OF_DOOM" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_CLERIC_ELDRITCH_DOMAIN_OTHERWORLDLY_CALM" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_CLERIC_ELDRITCH_DOMAIN_SING_THE_SONG_THAT_ENDS_THE_WORLD" />
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 67</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_CLERIC_ELDRITCH_DOMAIN_ELDRITCH_DOMAIN_SPELLS" level="3" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_CLERIC_ELDRITCH_DOMAIN_ELDRITCH_CONTAGION" level="3" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_CLERIC_ELDRITCH_DOMAIN_PROPHECY_OF_DOOM" level="3" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_CLERIC_ELDRITCH_DOMAIN_OTHERWORLDLY_CALM" level="6" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_CLERIC_ELDRITCH_DOMAIN_SING_THE_SONG_THAT_ENDS_THE_WORLD" level="17" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Eldritch Domain Spells" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_CLERIC_ELDRITCH_DOMAIN_ELDRITCH_DOMAIN_SPELLS">
+		<description>
+			<p>You always have these spells prepared from the level shown.</p>
+			<table><thead><tr><td>Cleric Level</td><td>Spells</td></tr></thead><tr><td>3</td><td><i>Detect Thoughts, Hideous Laughter, See Invisibility, Sleep</i></td></tr><tr><td>5</td><td><i>Fear, Tongues</i></td></tr><tr><td>7</td><td><i>Confusion, Phantasmal Killer</i></td></tr><tr><td>9</td><td><i>Contact Other Plane, Dream</i></td></tr></table>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 67</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_DETECT_THOUGHTS" /><div element="ID_WOTC_PHB24_SPELL_TASHAS_HIDEOUS_LAUGHTER" /><div element="ID_WOTC_PHB24_SPELL_SEE_INVISIBILITY" /><div element="ID_WOTC_PHB24_SPELL_SLEEP" /><div element="ID_WOTC_PHB24_SPELL_FEAR" /><div element="ID_WOTC_PHB24_SPELL_TONGUES" /><div element="ID_WOTC_PHB24_SPELL_CONFUSION" /><div element="ID_WOTC_PHB24_SPELL_PHANTASMAL_KILLER" /><div element="ID_WOTC_PHB24_SPELL_CONTACT_OTHER_PLANE" /><div element="ID_WOTC_PHB24_SPELL_DREAM" /></div>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_DETECT_THOUGHTS" level="3" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_TASHAS_HIDEOUS_LAUGHTER" level="3" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SEE_INVISIBILITY" level="3" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SLEEP" level="3" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_FEAR" level="5" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_TONGUES" level="5" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_CONFUSION" level="7" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_PHANTASMAL_KILLER" level="7" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_CONTACT_OTHER_PLANE" level="9" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_DREAM" level="9" spellcasting="Cleric" prepared="true" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Eldritch Contagion" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_CLERIC_ELDRITCH_DOMAIN_ELDRITCH_CONTAGION">
+		<description>
+			<p>When you take a Magic action to cast a spell with a spell slot that targets one or more creatures, you can force one target to make a Wisdom save against your spell save DC. On a failure, roll for an eldritch effect that lasts 1 minute, or until you use this again. The target repeats the save at the end of each of its turns.</p>
+			<table><thead><tr><td>d8</td><td>Effect</td></tr></thead><tr><td>1</td><td>The creature can’t speak or cast spells with Verbal components.</td></tr><tr><td>2</td><td>It takes 1d6 Psychic damage at the start of each of its turns.</td></tr><tr><td>3</td><td>It is disoriented: it falls Prone if it uses more than 5 feet of movement for anything but standing up.</td></tr><tr><td>4</td><td>It is distracted, with Disadvantage on attack rolls and Wisdom (Perception) checks.</td></tr><tr><td>5</td><td>It is unsure: each turn it takes an action or a Bonus Action, not both, and makes only one attack with the Attack action.</td></tr><tr><td>6</td><td>It is reckless: its attack rolls have Advantage, and so do attack rolls against it.</td></tr><tr><td>7</td><td>It is Deafened and can’t see beyond 30 feet.</td></tr><tr><td>8</td><td>It is Frightened.</td></tr></table>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 67</i></p>
+		</description>
+		<sheet alt="Eldritch Contagion">
+			<description>When you cast a spell with a slot, one target makes a Wis save or suffers a random eldritch effect (d8) for 1 minute. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 3: Prophecy of Doom" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_CLERIC_ELDRITCH_DOMAIN_PROPHECY_OF_DOOM">
+		<description>
+			<p>As a Magic action, you expend a use of Channel Divinity, choose a point you can see within 120 feet, and roll for an eldritch effect. Each creature in a 15-foot-radius Sphere there must succeed on a Wisdom save or suffer it for 1 minute, repeating the save at the end of each of its turns.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 68</i></p>
+		</description>
+		<sheet alt="Prophecy of Doom" action="Action">
+			<description>Channel Divinity: 15-ft.-radius Sphere within 120 ft. Wis save or a random eldritch effect (d8) for 1 minute. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 6: Otherworldly Calm" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_CLERIC_ELDRITCH_DOMAIN_OTHERWORLDLY_CALM">
+		<description>
+			<p>You have Resistance to Psychic damage and Advantage on saves to avoid or end being Charmed or Frightened. Your thoughts can’t be read unless you allow it, and a creature that tries makes a Wisdom save against your spell save DC or takes Psychic damage equal to your Cleric level.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 68</i></p>
+		</description>
+		<sheet alt="Otherworldly Calm">
+			<description>Advantage on saves against Charmed and Frightened. Mind readers fail and make a Wis save or take {{level:cleric}} Psychic damage. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_PSYCHIC" />
+		</rules>
+	</element>
+
+	<element name="Level 17: Sing the Song that Ends the World" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_CLERIC_ELDRITCH_DOMAIN_SING_THE_SONG_THAT_ENDS_THE_WORLD">
+		<description>
+			<p>When a creature fails its save against Prophecy of Doom, you can deal 10d10 Psychic damage to it. It is then immune to this for 10 minutes.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 68</i></p>
+		</description>
+		<sheet alt="Sing the Song that Ends the World">
+			<description>A failed save against Prophecy of Doom also deals 10d10 Psychic damage (once per creature per 10 minutes). [GHPG24]</description>
+		</sheet>
+	</element>
+</elements>

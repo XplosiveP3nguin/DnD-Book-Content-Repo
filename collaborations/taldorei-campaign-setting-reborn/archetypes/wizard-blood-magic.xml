@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Blood Magic</name>
+		<description>Personal-use Aurora content for Tal’Dorei Campaign Setting Reborn. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Blood Magic" type="Archetype" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_ARCHETYPE_WIZARD_BLOOD_MAGIC">
+		<supports>Arcane Tradition</supports>
+		<description>
+			<p class="flavor">Your own blood is a fine component, and always to hand.</p>
+			<div element="ID_TCSR_ARCHETYPE_FEATURE_WIZARD_BLOOD_MAGIC_BLOOD_CHANNELING" />
+			<div element="ID_TCSR_ARCHETYPE_FEATURE_WIZARD_BLOOD_MAGIC_SANGUINE_BURST" />
+			<div element="ID_TCSR_ARCHETYPE_FEATURE_WIZARD_BLOOD_MAGIC_BOND_OF_MUTUAL_SUFFERING" />
+			<div element="ID_TCSR_ARCHETYPE_FEATURE_WIZARD_BLOOD_MAGIC_GLYPH_OF_HEMORRHAGING" />
+			<div element="ID_TCSR_ARCHETYPE_FEATURE_WIZARD_BLOOD_MAGIC_THICKER_THAN_WATER" />
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 178</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_TCSR_ARCHETYPE_FEATURE_WIZARD_BLOOD_MAGIC_BLOOD_CHANNELING" level="2" />
+			<grant type="Archetype Feature" id="ID_TCSR_ARCHETYPE_FEATURE_WIZARD_BLOOD_MAGIC_SANGUINE_BURST" level="2" />
+			<grant type="Archetype Feature" id="ID_TCSR_ARCHETYPE_FEATURE_WIZARD_BLOOD_MAGIC_BOND_OF_MUTUAL_SUFFERING" level="6" />
+			<grant type="Archetype Feature" id="ID_TCSR_ARCHETYPE_FEATURE_WIZARD_BLOOD_MAGIC_GLYPH_OF_HEMORRHAGING" level="10" />
+			<grant type="Archetype Feature" id="ID_TCSR_ARCHETYPE_FEATURE_WIZARD_BLOOD_MAGIC_THICKER_THAN_WATER" level="14" />
+		</rules>
+	</element>
+
+	<element name="Blood Channeling" type="Archetype Feature" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_ARCHETYPE_FEATURE_WIZARD_BLOOD_MAGIC_BLOOD_CHANNELING">
+		<description>
+			<p>While below your hit point maximum, you can use your body as an arcane focus. When you cast a wizard spell with a costly material component, you can skip the component by taking 1d10 necrotic damage per 50 gp of its cost (minimum 1d10), which can’t be reduced. If this drops you to 0 hit points, the spell fails but the slot isn’t spent.</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 178</i></p>
+		</description>
+		<sheet>
+			<description>Below max HP, your body is an arcane focus. Skip a costly component by taking 1d10 necrotic damage per 50 gp (min. 1d10). [TCSR]</description>
+		</sheet>
+	</element>
+
+	<element name="Sanguine Burst" type="Archetype Feature" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_ARCHETYPE_FEATURE_WIZARD_BLOOD_MAGIC_SANGUINE_BURST">
+		<description>
+			<p>When you roll damage for a spell of 1st level or higher, you can take necrotic damage equal to its level, which can’t be reduced, to reroll up to your Intelligence modifier (minimum one) of the damage dice. You must use the new rolls.</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 179</i></p>
+		</description>
+		<sheet>
+			<description>When you roll damage for a leveled spell, take necrotic damage equal to its level to reroll up to {{intelligence:modifier}} of the dice (min. 1). [TCSR]</description>
+		</sheet>
+	</element>
+
+	<element name="Bond of Mutual Suffering" type="Archetype Feature" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_ARCHETYPE_FEATURE_WIZARD_BLOOD_MAGIC_BOND_OF_MUTUAL_SUFFERING">
+		<description>
+			<p>When a creature you can see hits you with an attack, you can use your reaction to deal it damage equal to the damage you took. This doesn’t work on constructs or undead. You can use this once, or twice from 14th level, between short or long rests.</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 179</i></p>
+		</description>
+		<sheet action="Reaction" usage="{{bond of mutual suffering:uses}}/Short Rest">
+			<description>When a creature you see hits you, it takes the same damage you took (not constructs or undead). [TCSR]</description>
+		</sheet>
+		<rules>
+			<stat name="bond of mutual suffering:uses" value="1" bonus="base" />
+			<stat name="bond of mutual suffering:uses" value="1" level="14" />
+		</rules>
+	</element>
+
+	<element name="Glyph of Hemorrhaging" type="Archetype Feature" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_ARCHETYPE_FEATURE_WIZARD_BLOOD_MAGIC_GLYPH_OF_HEMORRHAGING">
+		<description>
+			<p>When you damage a creature with a spell, you can curse it for 1 minute. It takes an extra 1d6 necrotic damage whenever an attack hits it. It makes a Constitution save against your spell save DC at the end of each of its turns, ending the curse on a success. This doesn’t work on constructs or undead. You can’t use this again until you finish a short or long rest.</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 179</i></p>
+		</description>
+		<sheet usage="1/Short Rest">
+			<description>When you damage a creature with a spell, curse it for 1 minute: attacks that hit it deal +1d6 necrotic. Con save at the end of each of its turns ends it. [TCSR]</description>
+		</sheet>
+	</element>
+
+	<element name="Thicker Than Water" type="Archetype Feature" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_ARCHETYPE_FEATURE_WIZARD_BLOOD_MAGIC_THICKER_THAN_WATER">
+		<description>
+			<p>When a spell or magical effect restores hit points to you, you regain extra hit points equal to your proficiency bonus. While you concentrate on a spell, you have resistance to bludgeoning, piercing, and slashing damage from nonmagical attacks.</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 179</i></p>
+		</description>
+		<sheet>
+			<description>Regain {{proficiency}} extra HP from magical healing. While concentrating on a spell, resistance to nonmagical bludgeoning, piercing, and slashing damage. [TCSR]</description>
+		</sheet>
+	</element>
+</elements>

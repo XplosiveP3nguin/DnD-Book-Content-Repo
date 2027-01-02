@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Purification Domain</name>
+		<description>Personal-use Aurora content for Grim Hollow: The Player’s Guide (2024 Rules). Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Purification Domain" type="Archetype" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_CLERIC_PURIFICATION_DOMAIN">
+		<supports>Cleric Subclass</supports>
+		<description>
+			<p class="flavor">Cleanliness is next to godliness, and fire is very clean.</p>
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_CLERIC_PURIFICATION_DOMAIN_PURIFICATION_DOMAIN_SPELLS" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_CLERIC_PURIFICATION_DOMAIN_CLEANSE_WITH_FIRE" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_CLERIC_PURIFICATION_DOMAIN_UNCLEAN_BRAND" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_CLERIC_PURIFICATION_DOMAIN_WARD_AGAINST_CORRUPTION" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_CLERIC_PURIFICATION_DOMAIN_SEAR_IMPERFECTIONS" />
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 69</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_CLERIC_PURIFICATION_DOMAIN_PURIFICATION_DOMAIN_SPELLS" level="3" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_CLERIC_PURIFICATION_DOMAIN_CLEANSE_WITH_FIRE" level="3" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_CLERIC_PURIFICATION_DOMAIN_UNCLEAN_BRAND" level="3" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_CLERIC_PURIFICATION_DOMAIN_WARD_AGAINST_CORRUPTION" level="6" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_CLERIC_PURIFICATION_DOMAIN_SEAR_IMPERFECTIONS" level="17" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Purification Domain Spells" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_CLERIC_PURIFICATION_DOMAIN_PURIFICATION_DOMAIN_SPELLS">
+		<description>
+			<p>You always have these spells prepared from the level shown.</p>
+			<table><thead><tr><td>Cleric Level</td><td>Spells</td></tr></thead><tr><td>3</td><td><i>Detect Poison and Disease, Flame Blade</i></td></tr><tr><td>5</td><td><i>Fear, Flash Fever</i></td></tr><tr><td>7</td><td><i>Aura of Purity, Wall of Fire</i></td></tr><tr><td>9</td><td><i>Flame Strike, Hold Monster</i></td></tr></table>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 69</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_DETECT_POISON_AND_DISEASE" /><div element="ID_WOTC_PHB24_SPELL_FLAME_BLADE" /><div element="ID_WOTC_PHB24_SPELL_FEAR" /><div element="ID_GHPG24_SPELL_FLASH_FEVER" /><div element="ID_WOTC_PHB24_SPELL_AURA_OF_PURITY" /><div element="ID_WOTC_PHB24_SPELL_WALL_OF_FIRE" /><div element="ID_WOTC_PHB24_SPELL_FLAME_STRIKE" /><div element="ID_WOTC_PHB24_SPELL_HOLD_MONSTER" /></div>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_DETECT_POISON_AND_DISEASE" level="3" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_FLAME_BLADE" level="3" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_FEAR" level="5" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_GHPG24_SPELL_FLASH_FEVER" level="5" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_AURA_OF_PURITY" level="7" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_WALL_OF_FIRE" level="7" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_FLAME_STRIKE" level="9" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_HOLD_MONSTER" level="9" spellcasting="Cleric" prepared="true" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Cleanse with Fire" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_CLERIC_PURIFICATION_DOMAIN_CLEANSE_WITH_FIRE">
+		<description>
+			<p>When you deal damage with a cantrip, a weapon, or an Unarmed Strike, you can deal an extra 1d8 Fire damage. You can use this a number of times equal to your Wisdom modifier plus your Proficiency Bonus (minimum of once) per Short or Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 69</i></p>
+		</description>
+		<sheet alt="Cleanse with Fire" usage="{{cleanse with fire:uses}}/Short Rest">
+			<description>+1d8 Fire damage with a cantrip, weapon, or Unarmed Strike. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<stat name="cleanse with fire:uses" value="wisdom:modifier" bonus="base" />
+			<stat name="cleanse with fire:uses" value="proficiency" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Unclean Brand" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_CLERIC_PURIFICATION_DOMAIN_UNCLEAN_BRAND">
+		<description>
+			<p>When you hit with a melee weapon or Unarmed Strike, you can expend a use of Channel Divinity to brand the creature for 1 minute instead of dealing damage. It has Disadvantage on saves against your spells, and Vulnerability to your Fire damage even if it has Resistance or Immunity.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 69</i></p>
+		</description>
+		<sheet alt="Unclean Brand">
+			<description>Channel Divinity, instead of melee damage: for 1 minute, the target has Disadvantage on saves against your spells and Vulnerability to your Fire damage. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 6: Ward Against Corruption" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_CLERIC_PURIFICATION_DOMAIN_WARD_AGAINST_CORRUPTION">
+		<description>
+			<p>You have Advantage on saves against disease and against effects that would change your form, such as <i>Polymorph</i>. As a Magic action, you can touch a willing creature to give it this benefit for 1 hour or until you do so again. It takes Fire damage equal to your Wisdom modifier (minimum of 1), ignoring Resistance and Immunity.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 69</i></p>
+		</description>
+		<sheet alt="Ward Against Corruption" action="Action">
+			<description>Advantage on saves against disease and form-changing effects. Touch a willing creature to share this for 1 hour; it takes {{wisdom:modifier}} (min 1) Fire damage. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 17: Sear Imperfections" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_CLERIC_PURIFICATION_DOMAIN_SEAR_IMPERFECTIONS">
+		<description>
+			<p>You can cast <i>Lesser Restoration</i> and <i>Greater Restoration</i> on a willing creature without spell slots or Material components. The target then takes 1d6 Fire damage per level of the slot, ignoring Resistance and Immunity.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 69</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_LESSER_RESTORATION" /><div element="ID_WOTC_PHB24_SPELL_GREATER_RESTORATION" /></div>
+		</description>
+		<sheet alt="Sear Imperfections">
+			<description>Cast Lesser or Greater Restoration on a willing creature without a slot or Material components; it takes 1d6 Fire damage per spell level. [GHPG24]</description>
+		</sheet>
+	</element>
+</elements>

@@ -1,0 +1,357 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Monster Hunter</name>
+		<description>Personal-use Aurora content for Grim Hollow: The Player’s Guide (2024 Rules). Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Monster Hunter" type="Class" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_CLASS_MONSTER_HUNTER">
+		<description>
+			<p>Monster Hunters study what goes bump in the night, and then make it stop.</p>
+			<p class="indent"><b><i>Primary Ability.</i></b> Strength or Dexterity, and Intelligence</p>
+			<p class="indent"><b><i>Hit Point Die.</i></b> D10 per Monster Hunter level</p>
+			<p class="indent"><b><i>Saving Throws.</i></b> Dexterity and Intelligence</p>
+			<p class="indent"><b><i>Skills.</i></b> Choose 3 from Athletics, History, Investigation, Medicine, Nature, Perception, Religion, and Survival</p>
+			<p class="indent"><b><i>Weapons.</i></b> Simple and Martial weapons</p>
+			<p class="indent"><b><i>Armor Training.</i></b> Light and Medium armor and Shields</p>
+			<p class="indent"><b><i>Starting Equipment.</i></b> Choose A, B, or C: (A) Scale Mail, Longsword, Light Crossbow, 20 Bolts, Dungeoneer’s Pack, and 5 GP; (B) Studded Leather Armor, Scimitar, Shortsword, Longbow, 20 Arrows, Quiver, Dungeoneer’s Pack, and 10 GP; or (C) 160 GP</p>
+			<p class="indent"><b><i>Multiclassing.</i></b> You gain the Hit Point Die, proficiency with Martial weapons, training with Light and Medium armor and Shields, and the level 1 features. The book gives no ability prerequisite, so this uses Strength or Dexterity 13 and Intelligence 13.</p>
+			<table><thead><tr><td>Level</td><td>PB</td><td>Features</td><td>Weapon Mastery</td></tr></thead><tr><td>1</td><td>+2</td><td>Monster Grimoire, Weapon Mastery</td><td>2</td></tr><tr><td>2</td><td>+2</td><td>Fighting Style, Studied Response</td><td>2</td></tr><tr><td>3</td><td>+2</td><td>Hunting Guild</td><td>2</td></tr><tr><td>4</td><td>+2</td><td>Ability Score Improvement</td><td>2</td></tr><tr><td>5</td><td>+3</td><td>Expert Strike</td><td>3</td></tr><tr><td>6</td><td>+3</td><td>Improved Monster Grimoire</td><td>3</td></tr><tr><td>7</td><td>+3</td><td>Hunting Guild feature</td><td>3</td></tr><tr><td>8</td><td>+3</td><td>Ability Score Improvement</td><td>3</td></tr><tr><td>9</td><td>+4</td><td>Knowledgeable Defense</td><td>3</td></tr><tr><td>10</td><td>+4</td><td>Hunting Guild feature</td><td>3</td></tr><tr><td>11</td><td>+4</td><td>Extra Attack</td><td>4</td></tr><tr><td>12</td><td>+4</td><td>Ability Score Improvement</td><td>4</td></tr><tr><td>13</td><td>+5</td><td>Improved Monster Grimoire</td><td>4</td></tr><tr><td>14</td><td>+5</td><td>Lair Sense</td><td>4</td></tr><tr><td>15</td><td>+5</td><td>Hunting Guild feature</td><td>4</td></tr><tr><td>16</td><td>+5</td><td>Ability Score Improvement</td><td>4</td></tr><tr><td>17</td><td>+6</td><td>Slayer’s Aid</td><td>5</td></tr><tr><td>18</td><td>+6</td><td>Hunting Guild feature</td><td>5</td></tr><tr><td>19</td><td>+6</td><td>Epic Boon</td><td>5</td></tr><tr><td>20</td><td>+6</td><td>Grave Strike</td><td>5</td></tr></table>
+			<div element="ID_GHPG24_CLASS_FEATURE_MONSTER_HUNTER_MONSTER_GRIMOIRE" />
+			<div element="ID_GHPG24_CLASS_FEATURE_MONSTER_HUNTER_WEAPON_MASTERY" />
+			<div element="ID_GHPG24_CLASS_FEATURE_MONSTER_HUNTER_FIGHTING_STYLE" />
+			<div element="ID_GHPG24_CLASS_FEATURE_MONSTER_HUNTER_STUDIED_RESPONSE" />
+			<div element="ID_GHPG24_CLASS_FEATURE_MONSTER_HUNTER_HUNTING_GUILD" />
+			<div element="ID_GHPG24_CLASS_FEATURE_MONSTER_HUNTER_ABILITY_SCORE_IMPROVEMENT" />
+			<div element="ID_GHPG24_CLASS_FEATURE_MONSTER_HUNTER_EXPERT_STRIKE" />
+			<div element="ID_GHPG24_CLASS_FEATURE_MONSTER_HUNTER_IMPROVED_MONSTER_GRIMOIRE" />
+			<div element="ID_GHPG24_CLASS_FEATURE_MONSTER_HUNTER_KNOWLEDGEABLE_DEFENSE" />
+			<div element="ID_GHPG24_CLASS_FEATURE_MONSTER_HUNTER_EXTRA_ATTACK" />
+			<div element="ID_GHPG24_CLASS_FEATURE_MONSTER_HUNTER_LAIR_SENSE" />
+			<div element="ID_GHPG24_CLASS_FEATURE_MONSTER_HUNTER_SLAYERS_AID" />
+			<div element="ID_GHPG24_CLASS_FEATURE_MONSTER_HUNTER_EPIC_BOON" />
+			<div element="ID_GHPG24_CLASS_FEATURE_MONSTER_HUNTER_GRAVE_STRIKE" />
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 51</i></p>
+		</description>
+		<sheet display="false" />
+		<setters>
+			<set name="short">A Scholar of Monsters, and How to Kill Them</set>
+			<set name="hd">d10</set>
+		</setters>
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_ARMOR_PROFICIENCY_LIGHT_ARMOR" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_ARMOR_PROFICIENCY_MEDIUM_ARMOR" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_ARMOR_PROFICIENCY_SHIELDS" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_WEAPON_PROFICIENCY_SIMPLE_WEAPONS" requirements="!ID_GHPG24_MULTICLASS_MONSTER_HUNTER" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_WEAPON_PROFICIENCY_MARTIAL_WEAPONS" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SAVINGTHROW_DEXTERITY" requirements="!ID_GHPG24_MULTICLASS_MONSTER_HUNTER" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SAVINGTHROW_INTELLIGENCE" requirements="!ID_GHPG24_MULTICLASS_MONSTER_HUNTER" />
+			<select type="Proficiency" name="Skill Proficiency (Monster Hunter)" supports="ID_PROFICIENCY_SKILL_ATHLETICS|ID_PROFICIENCY_SKILL_HISTORY|ID_PROFICIENCY_SKILL_INVESTIGATION|ID_PROFICIENCY_SKILL_MEDICINE|ID_PROFICIENCY_SKILL_NATURE|ID_PROFICIENCY_SKILL_PERCEPTION|ID_PROFICIENCY_SKILL_RELIGION|ID_PROFICIENCY_SKILL_SURVIVAL" number="3" requirements="!ID_GHPG24_MULTICLASS_MONSTER_HUNTER" />
+			<grant type="Class Feature" id="ID_GHPG24_CLASS_FEATURE_MONSTER_HUNTER_MONSTER_GRIMOIRE" level="1" />
+			<grant type="Class Feature" id="ID_GHPG24_CLASS_FEATURE_MONSTER_HUNTER_WEAPON_MASTERY" level="1" />
+			<grant type="Class Feature" id="ID_GHPG24_CLASS_FEATURE_MONSTER_HUNTER_FIGHTING_STYLE" level="2" />
+			<grant type="Class Feature" id="ID_GHPG24_CLASS_FEATURE_MONSTER_HUNTER_STUDIED_RESPONSE" level="2" />
+			<grant type="Class Feature" id="ID_GHPG24_CLASS_FEATURE_MONSTER_HUNTER_HUNTING_GUILD" level="3" />
+			<grant type="Class Feature" id="ID_GHPG24_CLASS_FEATURE_MONSTER_HUNTER_ABILITY_SCORE_IMPROVEMENT" level="4" />
+			<grant type="Class Feature" id="ID_GHPG24_CLASS_FEATURE_MONSTER_HUNTER_EXPERT_STRIKE" level="5" />
+			<grant type="Class Feature" id="ID_GHPG24_CLASS_FEATURE_MONSTER_HUNTER_IMPROVED_MONSTER_GRIMOIRE" level="6" />
+			<grant type="Class Feature" id="ID_GHPG24_CLASS_FEATURE_MONSTER_HUNTER_KNOWLEDGEABLE_DEFENSE" level="9" />
+			<grant type="Class Feature" id="ID_GHPG24_CLASS_FEATURE_MONSTER_HUNTER_EXTRA_ATTACK" level="11" />
+			<grant type="Class Feature" id="ID_GHPG24_CLASS_FEATURE_MONSTER_HUNTER_LAIR_SENSE" level="14" />
+			<grant type="Class Feature" id="ID_GHPG24_CLASS_FEATURE_MONSTER_HUNTER_SLAYERS_AID" level="17" />
+			<grant type="Class Feature" id="ID_GHPG24_CLASS_FEATURE_MONSTER_HUNTER_EPIC_BOON" level="19" />
+			<grant type="Class Feature" id="ID_GHPG24_CLASS_FEATURE_MONSTER_HUNTER_GRAVE_STRIKE" level="20" />
+		</rules>
+		<multiclass id="ID_GHPG24_MULTICLASS_MONSTER_HUNTER">
+			<prerequisite>Strength or Dexterity 13, and Intelligence 13</prerequisite>
+			<requirements>(([str:13]||[dex:13]),[int:13])||ID_INTERNAL_GRANTS_MULTICLASS_UNLOCKER</requirements>
+			<setters>
+				<set name="multiclass proficiencies">Martial weapons, Light armor, Medium armor, Shields</set>
+			</setters>
+			<rules>
+				<grant type="Grants" id="ID_INTERNAL_GRANT_MULTICLASS" />
+			</rules>
+		</multiclass>
+	</element>
+
+	<element name="Aberrations" type="Class Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_CLASS_FEATURE_MONSTER_HUNTER_GRIMOIRE_ABERRATIONS">
+		<supports>Monster Grimoire Type</supports>
+		<compendium display="false" />
+		<description>
+			<p>Aberrations are in your Monster Grimoire. Suggested language: Deep Speech or Undercommon.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 52</i></p>
+		</description>
+	</element>
+
+	<element name="Beasts" type="Class Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_CLASS_FEATURE_MONSTER_HUNTER_GRIMOIRE_BEASTS">
+		<supports>Monster Grimoire Type</supports>
+		<compendium display="false" />
+		<description>
+			<p>Beasts are in your Monster Grimoire. Suggested language: Sylvan.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 52</i></p>
+		</description>
+	</element>
+
+	<element name="Celestials" type="Class Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_CLASS_FEATURE_MONSTER_HUNTER_GRIMOIRE_CELESTIALS">
+		<supports>Monster Grimoire Type</supports>
+		<compendium display="false" />
+		<description>
+			<p>Celestials are in your Monster Grimoire. Suggested language: Celestial.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 52</i></p>
+		</description>
+	</element>
+
+	<element name="Constructs" type="Class Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_CLASS_FEATURE_MONSTER_HUNTER_GRIMOIRE_CONSTRUCTS">
+		<supports>Monster Grimoire Type</supports>
+		<compendium display="false" />
+		<description>
+			<p>Constructs are in your Monster Grimoire. Suggested language: Draconic.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 52</i></p>
+		</description>
+	</element>
+
+	<element name="Dragons" type="Class Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_CLASS_FEATURE_MONSTER_HUNTER_GRIMOIRE_DRAGONS">
+		<supports>Monster Grimoire Type</supports>
+		<compendium display="false" />
+		<description>
+			<p>Dragons are in your Monster Grimoire. Suggested language: Draconic.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 52</i></p>
+		</description>
+	</element>
+
+	<element name="Elementals" type="Class Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_CLASS_FEATURE_MONSTER_HUNTER_GRIMOIRE_ELEMENTALS">
+		<supports>Monster Grimoire Type</supports>
+		<compendium display="false" />
+		<description>
+			<p>Elementals are in your Monster Grimoire. Suggested language: Primordial.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 52</i></p>
+		</description>
+	</element>
+
+	<element name="Fey" type="Class Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_CLASS_FEATURE_MONSTER_HUNTER_GRIMOIRE_FEY">
+		<supports>Monster Grimoire Type</supports>
+		<compendium display="false" />
+		<description>
+			<p>Fey are in your Monster Grimoire. Suggested language: Sylvan.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 52</i></p>
+		</description>
+	</element>
+
+	<element name="Fiends" type="Class Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_CLASS_FEATURE_MONSTER_HUNTER_GRIMOIRE_FIENDS">
+		<supports>Monster Grimoire Type</supports>
+		<compendium display="false" />
+		<description>
+			<p>Fiends are in your Monster Grimoire. Suggested language: Abyssal or Infernal.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 52</i></p>
+		</description>
+	</element>
+
+	<element name="Giants" type="Class Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_CLASS_FEATURE_MONSTER_HUNTER_GRIMOIRE_GIANTS">
+		<supports>Monster Grimoire Type</supports>
+		<compendium display="false" />
+		<description>
+			<p>Giants are in your Monster Grimoire. Suggested language: Giant.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 52</i></p>
+		</description>
+	</element>
+
+	<element name="Monstrosities" type="Class Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_CLASS_FEATURE_MONSTER_HUNTER_GRIMOIRE_MONSTROSITIES">
+		<supports>Monster Grimoire Type</supports>
+		<compendium display="false" />
+		<description>
+			<p>Monstrosities are in your Monster Grimoire. Suggested language: Deep Speech.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 52</i></p>
+		</description>
+	</element>
+
+	<element name="Oozes" type="Class Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_CLASS_FEATURE_MONSTER_HUNTER_GRIMOIRE_OOZES">
+		<supports>Monster Grimoire Type</supports>
+		<compendium display="false" />
+		<description>
+			<p>Oozes are in your Monster Grimoire. Suggested language: Deep Speech or Undercommon.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 52</i></p>
+		</description>
+	</element>
+
+	<element name="Plants" type="Class Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_CLASS_FEATURE_MONSTER_HUNTER_GRIMOIRE_PLANTS">
+		<supports>Monster Grimoire Type</supports>
+		<compendium display="false" />
+		<description>
+			<p>Plants are in your Monster Grimoire. Suggested language: Sylvan.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 52</i></p>
+		</description>
+	</element>
+
+	<element name="Undead" type="Class Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_CLASS_FEATURE_MONSTER_HUNTER_GRIMOIRE_UNDEAD">
+		<supports>Monster Grimoire Type</supports>
+		<compendium display="false" />
+		<description>
+			<p>Undead are in your Monster Grimoire. Suggested language: Abyssal or Infernal.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 52</i></p>
+		</description>
+	</element>
+
+	<element name="Level 1: Monster Grimoire" type="Class Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_CLASS_FEATURE_MONSTER_HUNTER_MONSTER_GRIMOIRE">
+		<description>
+			<p>You keep a grimoire, a book, scrolls or something stranger, of what you know about monsters. Choose two creature types for it.</p>
+			<p class="indent">You add your Proficiency Bonus to Intelligence and Wisdom checks about those types, or double it if you are already proficient in the skill. You also learn one language suited to one of your types:</p>
+			<table><thead><tr><td>Type</td><td>Language</td></tr></thead><tr><td>Aberrations</td><td>Deep Speech or Undercommon</td></tr><tr><td>Beasts</td><td>Sylvan</td></tr><tr><td>Celestials</td><td>Celestial</td></tr><tr><td>Constructs</td><td>Draconic</td></tr><tr><td>Dragons</td><td>Draconic</td></tr><tr><td>Elementals</td><td>Primordial</td></tr><tr><td>Fey</td><td>Sylvan</td></tr><tr><td>Fiends</td><td>Abyssal or Infernal</td></tr><tr><td>Giants</td><td>Giant</td></tr><tr><td>Monstrosities</td><td>Deep Speech</td></tr><tr><td>Oozes</td><td>Deep Speech or Undercommon</td></tr><tr><td>Plants</td><td>Sylvan</td></tr><tr><td>Undead</td><td>Abyssal or Infernal</td></tr></table>
+			<p class="indent">If you lose the grimoire, you keep its benefits but can’t gain a Monster Hunter level until you remake it with 8 hours of work and 50 GP of materials.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 52</i></p>
+		</description>
+		<sheet alt="Monster Grimoire">
+			<description>Add {{proficiency}} to Intelligence and Wisdom checks about your grimoire’s creature types (double if proficient in the skill). [GHPG24]</description>
+		</sheet>
+		<rules>
+			<select type="Class Feature" name="Monster Grimoire" supports="Monster Grimoire Type" level="1" number="2" />
+			<select type="Class Feature" name="Improved Monster Grimoire (6)" supports="Monster Grimoire Type" level="6" />
+			<select type="Class Feature" name="Improved Monster Grimoire (13)" supports="Monster Grimoire Type" level="13" />
+			<select type="Language" name="Monster Grimoire Language" supports="Standard||Exotic||Rare" />
+		</rules>
+	</element>
+
+	<element name="Level 1: Weapon Mastery" type="Class Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_CLASS_FEATURE_MONSTER_HUNTER_WEAPON_MASTERY">
+		<description>
+			<p>You can use the mastery properties of two kinds of weapons you are proficient with. You can change one when you finish a Long Rest. You learn more at Monster Hunter levels 5, 11, and 17.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 52</i></p>
+		</description>
+		<sheet alt="Weapon Mastery">
+			<description>Change one weapon when you finish a Long Rest. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<grant type="Grants" id="ID_INTERNAL_GRANTS_WEAPON_MASTERY_FEATURE" />
+			<select type="Class Feature" name="Weapon Mastery (Monster Hunter 1)" supports="Weapon Mastery" number="2" />
+			<select type="Class Feature" name="Weapon Mastery (Monster Hunter 5)" supports="Weapon Mastery" level="5" />
+			<select type="Class Feature" name="Weapon Mastery (Monster Hunter 11)" supports="Weapon Mastery" level="11" />
+			<select type="Class Feature" name="Weapon Mastery (Monster Hunter 17)" supports="Weapon Mastery" level="17" />
+		</rules>
+	</element>
+
+	<element name="Level 2: Fighting Style" type="Class Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_CLASS_FEATURE_MONSTER_HUNTER_FIGHTING_STYLE">
+		<description>
+			<p>You gain a Fighting Style feat.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 52</i></p>
+		</description>
+		<rules>
+			<grant type="Grants" id="ID_INTERNAL_GRANTS_FIGHTING_STYLE_FEATURE" />
+			<select type="Feat" name="Fighting Style (Monster Hunter 2)" supports="Fighting Style" />
+		</rules>
+	</element>
+
+	<element name="Level 2: Studied Response" type="Class Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_CLASS_FEATURE_MONSTER_HUNTER_STUDIED_RESPONSE">
+		<description>
+			<p>When a creature you can see within 60 feet makes a melee or ranged attack against you or another creature, you can take a Reaction before the attack roll to attack it once with a weapon or Unarmed Strike. If you miss, you regain your Reaction.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 52</i></p>
+		</description>
+		<sheet alt="Studied Response" action="Reaction">
+			<description>When a creature you can see within 60 ft. attacks anyone, attack it once before its attack roll. If you miss, you regain your Reaction. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 3: Hunting Guild" type="Class Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_CLASS_FEATURE_MONSTER_HUNTER_HUNTING_GUILD">
+		<description>
+			<p>You choose a subclass: the Carver, Devourer, Occultist, or Trapper Guild. It gives you features at Monster Hunter levels 3, 7, 10, 15, and 18.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 53</i></p>
+		</description>
+		<rules>
+			<select type="Archetype" name="Hunting Guild" supports="Monster Hunter Subclass" />
+		</rules>
+	</element>
+
+	<element name="Level 4: Ability Score Improvement" type="Class Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_CLASS_FEATURE_MONSTER_HUNTER_ABILITY_SCORE_IMPROVEMENT">
+		<description>
+			<p>You gain the Ability Score Improvement feat or another feat you qualify for. You do so again at Monster Hunter levels 8, 12, and 16.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 53</i></p>
+		</description>
+		<rules>
+			<select type="Feat" name="Ability Score Improvement (Monster Hunter 4)" level="4" />
+			<select type="Feat" name="Ability Score Improvement (Monster Hunter 8)" level="8" />
+			<select type="Feat" name="Ability Score Improvement (Monster Hunter 12)" level="12" />
+			<select type="Feat" name="Ability Score Improvement (Monster Hunter 16)" level="16" />
+		</rules>
+	</element>
+
+	<element name="Level 5: Expert Strike" type="Class Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_CLASS_FEATURE_MONSTER_HUNTER_EXPERT_STRIKE">
+		<description>
+			<p>You add your Intelligence modifier to the attack and damage rolls of your weapons and Unarmed Strikes.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 53</i></p>
+		</description>
+		<sheet alt="Expert Strike">
+			<description>Add {{intelligence:modifier}} to weapon and Unarmed Strike attack and damage rolls. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 6: Improved Monster Grimoire" type="Class Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_CLASS_FEATURE_MONSTER_HUNTER_IMPROVED_MONSTER_GRIMOIRE">
+		<description>
+			<p>You add a third creature type to your Monster Grimoire, and a fourth at level 13. Your weapons and Unarmed Strikes score a Critical Hit on a 19 or 20 against types in your grimoire.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 53</i></p>
+		</description>
+		<sheet alt="Improved Monster Grimoire">
+			<description>Critical Hit on 19–20 against your grimoire’s creature types. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 9: Knowledgeable Defense" type="Class Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_CLASS_FEATURE_MONSTER_HUNTER_KNOWLEDGEABLE_DEFENSE">
+		<description>
+			<p>When a creature of a type in your Monster Grimoire makes you attempt a save, you can make an Intelligence save instead.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 53</i></p>
+		</description>
+		<sheet alt="Knowledgeable Defense">
+			<description>Use an Intelligence save instead of any other against your grimoire’s creature types. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 11: Extra Attack" type="Class Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_CLASS_FEATURE_MONSTER_HUNTER_EXTRA_ATTACK">
+		<description>
+			<p>You can attack twice instead of once when you take the Attack action on your turn.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 53</i></p>
+		</description>
+		<rules>
+			<stat name="extra attack:count" value="2" bonus="extra attack" />
+		</rules>
+	</element>
+
+	<element name="Level 14: Lair Sense" type="Class Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_CLASS_FEATURE_MONSTER_HUNTER_LAIR_SENSE">
+		<description>
+			<p>You have Advantage on saves against lair actions and regional effects, and Resistance to their damage. The same applies to Legendary Actions of types in your Monster Grimoire.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 53</i></p>
+		</description>
+		<sheet alt="Lair Sense">
+			<description>Advantage on saves and Resistance to damage against lair actions, regional effects, and your grimoire types’ Legendary Actions. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 17: Slayer’s Aid" type="Class Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_CLASS_FEATURE_MONSTER_HUNTER_SLAYERS_AID">
+		<description>
+			<p>When you use Studied Response, a friendly creature that can see or hear you can also take its Reaction to attack the same creature with a weapon or Unarmed Strike. It regains its Reaction for this if it has used it. Its attack comes after yours and before the target’s. You regain this at the start of your turn.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 53</i></p>
+		</description>
+		<sheet alt="Slayer’s Aid" usage="1/Turn">
+			<description>When you use Studied Response, an ally that can see or hear you also attacks the creature (it regains its Reaction for this). [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 19: Epic Boon" type="Class Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_CLASS_FEATURE_MONSTER_HUNTER_EPIC_BOON">
+		<description>
+			<p>You gain an Epic Boon feat or another feat you qualify for.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 53</i></p>
+		</description>
+		<rules>
+			<select type="Feat" name="Epic Boon (Monster Hunter 19)" level="19" />
+		</rules>
+	</element>
+
+	<element name="Level 20: Grave Strike" type="Class Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_CLASS_FEATURE_MONSTER_HUNTER_GRAVE_STRIKE">
+		<description>
+			<p>Against types in your Monster Grimoire, you score a Critical Hit on an 18–20. When you do, you can make the creature attempt a Constitution save with a DC equal to the damage (30 at most). On a failure, it drops to 0 Hit Points. You can do this a number of times equal to your Intelligence modifier (minimum of once) per Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 53</i></p>
+		</description>
+		<sheet alt="Grave Strike" usage="{{grave strike:uses}}/Long Rest">
+			<description>On a Critical Hit (18–20) against a grimoire type: Con save, DC = damage (max 30), or it drops to 0 HP. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<stat name="grave strike:uses" value="intelligence:modifier" bonus="base" />
+			<stat name="grave strike:uses" value="1" bonus="base" />
+		</rules>
+	</element>
+</elements>

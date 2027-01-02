@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Path of the Juggernaut</name>
+		<description>Personal-use Aurora content for Tal’Dorei Campaign Setting Reborn. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Path of the Juggernaut" type="Archetype" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_ARCHETYPE_BARBARIAN_PATH_OF_THE_JUGGERNAUT">
+		<supports>Primal Path</supports>
+		<description>
+			<p class="flavor">You are the immovable object and the unstoppable force, both at once.</p>
+			<div element="ID_TCSR_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_JUGGERNAUT_THUNDEROUS_BLOWS" />
+			<div element="ID_TCSR_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_JUGGERNAUT_SPIRIT_OF_THE_MOUNTAIN" />
+			<div element="ID_TCSR_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_JUGGERNAUT_DEMOLISHING_MIGHT" />
+			<div element="ID_TCSR_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_JUGGERNAUT_RESOLUTE_STANCE" />
+			<div element="ID_TCSR_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_JUGGERNAUT_HURRICANE_STRIKE" />
+			<div element="ID_TCSR_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_JUGGERNAUT_UNSTOPPABLE" />
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 165</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_TCSR_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_JUGGERNAUT_THUNDEROUS_BLOWS" level="3" />
+			<grant type="Archetype Feature" id="ID_TCSR_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_JUGGERNAUT_SPIRIT_OF_THE_MOUNTAIN" level="3" />
+			<grant type="Archetype Feature" id="ID_TCSR_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_JUGGERNAUT_DEMOLISHING_MIGHT" level="6" />
+			<grant type="Archetype Feature" id="ID_TCSR_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_JUGGERNAUT_RESOLUTE_STANCE" level="6" />
+			<grant type="Archetype Feature" id="ID_TCSR_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_JUGGERNAUT_HURRICANE_STRIKE" level="10" />
+			<grant type="Archetype Feature" id="ID_TCSR_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_JUGGERNAUT_UNSTOPPABLE" level="14" />
+		</rules>
+	</element>
+
+	<element name="Thunderous Blows" type="Archetype Feature" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_JUGGERNAUT_THUNDEROUS_BLOWS">
+		<description>
+			<p>While raging, when you hit a creature with a melee attack, you can push it up to 5 feet away from you in a direction you choose. At 10th level, you can push it up to 10 feet.</p>
+			<p class="indent">A Huge or larger creature isn’t pushed if it succeeds on a Strength save (DC 8 + your proficiency bonus + your Strength modifier).</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 165</i></p>
+		</description>
+		<sheet>
+			<description level="3">While raging, a melee hit can push the target up to 5 ft. away. Huge or larger: DC {{thunderous blows:dc}} Strength save negates. [TCSR]</description>
+			<description level="10">While raging, a melee hit can push the target up to 10 ft. away. Huge or larger: DC {{thunderous blows:dc}} Strength save negates. [TCSR]</description>
+		</sheet>
+		<rules>
+			<stat name="thunderous blows:dc" value="8" bonus="base" />
+			<stat name="thunderous blows:dc" value="proficiency" bonus="proficiency" />
+			<stat name="thunderous blows:dc" value="strength:modifier" bonus="ability" />
+		</rules>
+	</element>
+
+	<element name="Spirit of the Mountain" type="Archetype Feature" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_JUGGERNAUT_SPIRIT_OF_THE_MOUNTAIN">
+		<description>
+			<p>While raging, you can’t be knocked prone or moved along the ground against your will.</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 166</i></p>
+		</description>
+		<sheet>
+			<description>While raging, you can’t be knocked prone or moved along the ground against your will. [TCSR]</description>
+		</sheet>
+	</element>
+
+	<element name="Demolishing Might" type="Archetype Feature" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_JUGGERNAUT_DEMOLISHING_MIGHT">
+		<description>
+			<p>Your melee weapon attacks deal an extra 1d8 damage to constructs, and double damage to objects and structures.</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 166</i></p>
+		</description>
+		<sheet>
+			<description>Melee weapon attacks deal +1d8 damage to constructs, and double damage to objects and structures. [TCSR]</description>
+		</sheet>
+	</element>
+
+	<element name="Resolute Stance" type="Archetype Feature" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_JUGGERNAUT_RESOLUTE_STANCE">
+		<description>
+			<p>At the start of your turn (no action), you can take a defensive stance until the start of your next turn. You can’t be grappled, attack rolls against you have disadvantage, and your own weapon attacks have disadvantage.</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 166</i></p>
+		</description>
+		<sheet>
+			<description>At the start of your turn (no action), until your next turn: you can’t be grappled, attacks against you have disadvantage, and your weapon attacks have disadvantage. [TCSR]</description>
+		</sheet>
+	</element>
+
+	<element name="Hurricane Strike" type="Archetype Feature" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_JUGGERNAUT_HURRICANE_STRIKE">
+		<description>
+			<p>When you push a creature at least 5 feet, you can use your reaction to leap into an unoccupied space next to it. It must succeed on a Strength save (DC 8 + your proficiency bonus + your Strength modifier) or be knocked prone. The leap costs no movement and doesn’t provoke opportunity attacks.</p>
+			<p class="indent">When you push a creature to within 5 feet of an ally, that ally can use its reaction to make a melee weapon attack against it.</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 166</i></p>
+		</description>
+		<sheet action="Reaction">
+			<description>When you push a creature 5+ ft., leap next to it: DC {{thunderous blows:dc}} Strength save or it falls prone. An ally within 5 ft. of where you push a creature can use its reaction to make a melee weapon attack against it. [TCSR]</description>
+		</sheet>
+	</element>
+
+	<element name="Unstoppable" type="Archetype Feature" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_JUGGERNAUT_UNSTOPPABLE">
+		<description>
+			<p>While raging, your speed can’t be reduced, and you are immune to the frightened, paralyzed, prone, and stunned conditions. While frightened, paralyzed, or stunned, you can still enter a rage as a bonus action, and those conditions don’t affect you while you rage.</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 166</i></p>
+		</description>
+		<sheet>
+			<description>While raging, your speed can’t be reduced and you are immune to being frightened, paralyzed, prone, and stunned. You can rage even while frightened, paralyzed, or stunned. [TCSR]</description>
+		</sheet>
+	</element>
+</elements>

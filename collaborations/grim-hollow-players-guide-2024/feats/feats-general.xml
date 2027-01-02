@@ -1,0 +1,274 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>General Feats</name>
+		<description>Personal-use Aurora content for Grim Hollow: The Player’s Guide (2024 Rules). Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Blackpowder Pistol Expert" type="Feat" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_FEAT_BLACKPOWDER_PISTOL_EXPERT">
+		<supports>General</supports>
+		<requirements>[character:4]||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Level 4+</prerequisite>
+		<description>
+			<p class="flavor">General Feat (Prerequisite: Level 4+)</p>
+			<p class="indent">You gain the following benefits.</p>
+			<p class="indent"><b><i>Ability Score Increase.</i></b> Raise Dexterity, Constitution, or Intelligence by 1 (maximum 20).</p>
+			<p class="indent"><b><i>Deadeye.</i></b> Long range doesn’t give you Disadvantage with a Blackpowder Pistol.</p>
+			<p class="indent"><b><i>Quick Load.</i></b> You ignore its Loading property.</p>
+			<p class="indent"><b><i>Trick Shot.</i></b> Right after a creature within 5 feet moves, you can take a Reaction to shoot it with a Blackpowder Pistol.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 116</i></p>
+		</description>
+		<sheet action="Reaction">
+			<description>Blackpowder Pistol: no long-range Disadvantage, ignore Loading, and shoot a creature within 5 ft. right after it moves. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Increase (Blackpowder Pistol Expert)" supports="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_DEXTERITY|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_CONSTITUTION|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_INTELLIGENCE" />
+		</rules>
+	</element>
+
+	<element name="Expanded Grip" type="Feat" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_FEAT_EXPANDED_GRIP">
+		<supports>General</supports>
+		<requirements>([character:4],[str:13])||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Level 4+, Strength 13+</prerequisite>
+		<description>
+			<p class="flavor">General Feat (Prerequisite: Level 4+, Strength 13+)</p>
+			<p class="indent">You gain the following benefits.</p>
+			<p class="indent"><b><i>Ability Score Increase.</i></b> Raise Strength, Dexterity, or Constitution by 1 (maximum 20).</p>
+			<p class="indent"><b><i>One-Handed Grip.</i></b> A Versatile weapon held in one hand deals its two-handed damage in melee.</p>
+			<p class="indent"><b><i>Zealous Grasp.</i></b> When an effect would make you drop something, you can make a DC 15 Strength save to hold on. You have Advantage on saves to keep your grip.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 116</i></p>
+		</description>
+		<sheet>
+			<description>Versatile weapons deal two-handed damage in one hand. DC 15 Str save to avoid dropping items, and Advantage on such saves. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Increase (Expanded Grip)" supports="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_STRENGTH|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_DEXTERITY|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_CONSTITUTION" />
+		</rules>
+	</element>
+
+	<element name="Hulking Figure" type="Feat" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_FEAT_HULKING_FIGURE">
+		<supports>General</supports>
+		<requirements>([character:4],[str:13])||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Level 4+, Strength 13+</prerequisite>
+		<description>
+			<p class="flavor">General Feat (Prerequisite: Level 4+, Strength 13+)</p>
+			<p class="indent">You gain the following benefits.</p>
+			<p class="indent"><b><i>Ability Score Increase.</i></b> Raise Strength or Constitution by 1 (maximum 20).</p>
+			<p class="indent"><b><i>Brutal.</i></b> Once per turn, an Unarmed Strike deals an extra 1d4 Bludgeoning damage.</p>
+			<p class="indent"><b><i>Intimidating.</i></b> You can add your Strength modifier to Intimidation, Performance, and Persuasion checks.</p>
+			<p class="indent"><b><i>Powerful.</i></b> You count as one size larger, up to Large, for carrying capacity.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 116</i></p>
+		</description>
+		<sheet>
+			<description>Once per turn, +1d4 damage on an Unarmed Strike. One size larger for carrying capacity. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Increase (Hulking Figure)" supports="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_STRENGTH|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_CONSTITUTION" />
+			<stat name="intimidation:misc" value="strength:modifier" />
+			<stat name="performance:misc" value="strength:modifier" />
+			<stat name="persuasion:misc" value="strength:modifier" />
+		</rules>
+	</element>
+
+	<element name="Iron Gut" type="Feat" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_FEAT_IRON_GUT">
+		<supports>General</supports>
+		<requirements>([character:4],[con:13])||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Level 4+, Constitution 13+</prerequisite>
+		<description>
+			<p class="flavor">General Feat (Prerequisite: Level 4+, Constitution 13+)</p>
+			<p class="indent">You gain the following benefits.</p>
+			<p class="indent"><b><i>Ability Score Increase.</i></b> Raise Strength, Constitution, or Charisma by 1 (maximum 20).</p>
+			<p class="indent"><b><i>Inured to Poison.</i></b> You have Advantage on saves to avoid or end being Poisoned.</p>
+			<p class="indent"><b><i>Everything Looks Delicious.</i></b> You have Advantage on Survival checks to forage for food.</p>
+			<p class="indent"><b><i>Quick to Recover.</i></b> As a Bonus Action once per Short or Long Rest, you can expend a Hit Die to regain the roll plus your Constitution modifier.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 116</i></p>
+		</description>
+		<sheet action="Bonus Action" usage="1/Short Rest">
+			<description>Expend a Hit Die to regain the roll + {{constitution:modifier}} HP. Advantage on saves against Poisoned and on foraging. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Increase (Iron Gut)" supports="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_STRENGTH|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_CONSTITUTION|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_CHARISMA" />
+		</rules>
+	</element>
+
+	<element name="Lightning Caster" type="Feat" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_FEAT_LIGHTNING_CASTER">
+		<supports>General</supports>
+		<requirements>([character:4],(ID_INTERNAL_GRANTS_SPELLCASTING_FEATURE||ID_INTERNAL_GRANTS_PACT_MAGIC_FEATURE))||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Level 4+, Spellcasting or Pact Magic Feature</prerequisite>
+		<description>
+			<p class="flavor">General Feat (Prerequisite: Level 4+, Spellcasting or Pact Magic Feature)</p>
+			<p class="indent">You gain the following benefits.</p>
+			<p class="indent"><b><i>Ability Score Increase.</i></b> Raise Intelligence, Wisdom, or Charisma by 1 (maximum 20).</p>
+			<p class="indent"><b><i>Dual Target.</i></b> When you cast a cantrip with a casting time of an action at one creature, you can use a Bonus Action to target a second creature in range.</p>
+			<p class="indent"><b><i>Immediate Response.</i></b> Once per Long Rest, a spell you cast as a Reaction doesn’t expend a spell slot.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 116</i></p>
+		</description>
+		<sheet action="Bonus Action">
+			<description>A single-target cantrip also targets a second creature. 1/Long Rest: a Reaction spell costs no slot. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Increase (Lightning Caster)" supports="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_INTELLIGENCE|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_WISDOM|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_CHARISMA" />
+		</rules>
+	</element>
+
+	<element name="Medician of the Morbus Doctore" type="Feat" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_FEAT_MEDICIAN_OF_THE_MORBUS_DOCTORE">
+		<supports>General</supports>
+		<requirements>([character:4],ID_GHPG24_FEAT_TRIAGE_EXPERT)||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Level 4+, Triage Expert Feat</prerequisite>
+		<description>
+			<p class="flavor">General Feat (Prerequisite: Level 4+, Triage Expert Feat)</p>
+			<p class="indent">You gain the following benefits.</p>
+			<p class="indent"><b><i>Adept Medic.</i></b> With Blood and Bone, the creature can spend up to three Hit Dice.</p>
+			<p class="indent"><b><i>Battle Surgeon.</i></b> With Blood and Bone, the creature can spend three Hit Dice to end Blinded, Deafened, Paralyzed, Poisoned, or Stunned on itself, or to cure one Grievous Wound, instead of regaining Hit Points.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 116</i></p>
+		</description>
+		<sheet>
+			<description>Blood and Bone: the creature can spend up to 3 Hit Dice, or 3 to end Blinded, Deafened, Paralyzed, Poisoned, or Stunned, or cure a Grievous Wound. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Nimble Physique" type="Feat" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_FEAT_NIMBLE_PHYSIQUE">
+		<supports>General</supports>
+		<requirements>([character:4],[dex:13])||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Level 4+, Dexterity 13+</prerequisite>
+		<description>
+			<p class="flavor">General Feat (Prerequisite: Level 4+, Dexterity 13+)</p>
+			<p class="indent">You gain the following benefits.</p>
+			<p class="indent"><b><i>Ability Score Increase.</i></b> Raise Strength, Dexterity, or Constitution by 1 (maximum 20).</p>
+			<p class="indent"><b><i>Dodgy.</i></b> Without armor or a Shield, you can take the Dodge action as a Bonus Action.</p>
+			<p class="indent"><b><i>Slippery.</i></b> While you are Grappled or Restrained, your attacks have no Disadvantage and attacks against you have no Advantage.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 116</i></p>
+		</description>
+		<sheet action="Bonus Action">
+			<description>Dodge, without armor or a Shield. Being Grappled or Restrained doesn’t affect attacks by or against you. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Increase (Nimble Physique)" supports="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_STRENGTH|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_DEXTERITY|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_CONSTITUTION" />
+		</rules>
+	</element>
+
+	<element name="Sangromantic Initiate" type="Feat" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_FEAT_SANGROMANTIC_INITIATE">
+		<supports>General</supports>
+		<requirements>([character:4],(ID_INTERNAL_GRANTS_SPELLCASTING_FEATURE||ID_INTERNAL_GRANTS_PACT_MAGIC_FEATURE))||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Level 4+, Spellcasting or Pact Magic Feature</prerequisite>
+		<description>
+			<p class="flavor">General Feat (Prerequisite: Level 4+, Spellcasting or Pact Magic Feature)</p>
+			<p class="indent">You gain the following benefits.</p>
+			<p class="indent"><b><i>Blood Magic.</i></b> Choose a Sangromancy spell of a level you have spell slots for. You always have it prepared, can cast it once per Long Rest without a slot, and can cast it with slots.</p>
+			<p class="indent"><b><i>Sanguine Potency.</i></b> You have two d12s that you can expend instead of Hit Dice on Sangromancy spells. They return on a Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 117</i></p>
+		</description>
+		<sheet usage="2d12/Long Rest">
+			<description>Expend instead of Hit Dice on Sangromancy spells. 1/Long Rest: cast your chosen Sangromancy spell without a slot. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<select type="Spell" name="Sangromantic Initiate" supports="Sangromancy" />
+		</rules>
+	</element>
+
+	<element name="Shadowsteel Adept" type="Feat" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_FEAT_SHADOWSTEEL_ADEPT">
+		<supports>General</supports>
+		<requirements>([character:4],(ID_INTERNAL_GRANTS_SPELLCASTING_FEATURE||ID_INTERNAL_GRANTS_PACT_MAGIC_FEATURE))||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Level 4+, Spellcasting or Pact Magic Feature</prerequisite>
+		<description>
+			<p class="flavor">General Feat (Prerequisite: Level 4+, Spellcasting or Pact Magic Feature)</p>
+			<p class="indent">You gain the following benefits.</p>
+			<p class="indent"><b><i>Ability Score Increase.</i></b> Raise Intelligence, Wisdom, or Charisma by 1 (maximum 20).</p>
+			<p class="indent"><b><i>Curse Caster.</i></b> You always have the Shadowsteel curses prepared and can cast them with your spell slots.</p>
+			<p class="indent"><b><i>Shadowsteel’s Bite.</i></b> While holding your Shadowsteel Focus, you have +1 to spell attack rolls and spell save DCs.</p>
+			<p class="indent"><b><i>Shadowsteel Weapon.</i></b> If the focus is also a weapon, it has +1 to attack and damage rolls.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 117</i></p>
+		</description>
+		<sheet>
+			<description>You have the Shadowsteel curses prepared. Holding your Shadowsteel Focus: +1 to spell attacks and save DCs, and +1 to attack and damage rolls if it is a weapon. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Increase (Shadowsteel Adept)" supports="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_INTELLIGENCE|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_WISDOM|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_CHARISMA" />
+		</rules>
+	</element>
+
+	<element name="Shadowsteel Master" type="Feat" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_FEAT_SHADOWSTEEL_MASTER">
+		<supports>General</supports>
+		<requirements>([character:4],[character:8],ID_GHPG24_FEAT_SHADOWSTEEL_ADEPT)||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Level 4+, Level 8+, Shadowsteel Adept Feat</prerequisite>
+		<description>
+			<p class="flavor">General Feat (Prerequisite: Level 4+, Level 8+, Shadowsteel Adept Feat)</p>
+			<p class="indent">You gain the following benefits.</p>
+			<p class="indent"><b><i>Ability Score Increase.</i></b> Raise Intelligence, Wisdom, or Charisma by 1 (maximum 20).</p>
+			<p class="indent"><b><i>Necrotic Harmony.</i></b> While holding your Shadowsteel Focus, a spell with an attack roll or save deals an extra 1d4 Necrotic damage per slot level to one target you hit or that failed.</p>
+			<p class="indent"><b><i>Necrotic Weapon.</i></b> If the focus is also a weapon, it has +2 to attack and damage rolls, and once on each of your turns a hit with it deals an extra 2d8 Necrotic damage.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 117</i></p>
+		</description>
+		<sheet>
+			<description>Holding your Shadowsteel Focus: a spell deals +1d4 Necrotic per slot level to one affected target. As a weapon: +2 to attack and damage, and once per turn +2d8 Necrotic. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Increase (Shadowsteel Master)" supports="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_INTELLIGENCE|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_WISDOM|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_CHARISMA" />
+		</rules>
+	</element>
+
+	<element name="Syndicate Spy" type="Feat" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_FEAT_SYNDICATE_SPY">
+		<supports>General</supports>
+		<requirements>([character:4],ID_GHPG24_BACKGROUND_SYNDICATE_SMUGGLER)||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Level 4+, Syndicate Smuggler Background</prerequisite>
+		<description>
+			<p class="flavor">General Feat (Prerequisite: Level 4+, Syndicate Smuggler Background)</p>
+			<p class="indent">You gain the following benefits.</p>
+			<p class="indent"><b><i>Locksmith.</i></b> You have proficiency with Thieves’ Tools. With them, you can craft a key in 10 minutes with the lock.</p>
+			<p class="indent"><b><i>Master of Disguise.</i></b> You have proficiency with a Disguise Kit. After 10 minutes donning a Costume, you choose every detail of how you look and sound, even another species of your size and basic shape. Your statistics don’t change.</p>
+			<p class="indent"><b><i>Master Calligrapher.</i></b> You have proficiency with a Forgery Kit, and can mimic handwriting without the 10-word limit.</p>
+			<p class="indent"><b><i>Blending In.</i></b> To hide from creatures that aren’t Hostile to you, you need only be Lightly Obscured, and can use Charisma for the check.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 118</i></p>
+		</description>
+		<sheet>
+			<description>10 minutes: craft a key for a lock, or a perfect disguise with a Costume. Hide from non-Hostile creatures while Lightly Obscured, with Charisma if you like. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_TOOL_PROFICIENCY_THIEVES_TOOLS" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_TOOL_PROFICIENCY_DISGUISE_KIT" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_TOOL_PROFICIENCY_FORGERY_KIT" />
+		</rules>
+	</element>
+
+	<element name="Thrown Weapon Master" type="Feat" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_FEAT_THROWN_WEAPON_MASTER">
+		<supports>General</supports>
+		<requirements>([character:4],([str:13]||[dex:13]))||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Level 4+, Strength or Dexterity 13+</prerequisite>
+		<description>
+			<p class="flavor">General Feat (Prerequisite: Level 4+, Strength or Dexterity 13+)</p>
+			<p class="indent">You gain the following benefits.</p>
+			<p class="indent"><b><i>Ability Score Increase.</i></b> Raise Strength or Dexterity by 1 (maximum 20).</p>
+			<p class="indent"><b><i>Multithrow.</i></b> After you take the Attack action to throw a Simple Thrown weapon, you can throw two more as a Bonus Action.</p>
+			<p class="indent"><b><i>Quick Hands.</i></b> As a Bonus Action with a free hand, you can retrieve and stow or wield all Simple Thrown weapons within 5 feet.</p>
+			<p class="indent"><b><i>Returning.</i></b> Simple Thrown weapons you are proficient with have the Returning mastery property.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 118</i></p>
+		</description>
+		<sheet action="Bonus Action">
+			<description>After throwing a Simple weapon with the Attack action, throw two more, or retrieve all within 5 ft. Your Simple Thrown weapons return to you. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Increase (Thrown Weapon Master)" supports="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_STRENGTH|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_DEXTERITY" />
+		</rules>
+	</element>
+
+	<element name="Witch Hunter" type="Feat" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_FEAT_WITCH_HUNTER">
+		<supports>General</supports>
+		<requirements>[character:4]||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Level 4+</prerequisite>
+		<description>
+			<p class="flavor">General Feat (Prerequisite: Level 4+)</p>
+			<p class="indent">You gain the following benefits.</p>
+			<p class="indent"><b><i>Ability Score Increase.</i></b> Raise Strength, Constitution, or Wisdom by 1 (maximum 20).</p>
+			<p class="indent"><b><i>Dodge Spells.</i></b> When a spell targets only you with no area, you can take a Reaction to make a Wisdom save against its DC. On a success, the caster must choose another target, or the spell is wasted.</p>
+			<p class="indent"><b><i>Keep Your Enemies Close.</i></b> When you hit a spellcaster with a melee weapon or Unarmed Strike, you can reduce its Speed by 15 feet until the start of your next turn.</p>
+			<p class="indent"><b><i>Resist Curses.</i></b> You have Advantage on saves against Shadowsteel curses and spells that last more than 10 minutes.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 118</i></p>
+		</description>
+		<sheet action="Reaction">
+			<description>Wis save to avoid a spell that targets only you. Melee hits slow spellcasters by 15 ft. Advantage on saves against Shadowsteel curses and spells lasting over 10 minutes. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Increase (Witch Hunter)" supports="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_STRENGTH|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_CONSTITUTION|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_WISDOM" />
+		</rules>
+	</element>
+</elements>

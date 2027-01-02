@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Gnome</name>
+		<description>Personal-use Aurora content for Book of Ebon Tides. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Prescience" type="Racial Trait" source="Book of Ebon Tides" id="ID_BET_RACIAL_TRAIT_WYRD_GNOME_PRESCIENCE">
+		<description>
+			<p>When you finish a long rest, roll a d20 and note it. Once before your next long rest, you can replace an attack roll, save, or check by you or a creature you can see with that number, deciding before the roll.</p>
+			<p class="indent">If 20 wyrd gnomes are within half a mile when you roll, add 1. Add another 1 each time that number doubles (40, 80, and so on), up to +5.</p>
+			<p><i>Source: Book of Ebon Tides, p. 40</i></p>
+		</description>
+		<sheet usage="1/Long Rest">
+			<description>Replace an attack roll, save, or check by you or a creature you can see with the d20 you rolled at your last long rest (choose before the roll). [BET]</description>
+		</sheet>
+	</element>
+
+	<element name="Natural Diviner" type="Racial Trait" source="Book of Ebon Tides" id="ID_BET_RACIAL_TRAIT_WYRD_GNOME_NATURAL_DIVINER">
+		<description>
+			<p>You know <i>guidance</i>. At 3rd level, you can cast <i>identify</i> with no material components, and at 5th level <i>augury</i>, each once per long rest. Wisdom is your spellcasting ability for them.</p>
+			<p><i>Source: Book of Ebon Tides, p. 40</i></p>
+			<div class="reference"><div element="ID_PHB_SPELL_GUIDANCE" /><div element="ID_PHB_SPELL_IDENTIFY" /><div element="ID_PHB_SPELL_AUGURY" /></div>
+		</description>
+		<sheet>
+			<description level="1">Wisdom is your spellcasting ability for Guidance. [BET]</description>
+			<description level="3">Cast Identify (no material components) once per long rest. Wisdom is your spellcasting ability. [BET]</description>
+			<description level="5">Cast Identify (no material components) and Augury, each once per long rest. Wisdom is your spellcasting ability. [BET]</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_PHB_SPELL_GUIDANCE" />
+			<grant type="Spell" id="ID_PHB_SPELL_IDENTIFY" level="3" />
+			<grant type="Spell" id="ID_PHB_SPELL_AUGURY" level="5" />
+		</rules>
+	</element>
+
+	<element name="Wyrd Gnome" type="Sub Race" source="Book of Ebon Tides" id="ID_BET_SUB_RACE_WYRD_GNOME">
+		<supports>Gnome</supports>
+		<description>
+			<p class="flavor">One eye blue and one green, and answers ready before the question.</p>
+			<p class="indent">Builds on the gnome race in the <i>Player’s Handbook</i>.</p>
+			<p class="indent"><b><i>Ability Score Increase.</i></b> +1 Wisdom.</p>
+			<div element="ID_BET_RACIAL_TRAIT_WYRD_GNOME_PRESCIENCE" />
+			<div element="ID_BET_RACIAL_TRAIT_WYRD_GNOME_NATURAL_DIVINER" />
+			<p><i>Source: Book of Ebon Tides, p. 40</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="wisdom" value="1" requirements="!(ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI||ID_INTERNAL_GRANTS_BACKGROUND_ASI)" />
+			<select type="Ability Score Improvement" name="Custom Ability Score Improvement +1 (Wyrd Gnome)" supports="Custom Ability Score Increase 1" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI,!ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<grant type="Racial Trait" id="ID_BET_RACIAL_TRAIT_WYRD_GNOME_PRESCIENCE" />
+			<grant type="Racial Trait" id="ID_BET_RACIAL_TRAIT_WYRD_GNOME_NATURAL_DIVINER" />
+		</rules>
+	</element>
+</elements>

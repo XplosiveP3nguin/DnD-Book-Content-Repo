@@ -1,0 +1,379 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Fiend Transformation</name>
+		<description>Personal-use Aurora content for Grim Hollow: The Player’s Guide (2024 Rules). Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Fiendish Soul" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_FIEND_FIENDISH_SOUL">
+		<supports>GHPG24 Fiend Granted Boon</supports>
+		<description>
+			<p>You are also a Fiend. You have Advantage on Deception checks, and Resistance to Acid, Cold, or Fire damage (your choice).</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 143</i></p>
+		</description>
+		<sheet>
+			<description>Advantage on Deception checks. You are also a Fiend. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<select type="Condition" name="Fiendish Soul" supports="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_ACID|ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_COLD|ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_FIRE" />
+		</rules>
+	</element>
+
+	<element name="Devilish Contractor" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_FIEND_DEVILISH_CONTRACTOR">
+		<supports>GHPG24 Fiend Boon, GHPG24 Fiend Boon 1</supports>
+		<description>
+			<p>You can bind a mortal Humanoid’s soul with a contract they sign willingly and knowingly. It needs magical ink and paper worth 10 GP per Transformation Stage. Within 7 days, they get what they asked for, which can’t directly benefit you or an ally, and no ally can sign. You get a Gift of Damnation of your stage or lower.</p>
+			<p class="indent">You can hold any number of contracts but only one active gift. You can replace it when you gain another, or after a Long Rest with any gift from a signed contract.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 143</i></p>
+		</description>
+		<sheet>
+			<description>Sign a mortal’s contract (10 GP per stage) for a Gift of Damnation. Swap your active gift after a Long Rest. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<select type="Racial Trait" name="Gift of Damnation" supports="GHPG24 Gift of Damnation" optional="true" />
+		</rules>
+	</element>
+
+	<element name="Infernal Smite" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_FIEND_INFERNAL_SMITE">
+		<supports>GHPG24 Fiend Boon, GHPG24 Fiend Boon 1</supports>
+		<description>
+			<p>Once on each of your turns when you damage a creature with a weapon attack, Unarmed Strike, or cantrip, you can deal an extra 1d6 damage per Transformation Stage of your Fiendish Soul type. You can do this a number of times equal to your Proficiency Bonus plus your Transformation Stage per Short or Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 143</i></p>
+		</description>
+		<sheet usage="{{transformation:uses}}/Short Rest">
+			<description>Once per turn on a weapon, Unarmed Strike, or cantrip hit: +{{transformation:stage}}d6 damage of your Fiendish Soul type. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Fiend Bound (Flaw)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_FIEND_FIEND_BOUND_FLAW">
+		<supports>GHPG24 Fiend Flaw</supports>
+		<description>
+			<p>You have Disadvantage on Death Saving Throws.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 143</i></p>
+		</description>
+		<sheet>
+			<description>You have Disadvantage on Death Saving Throws. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Stage 1" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_FIEND_STAGE_1">
+		<supports>GHPG24 Fiend Stage</supports>
+		<description>
+			<p>Fiend, Stage 1.</p>
+			<div element="ID_GHPG24_TRANSFORMATION_FIEND_FIENDISH_SOUL" />
+			<div element="ID_GHPG24_TRANSFORMATION_FIEND_FIEND_BOUND_FLAW" />
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 143</i></p>
+		</description>
+		<rules>
+			<stat name="transformation:dc" value="8" bonus="base" />
+			<stat name="transformation:dc" value="proficiency" />
+			<stat name="transformation:uses" value="proficiency" bonus="base" />
+			<stat name="transformation:stage" value="1" />
+			<stat name="transformation:dc" value="1" />
+			<stat name="transformation:uses" value="1" />
+			<grant type="Racial Trait" id="ID_GHPG24_TRANSFORMATION_FIEND_FIENDISH_SOUL" />
+			<grant type="Racial Trait" id="ID_GHPG24_TRANSFORMATION_FIEND_FIEND_BOUND_FLAW" />
+			<select type="Racial Trait" name="Stage 1 Boon (Fiend)" supports="GHPG24 Fiend Boon 1" />
+		</rules>
+	</element>
+
+	<element name="Daemonic Brand" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_FIEND_DAEMONIC_BRAND">
+		<supports>GHPG24 Fiend Boon, GHPG24 Fiend Boon 2</supports>
+		<description>
+			<p>As a Bonus Action, a creature you can see within 60 feet must succeed on a Wisdom save (DC 8 plus your Proficiency Bonus plus your Transformation Stage) or be branded for 1 minute. Choose one effect. You can do this a number of times equal to your Proficiency Bonus per Long Rest.</p>
+			<ul><li>It has –2 to saves.</li><li>The first attack against it each turn has Advantage.</li><li>It can’t regain Hit Points.</li></ul>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 143</i></p>
+		</description>
+		<sheet action="Bonus Action" usage="{{proficiency}}/Long Rest">
+			<description>A creature within 60 ft.: DC {{transformation:dc}} Wis save, or for 1 minute: –2 to saves, Advantage on the first attack against it each turn, or no regaining HP. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Enhanced Contract" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_FIEND_ENHANCED_CONTRACT">
+		<supports>GHPG24 Fiend Boon, GHPG24 Fiend Boon 2</supports>
+		<requirements>ID_GHPG24_TRANSFORMATION_FIEND_DEVILISH_CONTRACTOR</requirements>
+		<description>
+			<p><b><i>Prerequisite.</i></b> Devilish Contractor</p>
+			<p class="indent">You can switch your Gift of Damnation after a Short or Long Rest. When you do, you gain Temporary Hit Points equal to 5 times your Transformation Stage.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 143</i></p>
+		</description>
+		<sheet>
+			<description>Switch gifts after a Short or Long Rest, gaining 5 × your stage Temporary HP. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Fiend Form (Flaw)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_FIEND_FIEND_FORM_FLAW">
+		<supports>GHPG24 Fiend Flaw</supports>
+		<description>
+			<p>You have red, leathery skin, horns, teeth, and nails. You can take on your old appearance, but stress can reveal you: becoming Bloodied, concentrating on a spell, falling Unconscious, entering hallowed ground, meeting Celestials or other Fiends, or choosing to. The GM can then call for a Constitution save (DC 13 at Stage 2, 16 at Stage 3, 20 at Stage 4). On a failure, your true form shows. Non-evil creatures that see it turn Hostile unless the GM decides otherwise.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 143</i></p>
+		</description>
+		<sheet>
+			<description>You can disguise your true form. Under stress, a Con save (DC 13, 16, or 20 by stage) or it shows, and non-evil creatures turn Hostile. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Stage 2" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_FIEND_STAGE_2">
+		<supports>GHPG24 Fiend Stage</supports>
+		<description>
+			<p>Fiend, Stage 2. You also have everything from the stages before it.</p>
+			<div element="ID_GHPG24_TRANSFORMATION_FIEND_FIEND_FORM_FLAW" />
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 143</i></p>
+		</description>
+		<rules>
+			<grant type="Racial Trait" id="ID_GHPG24_TRANSFORMATION_FIEND_STAGE_1" />
+			<stat name="transformation:stage" value="1" />
+			<stat name="transformation:dc" value="1" />
+			<stat name="transformation:uses" value="1" />
+			<grant type="Racial Trait" id="ID_GHPG24_TRANSFORMATION_FIEND_FIEND_FORM_FLAW" />
+			<select type="Racial Trait" name="Stage 2 Boon (Fiend)" supports="GHPG24 Fiend Boon 2" />
+		</rules>
+	</element>
+
+	<element name="Devilish Subcontractor" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_FIEND_DEVILISH_SUBCONTRACTOR">
+		<supports>GHPG24 Fiend Boon, GHPG24 Fiend Boon 3</supports>
+		<requirements>ID_GHPG24_TRANSFORMATION_FIEND_ENHANCED_CONTRACT</requirements>
+		<description>
+			<p><b><i>Prerequisite.</i></b> Enhanced Contract</p>
+			<p class="indent">You can have two Gifts of Damnation at once, but still switch only one per rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 144</i></p>
+		</description>
+		<sheet>
+			<description>Two Gifts of Damnation at once. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<select type="Racial Trait" name="Gift of Damnation (Second)" supports="GHPG24 Gift of Damnation" optional="true" />
+		</rules>
+	</element>
+
+	<element name="Overwhelming Brand" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_FIEND_OVERWHELMING_BRAND">
+		<supports>GHPG24 Fiend Boon, GHPG24 Fiend Boon 3</supports>
+		<requirements>ID_GHPG24_TRANSFORMATION_FIEND_DAEMONIC_BRAND</requirements>
+		<description>
+			<p><b><i>Prerequisite.</i></b> Daemonic Brand</p>
+			<p class="indent">A creature under your Daemonic Brand suffers one more effect:</p>
+			<ul><li>Its Speed is halved, and you can move it up to 10 feet horizontally on your turn.</li><li>It is Blinded, until you choose to end that on your turn.</li></ul>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 144</i></p>
+		</description>
+		<sheet>
+			<description>Your brand also halves Speed and lets you move the creature 10 ft. on your turn, or Blinds it. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Pull of the Netherworld (Flaw)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_FIEND_PULL_OF_THE_NETHERWORLD_FLAW">
+		<supports>GHPG24 Fiend Flaw</supports>
+		<description>
+			<p>When you roll a 1 on a D20 Test, you take 6d6 Psychic damage, ignoring Resistance and Immunity, once per Short Rest. If this reduces you to 0 Hit Points, you die, and only spells of level 7 or higher can bring you back.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 144</i></p>
+		</description>
+		<sheet>
+			<description>When you roll a 1 on a D20 Test, you take 6d6 Psychic damage, ignoring Resistance and Immunity, once per Short Rest. If this reduces you to 0 Hit Points, you die, and only spells of level 7 or higher can bring you back. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Stage 3" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_FIEND_STAGE_3">
+		<supports>GHPG24 Fiend Stage</supports>
+		<description>
+			<p>Fiend, Stage 3. You also have everything from the stages before it.</p>
+			<div element="ID_GHPG24_TRANSFORMATION_FIEND_PULL_OF_THE_NETHERWORLD_FLAW" />
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 144</i></p>
+		</description>
+		<rules>
+			<grant type="Racial Trait" id="ID_GHPG24_TRANSFORMATION_FIEND_STAGE_2" />
+			<stat name="transformation:stage" value="1" />
+			<stat name="transformation:dc" value="1" />
+			<stat name="transformation:uses" value="1" />
+			<grant type="Racial Trait" id="ID_GHPG24_TRANSFORMATION_FIEND_PULL_OF_THE_NETHERWORLD_FLAW" />
+			<select type="Racial Trait" name="Stage 3 Boon (Fiend)" supports="GHPG24 Fiend Boon 3" />
+		</rules>
+	</element>
+
+	<element name="Abyssal Resistance" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_FIEND_ABYSSAL_RESISTANCE">
+		<supports>GHPG24 Fiend Boon, GHPG24 Fiend Boon 4</supports>
+		<description>
+			<p>You are immune to your Fiendish Soul type and have Resistance to the other two of Acid, Cold, and Fire, and to damage from nonmagical weapons and Unarmed Strikes.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 144</i></p>
+		</description>
+		<sheet>
+			<description>Immune to your Fiendish Soul type. Resistance to nonmagical weapon and Unarmed Strike damage. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_ACID" />
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_COLD" />
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_FIRE" />
+		</rules>
+	</element>
+
+	<element name="Infernal Summons" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_FIEND_INFERNAL_SUMMONS">
+		<supports>GHPG24 Fiend Boon, GHPG24 Fiend Boon 4</supports>
+		<description>
+			<p>As a Magic action, you summon up to four Fiends of CR 4 or lower, chosen by the GM, within 30 feet for 1 minute. They are Friendly, act right after you, and obey you, or Dodge without orders. The book gives no limit on uses.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 144</i></p>
+		</description>
+		<sheet action="Action">
+			<description>Summon up to four Fiends of CR 4 or lower within 30 ft. for 1 minute. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Ultimate Brand" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_FIEND_ULTIMATE_BRAND">
+		<supports>GHPG24 Fiend Boon, GHPG24 Fiend Boon 4</supports>
+		<requirements>ID_GHPG24_TRANSFORMATION_FIEND_OVERWHELMING_BRAND</requirements>
+		<description>
+			<p><b><i>Prerequisite.</i></b> Overwhelming Brand</p>
+			<p class="indent">When a creature with your Daemonic Brand starts its turn, you can take a Reaction to decide its move and action. It repeats the Wisdom save at the end of that turn. On a success, you can’t do this again during that brand.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 144</i></p>
+		</description>
+		<sheet action="Reaction">
+			<description>Choose a branded creature’s move and action on its turn. It then repeats the save to stop further control. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="True Name (Flaw)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_FIEND_TRUE_NAME_FLAW">
+		<supports>GHPG24 Fiend Flaw</supports>
+		<description>
+			<p>You receive a True Name, and a talisman bearing it in Infernal. A creature of CR 10 or higher within 10 feet that knows it can speak it as a Magic action. You must succeed on a DC 20 Charisma save or suffer these effects for 1 minute, with a save at the end of each of your turns:</p>
+			<ul><li>You are Charmed, even if immune.</li><li>As a Bonus Action, the speaker can make you move up to your Speed and use your action to attack or cast a cantrip at a target it chooses.</li><li>Attacks against you have Advantage, and you have Disadvantage on saves.</li><li>You can’t regain Hit Points and lose all Temporary Hit Points.</li></ul>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 144</i></p>
+		</description>
+		<sheet>
+			<description>If a CR 10+ creature within 10 ft. speaks your True Name: DC 20 Cha save or it controls you for 1 minute. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Stage 4" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_FIEND_STAGE_4">
+		<supports>GHPG24 Fiend Stage</supports>
+		<description>
+			<p>Fiend, Stage 4. You also have everything from the stages before it.</p>
+			<div element="ID_GHPG24_TRANSFORMATION_FIEND_TRUE_NAME_FLAW" />
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 144</i></p>
+		</description>
+		<rules>
+			<grant type="Racial Trait" id="ID_GHPG24_TRANSFORMATION_FIEND_STAGE_3" />
+			<stat name="transformation:stage" value="1" />
+			<stat name="transformation:dc" value="1" />
+			<stat name="transformation:uses" value="1" />
+			<grant type="Racial Trait" id="ID_GHPG24_TRANSFORMATION_FIEND_TRUE_NAME_FLAW" />
+			<select type="Racial Trait" name="Stage 4 Boon (Fiend)" supports="GHPG24 Fiend Boon 4" />
+		</rules>
+	</element>
+
+	<element name="Fiend Transformation" type="Item" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ITEM_FIEND_TRANSFORMATION">
+		<description>
+			<p><i>Equip this item to become one, and choose your stage. It stays hidden from the inventory on the character sheet.</i></p>
+			<p class="indent">Your GM decides when a transformation starts and when you reach a new stage, tied to an event in the story. As a guide: Stage 1 at character levels 1–4, Stage 2 at 5–10, Stage 3 at 11–16, and Stage 4 at 17–20.</p>
+			<table><thead><tr><td>Stage</td><td>Boons</td><td>Flaw</td></tr></thead><tr><td>1</td><td>Fiendish Soul; choose 1 of Devilish Contractor, Infernal Smite</td><td>Fiend Bound</td></tr><tr><td>2</td><td>choose 1 of Daemonic Brand, Enhanced Contract</td><td>Fiend Form</td></tr><tr><td>3</td><td>choose 1 of Devilish Subcontractor, Overwhelming Brand</td><td>Pull of the Netherworld</td></tr><tr><td>4</td><td>choose 1 of Abyssal Resistance, Infernal Summons, Ultimate Brand</td><td>True Name</td></tr></table>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 143</i></p>
+		</description>
+		<setters>
+			<set name="keywords">Grim Hollow, transformation, fiend</set>
+			<set name="category">Additional Feature</set>
+			<set name="slot">misc</set>
+			<set name="inventory-hidden">true</set>
+		</setters>
+		<rules>
+			<select type="Racial Trait" name="Transformation Stage (Fiend)" supports="GHPG24 Fiend Stage" />
+		</rules>
+	</element>
+
+	<element name="Gift of Joyous Life (Stage 1)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_FIEND_GIFT_OF_JOYOUS_LIFE_STAGE_1">
+		<supports>GHPG24 Gift of Damnation</supports>
+		<description>
+			<p>At the start of your turn while you are Bloodied, you can roll a Hit Die and regain that many Hit Points. On a 1, you regain none and take 1 Force damage. Once per Short or Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 145</i></p>
+		</description>
+		<sheet usage="1/Short Rest">
+			<description>At the start of your turn while Bloodied, roll a Hit Die to regain that many HP. On a 1, take 1 Force damage instead. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Gift of Prodigious Talent (Stage 1)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_FIEND_GIFT_OF_PRODIGIOUS_TALENT_STAGE_1">
+		<supports>GHPG24 Gift of Damnation</supports>
+		<description>
+			<p>Choose two skills and gain Expertise in them. When you roll a 1 or 2 on a check with one, you lose half your maximum Hit Dice, rounded down, and don’t regain them until you finish two Long Rests.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 145</i></p>
+		</description>
+		<sheet>
+			<description>Expertise in two skills. A 1 or 2 on a check with them costs half your maximum Hit Dice until two Long Rests. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<select type="Proficiency" name="Gift of Prodigious Talent" supports="Skill Expertise" number="2" />
+		</rules>
+	</element>
+
+	<element name="Gift of Unsurpassed Fortune (Stage 1)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_FIEND_GIFT_OF_UNSURPASSED_FORTUNE_STAGE_1">
+		<supports>GHPG24 Gift of Damnation</supports>
+		<description>
+			<p>When an enemy you can see within 10 feet succeeds on an attack roll or save, you can take a Reaction to roll a d20. On a 6 or higher, it misses or fails instead, and you regain your Reaction. Otherwise, you take 1d6 Psychic damage per Transformation Stage, which can’t be reduced. Once per Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 145</i></p>
+		</description>
+		<sheet action="Reaction" usage="1/Long Rest">
+			<description>When an enemy within 10 ft. succeeds on an attack or save, roll a d20: 6+ turns it into a failure; otherwise take {{transformation:stage}}d6 Psychic damage. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Gift of Liberating Freedom (Stage 2)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_FIEND_GIFT_OF_LIBERATING_FREEDOM_STAGE_2">
+		<supports>GHPG24 Gift of Damnation</supports>
+		<description>
+			<p>As a Bonus Action while not in Heavy armor, you grow wings with a Fly Speed of half your Speed. They go when you dismiss them as a Bonus Action, fall Unconscious, or become Bloodied. You can have them for 1 hour in total per Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 145</i></p>
+		</description>
+		<sheet action="Bonus Action" usage="1 hour/Long Rest">
+			<description>Fly Speed of half your Speed, until you are Bloodied or Unconscious. Not in Heavy armor. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Gift of Unfettered Glory (Stage 2)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_FIEND_GIFT_OF_UNFETTERED_GLORY_STAGE_2">
+		<supports>GHPG24 Gift of Damnation</supports>
+		<description>
+			<p>When you damage a creature with a melee attack, an Unarmed Strike, or a cantrip, you deal an extra 2 Force damage per Transformation Stage. Each Hit Die you roll on a Short Rest restores 2 fewer Hit Points.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 145</i></p>
+		</description>
+		<sheet>
+			<description>+2 Force damage per stage on melee, Unarmed Strike, and cantrip damage. Hit Dice restore 2 fewer HP. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Gift of Second Chances (Stage 3)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_FIEND_GIFT_OF_SECOND_CHANCES_STAGE_3">
+		<supports>GHPG24 Gift of Damnation</supports>
+		<description>
+			<p>When you drop to 0 Hit Points, you can take a Reaction to roll a Hit Die. On a 2 or higher, you have that many Hit Points. On a 1, you suffer a Death Saving Throw failure. Once per Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 145</i></p>
+		</description>
+		<sheet action="Reaction" usage="1/Long Rest">
+			<description>At 0 HP, roll a Hit Die: on 2+, have that many HP; on a 1, one Death Save failure. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Gift of Unconditional Love (Stage 3)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_FIEND_GIFT_OF_UNCONDITIONAL_LOVE_STAGE_3">
+		<supports>GHPG24 Gift of Damnation</supports>
+		<description>
+			<p>When a creature you can see within 30 feet fails a save, you can take a Reaction to gain Temporary Hit Points equal to 1d10 plus your Transformation Stage. On a 1, you gain none and fall Prone. Once per Short or Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 145</i></p>
+		</description>
+		<sheet action="Reaction" usage="1/Short Rest">
+			<description>When a creature within 30 ft. fails a save, gain 1d10 + {{transformation:stage}} Temporary HP. On a 1, fall Prone instead. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Gift of Martial Prowess (Stage 4)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_FIEND_GIFT_OF_MARTIAL_PROWESS_STAGE_4">
+		<supports>GHPG24 Gift of Damnation</supports>
+		<description>
+			<p>Once per turn when you miss with a weapon or Unarmed Strike, you can reroll. You then spend 3 Hit Dice: on a hit, add them as Force damage, and on a miss, take them as Psychic damage. You need 3 Hit Dice. Once a reroll hits, you can’t do this again until you finish a Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 145</i></p>
+		</description>
+		<sheet>
+			<description>Reroll a missed attack and spend 3 Hit Dice: Force damage to the target on a hit (then not again until a Long Rest), or Psychic damage to you on a miss. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Gift of Unbridled Power (Stage 4)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_FIEND_GIFT_OF_UNBRIDLED_POWER_STAGE_4">
+		<supports>GHPG24 Gift of Damnation</supports>
+		<description>
+			<p>After a Short Rest, you can spend 2 Hit Dice to regain spell slot levels equal to the highest number rolled. You take Psychic damage equal to twice the total. Once per Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 145</i></p>
+		</description>
+		<sheet usage="1/Long Rest">
+			<description>After a Short Rest, spend 2 Hit Dice: regain slot levels equal to the higher, and take twice the total as Psychic damage. [GHPG24]</description>
+		</sheet>
+	</element>
+</elements>

@@ -1,0 +1,989 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Familiars</name>
+		<description>Personal-use Aurora content for Tome of Beasts 3. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Catterball" type="Companion" source="Tome of Beasts 3" id="ID_TOB3_COMPANION_CATTERBALL">
+		<compendium display="false" />
+		<description>
+			<p><i>Source: Tome of Beasts 3, p. 76</i></p>
+		</description>
+		<setters>
+			<set name="ac">13</set>
+			<set name="hp">44 (8d6 + 16)</set>
+			<set name="speed">30 ft.</set>
+			<set name="senses">blindsight 30 ft., passive Perception 11</set>
+			<set name="languages">Sylvan</set>
+			<set name="skills">Athletics +1, Stealth +5</set>
+			<set name="strength">8</set>
+			<set name="dexterity">17</set>
+			<set name="constitution">14</set>
+			<set name="intelligence">5</set>
+			<set name="wisdom">12</set>
+			<set name="charisma">15</set>
+			<set name="immunities">bludgeoning, poison</set>
+			<set name="vulnerabilities">acid</set>
+			<set name="conditionImmunities">poisoned</set>
+			<set name="type">Fey</set>
+			<set name="size">Small</set>
+			<set name="alignment">chaotic neutral</set>
+			<set name="challenge">1</set>
+			<set name="traits">ID_TOB3_COMPANION_TRAIT_CATTERBALL_FAMILIAR,ID_TOB3_COMPANION_TRAIT_CATTERBALL_RUBBERY_FLESH,ID_TOB3_COMPANION_TRAIT_CATTERBALL_STANDING_LEAP_BALL_FORM_ONLY</set>
+			<set name="actions">ID_TOB3_COMPANION_ACTION_CATTERBALL_SLAM_EXTENDED_OR_TRUE_FORM_ONLY,ID_TOB3_COMPANION_ACTION_CATTERBALL_SNAP_BACK_EXTENDED_FORM_ONLY,ID_TOB3_COMPANION_ACTION_CATTERBALL_CHANGE_FORM_BONUS_ACTION</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="13" />
+			<stat name="companion:hp:max" value="44" bonus="base" />
+			<stat name="companion:speed" value="30" bonus="base" />
+			<stat name="companion:athletics:proficiency" value="companion:proficiency" bonus="base" />
+			<stat name="companion:stealth:proficiency" value="companion:proficiency" bonus="base" />
+			<grant type="Companion Trait" id="ID_TOB3_COMPANION_TRAIT_CATTERBALL_FAMILIAR" />
+			<grant type="Companion Trait" id="ID_TOB3_COMPANION_TRAIT_CATTERBALL_RUBBERY_FLESH" />
+			<grant type="Companion Trait" id="ID_TOB3_COMPANION_TRAIT_CATTERBALL_STANDING_LEAP_BALL_FORM_ONLY" />
+		</rules>
+	</element>
+
+	<element name="Familiar" type="Companion Trait" source="Tome of Beasts 3" id="ID_TOB3_COMPANION_TRAIT_CATTERBALL_FAMILIAR">
+		<compendium display="false" />
+		<description>
+			<p>It can serve another creature as a familiar through a telepathic bond with that willing companion. While they are bonded and within 1 mile of each other, the companion can sense what it senses. While it is within 10 feet, its companion’s reach increases by 5 feet. It can end its service at any time.</p>
+			<p><i>Source: Tome of Beasts 3, p. 76</i></p>
+		</description>
+		<sheet>
+			<description>It can serve another creature as a familiar through a telepathic bond with that willing companion. While they are bonded and within 1 mile of each other, the companion can sense what it senses. While it is within 10 feet, its companion’s reach increases by 5 feet. It can end its service at any time. [TOB3]</description>
+		</sheet>
+	</element>
+
+	<element name="Rubbery Flesh" type="Companion Trait" source="Tome of Beasts 3" id="ID_TOB3_COMPANION_TRAIT_CATTERBALL_RUBBERY_FLESH">
+		<compendium display="false" />
+		<description>
+			<p>The catterball is immune to any spell or effect that would alter its form, and it has advantage on ability checks and saving throws made to escape a grapple. In addition, it can move through a space as narrow as 1 inch wide without squeezing.</p>
+			<p><i>Source: Tome of Beasts 3, p. 76</i></p>
+		</description>
+		<sheet>
+			<description>The catterball is immune to any spell or effect that would alter its form, and it has advantage on ability checks and saving throws made to escape a grapple. In addition, it can move through a space as narrow as 1 inch wide without squeezing. [TOB3]</description>
+		</sheet>
+	</element>
+
+	<element name="Standing Leap (Ball Form Only)" type="Companion Trait" source="Tome of Beasts 3" id="ID_TOB3_COMPANION_TRAIT_CATTERBALL_STANDING_LEAP_BALL_FORM_ONLY">
+		<compendium display="false" />
+		<description>
+			<p>The catterball’s long jump is up to 60 feet and its high jump is up to 30 feet, with or without a running start.</p>
+			<p><i>Source: Tome of Beasts 3, p. 76</i></p>
+		</description>
+		<sheet>
+			<description>The catterball’s long jump is up to 60 feet and its high jump is up to 30 feet, with or without a running start. [TOB3]</description>
+		</sheet>
+	</element>
+
+	<element name="Slam (Extended or True Form Only)" type="Companion Action" source="Tome of Beasts 3" id="ID_TOB3_COMPANION_ACTION_CATTERBALL_SLAM_EXTENDED_OR_TRUE_FORM_ONLY">
+		<compendium display="false" />
+		<description>
+			<p>Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 6 (1d6 + 3) bludgeoning damage.</p>
+			<p><i>Source: Tome of Beasts 3, p. 76</i></p>
+		</description>
+		<sheet>
+			<description>Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 6 (1d6 + 3) bludgeoning damage. [TOB3]</description>
+		</sheet>
+	</element>
+
+	<element name="Snap Back (Extended Form Only)" type="Companion Action" source="Tome of Beasts 3" id="ID_TOB3_COMPANION_ACTION_CATTERBALL_SNAP_BACK_EXTENDED_FORM_ONLY">
+		<compendium display="false" />
+		<description>
+			<p>The catterball violently returns to its true form. Each creature within 5 feet of the catterball must make a DC 12 Dexterity saving throw. On a failure, a creature takes 4 (1d8) thunder damage, or 9 (2d8) if the catterball has extended its reach to 15 feet, and is deafened for 1 minute. On a success, a creature takes half the damage and isn’t deafened. A deafened creature can make a DC 12 Constitution saving throw at the end of each of its turns, ending the effect on itself on a success.</p>
+			<p><i>Source: Tome of Beasts 3, p. 76</i></p>
+		</description>
+		<sheet>
+			<description>The catterball violently returns to its true form. Each creature within 5 feet of the catterball must make a DC 12 Dexterity saving throw. On a failure, a creature takes 4 (1d8) thunder damage, or 9 (2d8) if the catterball has extended its reach to 15 feet, and is deafened for 1 minute. On a success, a creature takes half the damage and isn’t deafened. A deafened creature can make a DC 12 Constitution saving throw at the end of each of its turns, ending the effect on itself on a success. [TOB3]</description>
+		</sheet>
+	</element>
+
+	<element name="Change Form (Bonus Action)" type="Companion Action" source="Tome of Beasts 3" id="ID_TOB3_COMPANION_ACTION_CATTERBALL_CHANGE_FORM_BONUS_ACTION">
+		<compendium display="false" />
+		<description>
+			<p>The catterball can extend its body, roll up into a ball, or return to its true form. Each time it extends its body, its reach with its slam attack increases by 5 feet, to a maximum of 15 feet, and its Armor Class decreases by 1.</p>
+			<p><i>Source: Tome of Beasts 3, p. 76</i></p>
+		</description>
+		<sheet>
+			<description>The catterball can extend its body, roll up into a ball, or return to its true form. Each time it extends its body, its reach with its slam attack increases by 5 feet, to a maximum of 15 feet, and its Armor Class decreases by 1. [TOB3]</description>
+		</sheet>
+	</element>
+
+	<element name="Jeholopterus" type="Companion" source="Tome of Beasts 3" id="ID_TOB3_COMPANION_JEHOLOPTERUS">
+		<compendium display="false" />
+		<description>
+			<p><i>Source: Tome of Beasts 3, p. 126</i></p>
+		</description>
+		<setters>
+			<set name="ac">14 (natural armor)</set>
+			<set name="hp">12 (5d4)</set>
+			<set name="speed">10 ft., fly 60 ft.</set>
+			<set name="senses">passive Perception 13</set>
+			<set name="languages">-</set>
+			<set name="skills">Acrobatics +5, Perception +3, Stealth +5</set>
+			<set name="strength">10</set>
+			<set name="dexterity">16</set>
+			<set name="constitution">10</set>
+			<set name="intelligence">2</set>
+			<set name="wisdom">12</set>
+			<set name="charisma">4</set>
+			<set name="type">Beast</set>
+			<set name="size">Small</set>
+			<set name="alignment">unaligned</set>
+			<set name="challenge">1/4</set>
+			<set name="traits">ID_TOB3_COMPANION_TRAIT_JEHOLOPTERUS_FAMILIAR,ID_TOB3_COMPANION_TRAIT_JEHOLOPTERUS_FLYBY,ID_TOB3_COMPANION_TRAIT_JEHOLOPTERUS_KEEN_SIGHT</set>
+			<set name="actions">ID_TOB3_COMPANION_ACTION_JEHOLOPTERUS_BLOOD_DRAIN,ID_TOB3_COMPANION_ACTION_JEHOLOPTERUS_CLAW</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="14" />
+			<stat name="companion:hp:max" value="12" bonus="base" />
+			<stat name="companion:speed" value="10" bonus="base" />
+			<stat name="companion:speed:fly" value="60" bonus="base" />
+			<stat name="companion:acrobatics:proficiency" value="companion:proficiency" bonus="base" />
+			<stat name="companion:perception:proficiency" value="companion:proficiency" bonus="base" />
+			<stat name="companion:stealth:proficiency" value="companion:proficiency" bonus="base" />
+			<grant type="Companion Trait" id="ID_TOB3_COMPANION_TRAIT_JEHOLOPTERUS_FAMILIAR" />
+			<grant type="Companion Trait" id="ID_TOB3_COMPANION_TRAIT_JEHOLOPTERUS_FLYBY" />
+			<grant type="Companion Trait" id="ID_TOB3_COMPANION_TRAIT_JEHOLOPTERUS_KEEN_SIGHT" />
+		</rules>
+	</element>
+
+	<element name="Familiar" type="Companion Trait" source="Tome of Beasts 3" id="ID_TOB3_COMPANION_TRAIT_JEHOLOPTERUS_FAMILIAR">
+		<compendium display="false" />
+		<description>
+			<p>It can serve another creature as a familiar through a telepathic bond with that willing companion. While they are bonded and within 1 mile of each other, the companion can sense what it senses. While it is within 10 feet, its companion shares its Keen Sight trait. It can end its service at any time.</p>
+			<p><i>Source: Tome of Beasts 3, p. 126</i></p>
+		</description>
+		<sheet>
+			<description>It can serve another creature as a familiar through a telepathic bond with that willing companion. While they are bonded and within 1 mile of each other, the companion can sense what it senses. While it is within 10 feet, its companion shares its Keen Sight trait. It can end its service at any time. [TOB3]</description>
+		</sheet>
+	</element>
+
+	<element name="Flyby" type="Companion Trait" source="Tome of Beasts 3" id="ID_TOB3_COMPANION_TRAIT_JEHOLOPTERUS_FLYBY">
+		<compendium display="false" />
+		<description>
+			<p>The jeholopterus doesn’t provoke opportunity attacks when it flies out of an enemy’s reach.</p>
+			<p><i>Source: Tome of Beasts 3, p. 126</i></p>
+		</description>
+		<sheet>
+			<description>The jeholopterus doesn’t provoke opportunity attacks when it flies out of an enemy’s reach. [TOB3]</description>
+		</sheet>
+	</element>
+
+	<element name="Keen Sight" type="Companion Trait" source="Tome of Beasts 3" id="ID_TOB3_COMPANION_TRAIT_JEHOLOPTERUS_KEEN_SIGHT">
+		<compendium display="false" />
+		<description>
+			<p>The jeholopterus has advantage on Wisdom (Perception) checks that rely on sight.</p>
+			<p><i>Source: Tome of Beasts 3, p. 126</i></p>
+		</description>
+		<sheet>
+			<description>The jeholopterus has advantage on Wisdom (Perception) checks that rely on sight. [TOB3]</description>
+		</sheet>
+	</element>
+
+	<element name="Blood Drain" type="Companion Action" source="Tome of Beasts 3" id="ID_TOB3_COMPANION_ACTION_JEHOLOPTERUS_BLOOD_DRAIN">
+		<compendium display="false" />
+		<description>
+			<p>Melee Weapon Attack: +5 to hit, reach 5 ft., one creature. Hit: 8 (2d4 + 3) piercing damage, and the jeholopterus attaches to the target. While attached, the jeholopterus doesn’t attack. Instead, at the start of each of the jeholopterus’s turns, the target loses 8 (2d4 + 3) hp due to blood loss. The jeholopterus can detach itself by spending 5 feet of its movement. It does so after it drains 15 hp of blood from the target or the target dies. A creature, including the target, can take its action to detach the jeholopterus by succeeding on a DC 13 Strength check.</p>
+			<p><i>Source: Tome of Beasts 3, p. 126</i></p>
+		</description>
+		<sheet>
+			<description>Melee Weapon Attack: +5 to hit, reach 5 ft., one creature. Hit: 8 (2d4 + 3) piercing damage, and the jeholopterus attaches to the target. While attached, the jeholopterus doesn’t attack. Instead, at the start of each of the jeholopterus’s turns, the target loses 8 (2d4 + 3) hp due to blood loss. The jeholopterus can detach itself by spending 5 feet of its movement. It does so after it drains 15 hp of blood from the target or the target dies. A creature, including the target, can take its action to detach the jeholopterus by succeeding on a DC 13 Strength check. [TOB3]</description>
+		</sheet>
+	</element>
+
+	<element name="Claw" type="Companion Action" source="Tome of Beasts 3" id="ID_TOB3_COMPANION_ACTION_JEHOLOPTERUS_CLAW">
+		<compendium display="false" />
+		<description>
+			<p>Melee Weapon Attack: +5 to hit, reach 5 ft., one creature. Hit: 7 (1d6 + 3) slashing damage.</p>
+			<p><i>Source: Tome of Beasts 3, p. 126</i></p>
+		</description>
+		<sheet>
+			<description>Melee Weapon Attack: +5 to hit, reach 5 ft., one creature. Hit: 7 (1d6 + 3) slashing damage. [TOB3]</description>
+		</sheet>
+	</element>
+
+	<element name="Barnyard Dragonette" type="Companion" source="Tome of Beasts 3" id="ID_TOB3_COMPANION_BARNYARD_DRAGONETTE">
+		<compendium display="false" />
+		<description>
+			<p><i>Source: Tome of Beasts 3, p. 148</i></p>
+		</description>
+		<setters>
+			<set name="ac">13 (natufal arma</set>
+			<set name="hp">18 (4d4 + 8)</set>
+			<set name="speed">30 ft.</set>
+			<set name="senses">darkvision 60 ft., passive Perception 13</set>
+			<set name="languages">Common, Draconic</set>
+			<set name="skills">Perception +3, Stealth +3</set>
+			<set name="strength">14</set>
+			<set name="dexterity">12</set>
+			<set name="constitution">15</set>
+			<set name="intelligence">8</set>
+			<set name="wisdom">13</set>
+			<set name="charisma">13</set>
+			<set name="type">Dragon</set>
+			<set name="size">Tiny</set>
+			<set name="alignment">neutral</set>
+			<set name="challenge">1/4</set>
+			<set name="traits">ID_TOB3_COMPANION_TRAIT_BARNYARD_DRAGONETTE_FAMILIAR,ID_TOB3_COMPANION_TRAIT_BARNYARD_DRAGONETTE_KEEN_SMELL,ID_TOB3_COMPANION_TRAIT_BARNYARD_DRAGONETTE_SPEAK_WITH_BEASTS</set>
+			<set name="actions">ID_TOB3_COMPANION_ACTION_BARNYARD_DRAGONETTE_BITE,ID_TOB3_COMPANION_ACTION_BARNYARD_DRAGONETTE_SCALE_RAKE,ID_TOB3_COMPANION_ACTION_BARNYARD_DRAGONETTE_GRITTY_BREATH_RECHARGE_5_6</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="13" />
+			<stat name="companion:hp:max" value="18" bonus="base" />
+			<stat name="companion:speed" value="30" bonus="base" />
+			<stat name="companion:perception:proficiency" value="companion:proficiency" bonus="base" />
+			<stat name="companion:stealth:proficiency" value="companion:proficiency" bonus="base" />
+			<grant type="Companion Trait" id="ID_TOB3_COMPANION_TRAIT_BARNYARD_DRAGONETTE_FAMILIAR" />
+			<grant type="Companion Trait" id="ID_TOB3_COMPANION_TRAIT_BARNYARD_DRAGONETTE_KEEN_SMELL" />
+			<grant type="Companion Trait" id="ID_TOB3_COMPANION_TRAIT_BARNYARD_DRAGONETTE_SPEAK_WITH_BEASTS" />
+		</rules>
+	</element>
+
+	<element name="Familiar" type="Companion Trait" source="Tome of Beasts 3" id="ID_TOB3_COMPANION_TRAIT_BARNYARD_DRAGONETTE_FAMILIAR">
+		<compendium display="false" />
+		<description>
+			<p>It can serve another creature as a familiar through a telepathic bond with that willing companion. While they are bonded and within 1 mile of each other, the companion can sense what it senses. While it is within 10 feet, its companion shares its Speak with Beasts trait. It can end its service at any time.</p>
+			<p><i>Source: Tome of Beasts 3, p. 148</i></p>
+		</description>
+		<sheet>
+			<description>It can serve another creature as a familiar through a telepathic bond with that willing companion. While they are bonded and within 1 mile of each other, the companion can sense what it senses. While it is within 10 feet, its companion shares its Speak with Beasts trait. It can end its service at any time. [TOB3]</description>
+		</sheet>
+	</element>
+
+	<element name="Keen Smell" type="Companion Trait" source="Tome of Beasts 3" id="ID_TOB3_COMPANION_TRAIT_BARNYARD_DRAGONETTE_KEEN_SMELL">
+		<compendium display="false" />
+		<description>
+			<p>The barnyard dragonette has advantage on Wisdom (Perception) checks that rely on smell.</p>
+			<p><i>Source: Tome of Beasts 3, p. 148</i></p>
+		</description>
+		<sheet>
+			<description>The barnyard dragonette has advantage on Wisdom (Perception) checks that rely on smell. [TOB3]</description>
+		</sheet>
+	</element>
+
+	<element name="Speak with Beasts" type="Companion Trait" source="Tome of Beasts 3" id="ID_TOB3_COMPANION_TRAIT_BARNYARD_DRAGONETTE_SPEAK_WITH_BEASTS">
+		<compendium display="false" />
+		<description>
+			<p>The barnyard dragonette can communicate with Beasts as if they shared a language.</p>
+			<p><i>Source: Tome of Beasts 3, p. 148</i></p>
+		</description>
+		<sheet>
+			<description>The barnyard dragonette can communicate with Beasts as if they shared a language. [TOB3]</description>
+		</sheet>
+	</element>
+
+	<element name="Bite" type="Companion Action" source="Tome of Beasts 3" id="ID_TOB3_COMPANION_ACTION_BARNYARD_DRAGONETTE_BITE">
+		<compendium display="false" />
+		<description>
+			<p>Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 4 (1d4 + 2) piercing damage. If the target is a Small or smaller creature, it must succeed on a DC 12 Strength saving throw or be grappled.</p>
+			<p><i>Source: Tome of Beasts 3, p. 148</i></p>
+		</description>
+		<sheet>
+			<description>Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 4 (1d4 + 2) piercing damage. If the target is a Small or smaller creature, it must succeed on a DC 12 Strength saving throw or be grappled. [TOB3]</description>
+		</sheet>
+	</element>
+
+	<element name="Scale Rake" type="Companion Action" source="Tome of Beasts 3" id="ID_TOB3_COMPANION_ACTION_BARNYARD_DRAGONETTE_SCALE_RAKE">
+		<compendium display="false" />
+		<description>
+			<p>One creature grappled by the dragonette must make a DC 12 Strength saving throw, taking 5 (2d4) slashing damage on a failed save, or half as much damage on a successful one.</p>
+			<p><i>Source: Tome of Beasts 3, p. 148</i></p>
+		</description>
+		<sheet>
+			<description>One creature grappled by the dragonette must make a DC 12 Strength saving throw, taking 5 (2d4) slashing damage on a failed save, or half as much damage on a successful one. [TOB3]</description>
+		</sheet>
+	</element>
+
+	<element name="Gritty Breath (Recharge 5-6)" type="Companion Action" source="Tome of Beasts 3" id="ID_TOB3_COMPANION_ACTION_BARNYARD_DRAGONETTE_GRITTY_BREATH_RECHARGE_5_6">
+		<compendium display="false" />
+		<description>
+			<p>The dragonette exhales a cloud of stinging dust in a 15-foot cone. Each creature in the area must succeed on a DC 12 Constitution saving throw or be blinded for 1 minute. A blinded creature can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success. senses as long as they are within 1 mile of each other.</p>
+			<p><i>Source: Tome of Beasts 3, p. 148</i></p>
+		</description>
+		<sheet>
+			<description>The dragonette exhales a cloud of stinging dust in a 15-foot cone. Each creature in the area must succeed on a DC 12 Constitution saving throw or be blinded for 1 minute. A blinded creature can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success. senses as long as they are within 1 mile of each other. [TOB3]</description>
+		</sheet>
+	</element>
+
+	<element name="Sedge Dragonette" type="Companion" source="Tome of Beasts 3" id="ID_TOB3_COMPANION_SEDGE_DRAGONETTE">
+		<compendium display="false" />
+		<description>
+			<p><i>Source: Tome of Beasts 3, p. 149</i></p>
+		</description>
+		<setters>
+			<set name="ac">13 (natural armor)</set>
+			<set name="hp">27 (5d4 + 15)</set>
+			<set name="speed">20 ft., swim 50 ft.</set>
+			<set name="senses">darkvision 60 ft., passive Perception 14</set>
+			<set name="languages">Common, Draconic</set>
+			<set name="skills">Perception +4, Nature +2, Stealth +4</set>
+			<set name="strength">14</set>
+			<set name="dexterity">10</set>
+			<set name="constitution">16</set>
+			<set name="intelligence">10</set>
+			<set name="wisdom">14</set>
+			<set name="charisma">11</set>
+			<set name="resistances">poison</set>
+			<set name="conditionImmunities">poisoned</set>
+			<set name="type">Dragon</set>
+			<set name="size">Tiny</set>
+			<set name="alignment">neutral</set>
+			<set name="challenge">1/2</set>
+			<set name="traits">ID_TOB3_COMPANION_TRAIT_SEDGE_DRAGONETTE_FAMILIAR,ID_TOB3_COMPANION_TRAIT_SEDGE_DRAGONETTE_SWAMP_CAMOUFLAGE</set>
+			<set name="actions">ID_TOB3_COMPANION_ACTION_SEDGE_DRAGONETTE_BITE,ID_TOB3_COMPANION_ACTION_SEDGE_DRAGONETTE_SPINES,ID_TOB3_COMPANION_ACTION_SEDGE_DRAGONETTE_REEKING_BREATH_RECHARGE_5_6,ID_TOB3_COMPANION_ACTION_SEDGE_DRAGONETTE_BOGGY_PRESENCE_1_DAY_BONUS_ACTION</set>
+			<set name="reactions">ID_TOB3_COMPANION_REACTION_SEDGE_DRAGONETTE_PRICKLY_DEFENSE</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="13" />
+			<stat name="companion:hp:max" value="27" bonus="base" />
+			<stat name="companion:speed" value="20" bonus="base" />
+			<stat name="companion:speed:swim" value="50" bonus="base" />
+			<stat name="companion:perception:proficiency" value="companion:proficiency" bonus="base" />
+			<stat name="companion:nature:proficiency" value="companion:proficiency" bonus="base" />
+			<stat name="companion:stealth:proficiency" value="companion:proficiency" bonus="base" />
+			<grant type="Companion Trait" id="ID_TOB3_COMPANION_TRAIT_SEDGE_DRAGONETTE_FAMILIAR" />
+			<grant type="Companion Trait" id="ID_TOB3_COMPANION_TRAIT_SEDGE_DRAGONETTE_SWAMP_CAMOUFLAGE" />
+		</rules>
+	</element>
+
+	<element name="Familiar" type="Companion Trait" source="Tome of Beasts 3" id="ID_TOB3_COMPANION_TRAIT_SEDGE_DRAGONETTE_FAMILIAR">
+		<compendium display="false" />
+		<description>
+			<p>It can serve another creature as a familiar through a telepathic bond with that willing companion. While they are bonded and within 1 mile of each other, the companion can sense what it senses. While it is within 10 feet, its companion has resistance to poison damage and is immune to the poisoned condition. It can end its service at any time.</p>
+			<p><i>Source: Tome of Beasts 3, p. 149</i></p>
+		</description>
+		<sheet>
+			<description>It can serve another creature as a familiar through a telepathic bond with that willing companion. While they are bonded and within 1 mile of each other, the companion can sense what it senses. While it is within 10 feet, its companion has resistance to poison damage and is immune to the poisoned condition. It can end its service at any time. [TOB3]</description>
+		</sheet>
+	</element>
+
+	<element name="Swamp Camouflage" type="Companion Trait" source="Tome of Beasts 3" id="ID_TOB3_COMPANION_TRAIT_SEDGE_DRAGONETTE_SWAMP_CAMOUFLAGE">
+		<compendium display="false" />
+		<description>
+			<p>The sedge dragonette has advantage on Dexterity (Stealth) checks made to hide in swampy terrain.</p>
+			<p><i>Source: Tome of Beasts 3, p. 149</i></p>
+		</description>
+		<sheet>
+			<description>The sedge dragonette has advantage on Dexterity (Stealth) checks made to hide in swampy terrain. [TOB3]</description>
+		</sheet>
+	</element>
+
+	<element name="Bite" type="Companion Action" source="Tome of Beasts 3" id="ID_TOB3_COMPANION_ACTION_SEDGE_DRAGONETTE_BITE">
+		<compendium display="false" />
+		<description>
+			<p>Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 5 (1d6 + 2) piercing damage.</p>
+			<p><i>Source: Tome of Beasts 3, p. 149</i></p>
+		</description>
+		<sheet>
+			<description>Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 5 (1d6 + 2) piercing damage. [TOB3]</description>
+		</sheet>
+	</element>
+
+	<element name="Spines" type="Companion Action" source="Tome of Beasts 3" id="ID_TOB3_COMPANION_ACTION_SEDGE_DRAGONETTE_SPINES">
+		<compendium display="false" />
+		<description>
+			<p>Melee Weapon Attack: +4 to hit, reach 5 ft., one creature. Hit: 4 (1d4 + 2) piercing damage, and a spine sticks into the target. Until a creature takes an action to remove the spine, the target has disadvantage on attack rolls.</p>
+			<p><i>Source: Tome of Beasts 3, p. 149</i></p>
+		</description>
+		<sheet>
+			<description>Melee Weapon Attack: +4 to hit, reach 5 ft., one creature. Hit: 4 (1d4 + 2) piercing damage, and a spine sticks into the target. Until a creature takes an action to remove the spine, the target has disadvantage on attack rolls. [TOB3]</description>
+		</sheet>
+	</element>
+
+	<element name="Reeking Breath (Recharge 5-6)" type="Companion Action" source="Tome of Beasts 3" id="ID_TOB3_COMPANION_ACTION_SEDGE_DRAGONETTE_REEKING_BREATH_RECHARGE_5_6">
+		<compendium display="false" />
+		<description>
+			<p>The dragonette exhales a cloud of nauseating gas in a 15-foot cone. Each creature in the area must succeed on a DC 13 Constitution saving throw or be poisoned for 1 minute. A poisoned creature can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success.</p>
+			<p><i>Source: Tome of Beasts 3, p. 149</i></p>
+		</description>
+		<sheet>
+			<description>The dragonette exhales a cloud of nauseating gas in a 15-foot cone. Each creature in the area must succeed on a DC 13 Constitution saving throw or be poisoned for 1 minute. A poisoned creature can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success. [TOB3]</description>
+		</sheet>
+	</element>
+
+	<element name="Boggy Presence (1/Day) (Bonus Action)" type="Companion Action" source="Tome of Beasts 3" id="ID_TOB3_COMPANION_ACTION_SEDGE_DRAGONETTE_BOGGY_PRESENCE_1_DAY_BONUS_ACTION">
+		<compendium display="false" />
+		<description>
+			<p>The sedge dragonette transmutes the ground in a 10-foot-radius centered on it into a muddy soup for 10 minutes. For the duration, any creature, other than a sedge dragonette, moving through the area must spend 4 feet of movement for every 1 foot it moves.</p>
+			<p><i>Source: Tome of Beasts 3, p. 149</i></p>
+		</description>
+		<sheet>
+			<description>The sedge dragonette transmutes the ground in a 10-foot-radius centered on it into a muddy soup for 10 minutes. For the duration, any creature, other than a sedge dragonette, moving through the area must spend 4 feet of movement for every 1 foot it moves. [TOB3]</description>
+		</sheet>
+	</element>
+
+	<element name="Prickly Defense" type="Companion Reaction" source="Tome of Beasts 3" id="ID_TOB3_COMPANION_REACTION_SEDGE_DRAGONETTE_PRICKLY_DEFENSE">
+		<compendium display="false" />
+		<description>
+			<p>When a creature the sedge dragonette can see hits the dragonette with a melee attack while within 5 feet of it, the dragonette can make one Spines attack against the creature.</p>
+			<p><i>Source: Tome of Beasts 3, p. 149</i></p>
+		</description>
+		<sheet>
+			<description>When a creature the sedge dragonette can see hits the dragonette with a melee attack while within 5 feet of it, the dragonette can make one Spines attack against the creature. [TOB3]</description>
+		</sheet>
+	</element>
+
+	<element name="Shovel Dragonette" type="Companion" source="Tome of Beasts 3" id="ID_TOB3_COMPANION_SHOVEL_DRAGONETTE">
+		<compendium display="false" />
+		<description>
+			<p><i>Source: Tome of Beasts 3, p. 150</i></p>
+		</description>
+		<setters>
+			<set name="ac">12 (natural armor)</set>
+			<set name="hp">33 (6d4 + 18)</set>
+			<set name="speed">20 ft., burrow 30 ft.</set>
+			<set name="senses">tremorsense 60 ft., darkvision 60 ft., passive Perception 13</set>
+			<set name="languages">Common, Draconic, Sylvan</set>
+			<set name="skills">Perception +3, Stealth +2</set>
+			<set name="strength">14</set>
+			<set name="dexterity">11</set>
+			<set name="constitution">16</set>
+			<set name="intelligence">8</set>
+			<set name="wisdom">13</set>
+			<set name="charisma">10</set>
+			<set name="type">Dragon</set>
+			<set name="size">Tiny</set>
+			<set name="alignment">neutral</set>
+			<set name="challenge">1/2</set>
+			<set name="traits">ID_TOB3_COMPANION_TRAIT_SHOVEL_DRAGONETTE_FAMILIAR,ID_TOB3_COMPANION_TRAIT_SHOVEL_DRAGONETTE_FLORAL_CAMOUFLAGE,ID_TOB3_COMPANION_TRAIT_SHOVEL_DRAGONETTE_MESSY_DIGGER,ID_TOB3_COMPANION_TRAIT_SHOVEL_DRAGONETTE_SQUAT_BODY</set>
+			<set name="actions">ID_TOB3_COMPANION_ACTION_SHOVEL_DRAGONETTE_HEAD_SLAP,ID_TOB3_COMPANION_ACTION_SHOVEL_DRAGONETTE_RAKING_CLAWS,ID_TOB3_COMPANION_ACTION_SHOVEL_DRAGONETTE_STICKY_TONGUE</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="12" />
+			<stat name="companion:hp:max" value="33" bonus="base" />
+			<stat name="companion:speed" value="20" bonus="base" />
+			<stat name="companion:speed:burrow" value="30" bonus="base" />
+			<stat name="companion:perception:proficiency" value="companion:proficiency" bonus="base" />
+			<stat name="companion:stealth:proficiency" value="companion:proficiency" bonus="base" />
+			<grant type="Companion Trait" id="ID_TOB3_COMPANION_TRAIT_SHOVEL_DRAGONETTE_FAMILIAR" />
+			<grant type="Companion Trait" id="ID_TOB3_COMPANION_TRAIT_SHOVEL_DRAGONETTE_FLORAL_CAMOUFLAGE" />
+			<grant type="Companion Trait" id="ID_TOB3_COMPANION_TRAIT_SHOVEL_DRAGONETTE_MESSY_DIGGER" />
+			<grant type="Companion Trait" id="ID_TOB3_COMPANION_TRAIT_SHOVEL_DRAGONETTE_SQUAT_BODY" />
+		</rules>
+	</element>
+
+	<element name="Familiar" type="Companion Trait" source="Tome of Beasts 3" id="ID_TOB3_COMPANION_TRAIT_SHOVEL_DRAGONETTE_FAMILIAR">
+		<compendium display="false" />
+		<description>
+			<p>It can serve another creature as a familiar through a telepathic bond with that willing companion. While they are bonded and within 1 mile of each other, the companion can sense what it senses. While it is within 10 feet, its companion shares its Squat Body trait. It can end its service at any time.</p>
+			<p><i>Source: Tome of Beasts 3, p. 150</i></p>
+		</description>
+		<sheet>
+			<description>It can serve another creature as a familiar through a telepathic bond with that willing companion. While they are bonded and within 1 mile of each other, the companion can sense what it senses. While it is within 10 feet, its companion shares its Squat Body trait. It can end its service at any time. [TOB3]</description>
+		</sheet>
+	</element>
+
+	<element name="Floral Camouflage" type="Companion Trait" source="Tome of Beasts 3" id="ID_TOB3_COMPANION_TRAIT_SHOVEL_DRAGONETTE_FLORAL_CAMOUFLAGE">
+		<compendium display="false" />
+		<description>
+			<p>The dragonette has advantage on Dexterity (Stealth) checks made to hide among ample, obscuring flowers, fruits, or vegetables.</p>
+			<p><i>Source: Tome of Beasts 3, p. 150</i></p>
+		</description>
+		<sheet>
+			<description>The dragonette has advantage on Dexterity (Stealth) checks made to hide among ample, obscuring flowers, fruits, or vegetables. [TOB3]</description>
+		</sheet>
+	</element>
+
+	<element name="Messy Digger" type="Companion Trait" source="Tome of Beasts 3" id="ID_TOB3_COMPANION_TRAIT_SHOVEL_DRAGONETTE_MESSY_DIGGER">
+		<compendium display="false" />
+		<description>
+			<p>Opportunity attacks against the dragonette are made with disadvantage when the dragonette burrows out of an enemy’s reach.</p>
+			<p><i>Source: Tome of Beasts 3, p. 150</i></p>
+		</description>
+		<sheet>
+			<description>Opportunity attacks against the dragonette are made with disadvantage when the dragonette burrows out of an enemy’s reach. [TOB3]</description>
+		</sheet>
+	</element>
+
+	<element name="Squat Body" type="Companion Trait" source="Tome of Beasts 3" id="ID_TOB3_COMPANION_TRAIT_SHOVEL_DRAGONETTE_SQUAT_BODY">
+		<compendium display="false" />
+		<description>
+			<p>The dragonette has advantage on ability checks and saving throws against effects that move it against its will, and if an effect moves the dragonette against its will along the ground, it can use a reaction to reduce the distance it is moved by up to 10 feet.</p>
+			<p><i>Source: Tome of Beasts 3, p. 150</i></p>
+		</description>
+		<sheet>
+			<description>The dragonette has advantage on ability checks and saving throws against effects that move it against its will, and if an effect moves the dragonette against its will along the ground, it can use a reaction to reduce the distance it is moved by up to 10 feet. [TOB3]</description>
+		</sheet>
+	</element>
+
+	<element name="Head Slap" type="Companion Action" source="Tome of Beasts 3" id="ID_TOB3_COMPANION_ACTION_SHOVEL_DRAGONETTE_HEAD_SLAP">
+		<compendium display="false" />
+		<description>
+			<p>Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 4 (1d4 + 2) bludgeoning damage, and if the target is Small or smaller, it must succeed on a DC 12 Strength saving throw or be launched up 10 feet into the air and away from the dragonette, taking falling damage as normal.</p>
+			<p><i>Source: Tome of Beasts 3, p. 150</i></p>
+		</description>
+		<sheet>
+			<description>Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 4 (1d4 + 2) bludgeoning damage, and if the target is Small or smaller, it must succeed on a DC 12 Strength saving throw or be launched up 10 feet into the air and away from the dragonette, taking falling damage as normal. [TOB3]</description>
+		</sheet>
+	</element>
+
+	<element name="Raking Claws" type="Companion Action" source="Tome of Beasts 3" id="ID_TOB3_COMPANION_ACTION_SHOVEL_DRAGONETTE_RAKING_CLAWS">
+		<compendium display="false" />
+		<description>
+			<p>Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 5 (1d6 + 2) slashing damage.</p>
+			<p><i>Source: Tome of Beasts 3, p. 150</i></p>
+		</description>
+		<sheet>
+			<description>Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 5 (1d6 + 2) slashing damage. [TOB3]</description>
+		</sheet>
+	</element>
+
+	<element name="Sticky Tongue" type="Companion Action" source="Tome of Beasts 3" id="ID_TOB3_COMPANION_ACTION_SHOVEL_DRAGONETTE_STICKY_TONGUE">
+		<compendium display="false" />
+		<description>
+			<p>The dragonette uncoils a long tongue coated in sticky saliva and launches it at a target up to 15 feet away. If the target is Small or smaller, it must succeed on a DC 13 Strength saving throw or be pulled up to 15 feet toward the dragonette. If the target is Medium or larger, it must succeed on a DC 13 Dexterity saving throw or the dragonette is pulled up to 15 feet closer to the target. If the target is within 5 feet of the dragonette, the dragonette can make one Raking Claws attack against it as a bonus action. the two are bonded, the companion can sense what the dragonette senses as long as they are within 1 mile of each other.</p>
+			<p><i>Source: Tome of Beasts 3, p. 150</i></p>
+		</description>
+		<sheet>
+			<description>The dragonette uncoils a long tongue coated in sticky saliva and launches it at a target up to 15 feet away. If the target is Small or smaller, it must succeed on a DC 13 Strength saving throw or be pulled up to 15 feet toward the dragonette. If the target is Medium or larger, it must succeed on a DC 13 Dexterity saving throw or the dragonette is pulled up to 15 feet closer to the target. If the target is within 5 feet of the dragonette, the dragonette can make one Raking Claws attack against it as a bonus action. the two are bonded, the companion can sense what the dragonette senses as long as they are within 1 mile of each other. [TOB3]</description>
+		</sheet>
+	</element>
+
+	<element name="Light Eater" type="Companion" source="Tome of Beasts 3" id="ID_TOB3_COMPANION_LIGHT_EATER">
+		<compendium display="false" />
+		<description>
+			<p><i>Source: Tome of Beasts 3, p. 262</i></p>
+		</description>
+		<setters>
+			<set name="ac">14 (natural armor)</set>
+			<set name="hp">26 (4d6 + 12)</set>
+			<set name="speed">10 ft., fly 40 ft. (hover)</set>
+			<set name="senses">blindsight 120 ft. (blind beyond this radius), passive Perception 15</set>
+			<set name="languages">-</set>
+			<set name="skills">Perception +5, Stealth +4</set>
+			<set name="strength">8</set>
+			<set name="dexterity">14</set>
+			<set name="constitution">16</set>
+			<set name="intelligence">4</set>
+			<set name="wisdom">17</set>
+			<set name="charisma">8</set>
+			<set name="immunities">fire, radiant</set>
+			<set name="conditionImmunities">prone</set>
+			<set name="type">Aberration</set>
+			<set name="size">Small</set>
+			<set name="alignment">unaligned</set>
+			<set name="challenge">1/2</set>
+			<set name="traits">ID_TOB3_COMPANION_TRAIT_LIGHT_EATER_FAMILIAR,ID_TOB3_COMPANION_TRAIT_LIGHT_EATER_FALSE_APPEARANCE,ID_TOB3_COMPANION_TRAIT_LIGHT_EATER_LIGHT_ABSORPTION,ID_TOB3_COMPANION_TRAIT_LIGHT_EATER_LIGHT_SENSE</set>
+			<set name="actions">ID_TOB3_COMPANION_ACTION_LIGHT_EATER_TENTACLE</set>
+			<set name="reactions">ID_TOB3_COMPANION_REACTION_LIGHT_EATER_EMERGENCY_FLARE_RECHARGES_ON_A_SHORT_OR_LONG_REST</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="14" />
+			<stat name="companion:hp:max" value="26" bonus="base" />
+			<stat name="companion:speed" value="10" bonus="base" />
+			<stat name="companion:speed:fly" value="40" bonus="base" />
+			<stat name="companion:perception:proficiency" value="companion:proficiency" bonus="base" />
+			<stat name="companion:stealth:proficiency" value="companion:proficiency" bonus="base" />
+			<grant type="Companion Trait" id="ID_TOB3_COMPANION_TRAIT_LIGHT_EATER_FAMILIAR" />
+			<grant type="Companion Trait" id="ID_TOB3_COMPANION_TRAIT_LIGHT_EATER_FALSE_APPEARANCE" />
+			<grant type="Companion Trait" id="ID_TOB3_COMPANION_TRAIT_LIGHT_EATER_LIGHT_ABSORPTION" />
+			<grant type="Companion Trait" id="ID_TOB3_COMPANION_TRAIT_LIGHT_EATER_LIGHT_SENSE" />
+		</rules>
+	</element>
+
+	<element name="Familiar" type="Companion Trait" source="Tome of Beasts 3" id="ID_TOB3_COMPANION_TRAIT_LIGHT_EATER_FAMILIAR">
+		<compendium display="false" />
+		<description>
+			<p>It can serve another creature as a familiar through a telepathic bond with that willing companion. While they are bonded and within 1 mile of each other, the companion can sense what it senses. While it is within 10 feet, its companion has resistance to radiant damage. It can end its service at any time.</p>
+			<p><i>Source: Tome of Beasts 3, p. 262</i></p>
+		</description>
+		<sheet>
+			<description>It can serve another creature as a familiar through a telepathic bond with that willing companion. While they are bonded and within 1 mile of each other, the companion can sense what it senses. While it is within 10 feet, its companion has resistance to radiant damage. It can end its service at any time. [TOB3]</description>
+		</sheet>
+	</element>
+
+	<element name="False Appearance" type="Companion Trait" source="Tome of Beasts 3" id="ID_TOB3_COMPANION_TRAIT_LIGHT_EATER_FALSE_APPEARANCE">
+		<compendium display="false" />
+		<description>
+			<p>While the light eater remains motionless in dim light or darkness, it is indistinguishable from a normal rock.</p>
+			<p><i>Source: Tome of Beasts 3, p. 262</i></p>
+		</description>
+		<sheet>
+			<description>While the light eater remains motionless in dim light or darkness, it is indistinguishable from a normal rock. [TOB3]</description>
+		</sheet>
+	</element>
+
+	<element name="Light Absorption" type="Companion Trait" source="Tome of Beasts 3" id="ID_TOB3_COMPANION_TRAIT_LIGHT_EATER_LIGHT_ABSORPTION">
+		<compendium display="false" />
+		<description>
+			<p>When the light eater starts its turn within 5 feet of a source of light, the light is reduced while the light eater remains within 100 feet of the light source. Bright light becomes dim light, and dim light becomes darkness. If the light eater reduces a light source’s light to darkness, the light eater sheds multicolored bright light in a 20-foot radius and dim light for an additional 20 feet for 1 hour, and the light source is extinguished if it is nonmagical flame or dispelled if it was created by a spell of 2nd level or lower.</p>
+			<p><i>Source: Tome of Beasts 3, p. 262</i></p>
+		</description>
+		<sheet>
+			<description>When the light eater starts its turn within 5 feet of a source of light, the light is reduced while the light eater remains within 100 feet of the light source. Bright light becomes dim light, and dim light becomes darkness. If the light eater reduces a light source’s light to darkness, the light eater sheds multicolored bright light in a 20-foot radius and dim light for an additional 20 feet for 1 hour, and the light source is extinguished if it is nonmagical flame or dispelled if it was created by a spell of 2nd level or lower. [TOB3]</description>
+		</sheet>
+	</element>
+
+	<element name="Light Sense" type="Companion Trait" source="Tome of Beasts 3" id="ID_TOB3_COMPANION_TRAIT_LIGHT_EATER_LIGHT_SENSE">
+		<compendium display="false" />
+		<description>
+			<p>The light eater can pinpoint the location of any source of light within 100 feet of it and can sense the general direction of any source of light within 1 mile of it.</p>
+			<p><i>Source: Tome of Beasts 3, p. 262</i></p>
+		</description>
+		<sheet>
+			<description>The light eater can pinpoint the location of any source of light within 100 feet of it and can sense the general direction of any source of light within 1 mile of it. [TOB3]</description>
+		</sheet>
+	</element>
+
+	<element name="Tentacle" type="Companion Action" source="Tome of Beasts 3" id="ID_TOB3_COMPANION_ACTION_LIGHT_EATER_TENTACLE">
+		<compendium display="false" />
+		<description>
+			<p>Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 5 (1d6 + 2) bludgeoning damage.</p>
+			<p><i>Source: Tome of Beasts 3, p. 262</i></p>
+		</description>
+		<sheet>
+			<description>Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 5 (1d6 + 2) bludgeoning damage. [TOB3]</description>
+		</sheet>
+	</element>
+
+	<element name="Emergency Flare (Recharges on a Short or Long Rest)" type="Companion Reaction" source="Tome of Beasts 3" id="ID_TOB3_COMPANION_REACTION_LIGHT_EATER_EMERGENCY_FLARE_RECHARGES_ON_A_SHORT_OR_LONG_REST">
+		<compendium display="false" />
+		<description>
+			<p>When the light eater takes damage, it can emit a brilliant flash of light. Each creature within 30 feet of the light eater must succeed on a DC 12 Constitution saving throw or be blinded for 1 minute. A blinded creature can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success.</p>
+			<p><i>Source: Tome of Beasts 3, p. 262</i></p>
+		</description>
+		<sheet>
+			<description>When the light eater takes damage, it can emit a brilliant flash of light. Each creature within 30 feet of the light eater must succeed on a DC 12 Constitution saving throw or be blinded for 1 minute. A blinded creature can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success. [TOB3]</description>
+		</sheet>
+	</element>
+
+	<element name="Rock Salamander" type="Companion" source="Tome of Beasts 3" id="ID_TOB3_COMPANION_ROCK_SALAMANDER">
+		<compendium display="false" />
+		<description>
+			<p><i>Source: Tome of Beasts 3, p. 333</i></p>
+		</description>
+		<setters>
+			<set name="ac">13</set>
+			<set name="hp">27 (6d4 + 12)</set>
+			<set name="speed">20 ft., burrow 20 ft., climb 20 ft.</set>
+			<set name="senses">darkvision 60 ft., tremorsense 60 ft., passive Perception 11</set>
+			<set name="languages">understands Terran but can’t speak</set>
+			<set name="immunities">poison</set>
+			<set name="strength">8</set>
+			<set name="dexterity">17</set>
+			<set name="constitution">14</set>
+			<set name="intelligence">5</set>
+			<set name="wisdom">13</set>
+			<set name="charisma">8</set>
+			<set name="conditionImmunities">exhaustion, paralyzed, petrified, poisoned, unconscious</set>
+			<set name="type">Elemental</set>
+			<set name="size">Tiny</set>
+			<set name="alignment">unaligned</set>
+			<set name="challenge">1/2</set>
+			<set name="traits">ID_TOB3_COMPANION_TRAIT_ROCK_SALAMANDER_FAMILIAR,ID_TOB3_COMPANION_TRAIT_ROCK_SALAMANDER_EARTH_GLIDE,ID_TOB3_COMPANION_TRAIT_ROCK_SALAMANDER_STONE_CAMOUFLAGE,ID_TOB3_COMPANION_TRAIT_ROCK_SALAMANDER_STONE_SPIDER_CLIMB</set>
+			<set name="actions">ID_TOB3_COMPANION_ACTION_ROCK_SALAMANDER_BITE,ID_TOB3_COMPANION_ACTION_ROCK_SALAMANDER_MANIPULATE_STONE</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="13" />
+			<stat name="companion:hp:max" value="27" bonus="base" />
+			<stat name="companion:speed" value="20" bonus="base" />
+			<stat name="companion:speed:burrow" value="20" bonus="base" />
+			<stat name="companion:speed:climb" value="20" bonus="base" />
+			<grant type="Companion Trait" id="ID_TOB3_COMPANION_TRAIT_ROCK_SALAMANDER_FAMILIAR" />
+			<grant type="Companion Trait" id="ID_TOB3_COMPANION_TRAIT_ROCK_SALAMANDER_EARTH_GLIDE" />
+			<grant type="Companion Trait" id="ID_TOB3_COMPANION_TRAIT_ROCK_SALAMANDER_STONE_CAMOUFLAGE" />
+			<grant type="Companion Trait" id="ID_TOB3_COMPANION_TRAIT_ROCK_SALAMANDER_STONE_SPIDER_CLIMB" />
+		</rules>
+	</element>
+
+	<element name="Familiar" type="Companion Trait" source="Tome of Beasts 3" id="ID_TOB3_COMPANION_TRAIT_ROCK_SALAMANDER_FAMILIAR">
+		<compendium display="false" />
+		<description>
+			<p>It can serve another creature as a familiar through a telepathic bond with that willing companion. While they are bonded and within 1 mile of each other, the companion can sense what it senses. While it is within 10 feet, its companion shares its Stone Camouflage trait. It can end its service at any time.</p>
+			<p><i>Source: Tome of Beasts 3, p. 333</i></p>
+		</description>
+		<sheet>
+			<description>It can serve another creature as a familiar through a telepathic bond with that willing companion. While they are bonded and within 1 mile of each other, the companion can sense what it senses. While it is within 10 feet, its companion shares its Stone Camouflage trait. It can end its service at any time. [TOB3]</description>
+		</sheet>
+	</element>
+
+	<element name="Earth Glide" type="Companion Trait" source="Tome of Beasts 3" id="ID_TOB3_COMPANION_TRAIT_ROCK_SALAMANDER_EARTH_GLIDE">
+		<compendium display="false" />
+		<description>
+			<p>The rock salamander can burrow through nonmagical, unworked earth and stone. While doing so, the salamander doesn’t disturb the material it moves through.</p>
+			<p><i>Source: Tome of Beasts 3, p. 333</i></p>
+		</description>
+		<sheet>
+			<description>The rock salamander can burrow through nonmagical, unworked earth and stone. While doing so, the salamander doesn’t disturb the material it moves through. [TOB3]</description>
+		</sheet>
+	</element>
+
+	<element name="Stone Camouflage" type="Companion Trait" source="Tome of Beasts 3" id="ID_TOB3_COMPANION_TRAIT_ROCK_SALAMANDER_STONE_CAMOUFLAGE">
+		<compendium display="false" />
+		<description>
+			<p>The rock salamander has advantage on Dexterity (Stealth) checks made to hide in rocky terrain.</p>
+			<p><i>Source: Tome of Beasts 3, p. 333</i></p>
+		</description>
+		<sheet>
+			<description>The rock salamander has advantage on Dexterity (Stealth) checks made to hide in rocky terrain. [TOB3]</description>
+		</sheet>
+	</element>
+
+	<element name="Stone Spider Climb" type="Companion Trait" source="Tome of Beasts 3" id="ID_TOB3_COMPANION_TRAIT_ROCK_SALAMANDER_STONE_SPIDER_CLIMB">
+		<compendium display="false" />
+		<description>
+			<p>The rock salamander can climb difficult stone surfaces, including upside down on ceilings, without needing to make an ability check.</p>
+			<p><i>Source: Tome of Beasts 3, p. 333</i></p>
+		</description>
+		<sheet>
+			<description>The rock salamander can climb difficult stone surfaces, including upside down on ceilings, without needing to make an ability check. [TOB3]</description>
+		</sheet>
+	</element>
+
+	<element name="Bite" type="Companion Action" source="Tome of Beasts 3" id="ID_TOB3_COMPANION_ACTION_ROCK_SALAMANDER_BITE">
+		<compendium display="false" />
+		<description>
+			<p>Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 6 (1d6 + 3) piercing damage.</p>
+			<p><i>Source: Tome of Beasts 3, p. 333</i></p>
+		</description>
+		<sheet>
+			<description>Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 6 (1d6 + 3) piercing damage. [TOB3]</description>
+		</sheet>
+	</element>
+
+	<element name="Manipulate Stone" type="Companion Action" source="Tome of Beasts 3" id="ID_TOB3_COMPANION_ACTION_ROCK_SALAMANDER_MANIPULATE_STONE">
+		<compendium display="false" />
+		<description>
+			<p>If the rock salamander is touching stone, it can manipulate stone contiguous with its location to create one of the following effects: Rumbling Earth. One creature touching stone within 10 feet of the salamander must succeed on a DC 12 Dexterity saving throw or be knocked prone. Softened Earth. One creature touching stone within 10 feet of the salamander must succeed on a DC 12 Strength saving throw or be restrained by softened, mud-like stone until the end of its next turn. Stone Armor.</p>
+			<p><i>Source: Tome of Beasts 3, p. 333</i></p>
+		</description>
+		<sheet>
+			<description>If the rock salamander is touching stone, it can manipulate stone contiguous with its location to create one of the following effects: Rumbling Earth. One creature touching stone within 10 feet of the salamander must succeed on a DC 12 Dexterity saving throw or be knocked prone. Softened Earth. One creature touching stone within 10 feet of the salamander must succeed on a DC 12 Strength saving throw or be restrained by softened, mud-like stone until the end of its next turn. Stone Armor. [TOB3]</description>
+		</sheet>
+	</element>
+
+	<element name="Sunflower Sprite" type="Companion" source="Tome of Beasts 3" id="ID_TOB3_COMPANION_SUNFLOWER_SPRITE">
+		<compendium display="false" />
+		<description>
+			<p><i>Source: Tome of Beasts 3, p. 358</i></p>
+		</description>
+		<setters>
+			<set name="ac">12</set>
+			<set name="hp">14 (4d6)</set>
+			<set name="speed">30 ft.</set>
+			<set name="senses">passive Perception 14</set>
+			<set name="languages">Sylvan</set>
+			<set name="skills">Perception +4, Stealth +4</set>
+			<set name="strength">8</set>
+			<set name="dexterity">14</set>
+			<set name="constitution">10</set>
+			<set name="intelligence">10</set>
+			<set name="wisdom">14</set>
+			<set name="charisma">16</set>
+			<set name="type">Fey</set>
+			<set name="size">Small</set>
+			<set name="alignment">neutral good</set>
+			<set name="challenge">1/2</set>
+			<set name="traits">ID_TOB3_COMPANION_TRAIT_SUNFLOWER_SPRITE_FAMILIAR,ID_TOB3_COMPANION_TRAIT_SUNFLOWER_SPRITE_DIURNAL,ID_TOB3_COMPANION_TRAIT_SUNFLOWER_SPRITE_MAGIC_RESISTANCE,ID_TOB3_COMPANION_TRAIT_SUNFLOWER_SPRITE_SPEAK_WITH_PLANTS,ID_TOB3_COMPANION_TRAIT_SUNFLOWER_SPRITE_VARIABLE_ILLUMINATION</set>
+			<set name="actions">ID_TOB3_COMPANION_ACTION_SUNFLOWER_SPRITE_RADIANT_LEAF,ID_TOB3_COMPANION_ACTION_SUNFLOWER_SPRITE_LIGHT_RAY,ID_TOB3_COMPANION_ACTION_SUNFLOWER_SPRITE_HEALING_RADIANCE_RECHARGES_AFTER_A_SHORT_OR_LONG_REST</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="12" />
+			<stat name="companion:hp:max" value="14" bonus="base" />
+			<stat name="companion:speed" value="30" bonus="base" />
+			<stat name="companion:perception:proficiency" value="companion:proficiency" bonus="base" />
+			<stat name="companion:stealth:proficiency" value="companion:proficiency" bonus="base" />
+			<grant type="Companion Trait" id="ID_TOB3_COMPANION_TRAIT_SUNFLOWER_SPRITE_FAMILIAR" />
+			<grant type="Companion Trait" id="ID_TOB3_COMPANION_TRAIT_SUNFLOWER_SPRITE_DIURNAL" />
+			<grant type="Companion Trait" id="ID_TOB3_COMPANION_TRAIT_SUNFLOWER_SPRITE_MAGIC_RESISTANCE" />
+			<grant type="Companion Trait" id="ID_TOB3_COMPANION_TRAIT_SUNFLOWER_SPRITE_SPEAK_WITH_PLANTS" />
+			<grant type="Companion Trait" id="ID_TOB3_COMPANION_TRAIT_SUNFLOWER_SPRITE_VARIABLE_ILLUMINATION" />
+		</rules>
+	</element>
+
+	<element name="Familiar" type="Companion Trait" source="Tome of Beasts 3" id="ID_TOB3_COMPANION_TRAIT_SUNFLOWER_SPRITE_FAMILIAR">
+		<compendium display="false" />
+		<description>
+			<p>It can serve another creature as a familiar through a telepathic bond with that willing companion. While they are bonded and within 1 mile of each other, the companion can sense what it senses. While it is within 10 feet, its companion shares its Magic Resistance trait. It can end its service at any time.</p>
+			<p><i>Source: Tome of Beasts 3, p. 358</i></p>
+		</description>
+		<sheet>
+			<description>It can serve another creature as a familiar through a telepathic bond with that willing companion. While they are bonded and within 1 mile of each other, the companion can sense what it senses. While it is within 10 feet, its companion shares its Magic Resistance trait. It can end its service at any time. [TOB3]</description>
+		</sheet>
+	</element>
+
+	<element name="Diurnal" type="Companion Trait" source="Tome of Beasts 3" id="ID_TOB3_COMPANION_TRAIT_SUNFLOWER_SPRITE_DIURNAL">
+		<compendium display="false" />
+		<description>
+			<p>At night or when underground, a sunflower sprite has disadvantage on initiative rolls and Wisdom (Perception) checks.</p>
+			<p><i>Source: Tome of Beasts 3, p. 358</i></p>
+		</description>
+		<sheet>
+			<description>At night or when underground, a sunflower sprite has disadvantage on initiative rolls and Wisdom (Perception) checks. [TOB3]</description>
+		</sheet>
+	</element>
+
+	<element name="Magic Resistance" type="Companion Trait" source="Tome of Beasts 3" id="ID_TOB3_COMPANION_TRAIT_SUNFLOWER_SPRITE_MAGIC_RESISTANCE">
+		<compendium display="false" />
+		<description>
+			<p>The sunflower sprite has advantage on saving throws against spells and other magical effects.</p>
+			<p><i>Source: Tome of Beasts 3, p. 358</i></p>
+		</description>
+		<sheet>
+			<description>The sunflower sprite has advantage on saving throws against spells and other magical effects. [TOB3]</description>
+		</sheet>
+	</element>
+
+	<element name="Speak with Plants" type="Companion Trait" source="Tome of Beasts 3" id="ID_TOB3_COMPANION_TRAIT_SUNFLOWER_SPRITE_SPEAK_WITH_PLANTS">
+		<compendium display="false" />
+		<description>
+			<p>The sunflower sprite can communicate with plants as if they shared a language.</p>
+			<p><i>Source: Tome of Beasts 3, p. 358</i></p>
+		</description>
+		<sheet>
+			<description>The sunflower sprite can communicate with plants as if they shared a language. [TOB3]</description>
+		</sheet>
+	</element>
+
+	<element name="Variable Illumination" type="Companion Trait" source="Tome of Beasts 3" id="ID_TOB3_COMPANION_TRAIT_SUNFLOWER_SPRITE_VARIABLE_ILLUMINATION">
+		<compendium display="false" />
+		<description>
+			<p>The sunflower sprite sheds bright light in a 5- to 20-foot radius and dim light for an additional number of feet equal to the chosen radius. The sunflower sprite can alter the radius as a bonus action. The sunflower sprite can’t use this trait if it hasn’t been exposed to sunlight in the past 24 hours.</p>
+			<p><i>Source: Tome of Beasts 3, p. 358</i></p>
+		</description>
+		<sheet>
+			<description>The sunflower sprite sheds bright light in a 5- to 20-foot radius and dim light for an additional number of feet equal to the chosen radius. The sunflower sprite can alter the radius as a bonus action. The sunflower sprite can’t use this trait if it hasn’t been exposed to sunlight in the past 24 hours. [TOB3]</description>
+		</sheet>
+	</element>
+
+	<element name="Radiant Leaf" type="Companion Action" source="Tome of Beasts 3" id="ID_TOB3_COMPANION_ACTION_SUNFLOWER_SPRITE_RADIANT_LEAF">
+		<compendium display="false" />
+		<description>
+			<p>Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 4 (1d4 + 2) slashing damage plus 5 (2d4) radiant damage.</p>
+			<p><i>Source: Tome of Beasts 3, p. 358</i></p>
+		</description>
+		<sheet>
+			<description>Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 4 (1d4 + 2) slashing damage plus 5 (2d4) radiant damage. [TOB3]</description>
+		</sheet>
+	</element>
+
+	<element name="Light Ray" type="Companion Action" source="Tome of Beasts 3" id="ID_TOB3_COMPANION_ACTION_SUNFLOWER_SPRITE_LIGHT_RAY">
+		<compendium display="false" />
+		<description>
+			<p>Ranged Spell Attack: +5 to hit, range 60 ft., one target. Hit: 8 (2d4 + 3) radiant damage.</p>
+			<p><i>Source: Tome of Beasts 3, p. 358</i></p>
+		</description>
+		<sheet>
+			<description>Ranged Spell Attack: +5 to hit, range 60 ft., one target. Hit: 8 (2d4 + 3) radiant damage. [TOB3]</description>
+		</sheet>
+	</element>
+
+	<element name="Healing Radiance (Recharges after a Short or Long Rest)" type="Companion Action" source="Tome of Beasts 3" id="ID_TOB3_COMPANION_ACTION_SUNFLOWER_SPRITE_HEALING_RADIANCE_RECHARGES_AFTER_A_SHORT_OR_LONG_REST">
+		<compendium display="false" />
+		<description>
+			<p>The sunflower sprite radiates a warm light. Each friendly creature within 10 feet of the sprite regains 5 (2d4) hp. The sunflower sprite can’t use this action if it hasn’t been exposed to sunlight in the past 24 hours. sprite senses if they are within 1 mile of each other.</p>
+			<p><i>Source: Tome of Beasts 3, p. 358</i></p>
+		</description>
+		<sheet>
+			<description>The sunflower sprite radiates a warm light. Each friendly creature within 10 feet of the sprite regains 5 (2d4) hp. The sunflower sprite can’t use this action if it hasn’t been exposed to sunlight in the past 24 hours. sprite senses if they are within 1 mile of each other. [TOB3]</description>
+		</sheet>
+	</element>
+
+	<element name="Torch Mimic" type="Companion" source="Tome of Beasts 3" id="ID_TOB3_COMPANION_TORCH_MIMIC">
+		<compendium display="false" />
+		<description>
+			<p><i>Source: Tome of Beasts 3, p. 370</i></p>
+		</description>
+		<setters>
+			<set name="ac">12</set>
+			<set name="hp">21 (6d4 + 6)</set>
+			<set name="speed">0 ft., fly 30 ft. (hover)</set>
+			<set name="senses">passive Perception 11</set>
+			<set name="languages">understands Common but can’t speak</set>
+			<set name="skills">Stealth +4</set>
+			<set name="strength">7</set>
+			<set name="dexterity">15</set>
+			<set name="constitution">13</set>
+			<set name="intelligence">6</set>
+			<set name="wisdom">12</set>
+			<set name="charisma">8</set>
+			<set name="resistances">fire</set>
+			<set name="type">Monstrosity</set>
+			<set name="size">Tiny</set>
+			<set name="alignment">neutral</set>
+			<set name="challenge">1/2</set>
+			<set name="traits">ID_TOB3_COMPANION_TRAIT_TORCH_MIMIC_FAMILIAR,ID_TOB3_COMPANION_TRAIT_TORCH_MIMIC_FALSE_APPEARANCE,ID_TOB3_COMPANION_TRAIT_TORCH_MIMIC_FIERY_SOUL,ID_TOB3_COMPANION_TRAIT_TORCH_MIMIC_REGENERATION</set>
+			<set name="actions">ID_TOB3_COMPANION_ACTION_TORCH_MIMIC_BITE,ID_TOB3_COMPANION_ACTION_TORCH_MIMIC_FIRE_BLAST</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="12" />
+			<stat name="companion:hp:max" value="21" bonus="base" />
+			<stat name="companion:speed" value="0" bonus="base" />
+			<stat name="companion:speed:fly" value="30" bonus="base" />
+			<stat name="companion:stealth:proficiency" value="companion:proficiency" bonus="base" />
+			<grant type="Companion Trait" id="ID_TOB3_COMPANION_TRAIT_TORCH_MIMIC_FAMILIAR" />
+			<grant type="Companion Trait" id="ID_TOB3_COMPANION_TRAIT_TORCH_MIMIC_FALSE_APPEARANCE" />
+			<grant type="Companion Trait" id="ID_TOB3_COMPANION_TRAIT_TORCH_MIMIC_FIERY_SOUL" />
+			<grant type="Companion Trait" id="ID_TOB3_COMPANION_TRAIT_TORCH_MIMIC_REGENERATION" />
+		</rules>
+	</element>
+
+	<element name="Familiar" type="Companion Trait" source="Tome of Beasts 3" id="ID_TOB3_COMPANION_TRAIT_TORCH_MIMIC_FAMILIAR">
+		<compendium display="false" />
+		<description>
+			<p>It can serve another creature as a familiar through a telepathic bond with that willing companion. While they are bonded and within 1 mile of each other, the companion can sense what it senses. When the companion uses an action to sense through it, the companion can also speak through it. It can end its service at any time.</p>
+			<p><i>Source: Tome of Beasts 3, p. 370</i></p>
+		</description>
+		<sheet>
+			<description>It can serve another creature as a familiar through a telepathic bond with that willing companion. While they are bonded and within 1 mile of each other, the companion can sense what it senses. When the companion uses an action to sense through it, the companion can also speak through it. It can end its service at any time. [TOB3]</description>
+		</sheet>
+	</element>
+
+	<element name="False Appearance" type="Companion Trait" source="Tome of Beasts 3" id="ID_TOB3_COMPANION_TRAIT_TORCH_MIMIC_FALSE_APPEARANCE">
+		<compendium display="false" />
+		<description>
+			<p>While the torch mimic remains motionless, it is indistinguishable from an ordinary torch.</p>
+			<p><i>Source: Tome of Beasts 3, p. 370</i></p>
+		</description>
+		<sheet>
+			<description>While the torch mimic remains motionless, it is indistinguishable from an ordinary torch. [TOB3]</description>
+		</sheet>
+	</element>
+
+	<element name="Fiery Soul" type="Companion Trait" source="Tome of Beasts 3" id="ID_TOB3_COMPANION_TRAIT_TORCH_MIMIC_FIERY_SOUL">
+		<compendium display="false" />
+		<description>
+			<p>The torch mimic can ignite or extinguish the fire that crowns its head as a bonus action. While ignited, the torch mimic sheds bright light in a 20-foot radius and dim light for an additional 20 feet. Whenever a torch mimic is subjected to an effect that would extinguish its flames against its will, such as being submerged or in the area of the create or destroy water or gust of wind spells, the torch mimic must succeed on a DC 11 Constitution saving throw or fall unconscious until it takes damage or someone uses an action to wake it. If the effect is nonmagical, the torch mimic has advantage on the saving throw.</p>
+			<p><i>Source: Tome of Beasts 3, p. 370</i></p>
+		</description>
+		<sheet>
+			<description>The torch mimic can ignite or extinguish the fire that crowns its head as a bonus action. While ignited, the torch mimic sheds bright light in a 20-foot radius and dim light for an additional 20 feet. Whenever a torch mimic is subjected to an effect that would extinguish its flames against its will, such as being submerged or in the area of the create or destroy water or gust of wind spells, the torch mimic must succeed on a DC 11 Constitution saving throw or fall unconscious until it takes damage or someone uses an action to wake it. If the effect is nonmagical, the torch mimic has advantage on the saving throw. [TOB3]</description>
+		</sheet>
+	</element>
+
+	<element name="Regeneration" type="Companion Trait" source="Tome of Beasts 3" id="ID_TOB3_COMPANION_TRAIT_TORCH_MIMIC_REGENERATION">
+		<compendium display="false" />
+		<description>
+			<p>The torch mimic regains 2 hp at the start of its turn. If the torch mimic takes cold damage, this trait doesn’t function at the start of the torch mimic’s next turn. The torch mimic dies only if it starts its turn with 0 hp and doesn’t regenerate.</p>
+			<p><i>Source: Tome of Beasts 3, p. 370</i></p>
+		</description>
+		<sheet>
+			<description>The torch mimic regains 2 hp at the start of its turn. If the torch mimic takes cold damage, this trait doesn’t function at the start of the torch mimic’s next turn. The torch mimic dies only if it starts its turn with 0 hp and doesn’t regenerate. [TOB3]</description>
+		</sheet>
+	</element>
+
+	<element name="Bite" type="Companion Action" source="Tome of Beasts 3" id="ID_TOB3_COMPANION_ACTION_TORCH_MIMIC_BITE">
+		<compendium display="false" />
+		<description>
+			<p>Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 4 (1d4 + 2) piercing damage.</p>
+			<p><i>Source: Tome of Beasts 3, p. 370</i></p>
+		</description>
+		<sheet>
+			<description>Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 4 (1d4 + 2) piercing damage. [TOB3]</description>
+		</sheet>
+	</element>
+
+	<element name="Fire Blast" type="Companion Action" source="Tome of Beasts 3" id="ID_TOB3_COMPANION_ACTION_TORCH_MIMIC_FIRE_BLAST">
+		<compendium display="false" />
+		<description>
+			<p>Ranged Weapon Attack: +4 to hit, range 20/60 ft., one target. Hit: 7 (2d4 + 2) fire damage.</p>
+			<p><i>Source: Tome of Beasts 3, p. 370</i></p>
+		</description>
+		<sheet>
+			<description>Ranged Weapon Attack: +4 to hit, range 20/60 ft., one target. Hit: 7 (2d4 + 2) fire damage. [TOB3]</description>
+		</sheet>
+	</element>
+</elements>

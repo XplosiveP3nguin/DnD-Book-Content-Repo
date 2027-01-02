@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>College of Requiems</name>
+		<description>Personal-use Aurora content for Grim Hollow: The Player’s Guide (2024 Rules). Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="College of Requiems" type="Archetype" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_BARD_COLLEGE_OF_REQUIEMS">
+		<supports>Bard Subclass</supports>
+		<description>
+			<p class="flavor">The audience is dead. The encore is worse.</p>
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_REQUIEMS_CHILLING_MELODY" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_REQUIEMS_PLUCK_THE_HEARTSTRINGS" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_REQUIEMS_STIR_THE_BONES" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_REQUIEMS_DUAL_DEATH" />
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 66</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_REQUIEMS_CHILLING_MELODY" level="3" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_REQUIEMS_PLUCK_THE_HEARTSTRINGS" level="3" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_REQUIEMS_STIR_THE_BONES" level="6" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_REQUIEMS_DUAL_DEATH" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Chilling Melody" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_REQUIEMS_CHILLING_MELODY">
+		<description>
+			<p>You learn two Necromancy cantrips. They count as Bard spells and not against your cantrips known.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 66</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Spell" name="Chilling Melody" supports="0, Necromancy" number="2" spellcasting="Bard" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Pluck the Heartstrings" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_REQUIEMS_PLUCK_THE_HEARTSTRINGS">
+		<description>
+			<p>A creature with your Bardic Inspiration die can also use it for one of these:</p>
+			<ul><li><b><i>Defense.</i></b> When it drops to 0 Hit Points without dying outright, it rolls the die and has that many Hit Points instead.</li><li><b><i>Offense.</i></b> After it hits with an attack roll, it adds the roll as extra Necrotic damage.</li></ul>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 66</i></p>
+		</description>
+		<sheet alt="Pluck the Heartstrings">
+			<description>Your Bardic Inspiration die can be rolled on dropping to 0 HP (to have that many HP) or on a hit (extra Necrotic damage). [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 6: Stir the Bones" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_REQUIEMS_STIR_THE_BONES">
+		<description>
+			<p>You always have <i>Animate Dead</i> prepared as a Bard spell. When you expend Bardic Inspiration, up to your Charisma modifier (minimum of 1) Undead you control within 60 feet also gain a die, which doesn’t count against your limit. When one uses the die on an attack roll that hits, it adds the roll to the damage too.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 66</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_ANIMATE_DEAD" /></div>
+		</description>
+		<sheet alt="Stir the Bones">
+			<description>When you expend Bardic Inspiration, up to {{charisma:modifier}} (min 1) Undead you control within 60 ft. also gain a die, which adds to attack and damage. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_ANIMATE_DEAD" spellcasting="Bard" prepared="true" />
+		</rules>
+	</element>
+
+	<element name="Level 14: Dual Death" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_REQUIEMS_DUAL_DEATH">
+		<description>
+			<p>When you cast a Necromancy spell that targets only one creature, it can target a second one in range. Once per Long Rest, or again by expending a Bardic Inspiration use.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 66</i></p>
+		</description>
+		<sheet alt="Dual Death" usage="1/Long Rest">
+			<description>A single-target Necromancy spell also targets a second creature in range. One Bardic Inspiration use restores this. [GHPG24]</description>
+		</sheet>
+	</element>
+</elements>

@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Circle of Entropy</name>
+		<description>Personal-use Aurora content for Grim Hollow: The Player’s Guide (2024 Rules). Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Circle of Entropy" type="Archetype" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_DRUID_CIRCLE_OF_ENTROPY">
+		<supports>Druid Subclass</supports>
+		<description>
+			<p class="flavor">Everything ends. You’re just punctual.</p>
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_ENTROPY_CATASTROPHIC_POWER" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_ENTROPY_RUIN_INCARNATE" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_ENTROPY_MANY_ROADS_TO_RUIN" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_ENTROPY_SHAKE_THE_EARTH" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_ENTROPY_ENTROPYS_APEX" />
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 71</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_ENTROPY_CATASTROPHIC_POWER" level="3" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_ENTROPY_RUIN_INCARNATE" level="3" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_ENTROPY_MANY_ROADS_TO_RUIN" level="6" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_ENTROPY_SHAKE_THE_EARTH" level="10" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_ENTROPY_ENTROPYS_APEX" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Catastrophic Power" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_ENTROPY_CATASTROPHIC_POWER">
+		<description>
+			<p>After each Short or Long Rest, you gain one of these until your next:</p>
+			<ul><li><b><i>Elemental Cataclysm.</i></b> As a Magic action, you expend a spell slot and choose Acid, Cold, Fire, or Lightning. Each creature in a 10-foot-radius Sphere within 60 feet makes a Dexterity save against your spell save DC. On a failure, it takes 1d6 damage per slot level and has Vulnerability to that type for 1 minute, repeating the save at the end of each of its turns. On a success, it takes half the damage only.</li><li><b><i>Ruinous Smite.</i></b> Once per turn when you deal damage with a weapon or Unarmed Strike, you can expend a spell slot to deal an extra 1d8 Necrotic damage plus 1d8 per slot level.</li><li><b><i>Weapon Mastery.</i></b> You can use the mastery property of one kind of weapon you are proficient with, which you can change after a Long Rest.</li></ul>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 71</i></p>
+		</description>
+		<sheet alt="Catastrophic Power">
+			<description>After each Short or Long Rest, choose Elemental Cataclysm, Ruinous Smite, or Weapon Mastery. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<select type="List" name="Catastrophic Power">
+				<item id="1">Elemental Cataclysm</item>
+				<item id="2">Ruinous Smite</item>
+				<item id="3">Weapon Mastery</item>
+			</select>
+		</rules>
+	</element>
+
+	<element name="Level 3: Ruin Incarnate" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_ENTROPY_RUIN_INCARNATE">
+		<description>
+			<p>As a Bonus Action, you expend a use of Wild Shape to take on an aspect of entropy for 10 minutes:</p>
+			<ul><li><b><i>All Things Pass.</i></b> You have Advantage on attack rolls against Bloodied creatures.</li><li><b><i>Inexorable Onslaught.</i></b> You attack twice with the Attack action.</li><li><b><i>Ironskin Armor.</i></b> Your base AC becomes 17 plus your Wisdom modifier (minimum of +1) if it is lower.</li></ul>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 71</i></p>
+		</description>
+		<sheet alt="Ruin Incarnate" action="Bonus Action">
+			<description>Expend a Wild Shape use. For 10 minutes: Advantage against Bloodied creatures, two attacks with the Attack action, and AC 17 + {{wisdom:modifier}} (min +1) if yours is lower. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 6: Many Roads to Ruin" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_ENTROPY_MANY_ROADS_TO_RUIN">
+		<description>
+			<p>While Ruin Incarnate is active, your weapon and Unarmed Strike hits can deal Acid, Cold, Fire, Lightning, or Necrotic damage instead of their normal type, and you add your Wisdom modifier (minimum of +1) to Strength and Dexterity saves.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 71</i></p>
+		</description>
+		<sheet alt="Many Roads to Ruin">
+			<description>During Ruin Incarnate: hits can deal Acid, Cold, Fire, Lightning, or Necrotic damage; +{{wisdom:modifier}} (min +1) to Str and Dex saves. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 10: Shake the Earth" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_ENTROPY_SHAKE_THE_EARTH">
+		<description>
+			<p>As a Magic action, you grow by one size for 10 minutes. Each creature in a 30-foot Emanation makes a Dexterity save against your spell save DC or falls Prone. Structures on the ground there take a number of d10s of Bludgeoning damage equal to your Druid level. While larger, your weapons and Unarmed Strikes deal an extra 1d4 damage. Once per Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 71</i></p>
+		</description>
+		<sheet alt="Shake the Earth" action="Action" usage="1/Long Rest">
+			<description>Grow one size for 10 minutes (+1d4 damage). Creatures within 30 ft.: Dex save or Prone. Structures: {{level:druid}}d10 Bludgeoning. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: Entropy’s Apex" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_ENTROPY_ENTROPYS_APEX">
+		<description>
+			<ul><li><b><i>Enhanced Ruinous Smite.</i></b> Until the end of your next turn, attacks against a creature hit by your Ruinous Smite score a Critical Hit on a 19 or 20.</li><li><b><i>Improved Inexorable Onslaught.</i></b> During Ruin Incarnate, you attack three times with the Attack action.</li><li><b><i>World Breaker.</i></b> Shake the Earth returns after a Short or Long Rest.</li></ul>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 71</i></p>
+		</description>
+		<sheet alt="Entropy’s Apex">
+			<description>Ruinous Smite targets are crit on 19–20 until the end of your next turn. Three attacks during Ruin Incarnate. Shake the Earth returns on a Short Rest. [GHPG24]</description>
+		</sheet>
+	</element>
+</elements>

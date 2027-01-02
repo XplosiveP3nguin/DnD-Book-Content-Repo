@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Dungeon Master’s Tools</name>
+		<description>Feywild rules and tables from Domains of Delight.</description>
+		<update version="0.0.1">
+			<file name="dm-tools.xml" url="https://raw.githubusercontent.com/XplosiveP3nguin/DnD-Build-Content-Repo/master/supplements/domains-of-delight/dm/dm-tools.xml" />
+		</update>
+	</info>
+
+	<element name="Feywild Weather" type="Rule" source="Domains of Delight" id="ID_WOTC_DOD_RULE_FEYWILD_WEATHER">
+		<supports>DM Rule, Plane</supports>
+		<description>
+			<p>An effect usually lasts an hour to three hours.</p>
+			<table><thead><tr><td>d8</td><td>Result</td></tr></thead><tr><td>1</td><td>Flower blossoms rain from pastel clouds</td></tr><tr><td>2</td><td>A fairy drama plays out across the sky as an illusion or aurora</td></tr><tr><td>3</td><td>Tiny, delicious fruit tarts fall slowly and vanish just above the ground unless caught</td></tr><tr><td>4</td><td>Harmless fog dresses the characters in fog mustaches, wigs, cloaks and the like</td></tr><tr><td>5</td><td>Snowflakes as big as dinner plates or waterwheels fall, light as normal ones</td></tr><tr><td>6</td><td>Iridescent bubbles fall, chased by giggling pixies who vanish if spoken to</td></tr><tr><td>7</td><td>Silvery rain lifts the spirits and puts a song in every heart</td></tr><tr><td>8</td><td>Howling wind. Each party member rolls a d8, and on an 8 has a trinket or other tiny nonmagical item snatched away</td></tr></table>
+			<p><i>Source: Domains of Delight, p. 5</i></p>
+		</description>
+	</element>
+
+	<element name="Fey Contracts" type="Rule" source="Domains of Delight" id="ID_WOTC_DOD_RULE_FEY_CONTRACTS">
+		<supports>DM Rule, Plane</supports>
+		<description>
+			<p><b><i>Greater contracts.</i></b> Made with archfey, ancient hags and other powerful Fey spellcasters. Typical gifts:</p>
+			<ul><li><b>Audience.</b> A private audience with the Summer Queen, the Queen of Air and Darkness, or both</li><li><b>Major Magic Item.</b> A very rare item to keep, or a legendary one for 5d12 days</li><li><b>Safety.</b> One enemy forgets you completely</li><li><b>Time Displacement.</b> You and your companions can return to the Material Plane up to 50 years from now without aging</li><li><b>Title.</b> An important title and its rewards</li><li><b>Wealth.</b> Up to 50,000 gp in coins, jewelry or property</li></ul>
+			<p><b><i>Lesser contracts.</i></b> Made with other Fey. Typical gifts:</p>
+			<ul><li><b>Charm.</b> One of your choice that the DM approves</li><li><b>Fey Kinship.</b> Fey Ancestry or Speak with Small Beasts for 5d6 days</li><li><b>Guide.</b> Safe passage through one region of the Feywild</li><li><b>Inspiration.</b> Each dawn for 2d4 days</li><li><b>Invitation.</b> To the Summer Court or the Gloaming Court</li><li><b>Minor Magic Item.</b> A common item to keep, or an uncommon one for 5d6 days</li><li><b>Proficiency.</b> One skill of your choice for 2d4 days</li><li><b>Spellcasting.</b> One casting of a spell of 4th level or lower without material components, using Charisma</li></ul>
+			<p><b><i>Price.</i></b> A Fey can claim something intangible, such as a voice, only while it and the other party are both in the Feywild.</p>
+			<table><thead><tr><td>d8</td><td>Greater contract</td><td>Lesser contract</td></tr></thead><tr><td>1</td><td>One of your fingers</td><td>Your singing voice</td></tr><tr><td>2</td><td>The next child born in your family, to raise in the Feywild</td><td>A trinket of great sentimental value</td></tr><tr><td>3</td><td>Three quests, each agreed beforehand</td><td>Your company for an agreed time</td></tr><tr><td>4</td><td>Your everlasting fealty</td><td>The color in your eyes</td></tr><tr><td>5</td><td>The ruin or death of the Fey’s sworn enemy</td><td>The memory of your first kiss</td></tr><tr><td>6</td><td>A precious object stolen by or belonging to that enemy, such as a rare or better magic item</td><td>The spring in your step or the sparkle in your eyes</td></tr><tr><td>7</td><td>A priceless art object</td><td>A lock of your hair</td></tr><tr><td>8</td><td>Your youth</td><td>Your name, so you must choose a new one</td></tr></table>
+			<p><i>Source: Domains of Delight, p. 8–9</i></p>
+		</description>
+	</element>
+
+	<element name="Breaking a Fey Contract" type="Rule" source="Domains of Delight" id="ID_WOTC_DOD_RULE_BREAKING_A_FEY_CONTRACT">
+		<supports>DM Rule, Plane, Curse</supports>
+		<description>
+			<p>The penalty strikes only while the creature is in the Feywild. Any magic that ends a curse removes the penalty for a lesser contract. A greater one takes a <i>wish</i> spell.</p>
+			<table><thead><tr><td>d8</td><td>Greater contract</td></tr></thead><tr><td>1</td><td>You can only bray like a donkey, so you can’t speak or cast spells with verbal components</td></tr><tr><td>2–3</td><td>You become an owl. You keep your languages, speech, Intelligence, Wisdom and Charisma, and otherwise use the owl’s statistics</td></tr><tr><td>4–5</td><td>You can’t attune to magic items, and current attunements end</td></tr><tr><td>6–7</td><td>You are petrified</td></tr><tr><td>8</td><td>An iron thorn lodges in your chest. Unless the effect ends within 3 days, you die and can’t be revived for 5d12 days</td></tr></table>
+			<table><thead><tr><td>d8</td><td>Lesser contract</td></tr></thead><tr><td>1–2</td><td>You look more like a toad, with no game effect</td></tr><tr><td>3</td><td>You smell of swamp gas that no bath removes</td></tr><tr><td>4</td><td>Your shadow doesn’t match your movements</td></tr><tr><td>5–6</td><td>You look more like a rat, with no game effect</td></tr><tr><td>7</td><td>You cast no reflection</td></tr><tr><td>8</td><td>Harmless flies surround you constantly</td></tr></table>
+			<p><i>Source: Domains of Delight, p. 9</i></p>
+		</description>
+	</element>
+
+	<element name="Fey Curses" type="Rule" source="Domains of Delight" id="ID_WOTC_DOD_RULE_FEY_CURSES">
+		<supports>DM Rule, Plane, Curse</supports>
+		<description>
+			<p><i>Remove curse</i> or similar magic usually ends one, but some resist everything except <i>wish</i>. A cursed creature can also end it by learning and doing a specific task.</p>
+			<table><thead><tr><td>d8</td><td>Curse</td></tr></thead><tr><td>1</td><td>Your ears become donkey ears, and you bray when you try to speak</td></tr><tr><td>2</td><td>You gain 1d3 levels of exhaustion, which can’t be removed until the curse ends</td></tr><tr><td>3</td><td>Spells can’t restore hit points to you</td></tr><tr><td>4</td><td>While you are awake, pixie laughter drowns out all other sounds</td></tr><tr><td>5</td><td>Anything you try to pick up or hold slips through your fingers</td></tr><tr><td>6</td><td>You take 1d10 radiant damage when you start your turn in moonlight</td></tr><tr><td>7</td><td>You become an animated wooden doll of yourself. Your statistics stay the same, but you are a Construct with vulnerability to fire damage and no need for air, food or drink</td></tr><tr><td>8</td><td>When you tell a lie, you can’t speak for 1d8 hours</td></tr></table>
+			<table><thead><tr><td>d12</td><td>Ending the curse</td></tr></thead><tr><td>1</td><td>Carve your name into a tree, which takes on the curse and dies</td></tr><tr><td>2</td><td>Drink a pixie’s or sprite’s blood while in moonlight</td></tr><tr><td>3</td><td>Say the true name of whoever cursed you three times in a row</td></tr><tr><td>4</td><td>In sunlight, on an arched bridge over running water, beg the Summer Queen for her “fair blessing”</td></tr><tr><td>5</td><td>Fill your pockets with fool’s gold, then flap your arms and quack</td></tr><tr><td>6</td><td>Bury an executioner’s hood mushroom and pour goat’s milk over it while whistling</td></tr><tr><td>7</td><td>Be bitten by a faerie dragon, perhaps of a particular color</td></tr><tr><td>8</td><td>Leave eight black roses where you were cursed, or give them to whoever cursed you</td></tr><tr><td>9</td><td>Persuade a centaur to carry you for eight miles. It might ask for a gift, service or quest</td></tr><tr><td>10</td><td>Burn leaves or cones from three species of treant in a campfire under a full moon while singing a particular song</td></tr><tr><td>11</td><td>Bake a small cake and leave it on a forest gnome’s doorstep. The curse ends when the gnome has eaten it all</td></tr><tr><td>12</td><td>Persuade another creature to take your name willingly. It inherits the curse, and you need a new name</td></tr></table>
+			<p><i>Source: Domains of Delight, p. 10</i></p>
+		</description>
+	</element>
+
+	<element name="Archfey Signature Magic and Gifts" type="Rule" source="Domains of Delight" id="ID_WOTC_DOD_RULE_ARCHFEY_SIGNATURE_MAGIC_AND_GIFTS">
+		<supports>DM Rule, Plane, NPC</supports>
+		<description>
+			<table><thead><tr><td>d8</td><td>Signature magic</td></tr></thead><tr><td>1</td><td>Arcane Antlers. They let the archfey raise the dead, and are shed and regrown every hundred years</td></tr><tr><td>2</td><td>Compelling Voice. It can charm creatures of one type</td></tr><tr><td>3</td><td>Dreamwalk. While asleep, the archfey sends a ghostly self anywhere in its domain</td></tr><tr><td>4</td><td>Hand of Knowing. Its touch reveals the whole history of a creature or object</td></tr><tr><td>5</td><td>Health Aura. Its presence rids creatures and plants of disease, and healthy plants overflow with flowers and fruit</td></tr><tr><td>6</td><td>Scrying Eye. A removable eye with truesight that the archfey always sees through. If destroyed while detached, it reappears in the socket</td></tr><tr><td>7</td><td>Simulacra. It can copy itself and others, much like the <i>simulacrum</i> spell</td></tr><tr><td>8</td><td>Time Distortion. For each minute in its presence, an hour passes elsewhere</td></tr></table>
+			<table><thead><tr><td>d8</td><td>Magical gift</td></tr></thead><tr><td>1</td><td>A charm of the DM’s choice</td></tr><tr><td>2</td><td>A guide that looks like a faerie dragon, sprite or similar. It can’t be damaged, knows its way around, can’t leave the Feywild, and vanishes after eight days</td></tr><tr><td>3</td><td>Knowledge about one subject, permanent or fading</td></tr><tr><td>4</td><td>A useful magic item that vanishes after a stated time</td></tr><tr><td>5</td><td>A refuge, such as a glen or dome of brambles, that creatures hostile to you can’t enter without your consent. It vanishes after a stated time</td></tr><tr><td>6</td><td>One <i>true resurrection</i>, cast as an action without material components, once per century</td></tr><tr><td>7</td><td>The benefit of months of special training</td></tr><tr><td>8</td><td>One <i>true polymorph</i>, cast without material components. It can be made permanent</td></tr></table>
+			<p><i>Source: Domains of Delight, p. 14–15</i></p>
+		</description>
+	</element>
+
+	<element name="Template: Archfey" type="Rule" source="Domains of Delight" id="ID_WOTC_DOD_RULE_TEMPLATE_ARCHFEY">
+		<supports>DM Rule, Template</supports>
+		<description>
+			<p>Take a Beast, Elemental, Fey, Giant, Humanoid or Plant of CR 5 or higher. Its type becomes Fey, its Intelligence is at least 10, and it knows two languages if it had none. Add one or both of these traits:</p>
+			<p><b><i>Fey Rebirth.</i></b> If the archfey dies in its Domain of Delight, it revives with all its hit points 1d4 days later in a safe place in that domain.</p>
+			<p><b><i>Legendary Resistance (3/Day).</i></b> If the archfey fails a saving throw, it can choose to succeed instead.</p>
+			<p><i>Source: Domains of Delight, p. 15</i></p>
+		</description>
+	</element>
+
+	<element name="Fey Crossings and Shortcuts" type="Rule" source="Domains of Delight" id="ID_WOTC_DOD_RULE_FEY_CROSSINGS_AND_SHORTCUTS">
+		<supports>DM Rule, Plane, Travel</supports>
+		<description>
+			<table><thead><tr><td>d8</td><td>Fey crossing</td></tr></thead><tr><td>1</td><td>Altar. When certain stars align and a ritual is performed, a portal opens above it</td></tr><tr><td>2</td><td>Crystal Cave. Moonlight turns the pool at its center into a crossing</td></tr><tr><td>3</td><td>Hollow Tree. Open to anyone carrying a leaf or acorn from the tree</td></tr><tr><td>4</td><td>Maze. You must walk or run from the entrance to the center. Magic or flight that bypasses the maze makes the crossing unusable</td></tr><tr><td>5</td><td>Mushroom Circle. It needs a particular act, object or creature inside it</td></tr><tr><td>6</td><td>Ruined Tower. For three nights a year, a ghostly image of the tower appears with a shimmering doorway</td></tr><tr><td>7</td><td>Stone Bridge. A Fey under it opens a portal in return for a gift</td></tr><tr><td>8</td><td>Stone Circle. Active at equinoxes and solstices</td></tr></table>
+			<p><b><i>Shortcuts.</i></b> Spending 1 minute on the right routine brings the performer and companions closer to one specific destination, usually at least halving the travel time. It works one way.</p>
+			<table><thead><tr><td>d8</td><td>Shortcut routine</td></tr></thead><tr><td>1</td><td>Pick petals from a flower while walking toward the sunset</td></tr><tr><td>2</td><td>Play “Ode to the Summer Queen” on a lute while skipping counterclockwise around a tree</td></tr><tr><td>3</td><td>Eat a mushroom while gazing at your reflection</td></tr><tr><td>4</td><td>Do a headstand in a ring of stones</td></tr><tr><td>5</td><td>Stare at firelight while playing a flute or singing of a fond memory</td></tr><tr><td>6</td><td>Sit by a creek lost in childlike wonder</td></tr><tr><td>7</td><td>Whistle while walking backward</td></tr><tr><td>8</td><td>Hold hands and dance around a tree at twilight</td></tr></table>
+			<p><i>Source: Domains of Delight, p. 17–19</i></p>
+		</description>
+	</element>
+
+	<element name="Weird Magic Effects" type="Rule" source="Domains of Delight" id="ID_WOTC_DOD_RULE_WEIRD_MAGIC_EFFECTS">
+		<supports>DM Rule, Plane</supports>
+		<description>
+			<p>Roll when it suits, or when the party first enters the region or stays 30 minutes, a creature there loses more than half its hit points, casts a spell of 1st level or higher, activates a magic item, or makes a very loud noise.</p>
+			<table><thead><tr><td>d8</td><td>Result</td></tr></thead><tr><td>1</td><td>For each minute inside the region, an hour passes outside, visibly</td></tr><tr><td>2</td><td>Flowers have faces and talk in Elvish and Sylvan. They know what happened here in the past day and share it</td></tr><tr><td>3</td><td>Each character gains <i>barkskin</i> for 8 hours</td></tr><tr><td>4</td><td>After 1 hour here, a character grows fur, a tail and donkey-like ears. This ends 3d8 hours after leaving, or with magic that ends a curse</td></tr><tr><td>5</td><td>Fireflies share one character’s space for 1 hour, giving 10 feet of bright light, 10 more of dim light, and the benefit of <i>bless</i></td></tr><tr><td>6</td><td>Creatures can’t leave, and walk the same ground for 3d8 hours before the effect ends</td></tr><tr><td>7</td><td>A floating grin that only one character sees answers three questions, as if by <i>commune</i></td></tr><tr><td>8</td><td>One character triggers a roll on the Wild Magic Surge table, using Charisma for any spell</td></tr></table>
+			<p><i>Source: Domains of Delight, p. 19–20</i></p>
+		</description>
+	</element>
+
+	<element name="Feywild Creatures by CR" type="Rule" source="Domains of Delight" id="ID_WOTC_DOD_RULE_FEYWILD_CREATURES_BY_CR">
+		<supports>DM Rule, Habitat, Encounter</supports>
+		<description>
+			<p>WW marks creatures from The Wild Beyond the Witchlight. The others are in the Monster Manual.</p>
+			<table><thead><tr><td>CR</td><td>Creatures</td></tr></thead><tr><td>0</td><td>Awakened shrub, baboon, badger, campestri (WW), cat, crab, deer, eagle, frog, giant fire beetle, goat, hawk, hyena, jackal, lizard, myconid sprout, octopus, owl, rat, raven, scorpion, sea horse, shrieker, spider, vulture, weasel</td></tr><tr><td>1/8</td><td>Bandit, blood hawk, boggle (WW), brigganock (WW), camel, displacer beast kitten (WW), flying snake, giant crab, giant rat, giant weasel, guard, harengon brigand (WW), mastiff, merfolk, mule, poisonous snake, pony, stirge, twig blight</td></tr><tr><td>1/4</td><td>Blink dog, boar, bullywug, constrictor snake, draft horse, drow, elk, flying sword, giant badger, giant crane (pteranodon), giant frog, giant lizard, giant owl, giant poisonous snake, giant snail (WW), giant wolf spider, goblin, harengon sniper (WW), needle blight, panther, pixie, pseudodragon, riding horse, sprite, swarm of ravens, violet fungus, wolf</td></tr><tr><td>1/2</td><td>Ape, black bear, cockatrice, crocodile, darkling (WW), giant dragonfly (WW), giant goat, giant sea horse, giant wasp, hobgoblin, myconid adult, satyr, scout, swarm of insects, vine blight, warhorse, worg</td></tr><tr><td>1</td><td>Animated armor, brown bear, bugbear, dryad, faerie dragon (young), giant eagle, giant hyena, giant octopus, giant spider, giant toad, giant vulture, goblin boss, half-ogre, harpy, hippogriff, lion, quickling (WW), scarecrow, spy, swarm of campestris (WW), tiger</td></tr><tr><td>2</td><td>Awakened tree, bandit captain, berserker, centaur, darkling elder (WW), druid, ettercap, faerie dragon (old), giant boar, giant constrictor snake, giant elk, griffon, merrow, myconid sovereign, ogre, peryton, sea hag, swarm of poisonous snakes, treant sapling (WW), will-o’-wisp</td></tr><tr><td>3</td><td>Basilisk, bugbear chief, bullywug knight (WW), bullywug royal (WW), displacer beast, giant scorpion, green hag, hobgoblin captain, knight, manticore, minotaur, owlbear, phase spider, redcap (WW), veteran, water weird, winter wolf, yeti</td></tr><tr><td>4</td><td>Banshee, elephant, ettin, sea hag (in coven)</td></tr><tr><td>5</td><td>Bulette, drow elite warrior, giant crocodile, giant shark, gorgon, green hag (in coven), hill giant, shambling mound, troll, unicorn</td></tr><tr><td>6</td><td>Chimera, cyclops, galeb duhr, hobgoblin warlord, mage, mammoth, medusa, wyvern</td></tr><tr><td>7</td><td>Drow mage, giant ape, korred (WW), oni, stone giant, tree blight (WW)</td></tr><tr><td>8</td><td>Fomorian, frost giant, hydra</td></tr><tr><td>9</td><td>Abominable yeti, cloud giant, fire giant, treant</td></tr><tr><td>11</td><td>Behir, roc</td></tr><tr><td>12</td><td>Archmage</td></tr><tr><td>13</td><td>Jabberwock (WW), storm giant</td></tr><tr><td>17</td><td>Dragon turtle</td></tr></table>
+			<p><i>Source: Domains of Delight, p. 20–21</i></p>
+		</description>
+	</element>
+</elements>

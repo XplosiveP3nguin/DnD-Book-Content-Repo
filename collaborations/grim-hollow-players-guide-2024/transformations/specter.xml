@@ -1,0 +1,258 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Specter Transformation</name>
+		<description>Personal-use Aurora content for Grim Hollow: The Player’s Guide (2024 Rules). Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Spectral Form" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_SPECTER_SPECTRAL_FORM">
+		<supports>GHPG24 Specter Granted Boon</supports>
+		<description>
+			<p>You are also Undead, and can’t be left out of Turn Undead. You have Resistance to Necrotic damage, or Immunity if you have Resistance from another source. You don’t age.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 175</i></p>
+		</description>
+		<sheet>
+			<description>You are also Undead. You don’t age. With Necrotic Resistance from another source, you have Immunity. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_NECROTIC" />
+		</rules>
+	</element>
+
+	<element name="Ghastly Touch" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_SPECTER_GHASTLY_TOUCH">
+		<supports>GHPG24 Specter Boon, GHPG24 Specter Boon 1</supports>
+		<description>
+			<p>Once per turn when you hit a target within 5 feet with a melee attack, you can deal an extra 1d6 Necrotic damage. You can do this a number of times equal to your Proficiency Bonus plus your Transformation Stage per Short or Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 175</i></p>
+		</description>
+		<sheet usage="{{transformation:uses}}/Short Rest">
+			<description>Once per turn on a melee hit within 5 ft.: +1d6 Necrotic damage (2d6 with Paralyzing Touch). [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Incorporeal Movement" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_SPECTER_INCORPOREAL_MOVEMENT">
+		<supports>GHPG24 Specter Boon, GHPG24 Specter Boon 1</supports>
+		<description>
+			<p>As a Magic action, you are incorporeal until the start of your next turn. You can do this a number of times equal to your Proficiency Bonus per Long Rest.</p>
+			<ul><li>You can move through solid objects at full Speed. If you end your turn in one, you take 1d10 Force damage and move to the nearest open space.</li><li>You have Resistance to all damage except Force.</li><li>You are Lightly Obscured.</li></ul>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 175</i></p>
+		</description>
+		<sheet action="Action" usage="{{proficiency}}/Long Rest">
+			<description>Until your next turn: move through objects, Resistance to all damage except Force, and Lightly Obscured. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Drawn to Darkness (Flaw)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_SPECTER_DRAWN_TO_DARKNESS_FLAW">
+		<supports>GHPG24 Specter Flaw</supports>
+		<description>
+			<p>You have Disadvantage on Death Saving Throws.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 175</i></p>
+		</description>
+		<sheet>
+			<description>You have Disadvantage on Death Saving Throws. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Stage 1" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_SPECTER_STAGE_1">
+		<supports>GHPG24 Specter Stage</supports>
+		<description>
+			<p>Specter, Stage 1.</p>
+			<div element="ID_GHPG24_TRANSFORMATION_SPECTER_SPECTRAL_FORM" />
+			<div element="ID_GHPG24_TRANSFORMATION_SPECTER_DRAWN_TO_DARKNESS_FLAW" />
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 175</i></p>
+		</description>
+		<rules>
+			<stat name="transformation:dc" value="8" bonus="base" />
+			<stat name="transformation:dc" value="proficiency" />
+			<stat name="transformation:uses" value="proficiency" bonus="base" />
+			<stat name="transformation:stage" value="1" />
+			<stat name="transformation:dc" value="1" />
+			<stat name="transformation:uses" value="1" />
+			<grant type="Racial Trait" id="ID_GHPG24_TRANSFORMATION_SPECTER_SPECTRAL_FORM" />
+			<grant type="Racial Trait" id="ID_GHPG24_TRANSFORMATION_SPECTER_DRAWN_TO_DARKNESS_FLAW" />
+			<select type="Racial Trait" name="Stage 1 Boon (Specter)" supports="GHPG24 Specter Boon 1" />
+		</rules>
+	</element>
+
+	<element name="Ethereal Phasing" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_SPECTER_ETHEREAL_PHASING">
+		<supports>GHPG24 Specter Boon, GHPG24 Specter Boon 2</supports>
+		<description>
+			<p>You can cast <i>Blink</i> without a spell slot a number of times equal to your Transformation Stage per Long Rest. During it, you gain Temporary Hit Points equal to your Proficiency Bonus plus your Transformation Stage at the start of each of your turns.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 175</i></p>
+		</description>
+		<sheet usage="{{transformation:stage}}/Long Rest">
+			<description>Cast Blink without a slot; gain {{transformation:uses}} Temporary HP at the start of each of your turns during it. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_BLINK" />
+		</rules>
+	</element>
+
+	<element name="Haunting Flight" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_SPECTER_HAUNTING_FLIGHT">
+		<supports>GHPG24 Specter Boon, GHPG24 Specter Boon 2</supports>
+		<description>
+			<p>You have a Fly Speed equal to your Speed. While flying, you can use a Bonus Action once per Short or Long Rest to frighten a creature you can see within 30 feet, which must succeed on a Wisdom save (DC 8 plus your Proficiency Bonus plus your Transformation Stage) or be Frightened for 1 minute.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 175</i></p>
+		</description>
+		<sheet action="Bonus Action" usage="1/Short Rest">
+			<description>While flying, a creature within 30 ft.: DC {{transformation:dc}} Wis save or Frightened for 1 minute. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<stat name="innate speed:fly" value="innate speed" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Untethered from Life (Flaw)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_SPECTER_UNTETHERED_FROM_LIFE_FLAW">
+		<supports>GHPG24 Specter Flaw</supports>
+		<description>
+			<p>Whenever you regain Hit Points, you regain half as many, rounded down.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 175</i></p>
+		</description>
+		<sheet>
+			<description>Whenever you regain Hit Points, you regain half as many, rounded down. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Stage 2" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_SPECTER_STAGE_2">
+		<supports>GHPG24 Specter Stage</supports>
+		<description>
+			<p>Specter, Stage 2. You also have everything from the stages before it.</p>
+			<div element="ID_GHPG24_TRANSFORMATION_SPECTER_UNTETHERED_FROM_LIFE_FLAW" />
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 175</i></p>
+		</description>
+		<rules>
+			<grant type="Racial Trait" id="ID_GHPG24_TRANSFORMATION_SPECTER_STAGE_1" />
+			<stat name="transformation:stage" value="1" />
+			<stat name="transformation:dc" value="1" />
+			<stat name="transformation:uses" value="1" />
+			<grant type="Racial Trait" id="ID_GHPG24_TRANSFORMATION_SPECTER_UNTETHERED_FROM_LIFE_FLAW" />
+			<select type="Racial Trait" name="Stage 2 Boon (Specter)" supports="GHPG24 Specter Boon 2" />
+		</rules>
+	</element>
+
+	<element name="Draining Flight" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_SPECTER_DRAINING_FLIGHT">
+		<supports>GHPG24 Specter Boon, GHPG24 Specter Boon 3</supports>
+		<requirements>ID_GHPG24_TRANSFORMATION_SPECTER_INCORPOREAL_MOVEMENT,ID_GHPG24_TRANSFORMATION_SPECTER_HAUNTING_FLIGHT</requirements>
+		<description>
+			<p><b><i>Prerequisite.</i></b> Incorporeal Movement and Haunting Flight</p>
+			<p class="indent">You can use Incorporeal Movement as a Bonus Action, and your Haunting Flight speed is double your Speed. While incorporeal, you provoke no Opportunity Attacks. Once per Short or Long Rest when you enter a creature’s space, you can force a Constitution save (DC 8 plus your Proficiency Bonus plus your Transformation Stage). On a failure, it takes 6d6 Psychic damage and is Frightened until the end of your next turn. On a success, it takes half the damage only.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 176</i></p>
+		</description>
+		<sheet action="Bonus Action" usage="1/Short Rest">
+			<description>Incorporeal Movement as a Bonus Action. Enter a creature’s space: DC {{transformation:dc}} Con save, 6d6 Psychic and Frightened, or half damage. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<stat name="innate speed:fly" value="innate speed" />
+		</rules>
+	</element>
+
+	<element name="Paralyzing Touch" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_SPECTER_PARALYZING_TOUCH">
+		<supports>GHPG24 Specter Boon, GHPG24 Specter Boon 3</supports>
+		<requirements>ID_GHPG24_TRANSFORMATION_SPECTER_GHASTLY_TOUCH</requirements>
+		<description>
+			<p><b><i>Prerequisite.</i></b> Ghastly Touch</p>
+			<p class="indent">Ghastly Touch deals 2d6 Necrotic damage. You can also force a creature it damages to make a Constitution save (DC 8 plus your Proficiency Bonus plus your Transformation Stage). On a failure, it is Paralyzed until the start of your next turn. On a success, it falls Prone. You can do this a number of times equal to your Transformation Stage per Short or Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 176</i></p>
+		</description>
+		<sheet usage="{{transformation:stage}}/Short Rest">
+			<description>Ghastly Touch also forces a DC {{transformation:dc}} Con save: Paralyzed until your next turn, or Prone on a success. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Fraying Reality (Flaw)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_SPECTER_FRAYING_REALITY_FLAW">
+		<supports>GHPG24 Specter Flaw</supports>
+		<description>
+			<p>The first time you become Bloodied after a Short or Long Rest, you must succeed on a DC 15 Charisma save or act as if under <i>Confusion</i> for 1 minute.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 176</i></p>
+		</description>
+		<sheet>
+			<description>The first time you become Bloodied after a Short or Long Rest, you must succeed on a DC 15 Charisma save or act as if under Confusion for 1 minute. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Stage 3" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_SPECTER_STAGE_3">
+		<supports>GHPG24 Specter Stage</supports>
+		<description>
+			<p>Specter, Stage 3. You also have everything from the stages before it.</p>
+			<div element="ID_GHPG24_TRANSFORMATION_SPECTER_FRAYING_REALITY_FLAW" />
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 176</i></p>
+		</description>
+		<rules>
+			<grant type="Racial Trait" id="ID_GHPG24_TRANSFORMATION_SPECTER_STAGE_2" />
+			<stat name="transformation:stage" value="1" />
+			<stat name="transformation:dc" value="1" />
+			<stat name="transformation:uses" value="1" />
+			<grant type="Racial Trait" id="ID_GHPG24_TRANSFORMATION_SPECTER_FRAYING_REALITY_FLAW" />
+			<select type="Racial Trait" name="Stage 3 Boon (Specter)" supports="GHPG24 Specter Boon 3" />
+		</rules>
+	</element>
+
+	<element name="Call of Unmaking" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_SPECTER_CALL_OF_UNMAKING">
+		<supports>GHPG24 Specter Boon, GHPG24 Specter Boon 4</supports>
+		<description>
+			<p>As a Bonus Action once per Long Rest, you wail. Creatures of your choice within 30 feet, except Constructs and Undead, must succeed on a Constitution save (DC 8 plus your Proficiency Bonus plus your Transformation Stage), with Advantage if they can’t hear you, or be marked for 1 minute. A marked creature takes an extra 1d6 Necrotic damage each time it takes damage.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 176</i></p>
+		</description>
+		<sheet action="Bonus Action" usage="1/Long Rest">
+			<description>Creatures within 30 ft. (not Constructs or Undead): DC {{transformation:dc}} Con save, or +1d6 Necrotic damage each time they take damage for 1 minute. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Possession" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_SPECTER_POSSESSION">
+		<supports>GHPG24 Specter Boon, GHPG24 Specter Boon 4</supports>
+		<description>
+			<p>As a Magic action once per Short or Long Rest, you enter the space of a Humanoid or Beast, which must succeed on a DC 15 Charisma save or be possessed. You disappear into it. It is Incapacitated and aware, and you control its body.</p>
+			<p class="indent">Nothing can target you. You keep your alignment, Intelligence, Wisdom, Charisma, and any immunity to Charmed and Frightened, and otherwise use its statistics, without its knowledge, spells, Magic actions, class features, or proficiencies. It lasts 1 hour, until it drops to 0 Hit Points, or until you end it as a Bonus Action or are forced out. You reappear within 5 feet.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 176</i></p>
+		</description>
+		<sheet action="Action" usage="1/Short Rest">
+			<description>Possess a Humanoid or Beast for 1 hour (DC 15 Cha save). [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Pull of Oblivion (Flaw)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_SPECTER_PULL_OF_OBLIVION_FLAW">
+		<supports>GHPG24 Specter Flaw</supports>
+		<description>
+			<p>When you roll a 1 on a D20 Test, you take 4d6 Force damage that can’t be reduced. If this reduces you to 0 Hit Points, you die. However you die, only magic of level 7 or higher can bring you back.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 176</i></p>
+		</description>
+		<sheet>
+			<description>When you roll a 1 on a D20 Test, you take 4d6 Force damage that can’t be reduced. If this reduces you to 0 Hit Points, you die. However you die, only magic of level 7 or higher can bring you back. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Stage 4" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_SPECTER_STAGE_4">
+		<supports>GHPG24 Specter Stage</supports>
+		<description>
+			<p>Specter, Stage 4. You also have everything from the stages before it.</p>
+			<div element="ID_GHPG24_TRANSFORMATION_SPECTER_PULL_OF_OBLIVION_FLAW" />
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 176</i></p>
+		</description>
+		<rules>
+			<grant type="Racial Trait" id="ID_GHPG24_TRANSFORMATION_SPECTER_STAGE_3" />
+			<stat name="transformation:stage" value="1" />
+			<stat name="transformation:dc" value="1" />
+			<stat name="transformation:uses" value="1" />
+			<grant type="Racial Trait" id="ID_GHPG24_TRANSFORMATION_SPECTER_PULL_OF_OBLIVION_FLAW" />
+			<select type="Racial Trait" name="Stage 4 Boon (Specter)" supports="GHPG24 Specter Boon 4" />
+		</rules>
+	</element>
+
+	<element name="Specter Transformation" type="Item" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ITEM_SPECTER_TRANSFORMATION">
+		<description>
+			<p><i>Equip this item to become one, and choose your stage. It stays hidden from the inventory on the character sheet.</i></p>
+			<p class="indent">Your GM decides when a transformation starts and when you reach a new stage, tied to an event in the story. As a guide: Stage 1 at character levels 1–4, Stage 2 at 5–10, Stage 3 at 11–16, and Stage 4 at 17–20.</p>
+			<table><thead><tr><td>Stage</td><td>Boons</td><td>Flaw</td></tr></thead><tr><td>1</td><td>Spectral Form; choose 1 of Ghastly Touch, Incorporeal Movement</td><td>Drawn to Darkness</td></tr><tr><td>2</td><td>choose 1 of Ethereal Phasing, Haunting Flight</td><td>Untethered from Life</td></tr><tr><td>3</td><td>choose 1 of Draining Flight, Paralyzing Touch</td><td>Fraying Reality</td></tr><tr><td>4</td><td>choose 1 of Call of Unmaking, Possession</td><td>Pull of Oblivion</td></tr></table>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 175</i></p>
+		</description>
+		<setters>
+			<set name="keywords">Grim Hollow, transformation, specter</set>
+			<set name="category">Additional Feature</set>
+			<set name="slot">misc</set>
+			<set name="inventory-hidden">true</set>
+		</setters>
+		<rules>
+			<select type="Racial Trait" name="Transformation Stage (Specter)" supports="GHPG24 Specter Stage" />
+		</rules>
+	</element>
+</elements>

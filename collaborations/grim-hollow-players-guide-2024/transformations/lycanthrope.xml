@@ -1,0 +1,257 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Lycanthrope Transformation</name>
+		<description>Personal-use Aurora content for Grim Hollow: The Player’s Guide (2024 Rules). Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Hybrid Wolf Form" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_LYCANTHROPE_HYBRID_WOLF_FORM">
+		<supports>GHPG24 Lycanthrope Boon, GHPG24 Lycanthrope Boon 1</supports>
+		<description>
+			<p>You are also a Monstrosity. As a Magic action, you take on a hybrid form for 1 hour per Transformation Stage. If you chose to enter it, a Magic action ends it.</p>
+			<ul><li>Your Strength is 18 if it was lower.</li><li>Your Speed increases by 10 feet, and you can Dash as a Bonus Action.</li><li>You can’t cast or concentrate on spells, and can speak only in short, guttural words. You can use weapons and equipment as normal.</li><li>You gain a Claw or Bite attack usable in place of any weapon attack. You are proficient, use Strength or Dexterity, and deal 1d8 plus that modifier Slashing damage. It isn’t an Unarmed Strike.</li><li>After the Attack action, you can attack once with a Claw or Bite as a Bonus Action.</li></ul>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 155</i></p>
+		</description>
+		<sheet action="Action">
+			<description>Hybrid form for {{transformation:stage}} hours: Str 18, +10 ft. Speed, Dash as a Bonus Action, Claw or Bite (1d8 + Str or Dex; one as a Bonus Action). No spellcasting. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Hybrid Bear Form" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_LYCANTHROPE_HYBRID_BEAR_FORM">
+		<supports>GHPG24 Lycanthrope Boon, GHPG24 Lycanthrope Boon 1</supports>
+		<description>
+			<p>You are also a Monstrosity. As a Magic action, you take on a hybrid form for 1 hour per Transformation Stage. If you chose to enter it, a Magic action ends it.</p>
+			<ul><li>Your Strength is 20 if it was lower.</li><li>You have a Climb Speed equal to your Speed.</li><li>You can’t cast or concentrate on spells, and can speak only in short, guttural words. You can use weapons and equipment as normal.</li><li>You gain a Claw attack usable in place of any weapon attack. You are proficient, use Strength or Dexterity, and deal 1d8 plus that modifier Slashing damage. It isn’t an Unarmed Strike.</li><li>After a Claw hit, you can use a Bonus Action to grab a target up to one size larger than you. It is Grappled (escape DC 8 plus your Strength modifier plus your Proficiency Bonus).</li></ul>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 155</i></p>
+		</description>
+		<sheet action="Action">
+			<description>Hybrid form for {{transformation:stage}} hours: Str 20, Climb Speed, Claw (1d8 + Str or Dex), Bonus Action to grapple after a hit. No spellcasting. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Hybrid Rat Form" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_LYCANTHROPE_HYBRID_RAT_FORM">
+		<supports>GHPG24 Lycanthrope Boon, GHPG24 Lycanthrope Boon 1</supports>
+		<description>
+			<p>You are also a Monstrosity. As a Magic action, you take on a hybrid form for 1 hour per Transformation Stage. If you chose to enter it, a Magic action ends it.</p>
+			<ul><li>Your Dexterity is 18 if it was lower.</li><li>You can Hide or Disengage as a Bonus Action.</li><li>You are proficient in Stealth and double your Proficiency Bonus for it.</li><li>You can’t cast or concentrate on spells, and can speak only in short, guttural words. You can use weapons and equipment as normal.</li><li>You gain a Claw or Bite attack usable in place of any weapon attack. You are proficient, use Strength or Dexterity, and deal 1d6 plus that modifier Slashing damage. It isn’t an Unarmed Strike.</li><li>After the Attack action, you can attack once with a Claw or Bite as a Bonus Action.</li><li>Your Claw and Bite have Advantage against a target within 5 feet of one of its enemies.</li></ul>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 155</i></p>
+		</description>
+		<sheet action="Action">
+			<description>Hybrid form for {{transformation:stage}} hours: Dex 18, Hide or Disengage as a Bonus Action, Stealth Expertise, Claw or Bite (1d6 + Str or Dex; one as a Bonus Action). No spellcasting. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Lust for the Hunt (Flaw)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_LYCANTHROPE_LUST_FOR_THE_HUNT_FLAW">
+		<supports>GHPG24 Lycanthrope Flaw</supports>
+		<description>
+			<p>The first time you become Bloodied after a Short or Long Rest, you must succeed on a DC 10 Wisdom save or go feral. You fail automatically under a full moon. While feral:</p>
+			<ul><li>You enter your hybrid form and can’t use equipment or class features.</li><li>On your turn, you move toward the closest creature you sense, Bloodied ones first, and Dash if you can’t reach one.</li><li>You must use the Attack action with your Claw against a creature within 5 feet, and keep attacking one you damage.</li></ul>
+			<p class="indent">This ends after 1 hour, with <i>Remove Curse</i>, or with a DC 10 Wisdom save at the start of your turn at full Hit Points.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 155</i></p>
+		</description>
+		<sheet>
+			<description>The first time you’re Bloodied after a rest: DC 10 Wis save (automatic failure under a full moon) or go feral in hybrid form for up to 1 hour. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Stage 1" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_LYCANTHROPE_STAGE_1">
+		<supports>GHPG24 Lycanthrope Stage</supports>
+		<description>
+			<p>Lycanthrope, Stage 1.</p>
+			<div element="ID_GHPG24_TRANSFORMATION_LYCANTHROPE_LUST_FOR_THE_HUNT_FLAW" />
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 155</i></p>
+		</description>
+		<rules>
+			<stat name="transformation:dc" value="8" bonus="base" />
+			<stat name="transformation:dc" value="proficiency" />
+			<stat name="transformation:uses" value="proficiency" bonus="base" />
+			<stat name="transformation:stage" value="1" />
+			<stat name="transformation:dc" value="1" />
+			<stat name="transformation:uses" value="1" />
+			<grant type="Racial Trait" id="ID_GHPG24_TRANSFORMATION_LYCANTHROPE_LUST_FOR_THE_HUNT_FLAW" />
+			<select type="Racial Trait" name="Stage 1 Boon (Lycanthrope)" supports="GHPG24 Lycanthrope Boon 1" />
+		</rules>
+	</element>
+
+	<element name="Hunter’s Focus" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_LYCANTHROPE_HUNTERS_FOCUS">
+		<supports>GHPG24 Lycanthrope Boon, GHPG24 Lycanthrope Boon 2</supports>
+		<description>
+			<p>In hybrid form, you can use a Bonus Action to mark a creature within 60 feet for 1 hour, one at a time. Your melee hits deal it an extra 1d6 damage, and you have Advantage on Perception and Survival checks to find it.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 156</i></p>
+		</description>
+		<sheet action="Bonus Action">
+			<description>In hybrid form, mark a creature within 60 ft. for 1 hour: +1d6 melee damage and Advantage to find it. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Iron Pelt" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_LYCANTHROPE_IRON_PELT">
+		<supports>GHPG24 Lycanthrope Boon, GHPG24 Lycanthrope Boon 2</supports>
+		<description>
+			<p>In hybrid form, you have Resistance to Bludgeoning, Piercing, and Slashing damage, except from magical and silvered weapons.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 156</i></p>
+		</description>
+		<sheet>
+			<description>Hybrid form: Resistance to Bludgeoning, Piercing, and Slashing, except from magical and silvered weapons. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Kindred Form" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_LYCANTHROPE_KINDRED_FORM">
+		<supports>GHPG24 Lycanthrope Boon, GHPG24 Lycanthrope Boon 2</supports>
+		<description>
+			<p>You can become an animal by the rules of <i>Polymorph</i>: a Black Bear (bear), Giant Rat (rat), or Wolf (wolf). You pass for a real one and can communicate with them. You understand languages but can’t speak, and your equipment falls off.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 156</i></p>
+		</description>
+		<sheet>
+			<description>Become a Black Bear, Giant Rat, or Wolf, as Polymorph. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Silver Sensitivity (Flaw)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_LYCANTHROPE_SILVER_SENSITIVITY_FLAW">
+		<supports>GHPG24 Lycanthrope Flaw</supports>
+		<description>
+			<p>In all forms, you have Vulnerability to Bludgeoning, Piercing, and Slashing damage from silvered weapons, and can’t have Resistance to it.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 156</i></p>
+		</description>
+		<sheet>
+			<description>In all forms, you have Vulnerability to Bludgeoning, Piercing, and Slashing damage from silvered weapons, and can’t have Resistance to it. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Stage 2" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_LYCANTHROPE_STAGE_2">
+		<supports>GHPG24 Lycanthrope Stage</supports>
+		<description>
+			<p>Lycanthrope, Stage 2. You also have everything from the stages before it.</p>
+			<div element="ID_GHPG24_TRANSFORMATION_LYCANTHROPE_SILVER_SENSITIVITY_FLAW" />
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 156</i></p>
+		</description>
+		<rules>
+			<grant type="Racial Trait" id="ID_GHPG24_TRANSFORMATION_LYCANTHROPE_STAGE_1" />
+			<stat name="transformation:stage" value="1" />
+			<stat name="transformation:dc" value="1" />
+			<stat name="transformation:uses" value="1" />
+			<grant type="Racial Trait" id="ID_GHPG24_TRANSFORMATION_LYCANTHROPE_SILVER_SENSITIVITY_FLAW" />
+			<select type="Racial Trait" name="Stage 2 Boon (Lycanthrope)" supports="GHPG24 Lycanthrope Boon 2" />
+		</rules>
+	</element>
+
+	<element name="Bestial Vigor" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_LYCANTHROPE_BESTIAL_VIGOR">
+		<supports>GHPG24 Lycanthrope Boon, GHPG24 Lycanthrope Boon 3</supports>
+		<description>
+			<p>Your Hit Point maximum increases by your character level. In hybrid form, you gain 5 Temporary Hit Points at the start of each of your turns.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 157</i></p>
+		</description>
+		<sheet>
+			<description>Hybrid form: 5 Temporary HP at the start of each of your turns. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<stat name="hp" value="level" />
+		</rules>
+	</element>
+
+	<element name="Shapeshifter’s Savagery" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_LYCANTHROPE_SHAPESHIFTERS_SAVAGERY">
+		<supports>GHPG24 Lycanthrope Boon, GHPG24 Lycanthrope Boon 3</supports>
+		<description>
+			<p>In hybrid form, your Claw and Bite deal an extra 1d8 Slashing damage, and you are immune to the Charmed and Frightened conditions.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 157</i></p>
+		</description>
+		<sheet>
+			<description>Hybrid form: Claw and Bite deal +1d8. Immune to Charmed and Frightened. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Frayed Thoughts (Flaw)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_LYCANTHROPE_FRAYED_THOUGHTS_FLAW">
+		<supports>GHPG24 Lycanthrope Flaw</supports>
+		<description>
+			<p>You have Disadvantage on Intelligence checks and saves.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 157</i></p>
+		</description>
+		<sheet>
+			<description>You have Disadvantage on Intelligence checks and saves. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Stage 3" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_LYCANTHROPE_STAGE_3">
+		<supports>GHPG24 Lycanthrope Stage</supports>
+		<description>
+			<p>Lycanthrope, Stage 3. You also have everything from the stages before it.</p>
+			<div element="ID_GHPG24_TRANSFORMATION_LYCANTHROPE_FRAYED_THOUGHTS_FLAW" />
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 157</i></p>
+		</description>
+		<rules>
+			<grant type="Racial Trait" id="ID_GHPG24_TRANSFORMATION_LYCANTHROPE_STAGE_2" />
+			<stat name="transformation:stage" value="1" />
+			<stat name="transformation:dc" value="1" />
+			<stat name="transformation:uses" value="1" />
+			<grant type="Racial Trait" id="ID_GHPG24_TRANSFORMATION_LYCANTHROPE_FRAYED_THOUGHTS_FLAW" />
+			<select type="Racial Trait" name="Stage 3 Boon (Lycanthrope)" supports="GHPG24 Lycanthrope Boon 3" />
+		</rules>
+	</element>
+
+	<element name="Hybrid Form Affinity" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_LYCANTHROPE_HYBRID_FORM_AFFINITY">
+		<supports>GHPG24 Lycanthrope Boon, GHPG24 Lycanthrope Boon 4</supports>
+		<description>
+			<p>While you are in hybrid form by choice, you speak normally, cast spells with no components except Material ones with a GP value, and allies within 20 feet have Advantage on Wisdom checks and saves.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 157</i></p>
+		</description>
+		<sheet>
+			<description>Chosen hybrid form: speak and cast spells normally; allies within 20 ft. have Advantage on Wisdom checks and saves. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Savage Instincts" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_LYCANTHROPE_SAVAGE_INSTINCTS">
+		<supports>GHPG24 Lycanthrope Boon, GHPG24 Lycanthrope Boon 4</supports>
+		<description>
+			<p>In hybrid form, your Claw and Bite deal an extra 1d8 Slashing damage to Bloodied creatures.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 157</i></p>
+		</description>
+		<sheet>
+			<description>Hybrid form: +1d8 Claw and Bite damage against Bloodied creatures. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Ultimate Predator (Flaw)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_LYCANTHROPE_ULTIMATE_PREDATOR_FLAW">
+		<supports>GHPG24 Lycanthrope Flaw</supports>
+		<description>
+			<ul><li>While you can see, hear, or smell a Bloodied creature, you have Disadvantage on Wisdom saves.</li><li>At the start of your turn, if you can see, hear, or smell an Unconscious creature, you must succeed on a DC 15 Wisdom save or enter your hybrid form, or go feral if already in it. On a success, you are immune until you finish a Long Rest.</li><li>When you kill a creature in hybrid form, you can’t leave it until dawn the next day.</li></ul>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 157</i></p>
+		</description>
+		<sheet>
+			<description>Disadvantage on Wis saves near Bloodied creatures. DC 15 Wis save near an Unconscious creature or enter hybrid form (or go feral). After a kill, you stay in hybrid form until dawn. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Stage 4" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_LYCANTHROPE_STAGE_4">
+		<supports>GHPG24 Lycanthrope Stage</supports>
+		<description>
+			<p>Lycanthrope, Stage 4. You also have everything from the stages before it.</p>
+			<div element="ID_GHPG24_TRANSFORMATION_LYCANTHROPE_ULTIMATE_PREDATOR_FLAW" />
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 157</i></p>
+		</description>
+		<rules>
+			<grant type="Racial Trait" id="ID_GHPG24_TRANSFORMATION_LYCANTHROPE_STAGE_3" />
+			<stat name="transformation:stage" value="1" />
+			<stat name="transformation:dc" value="1" />
+			<stat name="transformation:uses" value="1" />
+			<grant type="Racial Trait" id="ID_GHPG24_TRANSFORMATION_LYCANTHROPE_ULTIMATE_PREDATOR_FLAW" />
+			<select type="Racial Trait" name="Stage 4 Boon (Lycanthrope)" supports="GHPG24 Lycanthrope Boon 4" />
+		</rules>
+	</element>
+
+	<element name="Lycanthrope Transformation" type="Item" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ITEM_LYCANTHROPE_TRANSFORMATION">
+		<description>
+			<p><i>Equip this item to become one, and choose your stage. It stays hidden from the inventory on the character sheet.</i></p>
+			<p class="indent">Your GM decides when a transformation starts and when you reach a new stage, tied to an event in the story. As a guide: Stage 1 at character levels 1–4, Stage 2 at 5–10, Stage 3 at 11–16, and Stage 4 at 17–20.</p>
+			<table><thead><tr><td>Stage</td><td>Boons</td><td>Flaw</td></tr></thead><tr><td>1</td><td>choose 1 of Hybrid Wolf Form, Hybrid Bear Form, Hybrid Rat Form</td><td>Lust for the Hunt</td></tr><tr><td>2</td><td>choose 1 of Hunter’s Focus, Iron Pelt, Kindred Form</td><td>Silver Sensitivity</td></tr><tr><td>3</td><td>choose 1 of Bestial Vigor, Shapeshifter’s Savagery</td><td>Frayed Thoughts</td></tr><tr><td>4</td><td>choose 1 of Hybrid Form Affinity, Savage Instincts</td><td>Ultimate Predator</td></tr></table>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 155</i></p>
+		</description>
+		<setters>
+			<set name="keywords">Grim Hollow, transformation, lycanthrope</set>
+			<set name="category">Additional Feature</set>
+			<set name="slot">misc</set>
+			<set name="inventory-hidden">true</set>
+		</setters>
+		<rules>
+			<select type="Racial Trait" name="Transformation Stage (Lycanthrope)" supports="GHPG24 Lycanthrope Stage" />
+		</rules>
+	</element>
+</elements>

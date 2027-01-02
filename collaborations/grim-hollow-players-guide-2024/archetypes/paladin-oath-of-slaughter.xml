@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Oath of Slaughter</name>
+		<description>Personal-use Aurora content for Grim Hollow: The Player’s Guide (2024 Rules). Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Oath of Slaughter" type="Archetype" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_PALADIN_OATH_OF_SLAUGHTER">
+		<supports>Paladin Subclass</supports>
+		<description>
+			<p class="flavor">War is hell. You have a season ticket.</p>
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_PALADIN_OATH_OF_SLAUGHTER_FRENZIED_SLAUGHTER" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_PALADIN_OATH_OF_SLAUGHTER_OATH_OF_SLAUGHTER_SPELLS" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_PALADIN_OATH_OF_SLAUGHTER_BLOODTHIRST_AURA" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_PALADIN_OATH_OF_SLAUGHTER_FOLLOW_THROUGH" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_PALADIN_OATH_OF_SLAUGHTER_BLOOD_KNIGHT" />
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 81</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_PALADIN_OATH_OF_SLAUGHTER_FRENZIED_SLAUGHTER" level="3" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_PALADIN_OATH_OF_SLAUGHTER_OATH_OF_SLAUGHTER_SPELLS" level="3" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_PALADIN_OATH_OF_SLAUGHTER_BLOODTHIRST_AURA" level="7" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_PALADIN_OATH_OF_SLAUGHTER_FOLLOW_THROUGH" level="15" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_PALADIN_OATH_OF_SLAUGHTER_BLOOD_KNIGHT" level="20" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Frenzied Slaughter" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_PALADIN_OATH_OF_SLAUGHTER_FRENZIED_SLAUGHTER">
+		<description>
+			<p>As a Bonus Action, you expend a use of Channel Divinity to enter a frenzy.</p>
+			<ul><li><b><i>Reflexive Attack.</i></b> When you miss with a melee weapon or Unarmed Strike, you can take a Reaction to attack again with it.</li><li><b><i>Condition Resistance.</i></b> You have Advantage on saves to avoid or end being Charmed, Frightened, or Stunned.</li><li><b><i>Duration.</i></b> It lasts until the end of your next turn, or until you are Incapacitated. On each turn you can extend it by a round, up to 1 minute, by attacking an enemy, forcing an enemy to save, or being Bloodied at the end of your turn.</li></ul>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 81</i></p>
+		</description>
+		<sheet alt="Frenzied Slaughter" action="Bonus Action">
+			<description>Channel Divinity: a frenzy for up to 1 minute. On a melee miss, attack again as a Reaction. Advantage on saves against Charmed, Frightened, and Stunned. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 3: Oath of Slaughter Spells" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_PALADIN_OATH_OF_SLAUGHTER_OATH_OF_SLAUGHTER_SPELLS">
+		<description>
+			<p>You always have these spells prepared from the level shown.</p>
+			<table><thead><tr><td>Paladin Level</td><td>Spells</td></tr></thead><tr><td>3</td><td><i>Crimson Lash, Inflict Wounds</i></td></tr><tr><td>5</td><td><i>Bloodletter, Shatter</i></td></tr><tr><td>9</td><td><i>Fear, Suffocate</i></td></tr><tr><td>13</td><td><i>Consume Mind, Supernal Smite</i></td></tr><tr><td>17</td><td><i>Destructive Wave, Incite Riot</i></td></tr></table>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 81</i></p>
+			<div class="reference"><div element="ID_GHPG24_SPELL_CRIMSON_LASH" /><div element="ID_WOTC_PHB24_SPELL_INFLICT_WOUNDS" /><div element="ID_GHPG24_SPELL_BLOODLETTER" /><div element="ID_WOTC_PHB24_SPELL_SHATTER" /><div element="ID_WOTC_PHB24_SPELL_FEAR" /><div element="ID_GHPG24_SPELL_SUFFOCATE" /><div element="ID_GHPG24_SPELL_CONSUME_MIND" /><div element="ID_GHPG24_SPELL_SUPERNAL_SMITE" /><div element="ID_WOTC_PHB24_SPELL_DESTRUCTIVE_WAVE" /><div element="ID_GHPG24_SPELL_INCITE_RIOT" /></div>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Spell" id="ID_GHPG24_SPELL_CRIMSON_LASH" level="3" spellcasting="Paladin" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_INFLICT_WOUNDS" level="3" spellcasting="Paladin" prepared="true" />
+			<grant type="Spell" id="ID_GHPG24_SPELL_BLOODLETTER" level="5" spellcasting="Paladin" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SHATTER" level="5" spellcasting="Paladin" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_FEAR" level="9" spellcasting="Paladin" prepared="true" />
+			<grant type="Spell" id="ID_GHPG24_SPELL_SUFFOCATE" level="9" spellcasting="Paladin" prepared="true" />
+			<grant type="Spell" id="ID_GHPG24_SPELL_CONSUME_MIND" level="13" spellcasting="Paladin" prepared="true" />
+			<grant type="Spell" id="ID_GHPG24_SPELL_SUPERNAL_SMITE" level="13" spellcasting="Paladin" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_DESTRUCTIVE_WAVE" level="17" spellcasting="Paladin" prepared="true" />
+			<grant type="Spell" id="ID_GHPG24_SPELL_INCITE_RIOT" level="17" spellcasting="Paladin" prepared="true" />
+		</rules>
+	</element>
+
+	<element name="Level 7: Bloodthirst Aura" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_PALADIN_OATH_OF_SLAUGHTER_BLOODTHIRST_AURA">
+		<description>
+			<p>When a Bloodied ally in your Aura of Protection attacks with a weapon or Unarmed Strike, it adds your Charisma modifier to the damage. When a Bloodied creature in the aura saves against a Sangromancy spell, you can take a Reaction to give it Disadvantage.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 82</i></p>
+		</description>
+		<sheet alt="Bloodthirst Aura" action="Reaction">
+			<description>Bloodied allies in your aura deal +{{charisma:modifier}} damage. Reaction: a Bloodied creature in it has Disadvantage on a save against a Sangromancy spell. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 15: Follow Through" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_PALADIN_OATH_OF_SLAUGHTER_FOLLOW_THROUGH">
+		<description>
+			<p>When a creature in your Aura of Protection becomes Bloodied, you can take a Reaction to move up to half your Speed without provoking Opportunity Attacks and make a melee attack with Advantage.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 82</i></p>
+		</description>
+		<sheet alt="Follow Through" action="Reaction">
+			<description>When a creature in your aura becomes Bloodied, move half your Speed safely and make a melee attack with Advantage. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 20: Blood Knight" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_PALADIN_OATH_OF_SLAUGHTER_BLOOD_KNIGHT">
+		<description>
+			<p>As a Bonus Action, you gain these benefits for 10 minutes. Once per Long Rest, or again by expending a level 5 spell slot.</p>
+			<ul><li><b><i>Crimson Armor.</i></b> When an enemy Bloodies a creature in your Aura of Protection, you gain 30 Temporary Hit Points.</li><li><b><i>Seeing Red.</i></b> When a creature hits you, you can take a Reaction to make one melee attack against it.</li><li><b><i>Wanton Slaughter.</i></b> When you hit with a melee attack, creatures of your choice within 5 feet of the target and within your reach take Force damage equal to your Charisma modifier (minimum of 1) plus your Proficiency Bonus.</li></ul>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 82</i></p>
+		</description>
+		<sheet alt="Blood Knight" action="Bonus Action" usage="1/Long Rest">
+			<description>For 10 minutes: 30 Temporary HP when a creature in your aura is Bloodied by an enemy, a Reaction attack when hit, and {{blood knight}} Force damage to others near your melee target. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<stat name="blood knight" value="charisma:modifier" bonus="base" />
+			<stat name="blood knight" value="proficiency" />
+		</rules>
+	</element>
+</elements>

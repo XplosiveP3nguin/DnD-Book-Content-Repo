@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Umbral Binder</name>
+		<description>Personal-use Aurora content for Book of Ebon Tides. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Umbral Binder" type="Archetype" source="Book of Ebon Tides" id="ID_BET_ARCHETYPE_ROGUE_UMBRAL_BINDER">
+		<supports>Roguish Archetype</supports>
+		<description>
+			<p class="flavor">Gold is heavy and gems can be traced. You steal the dark itself.</p>
+			<div element="ID_BET_ARCHETYPE_FEATURE_ROGUE_UMBRAL_BINDER_EYES_IN_THE_DARK" />
+			<div element="ID_BET_ARCHETYPE_FEATURE_ROGUE_UMBRAL_BINDER_SHADOW_BIND" />
+			<div element="ID_BET_ARCHETYPE_FEATURE_ROGUE_UMBRAL_BINDER_CLOAKED_DAGGER" />
+			<div element="ID_BET_ARCHETYPE_FEATURE_ROGUE_UMBRAL_BINDER_BLACK_MAGIC" />
+			<div element="ID_BET_ARCHETYPE_FEATURE_ROGUE_UMBRAL_BINDER_SHADOW_GRASP_UMBRAL_BINDER" />
+			<p><i>Source: Book of Ebon Tides, p. 49</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_BET_ARCHETYPE_FEATURE_ROGUE_UMBRAL_BINDER_EYES_IN_THE_DARK" level="3" />
+			<grant type="Archetype Feature" id="ID_BET_ARCHETYPE_FEATURE_ROGUE_UMBRAL_BINDER_SHADOW_BIND" level="3" />
+			<grant type="Archetype Feature" id="ID_BET_ARCHETYPE_FEATURE_ROGUE_UMBRAL_BINDER_CLOAKED_DAGGER" level="9" />
+			<grant type="Archetype Feature" id="ID_BET_ARCHETYPE_FEATURE_ROGUE_UMBRAL_BINDER_BLACK_MAGIC" level="13" />
+			<grant type="Archetype Feature" id="ID_BET_ARCHETYPE_FEATURE_ROGUE_UMBRAL_BINDER_SHADOW_GRASP_UMBRAL_BINDER" level="17" />
+		</rules>
+	</element>
+
+	<element name="Eyes in the Dark" type="Archetype Feature" source="Book of Ebon Tides" id="ID_BET_ARCHETYPE_FEATURE_ROGUE_UMBRAL_BINDER_EYES_IN_THE_DARK">
+		<description>
+			<p>You have darkvision 120 feet.</p>
+			<p><i>Source: Book of Ebon Tides, p. 49</i></p>
+		</description>
+		<sheet>
+			<description>Darkvision 120 ft. [BET]</description>
+		</sheet>
+		<rules>
+			<grant type="Vision" id="ID_VISION_SUPERIORDARKVISION" />
+		</rules>
+	</element>
+
+	<element name="Shadow Bind" type="Archetype Feature" source="Book of Ebon Tides" id="ID_BET_ARCHETYPE_FEATURE_ROGUE_UMBRAL_BINDER_SHADOW_BIND">
+		<description>
+			<p>During a long rest, you can perform a ritual by meditating in nonmagical darkness for at least 1 hour. Choose one effect, which lasts 24 hours or until you perform it again (the names are ours):</p>
+			<ul><li><b><i>Shadow Jump.</i></b> When you are in dim light or darkness, as part of your move you can teleport up to half your speed to a space you can see that is also in dim light or darkness. You have advantage on your first Stealth check before the end of the turn.</li><li><b><i>Shadow Cover.</i></b> When you are in dim light or darkness and move at least half your speed, you have half cover until the start of your next turn: +2 to AC and Dexterity saves.</li><li><b><i>Shadow Chill.</i></b> Once on each of your turns when you hit with a weapon attack, it deals extra cold damage equal to your proficiency bonus.</li></ul>
+			<p><i>Source: Book of Ebon Tides, p. 49</i></p>
+		</description>
+		<sheet>
+			<description>During a long rest (1 hour in darkness), choose an effect for 24 hours: teleport up to half your speed between shadows; half cover after moving half your speed in shadow; or once per turn +{{proficiency}} cold damage on a weapon hit. [BET]</description>
+		</sheet>
+	</element>
+
+	<element name="Cloaked Dagger" type="Archetype Feature" source="Book of Ebon Tides" id="ID_BET_ARCHETYPE_FEATURE_ROGUE_UMBRAL_BINDER_CLOAKED_DAGGER">
+		<description>
+			<p>You can Sneak Attack a creature without advantage if you are within 30 feet of it, in dim light or darkness, and don’t have disadvantage on the roll.</p>
+			<p><i>Source: Book of Ebon Tides, p. 50</i></p>
+		</description>
+		<sheet>
+			<description>Sneak Attack without advantage against a creature within 30 ft. while you are in dim light or darkness and don’t have disadvantage. [BET]</description>
+		</sheet>
+	</element>
+
+	<element name="Black Magic" type="Archetype Feature" source="Book of Ebon Tides" id="ID_BET_ARCHETYPE_FEATURE_ROGUE_UMBRAL_BINDER_BLACK_MAGIC">
+		<description>
+			<p>As a bonus action, you can cast <i>darkness</i> without material components, three times per long rest. In dim light or darkness, you can use an action to become invisible until you attack, cast a spell, or enter bright light.</p>
+			<p><i>Source: Book of Ebon Tides, p. 50</i></p>
+			<div class="reference"><div element="ID_PHB_SPELL_DARKNESS" /></div>
+		</description>
+		<sheet action="Bonus Action" usage="3/Long Rest">
+			<description>Cast Darkness. In dim light or darkness, you can also use an action to become invisible until you attack, cast a spell, or enter bright light. [BET]</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_PHB_SPELL_DARKNESS" />
+		</rules>
+	</element>
+
+	<element name="Shadow Grasp (Umbral Binder)" type="Archetype Feature" source="Book of Ebon Tides" id="ID_BET_ARCHETYPE_FEATURE_ROGUE_UMBRAL_BINDER_SHADOW_GRASP_UMBRAL_BINDER">
+		<description>
+			<p>When you deal Sneak Attack damage, you can force the target to make a Dexterity save (DC 8 + your proficiency bonus + your Dexterity modifier) or be restrained for 1 minute, repeating the save at the end of each of its turns. You can do this once per short or long rest.</p>
+			<p><i>Source: Book of Ebon Tides, p. 50</i></p>
+		</description>
+		<sheet usage="1/Short Rest">
+			<description>On Sneak Attack damage: DC {{umbral binder grasp:dc}} Dexterity save or restrained for 1 minute (save at the end of each turn). [BET]</description>
+		</sheet>
+		<rules>
+			<stat name="umbral binder grasp:dc" value="8" bonus="base" />
+			<stat name="umbral binder grasp:dc" value="proficiency" bonus="proficiency" />
+			<stat name="umbral binder grasp:dc" value="dexterity:modifier" bonus="ability" />
+		</rules>
+	</element>
+</elements>

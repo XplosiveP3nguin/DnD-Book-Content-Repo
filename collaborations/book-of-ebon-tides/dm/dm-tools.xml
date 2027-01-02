@@ -1,0 +1,471 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Game Master’s Tools</name>
+		<description>Hazards, travel, encounters and treasure tables for the Shadow Realm, from the Book of Ebon Tides.</description>
+		<update version="0.0.1">
+			<file name="dm-tools.xml" url="https://raw.githubusercontent.com/XplosiveP3nguin/DnD-Build-Content-Repo/master/collaborations/book-of-ebon-tides/dm/dm-tools.xml" />
+		</update>
+	</info>
+
+	<element name="Ebon Tides: Signs" type="Rule" source="Book of Ebon Tides" id="ID_BET_RULE_EBON_TIDES_SIGNS">
+		<supports>DM Rule, Travel</supports>
+		<description>
+			<p>When the ebon tides run, land moves. Roll for a sign:</p>
+			<table><thead><tr><td>d10</td><td>Sign</td></tr></thead><tr><td>1</td><td>Strange chatter on the wind.</td></tr><tr><td>2</td><td>Currents under stone, and the sound of water far from any river.</td></tr><tr><td>3</td><td>Ghostly figures, forests, or cities appear and vanish.</td></tr><tr><td>4</td><td>Black wind like thick fog cuts vision to 30 feet.</td></tr><tr><td>5</td><td>The earth rolls, as in a mild earthquake, and terrain spins or tilts.</td></tr><tr><td>6</td><td>All light and shadow quiver.</td></tr><tr><td>7</td><td>A vast sound, half wave and half gong, echoes across the sky.</td></tr><tr><td>8</td><td>Shadows thicken and make the terrain difficult for 1 hour.</td></tr><tr><td>9</td><td>A new radiant well opens nearby.</td></tr><tr><td>10</td><td>A wave of light blinds everyone for 1 round.</td></tr></table>
+			<p><b>Reading the shift.</b> A DC 14 Wisdom (Survival) check, with advantage on a shadow road, shows how far and which way the ground is moving. On a failure, the party is lost for at least a day, and can try again the next.</p>
+			<p><i>Source: Book of Ebon Tides, p. 16</i></p>
+		</description>
+	</element>
+
+	<element name="Drift and Tides Travel" type="Rule" source="Book of Ebon Tides" id="ID_BET_RULE_DRIFT_AND_TIDES_TRAVEL">
+		<supports>DM Rule, Travel</supports>
+		<description>
+			<p>When the ebon tides are strong, make a Wisdom (Survival) check for a journey. Ignore this in quiet times.</p>
+			<table><thead><tr><td>Check</td><td>Shadow Road</td><td>Overland</td></tr></thead><tr><td>1</td><td>Time +100%</td><td>Time +200%</td></tr><tr><td>2–5</td><td>+50%</td><td>+100%</td></tr><tr><td>6–9</td><td>+10%</td><td>+50%</td></tr><tr><td>10–14</td><td>As usual</td><td>+10%</td></tr><tr><td>15–18</td><td>–10%</td><td>As usual</td></tr><tr><td>19</td><td>–20%</td><td>–10%</td></tr><tr><td>20</td><td>–30%</td><td>–20%</td></tr><tr><td>21+</td><td>–50%</td><td>–30%</td></tr></table>
+			<p><i>Source: Book of Ebon Tides, p. 18</i></p>
+		</description>
+	</element>
+
+	<element name="Foundation Stones" type="Rule" source="Book of Ebon Tides" id="ID_BET_RULE_FOUNDATION_STONES">
+		<supports>DM Rule, Travel</supports>
+		<description>
+			<p>Stones marked with a <i>daylight</i> or <i>darkness</i> spell stop a building drifting. A hut needs one, a large inn or keep two to four, and a castle more. Occupants feel a tremor when one breaks.</p>
+			<table><thead><tr><td>Stone</td><td>Breaks To</td></tr></thead><tr><td>Small</td><td><i>Shatter</i>, or 20 bludgeoning damage</td></tr><tr><td>Medium</td><td><i>Dimension door</i>, or 50 bludgeoning damage</td></tr><tr><td>Large</td><td><i>Disintegrate</i>, or 150 bludgeoning damage</td></tr></table>
+			<p><i>Source: Book of Ebon Tides, p. 16</i></p>
+		</description>
+	</element>
+
+	<element name="Shadow Road Travel Times" type="Rule" source="Book of Ebon Tides" id="ID_BET_RULE_SHADOW_ROAD_TRAVEL_TIMES">
+		<supports>DM Rule, Travel</supports>
+		<description>
+			<table><thead><tr><td>Journey</td><td>Days</td></tr></thead><tr><td>From a mortal city with fey or gnomish influence to a major court</td><td>1d3</td></tr><tr><td>From a region without elves, fey, or gnomes</td><td>1d6</td></tr><tr><td>Through a region of little or no magic</td><td>1d12</td></tr><tr><td>Across oceans or continents</td><td>up to 2d12</td></tr></table>
+			<p><b>Leaving the road.</b> Those who step off lose the protection of its builders, and need 1d3 days to find their way home.</p>
+			<p><b>Lore.</b> An Intelligence (Arcana) check, at –5 for a non-elf from outside the Shadow Realm:</p>
+			<table><thead><tr><td>Check</td><td>Known</td></tr></thead><tr><td>1–5</td><td>Nothing.</td></tr><tr><td>6–10</td><td>They join two points by magic. Many need a spell or passphrase, and elves and shadow fey find them easier.</td></tr><tr><td>11–15</td><td>The ends are set in advance, and the doors don’t stay open long.</td></tr><tr><td>16–20</td><td>Only fey can change a destination. Others need obscure incantations.</td></tr><tr><td>21+</td><td>Some are guarded, and some run one way only.</td></tr></table>
+			<p><i>Source: Book of Ebon Tides, p. 78</i></p>
+		</description>
+	</element>
+
+	<element name="Navigating the River Styx" type="Rule" source="Book of Ebon Tides" id="ID_BET_RULE_NAVIGATING_THE_RIVER_STYX">
+		<supports>DM Rule, Travel</supports>
+		<description>
+			<p>Downstream, a boat makes about 5 miles per hour. Make a DC 15 Intelligence (Arcana) check each day. On a success, travel goes as expected, and on a roll of 20 the party arrives after one day on the water. On a failure, it covers only 10 miles. On a roll of 1 or 2, also roll here:</p>
+			<table><thead><tr><td>d12</td><td>Event</td></tr></thead><tr><td>1</td><td>The boat lands where it set out that morning.</td></tr><tr><td>2</td><td>Ghosts shout, obscure sight, and give off noxious mist all day.</td></tr><tr><td>3</td><td>Some coins or small possessions go missing.</td></tr><tr><td>4</td><td>A party member gains one level of shadow corruption.</td></tr><tr><td>5</td><td>A familiar or companion animal falls ill and must be carried ashore.</td></tr><tr><td>6</td><td>A party member turns partly transparent, showing their bones.</td></tr><tr><td>7</td><td>The boat slides onto another plane.</td></tr><tr><td>8</td><td>Everyone aboard gains one level of exhaustion.</td></tr><tr><td>9</td><td>Each passenger takes 2d12 necrotic damage per hour.</td></tr><tr><td>10</td><td>The boat enters dark water, and a water elemental attacks.</td></tr><tr><td>11</td><td>Unseen forces guide the boat, and all gain the benefits of a long rest.</td></tr><tr><td>12</td><td>A passenger sees the afterlife, and has a premonition, learns a ghost’s secret, or gains 2d12 temporary hit points.</td></tr></table>
+			<p><b>Spotting danger.</b> A DC 13 Wisdom (Survival) check, with disadvantage for visitors to the plane, reveals hazards in a body of water.</p>
+			<p><i>Source: Book of Ebon Tides, p. 79</i></p>
+		</description>
+	</element>
+
+	<element name="Entering the Shadow Realm" type="Rule" source="Book of Ebon Tides" id="ID_BET_RULE_ENTERING_THE_SHADOW_REALM">
+		<supports>DM Rule, Travel</supports>
+		<description>
+			<ul><li><b>Nodes and portals.</b> Gates, arches, stones, or circles, opened for a short time by an item, sacrifice, or ritual.</li><li><b>River Styx.</b> By water from any plane it crosses, sometimes with a guide.</li><li><b>Radiant wells.</b> Mostly for angels, celestials, and good-aligned creatures.</li><li><b>Shadow roads.</b> The most common way. They take several days, and open easily for shadow fey, elves, and gnomes.</li><li><b>Spells.</b> <i>Plane shift</i>, <i>gate</i>, or a shadow portal scroll.</li></ul>
+			<p><i>Source: Book of Ebon Tides, p. 74</i></p>
+		</description>
+	</element>
+
+	<element name="Portals in the Tumbles" type="Rule" source="Book of Ebon Tides" id="ID_BET_RULE_PORTALS_IN_THE_TUMBLES">
+		<supports>DM Rule, Travel</supports>
+		<description>
+			<p>For each hour spent wandering the Tumbles in Corremel, there is a 1 in 20 chance of meeting an invisible portal. A Wisdom (Perception) check notices and avoids it. An Intelligence (Arcana) check tells where it leads, with advantage for someone who knows <i>gate</i>, <i>teleportation circle</i>, or similar.</p>
+			<table><thead><tr><td>d20</td><td>Destination</td><td>Arcana DC</td><td>Sign</td></tr></thead><tr><td>1–2</td><td>Heavens or hells</td><td>13</td><td>Warmth, and ozone (heavens) or sulfur (hells)</td></tr><tr><td>3</td><td>Astral or the Void</td><td>13</td><td>A chill</td></tr><tr><td>4–7</td><td>Pocket dimension (trade hub)</td><td>15</td><td>Spices and thousands of whispers</td></tr><tr><td>8</td><td>Lawful, clockwork plane</td><td>14</td><td>A smell and taste of iron</td></tr><tr><td>9</td><td>Elvish realm or plane</td><td>14</td><td>Drifting motes of light</td></tr><tr><td>10</td><td>Plane of war</td><td>13</td><td>Blood, clashing blades, and screams</td></tr><tr><td>11–16</td><td>Random place in the Shadow Realm</td><td>16</td><td>Thick shadows and oily air</td></tr><tr><td>17–20</td><td>Random place in the mortal world</td><td>17</td><td>Brighter colors and fresh air</td></tr></table>
+			<p><i>Source: Book of Ebon Tides, p. 93</i></p>
+		</description>
+	</element>
+
+	<element name="Finding Goods in Corremel" type="Rule" source="Book of Ebon Tides" id="ID_BET_RULE_FINDING_GOODS_IN_CORREMEL">
+		<supports>DM Rule, Settlement</supports>
+		<description>
+			<table><thead><tr><td>Goods</td><td>Time</td><td>Check</td></tr></thead><tr><td>Mundane, non-consumable</td><td>1d3 hours</td><td>DC 10 Charisma (Deception, Intimidation, or Persuasion) makes it 1 hour</td></tr><tr><td>Exotic, or a common or uncommon magic item</td><td>1d6 hours</td><td>DC 20 Intelligence (Investigation) or one of those Charisma checks</td></tr><tr><td>Rare magic item</td><td>4d6 hours</td><td>DC 25, as above</td></tr><tr><td>Exotic food and drink (Market Stalls)</td><td>1d4 hours</td><td>DC 15, as above</td></tr><tr><td>Rare or illicit substance (Market Stalls)</td><td>2d4 hours</td><td>DC 20, as above</td></tr></table>
+			<p><i>Source: Book of Ebon Tides, p. 87</i></p>
+		</description>
+	</element>
+
+	<element name="Temporal Distortions" type="Rule" source="Book of Ebon Tides" id="ID_BET_RULE_TEMPORAL_DISTORTIONS">
+		<supports>DM Rule, Hazard</supports>
+		<description>
+			<p>In Oshragora, roll whenever creatures pass from one section of the city to another. A new effect replaces the last. They fade for creatures that stay more than a day, and stop within a week.</p>
+			<table><thead><tr><td>d8</td><td>Effect</td></tr></thead><tr><td>1</td><td>All are affected by <i>blur</i>.</td></tr><tr><td>2</td><td>All living creatures are affected by <i>blink</i>, and can’t be attacked while in the other timeline.</td></tr><tr><td>3</td><td>Creatures with an even initiative roll are affected by <i>haste</i>, and those with an odd one by <i>slow</i>.</td></tr><tr><td>4</td><td>Each creature has an out-of-step double with its AC and hit points. On an attack against the creature, roll a d20. On 1–10, the attack hits the double.</td></tr><tr><td>5</td><td>Each creature regains 10 hit points at the end of each of its turns. In the first round after it dies, a creature makes a death save. On a success, it regains 10 hit points and lives.</td></tr><tr><td>6–8</td><td>None.</td></tr></table>
+			<p><i>Source: Book of Ebon Tides, p. 130</i></p>
+		</description>
+	</element>
+
+	<element name="Dark Water" type="Rule" source="Book of Ebon Tides" id="ID_BET_RULE_DARK_WATER">
+		<supports>DM Rule, Hazard</supports>
+		<description>
+			<p>Dark water counts as frigid water in any climate. A creature that starts its turn in it must succeed on a DC 12 Strength save, or hungry spirits grapple it until the start of its next turn and pull it 5 feet deeper.</p>
+			<p>A creature that drowns in it can’t be returned by <i>revivify</i> or <i>raise dead</i>, only by stronger magic such as <i>resurrection</i>. Shadow goblins, shadow fey, river giants, and most fiends are immune to its effects.</p>
+			<p><i>Source: Book of Ebon Tides, p. 73</i></p>
+		</description>
+	</element>
+
+	<element name="Foraging in the Shadow Realm" type="Rule" source="Book of Ebon Tides" id="ID_BET_RULE_FORAGING_IN_THE_SHADOW_REALM">
+		<supports>DM Rule, Travel</supports>
+		<description>
+			<p>Visitors have disadvantage on checks to forage, and find half the usual food and water. They can choose to forage normally, but anyone who eats the result is exposed to shadow corruption. Natives have no penalty.</p>
+			<p><b>Shadow-touched beasts.</b> Beasts here have darkvision 60 feet and resistance to cold damage. If you like, both fade a week after the beast leaves.</p>
+			<p><i>Source: Book of Ebon Tides, p. 73</i></p>
+		</description>
+	</element>
+
+	<element name="Doomsand" type="Rule" source="Book of Ebon Tides" id="ID_BET_RULE_DOOMSAND">
+		<supports>DM Rule, Hazard</supports>
+		<description>
+			<p>This ash-gray quicksand follows the usual rules for sinking and escaping. A creature that starts its turn in it must also succeed on a DC 12 Wisdom save or become despondent. It repeats the save after each long rest, ending the effect on a success.</p>
+			<p><i>Source: Book of Ebon Tides, p. 75</i></p>
+		</description>
+	</element>
+
+	<element name="Hungry Gloom" type="Rule" source="Book of Ebon Tides" id="ID_BET_RULE_HUNGRY_GLOOM">
+		<supports>DM Rule, Hazard</supports>
+		<description>
+			<p>Light in the area is one step dimmer: bright becomes dim, and dim becomes darkness. Darkvision doesn’t help. Shadow-touched creatures see there as if in bright light.</p>
+			<p><i>Source: Book of Ebon Tides, p. 75</i></p>
+		</description>
+	</element>
+
+	<element name="Leaden Clouds" type="Rule" source="Book of Ebon Tides" id="ID_BET_RULE_LEADEN_CLOUDS">
+		<supports>DM Rule, Hazard</supports>
+		<description>
+			<p>To attack, cast a spell, or move faster than a walk beneath one, a creature must succeed on a DC 12 Wisdom or Charisma save. An emerald goblet, <i>aid</i>, <i>calm emotions</i>, <i>enthrall</i>, <i>lesser restoration</i>, or a barbarian’s Rage negates this.</p>
+			<p><i>Source: Book of Ebon Tides, p. 75</i></p>
+		</description>
+	</element>
+
+	<element name="Radiant Wells" type="Rule" source="Book of Ebon Tides" id="ID_BET_RULE_RADIANT_WELLS">
+		<supports>DM Rule, Hazard</supports>
+		<description>
+			<p>A well sheds bright daylight for 60 feet, and up to the clouds. A creature that enters falls for 1 round, then is thrown from another well within 2d20 miles, or 1d100 miles if evil. Small or smaller creatures fly up about 30 feet, and Medium or Large ones about 15, and may take falling damage. Some larger wells also deal radiant damage to evil creatures.</p>
+			<p><i>Source: Book of Ebon Tides, p. 75</i></p>
+		</description>
+	</element>
+
+	<element name="Shadow Mire" type="Rule" source="Book of Ebon Tides" id="ID_BET_RULE_SHADOW_MIRE">
+		<supports>DM Rule, Hazard</supports>
+		<description>
+			<p>By night, it looks just like water. When a creature steps in, smaller creatures within 30 feet must succeed on a DC 13 Strength (Athletics) or Dexterity (Acrobatics) check or be knocked prone by the wave. The creature in the mire must succeed on a DC 13 Constitution save or fall prone and unconscious.</p>
+			<p><i>Source: Book of Ebon Tides, p. 75</i></p>
+		</description>
+	</element>
+
+	<element name="Ebon Tide (Hazard)" type="Rule" source="Book of Ebon Tides" id="ID_BET_RULE_EBON_TIDE_HAZARD">
+		<supports>DM Rule, Hazard</supports>
+		<description>
+			<p>A wave of shadow matter unmakes the land. Use the effects of the <i>ebon tide</i> spell across the region.</p>
+			<p><i>Source: Book of Ebon Tides, p. 75</i></p>
+		</description>
+	</element>
+
+	<element name="Shadow Corruption" type="Rule" source="Book of Ebon Tides" id="ID_BET_RULE_SHADOW_CORRUPTION">
+		<supports>DM Rule, Hazard, Curse</supports>
+		<description>
+			<p>Constructs, fiends, shadow fey, shadow goblins, and undead are immune (gearforged and similar characters aren’t). Effects stack.</p>
+			<table><thead><tr><td>Level</td><td>Effect</td></tr></thead><tr><td>1</td><td>Disadvantage on Wisdom and Charisma checks against non-shadow creatures</td></tr><tr><td>2</td><td>Darkvision 30 feet, or 30 feet more</td></tr><tr><td>3</td><td>Disadvantage on Wisdom (Perception) checks and attack rolls in bright light</td></tr><tr><td>4</td><td>Disadvantage on saves in bright light</td></tr><tr><td>5</td><td>2d6 radiant damage when you start your turn in sunlight</td></tr><tr><td>6</td><td>You become a shadow thrall</td></tr></table>
+			<p><b>Gaining it.</b> After each week in the Shadow Realm, a creature makes a DC 10 Charisma save, gaining one level on a failure. Each success raises the DC by 1. It returns to 10 after a failure or a week elsewhere.</p>
+			<p><b>Shadow magic.</b> A humanoid that casts a shadow spell makes a Charisma save after its next long rest (DC 10 + the highest level of shadow spell it cast), gaining one level on a failure. Elves, elfmarked, and gnomes have advantage. Umbral humans, bearfolk, darakhul, shadow fey, and shadow goblins are exempt.</p>
+			<p><b>Losing it.</b> One level goes with <i>dispel evil and good</i>, an emerald goblet, or a stay outside the Shadow Realm of 1 week per current level, which starts over if a shadow spell is cast by or affects the creature.</p>
+			<p><b>Shadow-touched.</b> A native of the Shadow Realm, or a creature with at least one level.</p>
+			<p><i>Source: Book of Ebon Tides, p. 76</i></p>
+		</description>
+	</element>
+
+	<element name="Despondent and Shadow Thrall" type="Rule" source="Book of Ebon Tides" id="ID_BET_RULE_DESPONDENT_AND_SHADOW_THRALL">
+		<supports>DM Rule, Optional Rule</supports>
+		<description>
+			<p><b><i>Despondent.</i></b> You find it hard to see how anything could turn out well. You have disadvantage on ability checks and all saves except those against being charmed, which have advantage. <i>Calm emotions</i> suppresses this, and <i>lesser restoration</i> or stronger magic ends it.</p>
+			<p><b><i>Shadow Thrall.</i></b> You won’t willingly leave the Shadow Realm, and are despondent while outside it. You fail all Insight and Charisma checks (except Intimidation) against non-shadow creatures. Any fey native to the Shadow Realm with an Intelligence or Charisma above 14 has you charmed, which can’t be removed, though <i>remove curse</i> or <i>lesser restoration</i> suppresses it for 24 hours.</p>
+			<p><i>Source: Book of Ebon Tides, p. 77</i></p>
+		</description>
+	</element>
+
+	<element name="Requiem" type="Rule" source="Book of Ebon Tides" id="ID_BET_RULE_REQUIEM">
+		<supports>DM Rule, Hazard, Disease</supports>
+		<description>
+			<p>Smoking this drug summons a spirit you can question as with <i>speak with dead</i>.</p>
+			<table><thead><tr><td></td><td>Clay (750 gp)</td><td>Bliss (2,500 gp)</td></tr></thead><tr><td>Spirit</td><td>Someone you knew in life</td><td>Anyone whose name you know; it can touch you</td></tr><tr><td>Questions</td><td>Up to five</td><td>Up to ten, and it can’t lie. One more answer comes as if from <i>contact other plane</i>, with no risk</td></tr><tr><td>Addiction save</td><td>Constitution, DC 10 + 1 per question</td><td>Constitution, DC 12 + 1 per question</td></tr><tr><td>Withdrawal</td><td>One level of exhaustion after 1d4 days, and one per week</td><td>Two levels after 1d4 days, and one per week</td></tr><tr><td>Breaking it</td><td>Two weekly DC 13 Constitution saves in a row</td><td>Three weekly DC 15 Constitution saves in a row</td></tr></table>
+			<p>You take 1d6 poison damage per question asked. A long rest doesn’t remove the exhaustion, but another dose does. <i>Lesser restoration</i> or <i>heal</i> also breaks the addiction.</p>
+			<p><i>Source: Book of Ebon Tides, p. 133</i></p>
+		</description>
+	</element>
+
+	<element name="Empowered Illusions" type="Rule" source="Book of Ebon Tides" id="ID_BET_RULE_EMPOWERED_ILLUSIONS">
+		<supports>DM Rule, Optional Rule</supports>
+		<description>
+			<p>In the Shadow Realm, these spells are stronger. Those marked † are from <i>Deep Magic</i>.</p>
+			<table><thead><tr><td>Spell</td><td>Change</td></tr></thead><tr><td>Black ribbons †, black tentacles</td><td>30-foot area</td></tr><tr><td>Blur</td><td>Works against truesight</td></tr><tr><td>Color spray</td><td>Higher slots add 2d12, not 2d10</td></tr><tr><td>Creation</td><td>Up to a 10-foot cube. Vegetable matter lasts 1 week, stone or crystal 1 day, precious metals 4 hours, gems 1 hour, and adamantine or mithral 2 minutes</td></tr><tr><td>Dancing lights</td><td>Up to six lights or two figures, which a 5th-level caster can split into two groups</td></tr><tr><td>Dark path †</td><td>100 feet</td></tr><tr><td>Douse †</td><td>Also affects a campfire</td></tr><tr><td>Hallucinatory terrain</td><td>3 days, and can hide one building</td></tr><tr><td>Legion †</td><td>Two 10-foot cubes</td></tr><tr><td>Minor illusion</td><td>2 minutes, and objects can make a simple sound</td></tr><tr><td>Mirage arcane</td><td>1 month, and pieces taken away stay real</td></tr><tr><td>Phantasmal killer</td><td>d12s instead of d10s</td></tr><tr><td>Phantom steed</td><td>Warhorse with a speed of 120 feet: 12 miles per hour, or 15 at a fast pace</td></tr><tr><td>Programmed illusion</td><td>10 minutes, and its creatures seem to listen</td></tr><tr><td>Seeming</td><td>1 day</td></tr><tr><td>Shadow gateway †</td><td>Opens to the mortal world instead</td></tr><tr><td>Shadow step †</td><td>120 feet per step, with no concentration</td></tr><tr><td>Shield of starlight †</td><td>Protects from radiant and necrotic damage</td></tr><tr><td>Silent image</td><td>No concentration</td></tr><tr><td>Simulacrum</td><td>Three-quarters of the hit points, with clothes and a simple tool</td></tr><tr><td>Sunburst</td><td>Leaves a radiant well for 1d6 days, which <i>daylight</i> or the like can make permanent</td></tr><tr><td>True seeing</td><td>Needs concentration</td></tr></table>
+			<p><b>Radiance dispels shadow.</b> If you like, <i>daylight</i> can act as <i>dispel magic</i> against all shadow spells in its area.</p>
+			<p><i>Source: Book of Ebon Tides, p. 52</i></p>
+		</description>
+	</element>
+
+	<element name="Shadow Fey Status" type="Rule" source="Book of Ebon Tides" id="ID_BET_RULE_SHADOW_FEY_STATUS">
+		<supports>DM Rule, Renown</supports>
+		<description>
+			<p>Each court weighs a character’s Status.</p>
+			<table><thead><tr><td>Status</td><td>Deed</td></tr></thead><tr><td>–8</td><td>Threaten or attack a fey noble</td></tr><tr><td>–3</td><td>Commit arson or vandalism against a court member, or be caught fighting at court</td></tr><tr><td>–2</td><td>Be fooled by a shadow fey illusion, flee arrest, disobey a direct order or request, or be seen climbing the palace walls</td></tr><tr><td>–1</td><td>Fall for a prank, kill more than one servant, lose a consort’s affections, or threaten a courtier for an audience</td></tr><tr><td>+1</td><td>Beat a fey of a CR equal to your level or higher in single combat (up to five times); win information or a favor from one with a Charisma check (once each, five in all); learn a fact about a fey or the courts (five in all); or prank one (once each)</td></tr><tr><td>+1</td><td>Take a fey consort, receive a gift, or be invited to dine or hunt (once per member)</td></tr><tr><td>+2</td><td>Join a shadow fey organization, or save a court member’s life or dignity</td></tr><tr><td>+5</td><td>Be named champion by the Queen of Night and Magic (once)</td></tr></table>
+			<p>Owning one or more umbral items gives +1 Status while visiting a fey court.</p>
+			<p><i>Source: Book of Ebon Tides, p. 20</i></p>
+		</description>
+	</element>
+
+	<element name="Shadow Realm Treasure: Apparel" type="Rule" source="Book of Ebon Tides" id="ID_BET_RULE_SHADOW_REALM_TREASURE_APPAREL">
+		<supports>DM Rule, Treasure</supports>
+		<description>
+			<p>Items marked * are from the core rules.</p>
+			<table><thead><tr><td>d20</td><td>Item</td></tr></thead><tr><td>1</td><td>Bearskin cloak</td></tr><tr><td>2</td><td>Boots of dancing</td></tr><tr><td>3</td><td>Boots of elvenkind *</td></tr><tr><td>4</td><td>Boots of striding and springing *</td></tr><tr><td>5</td><td>Boots of shadow walking</td></tr><tr><td>6</td><td>Cloak of elvenkind *</td></tr><tr><td>7</td><td>Cloak of splendor</td></tr><tr><td>8</td><td>Cloak of the bat *</td></tr><tr><td>9</td><td>Cloak of the raven</td></tr><tr><td>10</td><td>Earrings of eclipse</td></tr><tr><td>11</td><td>Emerald goblet</td></tr><tr><td>12</td><td>Gloves of the walking shade</td></tr><tr><td>13</td><td>Glowstone helmet</td></tr><tr><td>14</td><td>Sealskin cloak</td></tr><tr><td>15</td><td>Styx boots</td></tr><tr><td>16</td><td>Trickster’s boots</td></tr><tr><td>17</td><td>Whispering cloak</td></tr><tr><td>18</td><td>Winged boots *</td></tr><tr><td>19</td><td>Wolfskin cloak</td></tr><tr><td>20</td><td>GM’s choice from this list</td></tr></table>
+			<p><i>Source: Book of Ebon Tides, p. 193</i></p>
+		</description>
+	</element>
+
+	<element name="Shadow Realm Treasure: Armor" type="Rule" source="Book of Ebon Tides" id="ID_BET_RULE_SHADOW_REALM_TREASURE_ARMOR">
+		<supports>DM Rule, Treasure</supports>
+		<description>
+			<p>Items marked * are from the core rules.</p>
+			<table><thead><tr><td>d20</td><td>Item</td></tr></thead><tr><td>1</td><td>Armor of the Black River</td></tr><tr><td>2</td><td>Armor of the white rose</td></tr><tr><td>3</td><td>Ebony beetle armor</td></tr><tr><td>4</td><td>Elven chain *</td></tr><tr><td>5</td><td>Ghost armor</td></tr><tr><td>6</td><td>Glamoured studded leather *</td></tr><tr><td>7</td><td>Midnight armor</td></tr><tr><td>8</td><td>Mithral armor *</td></tr><tr><td>9</td><td>Moonbeam chain mail</td></tr><tr><td>10</td><td>Moonstone banded armor</td></tr><tr><td>11</td><td>Rattling armor</td></tr><tr><td>12</td><td>Road warden shield</td></tr><tr><td>13</td><td>Serpent hide</td></tr><tr><td>14</td><td>Shield of blinding</td></tr><tr><td>15</td><td>Shield of crows</td></tr><tr><td>16</td><td>Shield of dawn’s herald</td></tr><tr><td>17</td><td>Shield of otters</td></tr><tr><td>18</td><td>Shield of swans</td></tr><tr><td>19</td><td>Umbral armor</td></tr><tr><td>20</td><td>GM’s choice from this list</td></tr></table>
+			<p><i>Source: Book of Ebon Tides, p. 194</i></p>
+		</description>
+	</element>
+
+	<element name="Shadow Realm Treasure: Illusion Seeds" type="Rule" source="Book of Ebon Tides" id="ID_BET_RULE_SHADOW_REALM_TREASURE_ILLUSION_SEEDS">
+		<supports>DM Rule, Treasure</supports>
+		<description>
+			<table><thead><tr><td>d20</td><td>Item</td></tr></thead><tr><td>1</td><td>Ale seed</td></tr><tr><td>2</td><td>Bonfire seed</td></tr><tr><td>3</td><td>Bridge seed</td></tr><tr><td>4</td><td>Dragon seed</td></tr><tr><td>5</td><td>Forest seed</td></tr><tr><td>6</td><td>Knightly seed</td></tr><tr><td>7</td><td>Messenger owl seed</td></tr><tr><td>8</td><td>Orchard seed</td></tr><tr><td>9</td><td>Rain and thunder seed</td></tr><tr><td>10</td><td>Road seed</td></tr><tr><td>11</td><td>Stallion seed</td></tr><tr><td>12</td><td>Tavern seed</td></tr><tr><td>13–20</td><td>GM’s choice from this list</td></tr></table>
+			<p><i>Source: Book of Ebon Tides, p. 194</i></p>
+		</description>
+	</element>
+
+	<element name="Shadow Realm Treasure: Memory Philters" type="Rule" source="Book of Ebon Tides" id="ID_BET_RULE_SHADOW_REALM_TREASURE_MEMORY_PHILTERS">
+		<supports>DM Rule, Treasure</supports>
+		<description>
+			<table><thead><tr><td>d10</td><td>Item</td></tr></thead><tr><td>1</td><td>Boundless joy</td></tr><tr><td>2</td><td>Deep despair</td></tr><tr><td>3</td><td>Enchanted fortune</td></tr><tr><td>4</td><td>Innocence</td></tr><tr><td>5</td><td>Loving kindness</td></tr><tr><td>6</td><td>Lust</td></tr><tr><td>7</td><td>Mercy</td></tr><tr><td>8</td><td>Righteous anger</td></tr><tr><td>9</td><td>Waking dreams</td></tr><tr><td>10</td><td>GM’s choice from this list</td></tr></table>
+			<p><i>Source: Book of Ebon Tides, p. 194</i></p>
+		</description>
+	</element>
+
+	<element name="Shadow Realm Treasure: Potions, Scrolls, and Wondrous Items" type="Rule" source="Book of Ebon Tides" id="ID_BET_RULE_SHADOW_REALM_TREASURE_POTIONS_SCROLLS_AND_WONDROUS_ITEMS">
+		<supports>DM Rule, Treasure</supports>
+		<description>
+			<p>Items marked * are from the core rules.</p>
+			<table><thead><tr><td>d20</td><td>Item</td></tr></thead><tr><td>1</td><td>Apparel (see that table)</td></tr><tr><td>2</td><td>Bag of beans *</td></tr><tr><td>3</td><td>Book of Ebon Tides</td></tr><tr><td>4</td><td>Collapsible mountain</td></tr><tr><td>5</td><td>Crown of infinite midnight</td></tr><tr><td>6</td><td>Deck of illusions *</td></tr><tr><td>7</td><td>Figurine of wondrous power (any) *</td></tr><tr><td>8</td><td>Illusion seed (see that table)</td></tr><tr><td>9</td><td>Hecate’s lantern</td></tr><tr><td>10</td><td>Instant door</td></tr><tr><td>11</td><td>Labyrinth rope</td></tr><tr><td>12</td><td>Memory philter (see that table)</td></tr><tr><td>13</td><td>Moonseeker’s lantern of safe returns</td></tr><tr><td>14</td><td>Pipes of haunting *</td></tr><tr><td>15</td><td>Shadow portal scroll</td></tr><tr><td>16</td><td>Unerring dowsing rod</td></tr><tr><td>17</td><td>Wine of the starry void</td></tr><tr><td>18</td><td>Wine of the summer court</td></tr><tr><td>19</td><td>Wine of the winter court</td></tr><tr><td>20</td><td>GM’s choice from this list</td></tr></table>
+			<p><i>Source: Book of Ebon Tides, p. 194</i></p>
+		</description>
+	</element>
+
+	<element name="Shadow Realm Treasure: Rings, Rods, Staves, and Wands" type="Rule" source="Book of Ebon Tides" id="ID_BET_RULE_SHADOW_REALM_TREASURE_RINGS_RODS_STAVES_AND_WANDS">
+		<supports>DM Rule, Treasure</supports>
+		<description>
+			<p>Items marked * are from the core rules.</p>
+			<table><thead><tr><td>d20</td><td>Item</td></tr></thead><tr><td>1</td><td>Ring of dancing</td></tr><tr><td>2</td><td>Ring of daylight</td></tr><tr><td>3</td><td>Ring of invisibility *</td></tr><tr><td>4</td><td>Ring of mind shielding *</td></tr><tr><td>5</td><td>Ring of shooting stars *</td></tr><tr><td>6</td><td>Ring of the ghouls</td></tr><tr><td>7</td><td>Ring of winter’s kiss</td></tr><tr><td>8</td><td>Rod of alertness *</td></tr><tr><td>9</td><td>Staff of charming *</td></tr><tr><td>10</td><td>Staff of frost *</td></tr><tr><td>11</td><td>Staff of swarming insects *</td></tr><tr><td>12</td><td>Staff of withering *</td></tr><tr><td>13</td><td>Staff of radiance</td></tr><tr><td>14</td><td>Staff of the void</td></tr><tr><td>15</td><td>Wand of binding *</td></tr><tr><td>16</td><td>Wand of fear *</td></tr><tr><td>17</td><td>Wand of shadows</td></tr><tr><td>18</td><td>Wand of tides</td></tr><tr><td>19</td><td>Wand of wonder *</td></tr><tr><td>20</td><td>GM’s choice from this list</td></tr></table>
+			<p><i>Source: Book of Ebon Tides, p. 195</i></p>
+		</description>
+	</element>
+
+	<element name="Shadow Realm Treasure: Weapons" type="Rule" source="Book of Ebon Tides" id="ID_BET_RULE_SHADOW_REALM_TREASURE_WEAPONS">
+		<supports>DM Rule, Treasure</supports>
+		<description>
+			<p>Items marked * are from the core rules.</p>
+			<table><thead><tr><td>d20</td><td>Item</td></tr></thead><tr><td>1</td><td>Blade of grass</td></tr><tr><td>2</td><td>Dagger of venom *</td></tr><tr><td>3</td><td>Dancing sword *</td></tr><tr><td>4</td><td>Fey blade</td></tr><tr><td>5</td><td>Frostglow weapon</td></tr><tr><td>6</td><td>Hecate’s dagger</td></tr><tr><td>7</td><td>Lunar lance</td></tr><tr><td>8</td><td>Mace of terror *</td></tr><tr><td>9</td><td>Mooncatcher’s net</td></tr><tr><td>10</td><td>Moonsteel weapon</td></tr><tr><td>11</td><td>Nine lives stealer *</td></tr><tr><td>12</td><td>Oathbow *</td></tr><tr><td>13</td><td>Quickstep weapon</td></tr><tr><td>14</td><td>Scepter weapon</td></tr><tr><td>15</td><td>Scimitar of speed *</td></tr><tr><td>16</td><td>Sword of sharpness *</td></tr><tr><td>17</td><td>Sword of wounding *</td></tr><tr><td>18</td><td>Vicious weapon *</td></tr><tr><td>19</td><td>Witchlight scimitar</td></tr><tr><td>20</td><td>GM’s choice from this list</td></tr></table>
+			<p><i>Source: Book of Ebon Tides, p. 195</i></p>
+		</description>
+	</element>
+
+	<element name="Lesser Umbral Items" type="Rule" source="Book of Ebon Tides" id="ID_BET_RULE_LESSER_UMBRAL_ITEMS">
+		<supports>DM Rule, Treasure</supports>
+		<description>
+			<p>Minor magic for show. Owning one or more of these gives +1 Status while visiting a fey court.</p>
+			<table><thead><tr><td>d20</td><td>Item</td></tr></thead><tr><td>1</td><td><b>Dancing shadow amulet.</b> Your shadow dances.</td></tr><tr><td>2</td><td><b>Shadow umbrella.</b> It floats near you and keeps off sun and rain.</td></tr><tr><td>3</td><td><b>Floating hat.</b> It hovers above your head and tips itself.</td></tr><tr><td>4</td><td><b>Animated goblet.</b> It flies, refills itself on command, and comes when called.</td></tr><tr><td>5</td><td><b>Animated cutlery.</b> It dances, rings for toasts, carves, and stirs.</td></tr><tr><td>6</td><td><b>Glittering shadow powder.</b> It adds green, blue, or purple sparkles to your shadow.</td></tr><tr><td>7</td><td><b>Glimmering hair comb.</b> Your hair shines like sunlight on water.</td></tr><tr><td>8</td><td><b>Flawless raiment.</b> Always clean, dry, and in fashion.</td></tr><tr><td>9</td><td><b>Purifying canteen.</b> Its water is free of shadow corruption.</td></tr><tr><td>10</td><td><b>Umbral incense.</b> For 15 minutes, a 5-foot radius is like dim light, even in sunlight.</td></tr><tr><td>11</td><td><b>Dawn alarm.</b> A stone glows and a songbird sings when the moons or sun rise.</td></tr><tr><td>12</td><td><b>Gilded shadow.</b> Your shadow is gold and silver. You have disadvantage on Dexterity (Stealth) checks.</td></tr><tr><td>13</td><td><b>Sunlight candle.</b> Sunlight in a 10-foot radius for 2 hours.</td></tr><tr><td>14</td><td><b>Phantasmal tapestry.</b> Its scene moves and watches the viewer.</td></tr><tr><td>15</td><td><b>Perfumed bath tent.</b> It unfolds into a 10-foot tent with a hot bath, and gives little shelter from weather.</td></tr><tr><td>16</td><td><b>Everblooming vase.</b> Flowers in it never fade.</td></tr><tr><td>17</td><td><b>Spider silk rope.</b> 50 feet, weighing ounces, with foot loops and an end that sticks like a grappling hook.</td></tr><tr><td>18</td><td><b>Watchful bat.</b> A small statue that watches for a person, creature, or event, then finds you and tells you.</td></tr><tr><td>19</td><td><b>Icy wind fan.</b> A cooling breeze.</td></tr><tr><td>20</td><td>GM’s choice from this list</td></tr></table>
+			<p><i>Source: Book of Ebon Tides, p. 211</i></p>
+		</description>
+	</element>
+
+	<element name="Greater Umbral Items" type="Rule" source="Book of Ebon Tides" id="ID_BET_RULE_GREATER_UMBRAL_ITEMS">
+		<supports>DM Rule, Treasure</supports>
+		<description>
+			<p>Magic for comfort and display. Owning one or more of these gives +1 Status while visiting a fey court.</p>
+			<table><thead><tr><td>d20</td><td>Item</td></tr></thead><tr><td>1</td><td><b>Moon helmet.</b> Transparent metal that doesn’t block sight.</td></tr><tr><td>2</td><td><b>Ebony scabbard.</b> Once per day, you can try to hide in plain sight.</td></tr><tr><td>3</td><td><b>Animated banner.</b> Shows your crest, alive and fierce.</td></tr><tr><td>4</td><td><b>Umbral palanquin.</b> Unseen bearers carry one seated person.</td></tr><tr><td>5</td><td><b>Ephemeral tent.</b> Appears with a brazier, two beds, and a laid table. It gives limited shelter, and bad weather may shred it.</td></tr><tr><td>6</td><td><b>Shadow reins.</b> Advantage on Wisdom (Animal Handling) checks with the mount wearing them.</td></tr><tr><td>7</td><td><b>Mooncatcher’s delight.</b> Moonlight always finds you, so you never stand in darkness.</td></tr><tr><td>8</td><td><b>Phantasmal feast.</b> A tablecloth that provides food for two.</td></tr><tr><td>9</td><td><b>Dog shadow.</b> Your shadow barks when creatures approach. You can’t be surprised.</td></tr><tr><td>10</td><td><b>Sunlight lantern.</b> Sunlight for 30 feet and dim light for 30 more, for 6 hours on enchanted oil. It can be damped to 5 feet.</td></tr><tr><td>11</td><td><b>Umbral hunting hounds.</b> Two hounds come when called. You have advantage on Wisdom (Survival) checks to follow a trail by scent.</td></tr><tr><td>12</td><td><b>Shadow fanfare.</b> Silver trumpets announce you in every room.</td></tr><tr><td>13</td><td><b>Spider silk boat.</b> A handkerchief that unfolds into a two-person rowboat.</td></tr><tr><td>14</td><td><b>Ghost jar.</b> Holds one ghost that answers a question. A second on the same day needs a DC 14 Charisma (Persuasion) check, or it leaves.</td></tr><tr><td>15</td><td><b>Whispering pebble.</b> It sounds like talk in an empty room, and falls silent if addressed.</td></tr><tr><td>16</td><td><b>Illusory tower.</b> Transparent stairs and a platform 50 feet up, with no cover.</td></tr><tr><td>17</td><td><b>Evergroomed kit.</b> 1 minute leaves you spotless and styled.</td></tr><tr><td>18</td><td><b>Feline ring.</b> An illusory kitten plays nearby, and vanishes if approached.</td></tr><tr><td>19</td><td><b>Spectral kestrel.</b> It follows simple commands and has advantage on Wisdom (Perception) checks.</td></tr><tr><td>20</td><td>GM’s choice from this list</td></tr></table>
+			<p><i>Source: Book of Ebon Tides, p. 212</i></p>
+		</description>
+	</element>
+
+	<element name="Gifts and Glamours of the Fey" type="Rule" source="Book of Ebon Tides" id="ID_BET_RULE_GIFTS_AND_GLAMOURS_OF_THE_FEY">
+		<supports>DM Rule, Reward</supports>
+		<description>
+			<p>Charms a fey lord or lady can grant, and take back. These have game effects:</p>
+			<ul><li><b>Deep eyes like pools.</b> With an Insight check, you can catch the eyes of any creature within 30 feet.</li><li><b>Entrancing voice.</b> With a Performance check, you can draw the attention of creatures within 30 feet.</li><li><b>Elegant speech.</b> You have advantage on Persuasion checks when you first meet a creature that shares a language with you.</li><li><b>Swift rider.</b> When your mount Dashes, add your speed to its own.</li><li><b>Follow me.</b> A creature you beckon often follows. If an arcanist counters this or a powerful fey resists, you may be drawn toward it instead.</li></ul>
+			<p>Others are for show: a scent of lemons and roses, clothes with living flowers, a cloud of flattering lights, a gift for exact sketches, a kiss that is always remembered fondly, or a dance that stops a party.</p>
+			<p><i>Source: Book of Ebon Tides, p. 214</i></p>
+		</description>
+	</element>
+
+	<element name="Mounts of the Shadow Realm" type="Rule" source="Book of Ebon Tides" id="ID_BET_RULE_MOUNTS_OF_THE_SHADOW_REALM">
+		<supports>DM Rule, Travel</supports>
+		<description>
+			<p>Large, unless noted.</p>
+			<table><thead><tr><td>d12</td><td>Mount</td><td>Speed</td><td>Notes</td></tr></thead><tr><td>1</td><td>Lesser unicorn</td><td>50 ft.</td><td>In moonlight, teleports 60 feet as an action</td></tr><tr><td>2</td><td>Valravn (wolf with a raven’s head and wings)</td><td>50 ft., fly 50 ft.</td><td></td></tr><tr><td>3</td><td>Horned frog</td><td>40 ft., swim 40 ft.</td><td>Long jump 30 feet, high jump 20</td></tr><tr><td>4</td><td>Racing snail</td><td>50 ft., climb 50 ft.</td><td>Climbs ceilings with no check</td></tr><tr><td>5</td><td>Giant white rook</td><td>10 ft., fly 60 ft.</td><td>Follows simple instructions and mimics up to six words</td></tr><tr><td>6</td><td>Sylvan hare (Medium)</td><td>40 ft.</td><td>Long jump 30 feet, high jump 20. Advantage on Perception checks by sound</td></tr><tr><td>7</td><td>Aquileona (winged lion)</td><td>50 ft., fly 50 ft.</td><td></td></tr><tr><td>8</td><td>Marbled widow (spider)</td><td>40 ft.</td><td>Climbs ceilings with no check. Advantage on Stealth checks. Venom: DC 15 Constitution save or paralyzed for 1 minute</td></tr><tr><td>9</td><td>Onyx moa (Medium)</td><td>60 ft.</td><td></td></tr><tr><td>10</td><td>Reitenhund (hound)</td><td>60 ft.</td><td>Advantage on Survival checks to track</td></tr><tr><td>11</td><td>Kalong (bat)</td><td>10 ft., fly 60 ft.</td><td>Blindsight 60 feet</td></tr><tr><td>12</td><td>GM’s choice from this list</td><td></td><td></td></tr></table>
+			<p><i>Source: Book of Ebon Tides, p. 219</i></p>
+		</description>
+	</element>
+
+	<element name="Tricks of Gnomes and Shadow Goblins" type="Rule" source="Book of Ebon Tides" id="ID_BET_RULE_TRICKS_OF_GNOMES_AND_SHADOW_GOBLINS">
+		<supports>DM Rule, Trap</supports>
+		<description>
+			<p>Two of these pranks have game effects:</p>
+			<ul><li><b>Frosty frown.</b> Your face is stuck in a scowl for at least 1 hour. A DC 11 Constitution save prevents this.</li><li><b>Sliding carpet.</b> Invisible grease. Stepping on it takes a DC 14 Dexterity save or you fall prone, with 1d6 falling damage on a staircase.</li></ul>
+			<p><i>Source: Book of Ebon Tides, p. 213</i></p>
+		</description>
+	</element>
+
+	<element name="Shadow Realm Encounters: Forests, CR 1–4" type="Rule" source="Book of Ebon Tides" id="ID_BET_RULE_SHADOW_REALM_ENCOUNTERS_FORESTS_CR_1_4">
+		<supports>DM Rule, Encounter</supports>
+		<description>
+			<p>Sources: † <i>Tome of Beasts</i>, ‡ <i>Tome of Beasts 2</i>, § <i>Creature Codex</i>. Unmarked creatures are in this book or the core rules.</p>
+			<table><thead><tr><td>d12</td><td>Encounter</td></tr></thead><tr><td>1</td><td>Two cobbleswarms † pose as the floor of a ruined stone palace.</td></tr><tr><td>2</td><td>A death butterfly swarm † covers a corpse in a clearing, and attacks if the bodies are disturbed.</td></tr><tr><td>3</td><td>A lunarchidna ‡ waits above a sable elf it has bound to a tree.</td></tr><tr><td>4</td><td>Eight shadow fey forest hunters † share their fire with polite travelers, and warn of lycanthropes.</td></tr><tr><td>5</td><td>A far darrig † on a giant elk orders the party to turn back, and attacks if they don’t.</td></tr><tr><td>6</td><td>An enchanted snail asks (to the highest passive Perception) to be put on a high branch. Helping it gives the benefits of <i>bless</i> for 24 hours, and harming it the penalty of <i>bane</i>.</td></tr><tr><td>7</td><td>A grove full of traps set by moss lurkers †.</td></tr><tr><td>8</td><td>A veteran begs for help against a vengeful pombero †.</td></tr><tr><td>9</td><td>A lone gloomflower § stands in a moonlit clearing.</td></tr><tr><td>10</td><td>A shadow blight § poses beside a dead tree.</td></tr><tr><td>11</td><td>A spawn of Chernobog §, an antlered bear, attacks.</td></tr><tr><td>12</td><td>A wolpertinger § leads those who follow to their destination in half the time. It flees if attacked.</td></tr></table>
+			<p><i>Source: Book of Ebon Tides, p. 223</i></p>
+		</description>
+	</element>
+
+	<element name="Shadow Realm Encounters: Forests, CR 5–9" type="Rule" source="Book of Ebon Tides" id="ID_BET_RULE_SHADOW_REALM_ENCOUNTERS_FORESTS_CR_5_9">
+		<supports>DM Rule, Encounter</supports>
+		<description>
+			<p>Sources: † <i>Tome of Beasts</i>, ‡ <i>Tome of Beasts 2</i>, § <i>Creature Codex</i>. Unmarked creatures are in this book or the core rules.</p>
+			<table><thead><tr><td>d12</td><td>Encounter</td></tr></thead><tr><td>1</td><td>Three deathwisps † mistake the party for the adventurers who murdered them.</td></tr><tr><td>2</td><td>A bearfolk druid offers shelter or information for help hunting a shadow-corrupted beast.</td></tr><tr><td>3</td><td>A keeper of hounds sets two hounds of the night † on the party for training.</td></tr><tr><td>4</td><td>Two birch sirens flank the party.</td></tr><tr><td>5</td><td>A gnarljak † poses as the trap around a dead bear.</td></tr><tr><td>6</td><td>Four owl harpies † sing hymns to a demon lord in a black chapel.</td></tr><tr><td>7</td><td>Two malphas † assassins ambush the party on a fey lord’s orders.</td></tr><tr><td>8</td><td>Black webbing fills the path. A DC 18 Wisdom (Survival) check shows it isn’t a spider’s, and 23 or higher that it is a somberweave’s ‡.</td></tr><tr><td>9</td><td>A chuhaister § carries a shadow fey in the cage on its head.</td></tr><tr><td>10</td><td>A goliath longlegs § waits above a pile of belongings and attacks with its webs.</td></tr><tr><td>11</td><td>An alseid grovekeeper † and three alseid † demand to know why the party is there.</td></tr><tr><td>12</td><td>Three mylings † ask for help to find rest, then try to drag the party underground.</td></tr></table>
+			<p><i>Source: Book of Ebon Tides, p. 224</i></p>
+		</description>
+	</element>
+
+	<element name="Shadow Realm Encounters: Forests, CR 10+" type="Rule" source="Book of Ebon Tides" id="ID_BET_RULE_SHADOW_REALM_ENCOUNTERS_FORESTS_CR_10">
+		<supports>DM Rule, Encounter</supports>
+		<description>
+			<p>Sources: † <i>Tome of Beasts</i>, ‡ <i>Tome of Beasts 2</i>, § <i>Creature Codex</i>. Unmarked creatures are in this book or the core rules.</p>
+			<table><thead><tr><td>d12</td><td>Encounter</td></tr></thead><tr><td>1</td><td>Five druids perform an evil ritual for a lunar devil †. Killing it frees them.</td></tr><tr><td>2</td><td>A berstuc † posing as a treant flees two shadow-corrupted treants, begs for help, and turns on its rescuers.</td></tr><tr><td>3</td><td>The Lord of the Hunt † passes. Each humanoid that hears his horn must succeed on a DC 15 Charisma save or follow him through the night.</td></tr><tr><td>4</td><td>A mavka † is burning the forest, and gives the party one chance to walk away.</td></tr><tr><td>5</td><td>The ground splits. A DC 18 Strength (Athletics) check outruns the fissure, or the character falls 100 feet.</td></tr><tr><td>6</td><td>A garden party of shadow fey and gnome nobles, hosted by the Mistress of Midnight Teeth †.</td></tr><tr><td>7</td><td>Overgrown statues look just like the characters.</td></tr><tr><td>8</td><td>Hundreds of chimes made of humanoid teeth hang from the branches.</td></tr><tr><td>9</td><td>An ancient mandriano § and three mandriano § haunt a burial ground. The ancient one raises a corpse when a character dies or it drops to 25 hit points.</td></tr><tr><td>10</td><td>A bearfolk chieftain § and four bearfolk † chase three umbral vampires †, and reward help.</td></tr><tr><td>11</td><td>A ravenfolk doom croaker † and two ravenfolk warriors † ask to share the road and a fire.</td></tr><tr><td>12</td><td>A swarm of nyctli ‡ spies on the party for its mistress, and attacks if spotted.</td></tr></table>
+			<p><i>Source: Book of Ebon Tides, p. 225</i></p>
+		</description>
+	</element>
+
+	<element name="Shadow Realm Encounters: Marshes and Rivers, CR 1–4" type="Rule" source="Book of Ebon Tides" id="ID_BET_RULE_SHADOW_REALM_ENCOUNTERS_MARSHES_AND_RIVERS_CR_1_4">
+		<supports>DM Rule, Encounter</supports>
+		<description>
+			<p>Sources: † <i>Tome of Beasts</i>, ‡ <i>Tome of Beasts 2</i>, § <i>Creature Codex</i>. Unmarked creatures are in this book or the core rules.</p>
+			<table><thead><tr><td>d12</td><td>Encounter</td></tr></thead><tr><td>1</td><td>Three shadow fey bandits offer a costly ferry crossing, and attack if refused.</td></tr><tr><td>2</td><td>A river spirit blocks a bridge until someone beats it in single combat.</td></tr><tr><td>3</td><td>Three stryx † ask odd questions for the Moonlit King, then fly off.</td></tr><tr><td>4</td><td>Two swarms of ravens follow the party (highest passive Perception notices). Harming them brings a keeper of ravens.</td></tr><tr><td>5</td><td>A jealous noble sends a sluagh swarm † after a character.</td></tr><tr><td>6</td><td>A friendly witchlight † leads the party safely to its destination.</td></tr><tr><td>7</td><td>A woe siphon ‡ stalks the party, causing small misfortunes until it is strong enough to attack or is noticed.</td></tr><tr><td>8</td><td>A green hag poses as a lost traveler, with four nyctli ‡ in hiding.</td></tr><tr><td>9</td><td>Three shadow skeletons § lie in wait by the water.</td></tr><tr><td>10</td><td>A lou carcolh § has its tongues spread in a 60-foot radius: DC 13 Dexterity save or restrained. It attacks if all avoid them.</td></tr><tr><td>11</td><td>A glass gator † waits at the water’s edge.</td></tr><tr><td>12</td><td>Three miremals † offer to guide the party, lead them astray, and attack.</td></tr></table>
+			<p><i>Source: Book of Ebon Tides, p. 226</i></p>
+		</description>
+	</element>
+
+	<element name="Shadow Realm Encounters: Marshes and Rivers, CR 5–9" type="Rule" source="Book of Ebon Tides" id="ID_BET_RULE_SHADOW_REALM_ENCOUNTERS_MARSHES_AND_RIVERS_CR_5_9">
+		<supports>DM Rule, Encounter</supports>
+		<description>
+			<p>Sources: † <i>Tome of Beasts</i>, ‡ <i>Tome of Beasts 2</i>, § <i>Creature Codex</i>. Unmarked creatures are in this book or the core rules.</p>
+			<table><thead><tr><td>d12</td><td>Encounter</td></tr></thead><tr><td>1</td><td>A dwarf with no memory is the latest victim of a memory thief.</td></tr><tr><td>2</td><td>A moon nymph § steps from the trees, smiles, and attacks.</td></tr><tr><td>3</td><td>A shadow fey enchantress †, banished from court, wants help to win back her place.</td></tr><tr><td>4</td><td>Stones spell out “Behind You,” and the shadow beast † that laid them attacks.</td></tr><tr><td>5</td><td>Three redcaps † spring from the reeds. Characters who fail a DC 15 Wisdom (Perception) check are surprised.</td></tr><tr><td>6</td><td>A faceless wanderer ‡ roots in the mud, and attacks if it notices anyone.</td></tr><tr><td>7</td><td>A crystalline monolith ‡ bears a prophecy in Void Speech.</td></tr><tr><td>8</td><td>A feast on flat rocks is the poisonous trap of a swamp lily ‡.</td></tr><tr><td>9</td><td>A shadow river lord § rises with a freshly reaped soul.</td></tr><tr><td>10</td><td>The only clear water in the marsh is a wandering pond.</td></tr><tr><td>11</td><td>A foxfire ooze § creeps up amid distant ghostlights.</td></tr><tr><td>12</td><td>An elder shadow drake † defends half-sunken ruins.</td></tr></table>
+			<p><i>Source: Book of Ebon Tides, p. 227</i></p>
+		</description>
+	</element>
+
+	<element name="Shadow Realm Encounters: Plains, Hills, and Mountains, CR 1–4" type="Rule" source="Book of Ebon Tides" id="ID_BET_RULE_SHADOW_REALM_ENCOUNTERS_PLAINS_HILLS_AND_MOUNTAINS_CR_1_4">
+		<supports>DM Rule, Encounter</supports>
+		<description>
+			<p>Sources: † <i>Tome of Beasts</i>, ‡ <i>Tome of Beasts 2</i>, § <i>Creature Codex</i>. Unmarked creatures are in this book or the core rules.</p>
+			<table><thead><tr><td>d12</td><td>Encounter</td></tr></thead><tr><td>1</td><td>A domovoi † demands something valuable as a fine for trespass.</td></tr><tr><td>2</td><td>An irate molefolk pops up to complain about the noise.</td></tr><tr><td>3</td><td>Two darakhul † are hunting for fresh meat.</td></tr><tr><td>4</td><td>An escaped shadhavar † hopes the party will help it to safety.</td></tr><tr><td>5</td><td>A shiny rock lies in a stone circle, on a carnivorous sod ‡.</td></tr><tr><td>6</td><td>A dancing foliage ‡ tends a lost monastery garden.</td></tr><tr><td>7</td><td>An orphan of the black ‡ throws marbles and wants to play.</td></tr><tr><td>8</td><td>Two shadow fey forest hunters † run from an overshadow ‡.</td></tr><tr><td>9</td><td>A dark father § follows at a distance, and fights only if attacked.</td></tr><tr><td>10</td><td>Six bucca † attack from a cave.</td></tr><tr><td>11</td><td>A silent, cloaked mindrot thrall † walks up and breathes acid.</td></tr><tr><td>12</td><td>A skitterhaunt † drives the shell of a giant beetle.</td></tr></table>
+			<p><i>Source: Book of Ebon Tides, p. 228</i></p>
+		</description>
+	</element>
+
+	<element name="Shadow Realm Encounters: Plains, Hills, and Mountains, CR 5–9" type="Rule" source="Book of Ebon Tides" id="ID_BET_RULE_SHADOW_REALM_ENCOUNTERS_PLAINS_HILLS_AND_MOUNTAINS_CR_5_9">
+		<supports>DM Rule, Encounter</supports>
+		<description>
+			<p>Sources: † <i>Tome of Beasts</i>, ‡ <i>Tome of Beasts 2</i>, § <i>Creature Codex</i>. Unmarked creatures are in this book or the core rules.</p>
+			<table><thead><tr><td>d12</td><td>Encounter</td></tr></thead><tr><td>1</td><td>Two gnomish distillers fight outside their burning laboratory.</td></tr><tr><td>2</td><td>A bored knight of shadows wants someone to torment.</td></tr><tr><td>3</td><td>A rose golem guarding an estate has put passersby to sleep.</td></tr><tr><td>4</td><td>Thirteen satyrs offer wine and food, then mean to rob and kill careless guests.</td></tr><tr><td>5</td><td>Two iron ghouls † are hunting.</td></tr><tr><td>6</td><td>A smashed gate. A DC 15 Intelligence (Arcana) check shows it was a portal to the mortal world, broken by something immensely strong.</td></tr><tr><td>7</td><td>Two umbral vampires † attack with a hiss.</td></tr><tr><td>8</td><td>A darakhul captain ‡ and his band force enslaved commoners to dig out a cavern.</td></tr><tr><td>9</td><td>A shadow fey knight of the road § on a lou carcolh § demands payment, and attacks if refused.</td></tr><tr><td>10</td><td>A moon drake § flies over, and is lost from sight at an ancient stone circle.</td></tr><tr><td>11</td><td>Six escaped flesh reavers § close in on sight.</td></tr><tr><td>12</td><td>A corrupting ooze † slides through the grass.</td></tr></table>
+			<p><i>Source: Book of Ebon Tides, p. 229</i></p>
+		</description>
+	</element>
+
+	<element name="Shadow Realm Encounters: Road, CR 1–4" type="Rule" source="Book of Ebon Tides" id="ID_BET_RULE_SHADOW_REALM_ENCOUNTERS_ROAD_CR_1_4">
+		<supports>DM Rule, Encounter</supports>
+		<description>
+			<p>Sources: † <i>Tome of Beasts</i>, ‡ <i>Tome of Beasts 2</i>, § <i>Creature Codex</i>. Unmarked creatures are in this book or the core rules.</p>
+			<table><thead><tr><td>d12</td><td>Encounter</td></tr></thead><tr><td>1</td><td>A bearfolk thunderstomper leads settlers to the Moonlit Glades, and invites the party along.</td></tr><tr><td>2</td><td>A moonshadow catcher and three shadow goblins § ambush the party to sell them as test subjects.</td></tr><tr><td>3</td><td>Two shadow goblin chieftains fight before a crowd. The loser offers a fortune for help, and four shadow goblins § back the winner.</td></tr><tr><td>4</td><td>A sable elf hierophant and two sable elves invite a character to her patron’s mansion.</td></tr><tr><td>5</td><td>Two shadow fey duelists † and a shadow fey guardian † waylay travelers.</td></tr><tr><td>6</td><td>Dried blood leads to a torn, overturned cart with no owners in sight.</td></tr><tr><td>7</td><td>A ravenfolk † in black asks for a song, whispers, “That’s not the one,” and pays the singer.</td></tr><tr><td>8</td><td>An exiled scrofin ‡ shares a bottle and his troubles.</td></tr><tr><td>9</td><td>A shrieking great mandrake § attacks anything within 10 feet, beside an unconscious young shadow fey.</td></tr><tr><td>10</td><td>A drunken dhampir § wants help to find a lost signet ring.</td></tr><tr><td>11</td><td>An inkling § hides in an abandoned book, and will eat the ink of other books in the same bag.</td></tr><tr><td>12</td><td>A lantern dragonette † that lost its master asks for candles to eat, and travels with those who feed it.</td></tr></table>
+			<p><i>Source: Book of Ebon Tides, p. 230</i></p>
+		</description>
+	</element>
+
+	<element name="Shadow Realm Encounters: Road, CR 5–9" type="Rule" source="Book of Ebon Tides" id="ID_BET_RULE_SHADOW_REALM_ENCOUNTERS_ROAD_CR_5_9">
+		<supports>DM Rule, Encounter</supports>
+		<description>
+			<p>Sources: † <i>Tome of Beasts</i>, ‡ <i>Tome of Beasts 2</i>, § <i>Creature Codex</i>. Unmarked creatures are in this book or the core rules.</p>
+			<table><thead><tr><td>d12</td><td>Encounter</td></tr></thead><tr><td>1</td><td>A monolith champion † paces before a shrine.</td></tr><tr><td>2</td><td>A fardorocha ‡ brings an invitation to a fey estate.</td></tr><tr><td>3</td><td>A fey revenant ‡ has leave to hunt humanoids as a birthday gift, and starts with the party.</td></tr><tr><td>4</td><td>A jack of strings ‡ makes a young man beat himself before a horrified crowd.</td></tr><tr><td>5</td><td>Two lunarians ‡ in a dark carriage seek an umbral tailor to cure their curse.</td></tr><tr><td>6</td><td>A thornheart guardian ‡ has blocked the road with a wall of thorns.</td></tr><tr><td>7</td><td>An empty guardhouse has a wall that is a walled horror ‡, which attacks sleepers.</td></tr><tr><td>8</td><td>Two knights of shadows ride to destroy three werynax ‡. Helping wins favor with the courts.</td></tr><tr><td>9</td><td>A karakura § uses its Shroud of Darkness on the last in line. On a failed save, the character is held in an invulnerable cocoon of shadow until it ends.</td></tr><tr><td>10</td><td>A mirror hag †, posing as an elderly fey, curses the character with the highest Charisma.</td></tr><tr><td>11</td><td>A sad dog is a hulking whelp † looking for friends. Cruelty makes it grow and attack.</td></tr><tr><td>12</td><td>An evicted kikimora † asks for help to find a new home to plague.</td></tr></table>
+			<p><i>Source: Book of Ebon Tides, p. 231</i></p>
+		</description>
+	</element>
+
+	<element name="Shadow Realm Encounters: Road, CR 10+" type="Rule" source="Book of Ebon Tides" id="ID_BET_RULE_SHADOW_REALM_ENCOUNTERS_ROAD_CR_10">
+		<supports>DM Rule, Encounter</supports>
+		<description>
+			<p>Sources: † <i>Tome of Beasts</i>, ‡ <i>Tome of Beasts 2</i>, § <i>Creature Codex</i>. Unmarked creatures are in this book or the core rules.</p>
+			<table><thead><tr><td>d12</td><td>Encounter</td></tr></thead><tr><td>1</td><td>An irate shadow giant ‡ phases into view, wanting a fight.</td></tr><tr><td>2</td><td>An incarnate gloom ‡ has emptied a village.</td></tr><tr><td>3</td><td>A disguised luck leech ‡ offers a game of chance, and attacks and robs the winner if it starts to lose.</td></tr><tr><td>4</td><td>A gleaming repository ‡ invites the party to dine with its master, a psychic vampire ‡.</td></tr><tr><td>5</td><td>Deep gnomes need help to mend a steam golem †, a gift for the Queen of Night and Magic.</td></tr><tr><td>6</td><td>A hungry gug † chases four darakhul.</td></tr><tr><td>7</td><td>A burned village is an illusory haunt, and its heap of bodies a corpse mound †.</td></tr><tr><td>8</td><td>A radiant lord falls from the sky and asks about sites for an observatory.</td></tr><tr><td>9</td><td>A vampire patrician § and three vampire spawn stop for polite talk, and attack only if attacked.</td></tr><tr><td>10</td><td>A robbed shadow fey ambassador § and her dream squire § demand that the party chase three shadow fey knights of the road §.</td></tr><tr><td>11</td><td>A dullahan † rides down everyone in its way.</td></tr><tr><td>12</td><td>A fear smith † and a shadow fey guardian † confront the party.</td></tr></table>
+			<p><i>Source: Book of Ebon Tides, p. 232</i></p>
+		</description>
+	</element>
+
+	<element name="Shadow Realm Creatures: Forests" type="Rule" source="Book of Ebon Tides" id="ID_BET_RULE_SHADOW_REALM_CREATURES_FORESTS">
+		<supports>DM Rule, Habitat</supports>
+		<description>
+			<p>Sources: † <i>Tome of Beasts</i>, ‡ <i>Tome of Beasts 2</i>, § <i>Creature Codex</i>. Unmarked creatures are in this book or the core rules.</p>
+			<table><thead><tr><td>CR</td><td>Creatures</td></tr></thead><tr><td>0</td><td>Awakened Shrub, Badger, Commoner, Deer, Owl</td></tr><tr><td>1/8</td><td>Bandit, Giant Weasel, Kobold, Leonino §, Mastiff, Poisonous Snake, Stirge, Stryx †</td></tr><tr><td>1/4</td><td>Blink Dog, Boar, Elk, Erina Scrounger †, Forest Falcon ‡, Giant Badger, Giant Bat, Giant Owl, Giant Poisonous Snake, Giant Wolf Spider, Goblin, Grove Bear ‡, Nyctli ‡, Pixie, Pseudodragon, Shadow Fey (Elves) †, Sootwing Giant Moth §, Sprite, Suturefly †, Swarm of Ravens, Treacle †, Witchlight †, Wolf, Wolpertinger §</td></tr><tr><td>1/2</td><td>Alseid †, Black Bear, Foxin §, Giant Wasp, Hobgoblin, Lantern Dragonette †, Ravenfolk Scout †, Sable Elf, Satyr, Swarm of Insects, Woodwose §, Worg</td></tr><tr><td>1</td><td>Albino Death Weasel §, Brown Bear, Bugbear, Bulbous Violet ‡, Carbuncle §, Child of the Briar †, Crimson Drake †, Dire Wolf, Dogmole †, Dryad, Erina Defender †, Giant Spider, Giant Toad, Harpy, Leshy †, Molefolk, Moss Lurker †, Serpentine Lamia §, Shadow Blight §, Shadow Fey Bandit, Shockwing Giant Moth §, Wirbeln Fungi §</td></tr><tr><td>2</td><td>Ankheg, Awakened Tree, Bandit Captain, Cave Bear, Centaur, Ettercap, Forest Drake §, Giant Boar, Giant Elk, Giant Vampire Bat §, Green Dragon Wyrmling, Grick, Lunarchidna, Lesser ‡, Ogre, Pegasus, Rageipede §, Shadhavar †, Shadow Goblin Chieftain, Shadow Skeleton §, Swarm of Poisonous Snakes, Wererat (Lycanthrope), White Stag §, Will-o’-wisp, Wind Weasel §</td></tr><tr><td>3</td><td>Alseid Grovekeeper †, Amphiptere †, Bagiennik †, Basilisk, Bearfolk †, Duskthorn Dryad †, Fang of the Great Wolf (Worg) §, Far Darrig †, Giant Albino Bat §, Goat-Man †, Gold Dragon Wyrmling, Green Hag, Korrigan §, Millitaur †, Moonshadow Catcher, Owlbear, Peluda Drake §, Phase Spider, Pombero †, Prismatic Beetle Swarm †, Ravenfolk Warrior †, Veteran, Vine Golem ‡, Werewolf (Lycanthrope)</td></tr><tr><td>4</td><td>Amber Ooze ‡, Azeban §, Bearfolk Ley Walker, Dancing Foliage ‡, Death Butterfly Swarm †, Deathcap Myconid †, Domovoi †, Forest Marauder †, Lunarchidna, Greater ‡, Overshadow ‡, Sap Demon †, Wereboar (Lycanthrope)</td></tr><tr><td>5</td><td>Asanbosam †, Centaur Chieftain §, Gorgon, Lindwurm †, Mandriano §, Moon Drake §, Owl Harpy †, Quickstep §, Ravenala †, Ravenfolk Doom Croaker †, Razorleaf §, Revenant, Sable Elf Hierophant, Serpentine Lamia Matriarch §, Shadow Fey Forest Hunter (Elves) †, Shambling Mound, Troll, Unicorn, Vila †, Werebear (Lycanthrope), Xiphus §, Zmey Headling †</td></tr><tr><td>6</td><td>Bearfolk Druid, Bloom Hydra ‡, Child of Yggdrasil §, Death Butterfly Swarm, Greater †, Green Knight of the Woods §, Gulon §, Likho †, Piasa §, Redcap †, Transcendent Lunarchidna ‡, Weeping Treant †, Wolf Spirit Swarm †</td></tr><tr><td>7</td><td>Chuhaister §, Goliath Longlegs §, Shadow Beast †, Shadow Drake, Elder †, Shadow Fey Enchantress (Elves) †, Ulnorya ‡</td></tr><tr><td>8</td><td>Arborcyte §, Dragonleaf Tree †, Green Dragon, Young, Mandriano, Ancient §, Savager †, Vines of Nemthyr §</td></tr><tr><td>9</td><td>Bukavac †, Flame-Scourged Scion §, Ghostwalk Spider †, Knight of Shadows, Kulmking §, Shadow Fey Ambassador (Elves) §, Shadow River Lord §, Treant, Wickerman §, Wraith Bear ‡</td></tr><tr><td>10</td><td>Birch Siren, Chameleon Hydra ‡, Colláis ‡, Foxfire Ooze §, Gold Dragon, Young, Nyctli Swarm ‡</td></tr><tr><td>11</td><td>Ychen Bannog †</td></tr><tr><td>12</td><td>Derendian Moth Abomination ‡, Bear King (Fey Lord) †, Reynard (Fey Lord) §, Horned Serpent §</td></tr><tr><td>14</td><td>Zmey †</td></tr><tr><td>15</td><td>Green Dragon, Adult</td></tr><tr><td>16</td><td>Berchta (Fey Lady) §</td></tr></table>
+			<p><i>Source: Book of Ebon Tides, p. 233</i></p>
+		</description>
+	</element>
+
+	<element name="Shadow Realm Creatures: Grasslands and Plains" type="Rule" source="Book of Ebon Tides" id="ID_BET_RULE_SHADOW_REALM_CREATURES_GRASSLANDS_AND_PLAINS">
+		<supports>DM Rule, Habitat</supports>
+		<description>
+			<p>Sources: † <i>Tome of Beasts</i>, ‡ <i>Tome of Beasts 2</i>, § <i>Creature Codex</i>. Unmarked creatures are in this book or the core rules.</p>
+			<table><thead><tr><td>CR</td><td>Creatures</td></tr></thead><tr><td>0</td><td>Commoner, Deer, Eagle, Goat, Vulture</td></tr><tr><td>1/8</td><td>Flying Snake, Giant Weasel, Kobold, Poisonous Snake, Pony, Stirge</td></tr><tr><td>1/4</td><td>Alliumite §, Boar, Elk, Erina Scrounger †, Giant Poisonous Snake, Giant Wolf Spider, Goblin, Riding Horse, Sable Elf, Shadow Fey (Elves) †, Sootwing Giant Moth §, Witchlight †, Wolf</td></tr><tr><td>1/2</td><td>Burrowling †, Cockatrice, Giant Goat, Giant Wasp, Hobgoblin, Swarm of Insects, Worg</td></tr><tr><td>1</td><td>Bugbear, Erina Defender †, Giant Eagle, Giant Vulture, Goblin Boss, Hippogriff, Scarecrow, Shockwing Giant Moth §, Wind Dragon Wyrmling †</td></tr><tr><td>2</td><td>Ankheg, Centaur, Eala †, Giant Boar, Giant Elk, Giant Vampire Bat §, Griffon, Ogre, Pegasus, Roggenwolf §, Shadhavar §, Shadow Goblin Chieftain</td></tr><tr><td>3</td><td>Darakhul (Ghoul) †, Fang of the Great Wolf (Worg) §, Far Darrig †, Ghost Boar §, Giant Albino Bat §, Manticore, Phase Spider, Veteran</td></tr><tr><td>4</td><td>Death Butterfly Swarm †, Frostveil †, Mammoth, Mngwa †, Overshadow ‡, Serpopard †, Tusked Skyfish †, Wereboar (Lycanthrope)</td></tr><tr><td>5</td><td>Bulette, Centaur Chieftain §, Gorgon, Hound of the Night †, Sleipnir §, Three-Headed Cobra §, Tusked Crimson Ogre §, Vapor Lynx †, Wandering Pond</td></tr><tr><td>6</td><td>Bearfolk Druid, Chimera, Cyclops, Death Butterfly Swarm, Greater †, Dracotaur §, Ghost Boar, Elder §, Werynax ‡, Wind Dragon, Young †, Wolf Spirit Swarm †, Zouyu ‡</td></tr><tr><td>7</td><td>Giant Sloth §</td></tr><tr><td>8</td><td>Arborcyte §, Degenerate Titan †, Neophron Demon §, Oliphaunt §, Savager †, Vines of Nemthyr §</td></tr><tr><td>9</td><td>Fulminar §, Kulmking §</td></tr><tr><td>10</td><td>Foxfire Ooze §, Gold Dragon, Young</td></tr><tr><td>12</td><td>Horned Serpent §</td></tr><tr><td>13</td><td>Bonespitter ‡, Noth-Norren ‡</td></tr><tr><td>17</td><td>Gold Dragon, Adult, Wind Dragon, Adult †</td></tr><tr><td>20+</td><td>Jotun Giant †</td></tr></table>
+			<p><i>Source: Book of Ebon Tides, p. 235</i></p>
+		</description>
+	</element>
+
+	<element name="Shadow Realm Creatures: Hills and Mountains" type="Rule" source="Book of Ebon Tides" id="ID_BET_RULE_SHADOW_REALM_CREATURES_HILLS_AND_MOUNTAINS">
+		<supports>DM Rule, Habitat</supports>
+		<description>
+			<p>Sources: † <i>Tome of Beasts</i>, ‡ <i>Tome of Beasts 2</i>, § <i>Creature Codex</i>. Unmarked creatures are in this book or the core rules.</p>
+			<table><thead><tr><td>CR</td><td>Creatures</td></tr></thead><tr><td>0</td><td>Eagle, Goat, Raven, Vulture</td></tr><tr><td>1/8</td><td>Bandit, Blood Hawk, Giant Moth §, Giant Weasel, Guard, Mule, Shroud †, Stirge</td></tr><tr><td>1/4</td><td>Azza Gremlin †, Boar, Elk, Erina Scrounger †, Giant Owl, Giant Wolf Spider, Goblin, Living Shade §, Panther, Pseudodragon, Shadow Fey (Elves) †, Skull Lantern §, Snow Cat §, Sootwing Giant Moth §, Swarm of Bats, Swarm of Ravens, Witchlight †, Wolf</td></tr><tr><td>1/2</td><td>Alkonost §, Bucca †, Fraughashar †, Giant Goat, Hobgoblin, Orc, Ravenfolk Scout †, Skin bat †, Storm Spirit §, Void Cultist §, Worg</td></tr><tr><td>1</td><td>Brown Bear, Copper Dragon Wyrmling, Dark Servant (Dark Folk) §, Dire Wolf, Dogmole †, Erina Defender †, Eye of the Gods Angel §, Giant Eagle, Goblin Boss, Harpy, Hippogriff, Mountain Strider ‡, Phantom §, Serpentine Lamia §</td></tr><tr><td>2</td><td>Beli †, Eala †, Fear Liath §, Giant Boar, Giant Elk, Giant Vampire Bat §, Griffon, Kot Bayun †, Lady in White §, Light Dragon Wyrmling §, Noctiny †, Ogre, Pegasus, Peryton, Saber-Toothed Tiger, Scitalis §, Shadhavar †, Silver Dragon Wyrmling, Trollkin Grunt §, Vampire Thrall §, Vile Barber †, Void Dragon Wyrmling †, Wind Demon §, Wind Eater §</td></tr><tr><td>3</td><td>Abbanith Giant ‡, Basilisk, Cave Drake ‡, Dark Eye (Dark Folk) §, Elvish Veteran Archer †, Flame Dragon Wyrmling †, Giant Albino Bat §, Gloomflower §, Goat-Man †, Green Hag, Hell Hound, Manticore, Phase Spider, Ravenfolk Warrior †, Skull Drake §, Sluagh Swarm †, Spire Walker †, Thursir Giant †, Veteran, Werebat (Lycanthrope) §, Werewolf (Lycanthrope)</td></tr><tr><td>4</td><td>Ash Drake †, Bereginyas †, Carrion Beetle †, Ettin, Firebird †, Flab Giant †, Frostveil †, Lich Hound †, Overshadow ‡, Red Dragon Wyrmling, Shadow Fey Guardian (Elves) †, Trollkin Reaver †, Trollkin Shaman §, Unhatched §, Wereboar, Wind’s Harp Devil §</td></tr><tr><td>5</td><td>Air Elemental, Aridni †, Black Knight Commander †, Bulette, Corrupting Ooze †, Dark Voice (Dark Folk) §, Dogmole Juggernaut †, Dream Wraith §, Fellforged †, Gorgon, Hill Giant, Hound of the Night †, Hulking Whelp †, Lamia Serpentine Matriarch §, Lindwurm †, Ravenfolk Doom Croaker †, Sandman †, Shadow Fey Forest Hunter (Elves) †, Shadow Fey Knight of the Road (Elves) §, Sleipnir §, Troll, Werebear (Lycanthrope), Wyvern Knight §</td></tr><tr><td>6</td><td>Bearfolk Chieftain §, Chimera, Corrupted Ogre Chieftain †, Crimson Mist §, Elf Deathsworn §, Fate Eater †, Fext †, Fey Drake §, Ghost Knight †, Haunted Giant §, Malphas †, Mirror Hag †, Mithral Dragon, Young †, Mountain Nymph ‡, Necromancer §, Nichny †, Pixiu §, Redcap †, Rotting Wind †, Scheznyki †, Shadow Fey Duelist (Elves) †, Wind Dragon, Young †, Wyvern</td></tr><tr><td>7</td><td>Alabaster Tree (Planar Flora) §, Blood Mage §, Copper Dragon, Young, Deathwisp †, Dhampir Commander §, Elf Enchanter §, Fire Dancer Swarm †, Giant Sloth §, Red Hag †, Sarsaok ‡, Shadow Fey Enchantress (Elves) †, Spark †, Stone Giant, Two-Headed Eagle §, Umbral Vampire †, Vellso Demon §, Void Speaker §, War Wyvern §</td></tr><tr><td>8</td><td>Ala †, Ankou Soul Seeker §, Blemmyes †, Blood Giant §, Bone Collective †, Chained Angel †, Frost Giant, Hoard Drake ‡, Liosalfar †, Nachzehrer §, Qwyllion †, Voidwracked Mage §</td></tr><tr><td>9</td><td>Cloud Giant, Fire Giant, Flame Dragon, Young †, Lich Hierophant §, Monarch Skeleton §, Silver Dragon, Young, Vine Troll Skeleton †, Void Dragon, Young †</td></tr><tr><td>10</td><td>Bone Swarm †, Elf Alchemist Archer §, Fear Smith †, Grave Behemoth §, Nightgaunt §, Red Dragon, Young</td></tr><tr><td>11</td><td>Abominable Beauty †, Blood Hag †, Corpse Mound †, Dullahan †, Ghost Dragon §, Grim Jester †, Mountain Dryad ‡, Roc, Vampiric Knight §, Void Giant §, Voidling †, Wendigo §, Ychen Bannog †</td></tr><tr><td>12</td><td>Ancient Titan †, Bear King (Fey Lord) †, Flutterflesh †, Skein Witch †</td></tr><tr><td>13</td><td>Mask Wight †, Storm Giant, Stuhac †, Vampire Warlock (Variant) †</td></tr><tr><td>14</td><td>Cherufe ‡, Copper Dragon, Adult, Void Dragon, Adult †</td></tr><tr><td>15</td><td>Commander of Horn and Gold (Fey Lord) ‡, Drake, Star †, Purple Worm, Slow Storm †</td></tr><tr><td>16</td><td>Silver Dragon, Adult, Snow Queen (Fey Lady) †</td></tr><tr><td>17</td><td>Moonlit King (Fey Lord) †, Queen of Witches (Fey Lady) †, Red Dragon, Adult, Wind Dragon, Adult †</td></tr><tr><td>18</td><td>Lord of the Hunt (Fey Lord) †</td></tr></table>
+			<p><i>Source: Book of Ebon Tides, p. 236</i></p>
+		</description>
+	</element>
+
+	<element name="Shadow Realm Creatures: Marshes" type="Rule" source="Book of Ebon Tides" id="ID_BET_RULE_SHADOW_REALM_CREATURES_MARSHES">
+		<supports>DM Rule, Habitat</supports>
+		<description>
+			<p>Sources: † <i>Tome of Beasts</i>, ‡ <i>Tome of Beasts 2</i>, § <i>Creature Codex</i>. Unmarked creatures are in this book or the core rules.</p>
+			<table><thead><tr><td>CR</td><td>Creatures</td></tr></thead><tr><td>1/8</td><td>Giant Rat, Kobold, Lone Sluagh (Sluagh Swarm) †, Poisonous Snake, Shroud †, Stirge</td></tr><tr><td>1/4</td><td>Constrictor Snake, Corpse Thief §, Exploding Toad §, Giant Frog, Giant Lizard, Giant Poisonous Snake, Living Shade §, Mud Mephit, Otterfolk ‡, Resinous Frog ‡, Shadow Fey (Elves) †, Skull Lantern §, Swamp Adder (Snake) †, Swarm of Rats, Swarm of Ravens, Witchlight †</td></tr><tr><td>1/2</td><td>Cackling Skeleton ‡, Corrupted Pixie ‡, Crocodile, Execrable Shrub (Planar Flora) §, Flesh Reaver §, Fraughashar †, Hallowed Reed (Planar Flora) §, Husk ‡, Lizardfolk, Orc, Shadow Goblin §, Skin bat †, Swarm of Insects, Void Cultist §</td></tr><tr><td>1</td><td>Anophiloi §, Boloti †, Dark Servant (Dark Folk) §, Ghoul, Giant Spider, Giant Toad, Glass Gator †, Phantom §, Sporous Crab ‡, Spurred Water Skate ‡, Trollkin Raider ‡, Wirbeln Fungi §</td></tr><tr><td>2</td><td>Beli †, Black Dragon Wyrmling, Blood Zombie §, Dragon Skeleton ‡, Eala †, Egret Harpy ‡, Gargoyle, Ghast, Giant Constrictor Snake, Lady in White §, Leech Swarm ‡, Light Dragon, Wyrmling §, Lou Carcolh, Moonshadow Catcher, Ogre, Putrid Haunt †, Rotsam ‡, Scrag, Lesser §, Shadhavar †, Shadow Goblin Chieftain, Shadow Skeleton §, Swampgas Bubble ‡, Swarm of Poisonous Snakes, Trollkin Grunt §, Vampire Thrall §, Vile Barber †, Will-o’-wisp, Wind Eater §, Yumerai ‡</td></tr><tr><td>3</td><td>Bagiennik †, Bloodsapper ‡, Carrier Mosquito ‡, Dark Eye (Dark Folk) §, Drake, Skull §, Gloomflower §, Green Hag, Lazavik ‡, Mold Zombie §, Purple Slime §, Sluagh Swarm †, Swordbreaker Skeleton ‡, Viiret ‡, Wight</td></tr><tr><td>4</td><td>Bandit Lord †, Battle Mage §, Brachyura Shambler ‡, Firebird †, Lich Hound †, Lunar Devil, Lesser, Mari Lwyd ‡, Quickserpent ‡, Rattok Demon §, Serpopard †, Servant of the Unsated God ‡, Shadow Fey Guardian (Elves) †, Trollkin Reaver †, Trollkin Shaman §, Unhatched §, Venom Elemental §</td></tr><tr><td>5</td><td>Aridni †, Befouled Weird ‡, Bouda †, Cipactli (Demon) §, Corrupting Ooze †, Dark Voice (Dark Folk) §, Eleinomae †, Fellforged †, Fleshdreg ‡, Giant Crocodile, Lord Zombie §, Otyugh, Revenant, Scarlet Ibis ‡, Shadow Fey Forest Hunter (Elves) †, Shadow Fey Knight of the Road (Elves) §, Shambling Mound, Somberweave ‡, Troll, Wandering Pond, Water Elemental, Willowhaunt ‡, Zmey headling †</td></tr><tr><td>6</td><td>Crimson Mist §, Doomspeaker §, Drake, Fey §, Fext †, Ghost Knight †, Malphas †, Mirror Hag †, Moonchild Naga §, Necromancer §, Nichny †, Ogrepede ‡, Primal Oozer ‡, River Giant, Rotsam Swarm ‡, Rotting Wind †, Shadow Fey Duelist (Elves) †, Spectral Guardian †, Swamp Naga ‡, Tar Ooze ‡</td></tr><tr><td>7</td><td>Alabaster Tree (Planar Flora) §, Black Dragon, Young, Blood Mage §, Deathwisp †, Dhampir Commander §, Fire Dancers Swarm †, Graveyard Dragon ‡, Herald of Darkness †, Lambent Witchfyre ‡, Mangrove Treant ‡, Red Hag †, Risen Weaver †, Scrag, Greater §, Shadow Fey Enchantress (Elves) †, Spark †, Swamp Lily ‡, Umbral Vampire †, Void Speaker §</td></tr><tr><td>8</td><td>Blood Giant §, Hydra, Liosalfar †, Lunar Devil †, Marsh Dire ‡, Nachzehrer §, Qwyllion †, Voidwracked Mage §, War Priest §, Xhkarsh †</td></tr><tr><td>9</td><td>Bukavac †, Hierophant Lich §, Monarch Skeleton §, Murgrik ‡, Plague Spirit ‡, Vine Troll Skeleton †</td></tr><tr><td>10</td><td>Bone Swarm †, Dragon Zombie ‡, Fear Smith †, Foxfire Ooze §, Nightgaunt §, Peat Mammoth ‡</td></tr><tr><td>11</td><td>Abominable Beauty †, Ghost Dragon §, Herald of Undeath §, Vampiric Knight §, Void Giant §, Voidling †</td></tr><tr><td>12</td><td>Culicoid Demon ‡, Flutterflesh †, Venom Maw Hydra §</td></tr><tr><td>13</td><td>Mask Wight †, Pustulent Shambler ‡, Vampire Warlock (Variant) †</td></tr><tr><td>14</td><td>Black Dragon, Adult</td></tr><tr><td>16</td><td>Infernal Knight (Devil) §</td></tr><tr><td>17</td><td>Moonlit King (Fey Lord) †</td></tr><tr><td>18</td><td>Lord of the Hunt (Fey Lord) †</td></tr></table>
+			<p><i>Source: Book of Ebon Tides, p. 238</i></p>
+		</description>
+	</element>
+
+	<element name="Shadow Realm Creatures: Rivers and Waterways" type="Rule" source="Book of Ebon Tides" id="ID_BET_RULE_SHADOW_REALM_CREATURES_RIVERS_AND_WATERWAYS">
+		<supports>DM Rule, Habitat</supports>
+		<description>
+			<p>Sources: † <i>Tome of Beasts</i>, ‡ <i>Tome of Beasts 2</i>, § <i>Creature Codex</i>. Unmarked creatures are in this book or the core rules.</p>
+			<table><thead><tr><td>CR</td><td>Creatures</td></tr></thead><tr><td>0</td><td>Commoner, Crab, Eagle, Octopus, Quipper, Sea Horse</td></tr><tr><td>1/8</td><td>Bandit, Blood Hawk, Giant Crab, Guard, Kobold, Leonino §, Merfolk, Poisonous Snake, Stirge, Wharfling †</td></tr><tr><td>1/4</td><td>Garroter Crab †, Giant Lizard, Giant Wolf Spider, Pseudodragon, Steam Mephit</td></tr><tr><td>1/2</td><td>Bone Crab †, Giant Sea Horse, Morphoi †, Reef Shark, Rum Gremlin †, Sahuagin</td></tr><tr><td>1</td><td>Gerridae †, Giant Eagle, Giant Octopus, Giant Toad, Glass Gator †, Grindylow §, Harpy, Swarm of Quippers</td></tr><tr><td>2</td><td>Bandit Captain, Bearmit Crab §, Berserker, Bronze Dragon Wyrmling, Deep Ones †, Eel Hound †, Giant Constrictor Snake, Griffon, Hunter Shark, Merrow, Ogre, Scrag, Lesser §, Sea Dragon Wyrmling †, Sea Hag, Shadow Skeleton §, Shellycoat †, Yann-An-Oed §</td></tr><tr><td>3</td><td>Blue Dragon Wyrmling, Kelp Drake ‡, Killer Whale, Mahoru †, Manticore, Purple Slime §, Veteran (NPC)</td></tr><tr><td>4</td><td>Deep One Hybrid Priest †, Giant Water Scorpion ‡, Laestrigonian Giant §, River Spirit, Shoreline Scrapper §, Water Horse §, Water Leaper †, Wharfling Swarm †</td></tr><tr><td>5</td><td>Drowned Maiden †, Gargoctopus §, Garroter Crab, Giant †, Giant Shark, Lorelei †, Subek †, Undine §, Water Elemental, Wereshark (Lycanthrope) ‡, Windy Wailer ‡</td></tr><tr><td>6</td><td>River Giant, Rusalka †, Tidehunter ‡</td></tr><tr><td>7</td><td>Coral Drake †, Haleshi ‡, Lake Troll †, Light Dragon, Young §, Scrag, Greater §, Two-Headed Eagle §</td></tr><tr><td>8</td><td>Bronze Dragon, Young, Deep One Archimandrite †, Ikuchi ‡, Ziphius §</td></tr><tr><td>9</td><td>Blue Dragon, Young, Keelbreaker Crab ‡, Sea Dragon, Young †, Shadow River Lord §</td></tr><tr><td>10</td><td>Aboleth</td></tr><tr><td>11</td><td>Roc</td></tr><tr><td>12</td><td>Dragon Eel †</td></tr><tr><td>13</td><td>Devil Shark §, Storm Giant, Storm Lord (Elemental) §</td></tr><tr><td>14</td><td>Isonade †, Krake Spawn †</td></tr><tr><td>15</td><td>Bronze Dragon, Adult</td></tr><tr><td>16</td><td>Blue Dragon, Adult, Light Dragon, Adult §, River King (Fey Lord) †, Sea Dragon, Adult †</td></tr><tr><td>17</td><td>Dragon Turtle</td></tr><tr><td>23</td><td>Kraken</td></tr></table>
+			<p><i>Source: Book of Ebon Tides, p. 239</i></p>
+		</description>
+	</element>
+
+	<element name="Shadow Realm Creatures: Shadow Roads" type="Rule" source="Book of Ebon Tides" id="ID_BET_RULE_SHADOW_REALM_CREATURES_SHADOW_ROADS">
+		<supports>DM Rule, Habitat</supports>
+		<description>
+			<p>Sources: † <i>Tome of Beasts</i>, ‡ <i>Tome of Beasts 2</i>, § <i>Creature Codex</i>. Unmarked creatures are in this book or the core rules.</p>
+			<table><thead><tr><td>CR</td><td>Creatures</td></tr></thead><tr><td>1/8</td><td>Lone Sluagh (Sluagh Swarm) †, Shroud †, Stryx †</td></tr><tr><td>1/4</td><td>Alliumite §, Clurichaun †, Erina Scrounger †, Goreling §, Living Shade §, Living Wick †, Molefolk, Ramag †, Ratfolk †, Roachling Skirmisher †, Shadow Fey (Elves) †, Treacle †, Witchlight †</td></tr><tr><td>1/2</td><td>Alehouse Drake †, Beggar Ghoul †, Bucca †, Burrowling †, Chupacabra §, Clockwork Beetle †, Corpse Thief §, Empty Cloak †, Execrable Shrub (Planar Flora) §, Fire Imp (Devil) §, Flesh Reaver §, Foxin §, Fraughashar †, Keyhole Dragonette ‡, Kobold Spellclerk ‡, Nalusa Falaya §, Nkosi †, Ravenfolk Scout †, Rubble Swarm (Shard Swarm) §, Shard Swarm §, Skin bat †, Sooze (Shoth) §, Tosculi Drone †, Void Cultist §, Weirding Scroll §</td></tr><tr><td>1</td><td>Alchemical Apprentice Ooze §, Chernomoi †, Dark Servant (Dark Folk) §, Dhampir §, Dragonborn Light Cavalry §, Elite Kobold §, Emerald Eye †, Eonic Drifter †, Erina Defender †, Flithidir ‡, Kobold Trapsmith †, Nodosaurus (Dinosaur) §, Pact Drake §, Phantom §, Ratfolk Rogue †, Ratfolk Warlock §, Serpentfolk of Yig §, Suppurating Ooze §, Wind Dragon, Wyrmling †</td></tr><tr><td>2</td><td>Beli †, Clockwork Hound †, Cobbleswarm †, Doppelrat †, Dragonborn Elementalist §, Dragonborn Heavy Cavalry §, Dream Squire §, Eala †, Firegeist †, Folk of Leng †, Ink Devil †, Kitsune §, Kobold Alchemist †, Kobold Junk Shaman §, Lady in White §, Light Dragon Wyrmling §, Lystrosaurus (Dinosaur) §, Myling †, Noctiny †, Paper Drake †, Ratfolk Mercenary §, Roachling Lord †, Roachling Scout §, Scitalis §, Seeping Death Skeleton §, Shadhavar †, Shadow Fey Pattern Dancer (Elves) §, Sigilian §, Spider Thief †, Tosculi Warriors †, Trollkin Grunt §, Uraeus †, Vampire Thrall §, Vile Barber †, Wind Demon §, Wind Eater §</td></tr><tr><td>3</td><td>Ahu-Nixta §, Bleakheart ‡, Bloody Bones §, Bronze Golem §, Catscratch ‡, Clockwork Huntsman †, Dark Eye Dark Folk §, Dragonborn Edjet §, Elvish Veteran Archer †, Fang of the Great Wolf (Worg) §, Far Darrig †, Far Wanderer §, Ghast of Leng §, Ghost Boar §, Lesser Wood Golem §, Mbielu (Dinosaur) †, Monolith Footman †, Orthrus §, Plaresh Demon §, Preta (Hungry Ghost) §, Shadow Boxer ‡, Shadow Freezing Ooze §, Shadow Ooze §, Skull Drake §, Snake with a Hundred Mage Hands ‡, Thursir Giant †, War Chaplain §, Werebat (Lycanthrope) §, Werehyena (Lycanthrope) §, Wolf Reaver Dwarf †</td></tr><tr><td>4</td><td>Ash Drake †, Bandit Lord †, Battle Mage §, Cats of Ulthar §, City Watch Captain †, Death Butterfly Swarm †, Dwarf Graveslayer §, Firebird †, Gear Mage §, Gremlin Rum Lord ‡, Ink Guardian Ooze §, Kobold Chieftain †, Lich Hound †, Necrophage Ghast (Ghoul) §, Nkosi Pridelord †, Ortifex ‡, Philosopher’s Ghost §, Ratatosk †, Rattok Demon §, Servant of Yig §, Shadow Fey Guardian (Elves) †, Tar Ghoul §, Tosculi Jeweled Drone §, Trollkin Reaver †, Trollkin Shaman §, Tusked Skyfish †, Vaettir †, Yek Demon §</td></tr><tr><td>5</td><td>Aridni †, Black Knight Commander †, Bouda †, Centaur Chieftan §, Cipactli Demon §, Clockwork Abomination †, Corrupting Ooze †, Dark Voice (Dark Folk) §, Dream Eater †, Dream Wraith §, Dvarapala §, Dwarf Cleric of the Brew §, Fellforged †, Fierstjerren §, Gnomish Distiller, Gnomish Knife Cultist §, Hound of the Night †, Hulking Whelp †, Karakura §, Kikimora †, Lamia Serpentine Matriarch §, Lord Zombie §, Mi-Go †, Oth (Shoth) §, Owl Harpy †, Quickstep §, Ramag Portal Master §, Ratatosk Warlord §, Ravenfolk Doom Croaker †, Sandman †, Shadow Fey Forest Hunter (Elves) †, Shadow Fey Knight of the Road (Elves) §, Sleipnir §, Spawn of Akyishigal (Demon) †, Spawn of Arbeyach (Devil) †, Spawn of Parzelon (Devil) §, Spree (Demon) §, Temple Dog †, Three-Headed Cobra §, Tusked Crimson Ogre §, Vapor Lynx †, Wormhearted Suffragan †, Xiphus §</td></tr><tr><td>6</td><td>Bearfolk Chieftain §, Blood Ooze §, Clockwork Assassin §, Crimson Mist §, Crystalline Devil †, Death Butterfly Swarm, Greater †, Doomspeaker §, Dracotaur §, Elf Deathsworn §, Elf Servant of the Vine §, Fate Eater †, Fext †, Fey Drake §, Gearforged Templar †, Ghost Boar, Elder §, Ghost Dwarf §, Ghost Knight †, Kobold King §, Loxoda †, Malphas †, Mirror Hag †, Moonchild Naga §, Necromancer §, Nichny †, Nightgarm †, Ouroboros §, Shadow Fey Duelist (Elves) †, Spectral Guardian †, Wind Dragon, Young †, Wolf Spirit Swarm †</td></tr><tr><td>7</td><td>Alabaster Tree (Planar Flora) §, Blood Mage §, Dhampir Commander §, Dissimortuum †, Dwarven ringmage †, Einherjar †, Elf Enchanter §, Fire Dancer Swarm †, Giant Sloth §, Gilded Devil †, Herald of Darkness †, Psoglav Demon †, Red Hag †, Risen Weaver †, Sentinel in Darkness §, Shadow Fey Enchantress (Elves) †, Silenal ‡, Soul Eater †, Spark †, Umbral Vampire †, Vellso Demon §, Void Speaker §</td></tr><tr><td>8</td><td>Ankou Soul Seeker §, Arborcyte §, Arcane Spectral Guardian †, Blood Giant §, Bone Collective †, Chronalmental †, Clockwork Dragon §, Degenerate Titan †, Dragonleaf Tree †, Emerald Order Cult Leader †, Feyward Tree †, Fractal Golem §, Hound of Tindalos §, Kishi Demon †, Liosalfar †, Lunar Devil †, Manastorm Golem §, Monolith Champion †, Moon Nymph §, Nachzehrer §, Neophron Demon §, Oliphaunt §, Qwyllion †, Ring Servant §, Rust Drake †, Tetomatli ‡, Thief Lord §, Vampire Priestess §, Vines of Nemthyr §, Voidwracked Mage §, War Priest §, Xhkarsh †</td></tr><tr><td>9</td><td>Alchemical Golem §, Alnaar Demon §, Devilbound Gnomish Prince †, Eater of Dust †, Fulad-Zereh Demon §, Gaki-Jikininki (Hungry Ghost) §, Hierophant Lich §, Lotus Golem §, Malakbel Demon †, Monarch Skeleton §, Righteous Sentinel ‡, Shadow Fey Ambassador (Elves) §, Vine Troll Skeleton †, Yek Demon, Alpha §</td></tr><tr><td>10</td><td>Algorith †, Altar Flame Golem §, Automata Devil †, Bone Swarm †, Doom Golem §, Elf Alchemist Archer §, Fear Smith †, Grave Behemoth §, Hundun †, Lamassu §, Nightgaunt §, Rubezahl Demon †, Theullai †, Vampire Patrician §</td></tr><tr><td>11</td><td>Abominable Beauty †, Berstuc Demon †, Blood Hag †, Buraq †, Corpse Mound †, Dragonborn Ouroban §, Dullahan †, Eye Golem †, Ghost Dragon §, Grim Jester †, Herald of Slaughter ‡, Herald of Undeath §, Koralk Devil †, Mouse King (Animal Lord) §, Naina †, Shadow Fey Poisoner (Elves) §, Valkyrie †, Vampiric Knight §, Void Giant §, Voidling †</td></tr><tr><td>12</td><td>Akyishigal of Cockroaches (Demon Lord) †, Ancient Titan †, Chort Devil †, Chronomatic Enhancer ‡, Droth (Shoth) §, Herald of Blood †, Herald of Fire §, Knight of Shadows (See Chapter 9), Mavka †, Skein Witch †, Son of Fenris †, Tosculi Queen †, Virtuoso Lich ‡</td></tr><tr><td>13</td><td>Bat King (Animal Lord) §, Chittr’k’k of Rats (Demon Lord) §, Clockwork Archon ‡, Haugbui †, Mask Wight †, Psychic Vampire ‡, Steam Golem †, Vampire Warlock †</td></tr><tr><td>14</td><td>Cambium †, Orobas Devil †, Three-Headed Clockwork Dragon §</td></tr><tr><td>15</td><td>Herald of the Great Wyrm §, Ia’Affrat the Insatiable (Arch-Devil) †, Pact Lich §, Queen of Cats (Animal Lord) §, Rakshasa, Greater §, Star-Spawn of Cthulhu †, Whisperer in Darkness §</td></tr><tr><td>16</td><td>Berchta (Fey Lady) §, Infernal Knight (Devil) §, Snow Queen (Fey Lady) †</td></tr><tr><td>17</td><td>Barong §, Koschei †, Moonlit King (Fey Lord) †, Queen of Witches (Fey Lady) †, Rangda of Witches (Demon Lord) §, Wind Dragon, Adult †</td></tr><tr><td>18</td><td>Lord of the Hunt (Fey Lord) †</td></tr><tr><td>19</td><td>Chemosh (Demon Lord) §, Hraesvelgr the Corpse Swallower (Giant) †, Living Star §, Shoggoth †</td></tr><tr><td>20+</td><td>Alquam (Demon Lord) †, Avatar of Shoth (Shoth) §, Camazotz (Demon Lord) †, Emperor of the Ghouls (Ghouls) †, Jotun Giant †, Mammon (Arch-Devil) †, Monkey King (Simian) §, Parzalon (Arch-Devil) §, Qorgeth (Demon Lord) †, Queen of Night and Magic (Fey Lady) †, Totivillus (Arch-Devil) †, Typhon (Demon Lord) §, Wind Dragon, Ancient †</td></tr></table>
+			<p><i>Source: Book of Ebon Tides, p. 241</i></p>
+		</description>
+	</element>
+
+	<element name="Shadow Realm Creatures: Underground" type="Rule" source="Book of Ebon Tides" id="ID_BET_RULE_SHADOW_REALM_CREATURES_UNDERGROUND">
+		<supports>DM Rule, Habitat</supports>
+		<description>
+			<p>Sources: † <i>Tome of Beasts</i>, ‡ <i>Tome of Beasts 2</i>, § <i>Creature Codex</i>. Unmarked creatures are in this book or the core rules.</p>
+			<table><thead><tr><td>CR</td><td>Creatures</td></tr></thead><tr><td>0</td><td>Giant Fire Beetle, Lantern Beetle ‡, Shrieker, Zoog §</td></tr><tr><td>1/8</td><td>Giant Rat, Kobold, Pixie’s Umbrella Fungi ‡, Sniffer Beetle ‡, Stirge, Wicked Skull ‡</td></tr><tr><td>1/4</td><td>Cave Goat ‡, Ghoul Bat ‡, Giant Bat, Giant Centipede, Giant Lizard, Giant Poisonous Snake, Goblin, Grimlock, Living Wick †, Ratfolk †, Shiftshroom Fungi ‡, Skeleton, Swarm of Bats, Troglodyte, Violet Fungus</td></tr><tr><td>1/2</td><td>Beggar Ghoul †, Boomer Fungi ‡, Boot Grabber §, Crimson Shambler ‡, Darkmantle, Derro Guard ‡, Gray Ooze, Hobgoblin, Kobold Trapsmith †, Light Drake ‡, Magma Mephit, Mydnari ‡, Orc, Rust Monster, Shadow, Shadow Goblin §</td></tr><tr><td>1</td><td>Bugbear, Dogmole †, Duergar, Ghoul, Giant Spider, Giant Toad, Kobold Elite §, Kobold Trapsmith †, Putrescent Slime ‡, Ratfolk Rogue †, Ratfolk Warlock §, Specter, Stone Creeper ‡, Suppurating Ooze §, Wirbeln Fungi §</td></tr><tr><td>2</td><td>Ankheg, Black Sun Orc §, Cave Dragon Wyrmling †, Clacking Skeleton §, Cobbleswarm †, Crypt Spider §, Derro Explorer ‡, Doppelrat †, Dream Squire §, Flame Eater Swarm §, Gargoyle, Gelatinous Cube, Ghast, Giant Vampire Bat §, Gibbering Mouther, Grick, Ink Devil †, Kobold Alchemist †, Kobold Junk Shaman §, Mimic, Ochre Jelly, Ogre, Ophinix ‡, Pech §, Ratfolk Mercenary §, Roachling Scout §, Rock Roach ‡, Seeping Death Skeleton §, Shadow Fey Pattern Dancer (Elves) §, Shellycoat †, Swarm of Esteron ‡</td></tr><tr><td>3</td><td>Basilisk, Corpse Worm ‡, Darakhul (Ghoul) †, Doppelganger, Gaunt One ‡, Ghoulsteed §, Giant Albino Bat §, Hell Hound, Keg Golem §, Megapede §, Mineral Ooze ‡, Minotaur, Night Scorpion †, Orc Black Sun Priestess §, Phase Spider, Swolbold (Kobold) §, Venomous Mummy †, Veteran (NPC), Wight, Woe Siphon ‡</td></tr><tr><td>4</td><td>Angler Worm †, Black Pudding, Cavelight Moss †, Chuul, Darakhul Shadowmancer (Ghoul) §, Deathcap Myconid †, Deep Troll ‡, Derro Fetal Savant †, Emperor’s Hyena ‡, Ettin, Ghost, Imperial Ghoul †, Kobold Chieftain †, Necrophage Ghast (Ghoul) §, Oculo Swarm †, Overshadow ‡, Pech Stonemaster §, Skitterhaunt †, Strobing Fungi ‡</td></tr><tr><td>5</td><td>Darakhul Spy (Ghoul) ‡, Deathweaver ‡, Derro Shadow Antipaladin †, Derro Speaker to Darkness §, Derro Witch Queen §, Dogmole Juggernaut †, Dream Eater †, Earth Elemental, Eldritch Ooze ‡, Iron Ghoul †, Kobold Wizard §, Lunarian ‡, Otyugh, Phase Giant ‡, Rat King †, Roper, Salamander, Sarcophagus Slime †, Troll, Vampire Spawn, Wraith, Xorn</td></tr><tr><td>6</td><td>Bloated Ghoul ‡, Blood Ooze §, Chimera, Crystalline Devil †, Derro Shadowseeker ‡, Drider, Echo Demon §, Gnarljak †, King Kobold §, Quiet Soul §, Ruby Ooze §, Scheznyki †</td></tr><tr><td>7</td><td>Crystalline Monolith ‡, Fey Revenant ‡, Pech Lithlord §, Sentinel in Darkness §, Shadow Beast †, Stone Giant, Walled Horror ‡, Yathon ‡</td></tr><tr><td>8</td><td>Bloodstone Sentinel ‡, Cave Dragon, Young †, Cloaker, Giant Shark Bowl Ooze §, Idolic Deity †, Lost Minotaur §, Onyx Magistrate ‡, Rust Drake †, Spirit Naga</td></tr><tr><td>9</td><td>Darakhul Captain (Ghoul) ‡, Darakhul High Priestess (Ghoul) §, Deep Drake †, Fire Giant, Horakh †, Nharyth ‡, Shadow Fey Ambassador (Elves) §, Shriekbat ‡, Spider Drake §, Thin Giant ‡</td></tr><tr><td>10</td><td>Aboleth, Cave Giant §, Conjoined Queen ‡, Sathaq Worm †</td></tr><tr><td>11</td><td>Behir, Shadow Fey Poisoner (Elves) §</td></tr><tr><td>12</td><td>Bonepowder Ghoul †, Gug †, Nihileth (Aboleth) †</td></tr><tr><td>13</td><td>Bone Colossus (Necrotech) ‡</td></tr><tr><td>14</td><td>Cambium †, Cave Giant Shaman ‡, Gypsosphinx †</td></tr><tr><td>15</td><td>Purple Worm</td></tr><tr><td>16</td><td>Cave Dragon, Adult †, Flame Dragon, Adult †</td></tr><tr><td>17</td><td>Urochar †</td></tr><tr><td>20</td><td>Emperor of the Ghouls †</td></tr></table>
+			<p><i>Source: Book of Ebon Tides, p. 244</i></p>
+		</description>
+	</element>
+</elements>

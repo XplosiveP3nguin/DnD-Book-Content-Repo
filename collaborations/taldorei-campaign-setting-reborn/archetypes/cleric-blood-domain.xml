@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Blood Domain</name>
+		<description>Personal-use Aurora content for Tal’Dorei Campaign Setting Reborn. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Blood Domain" type="Archetype" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_ARCHETYPE_CLERIC_BLOOD_DOMAIN">
+		<supports>Divine Domain</supports>
+		<description>
+			<p class="flavor">Blood is sacrifice, and the spirit’s anchor in the body. You can pull on it.</p>
+			<div element="ID_TCSR_ARCHETYPE_FEATURE_CLERIC_BLOOD_DOMAIN_BLOOD_DOMAIN_SPELLS" />
+			<div element="ID_TCSR_ARCHETYPE_FEATURE_CLERIC_BLOOD_DOMAIN_BONUS_PROFICIENCIES_BLOOD_DOMAIN" />
+			<div element="ID_TCSR_ARCHETYPE_FEATURE_CLERIC_BLOOD_DOMAIN_BLOODLETTING_FOCUS" />
+			<div element="ID_TCSR_ARCHETYPE_FEATURE_CLERIC_BLOOD_DOMAIN_CHANNEL_DIVINITY_CRIMSON_BOND" />
+			<div element="ID_TCSR_ARCHETYPE_FEATURE_CLERIC_BLOOD_DOMAIN_CHANNEL_DIVINITY_BLOOD_PUPPET" />
+			<div element="ID_TCSR_ARCHETYPE_FEATURE_CLERIC_BLOOD_DOMAIN_SANGUINE_RECALL" />
+			<div element="ID_TCSR_ARCHETYPE_FEATURE_CLERIC_BLOOD_DOMAIN_DIVINE_STRIKE_BLOOD_DOMAIN" />
+			<div element="ID_TCSR_ARCHETYPE_FEATURE_CLERIC_BLOOD_DOMAIN_VASCULAR_CORRUPTION_AURA" />
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 168</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_TCSR_ARCHETYPE_FEATURE_CLERIC_BLOOD_DOMAIN_BLOOD_DOMAIN_SPELLS" level="1" />
+			<grant type="Archetype Feature" id="ID_TCSR_ARCHETYPE_FEATURE_CLERIC_BLOOD_DOMAIN_BONUS_PROFICIENCIES_BLOOD_DOMAIN" level="1" />
+			<grant type="Archetype Feature" id="ID_TCSR_ARCHETYPE_FEATURE_CLERIC_BLOOD_DOMAIN_BLOODLETTING_FOCUS" level="1" />
+			<grant type="Archetype Feature" id="ID_TCSR_ARCHETYPE_FEATURE_CLERIC_BLOOD_DOMAIN_CHANNEL_DIVINITY_CRIMSON_BOND" level="2" />
+			<grant type="Archetype Feature" id="ID_TCSR_ARCHETYPE_FEATURE_CLERIC_BLOOD_DOMAIN_CHANNEL_DIVINITY_BLOOD_PUPPET" level="6" />
+			<grant type="Archetype Feature" id="ID_TCSR_ARCHETYPE_FEATURE_CLERIC_BLOOD_DOMAIN_SANGUINE_RECALL" level="6" />
+			<grant type="Archetype Feature" id="ID_TCSR_ARCHETYPE_FEATURE_CLERIC_BLOOD_DOMAIN_DIVINE_STRIKE_BLOOD_DOMAIN" level="8" />
+			<grant type="Archetype Feature" id="ID_TCSR_ARCHETYPE_FEATURE_CLERIC_BLOOD_DOMAIN_VASCULAR_CORRUPTION_AURA" level="17" />
+		</rules>
+	</element>
+
+	<element name="Blood Domain Spells" type="Archetype Feature" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_ARCHETYPE_FEATURE_CLERIC_BLOOD_DOMAIN_BLOOD_DOMAIN_SPELLS">
+		<description>
+			<p>You always have these spells prepared.</p>
+			<table><thead><tr><td>Cleric Level</td><td>Spells</td></tr></thead><tr><td>1</td><td><i>False Life, Sleep</i></td></tr><tr><td>3</td><td><i>Hold Person, Ray of Enfeeblement</i></td></tr><tr><td>5</td><td><i>Haste, Slow</i></td></tr><tr><td>7</td><td><i>Blight, Stoneskin</i></td></tr><tr><td>9</td><td><i>Dominate Person, Hold Monster</i></td></tr></table>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 168</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Spell" id="ID_PHB_SPELL_FALSE_LIFE" level="1" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_PHB_SPELL_SLEEP" level="1" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_PHB_SPELL_HOLD_PERSON" level="3" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_PHB_SPELL_RAY_OF_ENFEEBLEMENT" level="3" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_PHB_SPELL_HASTE" level="5" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_PHB_SPELL_SLOW" level="5" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_PHB_SPELL_BLIGHT" level="7" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_PHB_SPELL_STONESKIN" level="7" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_PHB_SPELL_DOMINATE_PERSON" level="9" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_PHB_SPELL_HOLD_MONSTER" level="9" spellcasting="Cleric" prepared="true" />
+		</rules>
+	</element>
+
+	<element name="Bonus Proficiencies (Blood Domain)" type="Archetype Feature" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_ARCHETYPE_FEATURE_CLERIC_BLOOD_DOMAIN_BONUS_PROFICIENCIES_BLOOD_DOMAIN">
+		<description>
+			<p>You gain proficiency with martial weapons.</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 169</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_WEAPON_PROFICIENCY_MARTIAL_WEAPONS" />
+		</rules>
+	</element>
+
+	<element name="Bloodletting Focus" type="Archetype Feature" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_ARCHETYPE_FEATURE_CLERIC_BLOOD_DOMAIN_BLOODLETTING_FOCUS">
+		<description>
+			<p>When a spell of 1st level or higher that you cast with an instantaneous duration damages a creature that has blood, the creature takes extra necrotic damage equal to 2 + the spell’s level.</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 169</i></p>
+		</description>
+		<sheet>
+			<description>Your instantaneous damaging spells of 1st level or higher deal extra necrotic damage equal to 2 + the spell’s level to creatures with blood. [TCSR]</description>
+		</sheet>
+	</element>
+
+	<element name="Channel Divinity: Crimson Bond" type="Archetype Feature" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_ARCHETYPE_FEATURE_CLERIC_BLOOD_DOMAIN_CHANNEL_DIVINITY_CRIMSON_BOND">
+		<description>
+			<p>You form a bond with a creature you can see, or one whose blood sample you have, for 1 hour or until your concentration ends (as if on a spell).</p>
+			<p class="indent">While bonded, if it is within 10 miles, you can use an action to learn its approximate distance and direction, its current hit points, and the conditions affecting it. Or you can use an action to reach for its senses. You take 2d6 necrotic damage, and it makes a Constitution save against your spell save DC, feeling a wave of unease either way. On a success, the bond ends. On a failure, you see or hear through it for a number of minutes equal to your Wisdom modifier (minimum 1), while blinded or deafened yourself. The bond then ends.</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 169</i></p>
+		</description>
+		<sheet action="Action">
+			<description>Channel Divinity: bond with a creature you see or whose blood you have (1 hour, concentration). Within 10 miles, use an action to learn its direction, distance, HP and conditions, or take 2d6 necrotic and share its sight or hearing (Con save negates and ends the bond). [TCSR]</description>
+		</sheet>
+	</element>
+
+	<element name="Channel Divinity: Blood Puppet" type="Archetype Feature" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_ARCHETYPE_FEATURE_CLERIC_BLOOD_DOMAIN_CHANNEL_DIVINITY_BLOOD_PUPPET">
+		<description>
+			<p>As an action, you target a Large or smaller creature or corpse with blood within 60 feet. At 17th level, it can be Huge. A creature must succeed on a Wisdom save against your spell save DC or be charmed by you. An unconscious creature fails automatically and isn’t incapacitated while you control it. A corpse gains a semblance of life.</p>
+			<p class="indent">On its turn, you can command it (no action) to move up to half its speed and either interact with an object, make one attack, or do nothing. A corpse or unconscious creature acts right after you, only does what you command, and has the statistics it had when alive or conscious.</p>
+			<p class="indent">Control lasts 1 minute or until your concentration ends. A living creature repeats the save at the end of each of its turns, ending the effect on a success.</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 169</i></p>
+		</description>
+		<sheet action="Action">
+			<description level="6">Channel Divinity: a Large or smaller creature (Wis save) or corpse with blood within 60 ft. is under your control for 1 minute (concentration): half speed, plus interact with an object or make one attack. [TCSR]</description>
+			<description level="17">Channel Divinity: a Huge or smaller creature (Wis save) or corpse with blood within 60 ft. is under your control for 1 minute (concentration): half speed, plus interact with an object or make one attack. [TCSR]</description>
+		</sheet>
+	</element>
+
+	<element name="Sanguine Recall" type="Archetype Feature" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_ARCHETYPE_FEATURE_CLERIC_BLOOD_DOMAIN_SANGUINE_RECALL">
+		<description>
+			<p>As an action, you recover expended spell slots with a combined level of up to half your cleric level (rounded up), none of 6th level or higher. You take 1d8 necrotic damage per slot level recovered, which can’t be reduced. You can’t use this again until you finish a long rest.</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 169</i></p>
+		</description>
+		<sheet action="Action" usage="1/Long Rest">
+			<description>Recover spell slots with a combined level up to {{level:cleric:half:up}} (none of 6th or higher). Take 1d8 necrotic damage per level recovered. [TCSR]</description>
+		</sheet>
+	</element>
+
+	<element name="Divine Strike (Blood Domain)" type="Archetype Feature" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_ARCHETYPE_FEATURE_CLERIC_BLOOD_DOMAIN_DIVINE_STRIKE_BLOOD_DOMAIN">
+		<description>
+			<p>Once on each of your turns when you hit a creature with a weapon attack, you can deal an extra 1d8 necrotic damage. At 14th level, this becomes 2d8.</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 169</i></p>
+		</description>
+		<sheet>
+			<description level="8">Once on each of your turns, a weapon hit deals an extra 1d8 necrotic damage. [TCSR]</description>
+			<description level="14">Once on each of your turns, a weapon hit deals an extra 2d8 necrotic damage. [TCSR]</description>
+		</sheet>
+	</element>
+
+	<element name="Vascular Corruption Aura" type="Archetype Feature" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_ARCHETYPE_FEATURE_CLERIC_BLOOD_DOMAIN_VASCULAR_CORRUPTION_AURA">
+		<description>
+			<p>As an action, you emit an aura for 1 minute. A hostile creature with blood takes 3d6 necrotic damage when it first moves within 30 feet of you on a turn or starts its turn there, and regains only half as many hit points while there. You can’t use this again until you finish a long rest.</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 169</i></p>
+		</description>
+		<sheet action="Action" usage="1/Long Rest">
+			<description>For 1 minute, hostile creatures with blood within 30 ft. take 3d6 necrotic damage (on moving there for the first time on a turn or starting a turn there) and regain half as many HP. [TCSR]</description>
+		</sheet>
+	</element>
+</elements>

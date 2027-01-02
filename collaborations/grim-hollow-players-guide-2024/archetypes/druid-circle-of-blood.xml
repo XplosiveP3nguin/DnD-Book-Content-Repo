@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Circle of Blood</name>
+		<description>Personal-use Aurora content for Grim Hollow: The Player’s Guide (2024 Rules). Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Circle of Blood" type="Archetype" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_DRUID_CIRCLE_OF_BLOOD">
+		<supports>Druid Subclass</supports>
+		<description>
+			<p class="flavor">The old ways worked. They were just messier.</p>
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_BLOOD_CIRCLE_OF_BLOOD_SPELLS" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_BLOOD_RITE_OF_THE_BLOOD_MOON" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_BLOOD_BLOOD_BOON" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_BLOOD_BLOOD_LUST" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_BLOOD_EXSANGUINATE" />
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 70</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_BLOOD_CIRCLE_OF_BLOOD_SPELLS" level="3" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_BLOOD_RITE_OF_THE_BLOOD_MOON" level="3" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_BLOOD_BLOOD_BOON" level="6" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_BLOOD_BLOOD_LUST" level="10" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_BLOOD_EXSANGUINATE" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Circle of Blood Spells" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_BLOOD_CIRCLE_OF_BLOOD_SPELLS">
+		<description>
+			<p>You always have these spells prepared from the level shown. (The book lists “Blood Bound”, read here as <i>Blood Bond</i>.)</p>
+			<table><thead><tr><td>Druid Level</td><td>Spells</td></tr></thead><tr><td>3</td><td><i>Blood Rush, Crimson Lash, Sense Lifeblood</i></td></tr><tr><td>5</td><td><i>Blood Bond, Sanguine Poppet</i></td></tr><tr><td>7</td><td><i>Circle of Scarlet, Dark Sacrament</i></td></tr><tr><td>9</td><td><i>Dominate Person, Mortality</i></td></tr></table>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 70</i></p>
+			<div class="reference"><div element="ID_GHPG24_SPELL_BLOOD_RUSH" /><div element="ID_GHPG24_SPELL_CRIMSON_LASH" /><div element="ID_GHPG24_SPELL_SENSE_LIFEBLOOD" /><div element="ID_GHPG24_SPELL_BLOOD_BOND" /><div element="ID_GHPG24_SPELL_SANGUINE_POPPET" /><div element="ID_GHPG24_SPELL_CIRCLE_OF_SCARLET" /><div element="ID_GHPG24_SPELL_DARK_SACRAMENT" /><div element="ID_WOTC_PHB24_SPELL_DOMINATE_PERSON" /><div element="ID_GHPG24_SPELL_MORTALITY" /></div>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Spell" id="ID_GHPG24_SPELL_BLOOD_RUSH" level="3" spellcasting="Druid" prepared="true" />
+			<grant type="Spell" id="ID_GHPG24_SPELL_CRIMSON_LASH" level="3" spellcasting="Druid" prepared="true" />
+			<grant type="Spell" id="ID_GHPG24_SPELL_SENSE_LIFEBLOOD" level="3" spellcasting="Druid" prepared="true" />
+			<grant type="Spell" id="ID_GHPG24_SPELL_BLOOD_BOND" level="5" spellcasting="Druid" prepared="true" />
+			<grant type="Spell" id="ID_GHPG24_SPELL_SANGUINE_POPPET" level="5" spellcasting="Druid" prepared="true" />
+			<grant type="Spell" id="ID_GHPG24_SPELL_CIRCLE_OF_SCARLET" level="7" spellcasting="Druid" prepared="true" />
+			<grant type="Spell" id="ID_GHPG24_SPELL_DARK_SACRAMENT" level="7" spellcasting="Druid" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_DOMINATE_PERSON" level="9" spellcasting="Druid" prepared="true" />
+			<grant type="Spell" id="ID_GHPG24_SPELL_MORTALITY" level="9" spellcasting="Druid" prepared="true" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Rite of the Blood Moon" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_BLOOD_RITE_OF_THE_BLOOD_MOON">
+		<description>
+			<p>As a Bonus Action, you expend a use of Wild Shape to take on the Blood Moon for 10 minutes:</p>
+			<ul><li><b><i>Red Resilience.</i></b> You gain Temporary Hit Points equal to three times your Druid level.</li><li><b><i>Speed Increased.</i></b> Your Speed increases by 10 feet, and you can take the Dash action as a Bonus Action.</li><li><b><i>Violent Strikes.</i></b> Your weapons and Unarmed Strikes deal an extra 1d6 Necrotic damage.</li></ul>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 70</i></p>
+		</description>
+		<sheet alt="Rite of the Blood Moon" action="Bonus Action">
+			<description>Expend a Wild Shape use. For 10 minutes: Temporary HP equal to 3 × your Druid level, +10 ft. Speed, Dash as a Bonus Action, +1d6 Necrotic damage on weapon and Unarmed Strike hits (2d6 from level 10). [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 6: Blood Boon" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_BLOOD_BLOOD_BOON">
+		<description>
+			<p>When a creature you can see within 60 feet drops to 0 Hit Points, you can take a Reaction to regain 1 spent Hit Die and give a creature you can see within 60 feet Temporary Hit Points equal to your Druid level. You can do this a number of times equal to your Wisdom modifier (minimum of once). You regain one use on a Short Rest and all on a Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 70</i></p>
+		</description>
+		<sheet alt="Blood Boon" action="Reaction" usage="{{blood boon:uses}}/Long Rest">
+			<description>When a creature within 60 ft. drops to 0 HP, regain a Hit Die and give a creature {{level:druid}} Temporary HP. Regain one use on a Short Rest. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<stat name="blood boon:uses" value="wisdom:modifier" bonus="base" />
+			<stat name="blood boon:uses" value="1" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Level 10: Blood Lust" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_BLOOD_BLOOD_LUST">
+		<description>
+			<p>While your Blood Moon is active, Violent Strikes deals 2d6, and you have Resistance to Bludgeoning, Piercing, and Slashing damage.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 70</i></p>
+		</description>
+		<sheet alt="Blood Lust">
+			<description>During Blood Moon: Violent Strikes deals 2d6, and Resistance to Bludgeoning, Piercing, and Slashing damage. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: Exsanguinate" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_BLOOD_EXSANGUINATE">
+		<description>
+			<p>When you use Blood Boon, you can regain spent Hit Dice equal to half your Druid level and give Temporary Hit Points equal to twice your Druid level to up to your Wisdom modifier in creatures (minimum of one) you can see within 60 feet. Once per Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 70</i></p>
+		</description>
+		<sheet alt="Exsanguinate" usage="1/Long Rest">
+			<description>Blood Boon regains half your Druid level in Hit Dice and gives 2 × your Druid level Temporary HP to up to {{wisdom:modifier}} creatures (min 1). [GHPG24]</description>
+		</sheet>
+	</element>
+</elements>

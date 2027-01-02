@@ -1,0 +1,1673 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Monsters</name>
+		<description>Stat blocks from Book of Ebon Tides.</description>
+		<update version="0.0.1">
+			<file name="monsters.xml" url="https://raw.githubusercontent.com/XplosiveP3nguin/DnD-Build-Content-Repo/master/collaborations/book-of-ebon-tides/dm/monsters.xml" />
+		</update>
+	</info>
+
+	<element name="Bearfolk Druid" type="Information" source="Book of Ebon Tides" id="ID_BET_INFORMATION_BEARFOLK_DRUID_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium humanoid (bearfolk), any alignment</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 13 (natural armor; 16 with barkskin)</li>
+				<li><strong>Hit Points</strong> 136 (21d8 + 42)</li>
+				<li><strong>Speed</strong> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>19 (+4)</td><td>10 (+0)</td><td>15 (+2)</td><td>11 (+0)</td><td>18 (+4)</td><td>14 (+2)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Saving Throws</strong> Con +5, Wis +7</li>
+				<li><strong>Skills</strong> Animal Handling +7, Nature +3, Perception +7</li>
+				<li><strong>Senses</strong> passive Perception 17</li>
+				<li><strong>Languages</strong> Common, Druidic, Giant, Umbral</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 6 (2,300 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +3</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Glowing Heart.</em></strong> The bearfolk has advantage on saves to resist being frightened and to resist corruption, such as from shadow or the void.</li>
+				<li><strong><em>Keen Smell.</em></strong> The bearfolk has advantage on Wisdom (Perception) checks that rely on smell.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> The bearfolk makes one bite attack and one quarterstaff attack.</li>
+				<li><strong><em>Bite.</em></strong> <em>Melee Weapon Attack:</em> +7 to hit, reach 5 ft., one target. <em>Hit:</em> 7 (1d6 + 4) piercing damage.</li>
+				<li><strong><em>Quarterstaff.</em></strong> <em>Melee Weapon Attack:</em> +7 to hit, reach 5 ft., one target. <em>Hit:</em> 7 (1d6 + 4) bludgeoning damage, or 8 (1d8 + 4) bludgeoning damage if used with two hands.</li>
+				<li><strong><em>Repel Corruption (Recharges after a Short or Long Rest).</em></strong> Each evil-aligned or shadow-corrupted creature within 30 feet of the bearfolk must succeed on a DC 15 Wisdom saving throw or be frightened of the bearfolk for 1 minute. It must spend its turns moving as far away as it can, can’t take reactions, and can use its action only to Dash.</li>
+				<li><strong><em>Spellcasting.</em></strong> The bearfolk casts one of these spells, using Wisdom (spell save DC 15):</li>
+				<li style="margin-left:1em">At will: <em>druidcraft, guidance, produce flame</em></li>
+				<li style="margin-left:1em">2/day each: <em>barkskin, cure wounds, faerie fire, speak with animals</em></li>
+				<li style="margin-left:1em">1/day each: <em>call lightning, dispel magic, entangle, moonbeam</em></li>
+			</ul>
+			<h4 style="margin-top:10px">Bonus Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Change Shape (Recharges after a Short or Long Rest).</em></strong> The bearfolk turns into a beast of CR 2 or less for up to 4 hours, or back. Its weapon attacks are magical in beast form, and it can speak and cast spells. Its statistics, other than size, don’t change. Its equipment melds into the form. It reverts if it dies.</li>
+				<li><strong><em>Frenzy (1/Rest).</em></strong> For 1 minute, the bearfolk has resistance to bludgeoning, piercing, and slashing damage from nonmagical attacks and advantage on attack rolls, and attack rolls against it have advantage.</li>
+			</ul>
+			<p><em>Source: Book of Ebon Tides, p. 165</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">humanoid (bearfolk)</set>
+			<set name="alignment">any alignment</set>
+			<set name="ac">13 (natural armor; 16 with barkskin)</set>
+			<set name="hp">136 (21d8 + 42)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">19</set>
+			<set name="dexterity">10</set>
+			<set name="constitution">15</set>
+			<set name="intelligence">11</set>
+			<set name="wisdom">18</set>
+			<set name="charisma">14</set>
+			<set name="saves">Con +5, Wis +7</set>
+			<set name="skills">Animal Handling +7, Nature +3, Perception +7</set>
+			<set name="senses">passive Perception 17</set>
+			<set name="languages">Common, Druidic, Giant, Umbral</set>
+			<set name="challenge">6</set>
+			<set name="proficiency">3</set>
+		</setters>
+	</element>
+
+	<element name="Bearfolk Thunderstomper" type="Information" source="Book of Ebon Tides" id="ID_BET_INFORMATION_BEARFOLK_THUNDERSTOMPER_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium humanoid (bearfolk), chaotic neutral</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 15 (chain shirt)</li>
+				<li><strong>Hit Points</strong> 105 (14d8 + 42)</li>
+				<li><strong>Speed</strong> 40 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>18 (+4)</td><td>15 (+2)</td><td>16 (+3)</td><td>9 (-1)</td><td>14 (+2)</td><td>18 (+4)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Saving Throws</strong> Con +6, Dex +5</li>
+				<li><strong>Skills</strong> Deception +7, Insight +5, Perception +5, Performance +7, Persuasion +7</li>
+				<li><strong>Senses</strong> darkvision 60 ft., tremorsense 30 ft., passive Perception 15</li>
+				<li><strong>Languages</strong> Common, Giant, Umbral</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 6 (2,300 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +3</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Deceptive Steps.</em></strong> While traveling, the bearfolk can stomp like a giant. A creature within half a mile that hears this but can’t see the bearfolk must succeed on a DC 15 Wisdom (Perception) check or believe it comes from giants or other Huge or larger creatures.</li>
+				<li><strong><em>Keen Smell.</em></strong> The bearfolk has advantage on Wisdom (Perception) checks that rely on smell.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> The bearfolk uses Thunder Stomp or Warsong, then makes one bite attack and one war flute attack.</li>
+				<li><strong><em>Bite.</em></strong> <em>Melee Weapon Attack:</em> +7 to hit, reach 5 ft., one target. <em>Hit:</em> 11 (2d6 + 4) piercing damage.</li>
+				<li><strong><em>War Flute.</em></strong> <em>Melee Weapon Attack:</em> +7 to hit, reach 5 ft., one target. <em>Hit:</em> 8 (1d8 + 4) bludgeoning damage plus 4 (1d8) thunder damage.</li>
+				<li><strong><em>Spellcasting.</em></strong> The bearfolk casts one of these spells, using Charisma (spell save DC 15):</li>
+				<li style="margin-left:1em">At will: <em>dancing lights, prestidigitation, vicious mockery</em></li>
+				<li style="margin-left:1em">2/day each: <em>charm person, disguise self, mirror image, thunderwave</em></li>
+				<li style="margin-left:1em">1/day each: <em>compulsion, enthrall, freedom of movement, hypnotic pattern</em></li>
+				<li><strong><em>Thunder Stomp.</em></strong> Each creature in a 15-foot cube must succeed on a DC 15 Strength saving throw or take 10 (3d6) thunder damage and be knocked prone.</li>
+				<li><strong><em>Warsong.</em></strong> Each ally within 60 feet of the bearfolk has advantage on saves against being charmed or frightened until the end of the bearfolk’s next turn.</li>
+			</ul>
+			<h4 style="margin-top:10px">Bonus Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Frenzy (1/Rest).</em></strong> For 1 minute, the bearfolk has resistance to bludgeoning, piercing, and slashing damage from nonmagical weapons and advantage on attack rolls, and attack rolls against it have advantage.</li>
+				<li><strong><em>Taunt (2/Rest).</em></strong> One creature within 30 feet that can hear the bearfolk must succeed on a DC 15 Charisma saving throw or have disadvantage on ability checks, attack rolls, and saves until the start of the bearfolk’s next turn.</li>
+			</ul>
+			<p><em>Source: Book of Ebon Tides, p. 165</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">humanoid (bearfolk)</set>
+			<set name="alignment">chaotic neutral</set>
+			<set name="ac">15 (chain shirt)</set>
+			<set name="hp">105 (14d8 + 42)</set>
+			<set name="speed">40 ft.</set>
+			<set name="strength">18</set>
+			<set name="dexterity">15</set>
+			<set name="constitution">16</set>
+			<set name="intelligence">9</set>
+			<set name="wisdom">14</set>
+			<set name="charisma">18</set>
+			<set name="saves">Con +6, Dex +5</set>
+			<set name="skills">Deception +7, Insight +5, Perception +5, Performance +7, Persuasion +7</set>
+			<set name="senses">darkvision 60 ft., tremorsense 30 ft., passive Perception 15</set>
+			<set name="languages">Common, Giant, Umbral</set>
+			<set name="challenge">6</set>
+			<set name="proficiency">3</set>
+		</setters>
+	</element>
+
+	<element name="Birch Siren" type="Information" source="Book of Ebon Tides" id="ID_BET_INFORMATION_BIRCH_SIREN_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Large plant, chaotic evil</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 16 (natural armor)</li>
+				<li><strong>Hit Points</strong> 147 (14d10 + 70)</li>
+				<li><strong>Speed</strong> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>18 (+4)</td><td>10 (+0)</td><td>21 (+5)</td><td>12 (+1)</td><td>18 (+4)</td><td>12 (+1)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Damage Vulnerabilities</strong> fire</li>
+				<li><strong>Damage Resistances</strong> bludgeoning, piercing, psychic</li>
+				<li><strong>Senses</strong> passive Perception 14</li>
+				<li><strong>Languages</strong> Common, Druidic, Sylvan, Umbral</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 11 (7,200 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +4</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>False Appearance.</em></strong> While motionless, the siren is indistinguishable from a normal tree.</li>
+				<li><strong><em>Rustling Copse.</em></strong> If two or more birch sirens within 300 feet of each other use Haunting Tune, saves against it have disadvantage.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> The siren makes two slam attacks. It can replace one with Psychic Shriek.</li>
+				<li><strong><em>Slam.</em></strong> <em>Melee Weapon Attack:</em> +8 to hit, reach 5 ft., one target. <em>Hit:</em> 14 (3d6 + 4) bludgeoning damage.</li>
+				<li><strong><em>Haunting Tune.</em></strong> Each humanoid within 300 feet of the siren that can hear it must succeed on a DC 17 Wisdom saving throw or be charmed. The siren must use a bonus action on each later turn to continue the tune, which ends if it is incapacitated or chooses to stop. On its turn, a charmed creature can’t take actions and uses all its movement to go in a random direction (d8). It repeats the save when it takes damage or starts its turn unable to hear the tune. Once it succeeds, it is immune for 24 hours.</li>
+				<li><strong><em>Psychic Shriek.</em></strong> Each non-plant creature within 30 feet of the siren makes a DC 17 Constitution saving throw, taking 22 (4d8 + 4) psychic damage on a failure, or half as much damage on a success.</li>
+			</ul>
+			<p><em>Source: Book of Ebon Tides, p. 167</em></p>
+		</description>
+		<setters>
+			<set name="size">Large</set>
+			<set name="type">plant</set>
+			<set name="alignment">chaotic evil</set>
+			<set name="ac">16 (natural armor)</set>
+			<set name="hp">147 (14d10 + 70)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">18</set>
+			<set name="dexterity">10</set>
+			<set name="constitution">21</set>
+			<set name="intelligence">12</set>
+			<set name="wisdom">18</set>
+			<set name="charisma">12</set>
+			<set name="vulnerabilities">fire</set>
+			<set name="resistances">bludgeoning, piercing, psychic</set>
+			<set name="senses">passive Perception 14</set>
+			<set name="languages">Common, Druidic, Sylvan, Umbral</set>
+			<set name="challenge">11</set>
+			<set name="proficiency">4</set>
+		</setters>
+	</element>
+
+	<element name="Darakhul General" type="Information" source="Book of Ebon Tides" id="ID_BET_INFORMATION_DARAKHUL_GENERAL_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium undead, lawful evil</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 19 (half plate, shield)</li>
+				<li><strong>Hit Points</strong> 212 (25d8 + 100)</li>
+				<li><strong>Speed</strong> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>18 (+4)</td><td>16 (+3)</td><td>18 (+4)</td><td>14 (+2)</td><td>14 (+2)</td><td>18 (+4)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Skills</strong> Insight +7, Intimidation +9, Perception +7</li>
+				<li><strong>Damage Resistances</strong> necrotic</li>
+				<li><strong>Damage Immunities</strong> poison</li>
+				<li><strong>Condition Immunities</strong> charmed, exhaustion, poisoned</li>
+				<li><strong>Senses</strong> darkvision 60 ft., passive Perception 17</li>
+				<li><strong>Languages</strong> Common, Undercommon</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 15 (13,000 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +5</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Legendary Resistance (1/Day).</em></strong> If the general fails a saving throw, it can choose to succeed instead.</li>
+				<li><strong><em>Master of Disguise.</em></strong> In a prepared disguise, the general has advantage on Charisma (Deception) checks to pass as a living creature, and loses its Stench.</li>
+				<li><strong><em>Necrotic Weapons.</em></strong> The general’s weapon attacks are magical and deal extra necrotic damage (included in the attacks; the text says 5d6, though the bite and claw list 3d6).</li>
+				<li><strong><em>Stench.</em></strong> A creature that starts its turn within 5 feet of the general must succeed on a DC 18 Constitution saving throw or be poisoned until the start of its next turn. On a success, it is immune to this darakhul’s Stench for 24 hours.</li>
+				<li><strong><em>Sunlight Sensitivity.</em></strong> In sunlight, the general has disadvantage on attack rolls and on Wisdom (Perception) checks that rely on sight.</li>
+				<li><strong><em>Turning Defiance.</em></strong> The general and ghouls within 60 feet of it have advantage on saves against effects that turn undead.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> The general uses Targeting Directive and makes three weapon attacks.</li>
+				<li><strong><em>Bite.</em></strong> <em>Melee Weapon Attack:</em> +9 to hit, reach 5 ft., one target. <em>Hit:</em> 14 (2d8 + 5) piercing damage plus 10 (3d6) necrotic damage, and a humanoid must succeed on a DC 18 Constitution saving throw or contract darakhul fever.</li>
+				<li><strong><em>Claw.</em></strong> <em>Melee Weapon Attack:</em> +8 to hit, reach 5 ft., one target. <em>Hit:</em> 12 (2d6 + 5) slashing damage plus 10 (3d6) necrotic damage, and a creature other than an undead must succeed on a DC 18 Constitution saving throw or be paralyzed for 1 minute. The target repeats the save at the end of each of its turns, ending the effect on a success. A humanoid paralyzed for more than 2 rounds contracts darakhul fever.</li>
+				<li><strong><em>Longsword.</em></strong> <em>Melee Weapon Attack:</em> +9 to hit, reach 5 ft., one target. <em>Hit:</em> 9 (1d8 + 5) slashing damage plus 17 (5d6) necrotic damage.</li>
+				<li><strong><em>Tactical Strike (Recharge 5–6).</em></strong> Up to five allied ghouls within 120 feet that can hear the general can each use their reaction to make one weapon attack.</li>
+				<li><strong><em>Targeting Directive.</em></strong> One ally within 60 feet that can hear the general deals an extra 10 (3d6) damage with weapon hits until the start of the general’s next turn.</li>
+			</ul>
+			<h4 style="margin-top:10px">Legendary Actions</h4>
+			<p>The general can take 3 legendary actions, choosing from the options below. Only one legendary action option can be used at a time and only at the end of another creature’s turn. The general regains spent legendary actions at the start of its turn.</p>
+			<ul class="unstyled">
+				<li><strong><em>Reposition.</em></strong> The general takes the Dash action.</li>
+				<li><strong><em>Attack (Costs 2 Actions).</em></strong> The general makes one weapon attack.</li>
+				<li><strong><em>Rejuvenation (Costs 3 Actions).</em></strong> A ghoul ally the general can see within 60 feet crumbles to dust. The general regains its remaining hit points, plus 1 for each of its Hit Dice.</li>
+			</ul>
+			<p><em>Source: Book of Ebon Tides, p. 167</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">undead</set>
+			<set name="alignment">lawful evil</set>
+			<set name="ac">19 (half plate, shield)</set>
+			<set name="hp">212 (25d8 + 100)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">18</set>
+			<set name="dexterity">16</set>
+			<set name="constitution">18</set>
+			<set name="intelligence">14</set>
+			<set name="wisdom">14</set>
+			<set name="charisma">18</set>
+			<set name="skills">Insight +7, Intimidation +9, Perception +7</set>
+			<set name="resistances">necrotic</set>
+			<set name="immunities">poison</set>
+			<set name="conditionImmunities">charmed, exhaustion, poisoned</set>
+			<set name="senses">darkvision 60 ft., passive Perception 17</set>
+			<set name="languages">Common, Undercommon</set>
+			<set name="challenge">15</set>
+			<set name="proficiency">5</set>
+		</setters>
+	</element>
+
+	<element name="Gnomish Distiller" type="Information" source="Book of Ebon Tides" id="ID_BET_INFORMATION_GNOMISH_DISTILLER_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium humanoid (wyrd gnome), any chaotic alignment</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 15 (studded leather)</li>
+				<li><strong>Hit Points</strong> 82 (15d8 + 15)</li>
+				<li><strong>Speed</strong> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>10 (+0)</td><td>16 (+3)</td><td>16 (+3)</td><td>17 (+3)</td><td>13 (+1)</td><td>14 (+2)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Saving Throws</strong> Con +6, Int +6</li>
+				<li><strong>Skills</strong> Arcana +6, Medicine +4, Nature +6</li>
+				<li><strong>Senses</strong> darkvision 60 ft., passive Perception 11</li>
+				<li><strong>Languages</strong> Common, Gnomish, Sylvan, Umbral</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 5 (1,800 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +3</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> The distiller uses Dispensing Apparatus and makes one weapon attack.</li>
+				<li><strong><em>Shortsword.</em></strong> <em>Melee Weapon Attack:</em> +6 to hit, reach 5 ft., one target. <em>Hit:</em> 6 (1d6 + 3) piercing damage.</li>
+				<li><strong><em>Acidic Crossbow.</em></strong> <em>Ranged Weapon Attack:</em> +6 to hit, range 30/120 ft., one target. <em>Hit:</em> 6 (1d6 + 3) piercing damage plus 11 (2d10) acid damage.</li>
+				<li><strong><em>Dispensing Apparatus.</em></strong> The distiller’s backpack creates one of these, never the same one twice in a row:</li>
+				<li style="margin-left:1em"><strong>Gas.</strong> A 20-foot-radius sphere within 30 feet spreads around corners and is heavily obscured for 1 minute. A creature that starts its turn there must succeed on a DC 15 Constitution saving throw or spend its action retching.</li>
+				<li style="margin-left:1em"><strong>Acid.</strong> Each creature in a line 30 feet long and 5 feet wide makes a DC 15 Dexterity saving throw, taking 18 (4d8) acid damage on a failure, or half as much damage on a success.</li>
+				<li style="margin-left:1em"><strong>Grease.</strong> Each creature in a 10-foot square within 30 feet must succeed on a DC 15 Dexterity saving throw or fall prone. So must a creature that enters the area or ends its turn there.</li>
+				<li><strong><em>Spellcasting.</em></strong> The distiller casts one of these spells with no material components, using Wisdom (spell save DC 12):</li>
+				<li style="margin-left:1em">At will: <em>guidance</em></li>
+				<li style="margin-left:1em">1/day each: <em>augury, identify</em></li>
+			</ul>
+			<h4 style="margin-top:10px">Bonus Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Alchemical Capsule.</em></strong> The distiller bites open one of two capsules hidden in false teeth and has the potion’s effect. Choose both potions, or use a <em>potion of invisibility</em> and a <em>potion of growth</em>.</li>
+				<li><strong><em>Prescience.</em></strong> After a long rest, the distiller rolls a d20 and notes it. Once before its next long rest, it can replace an attack roll, save, or ability check by it or a creature it can see with that number, deciding before the roll.</li>
+			</ul>
+			<p><em>Source: Book of Ebon Tides, p. 169</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">humanoid (wyrd gnome)</set>
+			<set name="alignment">any chaotic alignment</set>
+			<set name="ac">15 (studded leather)</set>
+			<set name="hp">82 (15d8 + 15)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">10</set>
+			<set name="dexterity">16</set>
+			<set name="constitution">16</set>
+			<set name="intelligence">17</set>
+			<set name="wisdom">13</set>
+			<set name="charisma">14</set>
+			<set name="saves">Con +6, Int +6</set>
+			<set name="skills">Arcana +6, Medicine +4, Nature +6</set>
+			<set name="senses">darkvision 60 ft., passive Perception 11</set>
+			<set name="languages">Common, Gnomish, Sylvan, Umbral</set>
+			<set name="challenge">5</set>
+			<set name="proficiency">3</set>
+		</setters>
+	</element>
+
+	<element name="Keeper of Hounds" type="Information" source="Book of Ebon Tides" id="ID_BET_INFORMATION_KEEPER_OF_HOUNDS_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium humanoid (any race), any alignment</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 15 (studded leather)</li>
+				<li><strong>Hit Points</strong> 105 (14d8 + 42)</li>
+				<li><strong>Speed</strong> 40 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>15 (+2)</td><td>17 (+3)</td><td>16 (+3)</td><td>14 (+2)</td><td>14 (+2)</td><td>16 (+3)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Saving Throws</strong> Dex +6, Con +6, Cha +6</li>
+				<li><strong>Skills</strong> Animal Handling +5, Perception +5, Stealth +6, Survival +5</li>
+				<li><strong>Senses</strong> darkvision 60 ft., passive Perception 15</li>
+				<li><strong>Languages</strong> Common, Elvish, Umbral</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 5 (1,800 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +3</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Hound’s Tooth.</em></strong> The keeper can talk with dogs and other canines that are beasts.</li>
+				<li><strong><em>Pack Master.</em></strong> Allied beasts within 60 feet of the keeper have advantage on saves against being charmed or frightened.</li>
+				<li><strong><em>Pack Tactics.</em></strong> The keeper has advantage on attack rolls against a creature if an ally that isn’t incapacitated is within 5 feet of the creature.</li>
+				<li><strong><em>Sunlight Sensitivity.</em></strong> In sunlight, the keeper has disadvantage on attack rolls and on Wisdom (Perception) checks that rely on sight.</li>
+				<li><strong><em>Unseelie Blessing.</em></strong> The keeper has advantage on saves against being charmed, and magic can’t put it to sleep.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> The keeper makes two weapon attacks.</li>
+				<li><strong><em>Rapier.</em></strong> <em>Melee Weapon Attack:</em> +6 to hit, reach 5 ft., one target. <em>Hit:</em> 7 (1d8 + 3) piercing damage plus 7 (2d6) poison damage.</li>
+				<li><strong><em>Longbow.</em></strong> <em>Ranged Weapon Attack:</em> +6 to hit, range 150/600 ft., one target. <em>Hit:</em> 7 (1d8 + 3) piercing damage plus 7 (2d6) poison damage.</li>
+				<li><strong><em>Command.</em></strong> The keeper casts <em>command</em> without a spell slot. Beasts have disadvantage on the save.</li>
+			</ul>
+			<h4 style="margin-top:10px">Bonus Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Shadow Traveler (3/Day).</em></strong> While in shadows, dim light, or darkness, the keeper teleports to a space it can see within 30 feet, leaving inky smoke at both ends.</li>
+			</ul>
+			<p><em>Source: Book of Ebon Tides, p. 170</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">humanoid (any race)</set>
+			<set name="alignment">any alignment</set>
+			<set name="ac">15 (studded leather)</set>
+			<set name="hp">105 (14d8 + 42)</set>
+			<set name="speed">40 ft.</set>
+			<set name="strength">15</set>
+			<set name="dexterity">17</set>
+			<set name="constitution">16</set>
+			<set name="intelligence">14</set>
+			<set name="wisdom">14</set>
+			<set name="charisma">16</set>
+			<set name="saves">Dex +6, Con +6, Cha +6</set>
+			<set name="skills">Animal Handling +5, Perception +5, Stealth +6, Survival +5</set>
+			<set name="senses">darkvision 60 ft., passive Perception 15</set>
+			<set name="languages">Common, Elvish, Umbral</set>
+			<set name="challenge">5</set>
+			<set name="proficiency">3</set>
+		</setters>
+	</element>
+
+	<element name="Keeper of Ravens" type="Information" source="Book of Ebon Tides" id="ID_BET_INFORMATION_KEEPER_OF_RAVENS_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium humanoid (any race), any alignment</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 15 (leather)</li>
+				<li><strong>Hit Points</strong> 105 (14d8 + 42)</li>
+				<li><strong>Speed</strong> 40 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>14 (+2)</td><td>18 (+4)</td><td>16 (+3)</td><td>14 (+2)</td><td>14 (+2)</td><td>16 (+3)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Saving Throws</strong> Dex +6, Con +5, Cha +5</li>
+				<li><strong>Skills</strong> Animal Handling +4, Perception +4, Stealth +6, Survival +4</li>
+				<li><strong>Senses</strong> darkvision 60 ft., passive Perception 14</li>
+				<li><strong>Languages</strong> Common, Elvish, Umbral</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 4 (1,100 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Raven Tongue.</em></strong> The keeper can talk with ravens and other corvids that are beasts.</li>
+				<li><strong><em>Sunlight Sensitivity.</em></strong> In sunlight, the keeper has disadvantage on attack rolls and on Wisdom (Perception) checks that rely on sight.</li>
+				<li><strong><em>Unseelie Blessing.</em></strong> The keeper has advantage on saves against being charmed, and magic can’t put it to sleep.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> The keeper makes two rapier attacks or two hand crossbow attacks.</li>
+				<li><strong><em>Rapier.</em></strong> <em>Melee Weapon Attack:</em> +6 to hit, reach 5 ft., one target. <em>Hit:</em> 8 (1d8 + 4) piercing damage plus 3 (1d6) poison damage.</li>
+				<li><strong><em>Hand Crossbow.</em></strong> <em>Ranged Weapon Attack:</em> +6 to hit, range 30/120 ft., one target. <em>Hit:</em> 7 (1d6 + 4) piercing damage plus 3 (1d6) poison damage.</li>
+				<li><strong><em>Change Shape (2/Day).</em></strong> The keeper becomes a swarm of ravens, or returns to its true form. As ravens, it can’t speak, and has a speed of 5 feet and a flying speed of 50 feet. Its statistics, other than size and speed, don’t change. What it wears changes with it, but not what it carries. It reverts if it dies.</li>
+				<li><strong><em>Raven Sight.</em></strong> Until the start of the keeper’s next turn, the keeper sees and hears through a raven it knows of within 10 miles. Its own eyes and ears are blind and deaf meanwhile.</li>
+			</ul>
+			<h4 style="margin-top:10px">Bonus Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Change Shape (Recharges after a Short or Long Rest).</em></strong> The keeper uses the change described above, but all its equipment melds into the swarm. (The book prints both versions.)</li>
+				<li><strong><em>Shadow Traveler (3/Day).</em></strong> While in shadows, dim light, or darkness, the keeper teleports to a space it can see within 30 feet, leaving inky smoke at both ends.</li>
+			</ul>
+			<p><em>Source: Book of Ebon Tides, p. 171</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">humanoid (any race)</set>
+			<set name="alignment">any alignment</set>
+			<set name="ac">15 (leather)</set>
+			<set name="hp">105 (14d8 + 42)</set>
+			<set name="speed">40 ft.</set>
+			<set name="strength">14</set>
+			<set name="dexterity">18</set>
+			<set name="constitution">16</set>
+			<set name="intelligence">14</set>
+			<set name="wisdom">14</set>
+			<set name="charisma">16</set>
+			<set name="saves">Dex +6, Con +5, Cha +5</set>
+			<set name="skills">Animal Handling +4, Perception +4, Stealth +6, Survival +4</set>
+			<set name="senses">darkvision 60 ft., passive Perception 14</set>
+			<set name="languages">Common, Elvish, Umbral</set>
+			<set name="challenge">4</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Knight of Shadows" type="Information" source="Book of Ebon Tides" id="ID_BET_INFORMATION_KNIGHT_OF_SHADOWS_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium humanoid (any race), any lawful alignment</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 20 (plate, shield)</li>
+				<li><strong>Hit Points</strong> 153 (18d8 + 72)</li>
+				<li><strong>Speed</strong> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>18 (+4)</td><td>14 (+2)</td><td>19 (+4)</td><td>14 (+2)</td><td>14 (+2)</td><td>16 (+3)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Saving Throws</strong> Con +8, Wis +6</li>
+				<li><strong>Skills</strong> Intimidation +7, Perception +6, Persuasion +7, Stealth +6</li>
+				<li><strong>Damage Resistances</strong> cold; bludgeoning, piercing, and slashing damage from nonmagical weapons that aren’t cold iron</li>
+				<li><strong>Condition Immunities</strong> charmed, frightened</li>
+				<li><strong>Senses</strong> blindsight 30 ft., darkvision 120 ft., passive Perception 16</li>
+				<li><strong>Languages</strong> Common, Elvish, Umbral</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 12 (8,400 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +4</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Sunlight Sensitivity.</em></strong> In sunlight, the knight has disadvantage on attack rolls and on Wisdom (Perception) checks that rely on sight.</li>
+				<li><strong><em>Unseelie Blessing.</em></strong> The knight has advantage on saves against being charmed, and magic can’t put it to sleep.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> The knight makes two longsword attacks and one shield bash attack.</li>
+				<li><strong><em>Longsword.</em></strong> <em>Melee Weapon Attack:</em> +8 to hit, reach 5 ft., one target. <em>Hit:</em> 9 (1d10 + 4) piercing damage plus 10 (3d6) cold damage.</li>
+				<li><strong><em>Shield Bash.</em></strong> <em>Melee Weapon Attack:</em> +8 to hit, reach 5 ft., one target. <em>Hit:</em> 9 (1d10 + 4) bludgeoning damage plus 10 (3d6) cold damage, and a creature must succeed on a DC 17 Constitution saving throw or be stunned until the start of the knight’s next turn.</li>
+			</ul>
+			<h4 style="margin-top:10px">Bonus Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Shadow Commander.</em></strong> The knight casts <em>darkness</em> with no material components, concentrating as normal.</li>
+			</ul>
+			<h4 style="margin-top:10px">Reactions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Shield Master.</em></strong> When a creature the knight can see within 5 feet attacks it, it has +5 to its AC. If the attack misses, the knight can make a shield bash attack against that creature.</li>
+			</ul>
+			<p><em>Source: Book of Ebon Tides, p. 172</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">humanoid (any race)</set>
+			<set name="alignment">any lawful alignment</set>
+			<set name="ac">20 (plate, shield)</set>
+			<set name="hp">153 (18d8 + 72)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">18</set>
+			<set name="dexterity">14</set>
+			<set name="constitution">19</set>
+			<set name="intelligence">14</set>
+			<set name="wisdom">14</set>
+			<set name="charisma">16</set>
+			<set name="saves">Con +8, Wis +6</set>
+			<set name="skills">Intimidation +7, Perception +6, Persuasion +7, Stealth +6</set>
+			<set name="resistances">cold; bludgeoning, piercing, and slashing damage from nonmagical weapons that aren’t cold iron</set>
+			<set name="conditionImmunities">charmed, frightened</set>
+			<set name="senses">blindsight 30 ft., darkvision 120 ft., passive Perception 16</set>
+			<set name="languages">Common, Elvish, Umbral</set>
+			<set name="challenge">12</set>
+			<set name="proficiency">4</set>
+		</setters>
+	</element>
+
+	<element name="Lesser Lunar Devil" type="Information" source="Book of Ebon Tides" id="ID_BET_INFORMATION_LESSER_LUNAR_DEVIL_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium fiend (devil), lawful evil</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 14</li>
+				<li><strong>Hit Points</strong> 52 (8d8 + 16)</li>
+				<li><strong>Speed</strong> 40 ft., fly 60 ft. (hover)</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>19 (+4)</td><td>18 (+4)</td><td>15 (+2)</td><td>14 (+2)</td><td>15 (+2)</td><td>16 (+3)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Skills</strong> Perception +4, Stealth +6</li>
+				<li><strong>Damage Resistances</strong> cold; bludgeoning, piercing, and slashing damage from nonmagical weapons that aren’t silvered</li>
+				<li><strong>Damage Immunities</strong> fire, poison</li>
+				<li><strong>Condition Immunities</strong> poisoned</li>
+				<li><strong>Senses</strong> darkvision 120 ft., passive Perception 14</li>
+				<li><strong>Languages</strong> Celestial, Draconic, Elvish, Infernal, Sylvan, Umbral; telepathy 120 ft.</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 4 (1,100 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Devil’s Sight.</em></strong> Magical darkness doesn’t impede the devil’s darkvision.</li>
+				<li><strong><em>Light Incorporeality.</em></strong> In moonlight, the devil is semi-incorporeal and immune to nonmagical attacks. Spells and magic weapons from a corporeal source deal it half damage, except for force damage. Holy water affects it as it does incorporeal undead.</li>
+				<li><strong><em>Magic Resistance.</em></strong> The devil has advantage on saving throws against spells and other magical effects.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> The devil makes one bite attack, one claw attack, and one tail attack, or uses Hurl Moonlight twice.</li>
+				<li><strong><em>Bite.</em></strong> <em>Melee Weapon Attack:</em> +6 to hit, reach 5 ft., one target. <em>Hit:</em> 8 (1d8 + 4) piercing damage.</li>
+				<li><strong><em>Claw.</em></strong> <em>Melee Weapon Attack:</em> +6 to hit, reach 5 ft., one target. <em>Hit:</em> 9 (2d4 + 4) slashing damage.</li>
+				<li><strong><em>Tail.</em></strong> <em>Melee Weapon Attack:</em> +6 to hit, reach 5 ft., one target. <em>Hit:</em> 7 (1d6 + 4) bludgeoning damage.</li>
+				<li><strong><em>Hurl Moonlight.</em></strong> <em>Ranged Spell Attack:</em> +5 to hit, range 120 ft., one target. <em>Hit:</em> 11 (2d10) cold damage, and the target must succeed on a DC 13 Constitution saving throw or be blinded until the end of the devil’s next turn.</li>
+				<li><strong><em>Invisibility.</em></strong> The devil and its equipment become invisible until it attacks or its concentration ends (as if on a spell).</li>
+				<li><strong><em>Summon Devil (1/Day; Variant).</em></strong> The devil has a 30 percent chance of summoning another lesser lunar devil.</li>
+			</ul>
+			<h4 style="margin-top:10px">Bonus Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Light Step.</em></strong> The devil teleports up to 80 feet to a space in moonlight it can see.</li>
+			</ul>
+			<p><em>Source: Book of Ebon Tides, p. 173</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">fiend (devil)</set>
+			<set name="alignment">lawful evil</set>
+			<set name="ac">14</set>
+			<set name="hp">52 (8d8 + 16)</set>
+			<set name="speed">40 ft., fly 60 ft. (hover)</set>
+			<set name="strength">19</set>
+			<set name="dexterity">18</set>
+			<set name="constitution">15</set>
+			<set name="intelligence">14</set>
+			<set name="wisdom">15</set>
+			<set name="charisma">16</set>
+			<set name="skills">Perception +4, Stealth +6</set>
+			<set name="resistances">cold; bludgeoning, piercing, and slashing damage from nonmagical weapons that aren’t silvered</set>
+			<set name="immunities">fire, poison</set>
+			<set name="conditionImmunities">poisoned</set>
+			<set name="senses">darkvision 120 ft., passive Perception 14</set>
+			<set name="languages">Celestial, Draconic, Elvish, Infernal, Sylvan, Umbral; telepathy 120 ft.</set>
+			<set name="challenge">4</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Memory Thief" type="Information" source="Book of Ebon Tides" id="ID_BET_INFORMATION_MEMORY_THIEF_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium humanoid (any race), any non-good alignment</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 15 (studded leather)</li>
+				<li><strong>Hit Points</strong> 71 (13d8 + 13)</li>
+				<li><strong>Speed</strong> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>10 (+0)</td><td>16 (+3)</td><td>13 (+1)</td><td>12 (+1)</td><td>11 (+0)</td><td>18 (+4)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Saving Throws</strong> Dex +5, Cha +6</li>
+				<li><strong>Skills</strong> Arcana +3, Stealth +5</li>
+				<li><strong>Damage Immunities</strong> psychic</li>
+				<li><strong>Senses</strong> darkvision 60 ft., passive Perception 10</li>
+				<li><strong>Languages</strong> Common, Elvish, Umbral</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 2 (450 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Sunlight Sensitivity.</em></strong> In sunlight, the thief has disadvantage on attack rolls and on Wisdom (Perception) checks that rely on sight.</li>
+				<li><strong><em>Unseelie Blessing.</em></strong> The thief has advantage on saves against being charmed, and magic can’t put it to sleep.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> The thief makes two shortsword attacks.</li>
+				<li><strong><em>Shortsword.</em></strong> <em>Melee Weapon Attack:</em> +5 to hit, reach 5 ft., one target. <em>Hit:</em> 6 (1d6 + 3) piercing damage.</li>
+				<li><strong><em>Stolen Spell.</em></strong> The thief casts the spell it stole with Perfect Copy by making an Intelligence (Arcana) check with advantage (DC 10 + the spell’s level). On a failure, it keeps the spell. Its spellcasting ability is Charisma (save DC 14, +6 to hit with spell attacks).</li>
+			</ul>
+			<h4 style="margin-top:10px">Bonus Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Steal Memory.</em></strong> A creature the thief can see within 60 feet must succeed on a DC 15 Constitution saving throw or lose a precious memory for a time. It has disadvantage on attack rolls, ability checks, or saves (the thief’s choice) until the end of its next turn. A spellcaster that fails by 5 or more also loses a random spell slot of 3rd level or lower until it finishes a long rest.</li>
+			</ul>
+			<h4 style="margin-top:10px">Reactions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Perfect Copy.</em></strong> After a creature casts a spell that targets or includes the thief, it makes a DC 15 save with its spellcasting ability modifier. On a failure, the thief negates the effects and steals the spell, which it can cast with Stolen Spell. It forgets the spell after casting it or after 8 hours, and holds one at a time. The caster can’t cast that spell until it finishes a long rest.</li>
+			</ul>
+			<p><em>Source: Book of Ebon Tides, p. 174</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">humanoid (any race)</set>
+			<set name="alignment">any non-good alignment</set>
+			<set name="ac">15 (studded leather)</set>
+			<set name="hp">71 (13d8 + 13)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">10</set>
+			<set name="dexterity">16</set>
+			<set name="constitution">13</set>
+			<set name="intelligence">12</set>
+			<set name="wisdom">11</set>
+			<set name="charisma">18</set>
+			<set name="saves">Dex +5, Cha +6</set>
+			<set name="skills">Arcana +3, Stealth +5</set>
+			<set name="immunities">psychic</set>
+			<set name="senses">darkvision 60 ft., passive Perception 10</set>
+			<set name="languages">Common, Elvish, Umbral</set>
+			<set name="challenge">2</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Molefolk" type="Information" source="Book of Ebon Tides" id="ID_BET_INFORMATION_MOLEFOLK_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Small humanoid (molefolk), neutral</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 13 (leather)</li>
+				<li><strong>Hit Points</strong> 11 (2d6 + 4)</li>
+				<li><strong>Speed</strong> 20 ft., burrow 40 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>12 (+1)</td><td>14 (+2)</td><td>14 (+2)</td><td>13 (+1)</td><td>12 (+1)</td><td>11 (+0)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Skills</strong> Athletics +3, Stealth +4</li>
+				<li><strong>Senses</strong> tremorsense 30 ft., passive Perception 11</li>
+				<li><strong>Languages</strong> Common, Umbral</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 1/4 (50 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Burrow.</em></strong> The molefolk can’t burrow into solid rock. In softer material, it leaves a usable tunnel 5 feet in diameter.</li>
+				<li><strong><em>Keen Smell.</em></strong> The molefolk has advantage on Wisdom (Perception) checks that rely on smell.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Claws.</em></strong> <em>Melee Weapon Attack:</em> +4 to hit, reach 5 ft., one target. <em>Hit:</em> 5 (1d6 + 2) slashing damage.</li>
+				<li><strong><em>Dirt Dive.</em></strong> The molefolk dives into the earth beneath it and moves up to its burrowing speed without provoking opportunity attacks.</li>
+			</ul>
+			<p><em>Source: Book of Ebon Tides, p. 175</em></p>
+		</description>
+		<setters>
+			<set name="size">Small</set>
+			<set name="type">humanoid (molefolk)</set>
+			<set name="alignment">neutral</set>
+			<set name="ac">13 (leather)</set>
+			<set name="hp">11 (2d6 + 4)</set>
+			<set name="speed">20 ft., burrow 40 ft.</set>
+			<set name="strength">12</set>
+			<set name="dexterity">14</set>
+			<set name="constitution">14</set>
+			<set name="intelligence">13</set>
+			<set name="wisdom">12</set>
+			<set name="charisma">11</set>
+			<set name="skills">Athletics +3, Stealth +4</set>
+			<set name="senses">tremorsense 30 ft., passive Perception 11</set>
+			<set name="languages">Common, Umbral</set>
+			<set name="challenge">1/4</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Moonshadow Catcher" type="Information" source="Book of Ebon Tides" id="ID_BET_INFORMATION_MOONSHADOW_CATCHER_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Small humanoid (goblinoid), neutral evil</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 13</li>
+				<li><strong>Hit Points</strong> 81 (18d6 + 18)</li>
+				<li><strong>Speed</strong> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>10 (+0)</td><td>18 (+4)</td><td>12 (+1)</td><td>13 (+1)</td><td>12 (+1)</td><td>10 (+0)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Skills</strong> Sleight of Hand +6, Stealth +6</li>
+				<li><strong>Senses</strong> darkvision 60 ft., passive Perception 11</li>
+				<li><strong>Languages</strong> Common, Elvish, Goblin, Umbral</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 2 (450 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Shadow Camouflage.</em></strong> The catcher has advantage on Dexterity (Stealth) checks to hide in dim light or darkness.</li>
+				<li><strong><em>Spider Climb.</em></strong> The catcher can climb difficult surfaces, including upside down on ceilings, without needing to make an ability check.</li>
+				<li><strong><em>Sunlight Sensitivity.</em></strong> In sunlight, the catcher has disadvantage on attack rolls and on Wisdom (Perception) checks that rely on sight.</li>
+				<li><strong><em>Unseelie Blessing.</em></strong> The catcher has advantage on saves against being charmed, and magic can’t put it to sleep.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> The catcher makes two shortsword attacks or two hand crossbow attacks. It can replace one with Mooncatcher’s Net or Steal Shadow.</li>
+				<li><strong><em>Shortsword.</em></strong> <em>Melee Weapon Attack:</em> +6 to hit, reach 5 ft., one target. <em>Hit:</em> 7 (1d6 + 4) piercing damage.</li>
+				<li><strong><em>Hand Crossbow.</em></strong> <em>Ranged Weapon Attack:</em> +6 to hit, range 30/120 ft., one target. <em>Hit:</em> 7 (1d6 + 4) piercing damage, and the target must succeed on a DC 13 Constitution saving throw or be poisoned for 1 hour. If it fails by 5 or more, it is also paralyzed until it takes damage or another creature uses an action to shake it awake.</li>
+				<li><strong><em>Mooncatcher’s Net.</em></strong> <em><em>Ranged Weapon Attack:</em></em> +6 to hit, range 20/60 ft., one Medium or smaller creature. <em><em>Hit:</em></em> The target is restrained until it escapes. A creature can use its action to make a DC 16 Strength check to free itself or another. Dealing 15 slashing damage to the net (AC 14) also frees it.</li>
+				<li><strong><em>Steal Shadow (Recharge 5–6).</em></strong> A creature the catcher can see within 60 feet makes a DC 13 Strength saving throw. Its own shadow restrains it until the end of the catcher’s next turn on a failure, or grapples it until then on a success.</li>
+			</ul>
+			<h4 style="margin-top:10px">Bonus Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Nimble Escape.</em></strong> The catcher takes the Disengage or Hide action.</li>
+			</ul>
+			<p><em>Source: Book of Ebon Tides, p. 176</em></p>
+		</description>
+		<setters>
+			<set name="size">Small</set>
+			<set name="type">humanoid (goblinoid)</set>
+			<set name="alignment">neutral evil</set>
+			<set name="ac">13</set>
+			<set name="hp">81 (18d6 + 18)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">10</set>
+			<set name="dexterity">18</set>
+			<set name="constitution">12</set>
+			<set name="intelligence">13</set>
+			<set name="wisdom">12</set>
+			<set name="charisma">10</set>
+			<set name="skills">Sleight of Hand +6, Stealth +6</set>
+			<set name="senses">darkvision 60 ft., passive Perception 11</set>
+			<set name="languages">Common, Elvish, Goblin, Umbral</set>
+			<set name="challenge">2</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Oma Rattenfanger" type="Information" source="Book of Ebon Tides" id="ID_BET_INFORMATION_OMA_RATTENFANGER_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Tiny fey, chaotic neutral</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 17 (studded leather)</li>
+				<li><strong>Hit Points</strong> 143 (26d4 + 78)</li>
+				<li><strong>Speed</strong> 10 ft., fly 60 ft. (hover)</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>10 (+0)</td><td>20 (+5)</td><td>17 (+3)</td><td>16 (+3)</td><td>15 (+2)</td><td>22 (+6)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Saving Throws</strong> Dex +9, Con +7, Wis +6</li>
+				<li><strong>Skills</strong> Deception +10, Intimidation +10, Perception +6, Persuasion +10</li>
+				<li><strong>Condition Immunities</strong> charmed, unconscious</li>
+				<li><strong>Senses</strong> truesight 60 ft., passive Perception 16</li>
+				<li><strong>Languages</strong> Common, Elvish, Umbral</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 12 (8,400 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +4</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Legendary Resistance (3/Day).</em></strong> If Oma fails a saving throw, she can choose to succeed instead.</li>
+				<li><strong><em>Shadowy Weapons.</em></strong> Oma’s weapon attacks are magical and deal an extra 2d8 necrotic damage (included in the attack).</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> Oma makes two Mentor’s Cane attacks, or one Mentor’s Cane attack and one Scold attack.</li>
+				<li><strong><em>Mentor’s Cane.</em></strong> <em>Melee Weapon Attack:</em> +9 to hit, reach 5 ft., one target. <em>Hit:</em> 8 (1d6 + 5) bludgeoning damage plus 9 (2d8) necrotic damage.</li>
+				<li><strong><em>Scold.</em></strong> <em>Ranged Spell Attack:</em> +10 to hit, range 120 ft., one target. <em>Hit:</em> 14 (4d6) psychic damage.</li>
+				<li><strong><em>Call Children (1/Day).</em></strong> Oma calls 2d4 skeletons or zombies, or one orphan of the black (Tome of Beasts 2). They arrive in 1d4 rounds as her allies, obey her spoken commands, and stay for 1 hour or until she dies or dismisses them as a bonus action.</li>
+				<li><strong><em>Invisibility.</em></strong> Oma and her equipment become invisible until she attacks, uses Call Children, or her concentration ends (as if on a spell).</li>
+				<li><strong><em>Spellcasting.</em></strong> Oma casts one of these spells with no material components, using Charisma (spell save DC 18):</li>
+				<li style="margin-left:1em">At will: <em>charm person, command, create food and water, dancing lights, druidcraft</em></li>
+				<li style="margin-left:1em">3/day each: <em>bane, bless, confusion, detect thoughts, silence, zone of truth</em></li>
+				<li style="margin-left:1em">1/day each: <em>black tentacles, blight, plant growth</em></li>
+			</ul>
+			<h4 style="margin-top:10px">Bonus Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Keeper of the Children.</em></strong> One allied skeleton, zombie, or orphan of the black within 30 feet of Oma can use its reaction to attack a creature she attacked this round.</li>
+			</ul>
+			<h4 style="margin-top:10px">Legendary Actions</h4>
+			<p>Oma can take 3 legendary actions, choosing from the options below. Only one legendary action option can be used at a time and only at the end of another creature’s turn. Oma regains spent legendary actions at the start of her turn.</p>
+			<ul class="unstyled">
+				<li><strong><em>Flight.</em></strong> Oma flies up to half her flying speed.</li>
+				<li><strong><em>Mentor’s Cane.</em></strong> Oma makes one Mentor’s Cane attack.</li>
+				<li><strong><em>Time to Play.</em></strong> All skeletons, zombies, and orphans of the black Oma controls within 60 feet of her move up to half their speed without provoking opportunity attacks.</li>
+				<li><strong><em>Oma Knows Best (Costs 2 Actions).</em></strong> A creature Oma can see within 30 feet must succeed on a DC 18 Charisma saving throw or be charmed for 1 minute. The target repeats the save at the end of each of its turns, ending the effect on a success. A creature that succeeds, or for which the effect ends, is immune to this ability for 24 hours.</li>
+			</ul>
+			<p><em>Source: Book of Ebon Tides, p. 177</em></p>
+		</description>
+		<setters>
+			<set name="size">Tiny</set>
+			<set name="type">fey</set>
+			<set name="alignment">chaotic neutral</set>
+			<set name="ac">17 (studded leather)</set>
+			<set name="hp">143 (26d4 + 78)</set>
+			<set name="speed">10 ft., fly 60 ft. (hover)</set>
+			<set name="strength">10</set>
+			<set name="dexterity">20</set>
+			<set name="constitution">17</set>
+			<set name="intelligence">16</set>
+			<set name="wisdom">15</set>
+			<set name="charisma">22</set>
+			<set name="saves">Dex +9, Con +7, Wis +6</set>
+			<set name="skills">Deception +10, Intimidation +10, Perception +6, Persuasion +10</set>
+			<set name="conditionImmunities">charmed, unconscious</set>
+			<set name="senses">truesight 60 ft., passive Perception 16</set>
+			<set name="languages">Common, Elvish, Umbral</set>
+			<set name="challenge">12</set>
+			<set name="proficiency">4</set>
+		</setters>
+	</element>
+
+	<element name="Radiant Lord" type="Information" source="Book of Ebon Tides" id="ID_BET_INFORMATION_RADIANT_LORD_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium fey, neutral</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 18 (natural armor)</li>
+				<li><strong>Hit Points</strong> 170 (20d8 + 80)</li>
+				<li><strong>Speed</strong> 50 ft., fly 50 ft. (hover)</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>14 (+2)</td><td>21 (+5)</td><td>18 (+4)</td><td>18 (+4)</td><td>18 (+4)</td><td>20 (+5)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Saving Throws</strong> Con +10, Wis +10, Cha +11</li>
+				<li><strong>Skills</strong> Arcana +10, Perception +10</li>
+				<li><strong>Damage Resistances</strong> cold; bludgeoning, piercing, and slashing damage from nonmagical weapons that aren’t cold iron</li>
+				<li><strong>Damage Immunities</strong> fire, radiant</li>
+				<li><strong>Condition Immunities</strong> charmed, frightened, poisoned</li>
+				<li><strong>Senses</strong> blindsight 30 ft., darkvision 120 ft., passive Perception 20</li>
+				<li><strong>Languages</strong> Celestial, Common, Elvish, Sylvan, Umbral; telepathy 100 ft.</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 18 (20,000 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +6</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Cloak of Dawn.</em></strong> When a creature that can see the lord starts its turn within 60 feet, the lord can force it to make a DC 19 Constitution saving throw if it can see the creature and isn’t incapacitated. On a failure, the creature is stunned until the start of its next turn. Unless surprised, a creature can avert its eyes at the start of its turn to avoid the save. It then can’t see the lord until the start of its next turn, and must make the save at once if it looks.</li>
+				<li><strong><em>Legendary Resistance (3/Day).</em></strong> If the lord fails a saving throw, it can choose to succeed instead.</li>
+				<li><strong><em>Lord of Light.</em></strong> When the lord deals damage, it can change the type to radiant. Creatures immune to radiant damage are only resistant to its radiant damage.</li>
+				<li><strong><em>Magic Resistance.</em></strong> The lord has advantage on saving throws against spells and other magical effects.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> The lord makes two Starmetal Saber attacks, or one and uses Spellcasting.</li>
+				<li><strong><em>Starmetal Saber.</em></strong> <em>Melee Weapon Attack:</em> +11 to hit, reach 5 ft., one target. <em>Hit:</em> 11 (2d8 + 2) slashing damage plus 10 (3d6) radiant damage. This magic weapon counts as cold iron.</li>
+				<li><strong><em>Comet Shot.</em></strong> <em>Ranged Spell Attack:</em> +11 to hit, range 150/600 ft., one target. <em>Hit:</em> 27 (5d10) radiant damage, and the target glows. The lord has advantage on its next attack roll against it.</li>
+				<li><strong><em>Dazzling Presence.</em></strong> Each creature of the lord’s choice within 120 feet that is aware of it must succeed on a DC 19 Constitution saving throw or be blinded for 1 minute. The target repeats the save at the end of each of its turns, ending the effect on a success. A creature that succeeds, or for which the effect ends, is immune to this ability for 24 hours.</li>
+				<li><strong><em>Meteor Shower (Recharge 5–6).</em></strong> Each creature in a 20-foot-radius, 40-foot-high cylinder the lord can see within 300 feet makes a DC 19 Dexterity saving throw, taking 28 (8d6) bludgeoning damage and 35 (10d6) radiant damage on a failure, or half as much damage on a success. (The book leaves out the DC; 19 is its other save DC.)</li>
+				<li><strong><em>Spellcasting.</em></strong> The lord casts one of these spells with no material components, using Charisma (spell save DC 19):</li>
+				<li style="margin-left:1em">At will: <em>daylight, faerie fire, thaumaturgy</em></li>
+				<li style="margin-left:1em">3/day each: <em>enthrall, fireball, sunbeam</em></li>
+				<li style="margin-left:1em">1/day each: <em>sunburst</em></li>
+			</ul>
+			<h4 style="margin-top:10px">Legendary Actions</h4>
+			<p>The lord can take 3 legendary actions, choosing from the options below. Only one legendary action option can be used at a time and only at the end of another creature’s turn. The lord regains spent legendary actions at the start of its turn.</p>
+			<ul class="unstyled">
+				<li><strong><em>Saber.</em></strong> The lord makes a Starmetal Saber attack.</li>
+				<li><strong><em>Burn Away (Costs 2 Actions).</em></strong> The lord ends one spell, magical effect, or condition on itself.</li>
+				<li><strong><em>Name the Stars (Costs 3 Actions).</em></strong> A star, a 20-foot-radius sphere, appears in a space the lord can see. Each other creature there makes a DC 19 Constitution saving throw, taking 33 (6d10) radiant damage on a failure, or half as much damage on a success. To move while in the star, a creature must succeed on a DC 19 Strength (Athletics) check. The star vanishes on the next initiative count 20.</li>
+			</ul>
+			<p><em>Source: Book of Ebon Tides, p. 178</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">fey</set>
+			<set name="alignment">neutral</set>
+			<set name="ac">18 (natural armor)</set>
+			<set name="hp">170 (20d8 + 80)</set>
+			<set name="speed">50 ft., fly 50 ft. (hover)</set>
+			<set name="strength">14</set>
+			<set name="dexterity">21</set>
+			<set name="constitution">18</set>
+			<set name="intelligence">18</set>
+			<set name="wisdom">18</set>
+			<set name="charisma">20</set>
+			<set name="saves">Con +10, Wis +10, Cha +11</set>
+			<set name="skills">Arcana +10, Perception +10</set>
+			<set name="resistances">cold; bludgeoning, piercing, and slashing damage from nonmagical weapons that aren’t cold iron</set>
+			<set name="immunities">fire, radiant</set>
+			<set name="conditionImmunities">charmed, frightened, poisoned</set>
+			<set name="senses">blindsight 30 ft., darkvision 120 ft., passive Perception 20</set>
+			<set name="languages">Celestial, Common, Elvish, Sylvan, Umbral; telepathy 100 ft.</set>
+			<set name="challenge">18</set>
+			<set name="proficiency">6</set>
+		</setters>
+	</element>
+
+	<element name="River Giant" type="Information" source="Book of Ebon Tides" id="ID_BET_INFORMATION_RIVER_GIANT_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Large giant, neutral</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 14 (hide armor)</li>
+				<li><strong>Hit Points</strong> 123 (13d10 + 52)</li>
+				<li><strong>Speed</strong> 40 ft., swim 20 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>20 (+5)</td><td>15 (+2)</td><td>18 (+4)</td><td>11 (+0)</td><td>14 (+2)</td><td>11 (+0)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Saving Throws</strong> Dex +5, Con +7, Wis +5</li>
+				<li><strong>Skills</strong> Athletics +8, Perception +5, Survival +5</li>
+				<li><strong>Damage Resistances</strong> cold</li>
+				<li><strong>Senses</strong> darkvision 60 ft., passive Perception 15</li>
+				<li><strong>Languages</strong> Common, Giant, Umbral</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 6 (2,300 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +3</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Hold Breath.</em></strong> The giant can hold its breath for 10 minutes.</li>
+				<li><strong><em>Magic Resistance.</em></strong> The giant has advantage on saving throws against spells and other magical effects.</li>
+				<li><strong><em>Mindful Wader.</em></strong> The giant is immune to the effects of dark water.</li>
+				<li><strong><em>Netted Strike.</em></strong> Once per turn, the giant can deal an extra 10 (3d6) damage to a restrained creature it hits with a weapon attack.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> The giant makes one Mooncatcher’s Net attack, then two staff attacks.</li>
+				<li><strong><em>Staff.</em></strong> <em>Melee or Ranged Weapon Attack:</em> +8 to hit, reach 5 ft. or range 20/60 ft., one target. <em>Hit:</em> 14 (2d8 + 5) bludgeoning damage.</li>
+				<li><strong><em>Mooncatcher’s Net.</em></strong> <em><em>Ranged Weapon Attack:</em></em> +9 to hit, range 20/60 ft., one Small, Medium, or Large creature. <em><em>Hit:</em></em> The target is restrained until it escapes. A creature can use its action to make a DC 16 Strength check to free itself or another. Dealing 15 slashing damage to the net (AC 14) also frees it.</li>
+			</ul>
+			<p><em>Source: Book of Ebon Tides, p. 181</em></p>
+		</description>
+		<setters>
+			<set name="size">Large</set>
+			<set name="type">giant</set>
+			<set name="alignment">neutral</set>
+			<set name="ac">14 (hide armor)</set>
+			<set name="hp">123 (13d10 + 52)</set>
+			<set name="speed">40 ft., swim 20 ft.</set>
+			<set name="strength">20</set>
+			<set name="dexterity">15</set>
+			<set name="constitution">18</set>
+			<set name="intelligence">11</set>
+			<set name="wisdom">14</set>
+			<set name="charisma">11</set>
+			<set name="saves">Dex +5, Con +7, Wis +5</set>
+			<set name="skills">Athletics +8, Perception +5, Survival +5</set>
+			<set name="resistances">cold</set>
+			<set name="senses">darkvision 60 ft., passive Perception 15</set>
+			<set name="languages">Common, Giant, Umbral</set>
+			<set name="challenge">6</set>
+			<set name="proficiency">3</set>
+		</setters>
+	</element>
+
+	<element name="River Spirit" type="Information" source="Book of Ebon Tides" id="ID_BET_INFORMATION_RIVER_SPIRIT_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium fey, lawful neutral</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 16 (natural armor)</li>
+				<li><strong>Hit Points</strong> 65 (10d8 + 20)</li>
+				<li><strong>Speed</strong> 30 ft., swim 60 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>17 (+3)</td><td>14 (+2)</td><td>14 (+2)</td><td>11 (+0)</td><td>14 (+2)</td><td>15 (+2)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Skills</strong> Intimidation +6, Perception +6, Stealth +6</li>
+				<li><strong>Damage Resistances</strong> cold; bludgeoning, piercing, and slashing damage from nonmagical weapons that aren’t cold iron</li>
+				<li><strong>Condition Immunities</strong> grappled, restrained</li>
+				<li><strong>Senses</strong> darkvision 60 ft., passive Perception 16</li>
+				<li><strong>Languages</strong> Common, Sylvan, Umbral</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 4 (1,100 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Bridge Defender.</em></strong> A creature the spirit hits with an opportunity attack has a speed of 0 until the start of its next turn. The spirit can make opportunity attacks even against creatures that Disengage.</li>
+				<li><strong><em>Duty Bound.</em></strong> The spirit can’t willingly go more than 300 feet from the bridge or place it is bound to. If forced farther, it bursts into mist and reappears there. If slain, it reappears there after 24 hours with all its hit points.</li>
+				<li><strong><em>Stepping-Stones.</em></strong> Solid stones of water appear wherever the spirit steps, so it can move in any direction as if flying. They support only the spirit.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> The spirit makes two longsword attacks.</li>
+				<li><strong><em>Longsword.</em></strong> <em>Melee Weapon Attack:</em> +5 to hit, reach 5 ft., one target. <em>Hit:</em> 12 (2d8 + 3) slashing damage.</li>
+				<li><strong><em>Liquid Lash.</em></strong> <em>Ranged Spell Attack:</em> +5 to hit, range 30/120 ft., one target. <em>Hit:</em> 7 (1d8 + 3) bludgeoning damage, and a creature must succeed on a DC 13 Dexterity saving throw or be pulled 25 feet closer to the spirit.</li>
+			</ul>
+			<p><em>Source: Book of Ebon Tides, p. 182</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">fey</set>
+			<set name="alignment">lawful neutral</set>
+			<set name="ac">16 (natural armor)</set>
+			<set name="hp">65 (10d8 + 20)</set>
+			<set name="speed">30 ft., swim 60 ft.</set>
+			<set name="strength">17</set>
+			<set name="dexterity">14</set>
+			<set name="constitution">14</set>
+			<set name="intelligence">11</set>
+			<set name="wisdom">14</set>
+			<set name="charisma">15</set>
+			<set name="skills">Intimidation +6, Perception +6, Stealth +6</set>
+			<set name="resistances">cold; bludgeoning, piercing, and slashing damage from nonmagical weapons that aren’t cold iron</set>
+			<set name="conditionImmunities">grappled, restrained</set>
+			<set name="senses">darkvision 60 ft., passive Perception 16</set>
+			<set name="languages">Common, Sylvan, Umbral</set>
+			<set name="challenge">4</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Rose Golem" type="Information" source="Book of Ebon Tides" id="ID_BET_INFORMATION_ROSE_GOLEM_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Large construct, unaligned</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 15 (natural armor)</li>
+				<li><strong>Hit Points</strong> 136 (16d10 + 48)</li>
+				<li><strong>Speed</strong> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>18 (+4)</td><td>8 (-1)</td><td>16 (+3)</td><td>5 (-3)</td><td>10 (+0)</td><td>7 (-2)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Skills</strong> Stealth +2</li>
+				<li><strong>Damage Resistances</strong> bludgeoning, piercing, and slashing damage from nonmagical weapons that aren’t adamantine</li>
+				<li><strong>Damage Immunities</strong> poison, psychic</li>
+				<li><strong>Condition Immunities</strong> charmed, exhaustion, frightened, paralyzed, petrified, poisoned</li>
+				<li><strong>Senses</strong> blindsight 60 ft. (blind beyond this radius), passive Perception 10</li>
+				<li><strong>Languages</strong> understands its creator’s language but can’t speak</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 6 (2,300 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +3</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>False Appearance.</em></strong> While motionless, the golem is indistinguishable from a hedge of rose bushes.</li>
+				<li><strong><em>Immutable Form.</em></strong> The golem is immune to any spell or effect that would alter its form.</li>
+				<li><strong><em>Magic Resistance.</em></strong> The golem has advantage on saving throws against spells and other magical effects.</li>
+				<li><strong><em>Magic Weapons.</em></strong> The golem’s weapon attacks are magical.</li>
+				<li><strong><em>Thorn’s Kiss.</em></strong> This curse puts a creature into a deep magical sleep until <em>remove curse</em> or <em>wish</em> ends it. A creature at 0 hit points becomes stable, and regains hit points as normal if it sleeps through a long rest. It can still starve. Creatures that magic can’t put to sleep are immune.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> The golem makes two slam attacks.</li>
+				<li><strong><em>Slam.</em></strong> <em>Melee Weapon Attack:</em> +7 to hit, reach 5 ft., one target. <em>Hit:</em> 13 (2d8 + 4) bludgeoning damage. A creature this reduces to 0 hit points is cursed with Thorn’s Kiss.</li>
+				<li><strong><em>Soporific Scent.</em></strong> Each creature that breathes within 60 feet of the golem must succeed on a DC 11 Constitution saving throw or fall into a magical sleep, unconscious, for 1 hour or until it takes damage. The golem must use a bonus action on each later turn to continue the scent, which ends if it is incapacitated or chooses to stop. The DC increases by 1 at the start of each round it continues.</li>
+			</ul>
+			<p><em>Source: Book of Ebon Tides, p. 183</em></p>
+		</description>
+		<setters>
+			<set name="size">Large</set>
+			<set name="type">construct</set>
+			<set name="alignment">unaligned</set>
+			<set name="ac">15 (natural armor)</set>
+			<set name="hp">136 (16d10 + 48)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">18</set>
+			<set name="dexterity">8</set>
+			<set name="constitution">16</set>
+			<set name="intelligence">5</set>
+			<set name="wisdom">10</set>
+			<set name="charisma">7</set>
+			<set name="skills">Stealth +2</set>
+			<set name="resistances">bludgeoning, piercing, and slashing damage from nonmagical weapons that aren’t adamantine</set>
+			<set name="immunities">poison, psychic</set>
+			<set name="conditionImmunities">charmed, exhaustion, frightened, paralyzed, petrified, poisoned</set>
+			<set name="senses">blindsight 60 ft. (blind beyond this radius), passive Perception 10</set>
+			<set name="languages">understands its creator’s language but can’t speak</set>
+			<set name="challenge">6</set>
+			<set name="proficiency">3</set>
+		</setters>
+	</element>
+
+	<element name="Sable Elf" type="Information" source="Book of Ebon Tides" id="ID_BET_INFORMATION_SABLE_ELF_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium humanoid (sable elf), any alignment</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 13 (leather)</li>
+				<li><strong>Hit Points</strong> 13 (3d8)</li>
+				<li><strong>Speed</strong> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>10 (+0)</td><td>14 (+2)</td><td>10 (+0)</td><td>14 (+2)</td><td>11 (+0)</td><td>12 (+1)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Skills</strong> Arcana +4, Perception +2, Stealth +4</li>
+				<li><strong>Senses</strong> darkvision 60 ft., passive Perception 12</li>
+				<li><strong>Languages</strong> Common, Elvish, Sylvan, Umbral</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 1/4 (50 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Fey Ancestry.</em></strong> The elf has advantage on saves against being charmed, and magic can’t put it to sleep.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> The elf makes two shortsword attacks or two longbow attacks.</li>
+				<li><strong><em>Shortsword.</em></strong> <em>Melee Weapon Attack:</em> +4 to hit, reach 5 ft., one target. <em>Hit:</em> 5 (1d6 + 2) piercing damage.</li>
+				<li><strong><em>Longbow.</em></strong> <em>Ranged Weapon Attack:</em> +4 to hit, range 150/600 ft., one target. <em>Hit:</em> 6 (1d8 + 2) piercing damage.</li>
+				<li><strong><em>Spellcasting.</em></strong> The elf casts one of these spells with no material components, using Intelligence (spell save DC 12):</li>
+				<li style="margin-left:1em">At will: <em>acid splash</em></li>
+				<li style="margin-left:1em">1/day each: <em>fog cloud, sleet storm</em></li>
+			</ul>
+			<p><em>Source: Book of Ebon Tides, p. 184</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">humanoid (sable elf)</set>
+			<set name="alignment">any alignment</set>
+			<set name="ac">13 (leather)</set>
+			<set name="hp">13 (3d8)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">10</set>
+			<set name="dexterity">14</set>
+			<set name="constitution">10</set>
+			<set name="intelligence">14</set>
+			<set name="wisdom">11</set>
+			<set name="charisma">12</set>
+			<set name="skills">Arcana +4, Perception +2, Stealth +4</set>
+			<set name="senses">darkvision 60 ft., passive Perception 12</set>
+			<set name="languages">Common, Elvish, Sylvan, Umbral</set>
+			<set name="challenge">1/4</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Sable Elf Hierophant" type="Information" source="Book of Ebon Tides" id="ID_BET_INFORMATION_SABLE_ELF_HIEROPHANT_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium humanoid (sable elf), any alignment</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 11 (14 with mage armor)</li>
+				<li><strong>Hit Points</strong> 90 (20d8)</li>
+				<li><strong>Speed</strong> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>10 (+0)</td><td>13 (+1)</td><td>10 (+0)</td><td>18 (+4)</td><td>11 (+0)</td><td>12 (+1)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Saving Throws</strong> Int +6, Wis +2</li>
+				<li><strong>Skills</strong> Arcana +6, Perception +2, Stealth +3</li>
+				<li><strong>Senses</strong> darkvision 60 ft., passive Perception 12</li>
+				<li><strong>Languages</strong> Common, Elvish, Sylvan, Umbral</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 9 (5,000 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +4</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Fey Ancestry.</em></strong> The hierophant has advantage on saves against being charmed, and magic can’t put it to sleep.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> The hierophant makes three spellburn attacks.</li>
+				<li><strong><em>Spellburn.</em></strong> <em>Melee Spell Attack:</em> +6 to hit, reach 5 ft., one target. <em>Hit:</em> 27 (5d10) force damage.</li>
+				<li><strong><em>Spellcasting.</em></strong> The hierophant casts one of these spells, using Intelligence (spell save DC 14):</li>
+				<li style="margin-left:1em">At will: <em>dancing lights, light, mage hand, prestidigitation</em></li>
+				<li style="margin-left:1em">2/day each: <em>dispel magic, lightning bolt, mage armor, web</em></li>
+				<li style="margin-left:1em">1/day each: <em>banishment, black tentacles, fire shield, hypnotic pattern, teleportation circle</em></li>
+				<li><strong><em>Voice of Hecate (1/Day).</em></strong> Each creature within 300 feet of the hierophant must succeed on a DC 15 Charisma saving throw or be frightened for 1 minute. The target repeats the save at the end of each of its turns, ending the effect on a success.</li>
+			</ul>
+			<h4 style="margin-top:10px">Bonus Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Witch Eye.</em></strong> The hierophant casts <em>detect magic</em> without a spell slot.</li>
+			</ul>
+			<p><em>Source: Book of Ebon Tides, p. 185</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">humanoid (sable elf)</set>
+			<set name="alignment">any alignment</set>
+			<set name="ac">11 (14 with mage armor)</set>
+			<set name="hp">90 (20d8)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">10</set>
+			<set name="dexterity">13</set>
+			<set name="constitution">10</set>
+			<set name="intelligence">18</set>
+			<set name="wisdom">11</set>
+			<set name="charisma">12</set>
+			<set name="saves">Int +6, Wis +2</set>
+			<set name="skills">Arcana +6, Perception +2, Stealth +3</set>
+			<set name="senses">darkvision 60 ft., passive Perception 12</set>
+			<set name="languages">Common, Elvish, Sylvan, Umbral</set>
+			<set name="challenge">9</set>
+			<set name="proficiency">4</set>
+		</setters>
+	</element>
+
+	<element name="Shadow Fey Bandit" type="Information" source="Book of Ebon Tides" id="ID_BET_INFORMATION_SHADOW_FEY_BANDIT_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium humanoid (elf), lawful evil</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 15 (studded leather)</li>
+				<li><strong>Hit Points</strong> 44 (8d8 + 8)</li>
+				<li><strong>Speed</strong> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>10 (+0)</td><td>16 (+3)</td><td>12 (+1)</td><td>12 (+1)</td><td>14 (+2)</td><td>13 (+1)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Skills</strong> Perception +4, Stealth +5</li>
+				<li><strong>Senses</strong> darkvision 60 ft., passive Perception 14</li>
+				<li><strong>Languages</strong> Common, Elvish, Umbral</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 1 (200 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Fey Ancestry.</em></strong> The bandit has advantage on saves against being charmed, and magic can’t put it to sleep.</li>
+				<li><strong><em>Sunlight Sensitivity.</em></strong> In sunlight, the bandit has disadvantage on attack rolls and on Wisdom (Perception) checks that rely on sight.</li>
+				<li><strong><em>Traveler in Darkness.</em></strong> The bandit has advantage on Intelligence (Arcana) checks about shadow roads and shadow magic spells or items.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Shortsword.</em></strong> <em>Melee Weapon Attack:</em> +5 to hit, reach 5 ft., one target. <em>Hit:</em> 6 (1d6 + 3) piercing damage.</li>
+				<li><strong><em>Shortbow.</em></strong> <em>Ranged Weapon Attack:</em> +5 to hit, range 80/320 ft., one target. <em>Hit:</em> 6 (1d6 + 3) piercing damage.</li>
+				<li><strong><em>Shadow Cloak (Recharges after a Short or Long Rest).</em></strong> While in dim light or darkness, the bandit and its equipment become invisible for up to 1 hour, or until it attacks, casts a spell, or its concentration ends (as if on a spell).</li>
+			</ul>
+			<h4 style="margin-top:10px">Bonus Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Shadow Traveler (3/Day).</em></strong> While in shadows, dim light, or darkness, the bandit teleports to a space it can see within 30 feet, leaving inky smoke at both ends.</li>
+			</ul>
+			<p><em>Source: Book of Ebon Tides, p. 186</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">humanoid (elf)</set>
+			<set name="alignment">lawful evil</set>
+			<set name="ac">15 (studded leather)</set>
+			<set name="hp">44 (8d8 + 8)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">10</set>
+			<set name="dexterity">16</set>
+			<set name="constitution">12</set>
+			<set name="intelligence">12</set>
+			<set name="wisdom">14</set>
+			<set name="charisma">13</set>
+			<set name="skills">Perception +4, Stealth +5</set>
+			<set name="senses">darkvision 60 ft., passive Perception 14</set>
+			<set name="languages">Common, Elvish, Umbral</set>
+			<set name="challenge">1</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Shadow Goblin Chieftain" type="Information" source="Book of Ebon Tides" id="ID_BET_INFORMATION_SHADOW_GOBLIN_CHIEFTAIN_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Small humanoid (goblinoid), neutral evil</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 14 (chain shirt)</li>
+				<li><strong>Hit Points</strong> 52 (8d6 + 24)</li>
+				<li><strong>Speed</strong> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>16 (+3)</td><td>12 (+1)</td><td>16 (+3)</td><td>13 (+1)</td><td>12 (+1)</td><td>14 (+2)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Skills</strong> Deception +4, Insight +3, Intimidation +4, Sleight of Hand +3, Stealth +3</li>
+				<li><strong>Senses</strong> darkvision 60 ft., passive Perception 11</li>
+				<li><strong>Languages</strong> Common, Elvish, Goblin, Umbral</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 2 (450 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Shadow Camouflage.</em></strong> The chieftain has advantage on Dexterity (Stealth) checks to hide in dim light or darkness.</li>
+				<li><strong><em>Sunlight Sensitivity.</em></strong> In sunlight, the chieftain has disadvantage on attack rolls and on Wisdom (Perception) checks that rely on sight.</li>
+				<li><strong><em>Unseelie Blessing.</em></strong> The chieftain has advantage on saves against being charmed, and magic can’t put it to sleep.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> The chieftain makes two greataxe attacks.</li>
+				<li><strong><em>Greataxe.</em></strong> <em>Melee Weapon Attack:</em> +5 to hit, reach 5 ft., one target. <em>Hit:</em> 9 (1d12 + 3) slashing damage.</li>
+				<li><strong><em>Carving Knife.</em></strong> <em>Melee or Ranged Weapon Attack:</em> +5 to hit, reach 5 ft. or range 20/60 ft., one target. <em>Hit:</em> 5 (1d4 + 3) piercing damage.</li>
+			</ul>
+			<h4 style="margin-top:10px">Bonus Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Stink Eye.</em></strong> One creature the chieftain can see within 30 feet that can hear and see it must succeed on a DC 12 Charisma saving throw or have disadvantage on ability checks, attack rolls, and saves until the start of the chieftain’s next turn.</li>
+			</ul>
+			<h4 style="margin-top:10px">Reactions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Minion Shield.</em></strong> When a creature the chieftain can see targets it with an attack, the chieftain swaps places with an ally within 5 feet, which becomes the target instead.</li>
+			</ul>
+			<p><em>Source: Book of Ebon Tides, p. 187</em></p>
+		</description>
+		<setters>
+			<set name="size">Small</set>
+			<set name="type">humanoid (goblinoid)</set>
+			<set name="alignment">neutral evil</set>
+			<set name="ac">14 (chain shirt)</set>
+			<set name="hp">52 (8d6 + 24)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">16</set>
+			<set name="dexterity">12</set>
+			<set name="constitution">16</set>
+			<set name="intelligence">13</set>
+			<set name="wisdom">12</set>
+			<set name="charisma">14</set>
+			<set name="skills">Deception +4, Insight +3, Intimidation +4, Sleight of Hand +3, Stealth +3</set>
+			<set name="senses">darkvision 60 ft., passive Perception 11</set>
+			<set name="languages">Common, Elvish, Goblin, Umbral</set>
+			<set name="challenge">2</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Shadow Goblin Scribe" type="Information" source="Book of Ebon Tides" id="ID_BET_INFORMATION_SHADOW_GOBLIN_SCRIBE_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Small humanoid (goblinoid), any non-chaotic alignment</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 14 (leather)</li>
+				<li><strong>Hit Points</strong> 21 (6d6)</li>
+				<li><strong>Speed</strong> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>9 (-1)</td><td>16 (+3)</td><td>11 (+0)</td><td>17 (+3)</td><td>12 (+1)</td><td>12 (+1)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Skills</strong> Arcana +5, History +5, Stealth +5</li>
+				<li><strong>Senses</strong> darkvision 60 ft., passive Perception 11</li>
+				<li><strong>Languages</strong> Common, Elvish, Goblin, Umbral</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 1 (200 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Shadow Camouflage.</em></strong> The scribe has advantage on Dexterity (Stealth) checks to hide in dim light or darkness.</li>
+				<li><strong><em>Sunlight Sensitivity.</em></strong> In sunlight, the scribe has disadvantage on attack rolls and on Wisdom (Perception) checks that rely on sight.</li>
+				<li><strong><em>Unseelie Blessing.</em></strong> The scribe has advantage on saves against being charmed, and magic can’t put it to sleep.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Quill.</em></strong> <em>Melee or Ranged Weapon Attack:</em> +5 to hit, reach 5 ft. or range 20/60 ft., one target. <em>Hit:</em> 5 (1d4 + 3) piercing damage.</li>
+				<li><strong><em>Notarize (1/Day).</em></strong> The scribe marks a creature it can see within 60 feet for 24 hours. The creature has disadvantage on saves against the scribe’s spells.</li>
+				<li><strong><em>Spellcasting.</em></strong> The scribe casts one of these spells with no material components, using Intelligence (spell save DC 13):</li>
+				<li style="margin-left:1em">At will: <em>acid splash, mage hand</em></li>
+				<li style="margin-left:1em">2/day each: <em>command, hold person, illusory script</em></li>
+				<li style="margin-left:1em">1/day each: <em>suggestion</em></li>
+				<li><strong><em>Stink Eye.</em></strong> One creature the scribe can see within 30 feet that can hear and see it must succeed on a DC 11 Charisma saving throw or have disadvantage on its next ability check, attack roll, or save before the start of the scribe’s next turn.</li>
+			</ul>
+			<h4 style="margin-top:10px">Bonus Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Nimble Escape.</em></strong> The scribe takes the Disengage or Hide action.</li>
+			</ul>
+			<h4 style="margin-top:10px">Reactions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Vengeful Jinx.</em></strong> When a creature the scribe can see hits it with an attack, that creature has disadvantage on attack rolls until the end of its next turn.</li>
+			</ul>
+			<p><em>Source: Book of Ebon Tides, p. 188</em></p>
+		</description>
+		<setters>
+			<set name="size">Small</set>
+			<set name="type">humanoid (goblinoid)</set>
+			<set name="alignment">any non-chaotic alignment</set>
+			<set name="ac">14 (leather)</set>
+			<set name="hp">21 (6d6)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">9</set>
+			<set name="dexterity">16</set>
+			<set name="constitution">11</set>
+			<set name="intelligence">17</set>
+			<set name="wisdom">12</set>
+			<set name="charisma">12</set>
+			<set name="skills">Arcana +5, History +5, Stealth +5</set>
+			<set name="senses">darkvision 60 ft., passive Perception 11</set>
+			<set name="languages">Common, Elvish, Goblin, Umbral</set>
+			<set name="challenge">1</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Shadowspider Swarm" type="Information" source="Book of Ebon Tides" id="ID_BET_INFORMATION_SHADOWSPIDER_SWARM_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Large swarm of Tiny monstrosities, neutral evil</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 15 (natural armor)</li>
+				<li><strong>Hit Points</strong> 102 (12d10 + 36)</li>
+				<li><strong>Speed</strong> 30 ft., climb 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>14 (+2)</td><td>18 (+4)</td><td>16 (+3)</td><td>8 (-1)</td><td>10 (+0)</td><td>5 (-3)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Damage Resistances</strong> bludgeoning, piercing, slashing</li>
+				<li><strong>Damage Immunities</strong> cold, necrotic</li>
+				<li><strong>Condition Immunities</strong> charmed, frightened, grappled, paralyzed, petrified, prone, restrained, stunned</li>
+				<li><strong>Senses</strong> darkvision 120 ft., passive Perception 10</li>
+				<li><strong>Languages</strong> —</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 5 (1,800 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +3</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Darkwalkers.</em></strong> In darkness, the swarm is invisible.</li>
+				<li><strong><em>Sense Life.</em></strong> The swarm can pinpoint warm, living creatures within 30 feet.</li>
+				<li><strong><em>Swarm.</em></strong> The swarm can occupy another creature’s space and vice versa, and can move through any opening large enough for a Tiny shadowspider. It can’t regain hit points or gain temporary hit points.</li>
+				<li><strong><em>Wasting Wave.</em></strong> A creature that enters the swarm’s space for the first time on a turn or ends its turn there must succeed on a DC 14 Constitution saving throw or gain one level of shadow corruption.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Shadow Bites.</em></strong> <em><em>Melee Weapon Attack:</em></em> +7 to hit, reach 0 ft., one creature in the swarm’s space. <em><em>Hit:</em></em> 14 (4d6) piercing damage, or 7 (2d6) piercing damage if the swarm has half its hit points or fewer. The target makes a DC 14 Constitution saving throw, taking 9 (2d8) necrotic damage and 9 (2d8) cold damage on a failure, or half as much damage on a success.</li>
+			</ul>
+			<p><em>Source: Book of Ebon Tides, p. 190</em></p>
+		</description>
+		<setters>
+			<set name="size">Large</set>
+			<set name="type">swarm of Tiny monstrosities</set>
+			<set name="alignment">neutral evil</set>
+			<set name="ac">15 (natural armor)</set>
+			<set name="hp">102 (12d10 + 36)</set>
+			<set name="speed">30 ft., climb 30 ft.</set>
+			<set name="strength">14</set>
+			<set name="dexterity">18</set>
+			<set name="constitution">16</set>
+			<set name="intelligence">8</set>
+			<set name="wisdom">10</set>
+			<set name="charisma">5</set>
+			<set name="resistances">bludgeoning, piercing, slashing</set>
+			<set name="immunities">cold, necrotic</set>
+			<set name="conditionImmunities">charmed, frightened, grappled, paralyzed, petrified, prone, restrained, stunned</set>
+			<set name="senses">darkvision 120 ft., passive Perception 10</set>
+			<set name="languages">—</set>
+			<set name="challenge">5</set>
+			<set name="proficiency">3</set>
+		</setters>
+	</element>
+
+	<element name="Styx Giant" type="Information" source="Book of Ebon Tides" id="ID_BET_INFORMATION_STYX_GIANT_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Large giant, neutral</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 14 (hide armor)</li>
+				<li><strong>Hit Points</strong> 182</li>
+				<li><strong>Speed</strong> 40 ft., swim 20 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>20 (+5)</td><td>15 (+2)</td><td>18 (+4)</td><td>11 (+0)</td><td>18 (+4)</td><td>11 (+0)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Saving Throws</strong> Dex +5, Con +7, Wis +7</li>
+				<li><strong>Skills</strong> Athletics +8, Perception +7, Survival +7</li>
+				<li><strong>Damage Resistances</strong> cold</li>
+				<li><strong>Senses</strong> darkvision 60 ft., passive Perception 17</li>
+				<li><strong>Languages</strong> Common, Giant, Umbral</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 8 (3,900 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +3</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Confusing Memories.</em></strong> A creature trapped in the giant’s Mooncatcher’s Net makes a DC 15 Wisdom saving throw at the start of its turn. On a failure, roll a d6 for what it does that turn: 1–2, nothing; 3–4, it casts a random spell at a random creature it can see, or does nothing if it can’t cast spells; 5–6, it makes an attack against a random creature it can see.</li>
+				<li><strong><em>Hold Breath.</em></strong> The giant can hold its breath for 10 minutes.</li>
+				<li><strong><em>Magic Resistance.</em></strong> The giant has advantage on saving throws against spells and other magical effects.</li>
+				<li><strong><em>Mindful Wader.</em></strong> The giant is immune to the effects of dark water.</li>
+				<li><strong><em>Netted Strike.</em></strong> Twice on its turn, the giant can deal an extra 10 (3d6) damage to a restrained creature it hits with a weapon attack.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> The giant makes one Mooncatcher’s Net attack, then two staff attacks.</li>
+				<li><strong><em>Staff.</em></strong> <em>Melee or Ranged Weapon Attack:</em> +8 to hit, reach 5 ft. or range 20/60 ft., one target. <em>Hit:</em> 14 (2d8 + 5) bludgeoning damage.</li>
+				<li><strong><em>Mooncatcher’s Net.</em></strong> <em><em>Ranged Weapon Attack:</em></em> +9 to hit, range 20/60 ft., one Small, Medium, or Large creature. <em><em>Hit:</em></em> The target is restrained until it escapes. A creature can use its action to make a DC 16 Strength check to free itself or another. Dealing 15 slashing damage to the net (AC 14) also frees it.</li>
+				<li><strong><em>Spellcasting.</em></strong> The giant casts one of these spells with no material components, using Wisdom (spell save DC 15):</li>
+				<li style="margin-left:1em">At will: <em>chill touch (as a 5th-level caster), darkness</em></li>
+				<li style="margin-left:1em">1/day each: <em>control water, hypnotic pattern, modify memory</em></li>
+			</ul>
+			<h4 style="margin-top:10px">Bonus Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Shadow Traveler (3/Day).</em></strong> While in shadows, dim light, or darkness, the giant teleports to a space it can see within 30 feet, leaving inky smoke at both ends.</li>
+			</ul>
+			<h4 style="margin-top:10px">Reactions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Shadow Cloak (3/Day).</em></strong> When an attack targets the giant, until the start of the giant’s next turn attacks against it have disadvantage, and it has resistance to radiant damage.</li>
+			</ul>
+			<p><em>Source: Book of Ebon Tides, p. 181</em></p>
+		</description>
+		<setters>
+			<set name="size">Large</set>
+			<set name="type">giant</set>
+			<set name="alignment">neutral</set>
+			<set name="ac">14 (hide armor)</set>
+			<set name="hp">182</set>
+			<set name="speed">40 ft., swim 20 ft.</set>
+			<set name="strength">20</set>
+			<set name="dexterity">15</set>
+			<set name="constitution">18</set>
+			<set name="intelligence">11</set>
+			<set name="wisdom">18</set>
+			<set name="charisma">11</set>
+			<set name="saves">Dex +5, Con +7, Wis +7</set>
+			<set name="skills">Athletics +8, Perception +7, Survival +7</set>
+			<set name="resistances">cold</set>
+			<set name="senses">darkvision 60 ft., passive Perception 17</set>
+			<set name="languages">Common, Giant, Umbral</set>
+			<set name="challenge">8</set>
+			<set name="proficiency">3</set>
+		</setters>
+	</element>
+
+	<element name="Umbral Tailor" type="Information" source="Book of Ebon Tides" id="ID_BET_INFORMATION_UMBRAL_TAILOR_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium humanoid (any race), any neutral alignment</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 15 (studded leather)</li>
+				<li><strong>Hit Points</strong> 44 (8d8 + 8)</li>
+				<li><strong>Speed</strong> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>10 (+0)</td><td>16 (+3)</td><td>12 (+1)</td><td>13 (+1)</td><td>16 (+3)</td><td>15 (+2)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Saving Throws</strong> Wis +5, Cha +4</li>
+				<li><strong>Skills</strong> Arcana +3, Insight +5, Sleight of Hand +5</li>
+				<li><strong>Senses</strong> darkvision 60 ft., passive Perception 13</li>
+				<li><strong>Languages</strong> Common, Umbral</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 1 (200 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Shadow Patch.</em></strong> With a 1-hour ritual and 200 gp of components, the tailor undoes the effects of shadow corruption on a willing subject.</li>
+				<li><strong><em>Soul Read.</em></strong> The tailor learns the emotional state of a creature it can see within 30 feet, and whether it is diseased, corrupted, cursed, or under a spell. Creatures without souls are unaffected.</li>
+				<li><strong><em>Sunlight Sensitivity.</em></strong> In sunlight, the tailor has disadvantage on attack rolls and on Wisdom (Perception) checks that rely on sight.</li>
+				<li><strong><em>Unseelie Blessing.</em></strong> The tailor has advantage on saves against being charmed, and magic can’t put it to sleep.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Bone Needle.</em></strong> <em>Melee Weapon Attack:</em> +5 to hit, reach 5 ft., one target. <em>Hit:</em> 6 (1d6 + 3) piercing damage, and a creature must succeed on a DC 10 Constitution saving throw or be paralyzed for 1 minute. The target repeats the save at the end of each of its turns, ending the effect on a success.</li>
+				<li><strong><em>Spellcasting.</em></strong> The tailor casts one of these spells with no material components, using Wisdom (spell save DC 13):</li>
+				<li style="margin-left:1em">At will: <em>guidance, mending, spare the dying</em></li>
+				<li style="margin-left:1em">3/day each: <em>lesser restoration, remove curse</em></li>
+				<li style="margin-left:1em">1/day each: <em>greater restoration (the target must take a long rest)</em></li>
+			</ul>
+			<p><em>Source: Book of Ebon Tides, p. 191</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">humanoid (any race)</set>
+			<set name="alignment">any neutral alignment</set>
+			<set name="ac">15 (studded leather)</set>
+			<set name="hp">44 (8d8 + 8)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">10</set>
+			<set name="dexterity">16</set>
+			<set name="constitution">12</set>
+			<set name="intelligence">13</set>
+			<set name="wisdom">16</set>
+			<set name="charisma">15</set>
+			<set name="saves">Wis +5, Cha +4</set>
+			<set name="skills">Arcana +3, Insight +5, Sleight of Hand +5</set>
+			<set name="senses">darkvision 60 ft., passive Perception 13</set>
+			<set name="languages">Common, Umbral</set>
+			<set name="challenge">1</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Wandering Pond" type="Information" source="Book of Ebon Tides" id="ID_BET_INFORMATION_WANDERING_POND_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Large ooze, chaotic neutral</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 7</li>
+				<li><strong>Hit Points</strong> 85 (10d10 + 30)</li>
+				<li><strong>Speed</strong> 20 ft., swim 20 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>16 (+3)</td><td>5 (-3)</td><td>16 (+3)</td><td>1 (-5)</td><td>6 (-2)</td><td>1 (-5)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Damage Immunities</strong> acid, cold, lightning, slashing</li>
+				<li><strong>Condition Immunities</strong> blinded, charmed, deafened, exhaustion, frightened, prone</li>
+				<li><strong>Senses</strong> blindsight 60 ft. (blind beyond this radius), passive Perception 8</li>
+				<li><strong>Languages</strong> —</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 5 (1,800 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +3</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Dowsing Sense.</em></strong> The pond knows the direction, size, and location of every body of water of at least 30 gallons within 1 mile.</li>
+				<li><strong><em>Faerie Glamour.</em></strong> While motionless, the pond looks, sounds, and smells like a charming pond. Touching it reveals the truth, and creatures that see through illusions aren’t fooled.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> The pond makes two pseudopod attacks.</li>
+				<li><strong><em>Pseudopod.</em></strong> <em>Melee Weapon Attack:</em> +6 to hit, reach 5 ft., one target. <em>Hit:</em> 6 (1d6 + 3) bludgeoning damage plus 18 (4d8) acid damage, and the target is grappled (escape DC 13).</li>
+				<li><strong><em>Vortex.</em></strong> The pond engulfs a Medium or smaller creature it is grappling, one at a time. The creature is blinded and restrained, has total cover against effects outside, and takes 10 (3d6) acid damage at the start of each of the pond’s turns. One reduced to 0 hit points this way becomes stable and teleports to a random body of water within 1 mile. Unless incapacitated, the pond can release a creature at any time (no action), and it does so if it dies. The creature lands prone within 5 feet.</li>
+			</ul>
+			<p><em>Source: Book of Ebon Tides, p. 192</em></p>
+		</description>
+		<setters>
+			<set name="size">Large</set>
+			<set name="type">ooze</set>
+			<set name="alignment">chaotic neutral</set>
+			<set name="ac">7</set>
+			<set name="hp">85 (10d10 + 30)</set>
+			<set name="speed">20 ft., swim 20 ft.</set>
+			<set name="strength">16</set>
+			<set name="dexterity">5</set>
+			<set name="constitution">16</set>
+			<set name="intelligence">1</set>
+			<set name="wisdom">6</set>
+			<set name="charisma">1</set>
+			<set name="immunities">acid, cold, lightning, slashing</set>
+			<set name="conditionImmunities">blinded, charmed, deafened, exhaustion, frightened, prone</set>
+			<set name="senses">blindsight 60 ft. (blind beyond this radius), passive Perception 8</set>
+			<set name="languages">—</set>
+			<set name="challenge">5</set>
+			<set name="proficiency">3</set>
+		</setters>
+	</element>
+</elements>

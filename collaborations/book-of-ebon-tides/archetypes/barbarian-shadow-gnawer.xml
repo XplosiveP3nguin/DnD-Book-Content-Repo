@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Shadow Gnawer</name>
+		<description>Personal-use Aurora content for Book of Ebon Tides. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Shadow Gnawer" type="Archetype" source="Book of Ebon Tides" id="ID_BET_ARCHETYPE_BARBARIAN_SHADOW_GNAWER">
+		<supports>Primal Path</supports>
+		<description>
+			<p class="flavor">You swallow raw shadow, to spare others from it or because you can’t stop.</p>
+			<div element="ID_BET_ARCHETYPE_FEATURE_BARBARIAN_SHADOW_GNAWER_SHADOW_SMOKE" />
+			<div element="ID_BET_ARCHETYPE_FEATURE_BARBARIAN_SHADOW_GNAWER_CREEPING_FOG" />
+			<div element="ID_BET_ARCHETYPE_FEATURE_BARBARIAN_SHADOW_GNAWER_CONSUME_DARKNESS" />
+			<div element="ID_BET_ARCHETYPE_FEATURE_BARBARIAN_SHADOW_GNAWER_CORROSIVE_HAZE" />
+			<p><i>Source: Book of Ebon Tides, p. 49</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_BET_ARCHETYPE_FEATURE_BARBARIAN_SHADOW_GNAWER_SHADOW_SMOKE" level="3" />
+			<grant type="Archetype Feature" id="ID_BET_ARCHETYPE_FEATURE_BARBARIAN_SHADOW_GNAWER_CREEPING_FOG" level="6" />
+			<grant type="Archetype Feature" id="ID_BET_ARCHETYPE_FEATURE_BARBARIAN_SHADOW_GNAWER_CONSUME_DARKNESS" level="10" />
+			<grant type="Archetype Feature" id="ID_BET_ARCHETYPE_FEATURE_BARBARIAN_SHADOW_GNAWER_CORROSIVE_HAZE" level="14" />
+		</rules>
+	</element>
+
+	<element name="Shadow Smoke" type="Archetype Feature" source="Book of Ebon Tides" id="ID_BET_ARCHETYPE_FEATURE_BARBARIAN_SHADOW_GNAWER_SHADOW_SMOKE">
+		<description>
+			<p>While you rage, smoke extends 10 feet from you. Any other creature that starts its turn in it has disadvantage on its next attack roll.</p>
+			<p><i>Source: Book of Ebon Tides, p. 49</i></p>
+		</description>
+		<sheet>
+			<description>While raging, a creature that starts its turn within 10 ft. has disadvantage on its next attack roll. [BET]</description>
+		</sheet>
+	</element>
+
+	<element name="Creeping Fog" type="Archetype Feature" source="Book of Ebon Tides" id="ID_BET_ARCHETYPE_FEATURE_BARBARIAN_SHADOW_GNAWER_CREEPING_FOG">
+		<description>
+			<p>As an action, you teleport up to 60 feet to a space you can see. Before or after, you can make one melee attack.</p>
+			<p><i>Source: Book of Ebon Tides, p. 49</i></p>
+		</description>
+		<sheet action="Action">
+			<description>Teleport up to 60 ft. to a space you can see, with one melee attack before or after. [BET]</description>
+		</sheet>
+	</element>
+
+	<element name="Consume Darkness" type="Archetype Feature" source="Book of Ebon Tides" id="ID_BET_ARCHETYPE_FEATURE_BARBARIAN_SHADOW_GNAWER_CONSUME_DARKNESS">
+		<description>
+			<p>While raging in dim light or darkness, you can use a bonus action to regain 1d12 + your Constitution modifier hit points, then 1 more at the start of each of your turns for the rest of the rage (up to 1 minute). You can do this once per short or long rest.</p>
+			<p><i>Source: Book of Ebon Tides, p. 49</i></p>
+		</description>
+		<sheet action="Bonus Action" usage="1/Short Rest">
+			<description>While raging in dim light or darkness: regain 1d12 + {{constitution:modifier}} HP, then 1 HP at the start of each of your turns for the rest of the rage. [BET]</description>
+		</sheet>
+	</element>
+
+	<element name="Corrosive Haze" type="Archetype Feature" source="Book of Ebon Tides" id="ID_BET_ARCHETYPE_FEATURE_BARBARIAN_SHADOW_GNAWER_CORROSIVE_HAZE">
+		<description>
+			<p>A hostile creature that enters your Shadow Smoke or starts its turn there must succeed on a Constitution save (DC 8 + your proficiency bonus + your Constitution modifier) or be blinded until the start of its next turn. Creatures that don’t rely on sight are immune.</p>
+			<p><i>Source: Book of Ebon Tides, p. 49</i></p>
+		</description>
+		<sheet>
+			<description>Hostile creatures that enter Shadow Smoke or start a turn there: DC {{corrosive haze:dc}} Constitution save or blinded until the start of their next turn. [BET]</description>
+		</sheet>
+		<rules>
+			<stat name="corrosive haze:dc" value="8" bonus="base" />
+			<stat name="corrosive haze:dc" value="proficiency" bonus="proficiency" />
+			<stat name="corrosive haze:dc" value="constitution:modifier" bonus="ability" />
+		</rules>
+	</element>
+</elements>

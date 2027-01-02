@@ -1,0 +1,3248 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Wild Shape Beasts</name>
+		<description>The beasts of CR 6 or lower in this book, as companions and Wild Shape forms.</description>
+		<update version="0.0.1">
+			<file name="wild-shape-beasts.xml" url="https://raw.githubusercontent.com/XplosiveP3nguin/DnD-Build-Content-Repo/master/collaborations/tome-of-beasts-3/wild-shape-beasts.xml" />
+		</update>
+	</info>
+
+	<element name="Astralsupial" type="Companion" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_ASTRALSUPIAL">
+		<compendium display="false" />
+		<description>
+			<p><i>Source: Tome of Beasts 3, p. 46</i></p>
+		</description>
+		<setters>
+			<set name="ac">14 (natural armor)</set>
+			<set name="hp">82 (15d6 + 30)</set>
+			<set name="speed">30 ft., climb 30 ft.</set>
+			<set name="senses">darkvision 30 ft., passive Perception 13</set>
+			<set name="languages">—</set>
+			<set name="skills">Athletics +1, Deception +4, Perception +3, Stealth +5</set>
+			<set name="saves">Cha +4, Dex +5</set>
+			<set name="strength">8</set>
+			<set name="dexterity">17</set>
+			<set name="constitution">14</set>
+			<set name="intelligence">4</set>
+			<set name="wisdom">12</set>
+			<set name="charisma">14</set>
+			<set name="type">Beast</set>
+			<set name="size">Medium</set>
+			<set name="alignment">unaligned</set>
+			<set name="challenge">4</set>
+			<set name="traits">ID_KP_TOB3_COMPANION_TRAIT_ASTRALSUPIAL_APPOSABLE_THUMBS,ID_KP_TOB3_COMPANION_TRAIT_ASTRALSUPIAL_KEEN_HEARING_AND_SMELL</set>
+			<set name="actions">ID_KP_TOB3_COMPANION_ACTION_ASTRALSUPIAL_MULTIATTACK,ID_KP_TOB3_COMPANION_ACTION_ASTRALSUPIAL_CLAWS,ID_KP_TOB3_COMPANION_ACTION_ASTRALSUPIAL_ASTRAL_POUCH,ID_KP_TOB3_COMPANION_ACTION_ASTRALSUPIAL_ASTRAL_TRAVELER_2_DAY_BONUS_ACTION</set>
+			<set name="reactions">ID_KP_TOB3_COMPANION_REACTION_ASTRALSUPIAL_PLAYING_DEAD</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="14" />
+			<stat name="companion:hp:max" value="82" bonus="base" />
+			<stat name="companion:speed" value="30" bonus="base" />
+			<stat name="companion:speed:climb" value="30" bonus="base" />
+			<stat name="companion:athletics:proficiency" value="companion:proficiency" bonus="base" />
+			<stat name="companion:stealth:proficiency" value="companion:proficiency" bonus="base" />
+			<stat name="companion:perception:proficiency" value="companion:proficiency" bonus="base" />
+			<stat name="companion:deception:proficiency" value="companion:proficiency" bonus="base" />
+			<stat name="companion:dexterity:save:proficiency" value="companion:proficiency" bonus="base" />
+			<stat name="companion:charisma:save:proficiency" value="companion:proficiency" bonus="base" />
+			<grant type="Companion Trait" id="ID_KP_TOB3_COMPANION_TRAIT_ASTRALSUPIAL_APPOSABLE_THUMBS" />
+			<grant type="Companion Trait" id="ID_KP_TOB3_COMPANION_TRAIT_ASTRALSUPIAL_KEEN_HEARING_AND_SMELL" />
+		</rules>
+	</element>
+
+	<element name="Apposable Thumbs" type="Companion Trait" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_TRAIT_ASTRALSUPIAL_APPOSABLE_THUMBS">
+		<compendium display="false" />
+		<description>
+			<p>The astralsupial has advantage on Strength (Athletics) checks made to climb.</p>
+			<p><i>Source: Tome of Beasts 3, p. 46</i></p>
+		</description>
+		<sheet>
+			<description>The astralsupial has advantage on Strength (Athletics) checks made to climb.</description>
+		</sheet>
+	</element>
+
+	<element name="Keen Hearing and Smell" type="Companion Trait" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_TRAIT_ASTRALSUPIAL_KEEN_HEARING_AND_SMELL">
+		<compendium display="false" />
+		<description>
+			<p>The astralsupial has advantage on Wisdom (Perception) checks that rely on hearing or smell.</p>
+			<p><i>Source: Tome of Beasts 3, p. 46</i></p>
+		</description>
+		<sheet>
+			<description>The astralsupial has advantage on Wisdom (Perception) checks that rely on hearing or smell.</description>
+		</sheet>
+	</element>
+
+	<element name="Multiattack" type="Companion Action" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_ACTION_ASTRALSUPIAL_MULTIATTACK">
+		<compendium display="false" />
+		<description>
+			<p>The astralsupial makes two Claws attacks and uses Astral Pouch.</p>
+			<p><i>Source: Tome of Beasts 3, p. 46</i></p>
+		</description>
+		<sheet>
+			<description>The astralsupial makes two Claws attacks and uses Astral Pouch.</description>
+		</sheet>
+	</element>
+
+	<element name="Claws" type="Companion Action" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_ACTION_ASTRALSUPIAL_CLAWS">
+		<compendium display="false" />
+		<description>
+			<p>Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 10 (2d6 + 3) slashing damage.</p>
+			<p><i>Source: Tome of Beasts 3, p. 46</i></p>
+		</description>
+		<sheet>
+			<description>Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 10 (2d6 + 3) slashing damage.</description>
+		</sheet>
+	</element>
+
+	<element name="Astral Pouch" type="Companion Action" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_ACTION_ASTRALSUPIAL_ASTRAL_POUCH">
+		<compendium display="false" />
+		<description>
+			<p>The astralsupial reaches into its extradimensional pouch and chooses a point it can see within 30 feet of it. Each creature within 10 feet of that point must make a DC 13 Dexterity saving throw. Roll a d6 to determine which of the following effects happens. The astralsupial is immune to its own Astral Pouch effects. 1. Ball Bearings. Ball bearings roll out of the pouch, scattering at the end of the astralsupial’s next turn. On a failed save, a creature is knocked prone. 2. Cooking Utensils. On a failed save, a creature takes 5 (2d4) bludgeoning damage. 3. Tangled Threads. On a failed save, a creature is restrained until a creature takes an action to break the thread by succeeding on a DC 10 Strength check. 4. Astral Mirror. On a failed save, a creature takes 2 (1d4) psychic damage and is blinded until the end of its next turn. 5. Smelly Trash. On a failed save, a creature is poisoned for 1 minute. The creature can make a DC 13 Constitution saving throw at the end of each of its turns, ending the effect on itself on a success. 6. Magic Beans. A creature takes 10 (4d4) fire damage on a failed save, or half as much on a successful one.</p>
+			<p><i>Source: Tome of Beasts 3, p. 46</i></p>
+		</description>
+		<sheet>
+			<description>The astralsupial reaches into its extradimensional pouch and chooses a point it can see within 30 feet of it. Each creature within 10 feet of that point must make a DC 13 Dexterity saving throw. Roll a d6 to determine which of the following effects happens. The astralsupial is immune to its own Astral Pouch effects. 1. Ball Bearings. Ball bearings roll out of the pouch, scattering at the end of the astralsupial’s next turn. On a failed save, a creature is knocked prone. 2. Cooking Utensils. On a failed save, a creature takes 5 (2d4) bludgeoning damage. 3. Tangled Threads. On a failed save, a creature is restrained until a creature takes an action to break the thread by succeeding on a DC 10 Strength check. 4. Astral Mirror. On a failed save, a creature takes 2 (1d4) psychic damage and is blinded until the end of its next turn. 5. Smelly Trash. On a failed save, a creature is poisoned for 1 minute. The creature can make a DC 13 Constitution saving throw at the end of each of its turns, ending the effect on itself on a success. 6. Magic Beans. A creature takes 10 (4d4) fire damage on a failed save, or half as much on a successful one.</description>
+		</sheet>
+	</element>
+
+	<element name="Astral Traveler (2/Day) (Bonus Action)" type="Companion Action" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_ACTION_ASTRALSUPIAL_ASTRAL_TRAVELER_2_DAY_BONUS_ACTION">
+		<compendium display="false" />
+		<description>
+			<p>The astralsupial briefly surrounds itself in a shower of glittering dust and teleports to an unoccupied space it can see within 30 feet.</p>
+			<p><i>Source: Tome of Beasts 3, p. 46</i></p>
+		</description>
+		<sheet>
+			<description>The astralsupial briefly surrounds itself in a shower of glittering dust and teleports to an unoccupied space it can see within 30 feet.</description>
+		</sheet>
+	</element>
+
+	<element name="Playing Dead" type="Companion Reaction" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_REACTION_ASTRALSUPIAL_PLAYING_DEAD">
+		<compendium display="false" />
+		<description>
+			<p>When the astralsupial is reduced to 10 hp or less, it feigns death in hopes of deceiving its attackers. A creature that sees the astralsupial in this state can determine it is a ruse with a successful DC 15 Wisdom (Medicine) check. This ruse lasts until the astralsupial ends it (no action required), up to 8 hours. The first attack it makes within 1 round of ending the ruse has advantage.</p>
+			<p><i>Source: Tome of Beasts 3, p. 46</i></p>
+		</description>
+		<sheet>
+			<description>When the astralsupial is reduced to 10 hp or less, it feigns death in hopes of deceiving its attackers. A creature that sees the astralsupial in this state can determine it is a ruse with a successful DC 15 Wisdom (Medicine) check. This ruse lasts until the astralsupial ends it (no action required), up to 8 hours. The first attack it makes within 1 round of ending the ruse has advantage.</description>
+		</sheet>
+	</element>
+
+	<element name="Clacker Soldier Beetle" type="Companion" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_CLACKER_SOLDIER_BEETLE">
+		<compendium display="false" />
+		<description>
+			<p><i>Source: Tome of Beasts 3, p. 54</i></p>
+		</description>
+		<setters>
+			<set name="ac">15 (natural armor)</set>
+			<set name="hp">18 (4d6 + 4)</set>
+			<set name="speed">20 ft., climb 20 ft.</set>
+			<set name="senses">blindsight 30 ft., passive Perception 8</set>
+			<set name="languages">—</set>
+			<set name="strength">8</set>
+			<set name="dexterity">14</set>
+			<set name="constitution">13</set>
+			<set name="intelligence">1</set>
+			<set name="wisdom">7</set>
+			<set name="charisma">3</set>
+			<set name="resistances">slashing from nonmagical attacks</set>
+			<set name="immunities">thunder</set>
+			<set name="type">Beast</set>
+			<set name="size">Small</set>
+			<set name="alignment">unaligned</set>
+			<set name="challenge">1</set>
+			<set name="traits">ID_KP_TOB3_COMPANION_TRAIT_CLACKER_SOLDIER_BEETLE_COMPACT</set>
+			<set name="actions">ID_KP_TOB3_COMPANION_ACTION_CLACKER_SOLDIER_BEETLE_BITE,ID_KP_TOB3_COMPANION_ACTION_CLACKER_SOLDIER_BEETLE_CLACK</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="15" />
+			<stat name="companion:hp:max" value="18" bonus="base" />
+			<stat name="companion:speed" value="20" bonus="base" />
+			<stat name="companion:speed:climb" value="20" bonus="base" />
+			<grant type="Companion Trait" id="ID_KP_TOB3_COMPANION_TRAIT_CLACKER_SOLDIER_BEETLE_COMPACT" />
+		</rules>
+	</element>
+
+	<element name="Compact" type="Companion Trait" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_TRAIT_CLACKER_SOLDIER_BEETLE_COMPACT">
+		<compendium display="false" />
+		<description>
+			<p>A clacker beetle soldier can occupy the same space as one other clacker beetle soldier.</p>
+			<p><i>Source: Tome of Beasts 3, p. 54</i></p>
+		</description>
+		<sheet>
+			<description>A clacker beetle soldier can occupy the same space as one other clacker beetle soldier.</description>
+		</sheet>
+	</element>
+
+	<element name="Bite" type="Companion Action" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_ACTION_CLACKER_SOLDIER_BEETLE_BITE">
+		<compendium display="false" />
+		<description>
+			<p>Melee Weapon Attack: +4 to hit, reach 0 ft., one creature. Hit: 11 (2d8 + 2) piercing damage.</p>
+			<p><i>Source: Tome of Beasts 3, p. 54</i></p>
+		</description>
+		<sheet>
+			<description>Melee Weapon Attack: +4 to hit, reach 0 ft., one creature. Hit: 11 (2d8 + 2) piercing damage.</description>
+		</sheet>
+	</element>
+
+	<element name="Clack" type="Companion Action" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_ACTION_CLACKER_SOLDIER_BEETLE_CLACK">
+		<compendium display="false" />
+		<description>
+			<p>The beetle clacks its mandibles to create a small but dangerous booming noise in a 15-foot cone. Each creature in the area must make a DC 13 Constitution saving throw, taking 5 (2d4) thunder damage on a failed save, or half as much damage on a successful one.</p>
+			<p><i>Source: Tome of Beasts 3, p. 54</i></p>
+		</description>
+		<sheet>
+			<description>The beetle clacks its mandibles to create a small but dangerous booming noise in a 15-foot cone. Each creature in the area must make a DC 13 Constitution saving throw, taking 5 (2d4) thunder damage on a failed save, or half as much damage on a successful one.</description>
+		</sheet>
+	</element>
+
+	<element name="Blood Barnacle" type="Companion" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_BLOOD_BARNACLE">
+		<compendium display="false" />
+		<description>
+			<p><i>Source: Tome of Beasts 3, p. 62</i></p>
+		</description>
+		<setters>
+			<set name="ac">13 (natural armor)</set>
+			<set name="hp">25 (10d4)</set>
+			<set name="speed">10 ft., swim 30 ft.</set>
+			<set name="senses">blindsight 60 ft. (blind beyond this radius), passive Perception 11</set>
+			<set name="languages">—</set>
+			<set name="saves">Con +2</set>
+			<set name="strength">2</set>
+			<set name="dexterity">14</set>
+			<set name="constitution">10</set>
+			<set name="intelligence">1</set>
+			<set name="wisdom">12</set>
+			<set name="charisma">8</set>
+			<set name="resistances">necrotic</set>
+			<set name="vulnerabilities">fire</set>
+			<set name="conditionImmunities">prone</set>
+			<set name="type">Beast</set>
+			<set name="size">Tiny</set>
+			<set name="alignment">unaligned</set>
+			<set name="challenge">1/4</set>
+			<set name="traits">ID_KP_TOB3_COMPANION_TRAIT_BLOOD_BARNACLE_BARNACLE_SHIVERS,ID_KP_TOB3_COMPANION_TRAIT_BLOOD_BARNACLE_BLOOD_SENSE,ID_KP_TOB3_COMPANION_TRAIT_BLOOD_BARNACLE_FALSE_APPEARANCE</set>
+			<set name="actions">ID_KP_TOB3_COMPANION_ACTION_BLOOD_BARNACLE_BITE</set>
+			<set name="reactions">ID_KP_TOB3_COMPANION_REACTION_BLOOD_BARNACLE_HOST_DEFENSE</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="13" />
+			<stat name="companion:hp:max" value="25" bonus="base" />
+			<stat name="companion:speed" value="10" bonus="base" />
+			<stat name="companion:speed:swim" value="30" bonus="base" />
+			<stat name="companion:constitution:save:proficiency" value="companion:proficiency" bonus="base" />
+			<grant type="Companion Trait" id="ID_KP_TOB3_COMPANION_TRAIT_BLOOD_BARNACLE_BARNACLE_SHIVERS" />
+			<grant type="Companion Trait" id="ID_KP_TOB3_COMPANION_TRAIT_BLOOD_BARNACLE_BLOOD_SENSE" />
+			<grant type="Companion Trait" id="ID_KP_TOB3_COMPANION_TRAIT_BLOOD_BARNACLE_FALSE_APPEARANCE" />
+		</rules>
+	</element>
+
+	<element name="Barnacle Shivers" type="Companion Trait" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_TRAIT_BLOOD_BARNACLE_BARNACLE_SHIVERS">
+		<compendium display="false" />
+		<description>
+			<p>Characterized by the inescapable cold-and subsequent shivering-that slowly pervades the victim’s body, barnacle shivers is a disease that infects creatures attacked by blood barnacles. Until the disease is cured, the infected creature can’t regain hp except by magical means, and its hp maximum decreases by 3 (1d6) for every 24 hours that elapse. This reduction lasts until the disease is cured. The creature dies if the disease reduces its hp maximum to 0. A Humanoid or Beast slain by this disease rises 24 hours later as a zombie. The zombie isn’t under the blood barnacle’s control, but it views the blood barnacle as an ally.</p>
+			<p><i>Source: Tome of Beasts 3, p. 62</i></p>
+		</description>
+		<sheet>
+			<description>Characterized by the inescapable cold-and subsequent shivering-that slowly pervades the victim’s body, barnacle shivers is a disease that infects creatures attacked by blood barnacles. Until the disease is cured, the infected creature can’t regain hp except by magical means, and its hp maximum decreases by 3 (1d6) for every 24 hours that elapse. This reduction lasts until the disease is cured. The creature dies if the disease reduces its hp maximum to 0. A Humanoid or Beast slain by this disease rises 24 hours later as a zombie. The zombie isn’t under the blood barnacle’s control, but it views the blood barnacle as an ally.</description>
+		</sheet>
+	</element>
+
+	<element name="Blood Sense" type="Companion Trait" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_TRAIT_BLOOD_BARNACLE_BLOOD_SENSE">
+		<compendium display="false" />
+		<description>
+			<p>The blood barnacle can pinpoint, by scent, the location of creatures that aren’t Constructs or Undead and that don’t have all of their hp within 60 feet of it and can sense the general direction of such creatures within 1 mile of it.</p>
+			<p><i>Source: Tome of Beasts 3, p. 62</i></p>
+		</description>
+		<sheet>
+			<description>The blood barnacle can pinpoint, by scent, the location of creatures that aren’t Constructs or Undead and that don’t have all of their hp within 60 feet of it and can sense the general direction of such creatures within 1 mile of it.</description>
+		</sheet>
+	</element>
+
+	<element name="False Appearance" type="Companion Trait" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_TRAIT_BLOOD_BARNACLE_FALSE_APPEARANCE">
+		<compendium display="false" />
+		<description>
+			<p>While the blood barnacle remains motionless, it is indistinguishable from a normal barnacle.</p>
+			<p><i>Source: Tome of Beasts 3, p. 62</i></p>
+		</description>
+		<sheet>
+			<description>While the blood barnacle remains motionless, it is indistinguishable from a normal barnacle.</description>
+		</sheet>
+	</element>
+
+	<element name="Bite" type="Companion Action" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_ACTION_BLOOD_BARNACLE_BITE">
+		<compendium display="false" />
+		<description>
+			<p>Melee Weapon Attack: +4 to hit, reach 5 ft., one creature. Hit: 5 (1d6 + 2) piercing damage, and the blood barnacle attaches to the target. While attached, the blood barnacle doesn’t attack. Instead, at the start of each of the blood barnacle’s turns, the target loses 5 (1d6 + 2) hp due to blood loss. The blood barnacle can detach itself by spending 5 feet of its movement. A creature, including the target, can take its action to detach the blood barnacle by succeeding on a DC 12 Strength check. When the blood barnacle is removed, the target takes 2 (1d4) piercing damage. If a creature ends its turn with a blood barnacle attached to it, that creature must succeed on a DC 12 Constitution saving throw or contract the barnacle shivers disease (see the Barnacle Shivers trait).</p>
+			<p><i>Source: Tome of Beasts 3, p. 62</i></p>
+		</description>
+		<sheet>
+			<description>Melee Weapon Attack: +4 to hit, reach 5 ft., one creature. Hit: 5 (1d6 + 2) piercing damage, and the blood barnacle attaches to the target. While attached, the blood barnacle doesn’t attack. Instead, at the start of each of the blood barnacle’s turns, the target loses 5 (1d6 + 2) hp due to blood loss. The blood barnacle can detach itself by spending 5 feet of its movement. A creature, including the target, can take its action to detach the blood barnacle by succeeding on a DC 12 Strength check. When the blood barnacle is removed, the target takes 2 (1d4) piercing damage. If a creature ends its turn with a blood barnacle attached to it, that creature must succeed on a DC 12 Constitution saving throw or contract the barnacle shivers disease (see the Barnacle Shivers trait).</description>
+		</sheet>
+	</element>
+
+	<element name="Host Defense" type="Companion Reaction" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_REACTION_BLOOD_BARNACLE_HOST_DEFENSE">
+		<compendium display="false" />
+		<description>
+			<p>When a creature damages an attached blood barnacle with anything other than fire, the creature hosting the barnacle must succeed on a DC 12 Wisdom saving throw or use its reaction to protect the barnacle. The barnacle takes half the damage dealt to it, and the host takes the other half.</p>
+			<p><i>Source: Tome of Beasts 3, p. 62</i></p>
+		</description>
+		<sheet>
+			<description>When a creature damages an attached blood barnacle with anything other than fire, the creature hosting the barnacle must succeed on a DC 12 Wisdom saving throw or use its reaction to protect the barnacle. The barnacle takes half the damage dealt to it, and the host takes the other half.</description>
+		</sheet>
+	</element>
+
+	<element name="Brumalek" type="Companion" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_BRUMALEK">
+		<compendium display="false" />
+		<description>
+			<p><i>Source: Tome of Beasts 3, p. 70</i></p>
+		</description>
+		<setters>
+			<set name="ac">13</set>
+			<set name="hp">40 (9d6 + 9)</set>
+			<set name="speed">30 ft., burrow 20 ft., climb 20 ft.</set>
+			<set name="senses">darkvision 60 ft., passive Perception 13</set>
+			<set name="languages">—</set>
+			<set name="skills">Perception +3, Stealth +5</set>
+			<set name="strength">5</set>
+			<set name="dexterity">16</set>
+			<set name="constitution">12</set>
+			<set name="intelligence">4</set>
+			<set name="wisdom">13</set>
+			<set name="charisma">7</set>
+			<set name="resistances">cold</set>
+			<set name="immunities">thunder</set>
+			<set name="conditionImmunities">deafened</set>
+			<set name="type">Beast</set>
+			<set name="size">Small</set>
+			<set name="alignment">unaligned</set>
+			<set name="challenge">1/2</set>
+			<set name="traits">ID_KP_TOB3_COMPANION_TRAIT_BRUMALEK_PACK_TACTICS,ID_KP_TOB3_COMPANION_TRAIT_BRUMALEK_SNOW_STRIDE</set>
+			<set name="actions">ID_KP_TOB3_COMPANION_ACTION_BRUMALEK_HEADBUTT,ID_KP_TOB3_COMPANION_ACTION_BRUMALEK_REVERBERATING_HOWL,ID_KP_TOB3_COMPANION_ACTION_BRUMALEK_SKITTISH_BONUS_ACTION</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="13" />
+			<stat name="companion:hp:max" value="40" bonus="base" />
+			<stat name="companion:speed" value="30" bonus="base" />
+			<stat name="companion:speed:burrow" value="20" bonus="base" />
+			<stat name="companion:speed:climb" value="20" bonus="base" />
+			<stat name="companion:stealth:proficiency" value="companion:proficiency" bonus="base" />
+			<stat name="companion:perception:proficiency" value="companion:proficiency" bonus="base" />
+			<grant type="Companion Trait" id="ID_KP_TOB3_COMPANION_TRAIT_BRUMALEK_PACK_TACTICS" />
+			<grant type="Companion Trait" id="ID_KP_TOB3_COMPANION_TRAIT_BRUMALEK_SNOW_STRIDE" />
+		</rules>
+	</element>
+
+	<element name="Pack Tactics" type="Companion Trait" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_TRAIT_BRUMALEK_PACK_TACTICS">
+		<compendium display="false" />
+		<description>
+			<p>A brumalek has advantage on attack rolls against a creature if at least one of the brumalek’s allies is within 5 feet of the creature and the ally isn’t incapacitated.</p>
+			<p><i>Source: Tome of Beasts 3, p. 70</i></p>
+		</description>
+		<sheet>
+			<description>A brumalek has advantage on attack rolls against a creature if at least one of the brumalek’s allies is within 5 feet of the creature and the ally isn’t incapacitated.</description>
+		</sheet>
+	</element>
+
+	<element name="Snow Stride" type="Companion Trait" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_TRAIT_BRUMALEK_SNOW_STRIDE">
+		<compendium display="false" />
+		<description>
+			<p>A brumalek can burrow through nonmagical snow and earth. While doing so, it doesn’t disturb the material it moves through. In addition, difficult terrain composed of snow doesn’t cost it extra movement.</p>
+			<p><i>Source: Tome of Beasts 3, p. 70</i></p>
+		</description>
+		<sheet>
+			<description>A brumalek can burrow through nonmagical snow and earth. While doing so, it doesn’t disturb the material it moves through. In addition, difficult terrain composed of snow doesn’t cost it extra movement.</description>
+		</sheet>
+	</element>
+
+	<element name="Headbutt" type="Companion Action" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_ACTION_BRUMALEK_HEADBUTT">
+		<compendium display="false" />
+		<description>
+			<p>Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 6 (1d6 + 3) bludgeoning damage.</p>
+			<p><i>Source: Tome of Beasts 3, p. 70</i></p>
+		</description>
+		<sheet>
+			<description>Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 6 (1d6 + 3) bludgeoning damage.</description>
+		</sheet>
+	</element>
+
+	<element name="Reverberating Howl" type="Companion Action" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_ACTION_BRUMALEK_REVERBERATING_HOWL">
+		<compendium display="false" />
+		<description>
+			<p>The brumalek releases an ear-shattering how! in a 30-foot cone that is audible 300 feet away. Each creature in that cone must make a DC 13 Dexterity saving throw. On a failure, a creature takes 5 (2d4) thunder damage and is deafened for 1 minute. On a success, the creature takes half the damage and isn’t deafened. A deafened creature can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success.</p>
+			<p><i>Source: Tome of Beasts 3, p. 70</i></p>
+		</description>
+		<sheet>
+			<description>The brumalek releases an ear-shattering how! in a 30-foot cone that is audible 300 feet away. Each creature in that cone must make a DC 13 Dexterity saving throw. On a failure, a creature takes 5 (2d4) thunder damage and is deafened for 1 minute. On a success, the creature takes half the damage and isn’t deafened. A deafened creature can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success.</description>
+		</sheet>
+	</element>
+
+	<element name="Skittish (Bonus Action)" type="Companion Action" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_ACTION_BRUMALEK_SKITTISH_BONUS_ACTION">
+		<compendium display="false" />
+		<description>
+			<p>The brumalek can take the Dash or Disengage action.</p>
+			<p><i>Source: Tome of Beasts 3, p. 70</i></p>
+		</description>
+		<sheet>
+			<description>The brumalek can take the Dash or Disengage action.</description>
+		</sheet>
+	</element>
+
+	<element name="Caretaker Weevil" type="Companion" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_CARETAKER_WEEVIL">
+		<compendium display="false" />
+		<description>
+			<p><i>Source: Tome of Beasts 3, p. 73</i></p>
+		</description>
+		<setters>
+			<set name="ac">13 (natural armor)</set>
+			<set name="hp">51 (6d8 + 24)</set>
+			<set name="speed">30 ft., climb 15 ft.</set>
+			<set name="senses">tremorsense 30 ft.,, passive Perception 14</set>
+			<set name="languages">—</set>
+			<set name="skills">Perception +4</set>
+			<set name="strength">10</set>
+			<set name="dexterity">12</set>
+			<set name="constitution">18</set>
+			<set name="intelligence">3</set>
+			<set name="wisdom">14</set>
+			<set name="charisma">4</set>
+			<set name="type">Beast</set>
+			<set name="size">Medium</set>
+			<set name="alignment">unaligned</set>
+			<set name="challenge">1</set>
+			<set name="traits">ID_KP_TOB3_COMPANION_TRAIT_CARETAKER_WEEVIL_CALMING_PRESENCE,ID_KP_TOB3_COMPANION_TRAIT_CARETAKER_WEEVIL_DILIGENT_PRESERVATION</set>
+			<set name="actions">ID_KP_TOB3_COMPANION_ACTION_CARETAKER_WEEVIL_MANDIBLES,ID_KP_TOB3_COMPANION_ACTION_CARETAKER_WEEVIL_GLUE_GLOB,ID_KP_TOB3_COMPANION_ACTION_CARETAKER_WEEVIL_REGENERATIVE_SPITTLE_3_DAY</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="13" />
+			<stat name="companion:hp:max" value="51" bonus="base" />
+			<stat name="companion:speed" value="30" bonus="base" />
+			<stat name="companion:speed:climb" value="15" bonus="base" />
+			<stat name="companion:perception:proficiency" value="companion:proficiency" bonus="base" />
+			<grant type="Companion Trait" id="ID_KP_TOB3_COMPANION_TRAIT_CARETAKER_WEEVIL_CALMING_PRESENCE" />
+			<grant type="Companion Trait" id="ID_KP_TOB3_COMPANION_TRAIT_CARETAKER_WEEVIL_DILIGENT_PRESERVATION" />
+		</rules>
+	</element>
+
+	<element name="Calming Presence" type="Companion Trait" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_TRAIT_CARETAKER_WEEVIL_CALMING_PRESENCE">
+		<compendium display="false" />
+		<description>
+			<p>A creature that enters a space within 5 feet of the caretaker weevil or that starts its turn there must succeed on a DC 13 Charisma saving throw or be indifferent to all creatures that it is hostile toward while it remains within 60 feet of the weevil. This indifference ends if the creature is attacked or harmed by a spell or if it witnesses any of its allies being harmed.</p>
+			<p><i>Source: Tome of Beasts 3, p. 73</i></p>
+		</description>
+		<sheet>
+			<description>A creature that enters a space within 5 feet of the caretaker weevil or that starts its turn there must succeed on a DC 13 Charisma saving throw or be indifferent to all creatures that it is hostile toward while it remains within 60 feet of the weevil. This indifference ends if the creature is attacked or harmed by a spell or if it witnesses any of its allies being harmed.</description>
+		</sheet>
+	</element>
+
+	<element name="Diligent Preservation" type="Companion Trait" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_TRAIT_CARETAKER_WEEVIL_DILIGENT_PRESERVATION">
+		<compendium display="false" />
+		<description>
+			<p>A creature that isn’t a Construct or Undead and that starts its turn with 0 hp within 60 feet of the caretaker weevil becomes stable. In addition, any corpse within 60 feet of the weevil is protected from decay and can’t become Undead while it remains within 60 feet of the weevil and for 24 hours after it leaves the area.</p>
+			<p><i>Source: Tome of Beasts 3, p. 73</i></p>
+		</description>
+		<sheet>
+			<description>A creature that isn’t a Construct or Undead and that starts its turn with 0 hp within 60 feet of the caretaker weevil becomes stable. In addition, any corpse within 60 feet of the weevil is protected from decay and can’t become Undead while it remains within 60 feet of the weevil and for 24 hours after it leaves the area.</description>
+		</sheet>
+	</element>
+
+	<element name="Mandibles" type="Companion Action" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_ACTION_CARETAKER_WEEVIL_MANDIBLES">
+		<compendium display="false" />
+		<description>
+			<p>Melee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 10 (2d8 + 1) slashing damage.</p>
+			<p><i>Source: Tome of Beasts 3, p. 73</i></p>
+		</description>
+		<sheet>
+			<description>Melee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 10 (2d8 + 1) slashing damage.</description>
+		</sheet>
+	</element>
+
+	<element name="Glue Glob" type="Companion Action" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_ACTION_CARETAKER_WEEVIL_GLUE_GLOB">
+		<compendium display="false" />
+		<description>
+			<p>Ranged Weapon Attack: +3 to hit, range 30/60 ft., one target. Hit: 7 (2d6) acid damage. The target must make a DC 13 Dexterity saving throw. On a failure, it is restrained for 1 minute. On a success, its speed is halved for 1 minute. The target can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success.</p>
+			<p><i>Source: Tome of Beasts 3, p. 73</i></p>
+		</description>
+		<sheet>
+			<description>Ranged Weapon Attack: +3 to hit, range 30/60 ft., one target. Hit: 7 (2d6) acid damage. The target must make a DC 13 Dexterity saving throw. On a failure, it is restrained for 1 minute. On a success, its speed is halved for 1 minute. The target can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success.</description>
+		</sheet>
+	</element>
+
+	<element name="Regenerative Spittle (3/Day)" type="Companion Action" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_ACTION_CARETAKER_WEEVIL_REGENERATIVE_SPITTLE_3_DAY">
+		<compendium display="false" />
+		<description>
+			<p>The caretaker weevil launches spittle at one creature it can see within 10 feet of it. The target regains 2 (1d4) hp. For 1 minute, the target regains 1 hp at the start of each of its turns.</p>
+			<p><i>Source: Tome of Beasts 3, p. 73</i></p>
+		</description>
+		<sheet>
+			<description>The caretaker weevil launches spittle at one creature it can see within 10 feet of it. The target regains 2 (1d4) hp. For 1 minute, the target regains 1 hp at the start of each of its turns.</description>
+		</sheet>
+	</element>
+
+	<element name="Chroma Lizard" type="Companion" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_CHROMA_LIZARD">
+		<compendium display="false" />
+		<description>
+			<p><i>Source: Tome of Beasts 3, p. 84</i></p>
+		</description>
+		<setters>
+			<set name="ac">15 (natural armor)</set>
+			<set name="hp">90 (12d10 + 24)</set>
+			<set name="speed">40 ft.</set>
+			<set name="senses">passive Perception 12</set>
+			<set name="languages">—</set>
+			<set name="skills">Perception +2, Stealth +5</set>
+			<set name="strength">12</set>
+			<set name="dexterity">16</set>
+			<set name="constitution">14</set>
+			<set name="intelligence">2</set>
+			<set name="wisdom">10</set>
+			<set name="charisma">3</set>
+			<set name="resistances">radiant</set>
+			<set name="type">Beast</set>
+			<set name="size">Large</set>
+			<set name="alignment">unaligned</set>
+			<set name="challenge">4</set>
+			<set name="traits">ID_KP_TOB3_COMPANION_TRAIT_CHROMA_LIZARD_MIRROR_SCALES,ID_KP_TOB3_COMPANION_TRAIT_CHROMA_LIZARD_MIRROR_SHY,ID_KP_TOB3_COMPANION_TRAIT_CHROMA_LIZARD_RADIANT_REFLECTION</set>
+			<set name="actions">ID_KP_TOB3_COMPANION_ACTION_CHROMA_LIZARD_MULTIATTACK,ID_KP_TOB3_COMPANION_ACTION_CHROMA_LIZARD_BITE,ID_KP_TOB3_COMPANION_ACTION_CHROMA_LIZARD_CLAW,ID_KP_TOB3_COMPANION_ACTION_CHROMA_LIZARD_DAZZLING_DISPLAY</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="15" />
+			<stat name="companion:hp:max" value="90" bonus="base" />
+			<stat name="companion:speed" value="40" bonus="base" />
+			<stat name="companion:stealth:proficiency" value="companion:proficiency" bonus="base" />
+			<stat name="companion:perception:proficiency" value="companion:proficiency" bonus="base" />
+			<grant type="Companion Trait" id="ID_KP_TOB3_COMPANION_TRAIT_CHROMA_LIZARD_MIRROR_SCALES" />
+			<grant type="Companion Trait" id="ID_KP_TOB3_COMPANION_TRAIT_CHROMA_LIZARD_MIRROR_SHY" />
+			<grant type="Companion Trait" id="ID_KP_TOB3_COMPANION_TRAIT_CHROMA_LIZARD_RADIANT_REFLECTION" />
+		</rules>
+	</element>
+
+	<element name="Mirror Scales" type="Companion Trait" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_TRAIT_CHROMA_LIZARD_MIRROR_SCALES">
+		<compendium display="false" />
+		<description>
+			<p>While the chroma lizard is in bright light, creatures that rely on sight have disadvantage on attack rolls against the lizard.</p>
+			<p><i>Source: Tome of Beasts 3, p. 84</i></p>
+		</description>
+		<sheet>
+			<description>While the chroma lizard is in bright light, creatures that rely on sight have disadvantage on attack rolls against the lizard.</description>
+		</sheet>
+	</element>
+
+	<element name="Mirror Shy" type="Companion Trait" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_TRAIT_CHROMA_LIZARD_MIRROR_SHY">
+		<compendium display="false" />
+		<description>
+			<p>If the chroma lizard sees itself reflected in a polished surface within 30 feet of it and in an area of bright light, the lizard immediately closes its eyes and is blinded until the start of its next turn when it can check for the reflection again.</p>
+			<p><i>Source: Tome of Beasts 3, p. 84</i></p>
+		</description>
+		<sheet>
+			<description>If the chroma lizard sees itself reflected in a polished surface within 30 feet of it and in an area of bright light, the lizard immediately closes its eyes and is blinded until the start of its next turn when it can check for the reflection again.</description>
+		</sheet>
+	</element>
+
+	<element name="Radiant Reflection" type="Companion Trait" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_TRAIT_CHROMA_LIZARD_RADIANT_REFLECTION">
+		<compendium display="false" />
+		<description>
+			<p>When a creature deals radiant damage to the chroma lizard, half the radiant damage the lizard took is reflected back at that creature.</p>
+			<p><i>Source: Tome of Beasts 3, p. 84</i></p>
+		</description>
+		<sheet>
+			<description>When a creature deals radiant damage to the chroma lizard, half the radiant damage the lizard took is reflected back at that creature.</description>
+		</sheet>
+	</element>
+
+	<element name="Multiattack" type="Companion Action" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_ACTION_CHROMA_LIZARD_MULTIATTACK">
+		<compendium display="false" />
+		<description>
+			<p>The chroma lizard uses Dazzling Display. It then makes one Bite attack and one Claws attack.</p>
+			<p><i>Source: Tome of Beasts 3, p. 84</i></p>
+		</description>
+		<sheet>
+			<description>The chroma lizard uses Dazzling Display. It then makes one Bite attack and one Claws attack.</description>
+		</sheet>
+	</element>
+
+	<element name="Bite" type="Companion Action" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_ACTION_CHROMA_LIZARD_BITE">
+		<compendium display="false" />
+		<description>
+			<p>Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 14 (2d10 + 3) piercing damage.</p>
+			<p><i>Source: Tome of Beasts 3, p. 84</i></p>
+		</description>
+		<sheet>
+			<description>Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 14 (2d10 + 3) piercing damage.</description>
+		</sheet>
+	</element>
+
+	<element name="Claw" type="Companion Action" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_ACTION_CHROMA_LIZARD_CLAW">
+		<compendium display="false" />
+		<description>
+			<p>Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 8 (1d10 + 3) slashing damage.</p>
+			<p><i>Source: Tome of Beasts 3, p. 84</i></p>
+		</description>
+		<sheet>
+			<description>Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 8 (1d10 + 3) slashing damage.</description>
+		</sheet>
+	</element>
+
+	<element name="Dazzling Display" type="Companion Action" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_ACTION_CHROMA_LIZARD_DAZZLING_DISPLAY">
+		<compendium display="false" />
+		<description>
+			<p>The chroma lizard causes its chrome scales to ripple, casting dizzying reflections of light. Each creature that can see the chroma lizard must succeed on a DC 15 Constitution save or be blinded until the end of its next turn. The lizard can’t use this action while in darkness, and creatures have advantage on the saving throw if the chroma lizard is in dim light.</p>
+			<p><i>Source: Tome of Beasts 3, p. 84</i></p>
+		</description>
+		<sheet>
+			<description>The chroma lizard causes its chrome scales to ripple, casting dizzying reflections of light. Each creature that can see the chroma lizard must succeed on a DC 15 Constitution save or be blinded until the end of its next turn. The lizard can’t use this action while in darkness, and creatures have advantage on the saving throw if the chroma lizard is in dim light.</description>
+		</sheet>
+	</element>
+
+	<element name="Cloudhoof Assassin" type="Companion" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_CLOUDHOOF_ASSASSIN">
+		<compendium display="false" />
+		<description>
+			<p><i>Source: Tome of Beasts 3, p. 91</i></p>
+		</description>
+		<setters>
+			<set name="ac">13</set>
+			<set name="hp">45 (7d8 + 14)</set>
+			<set name="speed">40 ft.</set>
+			<set name="senses">passive Perception 10</set>
+			<set name="languages">—</set>
+			<set name="skills">Acrobatics +5, Athletics +5</set>
+			<set name="strength">17</set>
+			<set name="dexterity">17</set>
+			<set name="constitution">14</set>
+			<set name="intelligence">2</set>
+			<set name="wisdom">11</set>
+			<set name="charisma">7</set>
+			<set name="type">Beast</set>
+			<set name="size">Medium</set>
+			<set name="alignment">unaligned</set>
+			<set name="challenge">1</set>
+			<set name="traits">ID_KP_TOB3_COMPANION_TRAIT_CLOUDHOOF_ASSASSIN_SHOVING_CHARGE,ID_KP_TOB3_COMPANION_TRAIT_CLOUDHOOF_ASSASSIN_SURE_HOOVED</set>
+			<set name="actions">ID_KP_TOB3_COMPANION_ACTION_CLOUDHOOF_ASSASSIN_MULTIATTACK,ID_KP_TOB3_COMPANION_ACTION_CLOUDHOOF_ASSASSIN_HEADBUTT,ID_KP_TOB3_COMPANION_ACTION_CLOUDHOOF_ASSASSIN_SHOVING_KICK</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="13" />
+			<stat name="companion:hp:max" value="45" bonus="base" />
+			<stat name="companion:speed" value="40" bonus="base" />
+			<stat name="companion:athletics:proficiency" value="companion:proficiency" bonus="base" />
+			<stat name="companion:acrobatics:proficiency" value="companion:proficiency" bonus="base" />
+			<grant type="Companion Trait" id="ID_KP_TOB3_COMPANION_TRAIT_CLOUDHOOF_ASSASSIN_SHOVING_CHARGE" />
+			<grant type="Companion Trait" id="ID_KP_TOB3_COMPANION_TRAIT_CLOUDHOOF_ASSASSIN_SURE_HOOVED" />
+		</rules>
+	</element>
+
+	<element name="Shoving Charge" type="Companion Trait" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_TRAIT_CLOUDHOOF_ASSASSIN_SHOVING_CHARGE">
+		<compendium display="false" />
+		<description>
+			<p>If the cloudhoof assassin moves at least 20 feet straight toward a target and then hits it with a Headbutt attack on the same turn, that target must succeed on a DC 13 Strength saving throw or be pushed up to 10 feet away from the cloudhoof. If a creature fails this saving throw by 5 or more, it is pushed up to 15 feet.</p>
+			<p><i>Source: Tome of Beasts 3, p. 91</i></p>
+		</description>
+		<sheet>
+			<description>If the cloudhoof assassin moves at least 20 feet straight toward a target and then hits it with a Headbutt attack on the same turn, that target must succeed on a DC 13 Strength saving throw or be pushed up to 10 feet away from the cloudhoof. If a creature fails this saving throw by 5 or more, it is pushed up to 15 feet.</description>
+		</sheet>
+	</element>
+
+	<element name="Sure-Hooved" type="Companion Trait" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_TRAIT_CLOUDHOOF_ASSASSIN_SURE_HOOVED">
+		<compendium display="false" />
+		<description>
+			<p>The cloudhoof assassin has advantage on Strength and Dexterity checks and saving throws made against effects that would knock it prone. In addition, it has advantage on Strength (Athletics) checks to climb rocky surfaces and Dexterity (Acrobatics) checks to maintain its balance on rocky surfaces.</p>
+			<p><i>Source: Tome of Beasts 3, p. 91</i></p>
+		</description>
+		<sheet>
+			<description>The cloudhoof assassin has advantage on Strength and Dexterity checks and saving throws made against effects that would knock it prone. In addition, it has advantage on Strength (Athletics) checks to climb rocky surfaces and Dexterity (Acrobatics) checks to maintain its balance on rocky surfaces.</description>
+		</sheet>
+	</element>
+
+	<element name="Multiattack" type="Companion Action" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_ACTION_CLOUDHOOF_ASSASSIN_MULTIATTACK">
+		<compendium display="false" />
+		<description>
+			<p>The cloudhoof assassin makes one Headbutt attack and one Shoving Kick attack.</p>
+			<p><i>Source: Tome of Beasts 3, p. 91</i></p>
+		</description>
+		<sheet>
+			<description>The cloudhoof assassin makes one Headbutt attack and one Shoving Kick attack.</description>
+		</sheet>
+	</element>
+
+	<element name="Headbutt" type="Companion Action" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_ACTION_CLOUDHOOF_ASSASSIN_HEADBUTT">
+		<compendium display="false" />
+		<description>
+			<p>Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 6 (1d6 + 3) bludgeoning damage.</p>
+			<p><i>Source: Tome of Beasts 3, p. 91</i></p>
+		</description>
+		<sheet>
+			<description>Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 6 (1d6 + 3) bludgeoning damage.</description>
+		</sheet>
+	</element>
+
+	<element name="Shoving Kick" type="Companion Action" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_ACTION_CLOUDHOOF_ASSASSIN_SHOVING_KICK">
+		<compendium display="false" />
+		<description>
+			<p>Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 5 (1d4 + 3) bludgeoning damage, and the target must succeed on a DC 13 Strength saving throw or be pushed up to 5 feet away from the cloudhoof assassin. If the cloudhoof scores a critical hit, the target is pushed up to 10 feet on a failed save.</p>
+			<p><i>Source: Tome of Beasts 3, p. 91</i></p>
+		</description>
+		<sheet>
+			<description>Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 5 (1d4 + 3) bludgeoning damage, and the target must succeed on a DC 13 Strength saving throw or be pushed up to 5 feet away from the cloudhoof assassin. If the cloudhoof scores a critical hit, the target is pushed up to 10 feet on a failed save.</description>
+		</sheet>
+	</element>
+
+	<element name="Conniption Bug" type="Companion" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_CONNIPTION_BUG">
+		<compendium display="false" />
+		<description>
+			<p><i>Source: Tome of Beasts 3, p. 93</i></p>
+		</description>
+		<setters>
+			<set name="ac">13 (natural armor)</set>
+			<set name="hp">55 (10d6 + 20)</set>
+			<set name="speed">30 ft., swim 30 ft.</set>
+			<set name="senses">tremorsense 30 ft., passive Perception 10</set>
+			<set name="languages">—</set>
+			<set name="skills">Stealth +4</set>
+			<set name="strength">13</set>
+			<set name="dexterity">14</set>
+			<set name="constitution">14</set>
+			<set name="intelligence">1</set>
+			<set name="wisdom">10</set>
+			<set name="charisma">3</set>
+			<set name="type">Beast</set>
+			<set name="size">Small</set>
+			<set name="alignment">unaligned</set>
+			<set name="challenge">1</set>
+			<set name="traits">ID_KP_TOB3_COMPANION_TRAIT_CONNIPTION_BUG_DEATH_TRAP,ID_KP_TOB3_COMPANION_TRAIT_CONNIPTION_BUG_LIMITED_AMPHIBIOUSNESS,ID_KP_TOB3_COMPANION_TRAIT_CONNIPTION_BUG_PACK_TACTICS,ID_KP_TOB3_COMPANION_TRAIT_CONNIPTION_BUG_STANDING_LEAP,ID_KP_TOB3_COMPANION_TRAIT_CONNIPTION_BUG_VICIOUS_WOUND</set>
+			<set name="actions">ID_KP_TOB3_COMPANION_ACTION_CONNIPTION_BUG_BARBED_MANDIBLES,ID_KP_TOB3_COMPANION_ACTION_CONNIPTION_BUG_BARBED_CLAWS</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="13" />
+			<stat name="companion:hp:max" value="55" bonus="base" />
+			<stat name="companion:speed" value="30" bonus="base" />
+			<stat name="companion:speed:swim" value="30" bonus="base" />
+			<stat name="companion:stealth:proficiency" value="companion:proficiency" bonus="base" />
+			<grant type="Companion Trait" id="ID_KP_TOB3_COMPANION_TRAIT_CONNIPTION_BUG_DEATH_TRAP" />
+			<grant type="Companion Trait" id="ID_KP_TOB3_COMPANION_TRAIT_CONNIPTION_BUG_LIMITED_AMPHIBIOUSNESS" />
+			<grant type="Companion Trait" id="ID_KP_TOB3_COMPANION_TRAIT_CONNIPTION_BUG_PACK_TACTICS" />
+			<grant type="Companion Trait" id="ID_KP_TOB3_COMPANION_TRAIT_CONNIPTION_BUG_STANDING_LEAP" />
+			<grant type="Companion Trait" id="ID_KP_TOB3_COMPANION_TRAIT_CONNIPTION_BUG_VICIOUS_WOUND" />
+		</rules>
+	</element>
+
+	<element name="Death Trap" type="Companion Trait" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_TRAIT_CONNIPTION_BUG_DEATH_TRAP">
+		<compendium display="false" />
+		<description>
+			<p>When the conniption bug dies, its mandibles remain locked in place, continuing to grapple beyond its death. Until the grapple ends, the creature takes 4 (1d8) piercing damage at the start of each of its turns as if the bug was still alive. Any creature can take an action to remove the mandibles with a successful DC 11 Strength (Athletics) or Wisdom (Medicine) check.</p>
+			<p><i>Source: Tome of Beasts 3, p. 93</i></p>
+		</description>
+		<sheet>
+			<description>When the conniption bug dies, its mandibles remain locked in place, continuing to grapple beyond its death. Until the grapple ends, the creature takes 4 (1d8) piercing damage at the start of each of its turns as if the bug was still alive. Any creature can take an action to remove the mandibles with a successful DC 11 Strength (Athletics) or Wisdom (Medicine) check.</description>
+		</sheet>
+	</element>
+
+	<element name="Limited Amphibiousness" type="Companion Trait" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_TRAIT_CONNIPTION_BUG_LIMITED_AMPHIBIOUSNESS">
+		<compendium display="false" />
+		<description>
+			<p>The conniption bug can breathe air and water, but it needs to be submerged at least once every 4 hours to avoid suffocating.</p>
+			<p><i>Source: Tome of Beasts 3, p. 93</i></p>
+		</description>
+		<sheet>
+			<description>The conniption bug can breathe air and water, but it needs to be submerged at least once every 4 hours to avoid suffocating.</description>
+		</sheet>
+	</element>
+
+	<element name="Pack Tactics" type="Companion Trait" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_TRAIT_CONNIPTION_BUG_PACK_TACTICS">
+		<compendium display="false" />
+		<description>
+			<p>The conniption bug has advantage on attack rolls against a creature if at least one of the bug’s allies is within 5 feet of the creature and the ally isn’t incapacitated.</p>
+			<p><i>Source: Tome of Beasts 3, p. 93</i></p>
+		</description>
+		<sheet>
+			<description>The conniption bug has advantage on attack rolls against a creature if at least one of the bug’s allies is within 5 feet of the creature and the ally isn’t incapacitated.</description>
+		</sheet>
+	</element>
+
+	<element name="Standing Leap" type="Companion Trait" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_TRAIT_CONNIPTION_BUG_STANDING_LEAP">
+		<compendium display="false" />
+		<description>
+			<p>The conniption bug’s long jump is up to 20 feet and its high jump is up to 10 feet, with or without a running start.</p>
+			<p><i>Source: Tome of Beasts 3, p. 93</i></p>
+		</description>
+		<sheet>
+			<description>The conniption bug’s long jump is up to 20 feet and its high jump is up to 10 feet, with or without a running start.</description>
+		</sheet>
+	</element>
+
+	<element name="Vicious Wound" type="Companion Trait" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_TRAIT_CONNIPTION_BUG_VICIOUS_WOUND">
+		<compendium display="false" />
+		<description>
+			<p>The conniption bug’s melee attacks score a critical hit on a roll of 19 or 20.</p>
+			<p><i>Source: Tome of Beasts 3, p. 93</i></p>
+		</description>
+		<sheet>
+			<description>The conniption bug’s melee attacks score a critical hit on a roll of 19 or 20.</description>
+		</sheet>
+	</element>
+
+	<element name="Barbed Mandibles" type="Companion Action" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_ACTION_CONNIPTION_BUG_BARBED_MANDIBLES">
+		<compendium display="false" />
+		<description>
+			<p>Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 6 (1d8 + 2) piercing damage. The target is grappled (escape DC 13) if it is a Medium or smaller creature and the conniption bug doesn’t have another creature grappled. Until this grapple ends, the target takes 4 (1d8) piercing damage at the start of each of its turns, and the conniption bug can’t make Barbed Mandible attacks against other targets.</p>
+			<p><i>Source: Tome of Beasts 3, p. 93</i></p>
+		</description>
+		<sheet>
+			<description>Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 6 (1d8 + 2) piercing damage. The target is grappled (escape DC 13) if it is a Medium or smaller creature and the conniption bug doesn’t have another creature grappled. Until this grapple ends, the target takes 4 (1d8) piercing damage at the start of each of its turns, and the conniption bug can’t make Barbed Mandible attacks against other targets.</description>
+		</sheet>
+	</element>
+
+	<element name="Barbed Claws" type="Companion Action" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_ACTION_CONNIPTION_BUG_BARBED_CLAWS">
+		<compendium display="false" />
+		<description>
+			<p>Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 7 (2d4 + 2) piercing damage. the scourge bug doesn’t have another creature grappled. Until this grapple ends, the target is restrained and takes 7 (2d6) acid, cold, fire, lightning, or poison damage (the scourge bug’s choice) at the start of each of its turns, and the scourge bug can’t make Elemental Mandible attacks against other targets.</p>
+			<p><i>Source: Tome of Beasts 3, p. 93</i></p>
+		</description>
+		<sheet>
+			<description>Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 7 (2d4 + 2) piercing damage. the scourge bug doesn’t have another creature grappled. Until this grapple ends, the target is restrained and takes 7 (2d6) acid, cold, fire, lightning, or poison damage (the scourge bug’s choice) at the start of each of its turns, and the scourge bug can’t make Elemental Mandible attacks against other targets.</description>
+		</sheet>
+	</element>
+
+	<element name="Corpselight Moth" type="Companion" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_CORPSELIGHT_MOTH">
+		<compendium display="false" />
+		<description>
+			<p><i>Source: Tome of Beasts 3, p. 95</i></p>
+		</description>
+		<setters>
+			<set name="ac">15 (natural armor)</set>
+			<set name="hp">136 (16d10 + 48)</set>
+			<set name="speed">15 ft., climb 15 ft., fly 60 ft. (hover)</set>
+			<set name="senses">tremorsense 30 ft., passive Perception 14</set>
+			<set name="languages">—</set>
+			<set name="skills">Perception +4, Stealth +7</set>
+			<set name="strength">16</set>
+			<set name="dexterity">19</set>
+			<set name="constitution">16</set>
+			<set name="intelligence">2</set>
+			<set name="wisdom">12</set>
+			<set name="charisma">8</set>
+			<set name="resistances">necrotic</set>
+			<set name="immunities">radiant</set>
+			<set name="type">Beast</set>
+			<set name="size">Large</set>
+			<set name="alignment">unaligned</set>
+			<set name="challenge">5</set>
+			<set name="traits">ID_KP_TOB3_COMPANION_TRAIT_CORPSELIGHT_MOTH_DOWNDRAFT,ID_KP_TOB3_COMPANION_TRAIT_CORPSELIGHT_MOTH_GLOW,ID_KP_TOB3_COMPANION_TRAIT_CORPSELIGHT_MOTH_KEEN_SMELL,ID_KP_TOB3_COMPANION_TRAIT_CORPSELIGHT_MOTH_NECROTIC_DAMPENING,ID_KP_TOB3_COMPANION_TRAIT_CORPSELIGHT_MOTH_SPIDER_CLIMB</set>
+			<set name="actions">ID_KP_TOB3_COMPANION_ACTION_CORPSELIGHT_MOTH_MULTIATTACK,ID_KP_TOB3_COMPANION_ACTION_CORPSELIGHT_MOTH_PROBOSCIS,ID_KP_TOB3_COMPANION_ACTION_CORPSELIGHT_MOTH_RADIANT_WIND_RECHARGE_4_6</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="15" />
+			<stat name="companion:hp:max" value="136" bonus="base" />
+			<stat name="companion:speed" value="15" bonus="base" />
+			<stat name="companion:speed:climb" value="15" bonus="base" />
+			<stat name="companion:speed:fly" value="60" bonus="base" />
+			<stat name="companion:stealth:proficiency" value="companion:proficiency" bonus="base" />
+			<stat name="companion:perception:proficiency" value="companion:proficiency" bonus="base" />
+			<grant type="Companion Trait" id="ID_KP_TOB3_COMPANION_TRAIT_CORPSELIGHT_MOTH_DOWNDRAFT" />
+			<grant type="Companion Trait" id="ID_KP_TOB3_COMPANION_TRAIT_CORPSELIGHT_MOTH_GLOW" />
+			<grant type="Companion Trait" id="ID_KP_TOB3_COMPANION_TRAIT_CORPSELIGHT_MOTH_KEEN_SMELL" />
+			<grant type="Companion Trait" id="ID_KP_TOB3_COMPANION_TRAIT_CORPSELIGHT_MOTH_NECROTIC_DAMPENING" />
+			<grant type="Companion Trait" id="ID_KP_TOB3_COMPANION_TRAIT_CORPSELIGHT_MOTH_SPIDER_CLIMB" />
+		</rules>
+	</element>
+
+	<element name="Downdraft" type="Companion Trait" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_TRAIT_CORPSELIGHT_MOTH_DOWNDRAFT">
+		<compendium display="false" />
+		<description>
+			<p>While the moth is flying, the area within 10 feet of it is difficult terrain.</p>
+			<p><i>Source: Tome of Beasts 3, p. 95</i></p>
+		</description>
+		<sheet>
+			<description>While the moth is flying, the area within 10 feet of it is difficult terrain.</description>
+		</sheet>
+	</element>
+
+	<element name="Glow" type="Companion Trait" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_TRAIT_CORPSELIGHT_MOTH_GLOW">
+		<compendium display="false" />
+		<description>
+			<p>The moth casts light from its abdomen, shedding bright light in a 20-foot radius and dim light for an additional 20 feet.</p>
+			<p><i>Source: Tome of Beasts 3, p. 95</i></p>
+		</description>
+		<sheet>
+			<description>The moth casts light from its abdomen, shedding bright light in a 20-foot radius and dim light for an additional 20 feet.</description>
+		</sheet>
+	</element>
+
+	<element name="Keen Smell" type="Companion Trait" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_TRAIT_CORPSELIGHT_MOTH_KEEN_SMELL">
+		<compendium display="false" />
+		<description>
+			<p>The moth has advantage on Wisdom (Perception) checks that rely on smell.</p>
+			<p><i>Source: Tome of Beasts 3, p. 95</i></p>
+		</description>
+		<sheet>
+			<description>The moth has advantage on Wisdom (Perception) checks that rely on smell.</description>
+		</sheet>
+	</element>
+
+	<element name="Necrotic Dampening" type="Companion Trait" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_TRAIT_CORPSELIGHT_MOTH_NECROTIC_DAMPENING">
+		<compendium display="false" />
+		<description>
+			<p>Each friendly creature within 30 feet of the moth has resistance to necrotic damage.</p>
+			<p><i>Source: Tome of Beasts 3, p. 95</i></p>
+		</description>
+		<sheet>
+			<description>Each friendly creature within 30 feet of the moth has resistance to necrotic damage.</description>
+		</sheet>
+	</element>
+
+	<element name="Spider Climb" type="Companion Trait" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_TRAIT_CORPSELIGHT_MOTH_SPIDER_CLIMB">
+		<compendium display="false" />
+		<description>
+			<p>The moth can climb difficult surfaces, including upside down on ceilings, without needing to make an ability check.</p>
+			<p><i>Source: Tome of Beasts 3, p. 95</i></p>
+		</description>
+		<sheet>
+			<description>The moth can climb difficult surfaces, including upside down on ceilings, without needing to make an ability check.</description>
+		</sheet>
+	</element>
+
+	<element name="Multiattack" type="Companion Action" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_ACTION_CORPSELIGHT_MOTH_MULTIATTACK">
+		<compendium display="false" />
+		<description>
+			<p>The corpselight moth makes two Proboscis attacks.</p>
+			<p><i>Source: Tome of Beasts 3, p. 95</i></p>
+		</description>
+		<sheet>
+			<description>The corpselight moth makes two Proboscis attacks.</description>
+		</sheet>
+	</element>
+
+	<element name="Proboscis" type="Companion Action" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_ACTION_CORPSELIGHT_MOTH_PROBOSCIS">
+		<compendium display="false" />
+		<description>
+			<p>Melee Weapon Attack: +7 to hit, reach 5 ft. one creature. Hit: 11 (2d6 + 4) piercing damage plus 7 (2d6) radiant damage.</p>
+			<p><i>Source: Tome of Beasts 3, p. 95</i></p>
+		</description>
+		<sheet>
+			<description>Melee Weapon Attack: +7 to hit, reach 5 ft. one creature. Hit: 11 (2d6 + 4) piercing damage plus 7 (2d6) radiant damage.</description>
+		</sheet>
+	</element>
+
+	<element name="Radiant Wind (Recharge 4–6)" type="Companion Action" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_ACTION_CORPSELIGHT_MOTH_RADIANT_WIND_RECHARGE_4_6">
+		<compendium display="false" />
+		<description>
+			<p>The corpselight moth flaps its wings, releasing magical wind in a 30-foot cone. Each creature in that area must make a DC 15 Strength saving throw. On a failure, a target takes 21 (6d6) radiant damage and is flung up 15 feet away from the moth in a direction following the cone and knocked prone. If a thrown target strikes an object, such as a wall or floor, the target takes 3 (1d6) bludgeoning damage for every 10 feet it was thrown. If the target is thrown into another creature, that creature must succeed on a DC 15 Dexterity saving throw or take the same damage and be knocked prone. If the saving throw is successful, the target takes half the radiant damage and isn’t flung away or knocked prone.</p>
+			<p><i>Source: Tome of Beasts 3, p. 95</i></p>
+		</description>
+		<sheet>
+			<description>The corpselight moth flaps its wings, releasing magical wind in a 30-foot cone. Each creature in that area must make a DC 15 Strength saving throw. On a failure, a target takes 21 (6d6) radiant damage and is flung up 15 feet away from the moth in a direction following the cone and knocked prone. If a thrown target strikes an object, such as a wall or floor, the target takes 3 (1d6) bludgeoning damage for every 10 feet it was thrown. If the target is thrown into another creature, that creature must succeed on a DC 15 Dexterity saving throw or take the same damage and be knocked prone. If the saving throw is successful, the target takes half the radiant damage and isn’t flung away or knocked prone.</description>
+		</sheet>
+	</element>
+
+	<element name="Razorback Crab" type="Companion" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_RAZORBACK_CRAB">
+		<compendium display="false" />
+		<description>
+			<p><i>Source: Tome of Beasts 3, p. 98</i></p>
+		</description>
+		<setters>
+			<set name="ac">17 (natural armor)</set>
+			<set name="hp">58 (9d8 + 18)</set>
+			<set name="speed">30 ft., burrow 15 ft.</set>
+			<set name="senses">tremorsense 30 ft., passive Perception 10</set>
+			<set name="languages">—</set>
+			<set name="strength">16</set>
+			<set name="dexterity">10</set>
+			<set name="constitution">14</set>
+			<set name="intelligence">2</set>
+			<set name="wisdom">10</set>
+			<set name="charisma">3</set>
+			<set name="type">Beast</set>
+			<set name="size">Medium</set>
+			<set name="alignment">unaligned</set>
+			<set name="challenge">2</set>
+			<set name="traits">ID_KP_TOB3_COMPANION_TRAIT_RAZORBACK_CRAB_BLADED_SHELL,ID_KP_TOB3_COMPANION_TRAIT_RAZORBACK_CRAB_POUNCE</set>
+			<set name="actions">ID_KP_TOB3_COMPANION_ACTION_RAZORBACK_CRAB_MULTIATTACK,ID_KP_TOB3_COMPANION_ACTION_RAZORBACK_CRAB_CLAW,ID_KP_TOB3_COMPANION_ACTION_RAZORBACK_CRAB_SHELL_BASH</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="17" />
+			<stat name="companion:hp:max" value="58" bonus="base" />
+			<stat name="companion:speed" value="30" bonus="base" />
+			<stat name="companion:speed:burrow" value="15" bonus="base" />
+			<grant type="Companion Trait" id="ID_KP_TOB3_COMPANION_TRAIT_RAZORBACK_CRAB_BLADED_SHELL" />
+			<grant type="Companion Trait" id="ID_KP_TOB3_COMPANION_TRAIT_RAZORBACK_CRAB_POUNCE" />
+		</rules>
+	</element>
+
+	<element name="Bladed Shell" type="Companion Trait" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_TRAIT_RAZORBACK_CRAB_BLADED_SHELL">
+		<compendium display="false" />
+		<description>
+			<p>A creature that touches the crab or hits it with a melee attack while within 5 feet of it takes 3 (1d6) slashing damage.</p>
+			<p><i>Source: Tome of Beasts 3, p. 98</i></p>
+		</description>
+		<sheet>
+			<description>A creature that touches the crab or hits it with a melee attack while within 5 feet of it takes 3 (1d6) slashing damage.</description>
+		</sheet>
+	</element>
+
+	<element name="Pounce" type="Companion Trait" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_TRAIT_RAZORBACK_CRAB_POUNCE">
+		<compendium display="false" />
+		<description>
+			<p>If the crab moves at least 15 feet straight toward a creature and then hits it with a Shell Bash attack on the same turn, that target must succeed on a DC 13 Strength saving throw or be knocked prone. If the target is prone, the crab can make one Claw attack against it as a bonus action.</p>
+			<p><i>Source: Tome of Beasts 3, p. 98</i></p>
+		</description>
+		<sheet>
+			<description>If the crab moves at least 15 feet straight toward a creature and then hits it with a Shell Bash attack on the same turn, that target must succeed on a DC 13 Strength saving throw or be knocked prone. If the target is prone, the crab can make one Claw attack against it as a bonus action.</description>
+		</sheet>
+	</element>
+
+	<element name="Multiattack" type="Companion Action" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_ACTION_RAZORBACK_CRAB_MULTIATTACK">
+		<compendium display="false" />
+		<description>
+			<p>The crab makes one Claw attack and one Shell Bash attack.</p>
+			<p><i>Source: Tome of Beasts 3, p. 98</i></p>
+		</description>
+		<sheet>
+			<description>The crab makes one Claw attack and one Shell Bash attack.</description>
+		</sheet>
+	</element>
+
+	<element name="Claw" type="Companion Action" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_ACTION_RAZORBACK_CRAB_CLAW">
+		<compendium display="false" />
+		<description>
+			<p>Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 6 (1d6 + 3) bludgeoning damage, and the target is grappled (escape DC 13). The crab has two claws, each of which can grapple only one target.</p>
+			<p><i>Source: Tome of Beasts 3, p. 98</i></p>
+		</description>
+		<sheet>
+			<description>Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 6 (1d6 + 3) bludgeoning damage, and the target is grappled (escape DC 13). The crab has two claws, each of which can grapple only one target.</description>
+		</sheet>
+	</element>
+
+	<element name="Shell Bash" type="Companion Action" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_ACTION_RAZORBACK_CRAB_SHELL_BASH">
+		<compendium display="false" />
+		<description>
+			<p>Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 5 (1d4 + 3) bludgeoning damage plus 3 (1d6) slashing damage.</p>
+			<p><i>Source: Tome of Beasts 3, p. 98</i></p>
+		</description>
+		<sheet>
+			<description>Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 5 (1d4 + 3) bludgeoning damage plus 3 (1d6) slashing damage.</description>
+		</sheet>
+	</element>
+
+	<element name="Samurai Crab" type="Companion" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_SAMURAI_CRAB">
+		<compendium display="false" />
+		<description>
+			<p><i>Source: Tome of Beasts 3, p. 99</i></p>
+		</description>
+		<setters>
+			<set name="ac">16 (natural armor)</set>
+			<set name="hp">105 (14d8 + 42)</set>
+			<set name="speed">30 ft., swim 30 ft.</set>
+			<set name="senses">blindsight 30 ft., passive Perception 15</set>
+			<set name="languages">understands Common but can’t speak</set>
+			<set name="skills">Athletics +7, Perception +5, Stealth +3</set>
+			<set name="saves">Str +7</set>
+			<set name="strength">18</set>
+			<set name="dexterity">10</set>
+			<set name="constitution">16</set>
+			<set name="intelligence">6</set>
+			<set name="wisdom">14</set>
+			<set name="charisma">10</set>
+			<set name="resistances">bludgeoning, piercing, and slashing from nonmagical attacks</set>
+			<set name="conditionImmunities">charmed, frightened</set>
+			<set name="type">Beast</set>
+			<set name="size">Medium</set>
+			<set name="alignment">lawful neutral</set>
+			<set name="challenge">6</set>
+			<set name="traits">ID_KP_TOB3_COMPANION_TRAIT_SAMURAI_CRAB_AMPHIBIOUS</set>
+			<set name="actions">ID_KP_TOB3_COMPANION_ACTION_SAMURAI_CRAB_MULTIATTACK,ID_KP_TOB3_COMPANION_ACTION_SAMURAI_CRAB_CRUSTACEOUS_SWORD,ID_KP_TOB3_COMPANION_ACTION_SAMURAI_CRAB_CLAW,ID_KP_TOB3_COMPANION_ACTION_SAMURAI_CRAB_FIGHTING_STANCE_BONUS_ACTION</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="16" />
+			<stat name="companion:hp:max" value="105" bonus="base" />
+			<stat name="companion:speed" value="30" bonus="base" />
+			<stat name="companion:speed:swim" value="30" bonus="base" />
+			<stat name="companion:athletics:proficiency" value="companion:proficiency" bonus="base" />
+			<stat name="companion:stealth:proficiency" value="companion:proficiency" bonus="base" />
+			<stat name="companion:perception:proficiency" value="companion:proficiency" bonus="base" />
+			<stat name="companion:strength:save:proficiency" value="companion:proficiency" bonus="base" />
+			<grant type="Companion Trait" id="ID_KP_TOB3_COMPANION_TRAIT_SAMURAI_CRAB_AMPHIBIOUS" />
+		</rules>
+	</element>
+
+	<element name="Amphibious" type="Companion Trait" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_TRAIT_SAMURAI_CRAB_AMPHIBIOUS">
+		<compendium display="false" />
+		<description>
+			<p>The samurai crab can breathe air and water.</p>
+			<p><i>Source: Tome of Beasts 3, p. 99</i></p>
+		</description>
+		<sheet>
+			<description>The samurai crab can breathe air and water.</description>
+		</sheet>
+	</element>
+
+	<element name="Multiattack" type="Companion Action" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_ACTION_SAMURAI_CRAB_MULTIATTACK">
+		<compendium display="false" />
+		<description>
+			<p>The samurai crab makes three melee attacks. If the crab is grappling two creatures, it can’t make Crustaceous Sword attacks.</p>
+			<p><i>Source: Tome of Beasts 3, p. 99</i></p>
+		</description>
+		<sheet>
+			<description>The samurai crab makes three melee attacks. If the crab is grappling two creatures, it can’t make Crustaceous Sword attacks.</description>
+		</sheet>
+	</element>
+
+	<element name="Crustaceous Sword" type="Companion Action" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_ACTION_SAMURAI_CRAB_CRUSTACEOUS_SWORD">
+		<compendium display="false" />
+		<description>
+			<p>Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 13 (2d8 + 4) slashing damage.</p>
+			<p><i>Source: Tome of Beasts 3, p. 99</i></p>
+		</description>
+		<sheet>
+			<description>Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 13 (2d8 + 4) slashing damage.</description>
+		</sheet>
+	</element>
+
+	<element name="Claw" type="Companion Action" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_ACTION_SAMURAI_CRAB_CLAW">
+		<compendium display="false" />
+		<description>
+			<p>Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 11 (2d6 + 4) bludgeoning damage. If the target is Medium or smaller, it is grappled (escape DC 15), and the crab can’t use this claw to attack another target. The crab has two claws, each of which can grapple only one target.</p>
+			<p><i>Source: Tome of Beasts 3, p. 99</i></p>
+		</description>
+		<sheet>
+			<description>Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 11 (2d6 + 4) bludgeoning damage. If the target is Medium or smaller, it is grappled (escape DC 15), and the crab can’t use this claw to attack another target. The crab has two claws, each of which can grapple only one target.</description>
+		</sheet>
+	</element>
+
+	<element name="Fighting Stance (Bonus Action)" type="Companion Action" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_ACTION_SAMURAI_CRAB_FIGHTING_STANCE_BONUS_ACTION">
+		<compendium display="false" />
+		<description>
+			<p>The samurai crab adopts a fighting stance, choosing from the options below. The stance lasts until the crab ends it (no action required) or uses this bonus action again. Banded Claw. The samurai crab adopts a wide, grappler’s stance. While the samurai crab is in this stance, each creature that starts its turn grappled by the crab takes 3 (1d6) bludgeoning damage. Hard Shell. The samurai crab adopts a defensive stance, increasing its AC by 2. Soft Shell. The samurai crab adopts an offensive stance, gaining advantage on the first Crustaceous Sword attack it makes each turn.</p>
+			<p><i>Source: Tome of Beasts 3, p. 99</i></p>
+		</description>
+		<sheet>
+			<description>The samurai crab adopts a fighting stance, choosing from the options below. The stance lasts until the crab ends it (no action required) or uses this bonus action again. Banded Claw. The samurai crab adopts a wide, grappler’s stance. While the samurai crab is in this stance, each creature that starts its turn grappled by the crab takes 3 (1d6) bludgeoning damage. Hard Shell. The samurai crab adopts a defensive stance, increasing its AC by 2. Soft Shell. The samurai crab adopts an offensive stance, gaining advantage on the first Crustaceous Sword attack it makes each turn.</description>
+		</sheet>
+	</element>
+
+	<element name="Daeodon" type="Companion" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_DAEODON">
+		<compendium display="false" />
+		<description>
+			<p><i>Source: Tome of Beasts 3, p. 103</i></p>
+		</description>
+		<setters>
+			<set name="ac">13 (natural armor)</set>
+			<set name="hp">76 (9d10 + 27)</set>
+			<set name="speed">40 ft.</set>
+			<set name="senses">passive Perception 11</set>
+			<set name="languages">—</set>
+			<set name="strength">21</set>
+			<set name="dexterity">8</set>
+			<set name="constitution">16</set>
+			<set name="intelligence">2</set>
+			<set name="wisdom">12</set>
+			<set name="charisma">6</set>
+			<set name="type">Beast</set>
+			<set name="size">Large</set>
+			<set name="alignment">unaligned</set>
+			<set name="challenge">3</set>
+			<set name="traits">ID_KP_TOB3_COMPANION_TRAIT_DAEODON_KEEN_SMELL,ID_KP_TOB3_COMPANION_TRAIT_DAEODON_RELENTLESS_RECHARGES_AFTER_A_SHORT_OR_LONG_REST,ID_KP_TOB3_COMPANION_TRAIT_DAEODON_TRAMPLING_CHARGE</set>
+			<set name="actions">ID_KP_TOB3_COMPANION_ACTION_DAEODON_MULTIATTACK,ID_KP_TOB3_COMPANION_ACTION_DAEODON_BITE,ID_KP_TOB3_COMPANION_ACTION_DAEODON_SLAM,ID_KP_TOB3_COMPANION_ACTION_DAEODON_FIERCE_CALL_RECHARGES_AFTER_A_SHORT_OR_LONG_REST</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="13" />
+			<stat name="companion:hp:max" value="76" bonus="base" />
+			<stat name="companion:speed" value="40" bonus="base" />
+			<grant type="Companion Trait" id="ID_KP_TOB3_COMPANION_TRAIT_DAEODON_KEEN_SMELL" />
+			<grant type="Companion Trait" id="ID_KP_TOB3_COMPANION_TRAIT_DAEODON_RELENTLESS_RECHARGES_AFTER_A_SHORT_OR_LONG_REST" />
+			<grant type="Companion Trait" id="ID_KP_TOB3_COMPANION_TRAIT_DAEODON_TRAMPLING_CHARGE" />
+		</rules>
+	</element>
+
+	<element name="Keen Smell" type="Companion Trait" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_TRAIT_DAEODON_KEEN_SMELL">
+		<compendium display="false" />
+		<description>
+			<p>The daeodon has advantage on Wisdom (Perception) checks that rely on smell.</p>
+			<p><i>Source: Tome of Beasts 3, p. 103</i></p>
+		</description>
+		<sheet>
+			<description>The daeodon has advantage on Wisdom (Perception) checks that rely on smell.</description>
+		</sheet>
+	</element>
+
+	<element name="Relentless (Recharges after a Short or Long Rest)" type="Companion Trait" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_TRAIT_DAEODON_RELENTLESS_RECHARGES_AFTER_A_SHORT_OR_LONG_REST">
+		<compendium display="false" />
+		<description>
+			<p>If the daeodon takes 15 damage or less that would reduce it to 0 hp, it is reduced to 1 hp instead.</p>
+			<p><i>Source: Tome of Beasts 3, p. 103</i></p>
+		</description>
+		<sheet>
+			<description>If the daeodon takes 15 damage or less that would reduce it to 0 hp, it is reduced to 1 hp instead.</description>
+		</sheet>
+	</element>
+
+	<element name="Trampling Charge" type="Companion Trait" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_TRAIT_DAEODON_TRAMPLING_CHARGE">
+		<compendium display="false" />
+		<description>
+			<p>If the daeodon moves at least 20 feet straight toward a creature and then hits it with a Bite attack on the same turn, that target must succeed on a DC 13 Strength saving throw or be knocked prone. If the target is prone, the daeodon can make one Slam attack against it as a bonus action.</p>
+			<p><i>Source: Tome of Beasts 3, p. 103</i></p>
+		</description>
+		<sheet>
+			<description>If the daeodon moves at least 20 feet straight toward a creature and then hits it with a Bite attack on the same turn, that target must succeed on a DC 13 Strength saving throw or be knocked prone. If the target is prone, the daeodon can make one Slam attack against it as a bonus action.</description>
+		</sheet>
+	</element>
+
+	<element name="Multiattack" type="Companion Action" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_ACTION_DAEODON_MULTIATTACK">
+		<compendium display="false" />
+		<description>
+			<p>The daeodon makes one Bite attack and one Slam attack.</p>
+			<p><i>Source: Tome of Beasts 3, p. 103</i></p>
+		</description>
+		<sheet>
+			<description>The daeodon makes one Bite attack and one Slam attack.</description>
+		</sheet>
+	</element>
+
+	<element name="Bite" type="Companion Action" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_ACTION_DAEODON_BITE">
+		<compendium display="false" />
+		<description>
+			<p>Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 14 (2d8 + 5) piercing damage, and the target is grappled (escape DC 13). Until this grapple ends, the target is restrained, and the daeodon can’t Bite another target.</p>
+			<p><i>Source: Tome of Beasts 3, p. 103</i></p>
+		</description>
+		<sheet>
+			<description>Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 14 (2d8 + 5) piercing damage, and the target is grappled (escape DC 13). Until this grapple ends, the target is restrained, and the daeodon can’t Bite another target.</description>
+		</sheet>
+	</element>
+
+	<element name="Slam" type="Companion Action" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_ACTION_DAEODON_SLAM">
+		<compendium display="false" />
+		<description>
+			<p>Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 10 (2d4 + 5) bludgeoning damage.</p>
+			<p><i>Source: Tome of Beasts 3, p. 103</i></p>
+		</description>
+		<sheet>
+			<description>Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 10 (2d4 + 5) bludgeoning damage.</description>
+		</sheet>
+	</element>
+
+	<element name="Fierce Call (Recharges after a Short or Long Rest)" type="Companion Action" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_ACTION_DAEODON_FIERCE_CALL_RECHARGES_AFTER_A_SHORT_OR_LONG_REST">
+		<compendium display="false" />
+		<description>
+			<p>The daeodon lets out a loud, fearsome call. Each hostile creature within 60 feet of the daeodon must succeed on a DC 13 Wisdom saving throw or drop whatever it is holding and become frightened for 1 minute. While frightened, a creature must take the Dash action and move away from the daeodon by the safest available route on each of its turns, unless there is nowhere to move.</p>
+			<p><i>Source: Tome of Beasts 3, p. 103</i></p>
+		</description>
+		<sheet>
+			<description>The daeodon lets out a loud, fearsome call. Each hostile creature within 60 feet of the daeodon must succeed on a DC 13 Wisdom saving throw or drop whatever it is holding and become frightened for 1 minute. While frightened, a creature must take the Dash action and move away from the daeodon by the safest available route on each of its turns, unless there is nowhere to move.</description>
+		</sheet>
+	</element>
+
+	<element name="Desolation Nymph Dawnfly" type="Companion" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_DESOLATION_NYMPH_DAWNFLY">
+		<compendium display="false" />
+		<description>
+			<p><i>Source: Tome of Beasts 3, p. 104</i></p>
+		</description>
+		<setters>
+			<set name="ac">13 (natural armor)</set>
+			<set name="hp">68 (8d10 + 24)</set>
+			<set name="speed">30 ft., burrow 15 ft., climb 15 ft., swim 30 ft.</set>
+			<set name="senses">tremorsense 30 ft., passive Perception 13</set>
+			<set name="languages">—</set>
+			<set name="skills">Perception +3, Stealth +4</set>
+			<set name="strength">16</set>
+			<set name="dexterity">15</set>
+			<set name="constitution">16</set>
+			<set name="intelligence">1</set>
+			<set name="wisdom">12</set>
+			<set name="charisma">4</set>
+			<set name="type">Beast</set>
+			<set name="size">Large</set>
+			<set name="alignment">unaligned</set>
+			<set name="challenge">2</set>
+			<set name="traits">ID_KP_TOB3_COMPANION_TRAIT_DESOLATION_NYMPH_DAWNFLY_LIMITED_AMPHIBIOUSNESS,ID_KP_TOB3_COMPANION_TRAIT_DESOLATION_NYMPH_DAWNFLY_SHIFTING_CAMOUFLAGE</set>
+			<set name="actions">ID_KP_TOB3_COMPANION_ACTION_DESOLATION_NYMPH_DAWNFLY_HINGED_MAW,ID_KP_TOB3_COMPANION_ACTION_DESOLATION_NYMPH_DAWNFLY_SWALLOW,ID_KP_TOB3_COMPANION_ACTION_DESOLATION_NYMPH_DAWNFLY_WATER_JET_BONUS_ACTION</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="13" />
+			<stat name="companion:hp:max" value="68" bonus="base" />
+			<stat name="companion:speed" value="30" bonus="base" />
+			<stat name="companion:speed:burrow" value="15" bonus="base" />
+			<stat name="companion:speed:climb" value="15" bonus="base" />
+			<stat name="companion:speed:swim" value="30" bonus="base" />
+			<stat name="companion:stealth:proficiency" value="companion:proficiency" bonus="base" />
+			<stat name="companion:perception:proficiency" value="companion:proficiency" bonus="base" />
+			<grant type="Companion Trait" id="ID_KP_TOB3_COMPANION_TRAIT_DESOLATION_NYMPH_DAWNFLY_LIMITED_AMPHIBIOUSNESS" />
+			<grant type="Companion Trait" id="ID_KP_TOB3_COMPANION_TRAIT_DESOLATION_NYMPH_DAWNFLY_SHIFTING_CAMOUFLAGE" />
+		</rules>
+	</element>
+
+	<element name="Limited Amphibiousness" type="Companion Trait" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_TRAIT_DESOLATION_NYMPH_DAWNFLY_LIMITED_AMPHIBIOUSNESS">
+		<compendium display="false" />
+		<description>
+			<p>The desolation nymph can breathe air and water, but it needs to be submerged at least once every 4 hours to avoid suffocating.</p>
+			<p><i>Source: Tome of Beasts 3, p. 104</i></p>
+		</description>
+		<sheet>
+			<description>The desolation nymph can breathe air and water, but it needs to be submerged at least once every 4 hours to avoid suffocating.</description>
+		</sheet>
+	</element>
+
+	<element name="Shifting Camouflage" type="Companion Trait" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_TRAIT_DESOLATION_NYMPH_DAWNFLY_SHIFTING_CAMOUFLAGE">
+		<compendium display="false" />
+		<description>
+			<p>The desolation nymph’s carapace adapts to its current surroundings. The nymph has advantage on Dexterity (Stealth) checks made to hide in nonmagical, natural terrain.</p>
+			<p><i>Source: Tome of Beasts 3, p. 104</i></p>
+		</description>
+		<sheet>
+			<description>The desolation nymph’s carapace adapts to its current surroundings. The nymph has advantage on Dexterity (Stealth) checks made to hide in nonmagical, natural terrain.</description>
+		</sheet>
+	</element>
+
+	<element name="Hinged Maw" type="Companion Action" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_ACTION_DESOLATION_NYMPH_DAWNFLY_HINGED_MAW">
+		<compendium display="false" />
+		<description>
+			<p>Melee Weapon Attack: +5 to hit, reach 15 ft., one creature. Hit: 14 (2d10 + 3) piercing damage. If the target is a Medium or smaller creature, it is grappled (escape DC 13) and pulled to within 5 feet of the nymph. Until this grapple ends, the target is restrained, and the desolation nymph can’t use its Hinged Maw on another target.</p>
+			<p><i>Source: Tome of Beasts 3, p. 104</i></p>
+		</description>
+		<sheet>
+			<description>Melee Weapon Attack: +5 to hit, reach 15 ft., one creature. Hit: 14 (2d10 + 3) piercing damage. If the target is a Medium or smaller creature, it is grappled (escape DC 13) and pulled to within 5 feet of the nymph. Until this grapple ends, the target is restrained, and the desolation nymph can’t use its Hinged Maw on another target.</description>
+		</sheet>
+	</element>
+
+	<element name="Swallow" type="Companion Action" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_ACTION_DESOLATION_NYMPH_DAWNFLY_SWALLOW">
+		<compendium display="false" />
+		<description>
+			<p>The desolation nymph makes one Hinged Maw attack against a Medium or smaller target it is grappling. If the attack hits, the target is also swallowed, and the grapple ends. While swallowed, the target is blinded and restrained, it has total cover against attacks and other effects outside the nymph, and it takes 7 (2d6) acid damage at the start of each of the nymph’s turns. The nymph can have only one creature swallowed at a time. If the desolation nymph dies, a swallowed creature is no longer restrained by it and can escape from the corpse using 5 feet of movement, exiting prone.</p>
+			<p><i>Source: Tome of Beasts 3, p. 104</i></p>
+		</description>
+		<sheet>
+			<description>The desolation nymph makes one Hinged Maw attack against a Medium or smaller target it is grappling. If the attack hits, the target is also swallowed, and the grapple ends. While swallowed, the target is blinded and restrained, it has total cover against attacks and other effects outside the nymph, and it takes 7 (2d6) acid damage at the start of each of the nymph’s turns. The nymph can have only one creature swallowed at a time. If the desolation nymph dies, a swallowed creature is no longer restrained by it and can escape from the corpse using 5 feet of movement, exiting prone.</description>
+		</sheet>
+	</element>
+
+	<element name="Water Jet (Bonus Action)" type="Companion Action" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_ACTION_DESOLATION_NYMPH_DAWNFLY_WATER_JET_BONUS_ACTION">
+		<compendium display="false" />
+		<description>
+			<p>The desolation nymph takes the Disengage action, and each creature within 5 feet of the nymph must succeed a DC 13 Dexterity saving throw or be blinded until the end of its next turn.</p>
+			<p><i>Source: Tome of Beasts 3, p. 104</i></p>
+		</description>
+		<sheet>
+			<description>The desolation nymph takes the Disengage action, and each creature within 5 feet of the nymph must succeed a DC 13 Dexterity saving throw or be blinded until the end of its next turn.</description>
+		</sheet>
+	</element>
+
+	<element name="Guardian Archaeopteryx" type="Companion" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_GUARDIAN_ARCHAEOPTERYX">
+		<compendium display="false" />
+		<description>
+			<p><i>Source: Tome of Beasts 3, p. 126</i></p>
+		</description>
+		<setters>
+			<set name="ac">15 (natural armor)</set>
+			<set name="hp">36 (8d6 + 8)</set>
+			<set name="speed">15 ft., fly 50 ft.</set>
+			<set name="senses">passive Perception 14</set>
+			<set name="languages">understands Common but can’t speak</set>
+			<set name="skills">Perception +4</set>
+			<set name="strength">7</set>
+			<set name="dexterity">14</set>
+			<set name="constitution">13</set>
+			<set name="intelligence">5</set>
+			<set name="wisdom">14</set>
+			<set name="charisma">12</set>
+			<set name="resistances">poison</set>
+			<set name="type">Beast</set>
+			<set name="size">Small</set>
+			<set name="alignment">unaligned</set>
+			<set name="challenge">2</set>
+			<set name="traits">ID_KP_TOB3_COMPANION_TRAIT_GUARDIAN_ARCHAEOPTERYX_FLYBY,ID_KP_TOB3_COMPANION_TRAIT_GUARDIAN_ARCHAEOPTERYX_MAGIC_RESISTANCE</set>
+			<set name="actions">ID_KP_TOB3_COMPANION_ACTION_GUARDIAN_ARCHAEOPTERYX_MULTIATTACK,ID_KP_TOB3_COMPANION_ACTION_GUARDIAN_ARCHAEOPTERYX_BEAK,ID_KP_TOB3_COMPANION_ACTION_GUARDIAN_ARCHAEOPTERYX_TALONS,ID_KP_TOB3_COMPANION_ACTION_GUARDIAN_ARCHAEOPTERYX_SPIT_THORN,ID_KP_TOB3_COMPANION_ACTION_GUARDIAN_ARCHAEOPTERYX_IMBUE_POISON_BONUS_ACTION</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="15" />
+			<stat name="companion:hp:max" value="36" bonus="base" />
+			<stat name="companion:speed" value="15" bonus="base" />
+			<stat name="companion:speed:fly" value="50" bonus="base" />
+			<stat name="companion:perception:proficiency" value="companion:proficiency" bonus="base" />
+			<grant type="Companion Trait" id="ID_KP_TOB3_COMPANION_TRAIT_GUARDIAN_ARCHAEOPTERYX_FLYBY" />
+			<grant type="Companion Trait" id="ID_KP_TOB3_COMPANION_TRAIT_GUARDIAN_ARCHAEOPTERYX_MAGIC_RESISTANCE" />
+		</rules>
+	</element>
+
+	<element name="Flyby" type="Companion Trait" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_TRAIT_GUARDIAN_ARCHAEOPTERYX_FLYBY">
+		<compendium display="false" />
+		<description>
+			<p>The archaeopteryx doesn’t provoke opportunity attacks when it flies out of an enemy’s reach.</p>
+			<p><i>Source: Tome of Beasts 3, p. 126</i></p>
+		</description>
+		<sheet>
+			<description>The archaeopteryx doesn’t provoke opportunity attacks when it flies out of an enemy’s reach.</description>
+		</sheet>
+	</element>
+
+	<element name="Magic Resistance" type="Companion Trait" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_TRAIT_GUARDIAN_ARCHAEOPTERYX_MAGIC_RESISTANCE">
+		<compendium display="false" />
+		<description>
+			<p>The archaeopteryx has advantage on saving throws against spells and other magical effects.</p>
+			<p><i>Source: Tome of Beasts 3, p. 126</i></p>
+		</description>
+		<sheet>
+			<description>The archaeopteryx has advantage on saving throws against spells and other magical effects.</description>
+		</sheet>
+	</element>
+
+	<element name="Multiattack" type="Companion Action" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_ACTION_GUARDIAN_ARCHAEOPTERYX_MULTIATTACK">
+		<compendium display="false" />
+		<description>
+			<p>The guardian archaeopteryx makes one Beak attack and one Talons attack, or it makes two Spit Thorn attacks. If the archaeopteryx hits one creature with two attacks, the target must succeed on a DC 11 Constitution saving throw or take 2 (1d4) poison damage and be poisoned until the end of its next turn.</p>
+			<p><i>Source: Tome of Beasts 3, p. 126</i></p>
+		</description>
+		<sheet>
+			<description>The guardian archaeopteryx makes one Beak attack and one Talons attack, or it makes two Spit Thorn attacks. If the archaeopteryx hits one creature with two attacks, the target must succeed on a DC 11 Constitution saving throw or take 2 (1d4) poison damage and be poisoned until the end of its next turn.</description>
+		</sheet>
+	</element>
+
+	<element name="Beak" type="Companion Action" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_ACTION_GUARDIAN_ARCHAEOPTERYX_BEAK">
+		<compendium display="false" />
+		<description>
+			<p>Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 7 (2d4 + 2) piercing damage plus 2 (1d4) poison damage.</p>
+			<p><i>Source: Tome of Beasts 3, p. 126</i></p>
+		</description>
+		<sheet>
+			<description>Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 7 (2d4 + 2) piercing damage plus 2 (1d4) poison damage.</description>
+		</sheet>
+	</element>
+
+	<element name="Talons" type="Companion Action" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_ACTION_GUARDIAN_ARCHAEOPTERYX_TALONS">
+		<compendium display="false" />
+		<description>
+			<p>Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 7 (2d4 + 2) slashing damage.</p>
+			<p><i>Source: Tome of Beasts 3, p. 126</i></p>
+		</description>
+		<sheet>
+			<description>Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 7 (2d4 + 2) slashing damage.</description>
+		</sheet>
+	</element>
+
+	<element name="Spit Thorn" type="Companion Action" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_ACTION_GUARDIAN_ARCHAEOPTERYX_SPIT_THORN">
+		<compendium display="false" />
+		<description>
+			<p>Ranged Spell Attack: +4 to hit, range 60 ft., one target. Hit: 4 (1d4 + 2) piercing damage plus 2 (1d4) poison damage.</p>
+			<p><i>Source: Tome of Beasts 3, p. 126</i></p>
+		</description>
+		<sheet>
+			<description>Ranged Spell Attack: +4 to hit, range 60 ft., one target. Hit: 4 (1d4 + 2) piercing damage plus 2 (1d4) poison damage.</description>
+		</sheet>
+	</element>
+
+	<element name="Imbue Poison (Bonus Action)" type="Companion Action" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_ACTION_GUARDIAN_ARCHAEOPTERYX_IMBUE_POISON_BONUS_ACTION">
+		<compendium display="false" />
+		<description>
+			<p>The guardian archaeopteryx chooses a friendly creature it can see within 30 feet of it and imbues that creature’s attacks with magical poison. The next time the friendly creature hits with an attack before the start of the guardian archaeopteryx’s next turn, the target of the attack takes an extra 2 (1d4) poison damage and must succeed on a DC 11 Constitution saving throw or be poisoned until the end of its next turn.</p>
+			<p><i>Source: Tome of Beasts 3, p. 126</i></p>
+		</description>
+		<sheet>
+			<description>The guardian archaeopteryx chooses a friendly creature it can see within 30 feet of it and imbues that creature’s attacks with magical poison. The next time the friendly creature hits with an attack before the start of the guardian archaeopteryx’s next turn, the target of the attack takes an extra 2 (1d4) poison damage and must succeed on a DC 11 Constitution saving throw or be poisoned until the end of its next turn.</description>
+		</sheet>
+	</element>
+
+	<element name="Therizinosaurus" type="Companion" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_THERIZINOSAURUS">
+		<compendium display="false" />
+		<description>
+			<p><i>Source: Tome of Beasts 3, p. 126</i></p>
+		</description>
+		<setters>
+			<set name="ac">13 (natural armor)</set>
+			<set name="hp">95 (10d12 + 30)</set>
+			<set name="speed">40 ft.</set>
+			<set name="senses">passive Perception 12</set>
+			<set name="languages">—</set>
+			<set name="skills">Athletics +8</set>
+			<set name="strength">21</set>
+			<set name="dexterity">9</set>
+			<set name="constitution">17</set>
+			<set name="intelligence">3</set>
+			<set name="wisdom">14</set>
+			<set name="charisma">7</set>
+			<set name="type">Beast</set>
+			<set name="size">Huge</set>
+			<set name="alignment">unaligned</set>
+			<set name="challenge">5</set>
+			<set name="traits">ID_KP_TOB3_COMPANION_TRAIT_THERIZINOSAURUS_RELENTLESS_RECHARGES_AFTER_A_SHORT_OR_LONG_REST</set>
+			<set name="actions">ID_KP_TOB3_COMPANION_ACTION_THERIZINOSAURUS_MULTIATTACK,ID_KP_TOB3_COMPANION_ACTION_THERIZINOSAURUS_CLAW</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="13" />
+			<stat name="companion:hp:max" value="95" bonus="base" />
+			<stat name="companion:speed" value="40" bonus="base" />
+			<stat name="companion:athletics:proficiency" value="companion:proficiency" bonus="base" />
+			<grant type="Companion Trait" id="ID_KP_TOB3_COMPANION_TRAIT_THERIZINOSAURUS_RELENTLESS_RECHARGES_AFTER_A_SHORT_OR_LONG_REST" />
+		</rules>
+	</element>
+
+	<element name="Relentless (Recharges after a Short or Long rest)" type="Companion Trait" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_TRAIT_THERIZINOSAURUS_RELENTLESS_RECHARGES_AFTER_A_SHORT_OR_LONG_REST">
+		<compendium display="false" />
+		<description>
+			<p>If therizinosaurus would take 20 or less damage that would reduce it to less than 1 hp, it is reduced to 1 hp instead.</p>
+			<p><i>Source: Tome of Beasts 3, p. 126</i></p>
+		</description>
+		<sheet>
+			<description>If therizinosaurus would take 20 or less damage that would reduce it to less than 1 hp, it is reduced to 1 hp instead.</description>
+		</sheet>
+	</element>
+
+	<element name="Multiattack" type="Companion Action" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_ACTION_THERIZINOSAURUS_MULTIATTACK">
+		<compendium display="false" />
+		<description>
+			<p>The therizinosaurus makes two claw attacks.</p>
+			<p><i>Source: Tome of Beasts 3, p. 126</i></p>
+		</description>
+		<sheet>
+			<description>The therizinosaurus makes two claw attacks.</description>
+		</sheet>
+	</element>
+
+	<element name="Claw" type="Companion Action" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_ACTION_THERIZINOSAURUS_CLAW">
+		<compendium display="false" />
+		<description>
+			<p>Melee Weapon Attack: +8 to hit, reach 15 ft., one target. Hit: 18 (3d8 + 5) slashing damage, and the target must succeed on a DC 16 Strength saving throw or be knocked prone.</p>
+			<p><i>Source: Tome of Beasts 3, p. 126</i></p>
+		</description>
+		<sheet>
+			<description>Melee Weapon Attack: +8 to hit, reach 15 ft., one target. Hit: 18 (3d8 + 5) slashing damage, and the target must succeed on a DC 16 Strength saving throw or be knocked prone.</description>
+		</sheet>
+	</element>
+
+	<element name="Diomedian Horse" type="Companion" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_DIOMEDIAN_HORSE">
+		<compendium display="false" />
+		<description>
+			<p><i>Source: Tome of Beasts 3, p. 130</i></p>
+		</description>
+		<setters>
+			<set name="ac">14 (natural armor)</set>
+			<set name="hp">57 (6d10 + 24)</set>
+			<set name="speed">60 ft.</set>
+			<set name="senses">darkvision 60 ft., passive Perception 13</set>
+			<set name="languages">—</set>
+			<set name="skills">Athletics +7, Perception +3</set>
+			<set name="strength">20</set>
+			<set name="dexterity">14</set>
+			<set name="constitution">18</set>
+			<set name="intelligence">4</set>
+			<set name="wisdom">12</set>
+			<set name="charisma">10</set>
+			<set name="type">Beast</set>
+			<set name="size">Large</set>
+			<set name="alignment">unaligned</set>
+			<set name="challenge">3</set>
+			<set name="traits">ID_KP_TOB3_COMPANION_TRAIT_DIOMEDIAN_HORSE_KEEN_SMELL,ID_KP_TOB3_COMPANION_TRAIT_DIOMEDIAN_HORSE_PACK_TACTICS,ID_KP_TOB3_COMPANION_TRAIT_DIOMEDIAN_HORSE_POUNCE</set>
+			<set name="actions">ID_KP_TOB3_COMPANION_ACTION_DIOMEDIAN_HORSE_MULTIATTACK,ID_KP_TOB3_COMPANION_ACTION_DIOMEDIAN_HORSE_BITE,ID_KP_TOB3_COMPANION_ACTION_DIOMEDIAN_HORSE_CLAWS</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="14" />
+			<stat name="companion:hp:max" value="57" bonus="base" />
+			<stat name="companion:speed" value="60" bonus="base" />
+			<stat name="companion:athletics:proficiency" value="companion:proficiency" bonus="base" />
+			<stat name="companion:perception:proficiency" value="companion:proficiency" bonus="base" />
+			<grant type="Companion Trait" id="ID_KP_TOB3_COMPANION_TRAIT_DIOMEDIAN_HORSE_KEEN_SMELL" />
+			<grant type="Companion Trait" id="ID_KP_TOB3_COMPANION_TRAIT_DIOMEDIAN_HORSE_PACK_TACTICS" />
+			<grant type="Companion Trait" id="ID_KP_TOB3_COMPANION_TRAIT_DIOMEDIAN_HORSE_POUNCE" />
+		</rules>
+	</element>
+
+	<element name="Keen Smell" type="Companion Trait" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_TRAIT_DIOMEDIAN_HORSE_KEEN_SMELL">
+		<compendium display="false" />
+		<description>
+			<p>The diomedian horse has advantage on Wisdom (Perception) checks that rely on smell.</p>
+			<p><i>Source: Tome of Beasts 3, p. 130</i></p>
+		</description>
+		<sheet>
+			<description>The diomedian horse has advantage on Wisdom (Perception) checks that rely on smell.</description>
+		</sheet>
+	</element>
+
+	<element name="Pack Tactics" type="Companion Trait" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_TRAIT_DIOMEDIAN_HORSE_PACK_TACTICS">
+		<compendium display="false" />
+		<description>
+			<p>The diomedian horse has advantage on attack rolls against a creature if at least one of the horse’s allies is within 5 feet of the creature and the ally isn’t incapacitated.</p>
+			<p><i>Source: Tome of Beasts 3, p. 130</i></p>
+		</description>
+		<sheet>
+			<description>The diomedian horse has advantage on attack rolls against a creature if at least one of the horse’s allies is within 5 feet of the creature and the ally isn’t incapacitated.</description>
+		</sheet>
+	</element>
+
+	<element name="Pounce" type="Companion Trait" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_TRAIT_DIOMEDIAN_HORSE_POUNCE">
+		<compendium display="false" />
+		<description>
+			<p>If the diomedian horse moves at 20 feet straight toward a creature and then hits with a Claw attack on the same turn, that target must succeed on a DC 14 Strength saving throw or be knocked prone. If the target is prone, the diomedian horse can make one Bite attack against it as a bonus action.</p>
+			<p><i>Source: Tome of Beasts 3, p. 130</i></p>
+		</description>
+		<sheet>
+			<description>If the diomedian horse moves at 20 feet straight toward a creature and then hits with a Claw attack on the same turn, that target must succeed on a DC 14 Strength saving throw or be knocked prone. If the target is prone, the diomedian horse can make one Bite attack against it as a bonus action.</description>
+		</sheet>
+	</element>
+
+	<element name="Multiattack" type="Companion Action" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_ACTION_DIOMEDIAN_HORSE_MULTIATTACK">
+		<compendium display="false" />
+		<description>
+			<p>The diomedian horse makes one Bite attack and one Claw attack.</p>
+			<p><i>Source: Tome of Beasts 3, p. 130</i></p>
+		</description>
+		<sheet>
+			<description>The diomedian horse makes one Bite attack and one Claw attack.</description>
+		</sheet>
+	</element>
+
+	<element name="Bite" type="Companion Action" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_ACTION_DIOMEDIAN_HORSE_BITE">
+		<compendium display="false" />
+		<description>
+			<p>Melee Weapon Attack: +7 to hit, reach 5 ft., one creature. Hit: 12 (2d6 + 5) piercing damage.</p>
+			<p><i>Source: Tome of Beasts 3, p. 130</i></p>
+		</description>
+		<sheet>
+			<description>Melee Weapon Attack: +7 to hit, reach 5 ft., one creature. Hit: 12 (2d6 + 5) piercing damage.</description>
+		</sheet>
+	</element>
+
+	<element name="Claws" type="Companion Action" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_ACTION_DIOMEDIAN_HORSE_CLAWS">
+		<compendium display="false" />
+		<description>
+			<p>Melee Weapon Attack: +7 to hit, reach 5 ft., one creature. Hit: 10 (2d4 + 5) slashing damage.</p>
+			<p><i>Source: Tome of Beasts 3, p. 130</i></p>
+		</description>
+		<sheet>
+			<description>Melee Weapon Attack: +7 to hit, reach 5 ft., one creature. Hit: 10 (2d4 + 5) slashing damage.</description>
+		</sheet>
+	</element>
+
+	<element name="Dire Lionfish" type="Companion" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_DIRE_LIONFISH">
+		<compendium display="false" />
+		<description>
+			<p><i>Source: Tome of Beasts 3, p. 131</i></p>
+		</description>
+		<setters>
+			<set name="ac">15 (natural armor)</set>
+			<set name="hp">136 (16d10 + 48)</set>
+			<set name="speed">0 ft., swim 60 ft.</set>
+			<set name="senses">passive Perception 14</set>
+			<set name="languages">—</set>
+			<set name="skills">Perception +4, Stealth +5</set>
+			<set name="strength">17</set>
+			<set name="dexterity">15</set>
+			<set name="constitution">17</set>
+			<set name="intelligence">3</set>
+			<set name="wisdom">12</set>
+			<set name="charisma">10</set>
+			<set name="resistances">poison</set>
+			<set name="type">Beast</set>
+			<set name="size">Large</set>
+			<set name="alignment">unaligned</set>
+			<set name="challenge">6</set>
+			<set name="traits">ID_KP_TOB3_COMPANION_TRAIT_DIRE_LIONFISH_CHARGE,ID_KP_TOB3_COMPANION_TRAIT_DIRE_LIONFISH_CORAL_CAMOUFLAGE,ID_KP_TOB3_COMPANION_TRAIT_DIRE_LIONFISH_ENVENOMED_SPINES,ID_KP_TOB3_COMPANION_TRAIT_DIRE_LIONFISH_POISON_AFFINITY,ID_KP_TOB3_COMPANION_TRAIT_DIRE_LIONFISH_WATER_BREATHING</set>
+			<set name="actions">ID_KP_TOB3_COMPANION_ACTION_DIRE_LIONFISH_MULTIATTACK,ID_KP_TOB3_COMPANION_ACTION_DIRE_LIONFISH_BITE,ID_KP_TOB3_COMPANION_ACTION_DIRE_LIONFISH_HEADBUTT,ID_KP_TOB3_COMPANION_ACTION_DIRE_LIONFISH_FORCEFUL_SPIT_RECHARGE_4_6</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="15" />
+			<stat name="companion:hp:max" value="136" bonus="base" />
+			<stat name="companion:speed" value="0" bonus="base" />
+			<stat name="companion:speed:swim" value="60" bonus="base" />
+			<stat name="companion:stealth:proficiency" value="companion:proficiency" bonus="base" />
+			<stat name="companion:perception:proficiency" value="companion:proficiency" bonus="base" />
+			<grant type="Companion Trait" id="ID_KP_TOB3_COMPANION_TRAIT_DIRE_LIONFISH_CHARGE" />
+			<grant type="Companion Trait" id="ID_KP_TOB3_COMPANION_TRAIT_DIRE_LIONFISH_CORAL_CAMOUFLAGE" />
+			<grant type="Companion Trait" id="ID_KP_TOB3_COMPANION_TRAIT_DIRE_LIONFISH_ENVENOMED_SPINES" />
+			<grant type="Companion Trait" id="ID_KP_TOB3_COMPANION_TRAIT_DIRE_LIONFISH_POISON_AFFINITY" />
+			<grant type="Companion Trait" id="ID_KP_TOB3_COMPANION_TRAIT_DIRE_LIONFISH_WATER_BREATHING" />
+		</rules>
+	</element>
+
+	<element name="Charge" type="Companion Trait" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_TRAIT_DIRE_LIONFISH_CHARGE">
+		<compendium display="false" />
+		<description>
+			<p>If the lionfish moves at least 30 feet straight toward a target and then hits it with a Headbutt attack on the same turn, the target takes an extra 9 (2d8) piercing damage.</p>
+			<p><i>Source: Tome of Beasts 3, p. 131</i></p>
+		</description>
+		<sheet>
+			<description>If the lionfish moves at least 30 feet straight toward a target and then hits it with a Headbutt attack on the same turn, the target takes an extra 9 (2d8) piercing damage.</description>
+		</sheet>
+	</element>
+
+	<element name="Coral Camouflage" type="Companion Trait" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_TRAIT_DIRE_LIONFISH_CORAL_CAMOUFLAGE">
+		<compendium display="false" />
+		<description>
+			<p>The lionfish has advantage on Dexterity (Stealth) checks made to hide in underwater terrain that includes plant life or coral reefs.</p>
+			<p><i>Source: Tome of Beasts 3, p. 131</i></p>
+		</description>
+		<sheet>
+			<description>The lionfish has advantage on Dexterity (Stealth) checks made to hide in underwater terrain that includes plant life or coral reefs.</description>
+		</sheet>
+	</element>
+
+	<element name="Envenomed Spines" type="Companion Trait" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_TRAIT_DIRE_LIONFISH_ENVENOMED_SPINES">
+		<compendium display="false" />
+		<description>
+			<p>A creature that touches the lionfish or hits it with a melee attack while within 5 feet of it takes 7 (2d6) poison damage.</p>
+			<p><i>Source: Tome of Beasts 3, p. 131</i></p>
+		</description>
+		<sheet>
+			<description>A creature that touches the lionfish or hits it with a melee attack while within 5 feet of it takes 7 (2d6) poison damage.</description>
+		</sheet>
+	</element>
+
+	<element name="Poison Affinity" type="Companion Trait" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_TRAIT_DIRE_LIONFISH_POISON_AFFINITY">
+		<compendium display="false" />
+		<description>
+			<p>The lionfish has advantage on saving throws against being poisoned.</p>
+			<p><i>Source: Tome of Beasts 3, p. 131</i></p>
+		</description>
+		<sheet>
+			<description>The lionfish has advantage on saving throws against being poisoned.</description>
+		</sheet>
+	</element>
+
+	<element name="Water Breathing" type="Companion Trait" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_TRAIT_DIRE_LIONFISH_WATER_BREATHING">
+		<compendium display="false" />
+		<description>
+			<p>The dire lionfish can breathe only underwater.</p>
+			<p><i>Source: Tome of Beasts 3, p. 131</i></p>
+		</description>
+		<sheet>
+			<description>The dire lionfish can breathe only underwater.</description>
+		</sheet>
+	</element>
+
+	<element name="Multiattack" type="Companion Action" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_ACTION_DIRE_LIONFISH_MULTIATTACK">
+		<compendium display="false" />
+		<description>
+			<p>The dire lionfish makes one Bite attack and one Headbutt attack.</p>
+			<p><i>Source: Tome of Beasts 3, p. 131</i></p>
+		</description>
+		<sheet>
+			<description>The dire lionfish makes one Bite attack and one Headbutt attack.</description>
+		</sheet>
+	</element>
+
+	<element name="Bite" type="Companion Action" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_ACTION_DIRE_LIONFISH_BITE">
+		<compendium display="false" />
+		<description>
+			<p>Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 14 (2d10 + 3) piercing damage.</p>
+			<p><i>Source: Tome of Beasts 3, p. 131</i></p>
+		</description>
+		<sheet>
+			<description>Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 14 (2d10 + 3) piercing damage.</description>
+		</sheet>
+	</element>
+
+	<element name="Headbutt" type="Companion Action" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_ACTION_DIRE_LIONFISH_HEADBUTT">
+		<compendium display="false" />
+		<description>
+			<p>Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 12 (2d8 + 3) bludgeoning damage plus 7 (2d6) poison damage.</p>
+			<p><i>Source: Tome of Beasts 3, p. 131</i></p>
+		</description>
+		<sheet>
+			<description>Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 12 (2d8 + 3) bludgeoning damage plus 7 (2d6) poison damage.</description>
+		</sheet>
+	</element>
+
+	<element name="Forceful Spit (Recharge 4–6)" type="Companion Action" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_ACTION_DIRE_LIONFISH_FORCEFUL_SPIT_RECHARGE_4_6">
+		<compendium display="false" />
+		<description>
+			<p>The dire lionfish launches a stream of pressurized water from its mouth in a 30-foot line that is 5 feet wide. Each creature in that line must make a DC 14 Dexterity saving throw. On a failure, a creature takes 21 (6d6) bludgeoning damage and is pushed up to 20 feet away from the lionfish and is knocked prone. On a success, a creature takes half the damage and is pushed up to 10 feet away from the lionfish and isn’t knocked prone.</p>
+			<p><i>Source: Tome of Beasts 3, p. 131</i></p>
+		</description>
+		<sheet>
+			<description>The dire lionfish launches a stream of pressurized water from its mouth in a 30-foot line that is 5 feet wide. Each creature in that line must make a DC 14 Dexterity saving throw. On a failure, a creature takes 21 (6d6) bludgeoning damage and is pushed up to 20 feet away from the lionfish and is knocked prone. On a success, a creature takes half the damage and is pushed up to 10 feet away from the lionfish and isn’t knocked prone.</description>
+		</sheet>
+	</element>
+
+	<element name="Dire Pangolin" type="Companion" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_DIRE_PANGOLIN">
+		<compendium display="false" />
+		<description>
+			<p><i>Source: Tome of Beasts 3, p. 133</i></p>
+		</description>
+		<setters>
+			<set name="ac">16 (natural armor)</set>
+			<set name="hp">82 (11d10 + 22)</set>
+			<set name="speed">30 ft., climb 20 ft.</set>
+			<set name="senses">passive Perception 13</set>
+			<set name="languages">—</set>
+			<set name="skills">Perception +3</set>
+			<set name="strength">18</set>
+			<set name="dexterity">11</set>
+			<set name="constitution">15</set>
+			<set name="intelligence">3</set>
+			<set name="wisdom">12</set>
+			<set name="charisma">7</set>
+			<set name="resistances">poison</set>
+			<set name="type">Beast</set>
+			<set name="size">Large</set>
+			<set name="alignment">unaligned</set>
+			<set name="challenge">4</set>
+			<set name="traits">ID_KP_TOB3_COMPANION_TRAIT_DIRE_PANGOLIN_EDGED_SCALES,ID_KP_TOB3_COMPANION_TRAIT_DIRE_PANGOLIN_KEEN_HEARING_AND_SMELL</set>
+			<set name="actions">ID_KP_TOB3_COMPANION_ACTION_DIRE_PANGOLIN_MULTIATTACK,ID_KP_TOB3_COMPANION_ACTION_DIRE_PANGOLIN_CLAWS,ID_KP_TOB3_COMPANION_ACTION_DIRE_PANGOLIN_TAIL_SLAP,ID_KP_TOB3_COMPANION_ACTION_DIRE_PANGOLIN_TUCK_IN</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="16" />
+			<stat name="companion:hp:max" value="82" bonus="base" />
+			<stat name="companion:speed" value="30" bonus="base" />
+			<stat name="companion:speed:climb" value="20" bonus="base" />
+			<stat name="companion:perception:proficiency" value="companion:proficiency" bonus="base" />
+			<grant type="Companion Trait" id="ID_KP_TOB3_COMPANION_TRAIT_DIRE_PANGOLIN_EDGED_SCALES" />
+			<grant type="Companion Trait" id="ID_KP_TOB3_COMPANION_TRAIT_DIRE_PANGOLIN_KEEN_HEARING_AND_SMELL" />
+		</rules>
+	</element>
+
+	<element name="Edged Scales" type="Companion Trait" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_TRAIT_DIRE_PANGOLIN_EDGED_SCALES">
+		<compendium display="false" />
+		<description>
+			<p>A creature that touches the pangolin or hits it with a melee attack while within 5 feet of it takes 4 (1d8) slashing damage.</p>
+			<p><i>Source: Tome of Beasts 3, p. 133</i></p>
+		</description>
+		<sheet>
+			<description>A creature that touches the pangolin or hits it with a melee attack while within 5 feet of it takes 4 (1d8) slashing damage.</description>
+		</sheet>
+	</element>
+
+	<element name="Keen Hearing and Smell" type="Companion Trait" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_TRAIT_DIRE_PANGOLIN_KEEN_HEARING_AND_SMELL">
+		<compendium display="false" />
+		<description>
+			<p>The pangolin has advantage on Wisdom (Perception) checks that rely on hearing or smell.</p>
+			<p><i>Source: Tome of Beasts 3, p. 133</i></p>
+		</description>
+		<sheet>
+			<description>The pangolin has advantage on Wisdom (Perception) checks that rely on hearing or smell.</description>
+		</sheet>
+	</element>
+
+	<element name="Multiattack" type="Companion Action" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_ACTION_DIRE_PANGOLIN_MULTIATTACK">
+		<compendium display="false" />
+		<description>
+			<p>The pangolin makes two Claws attacks and one Tail Slap attack.</p>
+			<p><i>Source: Tome of Beasts 3, p. 133</i></p>
+		</description>
+		<sheet>
+			<description>The pangolin makes two Claws attacks and one Tail Slap attack.</description>
+		</sheet>
+	</element>
+
+	<element name="Claws" type="Companion Action" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_ACTION_DIRE_PANGOLIN_CLAWS">
+		<compendium display="false" />
+		<description>
+			<p>Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 10 (2d6 + 4) slashing damage.</p>
+			<p><i>Source: Tome of Beasts 3, p. 133</i></p>
+		</description>
+		<sheet>
+			<description>Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 10 (2d6 + 4) slashing damage.</description>
+		</sheet>
+	</element>
+
+	<element name="Tail Slap" type="Companion Action" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_ACTION_DIRE_PANGOLIN_TAIL_SLAP">
+		<compendium display="false" />
+		<description>
+			<p>Melee Weapon Attack: +6 to hit, reach 10 ft., one target. Hit: 8 (1d8 + 4) piercing damage, and the target must succeed on a DC 14 Strength saving throw or be knocked prone.</p>
+			<p><i>Source: Tome of Beasts 3, p. 133</i></p>
+		</description>
+		<sheet>
+			<description>Melee Weapon Attack: +6 to hit, reach 10 ft., one target. Hit: 8 (1d8 + 4) piercing damage, and the target must succeed on a DC 14 Strength saving throw or be knocked prone.</description>
+		</sheet>
+	</element>
+
+	<element name="Tuck In" type="Companion Action" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_ACTION_DIRE_PANGOLIN_TUCK_IN">
+		<compendium display="false" />
+		<description>
+			<p>The dire pangolin curls its entire body, forming an armored ball. While an armored ball, it moves by rolling, has resistance to bludgeoning, piercing, and slashing damage, is immune to the prone condition, and it can’t make Claw or Tail Slap attacks or climb.</p>
+			<p><i>Source: Tome of Beasts 3, p. 133</i></p>
+		</description>
+		<sheet>
+			<description>The dire pangolin curls its entire body, forming an armored ball. While an armored ball, it moves by rolling, has resistance to bludgeoning, piercing, and slashing damage, is immune to the prone condition, and it can’t make Claw or Tail Slap attacks or climb.</description>
+		</sheet>
+	</element>
+
+	<element name="Giant Flea" type="Companion" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_GIANT_FLEA">
+		<compendium display="false" />
+		<description>
+			<p><i>Source: Tome of Beasts 3, p. 197</i></p>
+		</description>
+		<setters>
+			<set name="ac">14 (natural armor)</set>
+			<set name="hp">27 (5d6 + 10)</set>
+			<set name="speed">30 ft., climb 20 ft.</set>
+			<set name="senses">blindsight 60 ft., passive Perception 10</set>
+			<set name="languages">—</set>
+			<set name="strength">13</set>
+			<set name="dexterity">14</set>
+			<set name="constitution">14</set>
+			<set name="intelligence">2</set>
+			<set name="wisdom">10</set>
+			<set name="charisma">2</set>
+			<set name="resistances">bludgeoning</set>
+			<set name="type">Beast</set>
+			<set name="size">Small</set>
+			<set name="alignment">unaligned</set>
+			<set name="challenge">1/4</set>
+			<set name="traits">ID_KP_TOB3_COMPANION_TRAIT_GIANT_FLEA_BLOOD_SENSE,ID_KP_TOB3_COMPANION_TRAIT_GIANT_FLEA_KEEN_SMELL,ID_KP_TOB3_COMPANION_TRAIT_GIANT_FLEA_STANDING_LEAP</set>
+			<set name="actions">ID_KP_TOB3_COMPANION_ACTION_GIANT_FLEA_BITE,ID_KP_TOB3_COMPANION_ACTION_GIANT_FLEA_LEAPING_ESCAPE_BONUS_ACTION</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="14" />
+			<stat name="companion:hp:max" value="27" bonus="base" />
+			<stat name="companion:speed" value="30" bonus="base" />
+			<stat name="companion:speed:climb" value="20" bonus="base" />
+			<grant type="Companion Trait" id="ID_KP_TOB3_COMPANION_TRAIT_GIANT_FLEA_BLOOD_SENSE" />
+			<grant type="Companion Trait" id="ID_KP_TOB3_COMPANION_TRAIT_GIANT_FLEA_KEEN_SMELL" />
+			<grant type="Companion Trait" id="ID_KP_TOB3_COMPANION_TRAIT_GIANT_FLEA_STANDING_LEAP" />
+		</rules>
+	</element>
+
+	<element name="Blood Sense" type="Companion Trait" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_TRAIT_GIANT_FLEA_BLOOD_SENSE">
+		<compendium display="false" />
+		<description>
+			<p>The giant flea can pinpoint, by scent, the location of creatures that have blood within 60 feet of it.</p>
+			<p><i>Source: Tome of Beasts 3, p. 197</i></p>
+		</description>
+		<sheet>
+			<description>The giant flea can pinpoint, by scent, the location of creatures that have blood within 60 feet of it.</description>
+		</sheet>
+	</element>
+
+	<element name="Keen Smell" type="Companion Trait" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_TRAIT_GIANT_FLEA_KEEN_SMELL">
+		<compendium display="false" />
+		<description>
+			<p>The giant flea has advantage on Wisdom (Perception) checks that rely on smell.</p>
+			<p><i>Source: Tome of Beasts 3, p. 197</i></p>
+		</description>
+		<sheet>
+			<description>The giant flea has advantage on Wisdom (Perception) checks that rely on smell.</description>
+		</sheet>
+	</element>
+
+	<element name="Standing Leap" type="Companion Trait" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_TRAIT_GIANT_FLEA_STANDING_LEAP">
+		<compendium display="false" />
+		<description>
+			<p>The giant flea’s long jump is up to 30 feet and its high jump is up to 15 feet, with or without a running start.</p>
+			<p><i>Source: Tome of Beasts 3, p. 197</i></p>
+		</description>
+		<sheet>
+			<description>The giant flea’s long jump is up to 30 feet and its high jump is up to 15 feet, with or without a running start.</description>
+		</sheet>
+	</element>
+
+	<element name="Bite" type="Companion Action" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_ACTION_GIANT_FLEA_BITE">
+		<compendium display="false" />
+		<description>
+			<p>Melee Weapon Attack: +4 to hit, reach 5 ft., one creature. Hit: 4 (1d4 + 2) piercing damage, and the flea attaches to the target. While attached, the flea doesn’t attack. Instead, at the start of each of the flea’s turns, the target loses 4 (1d4 + 2) hp due to blood loss. The flea can detach itself by spending 5 feet of movement. It does so after draining 12 hp of blood from the target or the target dies. A creature, including the target, can take its action to detach the flea by succeeding on a DC 11 Strength check.</p>
+			<p><i>Source: Tome of Beasts 3, p. 197</i></p>
+		</description>
+		<sheet>
+			<description>Melee Weapon Attack: +4 to hit, reach 5 ft., one creature. Hit: 4 (1d4 + 2) piercing damage, and the flea attaches to the target. While attached, the flea doesn’t attack. Instead, at the start of each of the flea’s turns, the target loses 4 (1d4 + 2) hp due to blood loss. The flea can detach itself by spending 5 feet of movement. It does so after draining 12 hp of blood from the target or the target dies. A creature, including the target, can take its action to detach the flea by succeeding on a DC 11 Strength check.</description>
+		</sheet>
+	</element>
+
+	<element name="Leaping Escape (Bonus Action)" type="Companion Action" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_ACTION_GIANT_FLEA_LEAPING_ESCAPE_BONUS_ACTION">
+		<compendium display="false" />
+		<description>
+			<p>The giant flea leaps up to 15 feet without provoking opportunity attacks.</p>
+			<p><i>Source: Tome of Beasts 3, p. 197</i></p>
+		</description>
+		<sheet>
+			<description>The giant flea leaps up to 15 feet without provoking opportunity attacks.</description>
+		</sheet>
+	</element>
+
+	<element name="Giant Mantis Shrimp" type="Companion" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_GIANT_MANTIS_SHRIMP">
+		<compendium display="false" />
+		<description>
+			<p><i>Source: Tome of Beasts 3, p. 198</i></p>
+		</description>
+		<setters>
+			<set name="ac">14 (natural armor)</set>
+			<set name="hp">110 (13d10 + 39)</set>
+			<set name="speed">15 ft., burrow 15 ft., swim 30 ft.</set>
+			<set name="senses">truesight 60 ft., passive Perception 13</set>
+			<set name="languages">—</set>
+			<set name="skills">Intimidation +2, Perception +4, Stealth +4</set>
+			<set name="strength">19</set>
+			<set name="dexterity">12</set>
+			<set name="constitution">16</set>
+			<set name="intelligence">1</set>
+			<set name="wisdom">12</set>
+			<set name="charisma">8</set>
+			<set name="type">Beast</set>
+			<set name="size">Large</set>
+			<set name="alignment">unaligned</set>
+			<set name="challenge">5</set>
+			<set name="traits">ID_KP_TOB3_COMPANION_TRAIT_GIANT_MANTIS_SHRIMP_FLUORESCING_CHALLENGE</set>
+			<set name="actions">ID_KP_TOB3_COMPANION_ACTION_GIANT_MANTIS_SHRIMP_MULTIATTACK,ID_KP_TOB3_COMPANION_ACTION_GIANT_MANTIS_SHRIMP_SONIC_CLAW,ID_KP_TOB3_COMPANION_ACTION_GIANT_MANTIS_SHRIMP_WATER_JET_BONUS_ACTION</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="14" />
+			<stat name="companion:hp:max" value="110" bonus="base" />
+			<stat name="companion:speed" value="15" bonus="base" />
+			<stat name="companion:speed:burrow" value="15" bonus="base" />
+			<stat name="companion:speed:swim" value="30" bonus="base" />
+			<stat name="companion:stealth:proficiency" value="companion:proficiency" bonus="base" />
+			<stat name="companion:perception:proficiency" value="companion:proficiency" bonus="base" />
+			<stat name="companion:intimidation:proficiency" value="companion:proficiency" bonus="base" />
+			<grant type="Companion Trait" id="ID_KP_TOB3_COMPANION_TRAIT_GIANT_MANTIS_SHRIMP_FLUORESCING_CHALLENGE" />
+		</rules>
+	</element>
+
+	<element name="Fluorescing Challenge" type="Companion Trait" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_TRAIT_GIANT_MANTIS_SHRIMP_FLUORESCING_CHALLENGE">
+		<compendium display="false" />
+		<description>
+			<p>The giant mantis shrimp has advantage on Charisma (Intimidation) checks while agitated, as its natural fluorescence flashes in a disorienting array.</p>
+			<p><i>Source: Tome of Beasts 3, p. 198</i></p>
+		</description>
+		<sheet>
+			<description>The giant mantis shrimp has advantage on Charisma (Intimidation) checks while agitated, as its natural fluorescence flashes in a disorienting array.</description>
+		</sheet>
+	</element>
+
+	<element name="Multiattack" type="Companion Action" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_ACTION_GIANT_MANTIS_SHRIMP_MULTIATTACK">
+		<compendium display="false" />
+		<description>
+			<p>The giant mantis shrimp makes two Sonic Claw attacks.</p>
+			<p><i>Source: Tome of Beasts 3, p. 198</i></p>
+		</description>
+		<sheet>
+			<description>The giant mantis shrimp makes two Sonic Claw attacks.</description>
+		</sheet>
+	</element>
+
+	<element name="Sonic Claw" type="Companion Action" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_ACTION_GIANT_MANTIS_SHRIMP_SONIC_CLAW">
+		<compendium display="false" />
+		<description>
+			<p>Melee Weapon Attack: +7 to hit, reach 10 ft., one target. Hit: 11 (2d6 + 4) piercing damage. The target is grappled (escape DC 14) if it is a Medium or smaller creature and the giant mantis shrimp doesn’t have another creature grappled. Whether or not the attack hits, the target must succeed on a DC 14 Constitution saving throw or take 5 (1d10) thunder damage and be deafened and stunned until the end of its next turn.</p>
+			<p><i>Source: Tome of Beasts 3, p. 198</i></p>
+		</description>
+		<sheet>
+			<description>Melee Weapon Attack: +7 to hit, reach 10 ft., one target. Hit: 11 (2d6 + 4) piercing damage. The target is grappled (escape DC 14) if it is a Medium or smaller creature and the giant mantis shrimp doesn’t have another creature grappled. Whether or not the attack hits, the target must succeed on a DC 14 Constitution saving throw or take 5 (1d10) thunder damage and be deafened and stunned until the end of its next turn.</description>
+		</sheet>
+	</element>
+
+	<element name="Water Jet (Bonus Action)" type="Companion Action" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_ACTION_GIANT_MANTIS_SHRIMP_WATER_JET_BONUS_ACTION">
+		<compendium display="false" />
+		<description>
+			<p>Each creature within 5 feet of the shrimp must succeed on a DC 14 Dexterity saving throw or be blinded until the start of its next turn. The shrimp then swims up to half its swimming speed without provoking opportunity attacks.</p>
+			<p><i>Source: Tome of Beasts 3, p. 198</i></p>
+		</description>
+		<sheet>
+			<description>Each creature within 5 feet of the shrimp must succeed on a DC 14 Dexterity saving throw or be blinded until the start of its next turn. The shrimp then swims up to half its swimming speed without provoking opportunity attacks.</description>
+		</sheet>
+	</element>
+
+	<element name="Giant Mole Lizard" type="Companion" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_GIANT_MOLE_LIZARD">
+		<compendium display="false" />
+		<description>
+			<p><i>Source: Tome of Beasts 3, p. 199</i></p>
+		</description>
+		<setters>
+			<set name="ac">14 (natural armor)</set>
+			<set name="hp">75 (10d10 + 20)</set>
+			<set name="speed">15 ft., burrow 20 ft.</set>
+			<set name="senses">blindsight 10 ft., tremorsense 60 ft., passive Perception 9</set>
+			<set name="languages">—</set>
+			<set name="skills">Athletics +8</set>
+			<set name="strength">19</set>
+			<set name="dexterity">5</set>
+			<set name="constitution">14</set>
+			<set name="intelligence">1</set>
+			<set name="wisdom">8</set>
+			<set name="charisma">5</set>
+			<set name="resistances">acid</set>
+			<set name="conditionImmunities">prone</set>
+			<set name="type">Beast</set>
+			<set name="size">Large</set>
+			<set name="alignment">unaligned</set>
+			<set name="challenge">3</set>
+			<set name="traits">ID_KP_TOB3_COMPANION_TRAIT_GIANT_MOLE_LIZARD_BEAST_OF_BURDEN,ID_KP_TOB3_COMPANION_TRAIT_GIANT_MOLE_LIZARD_SUNLIGHT_SENSITIVITY</set>
+			<set name="actions">ID_KP_TOB3_COMPANION_ACTION_GIANT_MOLE_LIZARD_MULTIATTACK,ID_KP_TOB3_COMPANION_ACTION_GIANT_MOLE_LIZARD_CLAW,ID_KP_TOB3_COMPANION_ACTION_GIANT_MOLE_LIZARD_CONSTRICTING_TAIL,ID_KP_TOB3_COMPANION_ACTION_GIANT_MOLE_LIZARD_MASS_SHOVE_BONUS_ACTION</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="14" />
+			<stat name="companion:hp:max" value="75" bonus="base" />
+			<stat name="companion:speed" value="15" bonus="base" />
+			<stat name="companion:speed:burrow" value="20" bonus="base" />
+			<stat name="companion:athletics:proficiency" value="companion:proficiency" bonus="base" />
+			<grant type="Companion Trait" id="ID_KP_TOB3_COMPANION_TRAIT_GIANT_MOLE_LIZARD_BEAST_OF_BURDEN" />
+			<grant type="Companion Trait" id="ID_KP_TOB3_COMPANION_TRAIT_GIANT_MOLE_LIZARD_SUNLIGHT_SENSITIVITY" />
+		</rules>
+	</element>
+
+	<element name="Beast of Burden" type="Companion Trait" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_TRAIT_GIANT_MOLE_LIZARD_BEAST_OF_BURDEN">
+		<compendium display="false" />
+		<description>
+			<p>The giant mole lizard is considered to be a Huge Beast for the purpose of determining its carrying capacity.</p>
+			<p><i>Source: Tome of Beasts 3, p. 199</i></p>
+		</description>
+		<sheet>
+			<description>The giant mole lizard is considered to be a Huge Beast for the purpose of determining its carrying capacity.</description>
+		</sheet>
+	</element>
+
+	<element name="Sunlight Sensitivity" type="Companion Trait" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_TRAIT_GIANT_MOLE_LIZARD_SUNLIGHT_SENSITIVITY">
+		<compendium display="false" />
+		<description>
+			<p>While in sunlight, the lizard has disadvantage on attack rolls, as well as on Wisdom (Perception) checks that rely on sight.</p>
+			<p><i>Source: Tome of Beasts 3, p. 199</i></p>
+		</description>
+		<sheet>
+			<description>While in sunlight, the lizard has disadvantage on attack rolls, as well as on Wisdom (Perception) checks that rely on sight.</description>
+		</sheet>
+	</element>
+
+	<element name="Multiattack" type="Companion Action" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_ACTION_GIANT_MOLE_LIZARD_MULTIATTACK">
+		<compendium display="false" />
+		<description>
+			<p>The lizard makes two Claw attacks. It can replace one attack with a use of Constricting Tail.</p>
+			<p><i>Source: Tome of Beasts 3, p. 199</i></p>
+		</description>
+		<sheet>
+			<description>The lizard makes two Claw attacks. It can replace one attack with a use of Constricting Tail.</description>
+		</sheet>
+	</element>
+
+	<element name="Claw" type="Companion Action" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_ACTION_GIANT_MOLE_LIZARD_CLAW">
+		<compendium display="false" />
+		<description>
+			<p>Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 11 (2d6 + 4) slashing damage.</p>
+			<p><i>Source: Tome of Beasts 3, p. 199</i></p>
+		</description>
+		<sheet>
+			<description>Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 11 (2d6 + 4) slashing damage.</description>
+		</sheet>
+	</element>
+
+	<element name="Constricting Tail" type="Companion Action" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_ACTION_GIANT_MOLE_LIZARD_CONSTRICTING_TAIL">
+		<compendium display="false" />
+		<description>
+			<p>A Large or smaller creature within 5 feet of the lizard must succeed on a DC 12 Dexterity saving throw or be grappled (escape DC 14). Until this grapple ends, the target is restrained, can’t breathe, and begins to suffocate, and the giant mole lizard can’t use Constricting Tail on another target.</p>
+			<p><i>Source: Tome of Beasts 3, p. 199</i></p>
+		</description>
+		<sheet>
+			<description>A Large or smaller creature within 5 feet of the lizard must succeed on a DC 12 Dexterity saving throw or be grappled (escape DC 14). Until this grapple ends, the target is restrained, can’t breathe, and begins to suffocate, and the giant mole lizard can’t use Constricting Tail on another target.</description>
+		</sheet>
+	</element>
+
+	<element name="Mass Shove (Bonus Action)" type="Companion Action" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_ACTION_GIANT_MOLE_LIZARD_MASS_SHOVE_BONUS_ACTION">
+		<compendium display="false" />
+		<description>
+			<p>Each Large or smaller creature within 10 feet of the giant mole lizard and that isn’t grappled by it must succeed on a DC 14 Strength saving throw or be pushed up to 15 feet away from the lizard and knocked prone.</p>
+			<p><i>Source: Tome of Beasts 3, p. 199</i></p>
+		</description>
+		<sheet>
+			<description>Each Large or smaller creature within 10 feet of the giant mole lizard and that isn’t grappled by it must succeed on a DC 14 Strength saving throw or be pushed up to 15 feet away from the lizard and knocked prone.</description>
+		</sheet>
+	</element>
+
+	<element name="Giant Pufferfish" type="Companion" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_GIANT_PUFFERFISH">
+		<compendium display="false" />
+		<description>
+			<p><i>Source: Tome of Beasts 3, p. 200</i></p>
+		</description>
+		<setters>
+			<set name="ac">13 (natural armor)</set>
+			<set name="hp">52 (8d8 + 16)</set>
+			<set name="speed">0 ft., swim 40 ft.</set>
+			<set name="senses">darkvision 60 ft.,, passive Perception 12</set>
+			<set name="languages">—</set>
+			<set name="skills">Perception +2</set>
+			<set name="strength">16</set>
+			<set name="dexterity">12</set>
+			<set name="constitution">15</set>
+			<set name="intelligence">2</set>
+			<set name="wisdom">10</set>
+			<set name="charisma">5</set>
+			<set name="immunities">poison</set>
+			<set name="conditionImmunities">poisoned</set>
+			<set name="type">Beast</set>
+			<set name="size">Small</set>
+			<set name="alignment">unaligned</set>
+			<set name="challenge">2</set>
+			<set name="traits">ID_KP_TOB3_COMPANION_TRAIT_GIANT_PUFFERFISH_SPINY_BODY,ID_KP_TOB3_COMPANION_TRAIT_GIANT_PUFFERFISH_WATER_BREATHING</set>
+			<set name="actions">ID_KP_TOB3_COMPANION_ACTION_GIANT_PUFFERFISH_BITE,ID_KP_TOB3_COMPANION_ACTION_GIANT_PUFFERFISH_SPINE,ID_KP_TOB3_COMPANION_ACTION_GIANT_PUFFERFISH_BURST_OF_SPEED_RECHARGES_5_6_BONUS_ACTION,ID_KP_TOB3_COMPANION_ACTION_GIANT_PUFFERFISH_PUFF_UP_RECHARGES_AFTER_A_SHORT_OR_LONG_REST_BONUS_ACTION</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="13" />
+			<stat name="companion:hp:max" value="52" bonus="base" />
+			<stat name="companion:speed" value="0" bonus="base" />
+			<stat name="companion:speed:swim" value="40" bonus="base" />
+			<stat name="companion:perception:proficiency" value="companion:proficiency" bonus="base" />
+			<grant type="Companion Trait" id="ID_KP_TOB3_COMPANION_TRAIT_GIANT_PUFFERFISH_SPINY_BODY" />
+			<grant type="Companion Trait" id="ID_KP_TOB3_COMPANION_TRAIT_GIANT_PUFFERFISH_WATER_BREATHING" />
+		</rules>
+	</element>
+
+	<element name="Spiny Body" type="Companion Trait" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_TRAIT_GIANT_PUFFERFISH_SPINY_BODY">
+		<compendium display="false" />
+		<description>
+			<p>A creature that touches the giant pufferfish or hits it with a melee attack while within 5 feet of it takes 2 (1d4) piercing damage. While the pufferfish is puffed up, this damage increases to 5 (2d4).</p>
+			<p><i>Source: Tome of Beasts 3, p. 200</i></p>
+		</description>
+		<sheet>
+			<description>A creature that touches the giant pufferfish or hits it with a melee attack while within 5 feet of it takes 2 (1d4) piercing damage. While the pufferfish is puffed up, this damage increases to 5 (2d4).</description>
+		</sheet>
+	</element>
+
+	<element name="Water Breathing" type="Companion Trait" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_TRAIT_GIANT_PUFFERFISH_WATER_BREATHING">
+		<compendium display="false" />
+		<description>
+			<p>The giant pufferfish can breathe only underwater.</p>
+			<p><i>Source: Tome of Beasts 3, p. 200</i></p>
+		</description>
+		<sheet>
+			<description>The giant pufferfish can breathe only underwater.</description>
+		</sheet>
+	</element>
+
+	<element name="Bite" type="Companion Action" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_ACTION_GIANT_PUFFERFISH_BITE">
+		<compendium display="false" />
+		<description>
+			<p>Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 7 (1d8 + 3) piercing damage, or 12 (2d8 + 3) piercing damage while puffed up.</p>
+			<p><i>Source: Tome of Beasts 3, p. 200</i></p>
+		</description>
+		<sheet>
+			<description>Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 7 (1d8 + 3) piercing damage, or 12 (2d8 + 3) piercing damage while puffed up.</description>
+		</sheet>
+	</element>
+
+	<element name="Spine" type="Companion Action" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_ACTION_GIANT_PUFFERFISH_SPINE">
+		<compendium display="false" />
+		<description>
+			<p>Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 5 (1d4 + 3) piercing damage, or 8 (2d4 + 3) piercing damage while puffed up. The target must make a DC 13 Constitution saving throw, taking 5 (2d4) poison damage on a failed save, or half as much damage on a successful one. If the target fails the saving throw by 5 or more, it takes 2 (1d4) poison damage at the end of its next turn.</p>
+			<p><i>Source: Tome of Beasts 3, p. 200</i></p>
+		</description>
+		<sheet>
+			<description>Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 5 (1d4 + 3) piercing damage, or 8 (2d4 + 3) piercing damage while puffed up. The target must make a DC 13 Constitution saving throw, taking 5 (2d4) poison damage on a failed save, or half as much damage on a successful one. If the target fails the saving throw by 5 or more, it takes 2 (1d4) poison damage at the end of its next turn.</description>
+		</sheet>
+	</element>
+
+	<element name="Burst of Speed (Recharges 5–6) (Bonus Action)" type="Companion Action" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_ACTION_GIANT_PUFFERFISH_BURST_OF_SPEED_RECHARGES_5_6_BONUS_ACTION">
+		<compendium display="false" />
+		<description>
+			<p>The giant pufferfish takes the Dash action.</p>
+			<p><i>Source: Tome of Beasts 3, p. 200</i></p>
+		</description>
+		<sheet>
+			<description>The giant pufferfish takes the Dash action.</description>
+		</sheet>
+	</element>
+
+	<element name="Puff Up (Recharges after a Short or Long Rest) (Bonus Action)" type="Companion Action" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_ACTION_GIANT_PUFFERFISH_PUFF_UP_RECHARGES_AFTER_A_SHORT_OR_LONG_REST_BONUS_ACTION">
+		<compendium display="false" />
+		<description>
+			<p>For 1 minute, the giant pufferfish increases in size by filling its stomach with air or water. While puffed up, the pufferfish is Medium, doubles its damage dice on Bite and Spine attacks (included in the attacks), and makes Strength checks and Strength saving throws with advantage. If the pufferfish lacks the room to become Medium, it attains the maximum size possible in the space available.</p>
+			<p><i>Source: Tome of Beasts 3, p. 200</i></p>
+		</description>
+		<sheet>
+			<description>For 1 minute, the giant pufferfish increases in size by filling its stomach with air or water. While puffed up, the pufferfish is Medium, doubles its damage dice on Bite and Spine attacks (included in the attacks), and makes Strength checks and Strength saving throws with advantage. If the pufferfish lacks the room to become Medium, it attains the maximum size possible in the space available.</description>
+		</sheet>
+	</element>
+
+	<element name="Giant Walking Stick" type="Companion" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_GIANT_WALKING_STICK">
+		<compendium display="false" />
+		<description>
+			<p><i>Source: Tome of Beasts 3, p. 201</i></p>
+		</description>
+		<setters>
+			<set name="ac">14 (natural armor)</set>
+			<set name="hp">76 (9d10 + 27)</set>
+			<set name="speed">30 ft., climb 40 ft., fly 15 ft.</set>
+			<set name="senses">tremorsense 30 ft., passive Perception 10</set>
+			<set name="languages">—</set>
+			<set name="skills">Stealth +4</set>
+			<set name="strength">17</set>
+			<set name="dexterity">14</set>
+			<set name="constitution">16</set>
+			<set name="intelligence">1</set>
+			<set name="wisdom">10</set>
+			<set name="charisma">4</set>
+			<set name="resistances">bludgeoning, piercing</set>
+			<set name="type">Beast</set>
+			<set name="size">Large</set>
+			<set name="alignment">unaligned</set>
+			<set name="challenge">4</set>
+			<set name="traits">ID_KP_TOB3_COMPANION_TRAIT_GIANT_WALKING_STICK_FALSE_APPEARANCE,ID_KP_TOB3_COMPANION_TRAIT_GIANT_WALKING_STICK_FOREST_CAMOUFLAGE,ID_KP_TOB3_COMPANION_TRAIT_GIANT_WALKING_STICK_TRAMPLING_CHARGE</set>
+			<set name="actions">ID_KP_TOB3_COMPANION_ACTION_GIANT_WALKING_STICK_MULTIATTACK,ID_KP_TOB3_COMPANION_ACTION_GIANT_WALKING_STICK_RAM,ID_KP_TOB3_COMPANION_ACTION_GIANT_WALKING_STICK_SPINE,ID_KP_TOB3_COMPANION_ACTION_GIANT_WALKING_STICK_DEADFALL_RECHARGE_5_6,ID_KP_TOB3_COMPANION_ACTION_GIANT_WALKING_STICK_STARTLING_DISPLAY_BONUS_ACTION</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="14" />
+			<stat name="companion:hp:max" value="76" bonus="base" />
+			<stat name="companion:speed" value="30" bonus="base" />
+			<stat name="companion:speed:climb" value="40" bonus="base" />
+			<stat name="companion:speed:fly" value="15" bonus="base" />
+			<stat name="companion:stealth:proficiency" value="companion:proficiency" bonus="base" />
+			<grant type="Companion Trait" id="ID_KP_TOB3_COMPANION_TRAIT_GIANT_WALKING_STICK_FALSE_APPEARANCE" />
+			<grant type="Companion Trait" id="ID_KP_TOB3_COMPANION_TRAIT_GIANT_WALKING_STICK_FOREST_CAMOUFLAGE" />
+			<grant type="Companion Trait" id="ID_KP_TOB3_COMPANION_TRAIT_GIANT_WALKING_STICK_TRAMPLING_CHARGE" />
+		</rules>
+	</element>
+
+	<element name="False Appearance" type="Companion Trait" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_TRAIT_GIANT_WALKING_STICK_FALSE_APPEARANCE">
+		<compendium display="false" />
+		<description>
+			<p>While the giant walking stick remains motionless, it is indistinguishable from normal forest vegetation, such as a small tree or a large branch.</p>
+			<p><i>Source: Tome of Beasts 3, p. 201</i></p>
+		</description>
+		<sheet>
+			<description>While the giant walking stick remains motionless, it is indistinguishable from normal forest vegetation, such as a small tree or a large branch.</description>
+		</sheet>
+	</element>
+
+	<element name="Forest Camouflage" type="Companion Trait" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_TRAIT_GIANT_WALKING_STICK_FOREST_CAMOUFLAGE">
+		<compendium display="false" />
+		<description>
+			<p>The giant walking stick has advantage on Dexterity (Stealth) checks made to hide in forested terrain.</p>
+			<p><i>Source: Tome of Beasts 3, p. 201</i></p>
+		</description>
+		<sheet>
+			<description>The giant walking stick has advantage on Dexterity (Stealth) checks made to hide in forested terrain.</description>
+		</sheet>
+	</element>
+
+	<element name="Trampling Charge" type="Companion Trait" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_TRAIT_GIANT_WALKING_STICK_TRAMPLING_CHARGE">
+		<compendium display="false" />
+		<description>
+			<p>If the giant walking stick moves at least 20 feet straight toward a creature and then hits it with a Ram attack on the same turn, that target must succeed on a DC 13 Strength saving throw or be knocked prone. If the target is prone, the walking stick can make one Spine attack against it as a bonus action.</p>
+			<p><i>Source: Tome of Beasts 3, p. 201</i></p>
+		</description>
+		<sheet>
+			<description>If the giant walking stick moves at least 20 feet straight toward a creature and then hits it with a Ram attack on the same turn, that target must succeed on a DC 13 Strength saving throw or be knocked prone. If the target is prone, the walking stick can make one Spine attack against it as a bonus action.</description>
+		</sheet>
+	</element>
+
+	<element name="Multiattack" type="Companion Action" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_ACTION_GIANT_WALKING_STICK_MULTIATTACK">
+		<compendium display="false" />
+		<description>
+			<p>The giant walking stick makes two Spine attacks or one Ram attack and one Spine attack.</p>
+			<p><i>Source: Tome of Beasts 3, p. 201</i></p>
+		</description>
+		<sheet>
+			<description>The giant walking stick makes two Spine attacks or one Ram attack and one Spine attack.</description>
+		</sheet>
+	</element>
+
+	<element name="Ram" type="Companion Action" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_ACTION_GIANT_WALKING_STICK_RAM">
+		<compendium display="false" />
+		<description>
+			<p>Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 14 (2d10 + 3) bludgeoning damage.</p>
+			<p><i>Source: Tome of Beasts 3, p. 201</i></p>
+		</description>
+		<sheet>
+			<description>Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 14 (2d10 + 3) bludgeoning damage.</description>
+		</sheet>
+	</element>
+
+	<element name="Spine" type="Companion Action" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_ACTION_GIANT_WALKING_STICK_SPINE">
+		<compendium display="false" />
+		<description>
+			<p>Melee Weapon Attack: +5 to hit, reach 10 ft., one target. Hit: 6 (1d6 + 3) piercing damage plus 7 (2d6) poison damage.</p>
+			<p><i>Source: Tome of Beasts 3, p. 201</i></p>
+		</description>
+		<sheet>
+			<description>Melee Weapon Attack: +5 to hit, reach 10 ft., one target. Hit: 6 (1d6 + 3) piercing damage plus 7 (2d6) poison damage.</description>
+		</sheet>
+	</element>
+
+	<element name="Deadfall (Recharge 5–6)" type="Companion Action" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_ACTION_GIANT_WALKING_STICK_DEADFALL_RECHARGE_5_6">
+		<compendium display="false" />
+		<description>
+			<p>If the giant walking stick is at least 15 feet off the ground, it can fall to the ground, landing on its feet in a space it can see within 20 feet of it that contains one or more other creatures. Each of those creatures must make a DC 13 Dexterity saving throw. On a failure, a creature takes 21 (6d6) bludgeoning damage and is knocked prone. On a success, a creature takes half the damage, isn’t knocked prone, and is pushed 5 feet out of the walking stick’s space into an unoccupied space of the creature’s choice. In addition, each creature within 10 feet of the walking stick when it lands must succeed on a DC 13 Dexterity saving throw or take 10 (3d6) bludgeoning damage and be knocked prone.</p>
+			<p><i>Source: Tome of Beasts 3, p. 201</i></p>
+		</description>
+		<sheet>
+			<description>If the giant walking stick is at least 15 feet off the ground, it can fall to the ground, landing on its feet in a space it can see within 20 feet of it that contains one or more other creatures. Each of those creatures must make a DC 13 Dexterity saving throw. On a failure, a creature takes 21 (6d6) bludgeoning damage and is knocked prone. On a success, a creature takes half the damage, isn’t knocked prone, and is pushed 5 feet out of the walking stick’s space into an unoccupied space of the creature’s choice. In addition, each creature within 10 feet of the walking stick when it lands must succeed on a DC 13 Dexterity saving throw or take 10 (3d6) bludgeoning damage and be knocked prone.</description>
+		</sheet>
+	</element>
+
+	<element name="Startling Display (Bonus Action)" type="Companion Action" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_ACTION_GIANT_WALKING_STICK_STARTLING_DISPLAY_BONUS_ACTION">
+		<compendium display="false" />
+		<description>
+			<p>Each creature within 5 feet of the walking stick must succeed on a DC 13 Intelligence saving throw or be incapacitated until the end of its next turn. The walking stick then flies up to its flying speed without provoking opportunity attacks.</p>
+			<p><i>Source: Tome of Beasts 3, p. 201</i></p>
+		</description>
+		<sheet>
+			<description>Each creature within 5 feet of the walking stick must succeed on a DC 13 Intelligence saving throw or be incapacitated until the end of its next turn. The walking stick then flies up to its flying speed without provoking opportunity attacks.</description>
+		</sheet>
+	</element>
+
+	<element name="Grolar Bear" type="Companion" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_GROLAR_BEAR">
+		<compendium display="false" />
+		<description>
+			<p><i>Source: Tome of Beasts 3, p. 222</i></p>
+		</description>
+		<setters>
+			<set name="ac">14 (natural armor)</set>
+			<set name="hp">68 (8d10 + 24)</set>
+			<set name="speed">40 ft., swim 30 ft., climb 20 ft.</set>
+			<set name="senses">passive Perception 13</set>
+			<set name="languages">—</set>
+			<set name="skills">Perception +3</set>
+			<set name="strength">20</set>
+			<set name="dexterity">10</set>
+			<set name="constitution">16</set>
+			<set name="intelligence">2</set>
+			<set name="wisdom">13</set>
+			<set name="charisma">8</set>
+			<set name="resistances">cold</set>
+			<set name="type">Beast</set>
+			<set name="size">Large</set>
+			<set name="alignment">unaligned</set>
+			<set name="challenge">3</set>
+			<set name="traits">ID_KP_TOB3_COMPANION_TRAIT_GROLAR_BEAR_KEEN_SMELL</set>
+			<set name="actions">ID_KP_TOB3_COMPANION_ACTION_GROLAR_BEAR_MULTIATTACK,ID_KP_TOB3_COMPANION_ACTION_GROLAR_BEAR_BITE,ID_KP_TOB3_COMPANION_ACTION_GROLAR_BEAR_CLAWS</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="14" />
+			<stat name="companion:hp:max" value="68" bonus="base" />
+			<stat name="companion:speed" value="40" bonus="base" />
+			<stat name="companion:speed:climb" value="20" bonus="base" />
+			<stat name="companion:speed:swim" value="30" bonus="base" />
+			<stat name="companion:perception:proficiency" value="companion:proficiency" bonus="base" />
+			<grant type="Companion Trait" id="ID_KP_TOB3_COMPANION_TRAIT_GROLAR_BEAR_KEEN_SMELL" />
+		</rules>
+	</element>
+
+	<element name="Keen Smell" type="Companion Trait" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_TRAIT_GROLAR_BEAR_KEEN_SMELL">
+		<compendium display="false" />
+		<description>
+			<p>The grolar bear has advantage on Wisdom (Perception) checks that rely on smell.</p>
+			<p><i>Source: Tome of Beasts 3, p. 222</i></p>
+		</description>
+		<sheet>
+			<description>The grolar bear has advantage on Wisdom (Perception) checks that rely on smell.</description>
+		</sheet>
+	</element>
+
+	<element name="Multiattack" type="Companion Action" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_ACTION_GROLAR_BEAR_MULTIATTACK">
+		<compendium display="false" />
+		<description>
+			<p>The grolar bear makes one Bite attack and one Claw attack. If it hits one creature with both attacks, that creature must succeed on a DC 13 Strength saving throw or take 7 (2d6) bludgeoning damage and be knocked prone.</p>
+			<p><i>Source: Tome of Beasts 3, p. 222</i></p>
+		</description>
+		<sheet>
+			<description>The grolar bear makes one Bite attack and one Claw attack. If it hits one creature with both attacks, that creature must succeed on a DC 13 Strength saving throw or take 7 (2d6) bludgeoning damage and be knocked prone.</description>
+		</sheet>
+	</element>
+
+	<element name="Bite" type="Companion Action" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_ACTION_GROLAR_BEAR_BITE">
+		<compendium display="false" />
+		<description>
+			<p>Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 9 (1d8 + 5) piercing damage.</p>
+			<p><i>Source: Tome of Beasts 3, p. 222</i></p>
+		</description>
+		<sheet>
+			<description>Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 9 (1d8 + 5) piercing damage.</description>
+		</sheet>
+	</element>
+
+	<element name="Claws" type="Companion Action" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_ACTION_GROLAR_BEAR_CLAWS">
+		<compendium display="false" />
+		<description>
+			<p>Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 12 (2d6 + 5) slashing damage.</p>
+			<p><i>Source: Tome of Beasts 3, p. 222</i></p>
+		</description>
+		<sheet>
+			<description>Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 12 (2d6 + 5) slashing damage.</description>
+		</sheet>
+	</element>
+
+	<element name="Hippopotamus" type="Companion" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_HIPPOPOTAMUS">
+		<compendium display="false" />
+		<description>
+			<p><i>Source: Tome of Beasts 3, p. 233</i></p>
+		</description>
+		<setters>
+			<set name="ac">14 (natural armor)</set>
+			<set name="hp">76 (9d10 + 27)</set>
+			<set name="speed">40 ft., swim 20 ft.</set>
+			<set name="senses">passive Perception 10</set>
+			<set name="languages">—</set>
+			<set name="skills">Athletics +7, Intimidation +1</set>
+			<set name="strength">21</set>
+			<set name="dexterity">7</set>
+			<set name="constitution">16</set>
+			<set name="intelligence">2</set>
+			<set name="wisdom">11</set>
+			<set name="charisma">4</set>
+			<set name="type">Beast</set>
+			<set name="size">Large</set>
+			<set name="alignment">unaligned</set>
+			<set name="challenge">3</set>
+			<set name="traits">ID_KP_TOB3_COMPANION_TRAIT_HIPPOPOTAMUS_HOLD_BREATH</set>
+			<set name="actions">ID_KP_TOB3_COMPANION_ACTION_HIPPOPOTAMUS_GORE,ID_KP_TOB3_COMPANION_ACTION_HIPPOPOTAMUS_THUNDEROUS_BRAY_RECHARGE_5_6</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="14" />
+			<stat name="companion:hp:max" value="76" bonus="base" />
+			<stat name="companion:speed" value="40" bonus="base" />
+			<stat name="companion:speed:swim" value="20" bonus="base" />
+			<stat name="companion:athletics:proficiency" value="companion:proficiency" bonus="base" />
+			<stat name="companion:intimidation:proficiency" value="companion:proficiency" bonus="base" />
+			<grant type="Companion Trait" id="ID_KP_TOB3_COMPANION_TRAIT_HIPPOPOTAMUS_HOLD_BREATH" />
+		</rules>
+	</element>
+
+	<element name="Hold Breath" type="Companion Trait" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_TRAIT_HIPPOPOTAMUS_HOLD_BREATH">
+		<compendium display="false" />
+		<description>
+			<p>The hippopotamus can hold its breath for 10 minutes.</p>
+			<p><i>Source: Tome of Beasts 3, p. 233</i></p>
+		</description>
+		<sheet>
+			<description>The hippopotamus can hold its breath for 10 minutes.</description>
+		</sheet>
+	</element>
+
+	<element name="Gore" type="Companion Action" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_ACTION_HIPPOPOTAMUS_GORE">
+		<compendium display="false" />
+		<description>
+			<p>Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 18 (3d8 + 5) piercing damage.</p>
+			<p><i>Source: Tome of Beasts 3, p. 233</i></p>
+		</description>
+		<sheet>
+			<description>Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 18 (3d8 + 5) piercing damage.</description>
+		</sheet>
+	</element>
+
+	<element name="Thunderous Bray (Recharge 5–6)" type="Companion Action" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_ACTION_HIPPOPOTAMUS_THUNDEROUS_BRAY_RECHARGE_5_6">
+		<compendium display="false" />
+		<description>
+			<p>The hippopotamus emits a resounding bray in a 15-foot cone. Each creature in that area must make a DC 13 Constitution saving throw. On a failure, a creature takes 14 (4d6) thunder damage and is incapacitated until the end of its next turn. On a success, a creature takes half the damage and isn’t incapacitated.</p>
+			<p><i>Source: Tome of Beasts 3, p. 233</i></p>
+		</description>
+		<sheet>
+			<description>The hippopotamus emits a resounding bray in a 15-foot cone. Each creature in that area must make a DC 13 Constitution saving throw. On a failure, a creature takes 14 (4d6) thunder damage and is incapacitated until the end of its next turn. On a success, a creature takes half the damage and isn’t incapacitated.</description>
+		</sheet>
+	</element>
+
+	<element name="Jubjub Bird" type="Companion" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_JUBJUB_BIRD">
+		<compendium display="false" />
+		<description>
+			<p><i>Source: Tome of Beasts 3, p. 247</i></p>
+		</description>
+		<setters>
+			<set name="ac">13 (natural armor)</set>
+			<set name="hp">91 (14d10 + 14)</set>
+			<set name="speed">30 ft., fly 10 ft.</set>
+			<set name="senses">passive Perception 11</set>
+			<set name="languages">—</set>
+			<set name="skills">Intimidation +3</set>
+			<set name="strength">16</set>
+			<set name="dexterity">13</set>
+			<set name="constitution">12</set>
+			<set name="intelligence">3</set>
+			<set name="wisdom">12</set>
+			<set name="charisma">11</set>
+			<set name="resistances">poison</set>
+			<set name="conditionImmunities">poisoned</set>
+			<set name="type">Beast</set>
+			<set name="size">Large</set>
+			<set name="alignment">unaligned</set>
+			<set name="challenge">4</set>
+			<set name="traits">ID_KP_TOB3_COMPANION_TRAIT_JUBJUB_BIRD_SHRILL_SCREECH,ID_KP_TOB3_COMPANION_TRAIT_JUBJUB_BIRD_STUBBORN,ID_KP_TOB3_COMPANION_TRAIT_JUBJUB_BIRD_UNPREDICTABLE</set>
+			<set name="actions">ID_KP_TOB3_COMPANION_ACTION_JUBJUB_BIRD_MULTIATTACK,ID_KP_TOB3_COMPANION_ACTION_JUBJUB_BIRD_BITE,ID_KP_TOB3_COMPANION_ACTION_JUBJUB_BIRD_CONSTRICT</set>
+			<set name="reactions">ID_KP_TOB3_COMPANION_REACTION_JUBJUB_BIRD_IMPASSIONED_RIPOSTE</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="13" />
+			<stat name="companion:hp:max" value="91" bonus="base" />
+			<stat name="companion:speed" value="30" bonus="base" />
+			<stat name="companion:speed:fly" value="10" bonus="base" />
+			<stat name="companion:intimidation:proficiency" value="companion:proficiency" bonus="base" />
+			<grant type="Companion Trait" id="ID_KP_TOB3_COMPANION_TRAIT_JUBJUB_BIRD_SHRILL_SCREECH" />
+			<grant type="Companion Trait" id="ID_KP_TOB3_COMPANION_TRAIT_JUBJUB_BIRD_STUBBORN" />
+			<grant type="Companion Trait" id="ID_KP_TOB3_COMPANION_TRAIT_JUBJUB_BIRD_UNPREDICTABLE" />
+		</rules>
+	</element>
+
+	<element name="Shrill Screech" type="Companion Trait" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_TRAIT_JUBJUB_BIRD_SHRILL_SCREECH">
+		<compendium display="false" />
+		<description>
+			<p>When agitated, the jubjub bird makes a near-constant shrill and high scream, giving it advantage on Charisma (Intimidation) checks.</p>
+			<p><i>Source: Tome of Beasts 3, p. 247</i></p>
+		</description>
+		<sheet>
+			<description>When agitated, the jubjub bird makes a near-constant shrill and high scream, giving it advantage on Charisma (Intimidation) checks.</description>
+		</sheet>
+	</element>
+
+	<element name="Stubborn" type="Companion Trait" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_TRAIT_JUBJUB_BIRD_STUBBORN">
+		<compendium display="false" />
+		<description>
+			<p>The jubjub bird has advantage on saving throws against being charmed. In addition, Wisdom (Animal Handling) checks are made with disadvantage against the jubjub bird.</p>
+			<p><i>Source: Tome of Beasts 3, p. 247</i></p>
+		</description>
+		<sheet>
+			<description>The jubjub bird has advantage on saving throws against being charmed. In addition, Wisdom (Animal Handling) checks are made with disadvantage against the jubjub bird.</description>
+		</sheet>
+	</element>
+
+	<element name="Unpredictable" type="Companion Trait" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_TRAIT_JUBJUB_BIRD_UNPREDICTABLE">
+		<compendium display="false" />
+		<description>
+			<p>Opportunity attacks against the jubjub bird are made with disadvantage.</p>
+			<p><i>Source: Tome of Beasts 3, p. 247</i></p>
+		</description>
+		<sheet>
+			<description>Opportunity attacks against the jubjub bird are made with disadvantage.</description>
+		</sheet>
+	</element>
+
+	<element name="Multiattack" type="Companion Action" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_ACTION_JUBJUB_BIRD_MULTIATTACK">
+		<compendium display="false" />
+		<description>
+			<p>The jubjub bird makes two Bite attacks, or it makes one Bite attack and one Constrict attack.</p>
+			<p><i>Source: Tome of Beasts 3, p. 247</i></p>
+		</description>
+		<sheet>
+			<description>The jubjub bird makes two Bite attacks, or it makes one Bite attack and one Constrict attack.</description>
+		</sheet>
+	</element>
+
+	<element name="Bite" type="Companion Action" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_ACTION_JUBJUB_BIRD_BITE">
+		<compendium display="false" />
+		<description>
+			<p>Melee Weapon Attack: +5 to hit, reach 10 ft., one creature. Hit: 7 (1d8 + 3) piercing damage plus 7 (2d6) poison damage, and the target must succeed on a DC 13 Constitution saving throw or be poisoned for 1 minute. The target can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success.</p>
+			<p><i>Source: Tome of Beasts 3, p. 247</i></p>
+		</description>
+		<sheet>
+			<description>Melee Weapon Attack: +5 to hit, reach 10 ft., one creature. Hit: 7 (1d8 + 3) piercing damage plus 7 (2d6) poison damage, and the target must succeed on a DC 13 Constitution saving throw or be poisoned for 1 minute. The target can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success.</description>
+		</sheet>
+	</element>
+
+	<element name="Constrict" type="Companion Action" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_ACTION_JUBJUB_BIRD_CONSTRICT">
+		<compendium display="false" />
+		<description>
+			<p>Melee Weapon Attack: +5 to hit, reach 5 ft., one creature. Hit: 14 (2d10 + 3) bludgeoning damage, and the target is grappled (escape DC 13). Until this grapple ends, the creature is restrained, and the jubjub bird can’t constrict another target.</p>
+			<p><i>Source: Tome of Beasts 3, p. 247</i></p>
+		</description>
+		<sheet>
+			<description>Melee Weapon Attack: +5 to hit, reach 5 ft., one creature. Hit: 14 (2d10 + 3) bludgeoning damage, and the target is grappled (escape DC 13). Until this grapple ends, the creature is restrained, and the jubjub bird can’t constrict another target.</description>
+		</sheet>
+	</element>
+
+	<element name="Impassioned Riposte" type="Companion Reaction" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_REACTION_JUBJUB_BIRD_IMPASSIONED_RIPOSTE">
+		<compendium display="false" />
+		<description>
+			<p>When a creature the jubjub bird can see misses it with an attack while within 10 feet of it, the jubjub bird can make one Bite attack against the attacker.</p>
+			<p><i>Source: Tome of Beasts 3, p. 247</i></p>
+		</description>
+		<sheet>
+			<description>When a creature the jubjub bird can see misses it with an attack while within 10 feet of it, the jubjub bird can make one Bite attack against the attacker.</description>
+		</sheet>
+	</element>
+
+	<element name="Meerkat" type="Companion" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_MEERKAT">
+		<compendium display="false" />
+		<description>
+			<p><i>Source: Tome of Beasts 3, p. 268</i></p>
+		</description>
+		<setters>
+			<set name="ac">11</set>
+			<set name="hp">2 (1d4)</set>
+			<set name="speed">20 ft., burrow 10 ft.</set>
+			<set name="senses">passive Perception 10</set>
+			<set name="languages">—</set>
+			<set name="strength">4</set>
+			<set name="dexterity">12</set>
+			<set name="constitution">10</set>
+			<set name="intelligence">2</set>
+			<set name="wisdom">10</set>
+			<set name="charisma">4</set>
+			<set name="resistances">poison</set>
+			<set name="type">Beast</set>
+			<set name="size">Tiny</set>
+			<set name="alignment">unaligned</set>
+			<set name="challenge">0</set>
+			<set name="traits">ID_KP_TOB3_COMPANION_TRAIT_MEERKAT_KEEN_SIGHT,ID_KP_TOB3_COMPANION_TRAIT_MEERKAT_SNAKE_HUNTER</set>
+			<set name="actions">ID_KP_TOB3_COMPANION_ACTION_MEERKAT_BITE</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="11" />
+			<stat name="companion:hp:max" value="2" bonus="base" />
+			<stat name="companion:speed" value="20" bonus="base" />
+			<stat name="companion:speed:burrow" value="10" bonus="base" />
+			<grant type="Companion Trait" id="ID_KP_TOB3_COMPANION_TRAIT_MEERKAT_KEEN_SIGHT" />
+			<grant type="Companion Trait" id="ID_KP_TOB3_COMPANION_TRAIT_MEERKAT_SNAKE_HUNTER" />
+		</rules>
+	</element>
+
+	<element name="Keen Sight" type="Companion Trait" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_TRAIT_MEERKAT_KEEN_SIGHT">
+		<compendium display="false" />
+		<description>
+			<p>The meerkat has advantage on Wisdom (Perception) checks that rely on sight.</p>
+			<p><i>Source: Tome of Beasts 3, p. 268</i></p>
+		</description>
+		<sheet>
+			<description>The meerkat has advantage on Wisdom (Perception) checks that rely on sight.</description>
+		</sheet>
+	</element>
+
+	<element name="Snake Hunter" type="Companion Trait" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_TRAIT_MEERKAT_SNAKE_HUNTER">
+		<compendium display="false" />
+		<description>
+			<p>The meerkat has advantage on saving throws against being poisoned.</p>
+			<p><i>Source: Tome of Beasts 3, p. 268</i></p>
+		</description>
+		<sheet>
+			<description>The meerkat has advantage on saving throws against being poisoned.</description>
+		</sheet>
+	</element>
+
+	<element name="Bite" type="Companion Action" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_ACTION_MEERKAT_BITE">
+		<compendium display="false" />
+		<description>
+			<p>Melee Weapon Attack: +3 to hit, reach 5 ft., one creature. Hit: 1 piercing damage.</p>
+			<p><i>Source: Tome of Beasts 3, p. 268</i></p>
+		</description>
+		<sheet>
+			<description>Melee Weapon Attack: +3 to hit, reach 5 ft., one creature. Hit: 1 piercing damage.</description>
+		</sheet>
+	</element>
+
+	<element name="Megantereon" type="Companion" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_MEGANTEREON">
+		<compendium display="false" />
+		<description>
+			<p><i>Source: Tome of Beasts 3, p. 269</i></p>
+		</description>
+		<setters>
+			<set name="ac">13</set>
+			<set name="hp">52 (8d8 + 16)</set>
+			<set name="speed">40 ft., climb 20 ft.</set>
+			<set name="senses">darkvision 60 ft., passive Perception 13</set>
+			<set name="languages">—</set>
+			<set name="skills">Perception +3, Stealth +5</set>
+			<set name="strength">18</set>
+			<set name="dexterity">16</set>
+			<set name="constitution">15</set>
+			<set name="intelligence">3</set>
+			<set name="wisdom">12</set>
+			<set name="charisma">9</set>
+			<set name="type">Beast</set>
+			<set name="size">Medium</set>
+			<set name="alignment">unaligned</set>
+			<set name="challenge">2</set>
+			<set name="traits">ID_KP_TOB3_COMPANION_TRAIT_MEGANTEREON_GRASSLAND_CAMOUFLAGE,ID_KP_TOB3_COMPANION_TRAIT_MEGANTEREON_KEEN_SMELL,ID_KP_TOB3_COMPANION_TRAIT_MEGANTEREON_POUNCE,ID_KP_TOB3_COMPANION_TRAIT_MEGANTEREON_RUNNING_LEAP</set>
+			<set name="actions">ID_KP_TOB3_COMPANION_ACTION_MEGANTEREON_BITE,ID_KP_TOB3_COMPANION_ACTION_MEGANTEREON_CLAW</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="13" />
+			<stat name="companion:hp:max" value="52" bonus="base" />
+			<stat name="companion:speed" value="40" bonus="base" />
+			<stat name="companion:speed:climb" value="20" bonus="base" />
+			<stat name="companion:stealth:proficiency" value="companion:proficiency" bonus="base" />
+			<stat name="companion:perception:proficiency" value="companion:proficiency" bonus="base" />
+			<grant type="Companion Trait" id="ID_KP_TOB3_COMPANION_TRAIT_MEGANTEREON_GRASSLAND_CAMOUFLAGE" />
+			<grant type="Companion Trait" id="ID_KP_TOB3_COMPANION_TRAIT_MEGANTEREON_KEEN_SMELL" />
+			<grant type="Companion Trait" id="ID_KP_TOB3_COMPANION_TRAIT_MEGANTEREON_POUNCE" />
+			<grant type="Companion Trait" id="ID_KP_TOB3_COMPANION_TRAIT_MEGANTEREON_RUNNING_LEAP" />
+		</rules>
+	</element>
+
+	<element name="Grassland Camouflage" type="Companion Trait" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_TRAIT_MEGANTEREON_GRASSLAND_CAMOUFLAGE">
+		<compendium display="false" />
+		<description>
+			<p>The megantereon has advantage on Dexterity (Stealth) checks made to hide in grassland terrain.</p>
+			<p><i>Source: Tome of Beasts 3, p. 269</i></p>
+		</description>
+		<sheet>
+			<description>The megantereon has advantage on Dexterity (Stealth) checks made to hide in grassland terrain.</description>
+		</sheet>
+	</element>
+
+	<element name="Keen Smell" type="Companion Trait" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_TRAIT_MEGANTEREON_KEEN_SMELL">
+		<compendium display="false" />
+		<description>
+			<p>The megantereon has advantage on Wisdom (Perception) checks that rely on smell.</p>
+			<p><i>Source: Tome of Beasts 3, p. 269</i></p>
+		</description>
+		<sheet>
+			<description>The megantereon has advantage on Wisdom (Perception) checks that rely on smell.</description>
+		</sheet>
+	</element>
+
+	<element name="Pounce" type="Companion Trait" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_TRAIT_MEGANTEREON_POUNCE">
+		<compendium display="false" />
+		<description>
+			<p>If the megantereon moves at 20 feet straight toward a creature and then hits with a Claw attack on the same turn, that target must succeed on a DC 14 Strength saving throw or be knocked prone. If the target is prone, the megantereon can make one Bite attack against it as a bonus action.</p>
+			<p><i>Source: Tome of Beasts 3, p. 269</i></p>
+		</description>
+		<sheet>
+			<description>If the megantereon moves at 20 feet straight toward a creature and then hits with a Claw attack on the same turn, that target must succeed on a DC 14 Strength saving throw or be knocked prone. If the target is prone, the megantereon can make one Bite attack against it as a bonus action.</description>
+		</sheet>
+	</element>
+
+	<element name="Running Leap" type="Companion Trait" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_TRAIT_MEGANTEREON_RUNNING_LEAP">
+		<compendium display="false" />
+		<description>
+			<p>With a 10-foot running start, the megantereon can long jump up to 20 feet.</p>
+			<p><i>Source: Tome of Beasts 3, p. 269</i></p>
+		</description>
+		<sheet>
+			<description>With a 10-foot running start, the megantereon can long jump up to 20 feet.</description>
+		</sheet>
+	</element>
+
+	<element name="Bite" type="Companion Action" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_ACTION_MEGANTEREON_BITE">
+		<compendium display="false" />
+		<description>
+			<p>Melee Weapon Attack: +6 to hit, reach 5 ft., one creature. Hit: 13 (2d8 + 4) piercing damage. If the target is a creature other than an Undead or Construct, it must succeed on a DC 12 Constitution saving throw or lose 2 (1d4) hp at the start of each of its turns due to a bleeding wound. The creature can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success. Any creature can take an action to stanch the wound with a successful DC 12 Wisdom (Medicine) check. The wound also closes if the target receives magical healing.</p>
+			<p><i>Source: Tome of Beasts 3, p. 269</i></p>
+		</description>
+		<sheet>
+			<description>Melee Weapon Attack: +6 to hit, reach 5 ft., one creature. Hit: 13 (2d8 + 4) piercing damage. If the target is a creature other than an Undead or Construct, it must succeed on a DC 12 Constitution saving throw or lose 2 (1d4) hp at the start of each of its turns due to a bleeding wound. The creature can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success. Any creature can take an action to stanch the wound with a successful DC 12 Wisdom (Medicine) check. The wound also closes if the target receives magical healing.</description>
+		</sheet>
+	</element>
+
+	<element name="Claw" type="Companion Action" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_ACTION_MEGANTEREON_CLAW">
+		<compendium display="false" />
+		<description>
+			<p>Melee Weapon Attack: +6 to hit, reach 5 ft., one creature. Hit: 11 (2d6 + 4) slashing damage.</p>
+			<p><i>Source: Tome of Beasts 3, p. 269</i></p>
+		</description>
+		<sheet>
+			<description>Melee Weapon Attack: +6 to hit, reach 5 ft., one creature. Hit: 11 (2d6 + 4) slashing damage.</description>
+		</sheet>
+	</element>
+
+	<element name="Moon Weaver" type="Companion" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_MOON_WEAVER">
+		<compendium display="false" />
+		<description>
+			<p><i>Source: Tome of Beasts 3, p. 274</i></p>
+		</description>
+		<setters>
+			<set name="ac">13</set>
+			<set name="hp">36 (8d6 + 8)</set>
+			<set name="speed">20 ft., climb 20 ft., fly 40 ft.</set>
+			<set name="senses">darkvision 60 ft., passive Perception 13</set>
+			<set name="languages">Moonsong</set>
+			<set name="skills">Perception +3, Stealth +5</set>
+			<set name="saves">Dex +5, Wis +3</set>
+			<set name="strength">11</set>
+			<set name="dexterity">16</set>
+			<set name="constitution">13</set>
+			<set name="intelligence">10</set>
+			<set name="wisdom">13</set>
+			<set name="charisma">14</set>
+			<set name="type">Beast</set>
+			<set name="size">Small</set>
+			<set name="alignment">neutral</set>
+			<set name="challenge">1/2</set>
+			<set name="traits">ID_KP_TOB3_COMPANION_TRAIT_MOON_WEAVER_LUBRICIOUS_PLUMAGE</set>
+			<set name="actions">ID_KP_TOB3_COMPANION_ACTION_MOON_WEAVER_BEAK,ID_KP_TOB3_COMPANION_ACTION_MOON_WEAVER_EMBOLDENING_SONG_2_DAY_BONUS_ACTION</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="13" />
+			<stat name="companion:hp:max" value="36" bonus="base" />
+			<stat name="companion:speed" value="20" bonus="base" />
+			<stat name="companion:speed:climb" value="20" bonus="base" />
+			<stat name="companion:speed:fly" value="40" bonus="base" />
+			<stat name="companion:stealth:proficiency" value="companion:proficiency" bonus="base" />
+			<stat name="companion:perception:proficiency" value="companion:proficiency" bonus="base" />
+			<stat name="companion:dexterity:save:proficiency" value="companion:proficiency" bonus="base" />
+			<stat name="companion:wisdom:save:proficiency" value="companion:proficiency" bonus="base" />
+			<grant type="Companion Trait" id="ID_KP_TOB3_COMPANION_TRAIT_MOON_WEAVER_LUBRICIOUS_PLUMAGE" />
+		</rules>
+	</element>
+
+	<element name="Lubricious Plumage" type="Companion Trait" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_TRAIT_MOON_WEAVER_LUBRICIOUS_PLUMAGE">
+		<compendium display="false" />
+		<description>
+			<p>The moon weaver’s skin exudes an oil that permeates its plumage. The moon weaver can’t be restrained by magical or nonmagical webbing, and it ignores all movement restrictions caused by webbing.</p>
+			<p><i>Source: Tome of Beasts 3, p. 274</i></p>
+		</description>
+		<sheet>
+			<description>The moon weaver’s skin exudes an oil that permeates its plumage. The moon weaver can’t be restrained by magical or nonmagical webbing, and it ignores all movement restrictions caused by webbing.</description>
+		</sheet>
+	</element>
+
+	<element name="Beak" type="Companion Action" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_ACTION_MOON_WEAVER_BEAK">
+		<compendium display="false" />
+		<description>
+			<p>Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 5 (1d4 + 3) piercing damage.</p>
+			<p><i>Source: Tome of Beasts 3, p. 274</i></p>
+		</description>
+		<sheet>
+			<description>Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 5 (1d4 + 3) piercing damage.</description>
+		</sheet>
+	</element>
+
+	<element name="Emboldening Song (2/Day) (Bonus Action)" type="Companion Action" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_ACTION_MOON_WEAVER_EMBOLDENING_SONG_2_DAY_BONUS_ACTION">
+		<compendium display="false" />
+		<description>
+			<p>The moon weaver delivers a burst of beautiful song that motivates and emboldens one friendly creature the moon weaver can see within 60 feet of it. If the target can hear the song, it gains one Embolden die, a d6. Once within the next 10 minutes, the target can roll the die and add the number rolled to one ability check, attack roll, or saving throw it makes.</p>
+			<p><i>Source: Tome of Beasts 3, p. 274</i></p>
+		</description>
+		<sheet>
+			<description>The moon weaver delivers a burst of beautiful song that motivates and emboldens one friendly creature the moon weaver can see within 60 feet of it. If the target can hear the song, it gains one Embolden die, a d6. Once within the next 10 minutes, the target can roll the die and add the number rolled to one ability check, attack roll, or saving throw it makes.</description>
+		</sheet>
+	</element>
+
+	<element name="Musk Deer" type="Companion" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_MUSK_DEER">
+		<compendium display="false" />
+		<description>
+			<p><i>Source: Tome of Beasts 3, p. 282</i></p>
+		</description>
+		<setters>
+			<set name="ac">13</set>
+			<set name="hp">17 (5d4 + 5)</set>
+			<set name="speed">30 ft.</set>
+			<set name="senses">passive Perception 12</set>
+			<set name="languages">—</set>
+			<set name="strength">4</set>
+			<set name="dexterity">16</set>
+			<set name="constitution">12</set>
+			<set name="intelligence">2</set>
+			<set name="wisdom">14</set>
+			<set name="charisma">7</set>
+			<set name="conditionImmunities">poisoned</set>
+			<set name="type">Beast</set>
+			<set name="size">Tiny</set>
+			<set name="alignment">unaligned</set>
+			<set name="challenge">1/4</set>
+			<set name="actions">ID_KP_TOB3_COMPANION_ACTION_MUSK_DEER_BITE,ID_KP_TOB3_COMPANION_ACTION_MUSK_DEER_MUSK_RECHARGES_AFTER_A_SHORT_OR_LONG_REST_BONUS_ACTION,ID_KP_TOB3_COMPANION_ACTION_MUSK_DEER_SPRINTER_BONUS_ACTION</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="13" />
+			<stat name="companion:hp:max" value="17" bonus="base" />
+			<stat name="companion:speed" value="30" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Bite" type="Companion Action" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_ACTION_MUSK_DEER_BITE">
+		<compendium display="false" />
+		<description>
+			<p>Melee Weapon Attack: +5 to hit, reach 5 ft., one creature. Hit: 6 (1d6 + 3) piercing damage.</p>
+			<p><i>Source: Tome of Beasts 3, p. 282</i></p>
+		</description>
+		<sheet>
+			<description>Melee Weapon Attack: +5 to hit, reach 5 ft., one creature. Hit: 6 (1d6 + 3) piercing damage.</description>
+		</sheet>
+	</element>
+
+	<element name="Musk (Recharges after a Short or Long Rest) (Bonus Action)" type="Companion Action" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_ACTION_MUSK_DEER_MUSK_RECHARGES_AFTER_A_SHORT_OR_LONG_REST_BONUS_ACTION">
+		<compendium display="false" />
+		<description>
+			<p>The musk deer emits a pungent musk around itself for 1 minute. While the musk is active, a creature that starts its turn within 10 feet of the deer must succeed on a DC 11 Constitution saving throw or be poisoned for 1 minute. A poisoned creature can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success. For 1 hour after a creature fails this saving throw, other creatures have advantage on Wisdom (Perception) and Wisdom (Survival) checks to find or track the creature, unless the creature spends at least 10 minutes washing off the musk.</p>
+			<p><i>Source: Tome of Beasts 3, p. 282</i></p>
+		</description>
+		<sheet>
+			<description>The musk deer emits a pungent musk around itself for 1 minute. While the musk is active, a creature that starts its turn within 10 feet of the deer must succeed on a DC 11 Constitution saving throw or be poisoned for 1 minute. A poisoned creature can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success. For 1 hour after a creature fails this saving throw, other creatures have advantage on Wisdom (Perception) and Wisdom (Survival) checks to find or track the creature, unless the creature spends at least 10 minutes washing off the musk.</description>
+		</sheet>
+	</element>
+
+	<element name="Sprinter (Bonus Action)" type="Companion Action" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_ACTION_MUSK_DEER_SPRINTER_BONUS_ACTION">
+		<compendium display="false" />
+		<description>
+			<p>The musk deer takes the Dash action.</p>
+			<p><i>Source: Tome of Beasts 3, p. 282</i></p>
+		</description>
+		<sheet>
+			<description>The musk deer takes the Dash action.</description>
+		</sheet>
+	</element>
+
+	<element name="Porcellina" type="Companion" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_PORCELLINA">
+		<compendium display="false" />
+		<description>
+			<p><i>Source: Tome of Beasts 3, p. 317</i></p>
+		</description>
+		<setters>
+			<set name="ac">13</set>
+			<set name="hp">28 (8d4 + 8)</set>
+			<set name="speed">40 ft.</set>
+			<set name="senses">passive Perception 11</set>
+			<set name="languages">—</set>
+			<set name="skills">Perception +2, Stealth +5</set>
+			<set name="saves">Dex +5</set>
+			<set name="strength">8</set>
+			<set name="dexterity">16</set>
+			<set name="constitution">12</set>
+			<set name="intelligence">3</set>
+			<set name="wisdom">10</set>
+			<set name="charisma">6</set>
+			<set name="type">Beast</set>
+			<set name="size">Tiny</set>
+			<set name="alignment">unaligned</set>
+			<set name="challenge">1/2</set>
+			<set name="traits">ID_KP_TOB3_COMPANION_TRAIT_PORCELLINA_KEEN_HEARING_AND_SMELL,ID_KP_TOB3_COMPANION_TRAIT_PORCELLINA_PACK_TACTICS,ID_KP_TOB3_COMPANION_TRAIT_PORCELLINA_POISONOUS_FLESH</set>
+			<set name="actions">ID_KP_TOB3_COMPANION_ACTION_PORCELLINA_BITE</set>
+			<set name="reactions">ID_KP_TOB3_COMPANION_REACTION_PORCELLINA_SQUEAL</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="13" />
+			<stat name="companion:hp:max" value="28" bonus="base" />
+			<stat name="companion:speed" value="40" bonus="base" />
+			<stat name="companion:stealth:proficiency" value="companion:proficiency" bonus="base" />
+			<stat name="companion:perception:proficiency" value="companion:proficiency" bonus="base" />
+			<stat name="companion:dexterity:save:proficiency" value="companion:proficiency" bonus="base" />
+			<grant type="Companion Trait" id="ID_KP_TOB3_COMPANION_TRAIT_PORCELLINA_KEEN_HEARING_AND_SMELL" />
+			<grant type="Companion Trait" id="ID_KP_TOB3_COMPANION_TRAIT_PORCELLINA_PACK_TACTICS" />
+			<grant type="Companion Trait" id="ID_KP_TOB3_COMPANION_TRAIT_PORCELLINA_POISONOUS_FLESH" />
+		</rules>
+	</element>
+
+	<element name="Keen Hearing and Smell" type="Companion Trait" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_TRAIT_PORCELLINA_KEEN_HEARING_AND_SMELL">
+		<compendium display="false" />
+		<description>
+			<p>The porcellina has advantage on Wisdom (Perception) checks that rely on hearing or smell.</p>
+			<p><i>Source: Tome of Beasts 3, p. 317</i></p>
+		</description>
+		<sheet>
+			<description>The porcellina has advantage on Wisdom (Perception) checks that rely on hearing or smell.</description>
+		</sheet>
+	</element>
+
+	<element name="Pack Tactics" type="Companion Trait" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_TRAIT_PORCELLINA_PACK_TACTICS">
+		<compendium display="false" />
+		<description>
+			<p>The porcellina has advantage on attack rolls against a creature if at least one of the porcellina’s allies is within 5 feet of the creature and the ally isn’t incapacitated.</p>
+			<p><i>Source: Tome of Beasts 3, p. 317</i></p>
+		</description>
+		<sheet>
+			<description>The porcellina has advantage on attack rolls against a creature if at least one of the porcellina’s allies is within 5 feet of the creature and the ally isn’t incapacitated.</description>
+		</sheet>
+	</element>
+
+	<element name="Poisonous Flesh" type="Companion Trait" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_TRAIT_PORCELLINA_POISONOUS_FLESH">
+		<compendium display="false" />
+		<description>
+			<p>A creature that touches the porcellina or consumes the meat of the porcellina must succeed on a DC 11 Constitution saving throw or become poisoned for 1 hour.</p>
+			<p><i>Source: Tome of Beasts 3, p. 317</i></p>
+		</description>
+		<sheet>
+			<description>A creature that touches the porcellina or consumes the meat of the porcellina must succeed on a DC 11 Constitution saving throw or become poisoned for 1 hour.</description>
+		</sheet>
+	</element>
+
+	<element name="Bite" type="Companion Action" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_ACTION_PORCELLINA_BITE">
+		<compendium display="false" />
+		<description>
+			<p>Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 8 (2d4 + 3) piercing damage, and the target must succeed on a DC 11 Dexterity saving throw or be knocked prone. The DC increases by 1 for each other porcellina that hit the target since the end of this porcellina’s previous turn, to a maximum of DC 15.</p>
+			<p><i>Source: Tome of Beasts 3, p. 317</i></p>
+		</description>
+		<sheet>
+			<description>Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 8 (2d4 + 3) piercing damage, and the target must succeed on a DC 11 Dexterity saving throw or be knocked prone. The DC increases by 1 for each other porcellina that hit the target since the end of this porcellina’s previous turn, to a maximum of DC 15.</description>
+		</sheet>
+	</element>
+
+	<element name="Squeal" type="Companion Reaction" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_REACTION_PORCELLINA_SQUEAL">
+		<compendium display="false" />
+		<description>
+			<p>When a porcellina is hit with an attack, it can let out a blood-curdling scream. Each creature within 10 feet of the porcellina must succeed on a DC 11 Wisdom saving throw or become frightened until the end of its next turn.</p>
+			<p><i>Source: Tome of Beasts 3, p. 317</i></p>
+		</description>
+		<sheet>
+			<description>When a porcellina is hit with an attack, it can let out a blood-curdling scream. Each creature within 10 feet of the porcellina must succeed on a DC 11 Wisdom saving throw or become frightened until the end of its next turn.</description>
+		</sheet>
+	</element>
+
+	<element name="Scarsupial" type="Companion" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_SCARSUPIAL">
+		<compendium display="false" />
+		<description>
+			<p><i>Source: Tome of Beasts 3, p. 339</i></p>
+		</description>
+		<setters>
+			<set name="ac">13 (natural armor)</set>
+			<set name="hp">39 (6d6 + 18)</set>
+			<set name="speed">30 ft.,, climb 30 ft.</set>
+			<set name="senses">passive Perception 13</set>
+			<set name="languages">—</set>
+			<set name="skills">Acrobatics +3, Perception +3</set>
+			<set name="strength">16</set>
+			<set name="dexterity">12</set>
+			<set name="constitution">16</set>
+			<set name="intelligence">2</set>
+			<set name="wisdom">13</set>
+			<set name="charisma">10</set>
+			<set name="type">Beast</set>
+			<set name="size">Small</set>
+			<set name="alignment">unaligned</set>
+			<set name="challenge">2</set>
+			<set name="traits">ID_KP_TOB3_COMPANION_TRAIT_SCARSUPIAL_PERFECT_LANDING,ID_KP_TOB3_COMPANION_TRAIT_SCARSUPIAL_VERTICAL_POUNCE</set>
+			<set name="actions">ID_KP_TOB3_COMPANION_ACTION_SCARSUPIAL_MULTIATTACK,ID_KP_TOB3_COMPANION_ACTION_SCARSUPIAL_BITE,ID_KP_TOB3_COMPANION_ACTION_SCARSUPIAL_CLAW,ID_KP_TOB3_COMPANION_ACTION_SCARSUPIAL_SCRABBLE_BONUS_ACTION</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="13" />
+			<stat name="companion:hp:max" value="39" bonus="base" />
+			<stat name="companion:speed" value="30" bonus="base" />
+			<stat name="companion:speed:climb" value="30" bonus="base" />
+			<stat name="companion:acrobatics:proficiency" value="companion:proficiency" bonus="base" />
+			<stat name="companion:perception:proficiency" value="companion:proficiency" bonus="base" />
+			<grant type="Companion Trait" id="ID_KP_TOB3_COMPANION_TRAIT_SCARSUPIAL_PERFECT_LANDING" />
+			<grant type="Companion Trait" id="ID_KP_TOB3_COMPANION_TRAIT_SCARSUPIAL_VERTICAL_POUNCE" />
+		</rules>
+	</element>
+
+	<element name="Perfect Landing" type="Companion Trait" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_TRAIT_SCARSUPIAL_PERFECT_LANDING">
+		<compendium display="false" />
+		<description>
+			<p>A scarsupial doesn’t take damage from falling and is never knocked prone from falling.</p>
+			<p><i>Source: Tome of Beasts 3, p. 339</i></p>
+		</description>
+		<sheet>
+			<description>A scarsupial doesn’t take damage from falling and is never knocked prone from falling.</description>
+		</sheet>
+	</element>
+
+	<element name="Vertical Pounce" type="Companion Trait" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_TRAIT_SCARSUPIAL_VERTICAL_POUNCE">
+		<compendium display="false" />
+		<description>
+			<p>If the scarsupial moves vertically, such as by falling from a tree, 10 feet towards a creature and then hits with a claw attack on the same turn, the target must succeed on a DC 13 Strength saving throw or be knocked prone. If the target is knocked prone, the scarsupial can make a bite attack as a bonus action.</p>
+			<p><i>Source: Tome of Beasts 3, p. 339</i></p>
+		</description>
+		<sheet>
+			<description>If the scarsupial moves vertically, such as by falling from a tree, 10 feet towards a creature and then hits with a claw attack on the same turn, the target must succeed on a DC 13 Strength saving throw or be knocked prone. If the target is knocked prone, the scarsupial can make a bite attack as a bonus action.</description>
+		</sheet>
+	</element>
+
+	<element name="Multiattack" type="Companion Action" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_ACTION_SCARSUPIAL_MULTIATTACK">
+		<compendium display="false" />
+		<description>
+			<p>The scarsupial makes one Bite attack and one Claw attack.</p>
+			<p><i>Source: Tome of Beasts 3, p. 339</i></p>
+		</description>
+		<sheet>
+			<description>The scarsupial makes one Bite attack and one Claw attack.</description>
+		</sheet>
+	</element>
+
+	<element name="Bite" type="Companion Action" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_ACTION_SCARSUPIAL_BITE">
+		<compendium display="false" />
+		<description>
+			<p>Melee Weapon Attack: +5 to hit, reach 5 ft., one creature. Hit: 8 (2d4 + 3) piercing damage.</p>
+			<p><i>Source: Tome of Beasts 3, p. 339</i></p>
+		</description>
+		<sheet>
+			<description>Melee Weapon Attack: +5 to hit, reach 5 ft., one creature. Hit: 8 (2d4 + 3) piercing damage.</description>
+		</sheet>
+	</element>
+
+	<element name="Claw" type="Companion Action" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_ACTION_SCARSUPIAL_CLAW">
+		<compendium display="false" />
+		<description>
+			<p>Melee Weapon Attack: +5 to hit, reach 5 ft., one creature. Hit: 10 (2d6 + 3) slashing damage.</p>
+			<p><i>Source: Tome of Beasts 3, p. 339</i></p>
+		</description>
+		<sheet>
+			<description>Melee Weapon Attack: +5 to hit, reach 5 ft., one creature. Hit: 10 (2d6 + 3) slashing damage.</description>
+		</sheet>
+	</element>
+
+	<element name="Scrabble (Bonus Action)" type="Companion Action" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_ACTION_SCARSUPIAL_SCRABBLE_BONUS_ACTION">
+		<compendium display="false" />
+		<description>
+			<p>The scarsupial takes the Dash or Disengage action.</p>
+			<p><i>Source: Tome of Beasts 3, p. 339</i></p>
+		</description>
+		<sheet>
+			<description>The scarsupial takes the Dash or Disengage action.</description>
+		</sheet>
+	</element>
+
+	<element name="Wakwak" type="Companion" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_WAKWAK">
+		<compendium display="false" />
+		<description>
+			<p><i>Source: Tome of Beasts 3, p. 388</i></p>
+		</description>
+		<setters>
+			<set name="ac">13 (natural armor)</set>
+			<set name="hp">45 (6d10 + 12)</set>
+			<set name="speed">40 ft., fly 10 ft.</set>
+			<set name="senses">passive Perception 12</set>
+			<set name="languages">—</set>
+			<set name="skills">Perception +2</set>
+			<set name="strength">16</set>
+			<set name="dexterity">12</set>
+			<set name="constitution">14</set>
+			<set name="intelligence">2</set>
+			<set name="wisdom">10</set>
+			<set name="charisma">6</set>
+			<set name="type">Beast</set>
+			<set name="size">Large</set>
+			<set name="alignment">unaligned</set>
+			<set name="challenge">2</set>
+			<set name="traits">ID_KP_TOB3_COMPANION_TRAIT_WAKWAK_BLOODTHIRSTY_POUNCE,ID_KP_TOB3_COMPANION_TRAIT_WAKWAK_KEEN_SMELL,ID_KP_TOB3_COMPANION_TRAIT_WAKWAK_PACK_TACTICS</set>
+			<set name="actions">ID_KP_TOB3_COMPANION_ACTION_WAKWAK_MULTIATTACK,ID_KP_TOB3_COMPANION_ACTION_WAKWAK_BEAK,ID_KP_TOB3_COMPANION_ACTION_WAKWAK_TALON,ID_KP_TOB3_COMPANION_ACTION_WAKWAK_WING_SLAP_RECHARGE_5_6</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="13" />
+			<stat name="companion:hp:max" value="45" bonus="base" />
+			<stat name="companion:speed" value="40" bonus="base" />
+			<stat name="companion:speed:fly" value="10" bonus="base" />
+			<stat name="companion:perception:proficiency" value="companion:proficiency" bonus="base" />
+			<grant type="Companion Trait" id="ID_KP_TOB3_COMPANION_TRAIT_WAKWAK_BLOODTHIRSTY_POUNCE" />
+			<grant type="Companion Trait" id="ID_KP_TOB3_COMPANION_TRAIT_WAKWAK_KEEN_SMELL" />
+			<grant type="Companion Trait" id="ID_KP_TOB3_COMPANION_TRAIT_WAKWAK_PACK_TACTICS" />
+		</rules>
+	</element>
+
+	<element name="Bloodthirsty Pounce" type="Companion Trait" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_TRAIT_WAKWAK_BLOODTHIRSTY_POUNCE">
+		<compendium display="false" />
+		<description>
+			<p>If the wakwak moves at least 20 feet straight toward a creature and then hits it with a Talon attack on the same turn, that target must succeed on a DC 13 Strength saving throw or be knocked prone. If the target is prone, the wakwak can make one Beak attack against it as a bonus action, gaining temporary hp equal to half the damage dealt.</p>
+			<p><i>Source: Tome of Beasts 3, p. 388</i></p>
+		</description>
+		<sheet>
+			<description>If the wakwak moves at least 20 feet straight toward a creature and then hits it with a Talon attack on the same turn, that target must succeed on a DC 13 Strength saving throw or be knocked prone. If the target is prone, the wakwak can make one Beak attack against it as a bonus action, gaining temporary hp equal to half the damage dealt.</description>
+		</sheet>
+	</element>
+
+	<element name="Keen Smell" type="Companion Trait" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_TRAIT_WAKWAK_KEEN_SMELL">
+		<compendium display="false" />
+		<description>
+			<p>The wakwak has advantage on Wisdom (Perception) checks that rely on smell.</p>
+			<p><i>Source: Tome of Beasts 3, p. 388</i></p>
+		</description>
+		<sheet>
+			<description>The wakwak has advantage on Wisdom (Perception) checks that rely on smell.</description>
+		</sheet>
+	</element>
+
+	<element name="Pack Tactics" type="Companion Trait" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_TRAIT_WAKWAK_PACK_TACTICS">
+		<compendium display="false" />
+		<description>
+			<p>The wakwak has advantage on attack rolls against a creature if at least one of the wakwak’s allies is within 5 feet of the creature and the ally isn’t incapacitated.</p>
+			<p><i>Source: Tome of Beasts 3, p. 388</i></p>
+		</description>
+		<sheet>
+			<description>The wakwak has advantage on attack rolls against a creature if at least one of the wakwak’s allies is within 5 feet of the creature and the ally isn’t incapacitated.</description>
+		</sheet>
+	</element>
+
+	<element name="Multiattack" type="Companion Action" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_ACTION_WAKWAK_MULTIATTACK">
+		<compendium display="false" />
+		<description>
+			<p>The wakwak makes one Beak attack and one Talon attack.</p>
+			<p><i>Source: Tome of Beasts 3, p. 388</i></p>
+		</description>
+		<sheet>
+			<description>The wakwak makes one Beak attack and one Talon attack.</description>
+		</sheet>
+	</element>
+
+	<element name="Beak" type="Companion Action" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_ACTION_WAKWAK_BEAK">
+		<compendium display="false" />
+		<description>
+			<p>Melee Weapon Attack: +5 to hit, reach 10 ft., one target. Hit: 8 (1d10 + 3) slashing damage.</p>
+			<p><i>Source: Tome of Beasts 3, p. 388</i></p>
+		</description>
+		<sheet>
+			<description>Melee Weapon Attack: +5 to hit, reach 10 ft., one target. Hit: 8 (1d10 + 3) slashing damage.</description>
+		</sheet>
+	</element>
+
+	<element name="Talon" type="Companion Action" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_ACTION_WAKWAK_TALON">
+		<compendium display="false" />
+		<description>
+			<p>Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 7 (1d8 + 3) piercing damage.</p>
+			<p><i>Source: Tome of Beasts 3, p. 388</i></p>
+		</description>
+		<sheet>
+			<description>Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 7 (1d8 + 3) piercing damage.</description>
+		</sheet>
+	</element>
+
+	<element name="Wing Slap (Recharge 5–6)" type="Companion Action" source="Tome of Beasts 3" id="ID_KP_TOB3_COMPANION_ACTION_WAKWAK_WING_SLAP_RECHARGE_5_6">
+		<compendium display="false" />
+		<description>
+			<p>The wakwak slams its sharp-edged wings together in front of itself in a 15-foot cone. Each creature in that area must make a DC 13 Dexterity saving throw. On a failure, a creature takes 10 (3d6) slashing damage and is pushed up to 10 feet away from the wakwak and knocked prone. On a success, a creature takes half the damage and isn’t pushed or knocked prone.</p>
+			<p><i>Source: Tome of Beasts 3, p. 388</i></p>
+		</description>
+		<sheet>
+			<description>The wakwak slams its sharp-edged wings together in front of itself in a 15-foot cone. Each creature in that area must make a DC 13 Dexterity saving throw. On a failure, a creature takes 10 (3d6) slashing damage and is pushed up to 10 feet away from the wakwak and knocked prone. On a success, a creature takes half the damage and isn’t pushed or knocked prone.</description>
+		</sheet>
+	</element>
+</elements>

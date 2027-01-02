@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Vermin Lord</name>
+		<description>Personal-use Aurora content for Grim Hollow: The Player’s Guide (2024 Rules). Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Vermin Lord" type="Archetype" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_RANGER_VERMIN_LORD">
+		<supports>Ranger Subclass</supports>
+		<description>
+			<p class="flavor">They call it an infestation. You call it family.</p>
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_RANGER_VERMIN_LORD_VERMINKIN" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_RANGER_VERMIN_LORD_SWARMING_STRIKES" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_RANGER_VERMIN_LORD_VERMIN_LORD_SPELLS" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_RANGER_VERMIN_LORD_FILTH_AND_FORTITUDE" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_RANGER_VERMIN_LORD_INFECTIOUS_SPREAD" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_RANGER_VERMIN_LORD_STRENGTH_OF_THE_SWARM" />
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 87</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_RANGER_VERMIN_LORD_VERMINKIN" level="3" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_RANGER_VERMIN_LORD_SWARMING_STRIKES" level="3" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_RANGER_VERMIN_LORD_VERMIN_LORD_SPELLS" level="3" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_RANGER_VERMIN_LORD_FILTH_AND_FORTITUDE" level="7" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_RANGER_VERMIN_LORD_INFECTIOUS_SPREAD" level="11" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_RANGER_VERMIN_LORD_STRENGTH_OF_THE_SWARM" level="15" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Verminkin" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_RANGER_VERMIN_LORD_VERMINKIN">
+		<description>
+			<p>You can speak with Tiny Beasts.</p>
+			<p class="indent">As a Magic action, you can expend a spell slot to summon a number of swarms equal to its level for 1 hour, each in a space you can see within 30 feet. They use the Swarm of Vermin stat block. They act during your turn and can move and use Reactions, but otherwise take the Dodge action unless you command them. One Bonus Action commands every swarm. Once per Short or Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 87</i></p>
+		</description>
+		<sheet alt="Verminkin" action="Action" usage="1/Short Rest">
+			<description>Expend a slot to summon that many Swarms of Vermin for 1 hour. A Bonus Action commands them. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<select type="Companion" name="Swarm of Vermin" supports="Grim Hollow Vermin Swarm" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Swarming Strikes" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_RANGER_VERMIN_LORD_SWARMING_STRIKES">
+		<description>
+			<p>As a Bonus Action, you can command all your swarms to take the Attack action, or one swarm to attack twice. You can do this a number of times equal to your Wisdom modifier plus your Proficiency Bonus per Short or Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 88</i></p>
+		</description>
+		<sheet alt="Swarming Strikes" action="Bonus Action" usage="{{swarming strikes:uses}}/Short Rest">
+			<description>All swarms attack, or one attacks twice. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<stat name="swarming strikes:uses" value="wisdom:modifier" bonus="base" />
+			<stat name="swarming strikes:uses" value="proficiency" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Vermin Lord Spells" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_RANGER_VERMIN_LORD_VERMIN_LORD_SPELLS">
+		<description>
+			<p>You always have these spells prepared from the level shown.</p>
+			<table><thead><tr><td>Ranger Level</td><td>Spells</td></tr></thead><tr><td>3</td><td><i>Consumption</i></td></tr><tr><td>5</td><td><i>Animal Messenger</i></td></tr><tr><td>9</td><td><i>Flash Fever</i></td></tr><tr><td>13</td><td><i>Freedom of Movement</i></td></tr><tr><td>17</td><td><i>Contagion</i></td></tr></table>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 88</i></p>
+			<div class="reference"><div element="ID_GHPG24_SPELL_CONSUMPTION" /><div element="ID_WOTC_PHB24_SPELL_ANIMAL_MESSENGER" /><div element="ID_GHPG24_SPELL_FLASH_FEVER" /><div element="ID_WOTC_PHB24_SPELL_FREEDOM_OF_MOVEMENT" /><div element="ID_WOTC_PHB24_SPELL_CONTAGION" /></div>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Spell" id="ID_GHPG24_SPELL_CONSUMPTION" level="3" spellcasting="Ranger" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_ANIMAL_MESSENGER" level="5" spellcasting="Ranger" prepared="true" />
+			<grant type="Spell" id="ID_GHPG24_SPELL_FLASH_FEVER" level="9" spellcasting="Ranger" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_FREEDOM_OF_MOVEMENT" level="13" spellcasting="Ranger" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_CONTAGION" level="17" spellcasting="Ranger" prepared="true" />
+		</rules>
+	</element>
+
+	<element name="Level 7: Filth and Fortitude" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_RANGER_VERMIN_LORD_FILTH_AND_FORTITUDE">
+		<description>
+			<p>You are immune to the Poisoned condition and gain proficiency in Constitution saves.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 88</i></p>
+		</description>
+		<sheet alt="Filth and Fortitude">
+			<description>You are immune to the Poisoned condition. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_SAVINGTHROW_CONSTITUTION" />
+		</rules>
+	</element>
+
+	<element name="Level 11: Infectious Spread" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_RANGER_VERMIN_LORD_INFECTIOUS_SPREAD">
+		<description>
+			<p>When you use Swarming Strikes, each swarm that attacks makes one more attack. Creatures the swarms damage are Poisoned until the start of your next turn.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 88</i></p>
+		</description>
+		<sheet alt="Infectious Spread">
+			<description>Swarming Strikes: +1 attack per swarm, and damaged creatures are Poisoned until your next turn. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 15: Strength of the Swarm" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_RANGER_VERMIN_LORD_STRENGTH_OF_THE_SWARM">
+		<description>
+			<p>When a creature you can see within 10 feet damages you, you can take a Reaction to send the damage to a swarm you control within 5 feet.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 88</i></p>
+		</description>
+		<sheet alt="Strength of the Swarm" action="Reaction">
+			<description>Redirect damage from a creature within 10 ft. to your swarm within 5 ft. [GHPG24]</description>
+		</sheet>
+	</element>
+</elements>

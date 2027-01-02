@@ -1,0 +1,247 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Epic Boon Feats</name>
+		<description>Personal-use Aurora content for Grim Hollow: The Player’s Guide (2024 Rules). Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Boon of the Archlich" type="Feat" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_FEAT_BOON_OF_THE_ARCHLICH">
+		<supports>Epic Boon</supports>
+		<requirements>([character:19],ID_GHPG24_TRANSFORMATION_LICH_STAGE_1)||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Level 19+, Lich Transformation</prerequisite>
+		<description>
+			<p class="flavor">Epic Boon Feat (Prerequisite: Level 19+, Lich Transformation)</p>
+			<p class="indent">You gain the following benefits.</p>
+			<p class="indent"><b><i>Ability Score Increase.</i></b> Raise one ability score of your choice by 1 (maximum 30).</p>
+			<p class="indent"><b><i>Vessel of Vitality.</i></b> After a Long Rest, your Soul Vessel gains a soul and is charged if it wasn’t.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 120</i></p>
+		</description>
+		<sheet>
+			<description>Your Soul Vessel is charged after each Long Rest. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Increase (Boon of the Archlich)" supports="Boon Ability Score Increase" />
+		</rules>
+	</element>
+
+	<element name="Boon of the Ascended Vampire" type="Feat" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_FEAT_BOON_OF_THE_ASCENDED_VAMPIRE">
+		<supports>Epic Boon</supports>
+		<requirements>([character:19],ID_GHPG24_TRANSFORMATION_VAMPIRE_STAGE_1)||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Level 19+, Vampire Transformation</prerequisite>
+		<description>
+			<p class="flavor">Epic Boon Feat (Prerequisite: Level 19+, Vampire Transformation)</p>
+			<p class="indent">You gain the following benefits.</p>
+			<p class="indent"><b><i>Ability Score Increase.</i></b> Raise one ability score of your choice by 1 (maximum 30).</p>
+			<p class="indent"><b><i>Inured to Sunlight.</i></b> Sunlight no longer affects you.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 120</i></p>
+		</description>
+		<sheet>
+			<description>Sunlight no longer affects you. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Increase (Boon of the Ascended Vampire)" supports="Boon Ability Score Increase" />
+		</rules>
+	</element>
+
+	<element name="Boon of the Earthly Tether" type="Feat" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_FEAT_BOON_OF_THE_EARTHLY_TETHER">
+		<supports>Epic Boon</supports>
+		<requirements>([character:19],ID_GHPG24_TRANSFORMATION_SPECTER_STAGE_1)||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Level 19+, Specter Transformation</prerequisite>
+		<description>
+			<p class="flavor">Epic Boon Feat (Prerequisite: Level 19+, Specter Transformation)</p>
+			<p class="indent">You gain the following benefits.</p>
+			<p class="indent"><b><i>Ability Score Increase.</i></b> Raise one ability score of your choice by 1 (maximum 30).</p>
+			<p class="indent"><b><i>Persistent Haunter.</i></b> The Fraying Reality flaw no longer affects you.</p>
+			<p class="indent"><b><i>Divergent Growth.</i></b> You gain another Specter Transformation Boon whose prerequisites you meet.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 120</i></p>
+		</description>
+		<sheet>
+			<description>Ignore the Fraying Reality flaw. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Increase (Boon of the Earthly Tether)" supports="Boon Ability Score Increase" />
+			<select type="Racial Trait" name="Divergent Growth (Specter)" supports="GHPG24 Specter Boon" />
+		</rules>
+	</element>
+
+	<element name="Boon of the Elder Horror" type="Feat" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_FEAT_BOON_OF_THE_ELDER_HORROR">
+		<supports>Epic Boon</supports>
+		<requirements>([character:19],ID_GHPG24_TRANSFORMATION_ABERRANT_HORROR_STAGE_1)||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Level 19+, Aberrant Horror Transformation</prerequisite>
+		<description>
+			<p class="flavor">Epic Boon Feat (Prerequisite: Level 19+, Aberrant Horror Transformation)</p>
+			<p class="indent">You gain the following benefits.</p>
+			<p class="indent"><b><i>Ability Score Increase.</i></b> Raise one ability score of your choice by 1 (maximum 30).</p>
+			<p class="indent"><b><i>Stabilizing Form.</i></b> Once per Long Rest, when you roll 25 or lower for Unstable Form, you can reroll and use the new result.</p>
+			<p class="indent"><b><i>Divergent Growth.</i></b> You gain another Aberrant Horror Transformation Boon whose prerequisites you meet.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 120</i></p>
+		</description>
+		<sheet usage="1/Long Rest">
+			<description>Reroll an Unstable Form result of 25 or lower. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Increase (Boon of the Elder Horror)" supports="Boon Ability Score Increase" />
+			<select type="Racial Trait" name="Divergent Growth (Aberrant Horror)" supports="GHPG24 Aberrant Horror Boon" />
+		</rules>
+	</element>
+
+	<element name="Boon of the Elder Fey" type="Feat" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_FEAT_BOON_OF_THE_ELDER_FEY">
+		<supports>Epic Boon</supports>
+		<requirements>([character:19],ID_GHPG24_TRANSFORMATION_FEY_STAGE_1)||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Level 19+, Fey Transformation</prerequisite>
+		<description>
+			<p class="flavor">Epic Boon Feat (Prerequisite: Level 19+, Fey Transformation)</p>
+			<p class="indent">You gain the following benefits.</p>
+			<p class="indent"><b><i>Ability Score Increase.</i></b> Raise one ability score of your choice by 1 (maximum 30).</p>
+			<p class="indent"><b><i>Fey Bulwark.</i></b> The Weakened Constitution flaw no longer affects you.</p>
+			<p class="indent"><b><i>Divergent Growth.</i></b> You gain another Fey Transformation Boon whose prerequisites you meet.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 120</i></p>
+		</description>
+		<sheet>
+			<description>Ignore the Weakened Constitution flaw. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Increase (Boon of the Elder Fey)" supports="Boon Ability Score Increase" />
+			<select type="Racial Trait" name="Divergent Growth (Fey)" supports="GHPG24 Fey Boon" />
+		</rules>
+	</element>
+
+	<element name="Boon of the Elder Fiend" type="Feat" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_FEAT_BOON_OF_THE_ELDER_FIEND">
+		<supports>Epic Boon</supports>
+		<requirements>([character:19],ID_GHPG24_TRANSFORMATION_FIEND_STAGE_1)||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Level 19+, Fiend Transformation</prerequisite>
+		<description>
+			<p class="flavor">Epic Boon Feat (Prerequisite: Level 19+, Fiend Transformation)</p>
+			<p class="indent">You gain the following benefits.</p>
+			<p class="indent"><b><i>Ability Score Increase.</i></b> Raise one ability score of your choice by 1 (maximum 30).</p>
+			<p class="indent"><b><i>Free Agent.</i></b> The Pull of the Netherworld flaw no longer affects you.</p>
+			<p class="indent"><b><i>Divergent Growth.</i></b> You gain another Fiend Transformation Boon whose prerequisites you meet.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 120</i></p>
+		</description>
+		<sheet>
+			<description>Ignore the Pull of the Netherworld flaw. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Increase (Boon of the Elder Fiend)" supports="Boon Ability Score Increase" />
+			<select type="Racial Trait" name="Divergent Growth (Fiend)" supports="GHPG24 Fiend Boon" />
+		</rules>
+	</element>
+
+	<element name="Boon of the Elemental Temperance" type="Feat" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_FEAT_BOON_OF_THE_ELEMENTAL_TEMPERANCE">
+		<supports>Epic Boon</supports>
+		<requirements>([character:19],ID_GHPG24_TRANSFORMATION_PRIMORDIAL_STAGE_1)||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Level 19+, Primordial Transformation</prerequisite>
+		<description>
+			<p class="flavor">Epic Boon Feat (Prerequisite: Level 19+, Primordial Transformation)</p>
+			<p class="indent">You gain the following benefits.</p>
+			<p class="indent"><b><i>Ability Score Increase.</i></b> Raise one ability score of your choice by 1 (maximum 30).</p>
+			<p class="indent"><b><i>Controlled Chaos.</i></b> The Primordial Chaos flaw no longer affects you.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 120</i></p>
+		</description>
+		<sheet>
+			<description>Ignore the Primordial Chaos flaw. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Increase (Boon of the Elemental Temperance)" supports="Boon Ability Score Increase" />
+		</rules>
+	</element>
+
+	<element name="Boon of the High Seraph" type="Feat" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_FEAT_BOON_OF_THE_HIGH_SERAPH">
+		<supports>Epic Boon</supports>
+		<requirements>([character:19],ID_GHPG24_TRANSFORMATION_SERAPH_STAGE_1)||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Level 19+, Seraph Transformation</prerequisite>
+		<description>
+			<p class="flavor">Epic Boon Feat (Prerequisite: Level 19+, Seraph Transformation)</p>
+			<p class="indent">You gain the following benefits.</p>
+			<p class="indent"><b><i>Ability Score Increase.</i></b> Raise one ability score of your choice by 1 (maximum 30).</p>
+			<p class="indent"><b><i>Absolution.</i></b> The Seraph Corruption flaw no longer affects you.</p>
+			<p class="indent"><b><i>Divergent Growth.</i></b> You gain another Seraph Transformation Boon whose prerequisites you meet.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 120</i></p>
+		</description>
+		<sheet>
+			<description>Ignore the Seraph Corruption flaw. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Increase (Boon of the High Seraph)" supports="Boon Ability Score Increase" />
+			<select type="Racial Trait" name="Divergent Growth (Seraph)" supports="GHPG24 Seraph Boon" />
+		</rules>
+	</element>
+
+	<element name="Boon of Shadowsteel Mastery" type="Feat" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_FEAT_BOON_OF_SHADOWSTEEL_MASTERY">
+		<supports>Epic Boon</supports>
+		<requirements>([character:19],ID_GHPG24_TRANSFORMATION_SHADOWSTEEL_GHOUL_STAGE_1)||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Level 19+, Shadowsteel Ghoul Transformation</prerequisite>
+		<description>
+			<p class="flavor">Epic Boon Feat (Prerequisite: Level 19+, Shadowsteel Ghoul Transformation)</p>
+			<p class="indent">You gain the following benefits.</p>
+			<p class="indent"><b><i>Ability Score Increase.</i></b> Raise one ability score of your choice by 1 (maximum 30).</p>
+			<p class="indent"><b><i>Strange Bedfellows.</i></b> The Friendless flaw no longer affects you.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 121</i></p>
+		</description>
+		<sheet>
+			<description>Ignore the Friendless flaw. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Increase (Boon of Shadowsteel Mastery)" supports="Boon Ability Score Increase" />
+		</rules>
+	</element>
+
+	<element name="Boon of the Wilds" type="Feat" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_FEAT_BOON_OF_THE_WILDS">
+		<supports>Epic Boon</supports>
+		<requirements>([character:19],ID_GHPG24_TRANSFORMATION_LYCANTHROPE_STAGE_1)||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Level 19+, Lycanthrope Transformation</prerequisite>
+		<description>
+			<p class="flavor">Epic Boon Feat (Prerequisite: Level 19+, Lycanthrope Transformation)</p>
+			<p class="indent">You gain the following benefits.</p>
+			<p class="indent"><b><i>Ability Score Increase.</i></b> Raise one ability score of your choice by 1 (maximum 30).</p>
+			<p class="indent"><b><i>Apex Predator.</i></b> Entering your hybrid form gives you 25 Temporary Hit Points. At the end of each of your turns in it, you gain 10 if you have none. While you have none in it, you have Advantage on attack rolls.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 121</i></p>
+		</description>
+		<sheet>
+			<description>Hybrid form: 25 Temporary HP on entering, 10 at the end of each turn if you have none, and Advantage on attacks while you have none. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Increase (Boon of the Wilds)" supports="Boon Ability Score Increase" />
+		</rules>
+	</element>
+
+	<element name="Boon of Magic Resistance" type="Feat" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_FEAT_BOON_OF_MAGIC_RESISTANCE">
+		<supports>Epic Boon</supports>
+		<requirements>[character:19]||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Level 19+</prerequisite>
+		<description>
+			<p class="flavor">Epic Boon Feat (Prerequisite: Level 19+)</p>
+			<p class="indent">You gain the following benefits.</p>
+			<p class="indent"><b><i>Ability Score Increase.</i></b> Raise Intelligence or Wisdom by 1 (maximum 30).</p>
+			<p class="indent"><b><i>Heroic Resistance.</i></b> Once per Short or Long Rest, you can succeed on a save you failed.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 121</i></p>
+		</description>
+		<sheet usage="1/Short Rest">
+			<description>Succeed on a save you failed. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Increase (Boon of Magic Resistance)" supports="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_INTELLIGENCE|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_WISDOM" />
+		</rules>
+	</element>
+
+	<element name="Boon of Perfect Flight" type="Feat" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_FEAT_BOON_OF_PERFECT_FLIGHT">
+		<supports>Epic Boon</supports>
+		<requirements>[character:19]||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Level 19+</prerequisite>
+		<description>
+			<p class="flavor">Epic Boon Feat (Prerequisite: Level 19+)</p>
+			<p class="indent">You gain the following benefits.</p>
+			<p class="indent"><b><i>Ability Score Increase.</i></b> Raise Strength or Dexterity by 1 (maximum 30).</p>
+			<p class="indent"><b><i>Flying.</i></b> You have a Fly Speed of 40 feet and can hover.</p>
+			<p class="indent"><b><i>Graceful Fall.</i></b> When you fall more than 5 feet, you descend 60 feet per round until you land.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 121</i></p>
+		</description>
+		<sheet>
+			<description>Fly Speed 40 ft. (hover). You fall at 60 ft. per round. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Increase (Boon of Perfect Flight)" supports="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_STRENGTH|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_DEXTERITY" />
+			<stat name="innate speed:fly" value="40" bonus="base" />
+		</rules>
+	</element>
+</elements>

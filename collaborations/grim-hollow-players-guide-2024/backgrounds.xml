@@ -1,0 +1,607 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Backgrounds</name>
+		<description>Personal-use Aurora content for Grim Hollow: The Player’s Guide (2024 Rules). Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Agent of the Augustine" type="Background" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_BACKGROUND_AGENT_OF_THE_AUGUSTINE">
+		<description>
+			<p><b><i>Ability Scores:</i></b> Intelligence, Wisdom, Charisma</p>
+			<p class="indent"><b><i>Feat:</i></b> Insightful Collector</p>
+			<p class="indent"><b><i>Skill Proficiencies:</i></b> History and Persuasion</p>
+			<p class="indent"><b><i>Tool Proficiency:</i></b> Forgery Kit</p>
+			<p class="indent"><b><i>Equipment:</i></b> Choose A or B: (A) Forgery Kit, Book (history), Magnifying Glass, Parchment (10 sheets), Robe, and 8 GP; or (B) 50 GP</p>
+			<p class="indent">You solved problems for the Augustine Trading Company, some of them legal.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 107</i></p>
+			<div class="reference"><div element="ID_GHPG24_FEAT_INSIGHTFUL_COLLECTOR" /></div>
+		</description>
+		<setters>
+			<set name="short">Intelligence, Wisdom, Charisma, Insightful Collector Feat, History and Persuasion Skills, and Forgery Kit</set>
+		</setters>
+		<rules>
+			<grant type="Ability Score Improvement" id="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_COMBINATION_INT_WIS_CHA" />
+			<grant type="Feat" id="ID_GHPG24_FEAT_INSIGHTFUL_COLLECTOR" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_HISTORY" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_PERSUASION" />
+			<grant type="Grants" id="ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_TOOL_PROFICIENCY_FORGERY_KIT" />
+		</rules>
+	</element>
+
+	<element name="Antiquarian" type="Background" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_BACKGROUND_ANTIQUARIAN">
+		<description>
+			<p><b><i>Ability Scores:</i></b> Dexterity, Constitution, Intelligence</p>
+			<p class="indent"><b><i>Feat:</i></b> Skilled</p>
+			<p class="indent"><b><i>Skill Proficiencies:</i></b> Arcana and History</p>
+			<p class="indent"><b><i>Tool Proficiency:</i></b> Tinker’s Tools</p>
+			<p class="indent"><b><i>Equipment:</i></b> Choose A or B: (A) Dagger, Tinker’s Tools, Ancient Maps, Parchment (10 sheets), Robe, and 8 GP; or (B) 50 GP</p>
+			<p class="indent">You hunt relics and old texts, for your own shelves or a patron’s.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 107</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_FEAT_SKILLED" /></div>
+		</description>
+		<setters>
+			<set name="short">Dexterity, Constitution, Intelligence, Skilled Feat, Arcana and History Skills, and Tinker’s Tools</set>
+		</setters>
+		<rules>
+			<grant type="Ability Score Improvement" id="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_COMBINATION_DEX_CON_INT" />
+			<grant type="Feat" id="ID_WOTC_PHB24_FEAT_SKILLED" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_ARCANA" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_HISTORY" />
+			<grant type="Grants" id="ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_TOOL_PROFICIENCY_TINKERS_TOOLS" />
+		</rules>
+	</element>
+
+	<element name="Beast Hunter" type="Background" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_BACKGROUND_BEAST_HUNTER">
+		<description>
+			<p><b><i>Ability Scores:</i></b> Strength, Dexterity, Intelligence</p>
+			<p class="indent"><b><i>Feat:</i></b> Blood Hound</p>
+			<p class="indent"><b><i>Skill Proficiencies:</i></b> Animal Handling and Survival</p>
+			<p class="indent"><b><i>Tool Proficiency:</i></b> Leatherworker’s Tools</p>
+			<p class="indent"><b><i>Equipment:</i></b> Choose A or B: (A) Dagger, Spear, Leatherworker’s Tools, Hunting Trap, Traveler’s Clothes, and 5 GP; or (B) 50 GP</p>
+			<p class="indent">You hunted dangerous beasts for meat, furs, and the safety of others.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 107</i></p>
+			<div class="reference"><div element="ID_GHPG24_FEAT_BLOOD_HOUND" /></div>
+		</description>
+		<setters>
+			<set name="short">Strength, Dexterity, Intelligence, Blood Hound Feat, Animal Handling and Survival Skills, and Leatherworker’s Tools</set>
+		</setters>
+		<rules>
+			<grant type="Ability Score Improvement" id="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_COMBINATION_STR_DEX_INT" />
+			<grant type="Feat" id="ID_GHPG24_FEAT_BLOOD_HOUND" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_ANIMALHANDLING" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_SURVIVAL" />
+			<grant type="Grants" id="ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_TOOL_PROFICIENCY_LEATHERWORKERS_TOOLS" />
+		</rules>
+	</element>
+
+	<element name="Beggar" type="Background" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_BACKGROUND_BEGGAR">
+		<description>
+			<p><b><i>Ability Scores:</i></b> Strength, Dexterity, Wisdom</p>
+			<p class="indent"><b><i>Feat:</i></b> Survivor</p>
+			<p class="indent"><b><i>Skill Proficiencies:</i></b> Insight and Persuasion</p>
+			<p class="indent"><b><i>Tool Proficiency:</i></b> Disguise Kit</p>
+			<p class="indent"><b><i>Equipment:</i></b> Choose A or B: (A) Dagger, Disguise Kit, Robe, and 12 GP; or (B) 50 GP</p>
+			<p class="indent">You lived on other people’s coppers, and saw everything they thought you didn’t.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 107</i></p>
+			<div class="reference"><div element="ID_GHPG24_FEAT_SURVIVOR" /></div>
+		</description>
+		<setters>
+			<set name="short">Strength, Dexterity, Wisdom, Survivor Feat, Insight and Persuasion Skills, and Disguise Kit</set>
+		</setters>
+		<rules>
+			<grant type="Ability Score Improvement" id="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_COMBINATION_STR_DEX_WIS" />
+			<grant type="Feat" id="ID_GHPG24_FEAT_SURVIVOR" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_INSIGHT" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_PERSUASION" />
+			<grant type="Grants" id="ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_TOOL_PROFICIENCY_DISGUISE_KIT" />
+		</rules>
+	</element>
+
+	<element name="Chapter Knight" type="Background" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_BACKGROUND_CHAPTER_KNIGHT">
+		<description>
+			<p><b><i>Ability Scores:</i></b> Strength, Wisdom, Charisma</p>
+			<p class="indent"><b><i>Feat:</i></b> Savage Attacker</p>
+			<p class="indent"><b><i>Skill Proficiencies:</i></b> Animal Handling and Athletics</p>
+			<p class="indent"><b><i>Tool Proficiency:</i></b> one kind of Musical Instrument</p>
+			<p class="indent"><b><i>Equipment:</i></b> Choose A or B: (A) Dagger, Shield, Musical Instrument (same as above), Traveler’s Clothes, and 6 GP; or (B) 50 GP</p>
+			<p class="indent">You are a knight or squire of Charneault, sworn to your chapter’s virtues.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 108</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_FEAT_SAVAGE_ATTACKER" /></div>
+		</description>
+		<setters>
+			<set name="short">Strength, Wisdom, Charisma, Savage Attacker Feat, Animal Handling and Athletics Skills, and one kind of Musical Instrument</set>
+		</setters>
+		<rules>
+			<grant type="Ability Score Improvement" id="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_COMBINATION_STR_WIS_CHA" />
+			<grant type="Feat" id="ID_WOTC_PHB24_FEAT_SAVAGE_ATTACKER" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_ANIMALHANDLING" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_ATHLETICS" />
+			<grant type="Grants" id="ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<select type="Proficiency" name="Musical Instrument (Chapter Knight)" supports="Musical Instrument" />
+		</rules>
+	</element>
+
+	<element name="Courtier" type="Background" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_BACKGROUND_COURTIER">
+		<description>
+			<p><b><i>Ability Scores:</i></b> Intelligence, Wisdom, Charisma</p>
+			<p class="indent"><b><i>Feat:</i></b> Skilled</p>
+			<p class="indent"><b><i>Skill Proficiencies:</i></b> Insight and Persuasion</p>
+			<p class="indent"><b><i>Tool Proficiency:</i></b> Musical Instrument or Artisan’s Tools</p>
+			<p class="indent"><b><i>Equipment:</i></b> Choose A or B: (A) Musical Instrument or Artisan’s Tools (same as above), Family Heirloom, Fine Clothes, and 15 GP; or (B) 50 GP</p>
+			<p class="indent">You know how courts work, and how quickly they stop working for you.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 108</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_FEAT_SKILLED" /></div>
+		</description>
+		<setters>
+			<set name="short">Intelligence, Wisdom, Charisma, Skilled Feat, Insight and Persuasion Skills, and Musical Instrument or Artisan’s Tools</set>
+		</setters>
+		<rules>
+			<grant type="Ability Score Improvement" id="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_COMBINATION_INT_WIS_CHA" />
+			<grant type="Feat" id="ID_WOTC_PHB24_FEAT_SKILLED" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_INSIGHT" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_PERSUASION" />
+			<grant type="Grants" id="ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<select type="Proficiency" name="Musical Instrument or Artisan’s Tools (Courtier)" supports="Musical Instrument||Artisan tools" />
+		</rules>
+	</element>
+
+	<element name="Disgraced Raider" type="Background" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_BACKGROUND_DISGRACED_RAIDER">
+		<description>
+			<p><b><i>Ability Scores:</i></b> Strength, Constitution, Wisdom</p>
+			<p class="indent"><b><i>Feat:</i></b> Savage Attacker</p>
+			<p class="indent"><b><i>Skill Proficiencies:</i></b> Athletics and Nature</p>
+			<p class="indent"><b><i>Tool Proficiency:</i></b> Navigator’s Tools</p>
+			<p class="indent"><b><i>Equipment:</i></b> Choose A or B: (A) Spear, Navigator’s Tools, Dilapidated Rowboat, Traveler’s Clothes, and 8 GP; or (B) 50 GP</p>
+			<p class="indent">You raided with a Valikan clan until it cast you out.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 108</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_FEAT_SAVAGE_ATTACKER" /></div>
+		</description>
+		<setters>
+			<set name="short">Strength, Constitution, Wisdom, Savage Attacker Feat, Athletics and Nature Skills, and Navigator’s Tools</set>
+		</setters>
+		<rules>
+			<grant type="Ability Score Improvement" id="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_COMBINATION_STR_CON_WIS" />
+			<grant type="Feat" id="ID_WOTC_PHB24_FEAT_SAVAGE_ATTACKER" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_ATHLETICS" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_NATURE" />
+			<grant type="Grants" id="ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_TOOL_PROFICIENCY_NAVIGATORS_TOOLS" />
+		</rules>
+	</element>
+
+	<element name="Envoy" type="Background" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_BACKGROUND_ENVOY">
+		<description>
+			<p><b><i>Ability Scores:</i></b> Strength, Constitution, Charisma</p>
+			<p class="indent"><b><i>Feat:</i></b> Skilled</p>
+			<p class="indent"><b><i>Skill Proficiencies:</i></b> Insight and Persuasion</p>
+			<p class="indent"><b><i>Tool Proficiency:</i></b> Calligrapher’s Supplies</p>
+			<p class="indent"><b><i>Equipment:</i></b> Choose A or B: (A) Dagger, Calligrapher’s Supplies, Diplomatic Papers, Fine Clothes, Signet Ring, and 10 GP; or (B) 50 GP</p>
+			<p class="indent">You travel and bargain on behalf of a government or another power.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 108</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_FEAT_SKILLED" /></div>
+		</description>
+		<setters>
+			<set name="short">Strength, Constitution, Charisma, Skilled Feat, Insight and Persuasion Skills, and Calligrapher’s Supplies</set>
+		</setters>
+		<rules>
+			<grant type="Ability Score Improvement" id="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_COMBINATION_STR_CON_CHA" />
+			<grant type="Feat" id="ID_WOTC_PHB24_FEAT_SKILLED" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_INSIGHT" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_PERSUASION" />
+			<grant type="Grants" id="ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_TOOL_PROFICIENCY_CALLIGRAPHERS_SUPPLIES" />
+		</rules>
+	</element>
+
+	<element name="Executioner" type="Background" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_BACKGROUND_EXECUTIONER">
+		<description>
+			<p><b><i>Ability Scores:</i></b> Strength, Constitution, Intelligence</p>
+			<p class="indent"><b><i>Feat:</i></b> Deathbound</p>
+			<p class="indent"><b><i>Skill Proficiencies:</i></b> Athletics and Medicine</p>
+			<p class="indent"><b><i>Tool Proficiency:</i></b> Smith’s Tools</p>
+			<p class="indent"><b><i>Equipment:</i></b> Choose A or B: (A) Dagger, Smith’s Tools, Someone Else’s Journal, Traveler’s Clothes, and 10 GP; or (B) 50 GP</p>
+			<p class="indent">You ended lives for a living, with the proper paperwork.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 109</i></p>
+			<div class="reference"><div element="ID_GHPG24_FEAT_DEATHBOUND" /></div>
+		</description>
+		<setters>
+			<set name="short">Strength, Constitution, Intelligence, Deathbound Feat, Athletics and Medicine Skills, and Smith’s Tools</set>
+		</setters>
+		<rules>
+			<grant type="Ability Score Improvement" id="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_COMBINATION_STR_CON_INT" />
+			<grant type="Feat" id="ID_GHPG24_FEAT_DEATHBOUND" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_ATHLETICS" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_MEDICINE" />
+			<grant type="Grants" id="ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_TOOL_PROFICIENCY_SMITHS_TOOLS" />
+		</rules>
+	</element>
+
+	<element name="Explorer" type="Background" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_BACKGROUND_EXPLORER">
+		<description>
+			<p><b><i>Ability Scores:</i></b> Strength, Constitution, Wisdom</p>
+			<p class="indent"><b><i>Feat:</i></b> Alert</p>
+			<p class="indent"><b><i>Skill Proficiencies:</i></b> Athletics and Survival</p>
+			<p class="indent"><b><i>Tool Proficiency:</i></b> Navigator’s Tools</p>
+			<p class="indent"><b><i>Equipment:</i></b> Choose A or B: (A) Dagger, Navigator’s Tools, Maps, Traveler’s Clothes, and 8 GP; or (B) 50 GP</p>
+			<p class="indent">You go where the map stops, by choice or by commission.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 109</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_FEAT_ALERT" /></div>
+		</description>
+		<setters>
+			<set name="short">Strength, Constitution, Wisdom, Alert Feat, Athletics and Survival Skills, and Navigator’s Tools</set>
+		</setters>
+		<rules>
+			<grant type="Ability Score Improvement" id="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_COMBINATION_STR_CON_WIS" />
+			<grant type="Feat" id="ID_WOTC_PHB24_FEAT_ALERT" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_ATHLETICS" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_SURVIVAL" />
+			<grant type="Grants" id="ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_TOOL_PROFICIENCY_NAVIGATORS_TOOLS" />
+		</rules>
+	</element>
+
+	<element name="Exterminator" type="Background" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_BACKGROUND_EXTERMINATOR">
+		<description>
+			<p><b><i>Ability Scores:</i></b> Dexterity, Constitution, Intelligence</p>
+			<p class="indent"><b><i>Feat:</i></b> Magic Initiate (Druid)</p>
+			<p class="indent"><b><i>Skill Proficiencies:</i></b> Animal Handling and Medicine</p>
+			<p class="indent"><b><i>Tool Proficiency:</i></b> Poisoner’s Kit</p>
+			<p class="indent"><b><i>Equipment:</i></b> Choose A or B: (A) Dagger, Poisoner’s Kit, Hunting Trap, Traveler’s Clothes, and 8 GP; or (B) 50 GP</p>
+			<p class="indent">You removed vermin for coin, whether or not you brought them first.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 109</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_FEAT_MAGIC_INITIATE_DRUID" /></div>
+		</description>
+		<setters>
+			<set name="short">Dexterity, Constitution, Intelligence, Magic Initiate (Druid) Feat, Animal Handling and Medicine Skills, and Poisoner’s Kit</set>
+		</setters>
+		<rules>
+			<grant type="Ability Score Improvement" id="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_COMBINATION_DEX_CON_INT" />
+			<grant type="Feat" id="ID_WOTC_PHB24_FEAT_MAGIC_INITIATE_DRUID" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_ANIMALHANDLING" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_MEDICINE" />
+			<grant type="Grants" id="ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_TOOL_PROFICIENCY_POISONERS_KIT" />
+		</rules>
+	</element>
+
+	<element name="Fey-Blessed" type="Background" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_BACKGROUND_FEY_BLESSED">
+		<description>
+			<p><b><i>Ability Scores:</i></b> Dexterity, Constitution, Charisma</p>
+			<p class="indent"><b><i>Feat:</i></b> Magic Initiate (Wizard)</p>
+			<p class="indent"><b><i>Skill Proficiencies:</i></b> Arcana and Performance</p>
+			<p class="indent"><b><i>Tool Proficiency:</i></b> one kind of Musical Instrument</p>
+			<p class="indent"><b><i>Equipment:</i></b> Choose A or B: (A) Dagger, Musical Instrument (same as above), Traveler’s Clothes, and 8 GP; or (B) 50 GP</p>
+			<p class="indent">The faerie folk like you. So far.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 109</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_FEAT_MAGIC_INITIATE_WIZARD" /></div>
+		</description>
+		<setters>
+			<set name="short">Dexterity, Constitution, Charisma, Magic Initiate (Wizard) Feat, Arcana and Performance Skills, and one kind of Musical Instrument</set>
+		</setters>
+		<rules>
+			<grant type="Ability Score Improvement" id="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_COMBINATION_DEX_CON_CHA" />
+			<grant type="Feat" id="ID_WOTC_PHB24_FEAT_MAGIC_INITIATE_WIZARD" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_ARCANA" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_PERFORMANCE" />
+			<grant type="Grants" id="ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<select type="Proficiency" name="Musical Instrument (Fey-Blessed)" supports="Musical Instrument" />
+		</rules>
+	</element>
+
+	<element name="Free Swords Mercenary" type="Background" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_BACKGROUND_FREE_SWORDS_MERCENARY">
+		<description>
+			<p><b><i>Ability Scores:</i></b> Strength, Dexterity, Constitution</p>
+			<p class="indent"><b><i>Feat:</i></b> Free Sword Mercenary’s Will</p>
+			<p class="indent"><b><i>Skill Proficiencies:</i></b> Acrobatics and Athletics</p>
+			<p class="indent"><b><i>Tool Proficiency:</i></b> one kind of Gaming Set</p>
+			<p class="indent"><b><i>Equipment:</i></b> Choose A or B: (A) Dagger, Spear, Gaming Set (same as above), Robe, and 10 GP; or (B) 50 GP</p>
+			<p class="indent">The Company of Free Swords is your family, and violence is the family business.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 110</i></p>
+			<div class="reference"><div element="ID_GHPG24_FEAT_FREE_SWORD_MERCENARYS_WILL" /></div>
+		</description>
+		<setters>
+			<set name="short">Strength, Dexterity, Constitution, Free Sword Mercenary’s Will Feat, Acrobatics and Athletics Skills, and one kind of Gaming Set</set>
+		</setters>
+		<rules>
+			<grant type="Ability Score Improvement" id="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_COMBINATION_STR_DEX_CON" />
+			<grant type="Feat" id="ID_GHPG24_FEAT_FREE_SWORD_MERCENARYS_WILL" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_ACROBATICS" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_ATHLETICS" />
+			<grant type="Grants" id="ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<select type="Proficiency" name="Gaming Set (Free Swords Mercenary)" supports="Gaming Set" />
+		</rules>
+	</element>
+
+	<element name="Heretic" type="Background" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_BACKGROUND_HERETIC">
+		<description>
+			<p><b><i>Ability Scores:</i></b> Strength, Dexterity, Wisdom</p>
+			<p class="indent"><b><i>Feat:</i></b> Magic Initiate (Cleric)</p>
+			<p class="indent"><b><i>Skill Proficiencies:</i></b> Deception and Religion</p>
+			<p class="indent"><b><i>Tool Proficiency:</i></b> Disguise Kit</p>
+			<p class="indent"><b><i>Equipment:</i></b> Choose A or B: (A) Disguise Kit, Heretical Text, Holy Symbol, Traveler’s Clothes, and 10 GP; or (B) 50 GP</p>
+			<p class="indent">You rejected your region’s faith, and said so out loud.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 110</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_FEAT_MAGIC_INITIATE_CLERIC" /></div>
+		</description>
+		<setters>
+			<set name="short">Strength, Dexterity, Wisdom, Magic Initiate (Cleric) Feat, Deception and Religion Skills, and Disguise Kit</set>
+		</setters>
+		<rules>
+			<grant type="Ability Score Improvement" id="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_COMBINATION_STR_DEX_WIS" />
+			<grant type="Feat" id="ID_WOTC_PHB24_FEAT_MAGIC_INITIATE_CLERIC" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_DECEPTION" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_RELIGION" />
+			<grant type="Grants" id="ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_TOOL_PROFICIENCY_DISGUISE_KIT" />
+		</rules>
+	</element>
+
+	<element name="Inquisitor of the Faithful" type="Background" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_BACKGROUND_INQUISITOR_OF_THE_FAITHFUL">
+		<description>
+			<p><b><i>Ability Scores:</i></b> Strength, Wisdom, Charisma</p>
+			<p class="indent"><b><i>Feat:</i></b> Convincing Inquisitor</p>
+			<p class="indent"><b><i>Skill Proficiencies:</i></b> Intimidation and Religion</p>
+			<p class="indent"><b><i>Tool Proficiency:</i></b> Healer’s Kit</p>
+			<p class="indent"><b><i>Equipment:</i></b> Choose A or B: (A) Club, Navigator’s Tools, Book Containing Holy Rites, Holy Symbol, Interrogator’s Tools, Manacles, Traveler’s Clothes, and 10 GP; or (B) 50 GP</p>
+			<p class="indent">You hunt heretics and cultists for the Watchers of the Faithful. (The rules have no proficiency for a Healer’s Kit, so nothing is added for it. Ask your GM for another tool.)</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 111</i></p>
+			<div class="reference"><div element="ID_GHPG24_FEAT_CONVINCING_INQUISITOR" /></div>
+		</description>
+		<setters>
+			<set name="short">Strength, Wisdom, Charisma, Convincing Inquisitor Feat, Intimidation and Religion Skills, and Healer’s Kit</set>
+		</setters>
+		<rules>
+			<grant type="Ability Score Improvement" id="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_COMBINATION_STR_WIS_CHA" />
+			<grant type="Feat" id="ID_GHPG24_FEAT_CONVINCING_INQUISITOR" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_INTIMIDATION" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_RELIGION" />
+			<grant type="Grants" id="ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<!-- -->
+		</rules>
+	</element>
+
+	<element name="Lapsed Inquisitor" type="Background" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_BACKGROUND_LAPSED_INQUISITOR">
+		<description>
+			<p><b><i>Ability Scores:</i></b> Strength, Wisdom, Charisma</p>
+			<p class="indent"><b><i>Feat:</i></b> Convincing Inquisitor</p>
+			<p class="indent"><b><i>Skill Proficiencies:</i></b> Persuasion and Religion</p>
+			<p class="indent"><b><i>Tool Proficiency:</i></b> Navigator’s Tools</p>
+			<p class="indent"><b><i>Equipment:</i></b> Choose A or B: (A) Club, Navigator’s Tools, Disguise Kit, Traveler’s Clothes, and 8 GP; or (B) 50 GP</p>
+			<p class="indent">You left the Arcanist Inquisition, and it noticed.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 111</i></p>
+			<div class="reference"><div element="ID_GHPG24_FEAT_CONVINCING_INQUISITOR" /></div>
+		</description>
+		<setters>
+			<set name="short">Strength, Wisdom, Charisma, Convincing Inquisitor Feat, Persuasion and Religion Skills, and Navigator’s Tools</set>
+		</setters>
+		<rules>
+			<grant type="Ability Score Improvement" id="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_COMBINATION_STR_WIS_CHA" />
+			<grant type="Feat" id="ID_GHPG24_FEAT_CONVINCING_INQUISITOR" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_PERSUASION" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_RELIGION" />
+			<grant type="Grants" id="ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_TOOL_PROFICIENCY_NAVIGATORS_TOOLS" />
+		</rules>
+	</element>
+
+	<element name="One of the Taken" type="Background" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_BACKGROUND_ONE_OF_THE_TAKEN">
+		<description>
+			<p><b><i>Ability Scores:</i></b> Dexterity, Wisdom, Charisma</p>
+			<p class="indent"><b><i>Feat:</i></b> Magic Initiate (Druid)</p>
+			<p class="indent"><b><i>Skill Proficiencies:</i></b> Arcana and Nature</p>
+			<p class="indent"><b><i>Tool Proficiency:</i></b> Woodcarver’s Tools</p>
+			<p class="indent"><b><i>Equipment:</i></b> Choose A or B: (A) Woodcarver’s Tools, Herbalism Kit, Traveler’s Clothes, and 8 GP; or (B) 50 GP</p>
+			<p class="indent">You vanished as a child, and came back with no memory of where you were.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 111</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_FEAT_MAGIC_INITIATE_DRUID" /></div>
+		</description>
+		<setters>
+			<set name="short">Dexterity, Wisdom, Charisma, Magic Initiate (Druid) Feat, Arcana and Nature Skills, and Woodcarver’s Tools</set>
+		</setters>
+		<rules>
+			<grant type="Ability Score Improvement" id="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_COMBINATION_DEX_WIS_CHA" />
+			<grant type="Feat" id="ID_WOTC_PHB24_FEAT_MAGIC_INITIATE_DRUID" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_ARCANA" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_NATURE" />
+			<grant type="Grants" id="ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_TOOL_PROFICIENCY_WOODCARVERS_TOOLS" />
+		</rules>
+	</element>
+
+	<element name="Physician" type="Background" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_BACKGROUND_PHYSICIAN">
+		<description>
+			<p><b><i>Ability Scores:</i></b> Dexterity, Intelligence, Wisdom</p>
+			<p class="indent"><b><i>Feat:</i></b> Triage Expert</p>
+			<p class="indent"><b><i>Skill Proficiencies:</i></b> Medicine and Nature</p>
+			<p class="indent"><b><i>Tool Proficiency:</i></b> Herbalism Kit</p>
+			<p class="indent"><b><i>Equipment:</i></b> Choose A or B: (A) Dagger (scalpel), Healer’s Kit, Herbalism Kit, Bandages, Book of Remedies, Jar of Leeches, Robe, and 10 GP; or (B) 50 GP</p>
+			<p class="indent">You treat the sick, by the latest science or by your best guess.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 111</i></p>
+			<div class="reference"><div element="ID_GHPG24_FEAT_TRIAGE_EXPERT" /></div>
+		</description>
+		<setters>
+			<set name="short">Dexterity, Intelligence, Wisdom, Triage Expert Feat, Medicine and Nature Skills, and Herbalism Kit</set>
+		</setters>
+		<rules>
+			<grant type="Ability Score Improvement" id="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_COMBINATION_DEX_INT_WIS" />
+			<grant type="Feat" id="ID_GHPG24_FEAT_TRIAGE_EXPERT" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_MEDICINE" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_NATURE" />
+			<grant type="Grants" id="ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_TOOL_PROFICIENCY_HERBALISM_KIT" />
+		</rules>
+	</element>
+
+	<element name="Pioneer" type="Background" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_BACKGROUND_PIONEER">
+		<description>
+			<p><b><i>Ability Scores:</i></b> Strength, Constitution, Wisdom</p>
+			<p class="indent"><b><i>Feat:</i></b> Survivor</p>
+			<p class="indent"><b><i>Skill Proficiencies:</i></b> Athletics and Survival</p>
+			<p class="indent"><b><i>Tool Proficiency:</i></b> Carpenter’s or Mason’s Tools</p>
+			<p class="indent"><b><i>Equipment:</i></b> Choose A or B: (A) Dagger, Carpenter’s or Mason’s Tools (same as above), Mule and Cart, Traveler’s Clothes, and 8 GP; or (B) 50 GP</p>
+			<p class="indent">You built villages where there were none, then moved on.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 112</i></p>
+			<div class="reference"><div element="ID_GHPG24_FEAT_SURVIVOR" /></div>
+		</description>
+		<setters>
+			<set name="short">Strength, Constitution, Wisdom, Survivor Feat, Athletics and Survival Skills, and Carpenter’s or Mason’s Tools</set>
+		</setters>
+		<rules>
+			<grant type="Ability Score Improvement" id="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_COMBINATION_STR_CON_WIS" />
+			<grant type="Feat" id="ID_GHPG24_FEAT_SURVIVOR" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_ATHLETICS" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_SURVIVAL" />
+			<grant type="Grants" id="ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<select type="Proficiency" name="Carpenter’s or Mason’s Tools (Pioneer)" supports="ID_PROFICIENCY_TOOL_PROFICIENCY_CARPENTERS_TOOLS|ID_PROFICIENCY_TOOL_PROFICIENCY_MASONS_TOOLS" />
+		</rules>
+	</element>
+
+	<element name="Pit Fighter" type="Background" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_BACKGROUND_PIT_FIGHTER">
+		<description>
+			<p><b><i>Ability Scores:</i></b> Strength, Dexterity, Charisma</p>
+			<p class="indent"><b><i>Feat:</i></b> Savage Attacker</p>
+			<p class="indent"><b><i>Skill Proficiencies:</i></b> Athletics and Performance</p>
+			<p class="indent"><b><i>Tool Proficiency:</i></b> one kind of Gaming Set</p>
+			<p class="indent"><b><i>Equipment:</i></b> Choose A or B: (A) Dagger, Spear, Gaming Set (same as above), Robe, and 10 GP; or (B) 50 GP</p>
+			<p class="indent">You bled for crowds in Etharis’s illegal arenas.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 112</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_FEAT_SAVAGE_ATTACKER" /></div>
+		</description>
+		<setters>
+			<set name="short">Strength, Dexterity, Charisma, Savage Attacker Feat, Athletics and Performance Skills, and one kind of Gaming Set</set>
+		</setters>
+		<rules>
+			<grant type="Ability Score Improvement" id="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_COMBINATION_STR_DEX_CHA" />
+			<grant type="Feat" id="ID_WOTC_PHB24_FEAT_SAVAGE_ATTACKER" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_ATHLETICS" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_PERFORMANCE" />
+			<grant type="Grants" id="ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<select type="Proficiency" name="Gaming Set (Pit Fighter)" supports="Gaming Set" />
+		</rules>
+	</element>
+
+	<element name="Pox-Touched" type="Background" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_BACKGROUND_POX_TOUCHED">
+		<description>
+			<p><b><i>Ability Scores:</i></b> Constitution, Intelligence, Wisdom</p>
+			<p class="indent"><b><i>Feat:</i></b> Triage Expert</p>
+			<p class="indent"><b><i>Skill Proficiencies:</i></b> Intimidation and Medicine</p>
+			<p class="indent"><b><i>Tool Proficiency:</i></b> Herbalism Kit</p>
+			<p class="indent"><b><i>Equipment:</i></b> Choose A or B: (A) Herbalism Kit, Traveler’s Clothes, and 8 GP; or (B) 50 GP</p>
+			<p class="indent">You survived the Weeping Pox, and your scars make people nervous.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 112</i></p>
+			<div class="reference"><div element="ID_GHPG24_FEAT_TRIAGE_EXPERT" /></div>
+		</description>
+		<setters>
+			<set name="short">Constitution, Intelligence, Wisdom, Triage Expert Feat, Intimidation and Medicine Skills, and Herbalism Kit</set>
+		</setters>
+		<rules>
+			<grant type="Ability Score Improvement" id="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_COMBINATION_CON_INT_WIS" />
+			<grant type="Feat" id="ID_GHPG24_FEAT_TRIAGE_EXPERT" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_INTIMIDATION" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_MEDICINE" />
+			<grant type="Grants" id="ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_TOOL_PROFICIENCY_HERBALISM_KIT" />
+		</rules>
+	</element>
+
+	<element name="Prisoner" type="Background" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_BACKGROUND_PRISONER">
+		<description>
+			<p><b><i>Ability Scores:</i></b> Dexterity, Constitution, Charisma</p>
+			<p class="indent"><b><i>Feat:</i></b> Alert</p>
+			<p class="indent"><b><i>Skill Proficiencies:</i></b> Deception and Sleight of Hand</p>
+			<p class="indent"><b><i>Tool Proficiency:</i></b> Thieves’ Tools</p>
+			<p class="indent"><b><i>Equipment:</i></b> Choose A or B: (A) Dagger (shiv), Thieves’ Tools, Traveler’s Clothes, and 8 GP; or (B) 50 GP</p>
+			<p class="indent">You served time, fairly or not, and learned how to make it bearable.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 112</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_FEAT_ALERT" /></div>
+		</description>
+		<setters>
+			<set name="short">Dexterity, Constitution, Charisma, Alert Feat, Deception and Sleight of Hand Skills, and Thieves’ Tools</set>
+		</setters>
+		<rules>
+			<grant type="Ability Score Improvement" id="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_COMBINATION_DEX_CON_CHA" />
+			<grant type="Feat" id="ID_WOTC_PHB24_FEAT_ALERT" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_DECEPTION" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_SLEIGHTOFHAND" />
+			<grant type="Grants" id="ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_TOOL_PROFICIENCY_THIEVES_TOOLS" />
+		</rules>
+	</element>
+
+	<element name="Released Thrall" type="Background" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_BACKGROUND_RELEASED_THRALL">
+		<description>
+			<p><b><i>Ability Scores:</i></b> Constitution, Intelligence, Wisdom</p>
+			<p class="indent"><b><i>Feat:</i></b> Survivor</p>
+			<p class="indent"><b><i>Skill Proficiencies:</i></b> Perception and Stealth</p>
+			<p class="indent"><b><i>Tool Proficiency:</i></b> one kind of Artisan’s Tools</p>
+			<p class="indent"><b><i>Equipment:</i></b> Choose A or B: (A) Dagger, Artisan’s Tools (same as above), Bag of Trinkets, Traveler’s Clothes, and 8 GP; or (B) 50 GP</p>
+			<p class="indent">Valikan raiders took you for your skills. You chose the long way home.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 113</i></p>
+			<div class="reference"><div element="ID_GHPG24_FEAT_SURVIVOR" /></div>
+		</description>
+		<setters>
+			<set name="short">Constitution, Intelligence, Wisdom, Survivor Feat, Perception and Stealth Skills, and one kind of Artisan’s Tools</set>
+		</setters>
+		<rules>
+			<grant type="Ability Score Improvement" id="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_COMBINATION_CON_INT_WIS" />
+			<grant type="Feat" id="ID_GHPG24_FEAT_SURVIVOR" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_PERCEPTION" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_STEALTH" />
+			<grant type="Grants" id="ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<select type="Proficiency" name="Artisan’s Tools (Released Thrall)" supports="Artisan tools" />
+		</rules>
+	</element>
+
+	<element name="Scion of the Thaumaturge" type="Background" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_BACKGROUND_SCION_OF_THE_THAUMATURGE">
+		<description>
+			<p><b><i>Ability Scores:</i></b> Intelligence, Wisdom, Charisma</p>
+			<p class="indent"><b><i>Feat:</i></b> Fortune of the Thaumaturge</p>
+			<p class="indent"><b><i>Skill Proficiencies:</i></b> Arcana and Insight</p>
+			<p class="indent"><b><i>Tool Proficiency:</i></b> Cartographer’s Tools</p>
+			<p class="indent"><b><i>Equipment:</i></b> Choose A or B: (A) Cartographer’s Tools, Ink and Pen, Parchment, Robe, and 8 GP; or (B) 50 GP</p>
+			<p class="indent">You carried out strange orders for a secret society, for the greater good, apparently.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 113</i></p>
+			<div class="reference"><div element="ID_GHPG24_FEAT_FORTUNE_OF_THE_THAUMATURGE" /></div>
+		</description>
+		<setters>
+			<set name="short">Intelligence, Wisdom, Charisma, Fortune of the Thaumaturge Feat, Arcana and Insight Skills, and Cartographer’s Tools</set>
+		</setters>
+		<rules>
+			<grant type="Ability Score Improvement" id="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_COMBINATION_INT_WIS_CHA" />
+			<grant type="Feat" id="ID_GHPG24_FEAT_FORTUNE_OF_THE_THAUMATURGE" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_ARCANA" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_INSIGHT" />
+			<grant type="Grants" id="ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_TOOL_PROFICIENCY_CARTOGRAPHERS_TOOLS" />
+		</rules>
+	</element>
+
+	<element name="Syndicate Smuggler" type="Background" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_BACKGROUND_SYNDICATE_SMUGGLER">
+		<description>
+			<p><b><i>Ability Scores:</i></b> Dexterity, Intelligence, Charisma</p>
+			<p class="indent"><b><i>Feat:</i></b> Resolution of the Syndicate</p>
+			<p class="indent"><b><i>Skill Proficiencies:</i></b> History and Stealth</p>
+			<p class="indent"><b><i>Tool Proficiency:</i></b> Forgery Kit</p>
+			<p class="indent"><b><i>Equipment:</i></b> Choose A or B: (A) Forgery Kit, Chest (with False Bottom), Parchment, Costume, and 8 GP; or (B) 50 GP</p>
+			<p class="indent">You moved goods across borders for the Ebon Syndicate without troubling the customs men.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 113</i></p>
+			<div class="reference"><div element="ID_GHPG24_FEAT_RESOLUTION_OF_THE_SYNDICATE" /></div>
+		</description>
+		<setters>
+			<set name="short">Dexterity, Intelligence, Charisma, Resolution of the Syndicate Feat, History and Stealth Skills, and Forgery Kit</set>
+		</setters>
+		<rules>
+			<grant type="Ability Score Improvement" id="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_COMBINATION_DEX_INT_CHA" />
+			<grant type="Feat" id="ID_GHPG24_FEAT_RESOLUTION_OF_THE_SYNDICATE" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_HISTORY" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_STEALTH" />
+			<grant type="Grants" id="ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_TOOL_PROFICIENCY_FORGERY_KIT" />
+		</rules>
+	</element>
+</elements>

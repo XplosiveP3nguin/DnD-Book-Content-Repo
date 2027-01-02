@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Circle of Mutation</name>
+		<description>Personal-use Aurora content for Grim Hollow: The Player’s Guide (2024 Rules). Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Circle of Mutation" type="Archetype" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_DRUID_CIRCLE_OF_MUTATION">
+		<supports>Druid Subclass</supports>
+		<description>
+			<p class="flavor">Nature has some good ideas. You have some notes.</p>
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_MUTATION_CIRCLE_FORMS" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_MUTATION_MUTATE_SHAPE" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_MUTATION_UNNATURAL_AND_UNNERVING" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_MUTATION_ENDLESS_EVOLUTION" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_MUTATION_APEX_PREDATOR" />
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 72</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_MUTATION_CIRCLE_FORMS" level="3" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_MUTATION_MUTATE_SHAPE" level="3" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_MUTATION_UNNATURAL_AND_UNNERVING" level="6" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_MUTATION_ENDLESS_EVOLUTION" level="10" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_MUTATION_APEX_PREDATOR" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Circle Forms" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_MUTATION_CIRCLE_FORMS">
+		<description>
+			<p>The maximum Challenge Rating for your Wild Shape is your Druid level divided by 3, rounded down. Your hits with a Beast form’s attack deal +2 damage. In Wild Shape, you can take the Dash, Disengage, or Influence action as a Bonus Action.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 72</i></p>
+		</description>
+		<sheet alt="Circle Forms">
+			<description>Wild Shape: maximum CR = Druid level ÷ 3 (round down), +2 damage with the form’s attacks, and Dash, Disengage, or Influence as a Bonus Action. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 3: Mutate Shape" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_MUTATION_MUTATE_SHAPE">
+		<description>
+			<p>When you take a Wild Shape form, or as a Bonus Action while in one, you can expend a spell slot to gain Mutation Points equal to its level. They last until spent, until you gain more, or until you leave the form. On your turn, you can spend them on mutations, which last until you leave the form or expend a slot for more points. Each can be taken once per Wild Shape unless it says otherwise.</p>
+			<table><thead><tr><td>Mutation</td><td>Cost</td><td>Effect</td></tr></thead><tr><td>Creature of the Sea</td><td>1</td><td>Swim Speed equal to your Speed, and you breathe underwater. +1 point: twice your Speed.</td></tr><tr><td>Creature of the Sky</td><td>3</td><td>Fly Speed of 30 feet. +2 points: 60 feet.</td></tr><tr><td>Darkvision</td><td>1</td><td>Darkvision 60 feet, or 60 feet more if you have it.</td></tr><tr><td>Disquieting Voice</td><td>1</td><td>You can speak with Beasts and use the Influence action’s skills with them.</td></tr><tr><td>Echolocation</td><td>3</td><td>Blindsight 30 feet while not Deafened.</td></tr><tr><td>Enlarge</td><td>2</td><td>You grow one size, as <i>Enlarge/Reduce</i>. +2 points: two sizes, with the benefits twice.</td></tr><tr><td>Manipulate Objects</td><td>1</td><td>You can take the Utilize action as a Bonus Action.</td></tr><tr><td>Multiattack</td><td>2</td><td>You attack twice with the form’s attack when you take the Attack action.</td></tr><tr><td>Natural Armor</td><td>2</td><td>+1 AC. Up to three times.</td></tr><tr><td>Reduce</td><td>1</td><td>You shrink one size, as <i>Enlarge/Reduce</i>. +2 points: two sizes.</td></tr><tr><td>Venomous Attacks</td><td>2</td><td>Once per turn, a hit with the form’s attack deals an extra 2d6 Poison damage, and you can force a Constitution save against your spell save DC or Poisoned for 1 minute (save repeats each turn). Up to three times, 2d6 more each.</td></tr><tr><td>Wall Crawler</td><td>1</td><td>Climb Speed equal to your Speed. +1 point: twice your Speed.</td></tr></table>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 72</i></p>
+		</description>
+		<sheet alt="Mutate Shape" action="Bonus Action">
+			<description>In Wild Shape, expend a spell slot for Mutation Points equal to its level, and spend them on mutations. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 6: Unnatural and Unnerving" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_MUTATION_UNNATURAL_AND_UNNERVING">
+		<description>
+			<p>When you expend a level 2+ slot for Mutation Points, you regain one expended slot of a lower level, up to level 5. In Wild Shape, your attacks can deal Force damage instead of their normal type, and you have Advantage on Deception, Intimidation, and Animal Handling checks.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 73</i></p>
+		</description>
+		<sheet alt="Unnatural and Unnerving">
+			<description>A level 2+ slot spent on Mutation Points gives back a lower-level slot (max level 5). In Wild Shape: Force damage if you like, and Advantage on Deception, Intimidation, and Animal Handling. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 10: Endless Evolution" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_MUTATION_ENDLESS_EVOLUTION">
+		<description>
+			<p>You gain extra Mutation Points equal to your Wisdom modifier (minimum of 1) whenever you gain any, and can take these mutations:</p>
+			<table><thead><tr><td>Mutation</td><td>Cost</td><td>Effect</td></tr></thead><tr><td>Creature of Earth</td><td>3</td><td>Tremorsense 30 feet. +2 points: Burrow Speed equal to your Speed.</td></tr><tr><td>Elemental Inurement</td><td>2</td><td>Resistance to Acid, Cold, Fire, Lightning, Poison, or Thunder. Repeatable with a different type.</td></tr><tr><td>Eldritch Assault</td><td>2</td><td>+1 to attack and damage rolls with the form’s attacks. Up to three times.</td></tr><tr><td>Mystic Monster</td><td>3</td><td>You can cast spells in this form. At Druid level 18+, creatures have Disadvantage on saves against them.</td></tr><tr><td>Rapid Regeneration</td><td>5</td><td>You regain Hit Points equal to your Wisdom modifier (minimum of 1) at the start of each of your turns.</td></tr><tr><td>Supernatural Hide</td><td>5</td><td>Resistance to Bludgeoning, Piercing, and Slashing damage.</td></tr></table>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 73</i></p>
+		</description>
+		<sheet alt="Endless Evolution">
+			<description>+{{wisdom:modifier}} (min 1) Mutation Points each time, and more mutations. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: Apex Predator" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_MUTATION_APEX_PREDATOR">
+		<description>
+			<p><b><i>Evolved Attacks.</i></b> Once per turn, a hit with a Wild Shape form’s attack deals an extra 2d10 Force damage.</p>
+			<p class="indent"><b><i>Mutate Beasts.</i></b> As a Magic action, you touch a Beast and expend a spell slot, gaining Mutation Points equal to its level that you must spend at once on mutations for the Beast. They last until you target it again, or until <i>Remove Curse</i>, <i>Greater Restoration</i>, or similar magic.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 73</i></p>
+		</description>
+		<sheet alt="Apex Predator" action="Action">
+			<description>Touch a Beast and expend a slot to mutate it. Once per turn, a Wild Shape hit deals +2d10 Force damage. [GHPG24]</description>
+		</sheet>
+	</element>
+</elements>

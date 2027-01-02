@@ -1,0 +1,214 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Way of the Cobalt Soul</name>
+		<description>Personal-use Aurora content for Tal’Dorei Campaign Setting Reborn. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Way of the Cobalt Soul" type="Archetype" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_ARCHETYPE_MONK_WAY_OF_THE_COBALT_SOUL">
+		<supports>Monastic Tradition</supports>
+		<description>
+			<p class="flavor">Know your enemy. You take that literally, with your knuckles.</p>
+			<div element="ID_TCSR_ARCHETYPE_FEATURE_MONK_WAY_OF_THE_COBALT_SOUL_EXTRACT_ASPECTS" />
+			<div element="ID_TCSR_ARCHETYPE_FEATURE_MONK_WAY_OF_THE_COBALT_SOUL_EXTORT_TRUTH" />
+			<div element="ID_TCSR_ARCHETYPE_FEATURE_MONK_WAY_OF_THE_COBALT_SOUL_MYSTICAL_ERUDITION" />
+			<div element="ID_TCSR_ARCHETYPE_FEATURE_MONK_WAY_OF_THE_COBALT_SOUL_MIND_OF_MERCURY" />
+			<div element="ID_TCSR_ARCHETYPE_FEATURE_MONK_WAY_OF_THE_COBALT_SOUL_DEBILITATING_BARRAGE" />
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 173</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_TCSR_ARCHETYPE_FEATURE_MONK_WAY_OF_THE_COBALT_SOUL_EXTRACT_ASPECTS" level="3" />
+			<grant type="Archetype Feature" id="ID_TCSR_ARCHETYPE_FEATURE_MONK_WAY_OF_THE_COBALT_SOUL_EXTORT_TRUTH" level="6" />
+			<grant type="Archetype Feature" id="ID_TCSR_ARCHETYPE_FEATURE_MONK_WAY_OF_THE_COBALT_SOUL_MYSTICAL_ERUDITION" level="6" />
+			<grant type="Archetype Feature" id="ID_TCSR_ARCHETYPE_FEATURE_MONK_WAY_OF_THE_COBALT_SOUL_MIND_OF_MERCURY" level="11" />
+			<grant type="Archetype Feature" id="ID_TCSR_ARCHETYPE_FEATURE_MONK_WAY_OF_THE_COBALT_SOUL_DEBILITATING_BARRAGE" level="17" />
+		</rules>
+	</element>
+
+	<element name="Extract Aspects" type="Archetype Feature" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_ARCHETYPE_FEATURE_MONK_WAY_OF_THE_COBALT_SOUL_EXTRACT_ASPECTS">
+		<description>
+			<p>When you hit a creature with a Flurry of Blows attack, you can analyze it. You learn its damage vulnerabilities, resistances, and immunities, and its condition immunities. Until you finish a short or long rest, when it misses you with an attack, you can use your reaction to make an unarmed strike against it if it is within reach.</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 173</i></p>
+		</description>
+		<sheet action="Reaction">
+			<description>A Flurry of Blows hit analyzes a creature: learn its vulnerabilities, resistances and immunities. Until you rest, when it misses you, make an unarmed strike against it as a reaction. [TCSR]</description>
+		</sheet>
+	</element>
+
+	<element name="Extort Truth" type="Archetype Feature" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_ARCHETYPE_FEATURE_MONK_WAY_OF_THE_COBALT_SOUL_EXTORT_TRUTH">
+		<description>
+			<p>When you hit a creature with an unarmed strike, you can spend 1 ki point to make it attempt a Charisma save. On a failure, for up to 10 minutes it can’t tell a deliberate lie, and Charisma checks directed at it have advantage. You know the result, and it knows it is affected and can be evasive. You can choose to deal no damage with the strike.</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 174</i></p>
+		</description>
+		<sheet>
+			<description>On an unarmed hit, spend 1 ki (you can deal no damage): Charisma save (DC {{ki:dc}}) or the target can’t lie for 10 minutes, and Charisma checks directed at it have advantage. [TCSR]</description>
+		</sheet>
+	</element>
+
+	<element name="Mystical Erudition" type="Archetype Feature" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_ARCHETYPE_FEATURE_MONK_WAY_OF_THE_COBALT_SOUL_MYSTICAL_ERUDITION">
+		<description>
+			<p>You learn one language and gain proficiency in Arcana, History, Investigation, Nature, or Religion. If you already have proficiency in one, you can double your proficiency bonus for it instead. You gain another language and another such proficiency at 11th and 17th level.</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 174</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Language" name="Language (Mystical Erudition, 6th)" supports="Standard||Exotic" level="6" />
+			<select type="Archetype Feature" name="Mystical Erudition (6th)" supports="Mystical Erudition" level="6" />
+			<select type="Language" name="Language (Mystical Erudition, 11th)" supports="Standard||Exotic" level="11" />
+			<select type="Archetype Feature" name="Mystical Erudition (11th)" supports="Mystical Erudition" level="11" />
+			<select type="Language" name="Language (Mystical Erudition, 17th)" supports="Standard||Exotic" level="17" />
+			<select type="Archetype Feature" name="Mystical Erudition (17th)" supports="Mystical Erudition" level="17" />
+		</rules>
+	</element>
+
+	<element name="Mind of Mercury" type="Archetype Feature" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_ARCHETYPE_FEATURE_MONK_WAY_OF_THE_COBALT_SOUL_MIND_OF_MERCURY">
+		<description>
+			<p>Once per turn, if you have already used your reaction, you can spend 1 ki point to take another. You can use only one reaction per trigger.</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 174</i></p>
+		</description>
+		<sheet>
+			<description>Once per turn, spend 1 ki point to take an additional reaction (one per trigger). [TCSR]</description>
+		</sheet>
+	</element>
+
+	<element name="Debilitating Barrage" type="Archetype Feature" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_ARCHETYPE_FEATURE_MONK_WAY_OF_THE_COBALT_SOUL_DEBILITATING_BARRAGE">
+		<description>
+			<p>When you hit a creature with an unarmed strike, you can spend 3 ki points to give it vulnerability to one damage type you choose for 1 minute, or until the end of a turn in which it took that damage. If it has resistance to that type, it loses the resistance for 1 minute instead. An immune creature is unaffected. A creature can’t be affected again for 24 hours.</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 174</i></p>
+		</description>
+		<sheet>
+			<description>On an unarmed hit, spend 3 ki: the target is vulnerable to a damage type you choose for 1 minute or until the end of a turn in which it takes it (resistance is suppressed instead). Once per creature per 24 hours. [TCSR]</description>
+		</sheet>
+	</element>
+
+	<element name="Arcana" type="Archetype Feature" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_ARCHETYPE_FEATURE_MONK_WAY_OF_THE_COBALT_SOUL_ERUDITION_ARCANA">
+		<supports>Mystical Erudition</supports>
+		<compendium display="false" />
+		<description>
+			<p>You gain proficiency in Arcana.</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 174</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_ARCANA" />
+		</rules>
+	</element>
+
+	<element name="Arcana (Expertise)" type="Archetype Feature" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_ARCHETYPE_FEATURE_MONK_WAY_OF_THE_COBALT_SOUL_ERUDITION_ARCANA_EXPERTISE">
+		<supports>Mystical Erudition</supports>
+		<compendium display="false" />
+		<description>
+			<p>Your proficiency bonus is doubled for ability checks you make with Arcana.</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 174</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="arcana:proficiency" value="proficiency" bonus="double" />
+		</rules>
+	</element>
+
+	<element name="History" type="Archetype Feature" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_ARCHETYPE_FEATURE_MONK_WAY_OF_THE_COBALT_SOUL_ERUDITION_HISTORY">
+		<supports>Mystical Erudition</supports>
+		<compendium display="false" />
+		<description>
+			<p>You gain proficiency in History.</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 174</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_HISTORY" />
+		</rules>
+	</element>
+
+	<element name="History (Expertise)" type="Archetype Feature" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_ARCHETYPE_FEATURE_MONK_WAY_OF_THE_COBALT_SOUL_ERUDITION_HISTORY_EXPERTISE">
+		<supports>Mystical Erudition</supports>
+		<compendium display="false" />
+		<description>
+			<p>Your proficiency bonus is doubled for ability checks you make with History.</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 174</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="history:proficiency" value="proficiency" bonus="double" />
+		</rules>
+	</element>
+
+	<element name="Investigation" type="Archetype Feature" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_ARCHETYPE_FEATURE_MONK_WAY_OF_THE_COBALT_SOUL_ERUDITION_INVESTIGATION">
+		<supports>Mystical Erudition</supports>
+		<compendium display="false" />
+		<description>
+			<p>You gain proficiency in Investigation.</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 174</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_INVESTIGATION" />
+		</rules>
+	</element>
+
+	<element name="Investigation (Expertise)" type="Archetype Feature" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_ARCHETYPE_FEATURE_MONK_WAY_OF_THE_COBALT_SOUL_ERUDITION_INVESTIGATION_EXPERTISE">
+		<supports>Mystical Erudition</supports>
+		<compendium display="false" />
+		<description>
+			<p>Your proficiency bonus is doubled for ability checks you make with Investigation.</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 174</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="investigation:proficiency" value="proficiency" bonus="double" />
+		</rules>
+	</element>
+
+	<element name="Nature" type="Archetype Feature" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_ARCHETYPE_FEATURE_MONK_WAY_OF_THE_COBALT_SOUL_ERUDITION_NATURE">
+		<supports>Mystical Erudition</supports>
+		<compendium display="false" />
+		<description>
+			<p>You gain proficiency in Nature.</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 174</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_NATURE" />
+		</rules>
+	</element>
+
+	<element name="Nature (Expertise)" type="Archetype Feature" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_ARCHETYPE_FEATURE_MONK_WAY_OF_THE_COBALT_SOUL_ERUDITION_NATURE_EXPERTISE">
+		<supports>Mystical Erudition</supports>
+		<compendium display="false" />
+		<description>
+			<p>Your proficiency bonus is doubled for ability checks you make with Nature.</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 174</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="nature:proficiency" value="proficiency" bonus="double" />
+		</rules>
+	</element>
+
+	<element name="Religion" type="Archetype Feature" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_ARCHETYPE_FEATURE_MONK_WAY_OF_THE_COBALT_SOUL_ERUDITION_RELIGION">
+		<supports>Mystical Erudition</supports>
+		<compendium display="false" />
+		<description>
+			<p>You gain proficiency in Religion.</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 174</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_RELIGION" />
+		</rules>
+	</element>
+
+	<element name="Religion (Expertise)" type="Archetype Feature" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_ARCHETYPE_FEATURE_MONK_WAY_OF_THE_COBALT_SOUL_ERUDITION_RELIGION_EXPERTISE">
+		<supports>Mystical Erudition</supports>
+		<compendium display="false" />
+		<description>
+			<p>Your proficiency bonus is doubled for ability checks you make with Religion.</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 174</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="religion:proficiency" value="proficiency" bonus="double" />
+		</rules>
+	</element>
+</elements>

@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Wild Shape Beasts</name>
+		<description>The beasts of CR 6 or lower in this book, as companions and Wild Shape forms.</description>
+		<update version="0.0.1">
+			<file name="wild-shape-beasts.xml" url="https://raw.githubusercontent.com/XplosiveP3nguin/DnD-Build-Content-Repo/master/supplements/dragon-of-icespire-peak/wild-shape-beasts.xml" />
+		</update>
+	</info>
+
+	<element name="Cow" type="Companion" source="Dragon of Icespire Peak" id="ID_WOTC_DIP_COMPANION_COW">
+		<compendium display="false" />
+		<description>
+			<p><i>Source: Dragon of Icespire Peak, p. 55</i></p>
+		</description>
+		<setters>
+			<set name="ac">10</set>
+			<set name="hp">15 (2d10 + 4)</set>
+			<set name="speed">30 ft.</set>
+			<set name="senses">passive Perception 10</set>
+			<set name="languages">—</set>
+			<set name="strength">18</set>
+			<set name="dexterity">10</set>
+			<set name="constitution">14</set>
+			<set name="intelligence">2</set>
+			<set name="wisdom">10</set>
+			<set name="charisma">4</set>
+			<set name="type">Beast</set>
+			<set name="size">Large</set>
+			<set name="alignment">unaligned</set>
+			<set name="challenge">1/4</set>
+			<set name="traits">ID_WOTC_DIP_COMPANION_TRAIT_COW_CHARGE</set>
+			<set name="actions">ID_WOTC_DIP_COMPANION_ACTION_COW_GORE</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="10" />
+			<stat name="companion:hp:max" value="15" bonus="base" />
+			<stat name="companion:speed" value="30" bonus="base" />
+			<grant type="Companion Trait" id="ID_WOTC_DIP_COMPANION_TRAIT_COW_CHARGE" />
+		</rules>
+	</element>
+
+	<element name="Charge" type="Companion Trait" source="Dragon of Icespire Peak" id="ID_WOTC_DIP_COMPANION_TRAIT_COW_CHARGE">
+		<compendium display="false" />
+		<description>
+			<p>If the cow moves at least 20 feet straight toward a target and then hits it with a gore attack on the same turn, the target takes an extra 7 (2d6) piercing damage.</p>
+			<p><i>Source: Dragon of Icespire Peak, p. 55</i></p>
+		</description>
+		<sheet>
+			<description>If the cow moves at least 20 feet straight toward a target and then hits it with a gore attack on the same turn, the target takes an extra 7 (2d6) piercing damage.</description>
+		</sheet>
+	</element>
+
+	<element name="Gore" type="Companion Action" source="Dragon of Icespire Peak" id="ID_WOTC_DIP_COMPANION_ACTION_COW_GORE">
+		<compendium display="false" />
+		<description>
+			<p>Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 7 (1d6 + 4) piercing damage.</p>
+			<p><i>Source: Dragon of Icespire Peak, p. 55</i></p>
+		</description>
+		<sheet>
+			<description>Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 7 (1d6 + 4) piercing damage.</description>
+		</sheet>
+	</element>
+</elements>

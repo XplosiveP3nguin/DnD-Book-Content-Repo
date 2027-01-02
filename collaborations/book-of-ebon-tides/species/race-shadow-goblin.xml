@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Shadow Goblin</name>
+		<description>Personal-use Aurora content for Book of Ebon Tides. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Quick Wit" type="Racial Trait" source="Book of Ebon Tides" id="ID_BET_RACIAL_TRAIT_SHADOW_GOBLIN_QUICK_WIT">
+		<description>
+			<p>You are proficient in Deception and Insight.</p>
+			<p><i>Source: Book of Ebon Tides, p. 30</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_DECEPTION" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_PROFICIENCY" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_INSIGHT" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_PROFICIENCY" />
+			<select type="Proficiency" name="Skill Proficiency (Quick Wit)" supports="Skill" number="2" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_PROFICIENCY" />
+		</rules>
+	</element>
+
+	<element name="Shadow Camouflage" type="Racial Trait" source="Book of Ebon Tides" id="ID_BET_RACIAL_TRAIT_SHADOW_GOBLIN_SHADOW_CAMOUFLAGE">
+		<description>
+			<p>You have advantage on Stealth checks to hide in dim light or darkness.</p>
+			<p><i>Source: Book of Ebon Tides, p. 30</i></p>
+		</description>
+		<sheet>
+			<description>Advantage on Stealth checks to hide in dim light or darkness. [BET]</description>
+		</sheet>
+	</element>
+
+	<element name="Stink Eye" type="Racial Trait" source="Book of Ebon Tides" id="ID_BET_RACIAL_TRAIT_SHADOW_GOBLIN_STINK_EYE">
+		<description>
+			<p>As an action, you distract a creature you can see within 30 feet that can hear and see you. It must succeed on a Charisma save (DC 8 + your proficiency bonus + your Charisma modifier) or have disadvantage on its next ability check, attack roll, or save before the start of your next turn.</p>
+			<p><i>Source: Book of Ebon Tides, p. 30</i></p>
+		</description>
+		<sheet action="Action">
+			<description>A creature within 30 ft.: DC {{stink eye:dc}} Charisma save or disadvantage on its next check, attack roll, or save before your next turn. [BET]</description>
+		</sheet>
+		<rules>
+			<stat name="stink eye:dc" value="8" bonus="base" />
+			<stat name="stink eye:dc" value="proficiency" bonus="proficiency" />
+			<stat name="stink eye:dc" value="charisma:modifier" bonus="ability" />
+		</rules>
+	</element>
+
+	<element name="Sunlight Sensitivity" type="Racial Trait" source="Book of Ebon Tides" id="ID_BET_RACIAL_TRAIT_SHADOW_GOBLIN_SUNLIGHT_SENSITIVITY">
+		<description>
+			<p>You have disadvantage on attack rolls, and on Perception checks that rely on sight, when you, your target, or what you are trying to see is in direct sunlight.</p>
+			<p><i>Source: Book of Ebon Tides, p. 30</i></p>
+		</description>
+		<sheet>
+			<description>Disadvantage on attack rolls and sight-based Perception checks when you, your target, or what you look at is in direct sunlight. [BET]</description>
+		</sheet>
+	</element>
+
+	<element name="Unseelie Blessing" type="Racial Trait" source="Book of Ebon Tides" id="ID_BET_RACIAL_TRAIT_SHADOW_GOBLIN_UNSEELIE_BLESSING">
+		<description>
+			<p>You have advantage on saves against being charmed, and magic can’t put you to sleep.</p>
+			<p><i>Source: Book of Ebon Tides, p. 30</i></p>
+		</description>
+		<sheet>
+			<description>Advantage on saves against being charmed. Magic can’t put you to sleep. [BET]</description>
+		</sheet>
+	</element>
+
+	<element name="Shadow Goblin" type="Race" source="Book of Ebon Tides" id="ID_BET_RACE_SHADOW_GOBLIN">
+		<description>
+			<p class="flavor">Cunning, funny, and hard to spot, you come from goblins who made the dark their own.</p>
+			<p class="indent"><b><i>Ability Score Increase.</i></b> +2 Dexterity, +1 Charisma.</p>
+			<p class="indent"><b><i>Age.</i></b> Adult at 8, living up to 70 years.</p>
+			<p class="indent"><b><i>Size.</i></b> 3 to 4 feet tall. You are Small.</p>
+			<p class="indent"><b><i>Speed.</i></b> 30 feet.</p>
+			<p class="indent"><b><i>Darkvision.</i></b> 60 feet.</p>
+			<p class="indent"><b><i>Languages.</i></b> Goblin and Umbral.</p>
+			<div element="ID_BET_RACIAL_TRAIT_SHADOW_GOBLIN_QUICK_WIT" />
+			<div element="ID_BET_RACIAL_TRAIT_SHADOW_GOBLIN_SHADOW_CAMOUFLAGE" />
+			<div element="ID_BET_RACIAL_TRAIT_SHADOW_GOBLIN_STINK_EYE" />
+			<div element="ID_BET_RACIAL_TRAIT_SHADOW_GOBLIN_SUNLIGHT_SENSITIVITY" />
+			<div element="ID_BET_RACIAL_TRAIT_SHADOW_GOBLIN_UNSEELIE_BLESSING" />
+			<p><i>Source: Book of Ebon Tides, p. 29</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="dexterity" value="2" requirements="!(ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI||ID_INTERNAL_GRANTS_BACKGROUND_ASI)" />
+			<stat name="charisma" value="1" requirements="!(ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI||ID_INTERNAL_GRANTS_BACKGROUND_ASI)" />
+			<select type="Ability Score Improvement" name="Custom Ability Score Improvement +2 (Shadow Goblin)" supports="Custom Ability Score Increase 2" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI,!ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<select type="Ability Score Improvement" name="Custom Ability Score Improvement +1 (Shadow Goblin)" supports="Custom Ability Score Increase 1" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI,!ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<stat name="innate speed" value="30" bonus="base" />
+			<grant type="Size" id="ID_SIZE_SMALL" />
+			<grant type="Vision" id="ID_VISION_DARKVISION" />
+			<grant type="Language" id="ID_LANGUAGE_GOBLIN" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<grant type="Language" id="ID_BET_LANGUAGE_UMBRAL" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<select type="Language" name="Customized Language (Shadow Goblin)" supports="Custom Race Language" number="2" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<grant type="Racial Trait" id="ID_BET_RACIAL_TRAIT_SHADOW_GOBLIN_QUICK_WIT" />
+			<grant type="Racial Trait" id="ID_BET_RACIAL_TRAIT_SHADOW_GOBLIN_SHADOW_CAMOUFLAGE" />
+			<grant type="Racial Trait" id="ID_BET_RACIAL_TRAIT_SHADOW_GOBLIN_STINK_EYE" />
+			<grant type="Racial Trait" id="ID_BET_RACIAL_TRAIT_SHADOW_GOBLIN_SUNLIGHT_SENSITIVITY" />
+			<grant type="Racial Trait" id="ID_BET_RACIAL_TRAIT_SHADOW_GOBLIN_UNSEELIE_BLESSING" />
+		</rules>
+	</element>
+</elements>

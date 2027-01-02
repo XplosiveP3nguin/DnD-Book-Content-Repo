@@ -1,0 +1,281 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Seraph Transformation</name>
+		<description>Personal-use Aurora content for Grim Hollow: The Player’s Guide (2024 Rules). Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Celestial Form" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_SERAPH_CELESTIAL_FORM">
+		<supports>GHPG24 Seraph Granted Boon</supports>
+		<description>
+			<p>You are also a Celestial, and have Resistance to Radiant damage.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 167</i></p>
+		</description>
+		<sheet>
+			<description>You are also a Celestial. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_RADIANT" />
+		</rules>
+	</element>
+
+	<element name="Angelic Wings" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_SERAPH_ANGELIC_WINGS">
+		<supports>GHPG24 Seraph Boon, GHPG24 Seraph Boon 1</supports>
+		<description>
+			<p>As a Bonus Action, you grow wings for 1 hour and have a Fly Speed equal to your Speed while not in Heavy armor. You can do this a number of times equal to your Transformation Stage per Short or Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 167</i></p>
+		</description>
+		<sheet action="Bonus Action" usage="{{transformation:stage}}/Short Rest">
+			<description>Fly Speed equal to your Speed for 1 hour (not in Heavy armor). [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Holy Strikes" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_SERAPH_HOLY_STRIKES">
+		<supports>GHPG24 Seraph Boon, GHPG24 Seraph Boon 1</supports>
+		<description>
+			<p>When you hit with a weapon or Unarmed Strike, or damage a creature with a cantrip, you can deal an extra 1d6 Radiant damage per Transformation Stage. You can do this a number of times equal to your Proficiency Bonus plus your Transformation Stage per Short or Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 167</i></p>
+		</description>
+		<sheet usage="{{transformation:uses}}/Short Rest">
+			<description>On a weapon, Unarmed Strike, or cantrip hit: +{{transformation:stage}}d6 Radiant damage. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Planar Binding (Flaw)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_SERAPH_PLANAR_BINDING_FLAW">
+		<supports>GHPG24 Seraph Flaw</supports>
+		<description>
+			<p>You have Disadvantage on Death Saving Throws.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 167</i></p>
+		</description>
+		<sheet>
+			<description>You have Disadvantage on Death Saving Throws. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Stage 1" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_SERAPH_STAGE_1">
+		<supports>GHPG24 Seraph Stage</supports>
+		<description>
+			<p>Seraph, Stage 1.</p>
+			<div element="ID_GHPG24_TRANSFORMATION_SERAPH_CELESTIAL_FORM" />
+			<div element="ID_GHPG24_TRANSFORMATION_SERAPH_PLANAR_BINDING_FLAW" />
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 167</i></p>
+		</description>
+		<rules>
+			<stat name="transformation:dc" value="8" bonus="base" />
+			<stat name="transformation:dc" value="proficiency" />
+			<stat name="transformation:uses" value="proficiency" bonus="base" />
+			<stat name="transformation:stage" value="1" />
+			<stat name="transformation:dc" value="1" />
+			<stat name="transformation:uses" value="1" />
+			<grant type="Racial Trait" id="ID_GHPG24_TRANSFORMATION_SERAPH_CELESTIAL_FORM" />
+			<grant type="Racial Trait" id="ID_GHPG24_TRANSFORMATION_SERAPH_PLANAR_BINDING_FLAW" />
+			<select type="Racial Trait" name="Stage 1 Boon (Seraph)" supports="GHPG24 Seraph Boon 1" />
+		</rules>
+	</element>
+
+	<element name="Divine Clemency" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_SERAPH_DIVINE_CLEMENCY">
+		<supports>GHPG24 Seraph Boon, GHPG24 Seraph Boon 2</supports>
+		<description>
+			<p>When an ally you can see within 30 feet takes damage, you can take a Reaction to cast <i>Healing Word</i> on it at level 1 without a slot, a number of times equal to your Transformation Stage per Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 167</i></p>
+		</description>
+		<sheet action="Reaction" usage="{{transformation:stage}}/Long Rest">
+			<description>When an ally within 30 ft. takes damage, cast Healing Word (level 1) on it without a slot. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_HEALING_WORD" />
+		</rules>
+	</element>
+
+	<element name="Sacred Retribution" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_SERAPH_SACRED_RETRIBUTION">
+		<supports>GHPG24 Seraph Boon, GHPG24 Seraph Boon 2</supports>
+		<description>
+			<p>When an ally you can see within 30 feet takes the Attack action with a weapon or Unarmed Strike, you can take a Reaction to let it attack once more. A hit deals an extra 1d8 Radiant damage. You can do this a number of times equal to your Transformation Stage per Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 167</i></p>
+		</description>
+		<sheet action="Reaction" usage="{{transformation:stage}}/Long Rest">
+			<description>An ally within 30 ft. taking the Attack action attacks once more, dealing +1d8 Radiant damage on a hit. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Blinding Radiance (Flaw)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_SERAPH_BLINDING_RADIANCE_FLAW">
+		<supports>GHPG24 Seraph Flaw</supports>
+		<description>
+			<p>You glow. You can take on your old appearance, but stress can reveal you: becoming Bloodied, falling Unconscious, witnessing evil, meeting Fiends or their powers, or first using your Seraph powers after a Short or Long Rest. The GM can then call for a Constitution save (DC 13 at Stage 2, 16 at Stage 3, 20 at Stage 4).</p>
+			<p class="indent">On a failure, all non-enemy creatures within 30 feet that can see you must succeed on a DC 15 Charisma save or be Blinded for 1 minute, and attacks against you have Advantage for 1 minute.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 167</i></p>
+		</description>
+		<sheet>
+			<description>Under stress, a Con save (DC 13, 16, or 20 by stage) or your radiance shows: non-enemies within 30 ft. make a DC 15 Cha save or are Blinded, and attacks against you have Advantage for 1 minute. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Stage 2" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_SERAPH_STAGE_2">
+		<supports>GHPG24 Seraph Stage</supports>
+		<description>
+			<p>Seraph, Stage 2. You also have everything from the stages before it.</p>
+			<div element="ID_GHPG24_TRANSFORMATION_SERAPH_BLINDING_RADIANCE_FLAW" />
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 167</i></p>
+		</description>
+		<rules>
+			<grant type="Racial Trait" id="ID_GHPG24_TRANSFORMATION_SERAPH_STAGE_1" />
+			<stat name="transformation:stage" value="1" />
+			<stat name="transformation:dc" value="1" />
+			<stat name="transformation:uses" value="1" />
+			<grant type="Racial Trait" id="ID_GHPG24_TRANSFORMATION_SERAPH_BLINDING_RADIANCE_FLAW" />
+			<select type="Racial Trait" name="Stage 2 Boon (Seraph)" supports="GHPG24 Seraph Boon 2" />
+		</rules>
+	</element>
+
+	<element name="Cleanse Affliction" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_SERAPH_CLEANSE_AFFLICTION">
+		<supports>GHPG24 Seraph Boon, GHPG24 Seraph Boon 3</supports>
+		<requirements>ID_GHPG24_TRANSFORMATION_SERAPH_DIVINE_CLEMENCY</requirements>
+		<description>
+			<p><b><i>Prerequisite.</i></b> Divine Clemency</p>
+			<p class="indent">A creature you help with Divine Clemency also:</p>
+			<ul><li>Gains Temporary Hit Points equal to the Hit Points restored.</li><li>Has Advantage on its next D20 Test within 1 minute.</li><li>Is freed of Blinded, Deafened, Paralyzed, or Poisoned (one).</li></ul>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 168</i></p>
+		</description>
+		<sheet>
+			<description>Divine Clemency also gives as many Temporary HP, Advantage on the next D20 Test, and ends Blinded, Deafened, Paralyzed, or Poisoned. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Protective Wings" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_SERAPH_PROTECTIVE_WINGS">
+		<supports>GHPG24 Seraph Boon, GHPG24 Seraph Boon 3</supports>
+		<requirements>ID_GHPG24_TRANSFORMATION_SERAPH_ANGELIC_WINGS</requirements>
+		<description>
+			<p><b><i>Prerequisite.</i></b> Angelic Wings</p>
+			<p class="indent">While your Angelic Wings are out:</p>
+			<ul><li>When a weapon attack targets you or an ally within 5 feet, you can take a Reaction to give it Disadvantage. If it hits the ally, you take half the damage, rounded up, and the ally the rest.</li><li>You have Advantage on saves and checks to avoid or escape being Grappled.</li><li>Your Fly Speed increases by 10 feet.</li></ul>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 168</i></p>
+		</description>
+		<sheet action="Reaction">
+			<description>With wings out: a weapon attack on you or an ally within 5 ft. has Disadvantage; share the damage if it hits the ally. +10 ft. Fly Speed. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Bow of Celestial Judgement" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_SERAPH_BOW_OF_CELESTIAL_JUDGEMENT">
+		<supports>GHPG24 Seraph Boon, GHPG24 Seraph Boon 3</supports>
+		<description>
+			<p>As a Bonus Action, you manifest a bow of light for 1 minute, a number of times equal to your Transformation Stage per Long Rest. While you have it:</p>
+			<ul><li>As a Magic action, a creature you can see within 120 feet makes a Dexterity save (DC 8 plus your Proficiency Bonus plus your Transformation Stage), taking 6d6 Radiant damage, or 10d6 if it is a Fey, Fiend, or Undead. Half on a success.</li><li>You have Resistance to Necrotic damage.</li><li>You gain 5 Temporary Hit Points at the start of each of your turns.</li></ul>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 168</i></p>
+		</description>
+		<sheet action="Bonus Action" usage="{{transformation:stage}}/Long Rest">
+			<description>For 1 minute: Magic action, 120 ft., DC {{transformation:dc}} Dex save, 6d6 Radiant (10d6 vs. Fey, Fiends, and Undead), half on a success. Necrotic Resistance and 5 Temporary HP each turn. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Beacon to Darkness (Flaw)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_SERAPH_BEACON_TO_DARKNESS_FLAW">
+		<supports>GHPG24 Seraph Flaw</supports>
+		<description>
+			<p>When you or an ally within 30 feet commits an evil act, as your GM judges, you are Corrupted. You have Disadvantage on attack rolls against evil creatures and on saves against their effects. An ally who caused it can’t count as your ally, or you as theirs.</p>
+			<p class="indent">To end this, finish a Short or Long Rest in which you pray for 1 hour and either burn holy incense or give 100 GP per Transformation Stage to a good cause.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 168</i></p>
+		</description>
+		<sheet>
+			<description>An evil act by you or an ally within 30 ft. Corrupts you: Disadvantage on attacks and saves against evil creatures until you atone over a rest. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Stage 3" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_SERAPH_STAGE_3">
+		<supports>GHPG24 Seraph Stage</supports>
+		<description>
+			<p>Seraph, Stage 3. You also have everything from the stages before it.</p>
+			<div element="ID_GHPG24_TRANSFORMATION_SERAPH_BEACON_TO_DARKNESS_FLAW" />
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 168</i></p>
+		</description>
+		<rules>
+			<grant type="Racial Trait" id="ID_GHPG24_TRANSFORMATION_SERAPH_STAGE_2" />
+			<stat name="transformation:stage" value="1" />
+			<stat name="transformation:dc" value="1" />
+			<stat name="transformation:uses" value="1" />
+			<grant type="Racial Trait" id="ID_GHPG24_TRANSFORMATION_SERAPH_BEACON_TO_DARKNESS_FLAW" />
+			<select type="Racial Trait" name="Stage 3 Boon (Seraph)" supports="GHPG24 Seraph Boon 3" />
+		</rules>
+	</element>
+
+	<element name="Aura of Holy Purge" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_SERAPH_AURA_OF_HOLY_PURGE">
+		<supports>GHPG24 Seraph Boon, GHPG24 Seraph Boon 4</supports>
+		<description>
+			<p>While you aren’t Unconscious, when an ally in a 20-foot Emanation hits with a weapon attack, it can take its Reaction to make the hit a Critical Hit. You each gain 1 Exhaustion level. Each ally can do this once per Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 168</i></p>
+		</description>
+		<sheet>
+			<description>Allies within 20 ft. can use a Reaction to turn a weapon hit into a Critical Hit (once each per Long Rest). You and the ally gain 1 Exhaustion. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Aura of Righteous Mercy" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_SERAPH_AURA_OF_RIGHTEOUS_MERCY">
+		<supports>GHPG24 Seraph Boon, GHPG24 Seraph Boon 4</supports>
+		<description>
+			<p>While you aren’t Unconscious, when an ally in a 20-foot Emanation would drop to 0 Hit Points, it can take its Reaction to drop to 1 instead. You each gain 1 Exhaustion level. Each ally can do this once per Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 168</i></p>
+		</description>
+		<sheet>
+			<description>Allies within 20 ft. can use a Reaction to drop to 1 HP instead of 0 (once each per Long Rest). You and the ally gain 1 Exhaustion. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Bow of Celestial Domination" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_SERAPH_BOW_OF_CELESTIAL_DOMINATION">
+		<supports>GHPG24 Seraph Boon, GHPG24 Seraph Boon 4</supports>
+		<requirements>ID_GHPG24_TRANSFORMATION_SERAPH_BOW_OF_CELESTIAL_JUDGEMENT</requirements>
+		<description>
+			<p><b><i>Prerequisite.</i></b> Bow of Celestial Judgement</p>
+			<p class="indent">While your bow is out:</p>
+			<ul><li>Your Magic action can also affect one creature within 10 feet of the target.</li><li>You are immune to Necrotic damage.</li><li>You gain 15 Temporary Hit Points each turn instead of 5.</li></ul>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 168</i></p>
+		</description>
+		<sheet>
+			<description>Your bow hits a second creature within 10 ft., makes you immune to Necrotic damage, and gives 15 Temporary HP each turn. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Seraph Corruption (Flaw)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_SERAPH_SERAPH_CORRUPTION_FLAW">
+		<supports>GHPG24 Seraph Flaw</supports>
+		<description>
+			<p>When you roll a 1 on a save, for 1 minute:</p>
+			<ul><li>You take 1d10 Psychic damage at the start of each of your turns, which can’t be reduced.</li><li>You can’t regain Hit Points or have Temporary Hit Points.</li><li>Your first attack each round has Disadvantage.</li><li>The first creature each round that saves against your spell has Advantage.</li></ul>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 168</i></p>
+		</description>
+		<sheet>
+			<description>On a 1 on a save, for 1 minute: 1d10 Psychic damage each turn, no healing or Temporary HP, Disadvantage on your first attack each round, and Advantage on the first save against your spells. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Stage 4" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_SERAPH_STAGE_4">
+		<supports>GHPG24 Seraph Stage</supports>
+		<description>
+			<p>Seraph, Stage 4. You also have everything from the stages before it.</p>
+			<div element="ID_GHPG24_TRANSFORMATION_SERAPH_SERAPH_CORRUPTION_FLAW" />
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 168</i></p>
+		</description>
+		<rules>
+			<grant type="Racial Trait" id="ID_GHPG24_TRANSFORMATION_SERAPH_STAGE_3" />
+			<stat name="transformation:stage" value="1" />
+			<stat name="transformation:dc" value="1" />
+			<stat name="transformation:uses" value="1" />
+			<grant type="Racial Trait" id="ID_GHPG24_TRANSFORMATION_SERAPH_SERAPH_CORRUPTION_FLAW" />
+			<select type="Racial Trait" name="Stage 4 Boon (Seraph)" supports="GHPG24 Seraph Boon 4" />
+		</rules>
+	</element>
+
+	<element name="Seraph Transformation" type="Item" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ITEM_SERAPH_TRANSFORMATION">
+		<description>
+			<p><i>Equip this item to become one, and choose your stage. It stays hidden from the inventory on the character sheet.</i></p>
+			<p class="indent">Your GM decides when a transformation starts and when you reach a new stage, tied to an event in the story. As a guide: Stage 1 at character levels 1–4, Stage 2 at 5–10, Stage 3 at 11–16, and Stage 4 at 17–20.</p>
+			<table><thead><tr><td>Stage</td><td>Boons</td><td>Flaw</td></tr></thead><tr><td>1</td><td>Celestial Form; choose 1 of Angelic Wings, Holy Strikes</td><td>Planar Binding</td></tr><tr><td>2</td><td>choose 1 of Divine Clemency, Sacred Retribution</td><td>Blinding Radiance</td></tr><tr><td>3</td><td>choose 1 of Cleanse Affliction, Protective Wings, Bow of Celestial Judgement</td><td>Beacon to Darkness</td></tr><tr><td>4</td><td>choose 1 of Aura of Holy Purge, Aura of Righteous Mercy, Bow of Celestial Domination</td><td>Seraph Corruption</td></tr></table>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 167</i></p>
+		</description>
+		<setters>
+			<set name="keywords">Grim Hollow, transformation, seraph</set>
+			<set name="category">Additional Feature</set>
+			<set name="slot">misc</set>
+			<set name="inventory-hidden">true</set>
+		</setters>
+		<rules>
+			<select type="Racial Trait" name="Transformation Stage (Seraph)" supports="GHPG24 Seraph Stage" />
+		</rules>
+	</element>
+</elements>

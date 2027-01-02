@@ -1,0 +1,270 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Advanced Equipment</name>
+		<description>Personal-use Aurora content for Grim Hollow: The Player’s Guide (2024 Rules). Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Blessed Stake" type="Item" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ITEM_BLESSED_STAKE">
+		<description>
+			<p>As an attack with the Attack action, a melee attack using Strength deals 1d4 Piercing damage. Against a Stunned or Incapacitated Vampire, a hit kills it. At CR 10 or lower, it crumbles to dust. A stronger one stays whole for a year, and rises with 1 Hit Point if the stake is removed before then.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 126</i></p>
+		</description>
+		<setters>
+			<set name="category">Adventuring Gear</set>
+			<set name="cost" currency="gp">250</set>
+			<set name="weight" lb="0.1">1/10 lb.</set>
+			<set name="stackable">true</set>
+		</setters>
+	</element>
+
+	<element name="Breath of Beleth" type="Item" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ITEM_BREATH_OF_BELETH">
+		<description>
+			<p>An inhaled poison. A creature that breathes in the same space as an open container must succeed on a DC 15 Constitution save or be Poisoned for 1 minute. While Poisoned this way, it is Frightened and Hostile to everything it can see. If a creature moves within 5 feet, it must Dash away on its turn, or use the Attack action against that creature if it can’t.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 126</i></p>
+		</description>
+		<setters>
+			<set name="category">Adventuring Gear</set>
+			<set name="cost" currency="gp">150</set>
+			<set name="weight" lb="0.25">1/4 lb.</set>
+			<set name="stackable">true</set>
+		</setters>
+	</element>
+
+	<element name="Buckler" type="Armor" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARMOR_BUCKLER">
+		<supports>ID_INTERNAL_ARMOR_GROUP_SHIELD</supports>
+		<description>
+			<p>Worn on the forearm, it gives +1 to AC. It can also be used as a Light Martial Melee weapon that deals 1d4 Bludgeoning damage.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 126</i></p>
+		</description>
+		<setters>
+			<set name="type">Shield</set>
+			<set name="armor">Shield</set>
+			<set name="armorClass">+1</set>
+			<set name="proficiency">ID_PROFICIENCY_ARMOR_PROFICIENCY_SHIELD</set>
+			<set name="category">Armor</set>
+			<set name="cost" currency="gp">20</set>
+			<set name="weight" lb="4">4 lb.</set>
+			<set name="slot">onehand,secondary</set>
+		</setters>
+		<rules>
+			<stat name="ac:shield" value="1" bonus="shield" />
+		</rules>
+	</element>
+
+	<element name="Concealed Blade" type="Item" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ITEM_CONCEALED_BLADE">
+		<description>
+			<p>A dagger hidden in a bracer or gauntlet. When you roll Initiative, you can make a Dexterity (Deception) check against others’ Wisdom (Perception) checks. You have Advantage on your first attack in the first round against any enemy that failed.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 126</i></p>
+		</description>
+		<setters>
+			<set name="category">Adventuring Gear</set>
+			<set name="cost" currency="gp">50</set>
+			<set name="weight" lb="2">2 lb.</set>
+			<set name="stackable">true</set>
+		</setters>
+	</element>
+
+	<element name="Fire Bomb" type="Item" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ITEM_FIRE_BOMB">
+		<description>
+			<p>As an attack with the Attack action, you throw it at a space you can see within 20 feet. A creature there makes a DC 15 Dexterity save, taking 2d6 Slashing and 4d6 Fire damage and starting to burn on a failure. Creatures adjacent to that space take half the damage and don’t burn.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 126</i></p>
+		</description>
+		<setters>
+			<set name="category">Adventuring Gear</set>
+			<set name="cost" currency="gp">100</set>
+			<set name="weight" lb="0.5">1/2 lb.</set>
+			<set name="stackable">true</set>
+		</setters>
+	</element>
+
+	<element name="Grappling Gun" type="Item" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ITEM_GRAPPLING_GUN">
+		<description>
+			<p>It fires a Grappling Hook on a rope up to 150 feet, which catches with a DC 10 Dexterity (Acrobatics) check. While falling, you can take a Reaction to fire it at a surface and stop your fall with the same check.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 126</i></p>
+		</description>
+		<setters>
+			<set name="category">Adventuring Gear</set>
+			<set name="cost" currency="gp">200</set>
+			<set name="weight" lb="3">3 lb.</set>
+			<set name="stackable">true</set>
+		</setters>
+	</element>
+
+	<element name="Hunter’s Armor (upgrade)" type="Item" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ITEM_HUNTERS_ARMOR_UPGRADE">
+		<description>
+			<p>Any armor can be made as Hunter’s Armor for this extra cost. When a blow would cause a Grievous Wound, roll a d20. On an 11 or higher, it doesn’t.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 126</i></p>
+		</description>
+		<setters>
+			<set name="category">Adventuring Gear</set>
+			<set name="cost" currency="gp">500</set>
+			<set name="stackable">true</set>
+		</setters>
+	</element>
+
+	<element name="Iron Net" type="Item" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ITEM_IRON_NET">
+		<description>
+			<p>This works as a Net, with a range of 10 feet, an escape DC of 15, AC 13, and 15 Hit Points.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 126</i></p>
+		</description>
+		<setters>
+			<set name="category">Adventuring Gear</set>
+			<set name="cost" currency="gp">150</set>
+			<set name="weight" lb="20">20 lb.</set>
+			<set name="stackable">true</set>
+		</setters>
+	</element>
+
+	<element name="Mastercraft Instrument (upgrade)" type="Item" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ITEM_MASTERCRAFT_INSTRUMENT_UPGRADE">
+		<description>
+			<p>If you are proficient with the instrument and have a Proficiency Bonus of +4 or higher, you have Advantage on Performance checks with it. The cost is added to the instrument’s.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 127</i></p>
+		</description>
+		<setters>
+			<set name="category">Adventuring Gear</set>
+			<set name="cost" currency="gp">250</set>
+			<set name="stackable">true</set>
+		</setters>
+	</element>
+
+	<element name="Noisemaker" type="Item" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ITEM_NOISEMAKER">
+		<description>
+			<p>As a Utilize action, you throw it into a space within 60 feet, where it makes a noise audible half a mile away. A creature within 60 feet with an Intelligence of 3 or lower must succeed on a DC 10 Wisdom save or be Frightened for 1 minute. Another creature can end this with the Influence action and a DC 20 Animal Handling or Persuasion check.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 127</i></p>
+		</description>
+		<setters>
+			<set name="category">Adventuring Gear</set>
+			<set name="cost" currency="gp">50</set>
+			<set name="weight" lb="5">5 lb.</set>
+			<set name="stackable">true</set>
+		</setters>
+	</element>
+
+	<element name="Prosthetic" type="Item" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ITEM_PROSTHETIC">
+		<description>
+			<p>While you wear one that replaces a lost or wounded body part, you ignore the penalties of that Grievous Wound. Some can be enchanted.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 127</i></p>
+		</description>
+		<setters>
+			<set name="category">Adventuring Gear</set>
+			<set name="cost" currency="gp">500</set>
+			<set name="weight" lb="10">10 lb.</set>
+			<set name="stackable">true</set>
+		</setters>
+	</element>
+
+	<element name="Retractable Shield" type="Armor" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARMOR_RETRACTABLE_SHIELD">
+		<supports>ID_INTERNAL_ARMOR_GROUP_SHIELD</supports>
+		<description>
+			<p>Retracted, it is a bracer that leaves your hand free. When an attack hits you, you can take a Reaction to extend it and add your Proficiency Bonus to your AC against that attack. If that makes it miss, you can make one melee attack against the attacker in reach. It stays extended until the start of your next turn. You can extend or retract it as a free object interaction. While extended, it fills your hand and gives +2 to AC (this is added while the shield is equipped).</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 127</i></p>
+		</description>
+		<sheet action="Reaction">
+			<description>When hit, extend the shield to add {{proficiency}} to AC against that attack. If it misses, make one melee attack against the attacker. [GHPG24]</description>
+		</sheet>
+		<setters>
+			<set name="type">Shield</set>
+			<set name="armor">Shield</set>
+			<set name="armorClass">+2</set>
+			<set name="proficiency">ID_PROFICIENCY_ARMOR_PROFICIENCY_SHIELD</set>
+			<set name="category">Armor</set>
+			<set name="cost" currency="gp">300</set>
+			<set name="weight" lb="6">6 lb.</set>
+			<set name="slot">onehand,secondary</set>
+		</setters>
+		<rules>
+			<stat name="ac:shield" value="2" bonus="shield" />
+		</rules>
+	</element>
+
+	<element name="Seeing Glass" type="Item" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ITEM_SEEING_GLASS">
+		<description>
+			<p>This silver mirror always shows a creature’s true form, as if seen with Truesight. It shatters if turned on a vampire.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 127</i></p>
+		</description>
+		<setters>
+			<set name="category">Adventuring Gear</set>
+			<set name="cost" currency="gp">300</set>
+			<set name="weight" lb="3">3 lb.</set>
+			<set name="stackable">true</set>
+		</setters>
+	</element>
+
+	<element name="Shadowsteel Focus (upgrade)" type="Item" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ITEM_SHADOWSTEEL_FOCUS_UPGRADE">
+		<description>
+			<p>Any Spellcasting Focus can be made as a Shadowsteel Focus. Its benefits come from the Shadowsteel Adept and Shadowsteel Master feats.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 127</i></p>
+		</description>
+		<setters>
+			<set name="category">Adventuring Gear</set>
+			<set name="cost" currency="gp">500</set>
+			<set name="stackable">true</set>
+		</setters>
+	</element>
+
+	<element name="Smoke Bomb" type="Item" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ITEM_SMOKE_BOMB">
+		<description>
+			<p>As a Utilize action, you throw it up to 30 feet. It fills a 10-foot-radius Sphere with smoke that is Heavily Obscured for 1d4 + 2 rounds, or half as long in wind.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 127</i></p>
+		</description>
+		<setters>
+			<set name="category">Adventuring Gear</set>
+			<set name="cost" currency="gp">50</set>
+			<set name="weight" lb="3">3 lb.</set>
+			<set name="stackable">true</set>
+		</setters>
+	</element>
+
+	<element name="Stitching Needle" type="Item" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ITEM_STITCHING_NEEDLE">
+		<description>
+			<p>A creature whose mouth is sewn shut with it can’t speak or cast spells with Verbal components, but gains telepathy out to 60 feet. Stitching a willing, Unconscious, or Incapacitated creature takes 10 minutes. Removing the stitches takes 1 minute.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 127</i></p>
+		</description>
+		<setters>
+			<set name="category">Adventuring Gear</set>
+			<set name="cost" currency="gp">250</set>
+			<set name="weight" lb="0.05">1/20 lb.</set>
+			<set name="stackable">true</set>
+		</setters>
+	</element>
+
+	<element name="Tower Shield" type="Armor" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARMOR_TOWER_SHIELD">
+		<supports>ID_INTERNAL_ARMOR_GROUP_SHIELD</supports>
+		<description>
+			<p>This gives +3 to AC. It needs a Strength of 15 and reduces your Speed by 10 feet. As an action, you can set it to have Three-Quarters Cover until the start of your next turn, with a Speed of 0 during that time.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 127</i></p>
+		</description>
+		<sheet action="Action">
+			<description>Set the shield: Three-Quarters Cover and Speed 0 until your next turn. [GHPG24]</description>
+		</sheet>
+		<setters>
+			<set name="type">Shield</set>
+			<set name="armor">Shield</set>
+			<set name="armorClass">+3</set>
+			<set name="proficiency">ID_PROFICIENCY_ARMOR_PROFICIENCY_SHIELD</set>
+			<set name="strength">15</set>
+			<set name="category">Armor</set>
+			<set name="cost" currency="gp">200</set>
+			<set name="weight" lb="50">50 lb.</set>
+			<set name="slot">onehand,secondary</set>
+		</setters>
+		<rules>
+			<stat name="ac:shield" value="3" bonus="shield" />
+			<stat name="speed:misc" value="-10" />
+		</rules>
+	</element>
+
+	<element name="Watcher’s Candle" type="Item" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ITEM_WATCHERS_CANDLE">
+		<description>
+			<p>It can’t be lit. When a Celestial, Fey, Fiend, or Undead comes within 120 feet, it lights itself and burns purple for 1 hour, once. It doesn’t work while wrapped or stowed.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 127</i></p>
+		</description>
+		<setters>
+			<set name="category">Adventuring Gear</set>
+			<set name="cost" currency="gp">250</set>
+			<set name="weight" lb="0.25">1/4 lb.</set>
+			<set name="stackable">true</set>
+		</setters>
+	</element>
+</elements>

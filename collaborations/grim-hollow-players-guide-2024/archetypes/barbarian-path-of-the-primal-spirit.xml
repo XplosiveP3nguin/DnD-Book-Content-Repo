@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Path of the Primal Spirit</name>
+		<description>Personal-use Aurora content for Grim Hollow: The Player’s Guide (2024 Rules). Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Path of the Primal Spirit" type="Archetype" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_BARBARIAN_PATH_OF_THE_PRIMAL_SPIRIT">
+		<supports>Barbarian Subclass</supports>
+		<description>
+			<p class="flavor">You don’t rage alone. Something with teeth rages with you.</p>
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_PRIMAL_SPIRIT_PRIMAL_COMPANION" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_PRIMAL_SPIRIT_SHARED_RAGE" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_PRIMAL_SPIRIT_KIN_TO_BEASTS" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_PRIMAL_SPIRIT_SKINRIDERS_TRANCE" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_PRIMAL_SPIRIT_SHAPE_OF_THE_WILD" />
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 61</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_PRIMAL_SPIRIT_PRIMAL_COMPANION" level="3" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_PRIMAL_SPIRIT_SHARED_RAGE" level="3" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_PRIMAL_SPIRIT_KIN_TO_BEASTS" level="6" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_PRIMAL_SPIRIT_SKINRIDERS_TRANCE" level="10" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_PRIMAL_SPIRIT_SHAPE_OF_THE_WILD" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Primal Companion" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_PRIMAL_SPIRIT_PRIMAL_COMPANION">
+		<description>
+			<p>You summon a primal spirit in beast form: a Primal Guardian or a Primal Striker, modified by Land, Sea, or Sky. It is Friendly, obeys you, and vanishes if you die.</p>
+			<p class="indent"><b><i>In Combat.</i></b> It acts during your turn. It can move and use its Reaction on its own, but otherwise takes the Dodge action unless you command it with a Bonus Action, or give up one attack of your Attack action to have it make its strike. If you are Incapacitated, it acts on its own.</p>
+			<p class="indent"><b><i>Restoring or Replacing.</i></b> If it died within the last hour, you can take a Magic action to touch it and expend a use of Rage to bring it back with all its Hit Points. After a Long Rest, you can summon a different one within 5 feet, and the old one vanishes.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 61</i></p>
+		</description>
+		<sheet alt="Primal Companion" action="Bonus Action">
+			<description>Command your primal companion (or give up one attack for its strike). Magic action and one Rage use: restore it if it died within the last hour. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<select type="Companion" name="Primal Companion" supports="Grim Hollow Primal Companion" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Shared Rage" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_PRIMAL_SPIRIT_SHARED_RAGE">
+		<description>
+			<p>While you rage, your primal companion has Resistance to Bludgeoning, Piercing, and Slashing damage.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 61</i></p>
+		</description>
+		<sheet alt="Shared Rage">
+			<description>While raging, your companion has Resistance to Bludgeoning, Piercing, and Slashing damage. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 6: Kin to Beasts" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_PRIMAL_SPIRIT_KIN_TO_BEASTS">
+		<description>
+			<p>You always have <i>Animal Friendship</i> and <i>Speak with Animals</i> prepared. You can cast each once per Short or Long Rest without a spell slot, or with slots. Constitution is your spellcasting ability for them.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 61</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_ANIMAL_FRIENDSHIP" /><div element="ID_WOTC_PHB24_SPELL_SPEAK_WITH_ANIMALS" /></div>
+		</description>
+		<sheet alt="Kin to Beasts" usage="1/Short Rest">
+			<description>Cast Animal Friendship and Speak with Animals once each without a slot (Constitution). [GHPG24]</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_ANIMAL_FRIENDSHIP" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SPEAK_WITH_ANIMALS" prepared="true" />
+		</rules>
+	</element>
+
+	<element name="Level 10: Skinrider’s Trance" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_PRIMAL_SPIRIT_SKINRIDERS_TRANCE">
+		<description>
+			<p>As a Magic action, you enter a trance and possess your primal companion, or a Beast under your <i>Animal Friendship</i>, within 60 feet. Its Hit Points, Hit Dice, Strength, Dexterity, Constitution, Speed, and senses replace yours. This ends if you choose, if the creature drops to 0 Hit Points, or if you are on different planes. Meanwhile your body can’t move, react, or sense anything. It lasts up to half your Barbarian level plus your Constitution modifier in hours. You can do this once per Long Rest, or again by expending a use of Rage.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 61</i></p>
+		</description>
+		<sheet alt="Skinrider’s Trance" action="Action" usage="1/Long Rest">
+			<description>Possess your companion or a Beast under your Animal Friendship within 60 ft. for up to half your Barbarian level + {{constitution:modifier}} hours. One use of Rage restores this. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: Shape of the Wild" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_PRIMAL_SPIRIT_SHAPE_OF_THE_WILD">
+		<description>
+			<p>As a Bonus Action, you choose a new form for your companion. Its current Hit Points become its new maximum. You can do this once per Short or Long Rest, or again by expending a use of Rage.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 61</i></p>
+		</description>
+		<sheet alt="Shape of the Wild" action="Bonus Action" usage="1/Short Rest">
+			<description>Change your companion’s form; its HP become its new maximum. One use of Rage restores this. [GHPG24]</description>
+		</sheet>
+	</element>
+</elements>

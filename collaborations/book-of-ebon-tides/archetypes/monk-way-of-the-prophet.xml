@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Way of the Prophet</name>
+		<description>Personal-use Aurora content for Book of Ebon Tides. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Way of the Prophet" type="Archetype" source="Book of Ebon Tides" id="ID_BET_ARCHETYPE_MONK_WAY_OF_THE_PROPHET">
+		<supports>Monastic Tradition</supports>
+		<description>
+			<p class="flavor">What you have learned was never meant to stay behind a wall.</p>
+			<div element="ID_BET_ARCHETYPE_FEATURE_MONK_WAY_OF_THE_PROPHET_WISE_WORDS" />
+			<div element="ID_BET_ARCHETYPE_FEATURE_MONK_WAY_OF_THE_PROPHET_CHARMING_AURA" />
+			<div element="ID_BET_ARCHETYPE_FEATURE_MONK_WAY_OF_THE_PROPHET_RIGHTEOUS_STRIKE" />
+			<div element="ID_BET_ARCHETYPE_FEATURE_MONK_WAY_OF_THE_PROPHET_BLESSED_CHOSEN_WAY_OF_THE_PROPHET" />
+			<div element="ID_BET_ARCHETYPE_FEATURE_MONK_WAY_OF_THE_PROPHET_FORCE_OF_PERSONALITY" />
+			<p><i>Source: Book of Ebon Tides, p. 50</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_BET_ARCHETYPE_FEATURE_MONK_WAY_OF_THE_PROPHET_WISE_WORDS" level="3" />
+			<grant type="Archetype Feature" id="ID_BET_ARCHETYPE_FEATURE_MONK_WAY_OF_THE_PROPHET_CHARMING_AURA" level="3" />
+			<grant type="Archetype Feature" id="ID_BET_ARCHETYPE_FEATURE_MONK_WAY_OF_THE_PROPHET_RIGHTEOUS_STRIKE" level="6" />
+			<grant type="Archetype Feature" id="ID_BET_ARCHETYPE_FEATURE_MONK_WAY_OF_THE_PROPHET_BLESSED_CHOSEN_WAY_OF_THE_PROPHET" level="11" />
+			<grant type="Archetype Feature" id="ID_BET_ARCHETYPE_FEATURE_MONK_WAY_OF_THE_PROPHET_FORCE_OF_PERSONALITY" level="17" />
+		</rules>
+	</element>
+
+	<element name="Wise Words" type="Archetype Feature" source="Book of Ebon Tides" id="ID_BET_ARCHETYPE_FEATURE_MONK_WAY_OF_THE_PROPHET_WISE_WORDS">
+		<description>
+			<p>You are proficient in Performance and Persuasion. For checks with a Charisma skill, you can use your Wisdom modifier instead of your Charisma modifier.</p>
+			<p><i>Source: Book of Ebon Tides, p. 50</i></p>
+		</description>
+		<sheet>
+			<description>Use Wisdom instead of Charisma for checks with Charisma skills. [BET]</description>
+		</sheet>
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_PERFORMANCE" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_PERSUASION" />
+		</rules>
+	</element>
+
+	<element name="Charming Aura" type="Archetype Feature" source="Book of Ebon Tides" id="ID_BET_ARCHETYPE_FEATURE_MONK_WAY_OF_THE_PROPHET_CHARMING_AURA">
+		<description>
+			<p>As an action, you can spend 1 ki point to cast <i>charm person</i> or <i>command</i>, or 2 to cast <i>suggestion</i>.</p>
+			<p><i>Source: Book of Ebon Tides, p. 50</i></p>
+			<div class="reference"><div element="ID_PHB_SPELL_CHARM_PERSON" /><div element="ID_PHB_SPELL_COMMAND" /><div element="ID_PHB_SPELL_SUGGESTION" /></div>
+		</description>
+		<sheet action="Action" usage="1–2 Ki">
+			<description>Cast Charm Person or Command (1 ki), or Suggestion (2 ki). [BET]</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_PHB_SPELL_CHARM_PERSON" />
+			<grant type="Spell" id="ID_PHB_SPELL_COMMAND" />
+			<grant type="Spell" id="ID_PHB_SPELL_SUGGESTION" />
+		</rules>
+	</element>
+
+	<element name="Righteous Strike" type="Archetype Feature" source="Book of Ebon Tides" id="ID_BET_ARCHETYPE_FEATURE_MONK_WAY_OF_THE_PROPHET_RIGHTEOUS_STRIKE">
+		<description>
+			<p>Once on each of your turns when you hit with an unarmed strike, you can spend 1 ki point to deal extra damage equal to your proficiency bonus: radiant if you are good or neutral, or necrotic if evil.</p>
+			<p><i>Source: Book of Ebon Tides, p. 50</i></p>
+		</description>
+		<sheet usage="1 Ki">
+			<description>Once on each of your turns, an unarmed strike deals +{{proficiency}} radiant (good or neutral) or necrotic (evil) damage. [BET]</description>
+		</sheet>
+	</element>
+
+	<element name="Blessed Chosen (Way of the Prophet)" type="Archetype Feature" source="Book of Ebon Tides" id="ID_BET_ARCHETYPE_FEATURE_MONK_WAY_OF_THE_PROPHET_BLESSED_CHOSEN_WAY_OF_THE_PROPHET">
+		<description>
+			<p>When you drop to 0 hit points, you regain hit points equal to your monk level at once. Or you can use an action to touch a creature dead for no more than 10 minutes, which returns to life with that many hit points. You can use this feature once per long rest.</p>
+			<p><i>Source: Book of Ebon Tides, p. 50</i></p>
+		</description>
+		<sheet usage="1/Long Rest">
+			<description>When you drop to 0 HP, regain {{level:monk}} HP. Or, as an action, touch a creature dead up to 10 minutes: it returns to life with {{level:monk}} HP. [BET]</description>
+		</sheet>
+	</element>
+
+	<element name="Force of Personality" type="Archetype Feature" source="Book of Ebon Tides" id="ID_BET_ARCHETYPE_FEATURE_MONK_WAY_OF_THE_PROPHET_FORCE_OF_PERSONALITY">
+		<description>
+			<p>When a creature first tries to attack you on a turn, you can use your reaction to make a Charisma (Performance or Persuasion) check. If it beats the creature’s Wisdom score, it can’t attack you that turn and must choose another target or lose the attack. (The book doesn’t give this feature’s level; 17th is the usual one.)</p>
+			<p><i>Source: Book of Ebon Tides, p. 50</i></p>
+		</description>
+		<sheet action="Reaction">
+			<description>A creature attacks you for the first time on a turn: if your Performance or Persuasion check beats its Wisdom score, it can’t attack you this turn. [BET]</description>
+		</sheet>
+	</element>
+</elements>

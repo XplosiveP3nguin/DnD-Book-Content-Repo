@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Runechild</name>
+		<description>Personal-use Aurora content for Tal’Dorei Campaign Setting Reborn. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Runechild" type="Archetype" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_ARCHETYPE_SORCERER_RUNECHILD">
+		<supports>Sorcerous Origin</supports>
+		<description>
+			<p class="flavor">Magic pools under your skin and writes itself there.</p>
+			<div element="ID_TCSR_ARCHETYPE_FEATURE_SORCERER_RUNECHILD_ESSENCE_RUNES" />
+			<div element="ID_TCSR_ARCHETYPE_FEATURE_SORCERER_RUNECHILD_RUNIC_MAGIC" />
+			<div element="ID_TCSR_ARCHETYPE_FEATURE_SORCERER_RUNECHILD_GLYPH_OF_AEGIS" />
+			<div element="ID_TCSR_ARCHETYPE_FEATURE_SORCERER_RUNECHILD_SIGILIC_AUGMENTATION" />
+			<div element="ID_TCSR_ARCHETYPE_FEATURE_SORCERER_RUNECHILD_MANIFEST_INSCRIPTIONS" />
+			<div element="ID_TCSR_ARCHETYPE_FEATURE_SORCERER_RUNECHILD_RUNIC_TORRENT" />
+			<div element="ID_TCSR_ARCHETYPE_FEATURE_SORCERER_RUNECHILD_ARCANE_EXEMPLAR" />
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 176</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_TCSR_ARCHETYPE_FEATURE_SORCERER_RUNECHILD_ESSENCE_RUNES" level="1" />
+			<grant type="Archetype Feature" id="ID_TCSR_ARCHETYPE_FEATURE_SORCERER_RUNECHILD_RUNIC_MAGIC" level="1" />
+			<grant type="Archetype Feature" id="ID_TCSR_ARCHETYPE_FEATURE_SORCERER_RUNECHILD_GLYPH_OF_AEGIS" level="1" />
+			<grant type="Archetype Feature" id="ID_TCSR_ARCHETYPE_FEATURE_SORCERER_RUNECHILD_SIGILIC_AUGMENTATION" level="6" />
+			<grant type="Archetype Feature" id="ID_TCSR_ARCHETYPE_FEATURE_SORCERER_RUNECHILD_MANIFEST_INSCRIPTIONS" level="6" />
+			<grant type="Archetype Feature" id="ID_TCSR_ARCHETYPE_FEATURE_SORCERER_RUNECHILD_RUNIC_TORRENT" level="14" />
+			<grant type="Archetype Feature" id="ID_TCSR_ARCHETYPE_FEATURE_SORCERER_RUNECHILD_ARCANE_EXEMPLAR" level="18" />
+		</rules>
+	</element>
+
+	<element name="Essence Runes" type="Archetype Feature" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_ARCHETYPE_FEATURE_SORCERER_RUNECHILD_ESSENCE_RUNES">
+		<description>
+			<p>Magical runes appear on your skin, invisible while inert. You have a number of essence runes equal to your sorcerer level. At the end of a turn in which you spent sorcery points, that many essence runes become charged runes. As a bonus action, you can also spend 1 sorcery point to charge two.</p>
+			<p class="indent">Your other Runechild features expend charged runes, which become essence runes again. All charged runes also become inert when you finish a long rest. While you have 5 or more charged runes, you shed bright light for 5 feet and dim light for 5 more.</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 177</i></p>
+		</description>
+		<sheet action="Bonus Action" usage="{{level:sorcerer}} Runes">
+			<description>Spending sorcery points charges that many runes at the end of the turn. Bonus action: spend 1 sorcery point to charge two. With 5+ charged you glow (5 ft. bright, 5 ft. dim). [TCSR]</description>
+		</sheet>
+	</element>
+
+	<element name="Runic Magic" type="Archetype Feature" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_ARCHETYPE_FEATURE_SORCERER_RUNECHILD_RUNIC_MAGIC">
+		<description>
+			<p>You learn these spells at the levels shown. They count as sorcerer spells but not against the number you know. When you gain a sorcerer level, you can replace one with another of the same level, an abjuration or transmutation spell from the sorcerer, warlock, or wizard list.</p>
+			<table><thead><tr><td>Sorcerer Level</td><td>Spells</td></tr></thead><tr><td>1</td><td><i>Longstrider, Protection from Evil and Good</i></td></tr><tr><td>3</td><td><i>Lesser Restoration, Protection from Poison</i></td></tr><tr><td>5</td><td><i>Glyph of Warding, Magic Circle</i></td></tr><tr><td>7</td><td><i>Death Ward, Freedom of Movement</i></td></tr><tr><td>9</td><td><i>Greater Restoration, Telekinesis</i></td></tr></table>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 177</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Spell" id="ID_PHB_SPELL_LONGSTRIDER" level="1" spellcasting="Sorcerer" />
+			<grant type="Spell" id="ID_PHB_SPELL_PROTECTION_FROM_EVIL_AND_GOOD" level="1" spellcasting="Sorcerer" />
+			<grant type="Spell" id="ID_PHB_SPELL_LESSER_RESTORATION" level="3" spellcasting="Sorcerer" />
+			<grant type="Spell" id="ID_PHB_SPELL_PROTECTION_FROM_POISON" level="3" spellcasting="Sorcerer" />
+			<grant type="Spell" id="ID_PHB_SPELL_GLYPH_OF_WARDING" level="5" spellcasting="Sorcerer" />
+			<grant type="Spell" id="ID_PHB_SPELL_MAGIC_CIRCLE" level="5" spellcasting="Sorcerer" />
+			<grant type="Spell" id="ID_PHB_SPELL_DEATH_WARD" level="7" spellcasting="Sorcerer" />
+			<grant type="Spell" id="ID_PHB_SPELL_FREEDOM_OF_MOVEMENT" level="7" spellcasting="Sorcerer" />
+			<grant type="Spell" id="ID_PHB_SPELL_GREATER_RESTORATION" level="9" spellcasting="Sorcerer" />
+			<grant type="Spell" id="ID_PHB_SPELL_TELEKINESIS" level="9" spellcasting="Sorcerer" />
+		</rules>
+	</element>
+
+	<element name="Glyph of Aegis" type="Archetype Feature" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_ARCHETYPE_FEATURE_SORCERER_RUNECHILD_GLYPH_OF_AEGIS">
+		<description>
+			<p>When you take damage, you can use your reaction to expend any number of charged runes. Roll a d6 for each and reduce the damage by the total.</p>
+			<p class="indent">From 6th level, you can use an action to touch a creature and expend up to 3 charged runes. The next time it takes damage within 1 hour, it rolls that many dice and reduces the damage by the total. A creature can have only one at a time. At 14th level, the dice are d8s.</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 177</i></p>
+		</description>
+		<sheet action="Reaction">
+			<description level="1">When you take damage, expend charged runes to reduce it by 1d6 each. [TCSR]</description>
+			<description level="6">When you take damage, expend charged runes to reduce it by 1d6 each. Action: touch a creature and expend up to 3 to protect it the same way within 1 hour. [TCSR]</description>
+			<description level="14">When you take damage, expend charged runes to reduce it by 1d8 each. Action: touch a creature and expend up to 3 to protect it the same way within 1 hour. [TCSR]</description>
+		</sheet>
+	</element>
+
+	<element name="Sigilic Augmentation" type="Archetype Feature" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_ARCHETYPE_FEATURE_SORCERER_RUNECHILD_SIGILIC_AUGMENTATION">
+		<description>
+			<p>When you make a Strength, Dexterity, or Constitution check, you can use your reaction and expend a charged rune to gain advantage on it. You can do the same for a Strength, Dexterity, or Constitution save, once per long rest.</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 178</i></p>
+		</description>
+		<sheet action="Reaction">
+			<description>Expend a charged rune for advantage on a Str, Dex, or Con check, or (once per long rest) save. [TCSR]</description>
+		</sheet>
+	</element>
+
+	<element name="Manifest Inscriptions" type="Archetype Feature" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_ARCHETYPE_FEATURE_SORCERER_RUNECHILD_MANIFEST_INSCRIPTIONS">
+		<description>
+			<p>As an action, you expend a charged rune to reveal hidden or invisible arcane traps, marks, runes, wards, sensors, and glyphs within 60 feet of you. They glow with dim light in a 5-foot radius for 1 minute. You have advantage on Intelligence (Arcana) checks about them and can understand any language in them while they glow.</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 178</i></p>
+		</description>
+		<sheet action="Action">
+			<description>Expend a charged rune to reveal hidden magical traps, runes, wards and sensors within 60 ft. for 1 minute, with advantage on Arcana checks about them. [TCSR]</description>
+		</sheet>
+	</element>
+
+	<element name="Runic Torrent" type="Archetype Feature" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_ARCHETYPE_FEATURE_SORCERER_RUNECHILD_RUNIC_TORRENT">
+		<description>
+			<p>When you cast a spell, you can expend 2 charged runes to change its damage to force. Each creature it targets or that is in its area must also succeed on a Strength save against your spell save DC or be knocked prone or pushed up to 15 feet from the spell’s origin (your choice). You can’t use this again until you finish a short or long rest.</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 178</i></p>
+		</description>
+		<sheet usage="1/Short Rest">
+			<description>Expend 2 charged runes when you cast a spell: it deals force damage, and its targets make a Strength save or are knocked prone or pushed 15 ft. [TCSR]</description>
+		</sheet>
+	</element>
+
+	<element name="Arcane Exemplar" type="Archetype Feature" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_ARCHETYPE_FEATURE_SORCERER_RUNECHILD_ARCANE_EXEMPLAR">
+		<description>
+			<p>As a bonus action, you expend a charged rune to become pure magical energy until the end of your turn. At the end of each of your turns, you can expend another (no action) to extend it to the end of your next turn. In this form:</p>
+			<ul><li>You have a flying speed of 60 feet.</li><li>Creatures have disadvantage on saves against your sorcerer spells.</li><li>You have resistance to damage from spells.</li><li>When you cast a spell of 1st level or higher, you regain hit points equal to its level.</li></ul>
+			<p class="indent">When it ends, you are stunned until the end of your next turn. You can’t use this again until you finish a long rest.</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 178</i></p>
+		</description>
+		<sheet action="Bonus Action" usage="1/Long Rest">
+			<description>Expend a charged rune (and one each turn to extend): fly 60 ft., disadvantage on saves against your sorcerer spells, resistance to spell damage, and regain HP equal to the level of spells you cast. Stunned for a turn when it ends. [TCSR]</description>
+		</sheet>
+	</element>
+</elements>

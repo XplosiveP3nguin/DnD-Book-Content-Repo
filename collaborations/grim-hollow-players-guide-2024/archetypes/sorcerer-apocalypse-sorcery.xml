@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Apocalypse Sorcery</name>
+		<description>Personal-use Aurora content for Grim Hollow: The Player’s Guide (2024 Rules). Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Apocalypse Sorcery" type="Archetype" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_SORCERER_APOCALYPSE_SORCERY">
+		<supports>Sorcerer Subclass</supports>
+		<description>
+			<p class="flavor">The end is nigh. You’ve been taking notes.</p>
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_SORCERER_APOCALYPSE_SORCERY_APOCALYPTIC_SPELLS" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_SORCERER_APOCALYPSE_SORCERY_UNHINGED_ASSERVATIONS" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_SORCERER_APOCALYPSE_SORCERY_BEAR_WITNESS" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_SORCERER_APOCALYPSE_SORCERY_ARCANE_APOCRYPHA" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_SORCERER_APOCALYPSE_SORCERY_FORBIDDEN_MAGIC" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_SORCERER_APOCALYPSE_SORCERY_THE_END_IS_NIGH" />
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 94</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_SORCERER_APOCALYPSE_SORCERY_APOCALYPTIC_SPELLS" level="3" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_SORCERER_APOCALYPSE_SORCERY_UNHINGED_ASSERVATIONS" level="3" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_SORCERER_APOCALYPSE_SORCERY_BEAR_WITNESS" level="6" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_SORCERER_APOCALYPSE_SORCERY_ARCANE_APOCRYPHA" level="6" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_SORCERER_APOCALYPSE_SORCERY_FORBIDDEN_MAGIC" level="14" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_SORCERER_APOCALYPSE_SORCERY_THE_END_IS_NIGH" level="18" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Apocalyptic Spells" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_SORCERER_APOCALYPSE_SORCERY_APOCALYPTIC_SPELLS">
+		<description>
+			<p>You always have these spells prepared from the level shown.</p>
+			<table><thead><tr><td>Sorcerer Level</td><td>Spells</td></tr></thead><tr><td>3</td><td><i>Augury, Comprehend Languages, Hellish Rebuke, Ray of Enfeeblement</i></td></tr><tr><td>5</td><td><i>Bestow Curse, Revivify</i></td></tr><tr><td>7</td><td><i>Banishment, Divination</i></td></tr><tr><td>9</td><td><i>Contagion, Insect Plague</i></td></tr></table>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 94</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_AUGURY" /><div element="ID_WOTC_PHB24_SPELL_COMPREHEND_LANGUAGES" /><div element="ID_WOTC_PHB24_SPELL_HELLISH_REBUKE" /><div element="ID_WOTC_PHB24_SPELL_RAY_OF_ENFEEBLEMENT" /><div element="ID_WOTC_PHB24_SPELL_BESTOW_CURSE" /><div element="ID_WOTC_PHB24_SPELL_REVIVIFY" /><div element="ID_WOTC_PHB24_SPELL_BANISHMENT" /><div element="ID_WOTC_PHB24_SPELL_DIVINATION" /><div element="ID_WOTC_PHB24_SPELL_CONTAGION" /><div element="ID_WOTC_PHB24_SPELL_INSECT_PLAGUE" /></div>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_AUGURY" level="3" spellcasting="Sorcerer" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_COMPREHEND_LANGUAGES" level="3" spellcasting="Sorcerer" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_HELLISH_REBUKE" level="3" spellcasting="Sorcerer" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_RAY_OF_ENFEEBLEMENT" level="3" spellcasting="Sorcerer" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_BESTOW_CURSE" level="5" spellcasting="Sorcerer" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_REVIVIFY" level="5" spellcasting="Sorcerer" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_BANISHMENT" level="7" spellcasting="Sorcerer" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_DIVINATION" level="7" spellcasting="Sorcerer" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_CONTAGION" level="9" spellcasting="Sorcerer" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_INSECT_PLAGUE" level="9" spellcasting="Sorcerer" prepared="true" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Unhinged Asservations" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_SORCERER_APOCALYPSE_SORCERY_UNHINGED_ASSERVATIONS">
+		<description>
+			<p>You gain proficiency with Calligrapher’s Supplies, and create Spell Scrolls in half the time at half the cost.</p>
+			<p class="indent">When you create one, you can ensorcell it by expending a spell slot of at least the spell’s level and spending Sorcery Points to apply one of your Metamagic options. Any creature that knows a language can use it. It stays ensorcelled until used or until you finish a Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 94</i></p>
+		</description>
+		<sheet alt="Unhinged Asservations">
+			<description>Spell Scrolls cost you half the time and GP. Expend a slot and Sorcery Points to add Metamagic to one and let anyone with a language use it until your Long Rest. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_TOOL_PROFICIENCY_CALLIGRAPHERS_SUPPLIES" />
+		</rules>
+	</element>
+
+	<element name="Level 6: Bear Witness" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_SORCERER_APOCALYPSE_SORCERY_BEAR_WITNESS">
+		<description>
+			<p>While Innate Sorcery is active:</p>
+			<ul><li><b><i>Apocalyptic Inurement.</i></b> You have Resistance to Force damage.</li><li><b><i>Recite Scripture.</i></b> Once per Innate Sorcery, you can use a Spell Scroll of a spell with a casting time of an action as a Bonus Action.</li><li><b><i>Unflappable.</i></b> You are immune to the Frightened condition.</li></ul>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 94</i></p>
+		</description>
+		<sheet alt="Bear Witness">
+			<description>During Innate Sorcery: Resistance to Force damage, immune to Frightened, and once use a Spell Scroll as a Bonus Action. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 6: Arcane Apocrypha" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_SORCERER_APOCALYPSE_SORCERY_ARCANE_APOCRYPHA">
+		<description>
+			<p>After a Long Rest, you can create one Spell Scroll for free, of a spell of level 5 or lower that you can cast. It disintegrates when you finish a Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 94</i></p>
+		</description>
+		<sheet alt="Arcane Apocrypha" usage="1/Long Rest">
+			<description>Create one free Spell Scroll (level 5 or lower) that lasts until your next Long Rest. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: Forbidden Magic" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_SORCERER_APOCALYPSE_SORCERY_FORBIDDEN_MAGIC">
+		<description>
+			<p>When you cast a Sorcerer spell with a spell slot, you can choose one option:</p>
+			<ul><li><b><i>Excessive.</i></b> You skip a Material component that has a cost, then take Force damage equal to four times the slot’s level, ignoring Resistance and Immunity.</li><li><b><i>Inexorable.</i></b> Damage can’t break your Concentration on the spell. When it ends, you gain 1 Exhaustion level.</li><li><b><i>Pyrrhic.</i></b> If the spell needs an attack roll, it hits and is a Critical Hit. Your Hit Point maximum then drops by four times the slot’s level until you finish a Long Rest.</li></ul>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 94</i></p>
+		</description>
+		<sheet alt="Forbidden Magic">
+			<description>With a slot, choose: Excessive (no costly component; 4 × slot level Force damage), Inexorable (unbreakable Concentration; 1 Exhaustion), or Pyrrhic (automatic Critical Hit; HP maximum drops 4 × slot level). [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 18: The End Is Nigh" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_SORCERER_APOCALYPSE_SORCERY_THE_END_IS_NIGH">
+		<description>
+			<p>As a Magic action, creatures of your choice in a 30-foot Emanation make a Wisdom save against your spell save DC. On a failure, a creature takes 6d6 Psychic and 6d6 Force damage and is Frightened for 1 minute, with a save at the end of each of its turns. On a success, it takes half the damage only. Anyone this reduces to 0 Hit Points can be revived only by <i>True Resurrection</i> or <i>Wish</i>. Once per Long Rest, or again for 6 Sorcery Points.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 95</i></p>
+		</description>
+		<sheet alt="The End Is Nigh" action="Action" usage="1/Long Rest">
+			<description>Creatures within 30 ft.: Wis save, 6d6 Psychic + 6d6 Force and Frightened 1 minute, or half damage. 6 Sorcery Points restore this. [GHPG24]</description>
+		</sheet>
+	</element>
+</elements>

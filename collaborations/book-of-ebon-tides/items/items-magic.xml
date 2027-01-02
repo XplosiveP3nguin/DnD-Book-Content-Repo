@@ -1,0 +1,1457 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Magic Items</name>
+		<description>Personal-use Aurora content for Book of Ebon Tides. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Bearskin Cloak" type="Magic Item" source="Book of Ebon Tides" id="ID_BET_MAGIC_ITEM_BEARSKIN_CLOAK">
+		<description>
+			<p>As an action, you take the form of a brown bear, with its attacks (including Multiattack), AC, and speeds. You keep your ability scores, hit points, and saves.</p>
+			<p><i>Source: Book of Ebon Tides, p. 195</i></p>
+		</description>
+		<sheet action="Action">
+			<description>Become a brown bear: its attacks, AC, and speeds, but your ability scores, HP, and saves. [BET]</description>
+		</sheet>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">cloak</set>
+			<set name="type">Wondrous Item</set>
+			<set name="attunement" addition="by a Barbarian, Druid, or Ranger">true</set>
+			<set name="rarity">Rare</set>
+		</setters>
+	</element>
+
+	<element name="Boots of Dancing" type="Magic Item" source="Book of Ebon Tides" id="ID_BET_MAGIC_ITEM_BOOTS_OF_DANCING">
+		<description>
+			<p>You can leap 10 feet straight up, and take no damage from falls of up to 30 feet, landing with some flair. While you also wear a <i>ring of dancing</i>, you have advantage on Charisma checks.</p>
+			<p><i>Source: Book of Ebon Tides, p. 195</i></p>
+		</description>
+		<sheet>
+			<description>Leap 10 ft. straight up. No damage from falls up to 30 ft. With a ring of dancing, advantage on Charisma checks. [BET]</description>
+		</sheet>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">feet</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+		</setters>
+	</element>
+
+	<element name="Boots of Shadow Walking" type="Magic Item" source="Book of Ebon Tides" id="ID_BET_MAGIC_ITEM_BOOTS_OF_SHADOW_WALKING">
+		<description>
+			<p>Your travel pace is doubled over long distances and on shadow roads. Your speed in combat doesn’t change.</p>
+			<p><i>Source: Book of Ebon Tides, p. 195</i></p>
+		</description>
+		<sheet>
+			<description>Your travel pace is doubled. [BET]</description>
+		</sheet>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">feet</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+		</setters>
+	</element>
+
+	<element name="Cloak of Splendor" type="Magic Item" source="Book of Ebon Tides" id="ID_BET_MAGIC_ITEM_CLOAK_OF_SPLENDOR">
+		<description>
+			<p>Once per day, you can grip the cloak’s edges to cast <i>sunbeam</i>. Letting go ends it.</p>
+			<p class="indent">Once per day as an action, you can create 10 lights, each shedding sunlight in a 20-foot radius. As a bonus action, you can move any of them up to 60 feet. Each must stay within 30 feet of another, and winks out more than 100 feet from you.</p>
+			<p><i>Source: Book of Ebon Tides, p. 195</i></p>
+		</description>
+		<sheet action="Action" usage="1/Day">
+			<description>Cast Sunbeam while gripping the cloak; and once per day, create 10 lights that each shed sunlight in a 20-ft. radius. [BET]</description>
+		</sheet>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">cloak</set>
+			<set name="type">Wondrous Item</set>
+			<set name="attunement">true</set>
+			<set name="rarity">Uncommon</set>
+		</setters>
+	</element>
+
+	<element name="Cloak of the Raven" type="Magic Item" source="Book of Ebon Tides" id="ID_BET_MAGIC_ITEM_CLOAK_OF_THE_RAVEN">
+		<description>
+			<p>You have advantage on Perception checks.</p>
+			<p class="indent">In dim light or sunlight, gripping the cloak with both hands gives you a fly speed of 30 feet.</p>
+			<p class="indent">In dim light or sunlight, you can use an action to hold <i>daylight</i> ready, and fly or carry it into any darkness. You can do this once until the next dawn.</p>
+			<p><i>Source: Book of Ebon Tides, p. 196</i></p>
+		</description>
+		<sheet action="Action" usage="1/Dawn">
+			<description>Cast Daylight in dim light or sunlight, and carry it. Advantage on Perception checks. In dim light or sunlight, fly 30 ft. while gripping the cloak with both hands. [BET]</description>
+		</sheet>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">cloak</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+		</setters>
+	</element>
+
+	<element name="Earrings of Eclipse" type="Magic Item" source="Book of Ebon Tides" id="ID_BET_MAGIC_ITEM_EARRINGS_OF_ECLIPSE">
+		<description>
+			<p>In dim light or darkness, you can Hide while motionless, even in plain view with nothing to hide behind. In darkness, you have advantage on the Stealth check. You are no longer hidden if you move, attack, cast a spell, or do anything else.</p>
+			<p><i>Source: Book of Ebon Tides, p. 196</i></p>
+		</description>
+		<sheet>
+			<description>Hide in plain view while motionless in dim light or darkness, with advantage on Stealth in darkness. [BET]</description>
+		</sheet>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">misc</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+		</setters>
+	</element>
+
+	<element name="Emerald Goblet (Item)" type="Magic Item" source="Book of Ebon Tides" id="ID_BET_MAGIC_ITEM_EMERALD_GOBLET_ITEM">
+		<description>
+			<p>Any liquid poured in becomes a green potion. A creature that drinks it is protected from shadow corruption for a day. It also has advantage on Survival checks to gather food in the Shadow Realm, and darkvision 30 feet, or 30 feet more if it already had it. Each use can also remove one level of shadow corruption.</p>
+			<p><i>Source: Book of Ebon Tides, p. 196</i></p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+		</setters>
+	</element>
+
+	<element name="Gloves of the Walking Shade" type="Magic Item" source="Book of Ebon Tides" id="ID_BET_MAGIC_ITEM_GLOVES_OF_THE_WALKING_SHADE">
+		<description>
+			<p>You have resistance to necrotic damage.</p>
+			<p class="indent">During a short rest, you can spend a Hit Die to remove one level of exhaustion instead of regaining hit points.</p>
+			<p class="indent">As an action, you become a living shadow: you can move through a 1-inch gap without squeezing, and Hide as a bonus action in dim light or darkness. You can do this once until the next nightfall.</p>
+			<p><i>Source: Book of Ebon Tides, p. 196</i></p>
+		</description>
+		<sheet action="Action" usage="1/Day">
+			<description>Become a living shadow: pass through 1-inch gaps, and Hide as a bonus action in dim light or darkness. On a short rest, spend a Hit Die to remove one level of exhaustion. [BET]</description>
+		</sheet>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">hands</set>
+			<set name="type">Wondrous Item</set>
+			<set name="attunement">true</set>
+			<set name="rarity">Very Rare</set>
+		</setters>
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_NECROTIC" />
+		</rules>
+	</element>
+
+	<element name="Glowstone Helmet" type="Magic Item" source="Book of Ebon Tides" id="ID_BET_MAGIC_ITEM_GLOWSTONE_HELMET">
+		<description>
+			<p>As an action, you can cast the one cantrip tied to this helmet, usually <i>dancing lights</i>, <i>light</i>, <i>mending</i>, or <i>produce flame</i>. With a frostglow weapon or <i>find the path</i>, you sense the direction and distance to the nearest ley line, shadow road, radiant well, or similar landmark.</p>
+			<p><i>Source: Book of Ebon Tides, p. 196</i></p>
+		</description>
+		<sheet action="Action">
+			<description>Cast the helmet’s cantrip. [BET]</description>
+		</sheet>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">head</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+		</setters>
+	</element>
+
+	<element name="Sealskin Cloak" type="Magic Item" source="Book of Ebon Tides" id="ID_BET_MAGIC_ITEM_SEALSKIN_CLOAK">
+		<description>
+			<p>As an action, you take the form of a seal, with a bite attack (1d8 piercing damage), AC 12, and a swim speed of 40 feet. You keep your ability scores, hit points, and saves.</p>
+			<p><i>Source: Book of Ebon Tides, p. 196</i></p>
+		</description>
+		<sheet action="Action">
+			<description>Become a seal: bite (1d8 piercing), AC 12, swim 40 ft. [BET]</description>
+		</sheet>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">cloak</set>
+			<set name="type">Wondrous Item</set>
+			<set name="attunement">true</set>
+			<set name="rarity">Uncommon</set>
+		</setters>
+	</element>
+
+	<element name="Styx Boots" type="Magic Item" source="Book of Ebon Tides" id="ID_BET_MAGIC_ITEM_STYX_BOOTS">
+		<description>
+			<p>You can walk on water as if it were normal ground. You can slide over calm water, snow, ice, sand, magma, or other smooth surfaces at double your walking speed, or triple down a hill of snow or ice. You can still Dash.</p>
+			<p class="indent">With the <i>armor of the Black River</i> and <i>Styx boots</i> together, once per week you can walk a branch of the River Styx or another planar waterway for 8 hours and arrive on any plane you choose.</p>
+			<p><i>Source: Book of Ebon Tides, p. 196</i></p>
+		</description>
+		<sheet>
+			<description>Walk on water. Slide over calm water, snow, ice, sand, or magma at double speed (triple down snowy or icy hills). [BET]</description>
+		</sheet>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">feet</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Rare</set>
+		</setters>
+	</element>
+
+	<element name="Trickster’s Boots" type="Magic Item" source="Book of Ebon Tides" id="ID_BET_MAGIC_ITEM_TRICKSTERS_BOOTS">
+		<description>
+			<p>In snow, you can leave the tracks of any creature, or of footwear you have seen or worn. Following them works as normal.</p>
+			<p><i>Source: Book of Ebon Tides, p. 197</i></p>
+		</description>
+		<sheet>
+			<description>In snow, leave any tracks you choose. [BET]</description>
+		</sheet>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">feet</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Common</set>
+		</setters>
+	</element>
+
+	<element name="Whispering Cloak" type="Magic Item" source="Book of Ebon Tides" id="ID_BET_MAGIC_ITEM_WHISPERING_CLOAK">
+		<description>
+			<p>You have blindsight 60 feet.</p>
+			<p class="indent">With the hood up, you are pure shadow: +2 to AC, advantage on Stealth checks, and you can move through a 1-inch gap without squeezing. You can cast spells, but can’t attack with nonmagical weapons, pick things up, or hand them over. Raising or lowering the hood takes an action.</p>
+			<p class="indent">This lasts up to 1 hour in all, used a minute at a time, and resets at the next dusk.</p>
+			<p><i>Source: Book of Ebon Tides, p. 197</i></p>
+		</description>
+		<sheet action="Action" usage="60 Minutes/Day">
+			<description>Hood up: +2 AC, advantage on Stealth, pass through 1-inch gaps; no nonmagical weapon attacks or handling objects. [BET]</description>
+		</sheet>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">cloak</set>
+			<set name="type">Wondrous Item</set>
+			<set name="attunement">true</set>
+			<set name="rarity">Rare</set>
+		</setters>
+		<rules>
+			<grant type="Vision" id="ID_VISION_BLINDSIGHT" />
+			<stat name="blindsight:range" value="60" />
+		</rules>
+	</element>
+
+	<element name="Wolfskin Cloak" type="Magic Item" source="Book of Ebon Tides" id="ID_BET_MAGIC_ITEM_WOLFSKIN_CLOAK">
+		<description>
+			<p>As an action, you take the form of a dire wolf, with its bite, speed, AC, and Keen Hearing and Smell. You keep your ability scores, hit points, and saves.</p>
+			<p><i>Source: Book of Ebon Tides, p. 197</i></p>
+		</description>
+		<sheet action="Action">
+			<description>Become a dire wolf: its bite, speed, AC, and Keen Hearing and Smell, but your ability scores, HP, and saves. [BET]</description>
+		</sheet>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">cloak</set>
+			<set name="type">Wondrous Item</set>
+			<set name="attunement">true</set>
+			<set name="rarity">Uncommon</set>
+		</setters>
+	</element>
+
+	<element name="Armor of the Black River" type="Magic Item" source="Book of Ebon Tides" id="ID_BET_MAGIC_ITEM_ARMOR_OF_THE_BLACK_RIVER">
+		<description>
+			<p>You have a +1 bonus to AC and are immune to shadow corruption and void taint.</p>
+			<p class="indent">As an action, you and up to ten creatures you touch become ghostly for 10 minutes, or until you take the armor off, with a fly speed of 200 feet but no actions except to move. You can do this once until the next dawn.</p>
+			<p class="indent">With the <i>armor of the Black River</i> and <i>Styx boots</i> together, once per week you can walk a branch of the River Styx or another planar waterway for 8 hours and arrive on any plane you choose.</p>
+			<p><i>Source: Book of Ebon Tides, p. 197</i></p>
+		</description>
+		<sheet action="Action" usage="1/Dawn">
+			<description>You and up to ten creatures you touch fly 200 ft. as ghosts for 10 minutes, and can only move. Immune to shadow corruption and void taint. [BET]</description>
+		</sheet>
+		<setters>
+			<set name="category">Magic Armor</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">body</set>
+			<set name="armor">Heavy</set>
+			<set name="type" addition="Heavy">Armor</set>
+			<set name="attunement">true</set>
+			<set name="rarity">Rare</set>
+			<set name="enhancement">1</set>
+		</setters>
+		<rules>
+			<stat name="ac:misc" value="1" />
+		</rules>
+	</element>
+
+	<element name="Armor of the White Rose" type="Magic Item" source="Book of Ebon Tides" id="ID_BET_MAGIC_ITEM_ARMOR_OF_THE_WHITE_ROSE">
+		<description>
+			<p>You are immune to cold and necrotic damage, and vulnerable to fire and radiant damage. Your melee hits deal an extra 3d6 necrotic damage, and you regain 3d6 hit points. If that would take you above your maximum, you gain one level of exhaustion and this power stops until the next dawn.</p>
+			<p><i>Source: Book of Ebon Tides, p. 197</i></p>
+		</description>
+		<sheet>
+			<description>Immune to necrotic damage; vulnerable to fire and radiant. Melee hits: +3d6 necrotic and regain 3d6 HP. Going over your maximum costs one level of exhaustion and stops this until dawn. [BET]</description>
+		</sheet>
+		<setters>
+			<set name="category">Magic Armor</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">body</set>
+			<set name="armor">Heavy</set>
+			<set name="type" addition="Heavy">Armor</set>
+			<set name="attunement">true</set>
+			<set name="rarity">Very Rare</set>
+		</setters>
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_IMMUNITY_COLD" />
+		</rules>
+	</element>
+
+	<element name="Ebony Beetle Armor" type="Magic Item" source="Book of Ebon Tides" id="ID_BET_MAGIC_ITEM_EBONY_BEETLE_ARMOR">
+		<description>
+			<p>This chitin armor has no Strength requirement or disadvantage on Stealth checks, and weighs half as much as usual. You are immune to slashing damage.</p>
+			<p><i>Source: Book of Ebon Tides, p. 197</i></p>
+		</description>
+		<sheet>
+			<description>Immune to slashing damage. No Strength requirement or Stealth disadvantage. [BET]</description>
+		</sheet>
+		<setters>
+			<set name="category">Magic Armor</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">body</set>
+			<set name="armor">Medium||Heavy</set>
+			<set name="type" addition="Medium or Heavy">Armor</set>
+			<set name="rarity">Rare</set>
+		</setters>
+	</element>
+
+	<element name="Ghost Armor" type="Magic Item" source="Book of Ebon Tides" id="ID_BET_MAGIC_ITEM_GHOST_ARMOR">
+		<description>
+			<p>As a bonus action, you become incorporeal for 1 round, and can move through creatures and objects as difficult terrain. You take 1d10 force damage if you end your turn inside an object. You can use this for a number of rounds per day equal to your level.</p>
+			<p><i>Source: Book of Ebon Tides, p. 198</i></p>
+		</description>
+		<sheet action="Bonus Action" usage="{{level}} Rounds/Day">
+			<description>For 1 round, move through creatures and objects as difficult terrain. [BET]</description>
+		</sheet>
+		<setters>
+			<set name="category">Magic Armor</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">body</set>
+			<set name="armor">Light||Medium</set>
+			<set name="type" addition="Light or Medium">Armor</set>
+			<set name="attunement">true</set>
+			<set name="rarity">Rare</set>
+		</setters>
+	</element>
+
+	<element name="Midnight Armor" type="Magic Item" source="Book of Ebon Tides" id="ID_BET_MAGIC_ITEM_MIDNIGHT_ARMOR">
+		<description>
+			<p>You have a +1 bonus to AC, resistance to radiant damage, and advantage on Stealth checks. The armor is invisible in sunlight.</p>
+			<p><i>Source: Book of Ebon Tides, p. 198</i></p>
+		</description>
+		<sheet>
+			<description>Advantage on Stealth checks. [BET]</description>
+		</sheet>
+		<setters>
+			<set name="category">Magic Armor</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">body</set>
+			<set name="armor">Light||Hide Armor</set>
+			<set name="type" addition="Light or Hide">Armor</set>
+			<set name="attunement">true</set>
+			<set name="rarity">Very Rare</set>
+			<set name="enhancement">1</set>
+		</setters>
+		<rules>
+			<stat name="ac:misc" value="1" />
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_RADIANT" />
+		</rules>
+	</element>
+
+	<element name="Moonbeam Chain Mail" type="Magic Item" source="Book of Ebon Tides" id="ID_BET_MAGIC_ITEM_MOONBEAM_CHAIN_MAIL">
+		<description>
+			<p>This 5-pound armor always glows. You have a +1 bonus to AC, or +2 in moonlight, and one more use of Wild Shape. You are proficient with it.</p>
+			<p><i>Source: Book of Ebon Tides, p. 198</i></p>
+		</description>
+		<sheet>
+			<description>+2 to AC instead of +1 in moonlight. One more use of Wild Shape. It always glows. [BET]</description>
+		</sheet>
+		<setters>
+			<set name="category">Magic Armor</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">body</set>
+			<set name="armor">Chain Mail</set>
+			<set name="type" addition="Chain Mail">Armor</set>
+			<set name="attunement" addition="by a Druid">true</set>
+			<set name="rarity">Very Rare</set>
+			<set name="enhancement">1</set>
+		</setters>
+		<rules>
+			<stat name="ac:misc" value="1" />
+		</rules>
+	</element>
+
+	<element name="Moonstone Banded Armor" type="Magic Item" source="Book of Ebon Tides" id="ID_BET_MAGIC_ITEM_MOONSTONE_BANDED_ARMOR">
+		<description>
+			<p>This glowing armor weighs half as much as usual. You have advantage on saves against effects that involve cold, necrotic, or radiant damage.</p>
+			<p><i>Source: Book of Ebon Tides, p. 198</i></p>
+		</description>
+		<sheet>
+			<description>Advantage on saves against effects that involve cold, necrotic, or radiant damage. [BET]</description>
+		</sheet>
+		<setters>
+			<set name="category">Magic Armor</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">body</set>
+			<set name="armor">Heavy</set>
+			<set name="type" addition="Heavy">Armor</set>
+			<set name="attunement">true</set>
+			<set name="rarity">Rare</set>
+		</setters>
+	</element>
+
+	<element name="Rattling Armor" type="Magic Item" source="Book of Ebon Tides" id="ID_BET_MAGIC_ITEM_RATTLING_ARMOR">
+		<description>
+			<p>You have resistance to necrotic damage. As an action once until the next dawn, you can cast <i>fear</i>.</p>
+			<p><i>Source: Book of Ebon Tides, p. 198</i></p>
+		</description>
+		<sheet action="Action" usage="1/Dawn">
+			<description>Cast Fear. [BET]</description>
+		</sheet>
+		<setters>
+			<set name="category">Magic Armor</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">body</set>
+			<set name="armor">Splint Armor</set>
+			<set name="type" addition="Splint">Armor</set>
+			<set name="attunement">true</set>
+			<set name="rarity">Rare</set>
+		</setters>
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_NECROTIC" />
+		</rules>
+	</element>
+
+	<element name="Serpent Hide" type="Magic Item" source="Book of Ebon Tides" id="ID_BET_MAGIC_ITEM_SERPENT_HIDE">
+		<description>
+			<p>With a command word, you take the form of a giant constrictor snake for as long as you like. Once you return to your own form, you can’t do this again until you finish a long rest.</p>
+			<p><i>Source: Book of Ebon Tides, p. 198</i></p>
+		</description>
+		<sheet usage="1/Long Rest">
+			<description>Become a giant constrictor snake for as long as you like. [BET]</description>
+		</sheet>
+		<setters>
+			<set name="category">Magic Armor</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">body</set>
+			<set name="armor">Hide Armor</set>
+			<set name="type" addition="Hide">Armor</set>
+			<set name="attunement">true</set>
+			<set name="rarity">Rare</set>
+		</setters>
+	</element>
+
+	<element name="Umbral Armor" type="Magic Item" source="Book of Ebon Tides" id="ID_BET_MAGIC_ITEM_UMBRAL_ARMOR">
+		<description>
+			<p>Trailing shadows give disadvantage on attempts to track you and on ranged attacks against you. Bright light ends both, and gives attacks against you a +2 bonus.</p>
+			<p><i>Source: Book of Ebon Tides, p. 199</i></p>
+		</description>
+		<sheet>
+			<description>Disadvantage to track you and on ranged attacks against you. In bright light, attacks against you have +2 instead. [BET]</description>
+		</sheet>
+		<setters>
+			<set name="category">Magic Armor</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">body</set>
+			<set name="armor">Light||Medium||Heavy</set>
+			<set name="type" addition="Light, Medium, or Heavy">Armor</set>
+			<set name="rarity">Rare</set>
+		</setters>
+	</element>
+
+	<element name="Road Warden Shield" type="Magic Item" source="Book of Ebon Tides" id="ID_BET_MAGIC_ITEM_ROAD_WARDEN_SHIELD">
+		<description>
+			<p>With a command word, you seal part of a shadow road into a loop, so that creatures walking it return to their starting point after 120 feet. It ends for a creature that steps off the path, or entirely if the shield is destroyed or you speak the word again.</p>
+			<p><i>Source: Book of Ebon Tides, p. 198</i></p>
+		</description>
+		<sheet>
+			<description>Turn part of a shadow road into a 120-ft. loop. [BET]</description>
+		</sheet>
+		<setters>
+			<set name="category">Magic Armor</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">secondary</set>
+			<set name="armor">Shield</set>
+			<set name="type" addition="Shield">Armor</set>
+			<set name="rarity">Common</set>
+		</setters>
+	</element>
+
+	<element name="Shield of Blinding" type="Magic Item" source="Book of Ebon Tides" id="ID_BET_MAGIC_ITEM_SHIELD_OF_BLINDING">
+		<description>
+			<p>With a command word, a creature you can see makes a Constitution save or is blinded for 1 minute, repeating the save at the end of each of its turns. (The book gives no range, save DC, or limit.)</p>
+			<p><i>Source: Book of Ebon Tides, p. 198</i></p>
+		</description>
+		<sheet>
+			<description>A creature you can see: Constitution save or blinded for 1 minute (save at the end of each turn). [BET]</description>
+		</sheet>
+		<setters>
+			<set name="category">Magic Armor</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">secondary</set>
+			<set name="armor">Shield</set>
+			<set name="type" addition="Shield">Armor</set>
+			<set name="rarity">Uncommon</set>
+		</setters>
+	</element>
+
+	<element name="Shield of Crows" type="Magic Item" source="Book of Ebon Tides" id="ID_BET_MAGIC_ITEM_SHIELD_OF_CROWS">
+		<description>
+			<p>With a command word, you call a swarm of ravens for up to 12 hours to scout, give warnings, and keep watch. They don’t fight, and flee from danger. Before you can call them again, you must leave food on the shield during a short rest.</p>
+			<p class="indent">You can speak with crows and other corvids.</p>
+			<p><i>Source: Book of Ebon Tides, p. 198</i></p>
+		</description>
+		<sheet>
+			<description>Call ravens to scout and keep watch for 12 hours; feed them on a short rest first to repeat. You can speak with corvids. [BET]</description>
+		</sheet>
+		<setters>
+			<set name="category">Magic Armor</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">secondary</set>
+			<set name="armor">Shield</set>
+			<set name="type" addition="Shield">Armor</set>
+			<set name="rarity">Common</set>
+		</setters>
+	</element>
+
+	<element name="Shield of Dawn’s Herald" type="Magic Item" source="Book of Ebon Tides" id="ID_BET_MAGIC_ITEM_SHIELD_OF_DAWNS_HERALD">
+		<description>
+			<p>The shield has 3 charges and regains 1d3 daily at dawn. You can expend 1 to shine a beam 10 feet wide and 120 feet long for up to 1 minute, with concentration. It shows everything in its true form, and undead take 1d6 radiant damage each round they stay in it.</p>
+			<p><i>Source: Book of Ebon Tides, p. 198</i></p>
+		</description>
+		<sheet>
+			<description>Concentration, 1 minute: a 120-ft. beam, 10 ft. wide, shows true forms and deals undead 1d6 radiant damage per round. [BET]</description>
+		</sheet>
+		<setters>
+			<set name="category">Magic Armor</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">secondary</set>
+			<set name="armor">Shield</set>
+			<set name="type" addition="Shield">Armor</set>
+			<set name="attunement">true</set>
+			<set name="rarity">Very Rare</set>
+			<set name="charges">3</set>
+		</setters>
+	</element>
+
+	<element name="Shield of Otters" type="Magic Item" source="Book of Ebon Tides" id="ID_BET_MAGIC_ITEM_SHIELD_OF_OTTERS">
+		<description>
+			<p>With a command word, you call two otters (giant weasel statistics) for up to 12 hours to scout, give warnings, and keep watch. They don’t fight, and flee from danger. Before you can call them again, you must leave fish or similar food on the shield during a short rest.</p>
+			<p class="indent">You can speak with otters, seals, and other aquatic mammals.</p>
+			<p><i>Source: Book of Ebon Tides, p. 199</i></p>
+		</description>
+		<sheet>
+			<description>Call two otters to scout and keep watch for 12 hours; feed them on a short rest first to repeat. You can speak with aquatic mammals. [BET]</description>
+		</sheet>
+		<setters>
+			<set name="category">Magic Armor</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">secondary</set>
+			<set name="armor">Shield</set>
+			<set name="type" addition="Shield">Armor</set>
+			<set name="rarity">Uncommon</set>
+		</setters>
+	</element>
+
+	<element name="Shield of Swans" type="Magic Item" source="Book of Ebon Tides" id="ID_BET_MAGIC_ITEM_SHIELD_OF_SWANS">
+		<description>
+			<p>The shield has 3 charges and regains 1d3 daily at dawn. With a command word, you can expend 1 for a fly speed of 60 feet for 1d4 rounds, and know when it will end. You can speak with swans and other aquatic birds.</p>
+			<p><i>Source: Book of Ebon Tides, p. 199</i></p>
+		</description>
+		<sheet>
+			<description>Fly 60 ft. for 1d4 rounds. You can speak with aquatic birds. [BET]</description>
+		</sheet>
+		<setters>
+			<set name="category">Magic Armor</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">secondary</set>
+			<set name="armor">Shield</set>
+			<set name="type" addition="Shield">Armor</set>
+			<set name="rarity">Common</set>
+			<set name="charges">3</set>
+		</setters>
+	</element>
+
+	<element name="Ale Seed" type="Magic Item" source="Book of Ebon Tides" id="ID_BET_MAGIC_ITEM_ALE_SEED">
+		<description>
+			<p>It becomes a cask of about 4 gallons of good ale, with 4 tankards.</p>
+			<p class="indent">Throw it at least 5 feet away. The result is permanent in the Shadow Realm, or lasts 2d12 hours elsewhere. <i>Dispel magic</i> (DC 13) ends it.</p>
+			<p><i>Source: Book of Ebon Tides, p. 199</i></p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">misc</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Common</set>
+			<set name="stackable">true</set>
+		</setters>
+	</element>
+
+	<element name="Bonfire Seed" type="Magic Item" source="Book of Ebon Tides" id="ID_BET_MAGIC_ITEM_BONFIRE_SEED">
+		<description>
+			<p>It becomes a 5-foot-wide bonfire that burns for 1d4 hours. To throw it into a creature’s space, make a ranged attack. On a miss, it lands in a neighboring space. The fire deals 2d6 fire damage to a creature that starts its turn in it.</p>
+			<p class="indent">Throw it at least 5 feet away. The result is permanent in the Shadow Realm, or lasts 2d12 hours elsewhere. <i>Dispel magic</i> (DC 13) ends it.</p>
+			<p><i>Source: Book of Ebon Tides, p. 199</i></p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">misc</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Common</set>
+			<set name="stackable">true</set>
+		</setters>
+	</element>
+
+	<element name="Bridge Seed" type="Magic Item" source="Book of Ebon Tides" id="ID_BET_MAGIC_ITEM_BRIDGE_SEED">
+		<description>
+			<p>It becomes a wooden bridge on stone piers, up to 40 feet long. A creature in its space ends up standing on it unharmed. Floods and fire can destroy it.</p>
+			<p class="indent">Throw it at least 5 feet away. The result is permanent in the Shadow Realm, or lasts 2d12 hours elsewhere. <i>Dispel magic</i> (DC 13) ends it.</p>
+			<p><i>Source: Book of Ebon Tides, p. 199</i></p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">misc</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+			<set name="stackable">true</set>
+		</setters>
+	</element>
+
+	<element name="Dragon Seed" type="Magic Item" source="Book of Ebon Tides" id="ID_BET_MAGIC_ITEM_DRAGON_SEED">
+		<description>
+			<p>It becomes a dragon that sees you as a friend, and talks and travels with you for 24 hours. It defends itself, and may defend you. After each further 24 hours, you make a Charisma save, and it vanishes when you fail. The lantern dragonette, lindwurm, and wind, mithral, and flame dragons are in <i>Tome of Beasts</i>.</p>
+			<table><thead><tr><td>d20</td><td>Dragon</td><td>Charisma DC</td></tr></thead><tr><td>1–2</td><td>Lantern dragonette</td><td>8</td></tr><tr><td>3–4</td><td>Wind dragon wyrmling</td><td>9</td></tr><tr><td>5–6</td><td>White dragon wyrmling</td><td>10</td></tr><tr><td>7</td><td>Lindwurm</td><td>10</td></tr><tr><td>8</td><td>Red dragon wyrmling</td><td>11</td></tr><tr><td>9</td><td>Young white dragon</td><td>11</td></tr><tr><td>10</td><td>Young mithral dragon</td><td>12</td></tr><tr><td>11</td><td>Young brass dragon</td><td>13</td></tr><tr><td>12</td><td>Young copper dragon</td><td>14</td></tr><tr><td>13</td><td>Young blue dragon</td><td>15</td></tr><tr><td>14</td><td>Young green dragon</td><td>16</td></tr><tr><td>15</td><td>Young flame dragon</td><td>17</td></tr><tr><td>16</td><td>Young gold dragon</td><td>18</td></tr><tr><td>17</td><td>Adult white dragon</td><td>19</td></tr><tr><td>18</td><td>Adult mithral dragon</td><td>20</td></tr><tr><td>19</td><td>Adult silver dragon</td><td>21</td></tr><tr><td>20</td><td>Adult red dragon</td><td>22</td></tr></table>
+			<p class="indent">Throw it at least 5 feet away. The result is permanent in the Shadow Realm, or lasts 2d12 hours elsewhere. <i>Dispel magic</i> (DC 13) ends it.</p>
+			<p><i>Source: Book of Ebon Tides, p. 200</i></p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">misc</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Very Rare</set>
+			<set name="stackable">true</set>
+		</setters>
+	</element>
+
+	<element name="Forest Seed" type="Magic Item" source="Book of Ebon Tides" id="ID_BET_MAGIC_ITEM_FOREST_SEED">
+		<description>
+			<p>Make a Nature or Survival check. Burning a whole tree within the first month turns it all to smoke in 10 minutes.</p>
+			<table><thead><tr><td>Check</td><td>Forest</td></tr></thead><tr><td>10 or less</td><td>A copse 50 feet across, with one bird.</td></tr><tr><td>11–15</td><td>A pine grove 500 feet across, with a path only you know.</td></tr><tr><td>16–19</td><td>A mixed forest 1 mile across, with ponds, streams, hollow trees, wildlife, and 1d6 + 1 paths only you know.</td></tr><tr><td>20+</td><td>A woodland more than 50 miles across, rich in wildlife, with a treant that is friendly to you.</td></tr></table>
+			<p class="indent">Throw it at least 5 feet away. The result is permanent in the Shadow Realm, or lasts 2d12 hours elsewhere. <i>Dispel magic</i> (DC 13) ends it.</p>
+			<p><i>Source: Book of Ebon Tides, p. 200</i></p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">misc</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Rare</set>
+			<set name="stackable">true</set>
+		</setters>
+	</element>
+
+	<element name="Knightly Seed" type="Magic Item" source="Book of Ebon Tides" id="ID_BET_MAGIC_ITEM_KNIGHTLY_SEED">
+		<description>
+			<p>Crack it and throw it with an Athletics or Acrobatics check. A knight and steed serve you for a week and a day (as a squire, if you are a titled knight). The green, wyvern, and infernal knights and the war wyvern are in <i>Creature Codex</i>.</p>
+			<table><thead><tr><td>Check</td><td>Result</td></tr></thead><tr><td>10 or less</td><td>Knight with warhorse</td></tr><tr><td>11–15</td><td>Green knight of the woods with warhorse</td></tr><tr><td>16–19</td><td>Wyvern knight with war wyvern</td></tr><tr><td>20+</td><td>Infernal knight (devil) on nightmare</td></tr></table>
+			<p class="indent">Throw it at least 5 feet away. The result is permanent in the Shadow Realm, or lasts 2d12 hours elsewhere. <i>Dispel magic</i> (DC 13) ends it.</p>
+			<p><i>Source: Book of Ebon Tides, p. 201</i></p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">misc</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+			<set name="stackable">true</set>
+		</setters>
+	</element>
+
+	<element name="Messenger Owl Seed" type="Magic Item" source="Book of Ebon Tides" id="ID_BET_MAGIC_ITEM_MESSENGER_OWL_SEED">
+		<description>
+			<p>It becomes an owl with an Intelligence of 14 that speaks Common and Umbral. It carries a spoken message and up to 1 pound as far as 30 miles to a person, a title, or a place. It waits up to 4 hours for a reply to bring back, or else vanishes.</p>
+			<p class="indent">Throw it at least 5 feet away. The result is permanent in the Shadow Realm, or lasts 2d12 hours elsewhere. <i>Dispel magic</i> (DC 13) ends it.</p>
+			<p><i>Source: Book of Ebon Tides, p. 201</i></p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">misc</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Common</set>
+			<set name="stackable">true</set>
+		</setters>
+	</element>
+
+	<element name="Orchard Seed" type="Magic Item" source="Book of Ebon Tides" id="ID_BET_MAGIC_ITEM_ORCHARD_SEED">
+		<description>
+			<p>Make a Nature or Survival check for an orchard in ripe fruit. Burning a whole tree within the first month turns it all to smoke in 10 minutes.</p>
+			<table><thead><tr><td>Check</td><td>Orchard</td></tr></thead><tr><td>10 or less</td><td>Two nut trees.</td></tr><tr><td>11–15</td><td>1d6 + 4 fruit trees of one kind. Eating from them nourishes for a day.</td></tr><tr><td>16–19</td><td>3d6 fruit trees. On the first day, the fruit works like <i>goodberry</i>, healing up to 10 hit points in all, and nourishes for a day.</td></tr><tr><td>20+</td><td>3d12 fruit trees. On the first day, the fruit nourishes for a day, acts as a long rest, and heals up to 10 hit points per creature.</td></tr></table>
+			<p class="indent">Throw it at least 5 feet away. The result is permanent in the Shadow Realm, or lasts 2d12 hours elsewhere. <i>Dispel magic</i> (DC 13) ends it.</p>
+			<p><i>Source: Book of Ebon Tides, p. 201</i></p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">misc</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+			<set name="stackable">true</set>
+		</setters>
+	</element>
+
+	<element name="Rain and Thunder Seed" type="Magic Item" source="Book of Ebon Tides" id="ID_BET_MAGIC_ITEM_RAIN_AND_THUNDER_SEED">
+		<description>
+			<p>Outdoors only. For 1d8 hours, you control precipitation, temperature, and wind within 5 miles, with changes taking 30 minutes, but only to make the weather worse. Any lightning is beyond your control, though it doesn’t strike near you. <i>Control weather</i> or <i>counterspell</i> stops it.</p>
+			<p class="indent">Throw it at least 5 feet away. The result is permanent in the Shadow Realm, or lasts 2d12 hours elsewhere. <i>Dispel magic</i> (DC 13) ends it.</p>
+			<p><i>Source: Book of Ebon Tides, p. 201</i></p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">misc</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Common</set>
+			<set name="stackable">true</set>
+		</setters>
+	</element>
+
+	<element name="Road Seed" type="Magic Item" source="Book of Ebon Tides" id="ID_BET_MAGIC_ITEM_ROAD_SEED">
+		<description>
+			<p>Outdoors only. It becomes a good road up to 5 miles long through any terrain, with up to one bridge (50 feet) and supports for one stretch of marsh, hillside, or mountain. With a <i>tavern seed</i>, it is twice as long. <i>Earthquake</i> or <i>shadow walk</i> removes it.</p>
+			<p class="indent">Throw it at least 5 feet away. The result is permanent in the Shadow Realm, or lasts 2d12 hours elsewhere. <i>Dispel magic</i> (DC 13) ends it.</p>
+			<p><i>Source: Book of Ebon Tides, p. 202</i></p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">misc</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+			<set name="stackable">true</set>
+		</setters>
+	</element>
+
+	<element name="Stallion Seed" type="Magic Item" source="Book of Ebon Tides" id="ID_BET_MAGIC_ITEM_STALLION_SEED">
+		<description>
+			<p>It becomes a courser with an Intelligence of 14 that speaks Common and Umbral, and carries you up to 30 miles to a place or along a road. In combat, it uses warhorse statistics and flees with you as soon as it can.</p>
+			<p class="indent">Throw it at least 5 feet away. The result is permanent in the Shadow Realm, or lasts 2d12 hours elsewhere. <i>Dispel magic</i> (DC 13) ends it.</p>
+			<p><i>Source: Book of Ebon Tides, p. 202</i></p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">misc</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Common</set>
+			<set name="stackable">true</set>
+		</setters>
+	</element>
+
+	<element name="Tavern Seed" type="Magic Item" source="Book of Ebon Tides" id="ID_BET_MAGIC_ITEM_TAVERN_SEED">
+		<description>
+			<p>Outdoors only. It becomes a two-floor tavern, about 40 by 20 feet, in the local style, with one room to rent and a cook, a bartender, and a servant. In a settlement, neighboring buildings shift to make room. With a <i>road seed</i>, it also has stables.</p>
+			<p class="indent">Throw it at least 5 feet away. The result is permanent in the Shadow Realm, or lasts 2d12 hours elsewhere. <i>Dispel magic</i> (DC 13) ends it.</p>
+			<p><i>Source: Book of Ebon Tides, p. 202</i></p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">misc</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+			<set name="stackable">true</set>
+		</setters>
+	</element>
+
+	<element name="Philter of Boundless Joy" type="Magic Item" source="Book of Ebon Tides" id="ID_BET_MAGIC_ITEM_PHILTER_OF_BOUNDLESS_JOY">
+		<description>
+			<p>Its maker sets the memories it holds. You remember pure happiness. You gain the effects of a short rest, and have advantage on Charisma checks for 1 hour. It cancels a <i>philter of deep despair</i>.</p>
+			<p><i>Source: Book of Ebon Tides, p. 202</i></p>
+		</description>
+		<setters>
+			<set name="category">Potions</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="type">Potion</set>
+			<set name="rarity">Uncommon</set>
+			<set name="stackable">true</set>
+		</setters>
+	</element>
+
+	<element name="Philter of Deep Despair" type="Magic Item" source="Book of Ebon Tides" id="ID_BET_MAGIC_ITEM_PHILTER_OF_DEEP_DESPAIR">
+		<description>
+			<p>Its maker sets the memories it holds. You remember heart-rending sorrow. For 1 hour, you have advantage on Wisdom saves but can’t take bonus actions. It cancels a <i>philter of boundless joy</i>.</p>
+			<p><i>Source: Book of Ebon Tides, p. 202</i></p>
+		</description>
+		<setters>
+			<set name="category">Potions</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="type">Potion</set>
+			<set name="rarity">Rare</set>
+			<set name="stackable">true</set>
+		</setters>
+	</element>
+
+	<element name="Philter of Enchanted Fortune" type="Magic Item" source="Book of Ebon Tides" id="ID_BET_MAGIC_ITEM_PHILTER_OF_ENCHANTED_FORTUNE">
+		<description>
+			<p>Its maker sets the memories it holds. You remember staggering good luck. You have advantage on your next three ability checks, attack rolls, or saves, death saves included.</p>
+			<p><i>Source: Book of Ebon Tides, p. 203</i></p>
+		</description>
+		<setters>
+			<set name="category">Potions</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="type">Potion</set>
+			<set name="rarity">Rare</set>
+			<set name="stackable">true</set>
+		</setters>
+	</element>
+
+	<element name="Philter of Innocence" type="Magic Item" source="Book of Ebon Tides" id="ID_BET_MAGIC_ITEM_PHILTER_OF_INNOCENCE">
+		<description>
+			<p>Its maker sets the memories it holds. You return to a childlike state. For 1 hour, you have resistance to psychic damage and advantage on Constitution checks.</p>
+			<p><i>Source: Book of Ebon Tides, p. 203</i></p>
+		</description>
+		<setters>
+			<set name="category">Potions</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="type">Potion</set>
+			<set name="rarity">Rare</set>
+			<set name="stackable">true</set>
+		</setters>
+	</element>
+
+	<element name="Philter of Loving Kindness" type="Magic Item" source="Book of Ebon Tides" id="ID_BET_MAGIC_ITEM_PHILTER_OF_LOVING_KINDNESS">
+		<description>
+			<p>Its maker sets the memories it holds. You remember love and acceptance. For 1 hour, enchantment spells can’t affect you.</p>
+			<p><i>Source: Book of Ebon Tides, p. 203</i></p>
+		</description>
+		<setters>
+			<set name="category">Potions</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="type">Potion</set>
+			<set name="rarity">Rare</set>
+			<set name="stackable">true</set>
+		</setters>
+	</element>
+
+	<element name="Philter of Lust" type="Magic Item" source="Book of Ebon Tides" id="ID_BET_MAGIC_ITEM_PHILTER_OF_LUST">
+		<description>
+			<p>Its maker sets the memories it holds. You must succeed on a DC 13 Wisdom save or spend up to 1 minute seeking out the person whose affection, or the object whose possession, you most desire. You repeat the save at the end of each of your turns, ending the effect on a success.</p>
+			<p><i>Source: Book of Ebon Tides, p. 203</i></p>
+		</description>
+		<setters>
+			<set name="category">Potions</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="type">Potion</set>
+			<set name="rarity">Uncommon</set>
+			<set name="stackable">true</set>
+		</setters>
+	</element>
+
+	<element name="Philter of Mercy" type="Magic Item" source="Book of Ebon Tides" id="ID_BET_MAGIC_ITEM_PHILTER_OF_MERCY">
+		<description>
+			<p>Its maker sets the memories it holds. You remember mercy and forgiveness. For 1 hour, you are immune to being frightened and have advantage on Wisdom checks. It cancels a <i>philter of righteous anger</i>.</p>
+			<p><i>Source: Book of Ebon Tides, p. 203</i></p>
+		</description>
+		<setters>
+			<set name="category">Potions</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="type">Potion</set>
+			<set name="rarity">Rare</set>
+			<set name="stackable">true</set>
+		</setters>
+	</element>
+
+	<element name="Philter of Righteous Anger" type="Magic Item" source="Book of Ebon Tides" id="ID_BET_MAGIC_ITEM_PHILTER_OF_RIGHTEOUS_ANGER">
+		<description>
+			<p>Its maker sets the memories it holds. You must succeed on a DC 13 Wisdom save or rage for 1 minute, repeating the save at the end of each of your turns. Meanwhile, you have advantage on melee attack rolls, and your melee weapon attacks deal an extra 1d6 damage. You can’t tell friend from foe: you must attack the nearest creature, or Dash toward it. It cancels a <i>philter of mercy</i>.</p>
+			<p><i>Source: Book of Ebon Tides, p. 203</i></p>
+		</description>
+		<setters>
+			<set name="category">Potions</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="type">Potion</set>
+			<set name="rarity">Uncommon</set>
+			<set name="stackable">true</set>
+		</setters>
+	</element>
+
+	<element name="Philter of Waking Dreams" type="Magic Item" source="Book of Ebon Tides" id="ID_BET_MAGIC_ITEM_PHILTER_OF_WAKING_DREAMS">
+		<description>
+			<p>Its maker sets the memories it holds. For 1 round, you can’t act while you live through one important scene. You never forget it, or the faces and names of anyone in it. With a DC 13 Insight check, you also note relationships, status, and the place. The memory can’t be false, though time or feeling may color it.</p>
+			<p><i>Source: Book of Ebon Tides, p. 203</i></p>
+		</description>
+		<setters>
+			<set name="category">Potions</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="type">Potion</set>
+			<set name="rarity">Uncommon</set>
+			<set name="stackable">true</set>
+		</setters>
+	</element>
+
+	<element name="Book of Ebon Tides" type="Magic Item" source="Book of Ebon Tides" id="ID_BET_MAGIC_ITEM_BOOK_OF_EBON_TIDES">
+		<description>
+			<p>Only wizards, elves, and shadow fey can open its lock. It has 15 charges and regains 2d6 + 3 daily before dawn. If you expend the last, roll a d20. On a 1, it loses its Spells property.</p>
+			<p class="indent"><b><i>Ebon Tides.</i></b> After 100 hours of study over at least 30 days, you can spend 1 minute and 5 charges to reshape natural terrain you can see in the Shadow Realm. Make an Arcana check and choose one change at your result or lower. On a 1, an overshadow also appears and attacks. On a 20, choose two. Great powers can prevent this in their domain.</p>
+			<table><thead><tr><td>DC</td><td>Change</td></tr></thead><tr><td>8</td><td>Obscure a path and all signs of passage (30 feet per point over 7).</td></tr><tr><td>10</td><td>Create a grove (30 feet across per point over 9).</td></tr><tr><td>11</td><td>Create or dry up a pond or lake (1 foot wide per point over 11, as printed).</td></tr><tr><td>12</td><td>Create a stream (1 foot wide per point over 11).</td></tr><tr><td>13</td><td>Overgrow a road (300 feet per point over 12).</td></tr><tr><td>14</td><td>Move a river (300 feet per point over 13).</td></tr><tr><td>15</td><td>Move a forest (300 feet per point over 14).</td></tr><tr><td>16</td><td>Create a small hill, riverbank, or cliff (10 feet tall per point over 15).</td></tr><tr><td>17</td><td>Turn a small forest into grassland or back (30 feet across per point over 16).</td></tr><tr><td>18</td><td>Create a river (10 feet wide per point over 17).</td></tr><tr><td>19</td><td>Turn a large forest into grassland or back (300 feet across per point over 19).</td></tr><tr><td>20</td><td>Create a mountain (1,000 feet high per point over 19).</td></tr><tr><td>22</td><td>Shrink a hill or mountain (1,000 feet per point over 21).</td></tr></table>
+			<p class="indent"><b><i>Shadow Lore.</i></b> After 10 minutes of research (during a short rest, if you like), your proficiency bonus is doubled for Arcana, History, and Religion checks about the Shadow Realm or its creatures for 24 hours. If you lack proficiency in those skills, you have it for such checks.</p>
+			<p class="indent"><b><i>Spells.</i></b> As an action, you can cast these with your own spellcasting: <i>darkness</i> (2 charges), <i>mirror image</i> (2), <i>see invisibility</i> (2), <i>phantasmal killer</i> (4), <i>seeming</i> (5), or <i>minor illusion</i> (free). From <i>Deep Magic</i>: <i>cloak of shadow</i> (1), <i>slither</i> (2), <i>shadow step</i> (4), <i>shadow gateway</i> (5), or <i>douse light</i> (free).</p>
+			<p class="indent"><b><i>Retributive Shadows.</i></b> As an action, you rip the book in half, destroying it. Four 10-foot cubes of shadow move out in the cardinal directions, up to 20 feet each round, working like <i>creeping darkness</i> (<i>Deep Magic</i>) with 1d6 more necrotic damage per charge left. Or the GM can use <i>incendiary cloud</i> centered on you, dealing necrotic damage, with 1d4 more per charge left.</p>
+			<p><i>Source: Book of Ebon Tides, p. 204</i></p>
+		</description>
+		<sheet action="Action">
+			<description>Cast Darkness, Mirror Image, or See Invisibility (2), Phantasmal Killer (4), Seeming (5), or Minor Illusion (free). 1 minute and 5 charges: reshape Shadow Realm terrain (Arcana check). [BET]</description>
+		</sheet>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">onehand</set>
+			<set name="type">Wondrous Item</set>
+			<set name="attunement" addition="by a Wizard">true</set>
+			<set name="rarity">Very Rare</set>
+			<set name="charges">15</set>
+		</setters>
+	</element>
+
+	<element name="Collapsible Mountain" type="Magic Item" source="Book of Ebon Tides" id="ID_BET_MAGIC_ITEM_COLLAPSIBLE_MOUNTAIN">
+		<description>
+			<p>As an action, you speak a command word to raise a pine-covered mountain 2,500 feet tall, beneath you or beneath a creature you can see at least 120 feet away. Beneath you, others may end up hundreds of feet below, combat ends between creatures that aren’t adjacent, and groups move about 2d6 × 100 feet apart. Beneath another, you and adjacent creatures stay where you are.</p>
+			<p class="indent">It feeds and waters 15 humanoids or five steeds each day. The word again collapses it without harm. Those who don’t know what it is count as surprised if combat follows.</p>
+			<p><i>Source: Book of Ebon Tides, p. 205</i></p>
+		</description>
+		<sheet action="Action">
+			<description>Raise or collapse a 2,500-ft. mountain beneath you, or beneath a creature you can see 120+ ft. away. [BET]</description>
+		</sheet>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">misc</set>
+			<set name="type">Wondrous Item</set>
+			<set name="attunement">true</set>
+			<set name="rarity">Legendary</set>
+		</setters>
+	</element>
+
+	<element name="Crown of Infinite Midnight" type="Magic Item" source="Book of Ebon Tides" id="ID_BET_MAGIC_ITEM_CROWN_OF_INFINITE_MIDNIGHT">
+		<description>
+			<p>This helm holds 1d12 sapphires, 2d12 black opals, and 3d12 obsidians. A gem pried out turns to dust, and without gems it has no magic.</p>
+			<ul><li><b><i>Spells.</i></b> As an action, you can destroy a gem to cast <i>darkness</i> (obsidian), <i>vampiric touch</i> (black opal), or <i>wall of ice</i> (sapphire), save DC 17.</li><li><b><i>Sapphire.</i></b> With at least one, you have blindsight 120 feet, and living creatures that start their turn in that area take 1d6 necrotic damage.</li><li><b><i>Black opal.</i></b> With at least one, you have resistance to necrotic damage.</li><li><b><i>Obsidian.</i></b> With at least one, you can use an action to wreathe a weapon you hold in black flames. It deals an extra 1d6 fire damage until you use a bonus action to end it, or drop or stow the weapon.</li></ul>
+			<p class="indent">If you take necrotic damage from failing a save against a spell, roll a d20. On a 1, each other creature within 60 feet must succeed on a DC 17 Dexterity save or take necrotic damage equal to the number of gems. The helm is then destroyed.</p>
+			<p><i>Source: Book of Ebon Tides, p. 205</i></p>
+		</description>
+		<sheet action="Action">
+			<description>Destroy a gem to cast Darkness (obsidian), Vampiric Touch (black opal), or Wall of Ice (sapphire), DC 17. Sapphire: blindsight 120 ft. and a 1d6 necrotic aura. Black opal: necrotic resistance. Obsidian: flaming weapon (+1d6 fire). [BET]</description>
+		</sheet>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">head</set>
+			<set name="type">Wondrous Item</set>
+			<set name="attunement">true</set>
+			<set name="rarity">Very Rare</set>
+		</setters>
+	</element>
+
+	<element name="Hecate’s Lantern" type="Magic Item" source="Book of Ebon Tides" id="ID_BET_MAGIC_ITEM_HECATES_LANTERN">
+		<description>
+			<p>You must brandish the lantern to use it. It has 12 charges and regains 1d12 + 1 daily at dawn. If you expend the last, roll a d20. On a 1, it vanishes.</p>
+			<p class="indent"><b><i>Create Mire.</i></b> As an action, you expend 5 charges to create shadow mire in a 40-foot radius around you.</p>
+			<p class="indent"><b><i>Force Shift.</i></b> As an action, you expend 3 charges to make a shapeshifter you can see within 120 feet shift form. If unwilling, it can resist with a DC 13 Charisma save.</p>
+			<p class="indent"><b><i>Spells.</i></b> As an action, you can cast <i>moonbeam</i> (2 charges) at any point you can see, or <i>child of light and darkness</i> (8 charges).</p>
+			<p><i>Source: Book of Ebon Tides, p. 206</i></p>
+		</description>
+		<sheet action="Action">
+			<description>Shadow mire in a 40-ft. radius (5); force a shapeshifter within 120 ft. to shift, DC 13 Charisma save (3); Moonbeam at any point you can see (2); or Child of Light and Darkness (8). [BET]</description>
+		</sheet>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">onehand</set>
+			<set name="type">Wondrous Item</set>
+			<set name="attunement" addition="by a Cleric or Wizard">true</set>
+			<set name="rarity">Legendary</set>
+			<set name="charges">12</set>
+		</setters>
+	</element>
+
+	<element name="Instant Door" type="Magic Item" source="Book of Ebon Tides" id="ID_BET_MAGIC_ITEM_INSTANT_DOOR">
+		<description>
+			<p>This copper key makes a door in any wall within 5 feet, up to 5 feet thick, which stays until you remove it. Turned the other way, it makes a normal, nonmagical door into matching wall.</p>
+			<p><i>Source: Book of Ebon Tides, p. 206</i></p>
+		</description>
+		<sheet>
+			<description>Make a door in a wall up to 5 ft. thick, or turn a normal door into wall. [BET]</description>
+		</sheet>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">misc</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+		</setters>
+	</element>
+
+	<element name="Labyrinth Rope" type="Magic Item" source="Book of Ebon Tides" id="ID_BET_MAGIC_ITEM_LABYRINTH_ROPE">
+		<description>
+			<p>With a command word, this rope slithers toward the nearest exit of a maze or dungeon for 1 hour, at 20 feet per round, then coils up and waits.</p>
+			<p><i>Source: Book of Ebon Tides, p. 206</i></p>
+		</description>
+		<sheet>
+			<description>For 1 hour, it slithers 20 ft. per round to the nearest exit of a maze or dungeon. [BET]</description>
+		</sheet>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">misc</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Common</set>
+		</setters>
+	</element>
+
+	<element name="Moonseeker’s Lantern of Safe Returns" type="Magic Item" source="Book of Ebon Tides" id="ID_BET_MAGIC_ITEM_MOONSEEKERS_LANTERN_OF_SAFE_RETURNS">
+		<description>
+			<p>As an action, you have the lantern float 2 feet from you, with bright light for 30 feet and dim light for 30 more. You and companions within 30 feet of it can’t be surprised, unless incapacitated by something other than nonmagical sleep. In the Shadow Realm, a point of light shows the way to Corremel.</p>
+			<p><i>Source: Book of Ebon Tides, p. 206</i></p>
+		</description>
+		<sheet action="Action">
+			<description>It floats beside you with bright light 30 ft. You and companions within 30 ft. can’t be surprised. [BET]</description>
+		</sheet>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">onehand</set>
+			<set name="type">Wondrous Item</set>
+			<set name="attunement">true</set>
+			<set name="rarity">Rare</set>
+		</setters>
+	</element>
+
+	<element name="Shadow Portal Scroll" type="Magic Item" source="Book of Ebon Tides" id="ID_BET_MAGIC_ITEM_SHADOW_PORTAL_SCROLL">
+		<description>
+			<p>When you read this scroll, all creatures within 10 feet of you are taken to the Shadow Realm, usually near its maker’s home.</p>
+			<p><i>Source: Book of Ebon Tides, p. 206</i></p>
+		</description>
+		<setters>
+			<set name="category">Scrolls</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="type">Scroll</set>
+			<set name="rarity">Rare</set>
+			<set name="stackable">true</set>
+		</setters>
+	</element>
+
+	<element name="Unerring Dowsing Rod" type="Magic Item" source="Book of Ebon Tides" id="ID_BET_MAGIC_ITEM_UNERRING_DOWSING_ROD">
+		<description>
+			<p>Held in both hands, it pulls you toward the nearest fresh water, and dips above underground sources. In the Shadow Realm, that may be a barrel in a house or a flask on a belt.</p>
+			<p><i>Source: Book of Ebon Tides, p. 206</i></p>
+		</description>
+		<sheet>
+			<description>It pulls you toward the nearest fresh water. [BET]</description>
+		</sheet>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">misc</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Rare</set>
+		</setters>
+	</element>
+
+	<element name="Wine of the Starry Void" type="Magic Item" source="Book of Ebon Tides" id="ID_BET_MAGIC_ITEM_WINE_OF_THE_STARRY_VOID">
+		<description>
+			<p>Roll 10d20 and keep the results. You must use each, in any order, in place of your next ten d20 rolls for ability checks, attack rolls, saves, and death saves.</p>
+			<p><i>Source: Book of Ebon Tides, p. 207</i></p>
+		</description>
+		<setters>
+			<set name="category">Potions</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="type">Potion</set>
+			<set name="rarity">Rare</set>
+			<set name="stackable">true</set>
+		</setters>
+	</element>
+
+	<element name="Wine of the Summer Court" type="Magic Item" source="Book of Ebon Tides" id="ID_BET_MAGIC_ITEM_WINE_OF_THE_SUMMER_COURT">
+		<description>
+			<p>For 1 hour, you have advantage on Charisma checks, and can reroll one failed ability check, attack roll, or save.</p>
+			<p><i>Source: Book of Ebon Tides, p. 207</i></p>
+		</description>
+		<setters>
+			<set name="category">Potions</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="type">Potion</set>
+			<set name="rarity">Rare</set>
+			<set name="stackable">true</set>
+		</setters>
+	</element>
+
+	<element name="Wine of the Winter Court" type="Magic Item" source="Book of Ebon Tides" id="ID_BET_MAGIC_ITEM_WINE_OF_THE_WINTER_COURT">
+		<description>
+			<p>For 1 hour, you have disadvantage on Charisma checks, can’t be charmed, and add your proficiency bonus to Wisdom saves, doubled if you already add it.</p>
+			<p><i>Source: Book of Ebon Tides, p. 207</i></p>
+		</description>
+		<setters>
+			<set name="category">Potions</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="type">Potion</set>
+			<set name="rarity">Uncommon</set>
+			<set name="stackable">true</set>
+		</setters>
+	</element>
+
+	<element name="Ring of Dancing" type="Magic Item" source="Book of Ebon Tides" id="ID_BET_MAGIC_ITEM_RING_OF_DANCING">
+		<description>
+			<p>You have advantage on Persuasion checks with any fey, giant, or humanoid that has seen you dance or perform within 24 hours. While you also wear <i>boots of dancing</i>, you have advantage on Charisma checks.</p>
+			<p><i>Source: Book of Ebon Tides, p. 207</i></p>
+		</description>
+		<sheet>
+			<description>Advantage on Persuasion with fey, giants, and humanoids that saw you perform within 24 hours. With boots of dancing, advantage on Charisma checks. [BET]</description>
+		</sheet>
+		<setters>
+			<set name="category">Rings</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">ring</set>
+			<set name="type">Ring</set>
+			<set name="rarity">Uncommon</set>
+		</setters>
+	</element>
+
+	<element name="Ring of Daylight" type="Magic Item" source="Book of Ebon Tides" id="ID_BET_MAGIC_ITEM_RING_OF_DAYLIGHT">
+		<description>
+			<p>The ring has 3 charges and regains 1d3 daily at dawn. With a command word, you can expend 1 to shed bright light for 60 feet and dim light for 60 more for 1 hour. Covering your hand blocks it. It dispels darkness from spells of 3rd level or lower that it overlaps. Your attacks deal radiant damage instead of their normal type.</p>
+			<p><i>Source: Book of Ebon Tides, p. 208</i></p>
+		</description>
+		<sheet>
+			<description>Shed bright light 60 ft. for 1 hour, dispelling darkness of 3rd level or lower. Your attacks deal radiant damage. [BET]</description>
+		</sheet>
+		<setters>
+			<set name="category">Rings</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">ring</set>
+			<set name="type">Ring</set>
+			<set name="attunement">true</set>
+			<set name="rarity">Rare</set>
+			<set name="charges">3</set>
+		</setters>
+	</element>
+
+	<element name="Ring of the Ghouls" type="Magic Item" source="Book of Ebon Tides" id="ID_BET_MAGIC_ITEM_RING_OF_THE_GHOULS">
+		<description>
+			<p>The ring has 3 charges and regains 1d3 daily at dawn. When you hit with a melee attack, you can use your reaction to expend 1. The target must succeed on a DC 13 Constitution save or be paralyzed until the end of its next turn.</p>
+			<p><i>Source: Book of Ebon Tides, p. 208</i></p>
+		</description>
+		<sheet action="Reaction">
+			<description>On a melee hit: DC 13 Constitution save or paralyzed until the end of its next turn. [BET]</description>
+		</sheet>
+		<setters>
+			<set name="category">Rings</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">ring</set>
+			<set name="type">Ring</set>
+			<set name="rarity">Rare</set>
+			<set name="charges">3</set>
+		</setters>
+	</element>
+
+	<element name="Ring of Winter’s Kiss" type="Magic Item" source="Book of Ebon Tides" id="ID_BET_MAGIC_ITEM_RING_OF_WINTERS_KISS">
+		<description>
+			<p>When you take cold damage, on your next turn you can make an attack roll with a +7 bonus against a creature within 30 feet. On a hit, it takes the same cold damage you did.</p>
+			<p><i>Source: Book of Ebon Tides, p. 208</i></p>
+		</description>
+		<sheet>
+			<description>After taking cold damage, on your next turn attack a creature within 30 ft. (+7) to deal it the same cold damage. [BET]</description>
+		</sheet>
+		<setters>
+			<set name="category">Rings</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">ring</set>
+			<set name="type">Ring</set>
+			<set name="attunement">true</set>
+			<set name="rarity">Rare</set>
+		</setters>
+	</element>
+
+	<element name="Staff of Radiance" type="Magic Item" source="Book of Ebon Tides" id="ID_BET_MAGIC_ITEM_STAFF_OF_RADIANCE">
+		<description>
+			<p>You have resistance to radiant damage while you hold this staff. It has 10 charges and regains 1d6 + 4 daily at dawn. If you expend the last, roll a d20. On a 1, it becomes a cloud of fireflies.</p>
+			<p class="indent"><b><i>Spells.</i></b> As an action, you can cast these with your spell save DC: <i>daylight</i> (2 charges), <i>sunburst</i> (5), or <i>light</i> (free). From <i>Deep Magic</i>: <i>searing sun</i> (3), <i>burning radiance</i> (4), or <i>douse light</i> (free).</p>
+			<p><i>Source: Book of Ebon Tides, p. 208</i></p>
+		</description>
+		<sheet action="Action">
+			<description>Cast Daylight (2), Sunburst (5), or Light (free), or Searing Sun (3), Burning Radiance (4), or Douse Light (free) from Deep Magic. [BET]</description>
+		</sheet>
+		<setters>
+			<set name="category">Staffs</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">twohand</set>
+			<set name="type">Staff</set>
+			<set name="attunement" addition="by a Druid, Sorcerer, Warlock, or Wizard">true</set>
+			<set name="rarity">Very Rare</set>
+			<set name="charges">10</set>
+		</setters>
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_RADIANT" />
+		</rules>
+	</element>
+
+	<element name="Staff of the Void" type="Magic Item" source="Book of Ebon Tides" id="ID_BET_MAGIC_ITEM_STAFF_OF_THE_VOID">
+		<description>
+			<p>You have resistance to psychic damage while you hold this staff. It has 10 charges and regains 1d6 + 4 daily at midnight. If you expend the last, roll a d20. On a 1, it turns to ash.</p>
+			<p class="indent"><b><i>Spells.</i></b> As an action, you can cast these from <i>Deep Magic</i> with your spell save DC: <i>maddening whispers</i> (2 charges), <i>void strike</i> (3), <i>living shadows</i> (4), <i>life drain</i> (5), or <i>word of misfortune</i> (free).</p>
+			<p><i>Source: Book of Ebon Tides, p. 208</i></p>
+		</description>
+		<sheet action="Action">
+			<description>From Deep Magic: cast Maddening Whispers (2), Void Strike (3), Living Shadows (4), Life Drain (5), or Word of Misfortune (free). [BET]</description>
+		</sheet>
+		<setters>
+			<set name="category">Staffs</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">twohand</set>
+			<set name="type">Staff</set>
+			<set name="attunement" addition="by a Cleric, Sorcerer, Warlock, or Wizard">true</set>
+			<set name="rarity">Very Rare</set>
+			<set name="charges">10</set>
+		</setters>
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_PSYCHIC" />
+		</rules>
+	</element>
+
+	<element name="Wand of Shadows" type="Magic Item" source="Book of Ebon Tides" id="ID_BET_MAGIC_ITEM_WAND_OF_SHADOWS">
+		<description>
+			<p>While holding it, you have advantage on Stealth checks against creatures that rely on sight. It has 5 charges and regains 1d6 + 1 daily at midnight. As an action, you can cast <i>darkbolt</i> (<i>Deep Magic</i>, save DC 15) at 2nd level for 1 charge, plus one level per extra charge. If you expend the last, roll a d20. On a 1, the wand turns to ash.</p>
+			<p><i>Source: Book of Ebon Tides, p. 208</i></p>
+		</description>
+		<sheet action="Action">
+			<description>Cast Darkbolt (Deep Magic, DC 15) at 2nd level for 1 charge, +1 level per extra charge. Advantage on Stealth against creatures that rely on sight. [BET]</description>
+		</sheet>
+		<setters>
+			<set name="category">Wands</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">onehand</set>
+			<set name="type">Wand</set>
+			<set name="attunement" addition="by a Spellcaster">true</set>
+			<set name="rarity">Uncommon</set>
+			<set name="charges">5</set>
+		</setters>
+	</element>
+
+	<element name="Wand of Tides" type="Magic Item" source="Book of Ebon Tides" id="ID_BET_MAGIC_ITEM_WAND_OF_TIDES">
+		<description>
+			<p>While holding it, you can’t be paralyzed. It has 5 charges and regains 1d4 + 1 daily at midnight. As an action, you can expend 1 or more to fill the space around you with shadows for 3 rounds, or until you end them. Creatures moving toward you treat it as difficult terrain, and attack rolls against you have disadvantage. If you expend the last, roll a d20. On a 1, the wand turns to ash.</p>
+			<p><i>Source: Book of Ebon Tides, p. 208</i></p>
+		</description>
+		<sheet action="Action">
+			<description>For 3 rounds, attacks against you have disadvantage and moving toward you is difficult terrain. You can’t be paralyzed. [BET]</description>
+		</sheet>
+		<setters>
+			<set name="category">Wands</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">onehand</set>
+			<set name="type">Wand</set>
+			<set name="attunement" addition="by a Spellcaster">true</set>
+			<set name="rarity">Uncommon</set>
+			<set name="charges">5</set>
+		</setters>
+	</element>
+
+	<element name="Blade of Grass" type="Magic Item" source="Book of Ebon Tides" id="ID_BET_MAGIC_ITEM_BLADE_OF_GRASS">
+		<description>
+			<p>This weapon has 7 charges, all regained after a short or long rest. As a bonus action, you can expend 1 to grow thick plants in a 10-foot radius, which is difficult terrain and gives cover against ranged attacks. The growth is permanent unless you speak the command word again.</p>
+			<p><i>Source: Book of Ebon Tides, p. 209</i></p>
+		</description>
+		<sheet action="Bonus Action">
+			<description>Plants fill a 10-ft. radius: difficult terrain and cover against ranged attacks. [BET]</description>
+		</sheet>
+		<setters>
+			<set name="category">Magic Weapons</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="weapon">ID_INTERNAL_WEAPON_GROUP_SWORDS||ID_INTERNAL_WEAPON_GROUP_AXES</set>
+			<set name="type" addition="Any Sword or Axe">Weapon</set>
+			<set name="attunement" addition="by a Druid or Cleric">true</set>
+			<set name="rarity">Uncommon</set>
+			<set name="charges">7</set>
+		</setters>
+	</element>
+
+	<element name="Fey Blade" type="Magic Item" source="Book of Ebon Tides" id="ID_BET_MAGIC_ITEM_FEY_BLADE">
+		<description>
+			<p>This light weapon fits in a dagger sheath, whatever its size. You can draw or sheathe it as a bonus action.</p>
+			<p><i>Source: Book of Ebon Tides, p. 209</i></p>
+		</description>
+		<sheet action="Bonus Action">
+			<description>Draw or sheathe it. It fits in a dagger sheath. [BET]</description>
+		</sheet>
+		<setters>
+			<set name="category">Magic Weapons</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="weapon">ID_INTERNAL_WEAPON_GROUP_SWORDS||ID_INTERNAL_WEAPON_GROUP_AXES</set>
+			<set name="type" addition="Any Sword or Axe">Weapon</set>
+			<set name="rarity">Uncommon</set>
+		</setters>
+	</element>
+
+	<element name="Frostglow Weapon" type="Magic Item" source="Book of Ebon Tides" id="ID_BET_MAGIC_ITEM_FROSTGLOW_WEAPON">
+		<description>
+			<p>As a bonus action once until the next dawn, it sheds a chilling blue light. Each creature within 30 feet makes a DC 15 Constitution save. Until the start of your next turn, it is paralyzed on a failure, or has a speed of 0 on a success.</p>
+			<p><i>Source: Book of Ebon Tides, p. 209</i></p>
+		</description>
+		<sheet action="Bonus Action" usage="1/Dawn">
+			<description>Creatures within 30 ft.: DC 15 Constitution save or paralyzed until your next turn (speed 0 on a success). [BET]</description>
+		</sheet>
+		<setters>
+			<set name="category">Magic Weapons</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="weapon">Rapier||Dagger</set>
+			<set name="type" addition="Rapier or Dagger">Weapon</set>
+			<set name="attunement">true</set>
+			<set name="rarity">Rare</set>
+		</setters>
+	</element>
+
+	<element name="Hecate’s Dagger" type="Magic Item" source="Book of Ebon Tides" id="ID_BET_MAGIC_ITEM_HECATES_DAGGER">
+		<description>
+			<p>You have a +3 bonus to attack and damage rolls with this weapon.</p>
+			<p class="indent"><b><i>Counterspell.</i></b> If you say Hecate’s name while wielding the dagger, your <i>counterspell</i> checks have advantage.</p>
+			<p class="indent"><b><i>Geas.</i></b> Once per day, you can cast <i>geas</i> on a cleric, paladin, or devout follower of Hecate.</p>
+			<p class="indent"><b><i>Control Shadows.</i></b> Once per day, you can cast <i>ebon tide</i> or <i>dimension door</i>.</p>
+			<p><i>Source: Book of Ebon Tides, p. 209</i></p>
+		</description>
+		<sheet usage="1/Day">
+			<description>Cast Geas on a cleric, paladin, or follower of Hecate; and once per day, Ebon Tide or Dimension Door. Advantage on Counterspell checks. [BET]</description>
+		</sheet>
+		<setters>
+			<set name="category">Magic Weapons</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="weapon">Dagger</set>
+			<set name="type" addition="Dagger">Weapon</set>
+			<set name="attunement" addition="by a Cleric or Wizard">true</set>
+			<set name="rarity">Legendary</set>
+			<set name="enhancement">3</set>
+		</setters>
+	</element>
+
+	<element name="Lunar Lance" type="Magic Item" source="Book of Ebon Tides" id="ID_BET_MAGIC_ITEM_LUNAR_LANCE">
+		<description>
+			<p>This weapon weighs nothing and adds 10 feet to your reach when you attack with it.</p>
+			<p><i>Source: Book of Ebon Tides, p. 209</i></p>
+		</description>
+		<sheet>
+			<description>+10 ft. reach with this weapon. [BET]</description>
+		</sheet>
+		<setters>
+			<set name="category">Magic Weapons</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="weapon">Glaive||Halberd||Pike</set>
+			<set name="type" addition="Any Polearm">Weapon</set>
+			<set name="rarity">Uncommon</set>
+		</setters>
+	</element>
+
+	<element name="Mooncatcher’s Net" type="Magic Item" source="Book of Ebon Tides" id="ID_BET_MAGIC_ITEM_MOONCATCHERS_NET">
+		<description>
+			<p>You have a +1 bonus to attack rolls with this net. Escaping it or freeing another takes a DC 16 Strength check, or 15 slashing damage to the net. It has AC 14 and 25 hit points, regaining 1 every 5 minutes unless it reaches 0.</p>
+			<p class="indent">Dragged through dark water, it catches 1d4 memory fragments, each a component for the philter shown. Moving each to a container takes a DC 15 Sleight of Hand check, or it is lost.</p>
+			<table><thead><tr><td>d10</td><td>Fragment</td><td>Philter of</td></tr></thead><tr><td>1</td><td>Happy time with a friend</td><td>boundless joy</td></tr><tr><td>2</td><td>Embarrassing failure</td><td>deep despair</td></tr><tr><td>3</td><td>Glorious success</td><td>enchanted fortune</td></tr><tr><td>4</td><td>Favored childhood memory</td><td>innocence</td></tr><tr><td>5</td><td>Act of kindness</td><td>loving kindness</td></tr><tr><td>6</td><td>Romantic partner</td><td>lust</td></tr><tr><td>7</td><td>Deceased loved one</td><td>mercy</td></tr><tr><td>8</td><td>Great victory in battle</td><td>righteous anger</td></tr><tr><td>9</td><td>A dream</td><td>waking dreams</td></tr><tr><td>10</td><td>Roll twice</td><td>—</td></tr></table>
+			<p><i>Source: Book of Ebon Tides, p. 209</i></p>
+		</description>
+		<sheet>
+			<description>Escape DC 16 Strength. AC 14, 25 HP, regains 1 HP every 5 minutes. [BET]</description>
+		</sheet>
+		<setters>
+			<set name="category">Magic Weapons</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="weapon">Net</set>
+			<set name="type" addition="Net">Weapon</set>
+			<set name="attunement">true</set>
+			<set name="rarity">Rare</set>
+		</setters>
+	</element>
+
+	<element name="Moonsteel Weapon" type="Magic Item" source="Book of Ebon Tides" id="ID_BET_MAGIC_ITEM_MOONSTEEL_WEAPON">
+		<description>
+			<p>It deals an extra 1d6 radiant damage. A creature hit while not in its true form is frightened until the start of your next turn. At the start of its turn, it must succeed on a DC 13 Charisma save or return to its true form.</p>
+			<p><i>Source: Book of Ebon Tides, p. 210</i></p>
+		</description>
+		<sheet>
+			<description>+1d6 radiant damage. A target not in its true form is frightened until your next turn: DC 13 Charisma save at the start of its turn or it returns to its true form. [BET]</description>
+		</sheet>
+		<setters>
+			<set name="category">Magic Weapons</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="weapon">Rapier||Dagger</set>
+			<set name="type" addition="Rapier or Dagger">Weapon</set>
+			<set name="rarity">Rare</set>
+		</setters>
+	</element>
+
+	<element name="Quickstep Weapon" type="Magic Item" source="Book of Ebon Tides" id="ID_BET_MAGIC_ITEM_QUICKSTEP_WEAPON">
+		<description>
+			<p>When a creature you can see targets you with an attack, you can use your reaction to move to a space within 5 feet without provoking opportunity attacks. If that takes you out of its reach, the attack has disadvantage.</p>
+			<p><i>Source: Book of Ebon Tides, p. 210</i></p>
+		</description>
+		<sheet action="Reaction">
+			<description>When attacked, move 5 ft. without provoking opportunity attacks. Out of reach, the attack has disadvantage. [BET]</description>
+		</sheet>
+		<setters>
+			<set name="category">Magic Weapons</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="weapon">Rapier||Dagger</set>
+			<set name="type" addition="Rapier or Dagger">Weapon</set>
+			<set name="attunement">true</set>
+			<set name="rarity">Uncommon</set>
+		</setters>
+	</element>
+
+	<element name="Scepter Weapon" type="Magic Item" source="Book of Ebon Tides" id="ID_BET_MAGIC_ITEM_SCEPTER_WEAPON">
+		<description>
+			<p>As a bonus action, you light it with a harsh purple glow. Meanwhile, you have advantage on Intimidation checks with beasts, dragons, fey, giants, humanoids, and monstrosities.</p>
+			<p class="indent">A creature or object you hit glows, with dim light for 10 feet. Attackers that can see it have advantage against it, and it can’t benefit from being invisible.</p>
+			<p><i>Source: Book of Ebon Tides, p. 210</i></p>
+		</description>
+		<sheet action="Bonus Action">
+			<description>Light it: advantage on Intimidation with most creatures. Targets you hit glow: attacks against them have advantage, and they can’t be invisible. [BET]</description>
+		</sheet>
+		<setters>
+			<set name="category">Magic Weapons</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="weapon">Club||Light Hammer||Warhammer||Mace||Quarterstaff</set>
+			<set name="type" addition="Club, Hammer, Mace, or Staff">Weapon</set>
+			<set name="attunement">true</set>
+			<set name="rarity">Rare</set>
+		</setters>
+	</element>
+
+	<element name="Witchlight Scimitar" type="Magic Item" source="Book of Ebon Tides" id="ID_BET_MAGIC_ITEM_WITCHLIGHT_SCIMITAR">
+		<description>
+			<p>As a bonus action, you make it blaze, or put it out. While blazing, it sheds bright light for 30 feet and dim light for 30 more, and deals an extra 2d6 radiant damage. It goes out if you drop or sheathe it.</p>
+			<p><i>Source: Book of Ebon Tides, p. 210</i></p>
+		</description>
+		<sheet action="Bonus Action">
+			<description>Light or douse it: bright light 30 ft., and +2d6 radiant damage. [BET]</description>
+		</sheet>
+		<setters>
+			<set name="category">Magic Weapons</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="weapon">Scimitar</set>
+			<set name="type" addition="Scimitar">Weapon</set>
+			<set name="attunement">true</set>
+			<set name="rarity">Rare</set>
+		</setters>
+	</element>
+</elements>

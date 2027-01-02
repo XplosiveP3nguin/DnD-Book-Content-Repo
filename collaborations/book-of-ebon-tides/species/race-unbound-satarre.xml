@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Unbound Satarre</name>
+		<description>Personal-use Aurora content for Book of Ebon Tides. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Keeper of Secrets" type="Racial Trait" source="Book of Ebon Tides" id="ID_BET_RACIAL_TRAIT_UNBOUND_SATARRE_KEEPER_OF_SECRETS">
+		<description>
+			<p>You are proficient in Arcana, and in History, Insight, or Religion. You have advantage on Arcana checks about the planes and planar travel.</p>
+			<p><i>Source: Book of Ebon Tides, p. 39</i></p>
+		</description>
+		<sheet>
+			<description>Advantage on Arcana checks about the planes and planar travel. [BET]</description>
+		</sheet>
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_ARCANA" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_PROFICIENCY" />
+			<select type="Proficiency" name="Skill Proficiency (Keeper of Secrets)" supports="Skill" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_PROFICIENCY" />
+			<select type="Proficiency" name="Keeper of Secrets" supports="ID_PROFICIENCY_SKILL_HISTORY|ID_PROFICIENCY_SKILL_INSIGHT|ID_PROFICIENCY_SKILL_RELIGION" />
+		</rules>
+	</element>
+
+	<element name="Portal Sense" type="Racial Trait" source="Book of Ebon Tides" id="ID_BET_RACIAL_TRAIT_UNBOUND_SATARRE_PORTAL_SENSE">
+		<description>
+			<p>In a confined space, you know the direction and distance to the nearest nonmagical way in or out. You have advantage on Investigation and Perception checks to find secret or invisible doors and magical portals.</p>
+			<p><i>Source: Book of Ebon Tides, p. 39</i></p>
+		</description>
+		<sheet>
+			<description>In a confined space, you sense the nearest nonmagical exit. Advantage on checks to find secret or invisible doors and portals. [BET]</description>
+		</sheet>
+	</element>
+
+	<element name="Unraveling Touch" type="Racial Trait" source="Book of Ebon Tides" id="ID_BET_RACIAL_TRAIT_UNBOUND_SATARRE_UNRAVELING_TOUCH">
+		<description>
+			<p>As an action, a creature you can see within 30 feet must succeed on a Constitution save (DC 8 + your proficiency bonus + your Constitution modifier) or have to use its action each turn to repeat the save until it succeeds. You can do this once per long rest.</p>
+			<p><i>Source: Book of Ebon Tides, p. 39</i></p>
+		</description>
+		<sheet action="Action" usage="1/Long Rest">
+			<description>A creature within 30 ft.: DC {{unraveling touch:dc}} Constitution save, or it must use its action each turn to repeat the save. [BET]</description>
+		</sheet>
+		<rules>
+			<stat name="unraveling touch:dc" value="8" bonus="base" />
+			<stat name="unraveling touch:dc" value="proficiency" bonus="proficiency" />
+			<stat name="unraveling touch:dc" value="constitution:modifier" bonus="ability" />
+		</rules>
+	</element>
+
+	<element name="Unbound Satarre" type="Race" source="Book of Ebon Tides" id="ID_BET_RACE_UNBOUND_SATARRE">
+		<description>
+			<p class="flavor">Doors, thresholds, and thin places draw you, and you can feel where the worlds come apart.</p>
+			<p class="indent"><b><i>Ability Score Increase.</i></b> +2 Constitution, +1 Wisdom.</p>
+			<p class="indent"><b><i>Age.</i></b> Grown at 6, rarely living past 65.</p>
+			<p class="indent"><b><i>Size.</i></b> 6 to 7 feet tall and thin. You are Medium.</p>
+			<p class="indent"><b><i>Speed.</i></b> 30 feet.</p>
+			<p class="indent"><b><i>Darkvision.</i></b> 60 feet.</p>
+			<p class="indent"><b><i>Languages.</i></b> Umbral, and either Abyssal, Infernal, or Void Speech.</p>
+			<div element="ID_BET_RACIAL_TRAIT_UNBOUND_SATARRE_KEEPER_OF_SECRETS" />
+			<div element="ID_BET_RACIAL_TRAIT_UNBOUND_SATARRE_PORTAL_SENSE" />
+			<div element="ID_BET_RACIAL_TRAIT_UNBOUND_SATARRE_UNRAVELING_TOUCH" />
+			<p><i>Source: Book of Ebon Tides, p. 38</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="constitution" value="2" requirements="!(ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI||ID_INTERNAL_GRANTS_BACKGROUND_ASI)" />
+			<stat name="wisdom" value="1" requirements="!(ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI||ID_INTERNAL_GRANTS_BACKGROUND_ASI)" />
+			<select type="Ability Score Improvement" name="Custom Ability Score Improvement +2 (Unbound Satarre)" supports="Custom Ability Score Increase 2" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI,!ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<select type="Ability Score Improvement" name="Custom Ability Score Improvement +1 (Unbound Satarre)" supports="Custom Ability Score Increase 1" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI,!ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<stat name="innate speed" value="30" bonus="base" />
+			<grant type="Size" id="ID_SIZE_MEDIUM" />
+			<grant type="Vision" id="ID_VISION_DARKVISION" />
+			<grant type="Language" id="ID_BET_LANGUAGE_UMBRAL" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<select type="Language" name="Language (Unbound Satarre)" supports="ID_LANGUAGE_ABYSSAL|ID_LANGUAGE_INFERNAL|ID_BET_LANGUAGE_VOID_SPEECH" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<select type="Language" name="Customized Language (Unbound Satarre)" supports="Custom Race Language" number="2" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<grant type="Racial Trait" id="ID_BET_RACIAL_TRAIT_UNBOUND_SATARRE_KEEPER_OF_SECRETS" />
+			<grant type="Racial Trait" id="ID_BET_RACIAL_TRAIT_UNBOUND_SATARRE_PORTAL_SENSE" />
+			<grant type="Racial Trait" id="ID_BET_RACIAL_TRAIT_UNBOUND_SATARRE_UNRAVELING_TOUCH" />
+		</rules>
+	</element>
+</elements>

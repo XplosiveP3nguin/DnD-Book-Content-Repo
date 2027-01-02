@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Feats</name>
+		<description>Personal-use Aurora content for Wayfinder’s Guide to Eberron. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Greater Dragonmark" type="Feat" source="Wayfinder’s Guide to Eberron" id="ID_WGTE_FEAT_GREATER_DRAGONMARK">
+		<requirements>[character:8],(ID_WOTC_ERLW_DRAGONMARK_MARK_OF_DETECTION||ID_WOTC_ERLW_DRAGONMARK_MARK_OF_FINDING||ID_WOTC_ERLW_DRAGONMARK_MARK_OF_HANDLING||ID_WOTC_ERLW_DRAGONMARK_MARK_OF_HEALING||ID_WOTC_ERLW_DRAGONMARK_MARK_OF_HOSPITALITY||ID_WOTC_ERLW_DRAGONMARK_MARK_OF_MAKING||ID_WOTC_ERLW_DRAGONMARK_MARK_OF_PASSAGE||ID_WOTC_ERLW_DRAGONMARK_MARK_OF_SCRIBING||ID_WOTC_ERLW_DRAGONMARK_MARK_OF_SENTINEL||ID_WOTC_ERLW_DRAGONMARK_MARK_OF_SHADOW||ID_WOTC_ERLW_DRAGONMARK_MARK_OF_STORM||ID_WOTC_ERLW_DRAGONMARK_MARK_OF_WARDING)</requirements>
+		<prerequisite>8th level, a dragonmark</prerequisite>
+		<description>
+			<ul><li>Your dragonmark’s intuition die is one size larger, such as a d6 instead of a d4.</li><li>Increase one of the abilities listed for your mark by 1, to a maximum of 20.</li><li>You learn your mark’s spells, and can cast each of them once without a spell slot or material components. You can do so again after the rest listed.</li></ul>
+			<table><thead><tr><td>Mark</td><td>Increase</td><td>Spells</td><td>Cast With</td><td>Rest</td></tr></thead><tr><td>Detection</td><td>Charisma or Intelligence</td><td><i>See Invisibility, True Seeing</i></td><td>Intelligence</td><td>Long</td></tr><tr><td>Finding</td><td>Dexterity or Strength or Wisdom</td><td><i>Locate Creature, Find the Path</i></td><td>Wisdom</td><td>Long</td></tr><tr><td>Handling</td><td>Dexterity or Wisdom</td><td><i>Beast Sense, Dominate Beast</i></td><td>Wisdom</td><td>Long</td></tr><tr><td>Healing</td><td>Dexterity or Wisdom</td><td><i>Mass Healing Word, Greater Restoration</i></td><td>Wisdom</td><td>Long</td></tr><tr><td>Hospitality</td><td>Charisma or Dexterity</td><td><i>Sanctuary, Mordenkainen’s Magnificent Mansion</i></td><td>Charisma</td><td>Long</td></tr><tr><td>Making</td><td>Dexterity or Intelligence</td><td><i>Fabricate, Creation</i></td><td>Intelligence</td><td>Long</td></tr><tr><td>Passage</td><td>Dexterity or Constitution</td><td><i>Blink, Teleportation Circle</i></td><td>Constitution</td><td>Long</td></tr><tr><td>Scribing</td><td>Intelligence or Charisma</td><td><i>Sending, Tongues</i></td><td>Intelligence</td><td>Short or long</td></tr><tr><td>Sentinel</td><td>Strength or Wisdom</td><td><i>Compelled Duel, Warding Bond</i></td><td>Wisdom</td><td>Short or long</td></tr><tr><td>Shadow</td><td>Charisma or Dexterity</td><td><i>Nondetection, Mislead</i></td><td>Charisma</td><td>Long</td></tr><tr><td>Storm</td><td>Charisma or Dexterity</td><td><i>Control Water, Control Winds</i></td><td>Charisma</td><td>Long</td></tr><tr><td>Warding</td><td>Dexterity or Intelligence</td><td><i>Knock, Glyph of Warding, Leomund’s Secret Chest</i></td><td>Intelligence</td><td>Long</td></tr></table>
+			<p class="indent">To cast <i>Leomund’s secret chest</i> this way, you need a Siberys dragonshard worth at least 100 gp. In your hand, it is the spell’s focus, and summons and dismisses the chest.</p>
+			<p><i>Source: Wayfinder’s Guide to Eberron, p. 110</i></p>
+			<div class="reference"><div element="ID_PHB_SPELL_SEE_INVISIBILITY" /><div element="ID_PHB_SPELL_TRUE_SEEING" /><div element="ID_PHB_SPELL_LOCATE_CREATURE" /><div element="ID_PHB_SPELL_FIND_THE_PATH" /><div element="ID_PHB_SPELL_BEAST_SENSE" /><div element="ID_PHB_SPELL_DOMINATE_BEAST" /><div element="ID_PHB_SPELL_MASS_HEALING_WORD" /><div element="ID_PHB_SPELL_GREATER_RESTORATION" /><div element="ID_PHB_SPELL_SANCTUARY" /><div element="ID_PHB_SPELL_MORDENKAINENS_MAGNIFICENT_MANSION" /><div element="ID_PHB_SPELL_FABRICATE" /><div element="ID_PHB_SPELL_CREATION" /><div element="ID_PHB_SPELL_BLINK" /><div element="ID_PHB_SPELL_TELEPORTATION_CIRCLE" /><div element="ID_PHB_SPELL_SENDING" /><div element="ID_PHB_SPELL_TONGUES" /><div element="ID_PHB_SPELL_COMPELLED_DUEL" /><div element="ID_PHB_SPELL_WARDING_BOND" /><div element="ID_PHB_SPELL_NONDETECTION" /><div element="ID_PHB_SPELL_MISLEAD" /><div element="ID_PHB_SPELL_CONTROL_WATER" /><div element="ID_XGTE_SPELL_CONTROL_WINDS" /><div element="ID_PHB_SPELL_KNOCK" /><div element="ID_PHB_SPELL_GLYPH_OF_WARDING" /><div element="ID_PHB_SPELL_LEOMUNDS_SECRET_CHEST" /></div>
+		</description>
+		<sheet>
+			<description>Your intuition die is one size larger. Cast each of your greater mark’s spells once per long rest (short rest for Scribing and Sentinel) without a slot or components. [WGTE]</description>
+		</sheet>
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Increase (Mark of Detection)" supports="ID_PHB_FEAT_ASI_CHARISMA|ID_PHB_FEAT_ASI_INTELLIGENCE" requirements="ID_WOTC_ERLW_DRAGONMARK_MARK_OF_DETECTION" />
+			<grant type="Spell" id="ID_PHB_SPELL_SEE_INVISIBILITY" requirements="ID_WOTC_ERLW_DRAGONMARK_MARK_OF_DETECTION" />
+			<grant type="Spell" id="ID_PHB_SPELL_TRUE_SEEING" requirements="ID_WOTC_ERLW_DRAGONMARK_MARK_OF_DETECTION" />
+			<select type="Ability Score Improvement" name="Ability Score Increase (Mark of Finding)" supports="ID_PHB_FEAT_ASI_DEXTERITY|ID_PHB_FEAT_ASI_STRENGTH|ID_PHB_FEAT_ASI_WISDOM" requirements="ID_WOTC_ERLW_DRAGONMARK_MARK_OF_FINDING" />
+			<grant type="Spell" id="ID_PHB_SPELL_LOCATE_CREATURE" requirements="ID_WOTC_ERLW_DRAGONMARK_MARK_OF_FINDING" />
+			<grant type="Spell" id="ID_PHB_SPELL_FIND_THE_PATH" requirements="ID_WOTC_ERLW_DRAGONMARK_MARK_OF_FINDING" />
+			<select type="Ability Score Improvement" name="Ability Score Increase (Mark of Handling)" supports="ID_PHB_FEAT_ASI_DEXTERITY|ID_PHB_FEAT_ASI_WISDOM" requirements="ID_WOTC_ERLW_DRAGONMARK_MARK_OF_HANDLING" />
+			<grant type="Spell" id="ID_PHB_SPELL_BEAST_SENSE" requirements="ID_WOTC_ERLW_DRAGONMARK_MARK_OF_HANDLING" />
+			<grant type="Spell" id="ID_PHB_SPELL_DOMINATE_BEAST" requirements="ID_WOTC_ERLW_DRAGONMARK_MARK_OF_HANDLING" />
+			<select type="Ability Score Improvement" name="Ability Score Increase (Mark of Healing)" supports="ID_PHB_FEAT_ASI_DEXTERITY|ID_PHB_FEAT_ASI_WISDOM" requirements="ID_WOTC_ERLW_DRAGONMARK_MARK_OF_HEALING" />
+			<grant type="Spell" id="ID_PHB_SPELL_MASS_HEALING_WORD" requirements="ID_WOTC_ERLW_DRAGONMARK_MARK_OF_HEALING" />
+			<grant type="Spell" id="ID_PHB_SPELL_GREATER_RESTORATION" requirements="ID_WOTC_ERLW_DRAGONMARK_MARK_OF_HEALING" />
+			<select type="Ability Score Improvement" name="Ability Score Increase (Mark of Hospitality)" supports="ID_PHB_FEAT_ASI_CHARISMA|ID_PHB_FEAT_ASI_DEXTERITY" requirements="ID_WOTC_ERLW_DRAGONMARK_MARK_OF_HOSPITALITY" />
+			<grant type="Spell" id="ID_PHB_SPELL_SANCTUARY" requirements="ID_WOTC_ERLW_DRAGONMARK_MARK_OF_HOSPITALITY" />
+			<grant type="Spell" id="ID_PHB_SPELL_MORDENKAINENS_MAGNIFICENT_MANSION" requirements="ID_WOTC_ERLW_DRAGONMARK_MARK_OF_HOSPITALITY" />
+			<select type="Ability Score Improvement" name="Ability Score Increase (Mark of Making)" supports="ID_PHB_FEAT_ASI_DEXTERITY|ID_PHB_FEAT_ASI_INTELLIGENCE" requirements="ID_WOTC_ERLW_DRAGONMARK_MARK_OF_MAKING" />
+			<grant type="Spell" id="ID_PHB_SPELL_FABRICATE" requirements="ID_WOTC_ERLW_DRAGONMARK_MARK_OF_MAKING" />
+			<grant type="Spell" id="ID_PHB_SPELL_CREATION" requirements="ID_WOTC_ERLW_DRAGONMARK_MARK_OF_MAKING" />
+			<select type="Ability Score Improvement" name="Ability Score Increase (Mark of Passage)" supports="ID_PHB_FEAT_ASI_DEXTERITY|ID_PHB_FEAT_ASI_CONSTITUTION" requirements="ID_WOTC_ERLW_DRAGONMARK_MARK_OF_PASSAGE" />
+			<grant type="Spell" id="ID_PHB_SPELL_BLINK" requirements="ID_WOTC_ERLW_DRAGONMARK_MARK_OF_PASSAGE" />
+			<grant type="Spell" id="ID_PHB_SPELL_TELEPORTATION_CIRCLE" requirements="ID_WOTC_ERLW_DRAGONMARK_MARK_OF_PASSAGE" />
+			<select type="Ability Score Improvement" name="Ability Score Increase (Mark of Scribing)" supports="ID_PHB_FEAT_ASI_INTELLIGENCE|ID_PHB_FEAT_ASI_CHARISMA" requirements="ID_WOTC_ERLW_DRAGONMARK_MARK_OF_SCRIBING" />
+			<grant type="Spell" id="ID_PHB_SPELL_SENDING" requirements="ID_WOTC_ERLW_DRAGONMARK_MARK_OF_SCRIBING" />
+			<grant type="Spell" id="ID_PHB_SPELL_TONGUES" requirements="ID_WOTC_ERLW_DRAGONMARK_MARK_OF_SCRIBING" />
+			<select type="Ability Score Improvement" name="Ability Score Increase (Mark of Sentinel)" supports="ID_PHB_FEAT_ASI_STRENGTH|ID_PHB_FEAT_ASI_WISDOM" requirements="ID_WOTC_ERLW_DRAGONMARK_MARK_OF_SENTINEL" />
+			<grant type="Spell" id="ID_PHB_SPELL_COMPELLED_DUEL" requirements="ID_WOTC_ERLW_DRAGONMARK_MARK_OF_SENTINEL" />
+			<grant type="Spell" id="ID_PHB_SPELL_WARDING_BOND" requirements="ID_WOTC_ERLW_DRAGONMARK_MARK_OF_SENTINEL" />
+			<select type="Ability Score Improvement" name="Ability Score Increase (Mark of Shadow)" supports="ID_PHB_FEAT_ASI_CHARISMA|ID_PHB_FEAT_ASI_DEXTERITY" requirements="ID_WOTC_ERLW_DRAGONMARK_MARK_OF_SHADOW" />
+			<grant type="Spell" id="ID_PHB_SPELL_NONDETECTION" requirements="ID_WOTC_ERLW_DRAGONMARK_MARK_OF_SHADOW" />
+			<grant type="Spell" id="ID_PHB_SPELL_MISLEAD" requirements="ID_WOTC_ERLW_DRAGONMARK_MARK_OF_SHADOW" />
+			<select type="Ability Score Improvement" name="Ability Score Increase (Mark of Storm)" supports="ID_PHB_FEAT_ASI_CHARISMA|ID_PHB_FEAT_ASI_DEXTERITY" requirements="ID_WOTC_ERLW_DRAGONMARK_MARK_OF_STORM" />
+			<grant type="Spell" id="ID_PHB_SPELL_CONTROL_WATER" requirements="ID_WOTC_ERLW_DRAGONMARK_MARK_OF_STORM" />
+			<grant type="Spell" id="ID_XGTE_SPELL_CONTROL_WINDS" requirements="ID_WOTC_ERLW_DRAGONMARK_MARK_OF_STORM" />
+			<select type="Ability Score Improvement" name="Ability Score Increase (Mark of Warding)" supports="ID_PHB_FEAT_ASI_DEXTERITY|ID_PHB_FEAT_ASI_INTELLIGENCE" requirements="ID_WOTC_ERLW_DRAGONMARK_MARK_OF_WARDING" />
+			<grant type="Spell" id="ID_PHB_SPELL_KNOCK" requirements="ID_WOTC_ERLW_DRAGONMARK_MARK_OF_WARDING" />
+			<grant type="Spell" id="ID_PHB_SPELL_GLYPH_OF_WARDING" requirements="ID_WOTC_ERLW_DRAGONMARK_MARK_OF_WARDING" />
+			<grant type="Spell" id="ID_PHB_SPELL_LEOMUNDS_SECRET_CHEST" requirements="ID_WOTC_ERLW_DRAGONMARK_MARK_OF_WARDING" />
+		</rules>
+	</element>
+</elements>

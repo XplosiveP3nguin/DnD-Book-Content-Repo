@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Circle of Shadows</name>
+		<description>Personal-use Aurora content for Book of Ebon Tides. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Circle of Shadows" type="Archetype" source="Book of Ebon Tides" id="ID_BET_ARCHETYPE_DRUID_CIRCLE_OF_SHADOWS">
+		<supports>Druid Circle</supports>
+		<description>
+			<p class="flavor">Everything returns to darkness in the end, so you have made a study of it.</p>
+			<div element="ID_BET_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_SHADOWS_UMBRAL_FORM" />
+			<div element="ID_BET_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_SHADOWS_CIRCLE_OF_SHADOWS_SPELLS" />
+			<div element="ID_BET_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_SHADOWS_DARK_SERVANT" />
+			<div element="ID_BET_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_SHADOWS_SHADOW_MASS" />
+			<div element="ID_BET_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_SHADOWS_DARKNESS_FALLS" />
+			<p><i>Source: Book of Ebon Tides, p. 41</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_BET_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_SHADOWS_UMBRAL_FORM" level="2" />
+			<grant type="Archetype Feature" id="ID_BET_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_SHADOWS_CIRCLE_OF_SHADOWS_SPELLS" level="2" />
+			<grant type="Archetype Feature" id="ID_BET_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_SHADOWS_DARK_SERVANT" level="6" />
+			<grant type="Archetype Feature" id="ID_BET_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_SHADOWS_SHADOW_MASS" level="10" />
+			<grant type="Archetype Feature" id="ID_BET_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_SHADOWS_DARKNESS_FALLS" level="14" />
+		</rules>
+	</element>
+
+	<element name="Umbral Form" type="Archetype Feature" source="Book of Ebon Tides" id="ID_BET_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_SHADOWS_UMBRAL_FORM">
+		<description>
+			<p>As a bonus action, you expend a use of Wild Shape to become smoke-like and shadowy for 10 minutes. You keep your statistics. It ends early if you dismiss it (no action), are incapacitated, die, or use this again. Meanwhile:</p>
+			<ul><li>In dim light or darkness, you can Hide as a bonus action.</li><li>You can move through a space 1 inch wide without squeezing.</li><li>When a creature you can see hits you with a melee attack, you can use your reaction to deal it cold damage equal to your proficiency bonus.</li></ul>
+			<p><i>Source: Book of Ebon Tides, p. 41</i></p>
+		</description>
+		<sheet action="Bonus Action" usage="1 Wild Shape">
+			<description>For 10 minutes: Hide as a bonus action in dim light or darkness, pass through 1-inch gaps, and use your reaction to deal {{proficiency}} cold damage to a creature that hits you in melee. [BET]</description>
+		</sheet>
+	</element>
+
+	<element name="Circle of Shadows Spells" type="Archetype Feature" source="Book of Ebon Tides" id="ID_BET_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_SHADOWS_CIRCLE_OF_SHADOWS_SPELLS">
+		<description>
+			<p>You always have these spells prepared, and they are druid spells for you. (The book’s table starts at 2nd level, though its text says 3rd.)</p>
+			<table><thead><tr><td>Druid Level</td><td>Spells</td></tr></thead><tr><td>2</td><td><i>Bane, False Life</i></td></tr><tr><td>3</td><td><i>Darkness, Darkvision</i></td></tr><tr><td>5</td><td><i>Blink, Fear</i></td></tr><tr><td>7</td><td><i>Black Tentacles, Greater Invisibility</i></td></tr><tr><td>9</td><td><i>Cone of Cold, Dream</i></td></tr></table>
+			<p><i>Source: Book of Ebon Tides, p. 41</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Spell" id="ID_PHB_SPELL_BANE" level="2" spellcasting="Druid" prepared="true" />
+			<grant type="Spell" id="ID_PHB_SPELL_FALSE_LIFE" level="2" spellcasting="Druid" prepared="true" />
+			<grant type="Spell" id="ID_PHB_SPELL_DARKNESS" level="3" spellcasting="Druid" prepared="true" />
+			<grant type="Spell" id="ID_PHB_SPELL_DARKVISION" level="3" spellcasting="Druid" prepared="true" />
+			<grant type="Spell" id="ID_PHB_SPELL_BLINK" level="5" spellcasting="Druid" prepared="true" />
+			<grant type="Spell" id="ID_PHB_SPELL_FEAR" level="5" spellcasting="Druid" prepared="true" />
+			<grant type="Spell" id="ID_PHB_SPELL_EVARDS_BLACK_TENTACLES" level="7" spellcasting="Druid" prepared="true" />
+			<grant type="Spell" id="ID_PHB_SPELL_GREATER_INVISIBILITY" level="7" spellcasting="Druid" prepared="true" />
+			<grant type="Spell" id="ID_PHB_SPELL_CONE_OF_COLD" level="9" spellcasting="Druid" prepared="true" />
+			<grant type="Spell" id="ID_PHB_SPELL_DREAM" level="9" spellcasting="Druid" prepared="true" />
+		</rules>
+	</element>
+
+	<element name="Dark Servant" type="Archetype Feature" source="Book of Ebon Tides" id="ID_BET_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_SHADOWS_DARK_SERVANT">
+		<description>
+			<p>As a bonus action, you bring to life the shadow of a creature you can see within 30 feet. It uses the <i>shadow</i> stat block, appears within 5 feet of the target, and can act at once. It acts on your initiative, moves straight toward its target, and can only attack it. Its hits deal no damage. Instead, the target has disadvantage on its first attack roll or save before the start of the shadow’s next turn.</p>
+			<p class="indent">It vanishes after 5 minutes, or when it or its target drops to 0 hit points. You can do this a number of times equal to your Wisdom modifier (minimum 1) per long rest.</p>
+			<p><i>Source: Book of Ebon Tides, p. 42</i></p>
+		</description>
+		<sheet action="Bonus Action" usage="{{dark servant:uses}}/Long Rest">
+			<description>Animate the shadow of a creature within 30 ft. for 5 minutes to attack it. A hit gives disadvantage on its next attack roll or save instead of damage. [BET]</description>
+		</sheet>
+		<rules>
+			<stat name="dark servant:uses" value="wisdom:modifier" bonus="base" />
+			<stat name="dark servant:uses" value="1" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Shadow Mass" type="Archetype Feature" source="Book of Ebon Tides" id="ID_BET_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_SHADOWS_SHADOW_MASS">
+		<description>
+			<p>In your Umbral Form, you also have a fly speed equal to your speed (hover), and resistance to bludgeoning, piercing, and slashing damage from nonmagical attacks.</p>
+			<p><i>Source: Book of Ebon Tides, p. 42</i></p>
+		</description>
+		<sheet>
+			<description>In Umbral Form: fly at your speed (hover), and resistance to nonmagical bludgeoning, piercing, and slashing damage. [BET]</description>
+		</sheet>
+	</element>
+
+	<element name="Darkness Falls" type="Archetype Feature" source="Book of Ebon Tides" id="ID_BET_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_SHADOWS_DARKNESS_FALLS">
+		<description>
+			<p>As an action, you emit a 15-foot-radius sphere of magical darkness that moves with you and spreads around corners. Creatures you choose can see through it, but darkvision can’t. It lasts 1 minute, or until you are incapacitated or it touches sunlight, and dispels light from spells of 7th level or lower that it overlaps. You can do this once per short or long rest.</p>
+			<p><i>Source: Book of Ebon Tides, p. 42</i></p>
+		</description>
+		<sheet action="Action" usage="1/Short Rest">
+			<description>15-ft.-radius magical darkness around you for 1 minute. Creatures you choose can see through it. Dispels light from spells of 7th level or lower. [BET]</description>
+		</sheet>
+	</element>
+</elements>

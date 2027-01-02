@@ -1,0 +1,265 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Ooze Transformation</name>
+		<description>Personal-use Aurora content for Grim Hollow: The Player’s Guide (2024 Rules). Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Ooze Form" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_OOZE_OOZE_FORM">
+		<supports>GHPG24 Ooze Granted Boon</supports>
+		<description>
+			<p>You are also an Ooze, and have Blindsight 30 feet, or 30 feet more. As a Bonus Action, you become amorphous for 1 minute or until you use a Bonus Action to stop. You can move through a 1-inch gap without extra movement, and are immune to being Grappled or Restrained. You can do this a number of times equal to your Proficiency Bonus plus your Transformation Stage per Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 159</i></p>
+		</description>
+		<sheet action="Bonus Action" usage="{{transformation:uses}}/Long Rest">
+			<description>Become amorphous for 1 minute: move through 1-inch gaps; immune to Grappled and Restrained. Blindsight 30 ft. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Mutable Corpus" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_OOZE_MUTABLE_CORPUS">
+		<supports>GHPG24 Ooze Boon, GHPG24 Ooze Boon 1</supports>
+		<description>
+			<p>Each time you take on your Ooze Form, you can add one of these:</p>
+			<ul><li><b><i>Breathless.</i></b> You don’t need to breathe.</li><li><b><i>Disguise.</i></b> You change your apparent species, height by up to 1 foot, and weight, keeping the same arrangement of limbs. Seeing through it takes a Study action and an Intelligence (Investigation) check (DC 10 plus your Constitution modifier plus your Transformation Stage).</li><li><b><i>Transparent.</i></b> You have Advantage on Stealth checks.</li></ul>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 159</i></p>
+		</description>
+		<sheet>
+			<description>Ooze Form also gives Breathless, Disguise (DC 10 + {{constitution:modifier}} + {{transformation:stage}}), or Transparent (Advantage on Stealth). [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Slimy Mien" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_OOZE_SLIMY_MIEN">
+		<supports>GHPG24 Ooze Boon, GHPG24 Ooze Boon 1</supports>
+		<description>
+			<p>In Ooze Form:</p>
+			<ul><li>You are immune to the Charmed condition.</li><li>Your Blindsight increases by 30 feet.</li><li>You can communicate with Oozes within 30 feet. They don’t see you as food, and may answer simple questions if not Hostile.</li></ul>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 159</i></p>
+		</description>
+		<sheet>
+			<description>Ooze Form: immune to Charmed, +30 ft. Blindsight, and speak with Oozes within 30 ft. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Sluggish (Flaw)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_OOZE_SLUGGISH_FLAW">
+		<supports>GHPG24 Ooze Flaw</supports>
+		<description>
+			<p>Your Speed is 5 feet lower per Transformation Stage. Checks to follow your tracks have Advantage.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 159</i></p>
+		</description>
+		<sheet>
+			<description>Your Speed is 5 feet lower per Transformation Stage. Checks to follow your tracks have Advantage. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<stat name="innate speed:misc" value="-5" />
+		</rules>
+	</element>
+
+	<element name="Stage 1" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_OOZE_STAGE_1">
+		<supports>GHPG24 Ooze Stage</supports>
+		<description>
+			<p>Ooze, Stage 1.</p>
+			<div element="ID_GHPG24_TRANSFORMATION_OOZE_OOZE_FORM" />
+			<div element="ID_GHPG24_TRANSFORMATION_OOZE_SLUGGISH_FLAW" />
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 159</i></p>
+		</description>
+		<rules>
+			<stat name="transformation:dc" value="8" bonus="base" />
+			<stat name="transformation:dc" value="proficiency" />
+			<stat name="transformation:uses" value="proficiency" bonus="base" />
+			<stat name="transformation:stage" value="1" />
+			<stat name="transformation:dc" value="1" />
+			<stat name="transformation:uses" value="1" />
+			<grant type="Racial Trait" id="ID_GHPG24_TRANSFORMATION_OOZE_OOZE_FORM" />
+			<grant type="Racial Trait" id="ID_GHPG24_TRANSFORMATION_OOZE_SLUGGISH_FLAW" />
+			<select type="Racial Trait" name="Stage 1 Boon (Ooze)" supports="GHPG24 Ooze Boon 1" />
+		</rules>
+	</element>
+
+	<element name="Elastic Limbs" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_OOZE_ELASTIC_LIMBS">
+		<supports>GHPG24 Ooze Boon, GHPG24 Ooze Boon 2</supports>
+		<description>
+			<p>Your reach increases by 5 feet. You have a Climb Speed equal to your Speed, and can climb walls and ceilings with your hands free. Creatures you grapple have Disadvantage on checks to escape.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 159</i></p>
+		</description>
+		<sheet>
+			<description>+5 ft. reach. Climb walls and ceilings hands-free. Creatures you grapple have Disadvantage to escape. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<stat name="innate speed:climb" value="innate speed" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Viscous Durability" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_OOZE_VISCOUS_DURABILITY">
+		<supports>GHPG24 Ooze Boon, GHPG24 Ooze Boon 2</supports>
+		<description>
+			<p>You are immune to the Frightened condition and Acid damage, and have Resistance to Cold, Fire, or Lightning damage (your choice).</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 159</i></p>
+		</description>
+		<sheet>
+			<description>Immune to Frightened and Acid damage. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_IMMUNITY_ACID" />
+			<select type="Condition" name="Viscous Durability" supports="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_COLD|ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_FIRE|ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_LIGHTNING" />
+		</rules>
+	</element>
+
+	<element name="Melted Appearance (Flaw)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_OOZE_MELTED_APPEARANCE_FLAW">
+		<supports>GHPG24 Ooze Flaw</supports>
+		<description>
+			<p>You have Disadvantage on Charisma checks with the Influence action, except against Aberrations and Oozes. You are Blinded beyond the range of your Blindsight.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 159</i></p>
+		</description>
+		<sheet>
+			<description>You have Disadvantage on Charisma checks with the Influence action, except against Aberrations and Oozes. You are Blinded beyond the range of your Blindsight. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<stat name="innate speed:misc" value="-5" />
+		</rules>
+	</element>
+
+	<element name="Stage 2" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_OOZE_STAGE_2">
+		<supports>GHPG24 Ooze Stage</supports>
+		<description>
+			<p>Ooze, Stage 2. You also have everything from the stages before it.</p>
+			<div element="ID_GHPG24_TRANSFORMATION_OOZE_MELTED_APPEARANCE_FLAW" />
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 159</i></p>
+		</description>
+		<rules>
+			<grant type="Racial Trait" id="ID_GHPG24_TRANSFORMATION_OOZE_STAGE_1" />
+			<stat name="transformation:stage" value="1" />
+			<stat name="transformation:dc" value="1" />
+			<stat name="transformation:uses" value="1" />
+			<grant type="Racial Trait" id="ID_GHPG24_TRANSFORMATION_OOZE_MELTED_APPEARANCE_FLAW" />
+			<select type="Racial Trait" name="Stage 2 Boon (Ooze)" supports="GHPG24 Ooze Boon 2" />
+		</rules>
+	</element>
+
+	<element name="Corrosive Membrane" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_OOZE_CORROSIVE_MEMBRANE">
+		<supports>GHPG24 Ooze Boon, GHPG24 Ooze Boon 3</supports>
+		<description>
+			<p>Your Ooze Form lasts 10 minutes. During it:</p>
+			<ul><li>A creature that hits you with a melee attack takes Acid damage equal to 1d6 plus your Transformation Stage.</li><li>Nonmagical ammunition that hits you is destroyed after dealing its damage.</li><li>A nonmagical weapon that touches you takes a cumulative –1 to attack rolls, and is destroyed at –5. <i>Mending</i> removes the penalty.</li><li>You eat through 2 feet of nonmagical wood or metal in 1 minute by touch.</li></ul>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 160</i></p>
+		</description>
+		<sheet>
+			<description>Ooze Form (10 minutes): melee attackers take 1d6 + {{transformation:stage}} Acid damage; nonmagical weapons and ammunition corrode. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Engulf" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_OOZE_ENGULF">
+		<supports>GHPG24 Ooze Boon, GHPG24 Ooze Boon 3</supports>
+		<description>
+			<p>Your Ooze Form lasts 10 minutes. During it, you can take a Magic action to engulf a creature of your size or smaller within 5 feet, which makes a Strength save (DC 10 plus your Strength modifier plus your Transformation Stage).</p>
+			<p class="indent">On a failure, it is engulfed: it moves with you, has Total Cover from outside, is Restrained and suffocating, takes 4d6 Acid damage at the start of each of its turns, and repeats the save at the end of each. At 0 Hit Points, it is digested, with its nonmagical gear.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 160</i></p>
+		</description>
+		<sheet action="Action">
+			<description>Ooze Form (10 minutes): a creature your size or smaller within 5 ft. makes a DC 10 + {{strength:modifier}} + {{transformation:stage}} Str save or is engulfed (Restrained, suffocating, 4d6 Acid each turn). [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Physical Deterioration (Flaw)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_OOZE_PHYSICAL_DETERIORATION_FLAW">
+		<supports>GHPG24 Ooze Flaw</supports>
+		<description>
+			<p>You have Vulnerability to Radiant damage, and Disadvantage on Dexterity checks and saves.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 160</i></p>
+		</description>
+		<sheet>
+			<description>You have Vulnerability to Radiant damage, and Disadvantage on Dexterity checks and saves. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<stat name="innate speed:misc" value="-5" />
+		</rules>
+	</element>
+
+	<element name="Stage 3" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_OOZE_STAGE_3">
+		<supports>GHPG24 Ooze Stage</supports>
+		<description>
+			<p>Ooze, Stage 3. You also have everything from the stages before it.</p>
+			<div element="ID_GHPG24_TRANSFORMATION_OOZE_PHYSICAL_DETERIORATION_FLAW" />
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 160</i></p>
+		</description>
+		<rules>
+			<grant type="Racial Trait" id="ID_GHPG24_TRANSFORMATION_OOZE_STAGE_2" />
+			<stat name="transformation:stage" value="1" />
+			<stat name="transformation:dc" value="1" />
+			<stat name="transformation:uses" value="1" />
+			<grant type="Racial Trait" id="ID_GHPG24_TRANSFORMATION_OOZE_PHYSICAL_DETERIORATION_FLAW" />
+			<select type="Racial Trait" name="Stage 3 Boon (Ooze)" supports="GHPG24 Ooze Boon 3" />
+		</rules>
+	</element>
+
+	<element name="Legion of Slime" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_OOZE_LEGION_OF_SLIME">
+		<supports>GHPG24 Ooze Boon, GHPG24 Ooze Boon 4</supports>
+		<description>
+			<p>Your Ooze Form lasts until you finish a Short or Long Rest. When a hit makes you Bloodied during it, you can take a Reaction to split into two Oozes, once per Long Rest.</p>
+			<p class="indent">Each uses your statistics, one size smaller, with half your remaining Hit Points and half your maximum, rounded down. Your equipment stays with one. Both act on your Initiative and move independently, but share one action, Bonus Action, and Reaction.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 160</i></p>
+		</description>
+		<sheet action="Reaction" usage="1/Long Rest">
+			<description>In Ooze Form, when a hit Bloodies you, split into two smaller Oozes with half your HP each. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Mimic Object" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_OOZE_MIMIC_OBJECT">
+		<supports>GHPG24 Ooze Boon, GHPG24 Ooze Boon 4</supports>
+		<description>
+			<p>Your Ooze Form lasts until you finish a Short or Long Rest. During it, you can take a Magic action to become an object of your size or up to two sizes smaller, dropping your equipment. You keep your statistics and can’t be told from the object. When a creature touches you, you can take a Reaction to grapple it (escape DC 8 plus your Constitution modifier plus your Transformation Stage, with Disadvantage).</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 160</i></p>
+		</description>
+		<sheet action="Action">
+			<description>In Ooze Form, become an object. Reaction when touched: the creature is Grappled (escape DC 8 + {{constitution:modifier}} + {{transformation:stage}}, with Disadvantage). [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Slippery Ego (Flaw)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_OOZE_SLIPPERY_EGO_FLAW">
+		<supports>GHPG24 Ooze Flaw</supports>
+		<description>
+			<p>The first time you become Bloodied after a Long Rest, and whenever you roll a 1 on a save, you lose yourself. You can’t cast spells, activate magic items, understand language, or communicate. On your turn, you attack a random creature in reach, or move toward the nearest and Dash if needed.</p>
+			<p class="indent">You can make a DC 18 Wisdom save at the end of each of your turns to end this. A Short or Long Rest also does.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 160</i></p>
+		</description>
+		<sheet>
+			<description>When first Bloodied after a Long Rest, or on a 1 on a save, you attack at random until a DC 18 Wis save at the end of your turn. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<stat name="innate speed:misc" value="-5" />
+		</rules>
+	</element>
+
+	<element name="Stage 4" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_OOZE_STAGE_4">
+		<supports>GHPG24 Ooze Stage</supports>
+		<description>
+			<p>Ooze, Stage 4. You also have everything from the stages before it.</p>
+			<div element="ID_GHPG24_TRANSFORMATION_OOZE_SLIPPERY_EGO_FLAW" />
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 160</i></p>
+		</description>
+		<rules>
+			<grant type="Racial Trait" id="ID_GHPG24_TRANSFORMATION_OOZE_STAGE_3" />
+			<stat name="transformation:stage" value="1" />
+			<stat name="transformation:dc" value="1" />
+			<stat name="transformation:uses" value="1" />
+			<grant type="Racial Trait" id="ID_GHPG24_TRANSFORMATION_OOZE_SLIPPERY_EGO_FLAW" />
+			<select type="Racial Trait" name="Stage 4 Boon (Ooze)" supports="GHPG24 Ooze Boon 4" />
+		</rules>
+	</element>
+
+	<element name="Ooze Transformation" type="Item" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ITEM_OOZE_TRANSFORMATION">
+		<description>
+			<p><i>Equip this item to become one, and choose your stage. It stays hidden from the inventory on the character sheet.</i></p>
+			<p class="indent">Your GM decides when a transformation starts and when you reach a new stage, tied to an event in the story. As a guide: Stage 1 at character levels 1–4, Stage 2 at 5–10, Stage 3 at 11–16, and Stage 4 at 17–20.</p>
+			<table><thead><tr><td>Stage</td><td>Boons</td><td>Flaw</td></tr></thead><tr><td>1</td><td>Ooze Form; choose 1 of Mutable Corpus, Slimy Mien</td><td>Sluggish</td></tr><tr><td>2</td><td>choose 1 of Elastic Limbs, Viscous Durability</td><td>Melted Appearance</td></tr><tr><td>3</td><td>choose 1 of Corrosive Membrane, Engulf</td><td>Physical Deterioration</td></tr><tr><td>4</td><td>choose 1 of Legion of Slime, Mimic Object</td><td>Slippery Ego</td></tr></table>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 159</i></p>
+		</description>
+		<setters>
+			<set name="keywords">Grim Hollow, transformation, ooze</set>
+			<set name="category">Additional Feature</set>
+			<set name="slot">misc</set>
+			<set name="inventory-hidden">true</set>
+		</setters>
+		<rules>
+			<select type="Racial Trait" name="Transformation Stage (Ooze)" supports="GHPG24 Ooze Stage" />
+		</rules>
+	</element>
+</elements>

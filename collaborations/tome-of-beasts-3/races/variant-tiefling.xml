@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Tiefling Variant</name>
+		<description>Personal-use Aurora content for Tome of Beasts 3. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Child of Iorvensiav" type="Racial Trait" source="Tome of Beasts 3" id="ID_TOB3_RACIAL_TRAIT_TIEFLING_CHILD_OF_IORVENSIAV">
+		<supports>Feral Tiefling, Feral Trait</supports>
+		<description>
+			<p>Replaces Hellish Resistance and Infernal Legacy.</p>
+			<p class="indent"><b><i>Frozen Resistance.</i></b> You have resistance to cold damage.</p>
+			<p class="indent"><b><i>Iorvensiav’s Legacy.</i></b> You know the <i>message</i> cantrip. From 3rd level, you can cast <i>hellish rebuke</i> as a 2nd-level spell, dealing cold damage instead of fire, and from 5th level, <i>alter self</i>, each once per long rest. Charisma is your spellcasting ability for them.</p>
+			<p><i>Source: Tome of Beasts 3, p. 116</i></p>
+		</description>
+		<sheet>
+			<description>You know message. 1/long rest each: hellish rebuke (2nd level, cold damage) from 3rd level, alter self from 5th. You don’t have Hellish Resistance; use cold resistance instead. [TOB3]</description>
+		</sheet>
+		<rules>
+			<grant type="Grants" id="ID_INTERNAL_RACIAL_TRAIT_REPLACEMENT_TIEFLING_INFERNAL_LEGACY" />
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_COLD" />
+			<grant type="Spell" id="ID_PHB_SPELL_MESSAGE" level="1" />
+			<grant type="Spell" id="ID_PHB_SPELL_HELLISH_REBUKE" level="3" />
+			<grant type="Spell" id="ID_PHB_SPELL_ALTER_SELF" level="5" />
+		</rules>
+	</element>
+</elements>

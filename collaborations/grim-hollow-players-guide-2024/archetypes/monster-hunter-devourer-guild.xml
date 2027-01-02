@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Devourer Guild</name>
+		<description>Personal-use Aurora content for Grim Hollow: The Player’s Guide (2024 Rules). Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Devourer Guild" type="Archetype" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_MONSTER_HUNTER_DEVOURER_GUILD">
+		<supports>Monster Hunter Subclass</supports>
+		<description>
+			<p class="flavor">You are what you eat, and you eat monsters.</p>
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_MONSTER_HUNTER_DEVOURER_GUILD_ALCHEMICAL_GASTRONOMY" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_MONSTER_HUNTER_DEVOURER_GUILD_TRANSMUTING_METABOLISM" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_MONSTER_HUNTER_DEVOURER_GUILD_SYNCHRONIZED_RESPONSE" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_MONSTER_HUNTER_DEVOURER_GUILD_GNAWING_HUNGER" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_MONSTER_HUNTER_DEVOURER_GUILD_ALCHEMICAL_DECOCTIONS" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_MONSTER_HUNTER_DEVOURER_GUILD_ACQUIRED_TASTE" />
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 55</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_MONSTER_HUNTER_DEVOURER_GUILD_ALCHEMICAL_GASTRONOMY" level="3" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_MONSTER_HUNTER_DEVOURER_GUILD_TRANSMUTING_METABOLISM" level="3" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_MONSTER_HUNTER_DEVOURER_GUILD_SYNCHRONIZED_RESPONSE" level="7" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_MONSTER_HUNTER_DEVOURER_GUILD_GNAWING_HUNGER" level="10" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_MONSTER_HUNTER_DEVOURER_GUILD_ALCHEMICAL_DECOCTIONS" level="15" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_MONSTER_HUNTER_DEVOURER_GUILD_ACQUIRED_TASTE" level="18" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Alchemical Gastronomy" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_MONSTER_HUNTER_DEVOURER_GUILD_ALCHEMICAL_GASTRONOMY">
+		<description>
+			<p>You have proficiency with Alchemist’s Supplies and Cook’s Utensils.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 55</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_TOOL_PROFICIENCY_ALCHEMISTS_SUPPLIES" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_TOOL_PROFICIENCY_COOKS_UTENSILS" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Transmuting Metabolism" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_MONSTER_HUNTER_DEVOURER_GUILD_TRANSMUTING_METABOLISM">
+		<description>
+			<p><b><i>Salvaging Portions.</i></b> As a Utilize action, you harvest a portion from a creature’s remains, one per creature. It lasts until you finish a Long Rest.</p>
+			<p class="indent"><b><i>Consuming Portions.</i></b> As a Bonus Action, you consume a portion and choose a mutation its creature type allows. You can do this 1 plus your Intelligence modifier times (minimum 1) per Long Rest. Different mutations can overlap, but not the same one.</p>
+			<table><thead><tr><td>Mutation</td><td>Types</td><td>Effect</td></tr></thead><tr><td>Acid Blood</td><td>Aberration, Ooze, Plant</td><td>For 1 minute, a creature within 5 feet that hits you with an attack takes 2d6 Acid damage.</td></tr><tr><td>Acumen</td><td>Celestial, Fiend, Fey</td><td>For 1 hour, you have Advantage on Insight checks, and on Intimidation or Persuasion checks (your choice).</td></tr><tr><td>Awareness</td><td>all</td><td>For 10 minutes, you know where creatures of the consumed type are within 60 feet, unless behind Total Cover.</td></tr><tr><td>Flight</td><td>Celestial, Dragon, Elemental</td><td>For 10 minutes, you have wings and a Fly Speed equal to your Speed, unless wearing Heavy armor.</td></tr><tr><td>Infused</td><td>Dragon, Elemental, Ooze</td><td>Choose Acid, Cold, Fire, Lightning, Poison, or Thunder. For 10 minutes, your attacks can deal that type instead of their own.</td></tr><tr><td>Invisibility</td><td>Fey, Fiend, Undead</td><td>You are Invisible for 10 minutes, or until you end it, attack, or cast a spell.</td></tr><tr><td>Might</td><td>Beast, Construct, Giant</td><td>For 1 minute, you have Advantage on Strength checks, saves, and attack rolls, and Strength attacks deal an extra 1d6 damage of their type.</td></tr><tr><td>Natural Weapons</td><td>Beast, Dragon, Monstrosity</td><td>For 1 hour, your Unarmed Strikes can deal 1d6 Piercing or Slashing instead of their normal damage, can use Dexterity, and can be made as a Bonus Action.</td></tr><tr><td>Regeneration</td><td>Beast, Giant, Monstrosity</td><td>You regain 2d8 plus your Monster Hunter level Hit Points.</td></tr><tr><td>Resistance</td><td>Construct, Elemental, Undead</td><td>For 1 minute, you have Resistance to Bludgeoning, Piercing, and Slashing damage.</td></tr><tr><td>Telepathy</td><td>Aberration, Fiend, Plant</td><td>For 1 hour, you have Resistance to Psychic damage and can speak telepathically to a creature you can see within 60 feet, if it knows your language.</td></tr></table>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 55</i></p>
+		</description>
+		<sheet alt="Transmuting Metabolism" action="Bonus Action" usage="{{devoured portions}}/Long Rest">
+			<description>Consume a harvested portion to gain a mutation its creature type allows. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<stat name="devoured portions" value="1" bonus="base" />
+			<stat name="devoured portions" value="intelligence:modifier" />
+			<stat name="devoured portions" value="1" level="18" />
+		</rules>
+	</element>
+
+	<element name="Level 7: Synchronized Response" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_MONSTER_HUNTER_DEVOURER_GUILD_SYNCHRONIZED_RESPONSE">
+		<description>
+			<p>For 1 minute after you consume a portion, attacks you make as a Reaction deal an extra 1d6 damage of their type.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 55</i></p>
+		</description>
+		<sheet alt="Synchronized Response">
+			<description>For 1 minute after consuming a portion, Reaction attacks deal +1d6 damage. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 10: Gnawing Hunger" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_MONSTER_HUNTER_DEVOURER_GUILD_GNAWING_HUNGER">
+		<description>
+			<p>When you deal damage with a melee weapon or Unarmed Strike, you can gain Temporary Hit Points equal to half the damage, or all of it against a type in your Monster Grimoire. You can do this a number of times equal to your Intelligence modifier (minimum of once) per Short or Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 55</i></p>
+		</description>
+		<sheet alt="Gnawing Hunger" usage="{{gnawing hunger:uses}}/Short Rest">
+			<description>On melee damage, gain Temporary HP equal to half the damage (all of it against grimoire types). [GHPG24]</description>
+		</sheet>
+		<rules>
+			<stat name="gnawing hunger:uses" value="intelligence:modifier" bonus="base" />
+			<stat name="gnawing hunger:uses" value="1" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Level 15: Alchemical Decoctions" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_MONSTER_HUNTER_DEVOURER_GUILD_ALCHEMICAL_DECOCTIONS">
+		<description>
+			<p>With Alchemist’s Supplies, 1 hour, and 20 GP of ingredients, you turn a portion into a decoction, a magic potion with the same benefits. You can have four at a time, and can destroy one as a Utilize action. Another creature can drink one safely per Long Rest, and gains 1 Exhaustion level for each one after that.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 55</i></p>
+		</description>
+		<sheet alt="Alchemical Decoctions">
+			<description>1 hour and 20 GP: turn a portion into a decoction (4 at most). Others can drink one safely per Long Rest. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 18: Acquired Taste" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_MONSTER_HUNTER_DEVOURER_GUILD_ACQUIRED_TASTE">
+		<description>
+			<p>You can consume one more portion. For 1 minute after consuming one, you have Advantage on attack rolls made as a Reaction.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 55</i></p>
+		</description>
+		<sheet alt="Acquired Taste">
+			<description>For 1 minute after consuming a portion, Advantage on Reaction attacks. One more portion per Long Rest. [GHPG24]</description>
+		</sheet>
+	</element>
+</elements>

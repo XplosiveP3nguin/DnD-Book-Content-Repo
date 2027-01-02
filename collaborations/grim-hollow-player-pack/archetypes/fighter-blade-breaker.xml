@@ -1,0 +1,320 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Blade Breaker</name>
+		<description>Personal-use Aurora content for Grim Hollow: Player Pack. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Blade Breaker" type="Archetype" source="Grim Hollow: Player Pack" id="ID_GHPP_ARCHETYPE_FIGHTER_BLADE_BREAKER">
+		<supports>Martial Archetype</supports>
+		<description>
+			<p class="flavor">You would sooner bend the world than bend yourself.</p>
+			<div element="ID_GHPP_ARCHETYPE_FEATURE_FIGHTER_BLADE_BREAKER_MARTIAL_MANEUVERS_BLADE_BREAKER" />
+			<div element="ID_GHPP_ARCHETYPE_FEATURE_FIGHTER_BLADE_BREAKER_STANCE_OF_THE_BLADE_BREAKER" />
+			<div element="ID_GHPP_ARCHETYPE_FEATURE_FIGHTER_BLADE_BREAKER_UNYIELDING_DETERMINATION" />
+			<div element="ID_GHPP_ARCHETYPE_FEATURE_FIGHTER_BLADE_BREAKER_BREAKER_OF_MINDS" />
+			<div element="ID_GHPP_ARCHETYPE_FEATURE_FIGHTER_BLADE_BREAKER_ADRENALINE_RUSH" />
+			<div element="ID_GHPP_ARCHETYPE_FEATURE_FIGHTER_BLADE_BREAKER_BLOODED_CLARITY" />
+			<p><i>Source: Grim Hollow: Player Pack, PDF p. 13</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_GHPP_ARCHETYPE_FEATURE_FIGHTER_BLADE_BREAKER_MARTIAL_MANEUVERS_BLADE_BREAKER" level="3" />
+			<grant type="Archetype Feature" id="ID_GHPP_ARCHETYPE_FEATURE_FIGHTER_BLADE_BREAKER_STANCE_OF_THE_BLADE_BREAKER" level="3" />
+			<grant type="Archetype Feature" id="ID_GHPP_ARCHETYPE_FEATURE_FIGHTER_BLADE_BREAKER_UNYIELDING_DETERMINATION" level="7" />
+			<grant type="Archetype Feature" id="ID_GHPP_ARCHETYPE_FEATURE_FIGHTER_BLADE_BREAKER_BREAKER_OF_MINDS" level="10" />
+			<grant type="Archetype Feature" id="ID_GHPP_ARCHETYPE_FEATURE_FIGHTER_BLADE_BREAKER_ADRENALINE_RUSH" level="15" />
+			<grant type="Archetype Feature" id="ID_GHPP_ARCHETYPE_FEATURE_FIGHTER_BLADE_BREAKER_BLOODED_CLARITY" level="18" />
+		</rules>
+	</element>
+
+	<element name="Martial Maneuvers (Blade Breaker)" type="Archetype Feature" source="Grim Hollow: Player Pack" id="ID_GHPP_ARCHETYPE_FEATURE_FIGHTER_BLADE_BREAKER_MARTIAL_MANEUVERS_BLADE_BREAKER">
+		<description>
+			<p>You learn three maneuvers, and one more at 5th, 9th, 13th, and 17th level. When you learn one, you can also replace one you know.</p>
+			<p class="indent"><b><i>Maneuver Points.</i></b> You have twice your fighter level in maneuver points and regain them all when you finish a long rest.</p>
+			<p class="indent"><b><i>Using Maneuvers.</i></b> You can use one maneuver per turn. Some need concentration, as if on a spell. The save DC is 8 + your proficiency bonus + your Strength or Dexterity modifier (your choice).</p>
+			<p><i>Source: Grim Hollow: Player Pack, PDF p. 13</i></p>
+		</description>
+		<sheet alt="Maneuver Points" usage="{{blade breaker maneuvers:points}}/Long Rest">
+			<description>Maneuver points. One maneuver per turn; save DC {{blade breaker maneuvers:dc}}. [GHPP]</description>
+		</sheet>
+		<rules>
+			<stat name="blade breaker maneuvers:dc" value="8" bonus="base" />
+			<stat name="blade breaker maneuvers:dc" value="proficiency" bonus="proficiency" />
+			<stat name="blade breaker maneuvers:dc" value="strength:modifier" bonus="ability" />
+			<stat name="blade breaker maneuvers:dc" value="dexterity:modifier" bonus="ability" />
+			<stat name="blade breaker maneuvers:points" value="level:fighter" />
+			<stat name="blade breaker maneuvers:points" value="level:fighter" />
+			<select type="Archetype Feature" name="Maneuvers (Blade Breaker)" supports="Blade Breaker Maneuver" number="3" />
+			<select type="Archetype Feature" name="Maneuver (Blade Breaker) (5)" supports="Blade Breaker Maneuver" level="5" />
+			<select type="Archetype Feature" name="Maneuver (Blade Breaker) (9)" supports="Blade Breaker Maneuver" level="9" />
+			<select type="Archetype Feature" name="Maneuver (Blade Breaker) (13)" supports="Blade Breaker Maneuver" level="13" />
+			<select type="Archetype Feature" name="Maneuver (Blade Breaker) (17)" supports="Blade Breaker Maneuver" level="17" />
+		</rules>
+	</element>
+
+	<element name="Stance of the Blade Breaker" type="Archetype Feature" source="Grim Hollow: Player Pack" id="ID_GHPP_ARCHETYPE_FEATURE_FIGHTER_BLADE_BREAKER_STANCE_OF_THE_BLADE_BREAKER">
+		<description>
+			<p>You learn a stance, and another at 7th, 10th, and 15th level. You can enter one when you roll initiative, and change stance as a bonus action.</p>
+			<ul><li><b><i>Adamantine Bull.</i></b> When a creature of your size or smaller hits you with a melee weapon attack, you can use your reaction. It must succeed on a Strength save or be pushed 5 feet away, or up to 10 feet at 18th level.</li><li><b><i>Iron Punisher.</i></b> Your melee weapon attacks have advantage, and attacks against you have advantage. At 18th level, those attacks of yours also deal an extra 2d6 damage.</li><li><b><i>Steel Serpent.</i></b> Your reach is 5 feet longer on your turn, or at any time at 18th level.</li><li><b><i>Weightless Mithral.</i></b> You have advantage on Dexterity saves. At 18th level, you can Dodge as a bonus action.</li></ul>
+			<p><i>Source: Grim Hollow: Player Pack, PDF p. 14</i></p>
+		</description>
+		<sheet action="Bonus Action">
+			<description>Change to another stance you know. You can also enter one when you roll initiative. [GHPP]</description>
+		</sheet>
+		<rules>
+			<select type="Archetype Feature" name="Stance of the Blade Breaker (3)" supports="Blade Breaker Stance" level="3" />
+			<select type="Archetype Feature" name="Stance of the Blade Breaker (7)" supports="Blade Breaker Stance" level="7" />
+			<select type="Archetype Feature" name="Stance of the Blade Breaker (10)" supports="Blade Breaker Stance" level="10" />
+			<select type="Archetype Feature" name="Stance of the Blade Breaker (15)" supports="Blade Breaker Stance" level="15" />
+		</rules>
+	</element>
+
+	<element name="Unyielding Determination" type="Archetype Feature" source="Grim Hollow: Player Pack" id="ID_GHPP_ARCHETYPE_FEATURE_FIGHTER_BLADE_BREAKER_UNYIELDING_DETERMINATION">
+		<description>
+			<p>You have advantage on saving throws on your turn.</p>
+			<p><i>Source: Grim Hollow: Player Pack, PDF p. 15</i></p>
+		</description>
+		<sheet>
+			<description>Advantage on saving throws on your turn. [GHPP]</description>
+		</sheet>
+	</element>
+
+	<element name="Breaker of Minds" type="Archetype Feature" source="Grim Hollow: Player Pack" id="ID_GHPP_ARCHETYPE_FEATURE_FIGHTER_BLADE_BREAKER_BREAKER_OF_MINDS">
+		<description>
+			<p>As a bonus action, you spend up to 3 maneuver points to deal 1d6 psychic damage per point to a creature you are grappling.</p>
+			<p><i>Source: Grim Hollow: Player Pack, PDF p. 15</i></p>
+		</description>
+		<sheet action="Bonus Action" usage="1–3 Maneuver Points">
+			<description>A creature you are grappling takes 1d6 psychic damage per point. [GHPP]</description>
+		</sheet>
+	</element>
+
+	<element name="Adrenaline Rush" type="Archetype Feature" source="Grim Hollow: Player Pack" id="ID_GHPP_ARCHETYPE_FEATURE_FIGHTER_BLADE_BREAKER_ADRENALINE_RUSH">
+		<description>
+			<p>When you use Second Wind, you also regain maneuver points equal to half your fighter level.</p>
+			<p><i>Source: Grim Hollow: Player Pack, PDF p. 15</i></p>
+		</description>
+		<sheet>
+			<description>Second Wind also restores {{level:fighter:half}} maneuver points. [GHPP]</description>
+		</sheet>
+	</element>
+
+	<element name="Blooded Clarity" type="Archetype Feature" source="Grim Hollow: Player Pack" id="ID_GHPP_ARCHETYPE_FEATURE_FIGHTER_BLADE_BREAKER_BLOODED_CLARITY">
+		<description>
+			<p>While you have less than half your hit points, you add a d10 to your first attack roll or saving throw each turn, and your maneuvers cost 1 point less (minimum 1).</p>
+			<p><i>Source: Grim Hollow: Player Pack, PDF p. 15</i></p>
+		</description>
+		<sheet>
+			<description>Below half your HP: +1d10 to your first attack roll or save each turn, and maneuvers cost 1 point less (minimum 1). [GHPP]</description>
+		</sheet>
+	</element>
+
+	<element name="Arcing Iron" type="Archetype Feature" source="Grim Hollow: Player Pack" id="ID_GHPP_ARCHETYPE_FEATURE_FIGHTER_BLADE_BREAKER_MANEUVER_ARCING_IRON">
+		<supports>Blade Breaker Maneuver</supports>
+		<compendium display="false" />
+		<description>
+			<p><i>1+ maneuver points, bonus action.</i> Your next melee attack this turn also makes an attack against one more creature in your reach per point.</p>
+			<p><i>Source: Grim Hollow: Player Pack, PDF p. 15</i></p>
+		</description>
+		<sheet action="Bonus Action" usage="1–40 Maneuver Points">
+			<description>Your next melee attack this turn also makes an attack against one more creature in your reach per point. [GHPP]</description>
+		</sheet>
+	</element>
+
+	<element name="Armor-Crushing Blows" type="Archetype Feature" source="Grim Hollow: Player Pack" id="ID_GHPP_ARCHETYPE_FEATURE_FIGHTER_BLADE_BREAKER_MANEUVER_ARMOR_CRUSHING_BLOWS">
+		<supports>Blade Breaker Maneuver</supports>
+		<compendium display="false" />
+		<description>
+			<p><i>4 maneuver points.</i> When your attack hits a creature in nonmagical armor, it deals no damage. The target must succeed on a Dexterity or Constitution save or its armor is damaged (–2 AC). If it was already damaged, it is destroyed. Natural armor isn’t affected.</p>
+			<p><i>Source: Grim Hollow: Player Pack, PDF p. 15</i></p>
+		</description>
+		<sheet usage="4 Maneuver Points">
+			<description>When your attack hits a creature in nonmagical armor, it deals no damage. The target must succeed on a Dexterity or Constitution save or its armor is damaged (–2 AC). If it was already damaged, it is destroyed. Natural armor isn’t affected. [GHPP]</description>
+		</sheet>
+	</element>
+
+	<element name="Blade Breaking Blow" type="Archetype Feature" source="Grim Hollow: Player Pack" id="ID_GHPP_ARCHETYPE_FEATURE_FIGHTER_BLADE_BREAKER_MANEUVER_BLADE_BREAKING_BLOW">
+		<supports>Blade Breaker Maneuver</supports>
+		<compendium display="false" />
+		<description>
+			<p><i>4 maneuver points.</i> When your attack hits a creature wielding a nonmagical weapon, it deals no damage. The target must succeed on a Strength or Dexterity save or the weapon is damaged and deals half damage. If it was already damaged, it is destroyed. Natural weapons aren’t affected.</p>
+			<p><i>Source: Grim Hollow: Player Pack, PDF p. 15</i></p>
+		</description>
+		<sheet usage="4 Maneuver Points">
+			<description>When your attack hits a creature wielding a nonmagical weapon, it deals no damage. The target must succeed on a Strength or Dexterity save or the weapon is damaged and deals half damage. If it was already damaged, it is destroyed. Natural weapons aren’t affected. [GHPP]</description>
+		</sheet>
+	</element>
+
+	<element name="Blade of Eternal Demise" type="Archetype Feature" source="Grim Hollow: Player Pack" id="ID_GHPP_ARCHETYPE_FEATURE_FIGHTER_BLADE_BREAKER_MANEUVER_BLADE_OF_ETERNAL_DEMISE">
+		<supports>Blade Breaker Maneuver</supports>
+		<compendium display="false" />
+		<description>
+			<p><i>3 maneuver points, action.</i> Name a creature. For 8 hours, your weapon is magical, and its damage to that creature also lowers its hit point maximum until it finishes a long rest. If that damage kills it, magic can’t return it to life while the weapon touches it.</p>
+			<p><i>Source: Grim Hollow: Player Pack, PDF p. 15</i></p>
+		</description>
+		<sheet action="Action" usage="3 Maneuver Points">
+			<description>Name a creature. For 8 hours, your weapon is magical, and its damage to that creature also lowers its hit point maximum until it finishes a long rest. If that damage kills it, magic can’t return it to life while the weapon touches it. [GHPP]</description>
+		</sheet>
+	</element>
+
+	<element name="Commanding Grasp" type="Archetype Feature" source="Grim Hollow: Player Pack" id="ID_GHPP_ARCHETYPE_FEATURE_FIGHTER_BLADE_BREAKER_MANEUVER_COMMANDING_GRASP">
+		<supports>Blade Breaker Maneuver</supports>
+		<compendium display="false" />
+		<description>
+			<p><i>2 maneuver points, action.</i> A creature of your size or smaller that you can see within 30 feet must succeed on a Strength save or teleport next to you, grappled by you.</p>
+			<p><i>Source: Grim Hollow: Player Pack, PDF p. 16</i></p>
+		</description>
+		<sheet action="Action" usage="2 Maneuver Points">
+			<description>A creature of your size or smaller that you can see within 30 feet must succeed on a Strength save or teleport next to you, grappled by you. [GHPP]</description>
+		</sheet>
+	</element>
+
+	<element name="Contest of Wills" type="Archetype Feature" source="Grim Hollow: Player Pack" id="ID_GHPP_ARCHETYPE_FEATURE_FIGHTER_BLADE_BREAKER_MANEUVER_CONTEST_OF_WILLS">
+		<supports>Blade Breaker Maneuver</supports>
+		<compendium display="false" />
+		<description>
+			<p><i>1 maneuver point, bonus action.</i> Make an Intimidation check against the Intimidation check of a creature you can see that can see you. The winner has advantage on attack rolls against the other until the end of its next turn.</p>
+			<p><i>Source: Grim Hollow: Player Pack, PDF p. 16</i></p>
+		</description>
+		<sheet action="Bonus Action" usage="1 Maneuver Point">
+			<description>Make an Intimidation check against the Intimidation check of a creature you can see that can see you. The winner has advantage on attack rolls against the other until the end of its next turn. [GHPP]</description>
+		</sheet>
+	</element>
+
+	<element name="Disarming Swipe" type="Archetype Feature" source="Grim Hollow: Player Pack" id="ID_GHPP_ARCHETYPE_FEATURE_FIGHTER_BLADE_BREAKER_MANEUVER_DISARMING_SWIPE">
+		<supports>Blade Breaker Maneuver</supports>
+		<compendium display="false" />
+		<description>
+			<p><i>2 maneuver points.</i> When you hit with a melee attack, it deals no damage. The target must succeed on a Strength or Dexterity save (its choice) or drop its weapons and shield.</p>
+			<p><i>Source: Grim Hollow: Player Pack, PDF p. 16</i></p>
+		</description>
+		<sheet usage="2 Maneuver Points">
+			<description>When you hit with a melee attack, it deals no damage. The target must succeed on a Strength or Dexterity save (its choice) or drop its weapons and shield. [GHPP]</description>
+		</sheet>
+	</element>
+
+	<element name="Helmsplitter" type="Archetype Feature" source="Grim Hollow: Player Pack" id="ID_GHPP_ARCHETYPE_FEATURE_FIGHTER_BLADE_BREAKER_MANEUVER_HELMSPLITTER">
+		<supports>Blade Breaker Maneuver</supports>
+		<compendium display="false" />
+		<description>
+			<p><i>4 maneuver points.</i> When your attack hits a creature, it must succeed on a Constitution save or be stunned until the end of its next turn. It has disadvantage if you had advantage on the attack.</p>
+			<p><i>Source: Grim Hollow: Player Pack, PDF p. 16</i></p>
+		</description>
+		<sheet usage="4 Maneuver Points">
+			<description>When your attack hits a creature, it must succeed on a Constitution save or be stunned until the end of its next turn. It has disadvantage if you had advantage on the attack. [GHPP]</description>
+		</sheet>
+	</element>
+
+	<element name="Iron Tempest" type="Archetype Feature" source="Grim Hollow: Player Pack" id="ID_GHPP_ARCHETYPE_FEATURE_FIGHTER_BLADE_BREAKER_MANEUVER_IRON_TEMPEST">
+		<supports>Blade Breaker Maneuver</supports>
+		<compendium display="false" />
+		<description>
+			<p><i>4 maneuver points, action.</i> Make a weapon attack. Until the end of your turn, your weapon hits deal an extra 2d6 damage, and you can make more attacks up to your proficiency bonus, each against a different target.</p>
+			<p><i>Source: Grim Hollow: Player Pack, PDF p. 16</i></p>
+		</description>
+		<sheet action="Action" usage="4 Maneuver Points">
+			<description>Make a weapon attack. Until the end of your turn, your weapon hits deal an extra 2d6 damage, and you can make more attacks up to your proficiency bonus, each against a different target. [GHPP]</description>
+		</sheet>
+	</element>
+
+	<element name="Refusal to Bleed" type="Archetype Feature" source="Grim Hollow: Player Pack" id="ID_GHPP_ARCHETYPE_FEATURE_FIGHTER_BLADE_BREAKER_MANEUVER_REFUSAL_TO_BLEED">
+		<supports>Blade Breaker Maneuver</supports>
+		<compendium display="false" />
+		<description>
+			<p><i>1 maneuver point, reaction.</i> When you take damage, reduce it by 1d10 + your fighter level. If it came from an attack, you can spend 3 more points to reduce all damage from that attacker by the same amount until the start of your next turn.</p>
+			<p><i>Source: Grim Hollow: Player Pack, PDF p. 16</i></p>
+		</description>
+		<sheet action="Reaction" usage="1 Maneuver Point">
+			<description>When you take damage, reduce it by 1d10 + your fighter level. If it came from an attack, you can spend 3 more points to reduce all damage from that attacker by the same amount until the start of your next turn. [GHPP]</description>
+		</sheet>
+	</element>
+
+	<element name="Steely Determination" type="Archetype Feature" source="Grim Hollow: Player Pack" id="ID_GHPP_ARCHETYPE_FEATURE_FIGHTER_BLADE_BREAKER_MANEUVER_STEELY_DETERMINATION">
+		<supports>Blade Breaker Maneuver</supports>
+		<compendium display="false" />
+		<description>
+			<p><i>1 maneuver point.</i> When you use Second Wind, you regain extra hit points equal to your fighter level.</p>
+			<p><i>Source: Grim Hollow: Player Pack, PDF p. 16</i></p>
+		</description>
+		<sheet usage="1 Maneuver Point">
+			<description>When you use Second Wind, you regain extra hit points equal to your fighter level. [GHPP]</description>
+		</sheet>
+	</element>
+
+	<element name="Unstoppable Missile" type="Archetype Feature" source="Grim Hollow: Player Pack" id="ID_GHPP_ARCHETYPE_FEATURE_FIGHTER_BLADE_BREAKER_MANEUVER_UNSTOPPABLE_MISSILE">
+		<supports>Blade Breaker Maneuver</supports>
+		<compendium display="false" />
+		<description>
+			<p><i>2 maneuver points, action.</i> You throw a melee weapon you wield along a line 30 feet long and 5 feet wide. Each creature in it must succeed on a Dexterity save or take one roll of the weapon’s damage dice plus your Strength or Dexterity modifier. For each creature damaged, you can spend 1 more point to deal it an extra 2d6.</p>
+			<p><i>Source: Grim Hollow: Player Pack, PDF p. 16</i></p>
+		</description>
+		<sheet action="Action" usage="2 Maneuver Points">
+			<description>You throw a melee weapon you wield along a line 30 feet long and 5 feet wide. Each creature in it must succeed on a Dexterity save or take one roll of the weapon’s damage dice plus your Strength or Dexterity modifier. For each creature damaged, you can spend 1 more point to deal it an extra 2d6. [GHPP]</description>
+		</sheet>
+	</element>
+
+	<element name="Wall of Blades" type="Archetype Feature" source="Grim Hollow: Player Pack" id="ID_GHPP_ARCHETYPE_FEATURE_FIGHTER_BLADE_BREAKER_MANEUVER_WALL_OF_BLADES">
+		<supports>Blade Breaker Maneuver</supports>
+		<compendium display="false" />
+		<description>
+			<p><i>2 maneuver points, reaction.</i> When a weapon attack hits you, make a weapon attack against the attacker. Until the start of your next turn, you can use that attack roll as your AC, including against that attack.</p>
+			<p><i>Source: Grim Hollow: Player Pack, PDF p. 16</i></p>
+		</description>
+		<sheet action="Reaction" usage="2 Maneuver Points">
+			<description>When a weapon attack hits you, make a weapon attack against the attacker. Until the start of your next turn, you can use that attack roll as your AC, including against that attack. [GHPP]</description>
+		</sheet>
+	</element>
+
+	<element name="Adamantine Bull" type="Archetype Feature" source="Grim Hollow: Player Pack" id="ID_GHPP_ARCHETYPE_FEATURE_FIGHTER_BLADE_BREAKER_STANCE_ADAMANTINE_BULL">
+		<supports>Blade Breaker Stance</supports>
+		<compendium display="false" />
+		<description>
+			<p>When a creature of your size or smaller hits you with a melee weapon attack, you can use your reaction. It must succeed on a Strength save or be pushed 5 feet away, or up to 10 feet at 18th level.</p>
+			<p><i>Source: Grim Hollow: Player Pack, PDF p. 14</i></p>
+		</description>
+		<sheet action="Reaction">
+			<description level="3">A creature of your size or smaller hits you in melee: DC {{blade breaker maneuvers:dc}} Strength save or pushed 5 ft. [GHPP]</description>
+			<description level="18">A creature of your size or smaller hits you in melee: DC {{blade breaker maneuvers:dc}} Strength save or pushed up to 10 ft. [GHPP]</description>
+		</sheet>
+	</element>
+
+	<element name="Iron Punisher" type="Archetype Feature" source="Grim Hollow: Player Pack" id="ID_GHPP_ARCHETYPE_FEATURE_FIGHTER_BLADE_BREAKER_STANCE_IRON_PUNISHER">
+		<supports>Blade Breaker Stance</supports>
+		<compendium display="false" />
+		<description>
+			<p>Your melee weapon attacks have advantage, and attacks against you have advantage. At 18th level, those attacks of yours also deal an extra 2d6 damage.</p>
+			<p><i>Source: Grim Hollow: Player Pack, PDF p. 14</i></p>
+		</description>
+		<sheet>
+			<description level="3">Your melee weapon attacks and all attacks against you have advantage. [GHPP]</description>
+			<description level="18">Your melee weapon attacks (+2d6 damage) and all attacks against you have advantage. [GHPP]</description>
+		</sheet>
+	</element>
+
+	<element name="Steel Serpent" type="Archetype Feature" source="Grim Hollow: Player Pack" id="ID_GHPP_ARCHETYPE_FEATURE_FIGHTER_BLADE_BREAKER_STANCE_STEEL_SERPENT">
+		<supports>Blade Breaker Stance</supports>
+		<compendium display="false" />
+		<description>
+			<p>Your reach is 5 feet longer on your turn, or at any time at 18th level.</p>
+			<p><i>Source: Grim Hollow: Player Pack, PDF p. 14</i></p>
+		</description>
+		<sheet>
+			<description level="3">Your reach is 5 ft. longer on your turn. [GHPP]</description>
+			<description level="18">Your reach is 5 ft. longer. [GHPP]</description>
+		</sheet>
+	</element>
+
+	<element name="Weightless Mithral" type="Archetype Feature" source="Grim Hollow: Player Pack" id="ID_GHPP_ARCHETYPE_FEATURE_FIGHTER_BLADE_BREAKER_STANCE_WEIGHTLESS_MITHRAL">
+		<supports>Blade Breaker Stance</supports>
+		<compendium display="false" />
+		<description>
+			<p>You have advantage on Dexterity saves. At 18th level, you can Dodge as a bonus action.</p>
+			<p><i>Source: Grim Hollow: Player Pack, PDF p. 14</i></p>
+		</description>
+		<sheet>
+			<description level="3">Advantage on Dexterity saves. [GHPP]</description>
+			<description level="18">Advantage on Dexterity saves. Dodge as a bonus action. [GHPP]</description>
+		</sheet>
+	</element>
+</elements>

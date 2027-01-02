@@ -1,0 +1,1484 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Monsters</name>
+		<description>Stat blocks from Monstrous Compendium Volume Four: Eldraine Creatures.</description>
+		<update version="0.0.1">
+			<file name="monsters.xml" url="https://raw.githubusercontent.com/XplosiveP3nguin/DnD-Build-Content-Repo/master/supplements/monstrous-compendium-4/dm/monsters.xml" />
+		</update>
+	</info>
+
+	<element name="Archon of Boundaries" type="Information" source="Monstrous Compendium Volume Four: Eldraine Creatures" id="ID_WOTC_MCV4_INFORMATION_ARCHON_OF_BOUNDARIES_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Huge celestial, typically lawful good</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 17 (natural armor)</li>
+				<li><strong>Hit Points</strong> 195 (17d12 + 85)</li>
+				<li><strong>Speed</strong> 60 ft., fly 90 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>26 (+8)</td><td>17 (+3)</td><td>20 (+5)</td><td>14 (+2)</td><td>18 (+4)</td><td>18 (+4)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Saving Throws</strong> Con +10, Wis +9</li>
+				<li><strong>Skills</strong> Insight +9, Perception +9</li>
+				<li><strong>Damage Resistances</strong> radiant</li>
+				<li><strong>Condition Immunities</strong> exhaustion</li>
+				<li><strong>Senses</strong> darkvision 120 ft., passive Perception 19</li>
+				<li><strong>Languages</strong> understands Common and Celestial but can’t speak</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 15 (13,000 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +5</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Legendary Resistance (3/Day).</em></strong> If the archon fails a saving throw, it can choose to succeed instead.</li>
+				<li><strong><em>Magic Resistance.</em></strong> The archon has advantage on saving throws against spells and other magical effects.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> The archon makes one Hooves attack and one Radiant Lance attack.</li>
+				<li><strong><em>Hooves.</em></strong> <em>Melee Weapon Attack:</em> +11 to hit, reach 5 ft., one target. <em>Hit:</em> 20 (4d6 + 6) bludgeoning damage plus 10 (3d6) radiant damage. If the target is a Medium or smaller creature, it must succeed on a DC 19 Strength saving throw or have the prone condition.</li>
+				<li><strong><em>Radiant Lance.</em></strong> <em>Melee Weapon Attack:</em> +11 to hit, reach 10 ft., one target. <em>Hit:</em> 12 (1d12 + 6) piercing damage plus 28 (8d6) radiant damage, and the target is marked until the start of the archon’s next turn. While marked, it has disadvantage on attack rolls against creatures other than the archon.</li>
+				<li><strong><em>Spellcasting.</em></strong> The archon casts one of the following spells, using Charisma as the spellcasting ability:</li>
+				<li style="margin-left:1em">1/day each: <em>daylight, lesser restoration</em></li>
+			</ul>
+			<h4 style="margin-top:10px">Reactions</h4>
+			<p>The archon can take up to three reactions per round but only one per turn.</p>
+			<ul class="unstyled">
+				<li><strong><em>Archon’s Pursuit.</em></strong> When a creature marked by Radiant Lance ends its turn within 120 feet of the archon, the archon teleports to an unoccupied space it can see within 5 feet of that creature.</li>
+				<li><strong><em>Haunting Radiance.</em></strong> When a creature within 120 feet forces the archon to make a saving throw, that creature must then succeed on a DC 17 Constitution saving throw or have the blinded condition until the end of its next turn.</li>
+				<li><strong><em>Parry.</em></strong> The archon adds 5 to its AC against one melee attack that would hit it, if it can see the attacker.</li>
+			</ul>
+		</description>
+		<setters>
+			<set name="size">Huge</set>
+			<set name="type">celestial</set>
+			<set name="alignment">typically lawful good</set>
+			<set name="ac">17 (natural armor)</set>
+			<set name="hp">195 (17d12 + 85)</set>
+			<set name="speed">60 ft., fly 90 ft.</set>
+			<set name="strength">26</set>
+			<set name="dexterity">17</set>
+			<set name="constitution">20</set>
+			<set name="intelligence">14</set>
+			<set name="wisdom">18</set>
+			<set name="charisma">18</set>
+			<set name="saves">Con +10, Wis +9</set>
+			<set name="skills">Insight +9, Perception +9</set>
+			<set name="resistances">radiant</set>
+			<set name="conditionImmunities">exhaustion</set>
+			<set name="senses">darkvision 120 ft., passive Perception 19</set>
+			<set name="languages">understands Common and Celestial but can’t speak</set>
+			<set name="challenge">15</set>
+			<set name="proficiency">5</set>
+		</setters>
+	</element>
+
+	<element name="Beanstalk Wurm" type="Information" source="Monstrous Compendium Volume Four: Eldraine Creatures" id="ID_WOTC_MCV4_INFORMATION_BEANSTALK_WURM_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Gargantuan monstrosity, unaligned</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 16 (natural armor)</li>
+				<li><strong>Hit Points</strong> 231 (14d20 + 84)</li>
+				<li><strong>Speed</strong> 50 ft., climb 50 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>27 (+8)</td><td>18 (+4)</td><td>22 (+6)</td><td>4 (-3)</td><td>14 (+2)</td><td>10 (+0)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Saving Throws</strong> Str +14, Con +12</li>
+				<li><strong>Senses</strong> passive Perception 12</li>
+				<li><strong>Languages</strong> —</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 18 (20,000 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +6</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>False Appearance.</em></strong> If motionless when combat starts, the wurm has advantage on its initiative roll. A creature that hasn’t seen it move or act must succeed on a DC 18 Intelligence (Investigation) check to tell it is animate.</li>
+				<li><strong><em>Leafy Handholds.</em></strong> Creatures have advantage on ability checks made to climb the wurm.</li>
+				<li><strong><em>Legendary Resistance (3/Day).</em></strong> If the wurm fails a saving throw, it can choose to succeed instead.</li>
+				<li><strong><em>Regeneration.</em></strong> The wurm regains 20 hit points at the start of its turn if it has at least 1 hit point. Fire or lightning damage stops this at the start of the wurm’s next turn.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> The wurm makes two Bite attacks.</li>
+				<li><strong><em>Bite.</em></strong> <em>Melee Weapon Attack:</em> +14 to hit, reach 15 ft., one target. <em>Hit:</em> 30 (5d8 + 8) piercing damage A Large or smaller target must succeed on a DC 22 Dexterity saving throw or be swallowed. A swallowed creature has the restrained condition, has total cover against effects outside the wurm, and takes 28 (8d6) piercing damage at the start of each of the wurm’s turns. The wurm can hold two creatures. If it takes 30 damage or more in one turn from inside, it must succeed on a DC 22 Constitution saving throw at the end of that turn or regurgitate all swallowed creatures, which land prone within 10 feet of it. If the wurm dies, a swallowed creature is no longer restrained and can leave the corpse with 10 feet of movement, exiting prone.</li>
+			</ul>
+		</description>
+		<setters>
+			<set name="size">Gargantuan</set>
+			<set name="type">monstrosity</set>
+			<set name="alignment">unaligned</set>
+			<set name="ac">16 (natural armor)</set>
+			<set name="hp">231 (14d20 + 84)</set>
+			<set name="speed">50 ft., climb 50 ft.</set>
+			<set name="strength">27</set>
+			<set name="dexterity">18</set>
+			<set name="constitution">22</set>
+			<set name="intelligence">4</set>
+			<set name="wisdom">14</set>
+			<set name="charisma">10</set>
+			<set name="saves">Str +14, Con +12</set>
+			<set name="senses">passive Perception 12</set>
+			<set name="languages">—</set>
+			<set name="challenge">18</set>
+			<set name="proficiency">6</set>
+		</setters>
+	</element>
+
+	<element name="Deathless Rider" type="Information" source="Monstrous Compendium Volume Four: Eldraine Creatures" id="ID_WOTC_MCV4_INFORMATION_DEATHLESS_RIDER_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium undead, typically lawful evil</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 18 (chain mail, shield)</li>
+				<li><strong>Hit Points</strong> 84 (13d8 + 26)</li>
+				<li><strong>Speed</strong> 20 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>18 (+4)</td><td>10 (+0)</td><td>14 (+2)</td><td>6 (-2)</td><td>6 (-2)</td><td>5 (-3)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Saving Throws</strong> Str +7, Con +5</li>
+				<li><strong>Skills</strong> Athletics +7, Perception +1</li>
+				<li><strong>Damage Resistances</strong> necrotic</li>
+				<li><strong>Damage Immunities</strong> poison</li>
+				<li><strong>Condition Immunities</strong> exhaustion, poisoned</li>
+				<li><strong>Senses</strong> darkvision 60 ft., passive Perception 11</li>
+				<li><strong>Languages</strong> understands the languages it knew in life but can’t speak</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 5 (1,800 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +3</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Mounted Adept.</em></strong> While mounted and not incapacitated, the rider has advantage on melee attack rolls against unmounted creatures smaller than its mount, it and its mount have advantage on Dexterity saving throws, and it can make an attack against its mount target it instead.</li>
+				<li><strong><em>Undead Fortitude.</em></strong> If damage reduces the rider to 0 hit points, it must make a Constitution saving throw with a DC of 5 + the damage taken, unless the damage is radiant or from a critical hit. On a success, the rider drops to 1 hit point instead.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> The rider makes two Axe attacks. It can replace one of these attacks with.</li>
+				<li><strong><em>Axe.</em></strong> <em>Melee Weapon Attack:</em> +7 to hit, reach 5 ft., one target. <em>Hit:</em> 13 (2d8 + 4) slashing damage.</li>
+				<li><strong><em>Fell Glare.</em></strong> One creature within 30 feet of the rider must succeed on a DC 13 Wisdom saving throw or have the frightened condition for 1 minute. It repeats the save at the end of each of its turns, with disadvantage if it can see the rider, ending the effect on a success.</li>
+			</ul>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">undead</set>
+			<set name="alignment">typically lawful evil</set>
+			<set name="ac">18 (chain mail, shield)</set>
+			<set name="hp">84 (13d8 + 26)</set>
+			<set name="speed">20 ft.</set>
+			<set name="strength">18</set>
+			<set name="dexterity">10</set>
+			<set name="constitution">14</set>
+			<set name="intelligence">6</set>
+			<set name="wisdom">6</set>
+			<set name="charisma">5</set>
+			<set name="saves">Str +7, Con +5</set>
+			<set name="skills">Athletics +7, Perception +1</set>
+			<set name="resistances">necrotic</set>
+			<set name="immunities">poison</set>
+			<set name="conditionImmunities">exhaustion, poisoned</set>
+			<set name="senses">darkvision 60 ft., passive Perception 11</set>
+			<set name="languages">understands the languages it knew in life but can’t speak</set>
+			<set name="challenge">5</set>
+			<set name="proficiency">3</set>
+		</setters>
+	</element>
+
+	<element name="Dunbarrow Witch" type="Information" source="Monstrous Compendium Volume Four: Eldraine Creatures" id="ID_WOTC_MCV4_INFORMATION_DUNBARROW_WITCH_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium humanoid (human), typically neutral evil</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 12 (15 with mage armor)</li>
+				<li><strong>Hit Points</strong> 72 (16d8)</li>
+				<li><strong>Speed</strong> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>12 (+1)</td><td>14 (+2)</td><td>11 (+0)</td><td>16 (+3)</td><td>15 (+2)</td><td>20 (+5)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Saving Throws</strong> Wis +5, Cha +8</li>
+				<li><strong>Skills</strong> Arcana +6, Nature +6</li>
+				<li><strong>Senses</strong> passive Perception 12</li>
+				<li><strong>Languages</strong> Common, Sylvan, and any one language</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 5 (1,800 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +3</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> The witch makes two Poison Dagger attacks. It can replace one of these attacks with Spellcasting.</li>
+				<li><strong><em>Poison Dagger.</em></strong> <em>Melee or Ranged Weapon Attack:</em> +5 to hit, reach 5 ft. or range 20/60 ft., one target. <em>Hit:</em> 4 (1d4 + 2) piercing damage plus 21 (6d6) poison damage.</li>
+				<li><strong><em>Polymorph Concoction (1/Day).</em></strong> The witch throws a bottle up to 20 feet. Each creature in a 10-foot-radius sphere there must succeed on a DC 16 Wisdom saving throw or be transformed as if by <em>polymorph</em> for 1 hour or until it drops to 0 hit points in the new form. Roll a d4 for the form: 1, bat; 2, frog; 3, lizard; 4, rat.</li>
+				<li><strong><em>Shattered Shards.</em></strong> The witch picks a point it can see within 30 feet. Each creature in a 15-foot cone from that point must make a DC 16 Dexterity saving throw, taking 25 (10d4) force damage on a failure, or half as much damage on a success.</li>
+				<li><strong><em>Spellcasting.</em></strong> The witch casts one of the following spells, using Charisma as the spellcasting ability (spell save DC 16):</li>
+				<li style="margin-left:1em">At will: <em>mage armor (self only), prestidigitation</em></li>
+				<li style="margin-left:1em">2/day each: <em>animal messenger, charm person, Tasha’s hideous laughter</em></li>
+				<li style="margin-left:1em">1/day each: <em>bestow curse, dispel magic</em></li>
+			</ul>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">humanoid (human)</set>
+			<set name="alignment">typically neutral evil</set>
+			<set name="ac">12 (15 with mage armor)</set>
+			<set name="hp">72 (16d8)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">12</set>
+			<set name="dexterity">14</set>
+			<set name="constitution">11</set>
+			<set name="intelligence">16</set>
+			<set name="wisdom">15</set>
+			<set name="charisma">20</set>
+			<set name="saves">Wis +5, Cha +8</set>
+			<set name="skills">Arcana +6, Nature +6</set>
+			<set name="senses">passive Perception 12</set>
+			<set name="languages">Common, Sylvan, and any one language</set>
+			<set name="challenge">5</set>
+			<set name="proficiency">3</set>
+		</setters>
+	</element>
+
+	<element name="Faerie Borrower" type="Information" source="Monstrous Compendium Volume Four: Eldraine Creatures" id="ID_WOTC_MCV4_INFORMATION_FAERIE_BORROWER_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Tiny fey, typically chaotic neutral</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 15</li>
+				<li><strong>Hit Points</strong> 12 (5d4)</li>
+				<li><strong>Speed</strong> 10 ft., fly 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>2 (-4)</td><td>20 (+5)</td><td>10 (+0)</td><td>13 (+1)</td><td>12 (+1)</td><td>16 (+3)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Skills</strong> Sleight of Hand +7, Stealth +7</li>
+				<li><strong>Senses</strong> passive Perception 11</li>
+				<li><strong>Languages</strong> Common, Sylvan</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 1/2 (100 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Flyby.</em></strong> The faerie doesn’t provoke opportunity attacks when it flies out of an enemy’s reach.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Needle Blade.</em></strong> <em>Melee Weapon Attack:</em> +7 to hit, reach 5 ft., one target. <em>Hit:</em> 7 (1d4 + 5) piercing damage.</li>
+				<li><strong><em>Magic Mockery.</em></strong> One creature the faerie can see within 60 feet must succeed on a DC 13 Wisdom saving throw or take 3 (1d6) psychic damage and have disadvantage on attack rolls and ability checks until the start of the faerie’s next turn.</li>
+				<li><strong><em>Spellcasting.</em></strong> The faerie casts one of the following spells, requiring no material components and using Charisma as the spellcasting ability (spell save DC 13):</li>
+				<li style="margin-left:1em">At will: <em>prestidigitation</em></li>
+				<li style="margin-left:1em">1/day: <em>silent image</em></li>
+			</ul>
+			<h4 style="margin-top:10px">Reactions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Tricksy Parry.</em></strong> Immediately after taking damage, the faerie reduces the damage taken by 2 (1d4). Faerie Pathlighter</li>
+			</ul>
+		</description>
+		<setters>
+			<set name="size">Tiny</set>
+			<set name="type">fey</set>
+			<set name="alignment">typically chaotic neutral</set>
+			<set name="ac">15</set>
+			<set name="hp">12 (5d4)</set>
+			<set name="speed">10 ft., fly 30 ft.</set>
+			<set name="strength">2</set>
+			<set name="dexterity">20</set>
+			<set name="constitution">10</set>
+			<set name="intelligence">13</set>
+			<set name="wisdom">12</set>
+			<set name="charisma">16</set>
+			<set name="skills">Sleight of Hand +7, Stealth +7</set>
+			<set name="senses">passive Perception 11</set>
+			<set name="languages">Common, Sylvan</set>
+			<set name="challenge">1/2</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Faerie Pathlighter" type="Information" source="Monstrous Compendium Volume Four: Eldraine Creatures" id="ID_WOTC_MCV4_INFORMATION_FAERIE_PATHLIGHTER_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium fey, typically chaotic good</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 12</li>
+				<li><strong>Hit Points</strong> 38 (7d8 + 7)</li>
+				<li><strong>Speed</strong> 30 ft., fly 30 ft. (hover)</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>10 (+0)</td><td>14 (+2)</td><td>12 (+1)</td><td>13 (+1)</td><td>17 (+3)</td><td>18 (+4)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Skills</strong> Insight +5, Perception +5, Survival +5</li>
+				<li><strong>Senses</strong> passive Perception 15</li>
+				<li><strong>Languages</strong> Common, Sylvan</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 2 (450 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Faerie Illumination.</em></strong> The faerie sheds dim light in a 15-foot radius.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> The faerie makes two Shining Strike attacks.</li>
+				<li><strong><em>Shining Strike.</em></strong> <em>Melee or Ranged Spell Attack:</em> +6 to hit, reach 5 ft. or range 30 ft., one target. <em>Hit:</em> 7 (2d6) radiant damage, and a creature must succeed on a DC 14 Dexterity saving throw or be wreathed in light until the end of the faerie’s next turn. Until then, attack rolls against it have advantage, and it can’t benefit from the invisible condition.</li>
+				<li><strong><em>Spellcasting.</em></strong> The faerie casts one of the following spells, requiring no material components and using Charisma as the spellcasting ability:</li>
+				<li style="margin-left:1em">At will: <em>dancing lights, detect magic, prestidigitation</em></li>
+				<li style="margin-left:1em">1/day: <em>locate creature</em></li>
+				<li><strong><em>Guiding Light (2/Day).</em></strong> A 30-foot-radius sphere of bright light surrounds the faerie and moves with it for 1 minute or until the faerie is incapacitated, shedding dim light for another 30 feet. Each creature of its choice other than itself that starts its turn there gains 5 temporary hit points and has advantage on Wisdom checks and saving throws until the start of its next turn. The sphere dispels magical darkness of 3rd level or lower that it overlaps.</li>
+			</ul>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">fey</set>
+			<set name="alignment">typically chaotic good</set>
+			<set name="ac">12</set>
+			<set name="hp">38 (7d8 + 7)</set>
+			<set name="speed">30 ft., fly 30 ft. (hover)</set>
+			<set name="strength">10</set>
+			<set name="dexterity">14</set>
+			<set name="constitution">12</set>
+			<set name="intelligence">13</set>
+			<set name="wisdom">17</set>
+			<set name="charisma">18</set>
+			<set name="skills">Insight +5, Perception +5, Survival +5</set>
+			<set name="senses">passive Perception 15</set>
+			<set name="languages">Common, Sylvan</set>
+			<set name="challenge">2</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Faerie Pest" type="Information" source="Monstrous Compendium Volume Four: Eldraine Creatures" id="ID_WOTC_MCV4_INFORMATION_FAERIE_PEST_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Small fey, typically chaotic evil</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 14 (leather armor)</li>
+				<li><strong>Hit Points</strong> 22 (5d6 + 5)</li>
+				<li><strong>Speed</strong> 30 ft., fly 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>8 (-1)</td><td>16 (+3)</td><td>12 (+1)</td><td>10 (+0)</td><td>12 (+1)</td><td>14 (+2)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Skills</strong> Perception +3, Stealth +7</li>
+				<li><strong>Senses</strong> darkvision 60 ft., passive Perception 13</li>
+				<li><strong>Languages</strong> Common, Sylvan</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 1 (200 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Stingblade.</em></strong> <em>Melee Weapon Attack:</em> +5 to hit, reach 5 ft., one target. <em>Hit:</em> 6 (1d6 + 3) slashing damage plus 5 (2d4) poison damage The target takes an extra 3 (1d6) slashing damage if the faerie had advantage on the attack roll.</li>
+				<li><strong><em>Spellcasting.</em></strong> The faerie casts one of the following spells, requiring no material components and using Charisma as the spellcasting ability (spell save DC 12):</li>
+				<li style="margin-left:1em">2/day each: <em>bane, grease</em></li>
+				<li style="margin-left:1em">1/day: <em>blindness/deafness</em></li>
+				<li><strong><em>Theft of Nerves (1/Day).</em></strong> Each creature in a 15-foot cone must succeed on a DC 12 Intelligence saving throw or have the frightened condition for 1 minute. The target repeats the save at the end of each of its turns, ending the effect on a success.</li>
+			</ul>
+			<h4 style="margin-top:10px">Bonus Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Mischievous Stealth.</em></strong> The faerie takes the Hide action. Gingerbrute</li>
+			</ul>
+		</description>
+		<setters>
+			<set name="size">Small</set>
+			<set name="type">fey</set>
+			<set name="alignment">typically chaotic evil</set>
+			<set name="ac">14 (leather armor)</set>
+			<set name="hp">22 (5d6 + 5)</set>
+			<set name="speed">30 ft., fly 30 ft.</set>
+			<set name="strength">8</set>
+			<set name="dexterity">16</set>
+			<set name="constitution">12</set>
+			<set name="intelligence">10</set>
+			<set name="wisdom">12</set>
+			<set name="charisma">14</set>
+			<set name="skills">Perception +3, Stealth +7</set>
+			<set name="senses">darkvision 60 ft., passive Perception 13</set>
+			<set name="languages">Common, Sylvan</set>
+			<set name="challenge">1</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Gingerbrute" type="Information" source="Monstrous Compendium Volume Four: Eldraine Creatures" id="ID_WOTC_MCV4_INFORMATION_GINGERBRUTE_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Tiny construct, typically chaotic neutral</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 14</li>
+				<li><strong>Hit Points</strong> 18 (4d4 + 8)</li>
+				<li><strong>Speed</strong> 60 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>13 (+1)</td><td>18 (+4)</td><td>14 (+2)</td><td>7 (-2)</td><td>10 (+0)</td><td>12 (+1)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Skills</strong> Acrobatics +6, Athletics +3</li>
+				<li><strong>Damage Vulnerabilities</strong> bludgeoning</li>
+				<li><strong>Condition Immunities</strong> exhaustion</li>
+				<li><strong>Senses</strong> passive Perception 10</li>
+				<li><strong>Languages</strong> one language of its creator</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 1/2 (100 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Can’t Catch Me.</em></strong> The gingerbrute has advantage on ability checks and saving throws to avoid or end the grappled or restrained condition on itself.</li>
+				<li><strong><em>Sweet Victory.</em></strong> A creature can use its action to eat all the remains of a destroyed gingerbrute and gain 5 temporary hit points. The remains crumble after 24 hours.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> The gingerbrute makes two Fork attacks, two Gumdrop Slingshot attacks, or one of each.</li>
+				<li><strong><em>Fork.</em></strong> <em>Melee Weapon Attack:</em> +6 to hit, reach 5 ft., one target. <em>Hit:</em> 6 (1d4 + 4) piercing damage.</li>
+				<li><strong><em>Gumdrop Slingshot.</em></strong> <em>Ranged Weapon Attack:</em> +6 to hit, range 30/120 ft., one target. <em>Hit:</em> 6 (1d4 + 4) bludgeoning damage.</li>
+			</ul>
+		</description>
+		<setters>
+			<set name="size">Tiny</set>
+			<set name="type">construct</set>
+			<set name="alignment">typically chaotic neutral</set>
+			<set name="ac">14</set>
+			<set name="hp">18 (4d4 + 8)</set>
+			<set name="speed">60 ft.</set>
+			<set name="strength">13</set>
+			<set name="dexterity">18</set>
+			<set name="constitution">14</set>
+			<set name="intelligence">7</set>
+			<set name="wisdom">10</set>
+			<set name="charisma">12</set>
+			<set name="skills">Acrobatics +6, Athletics +3</set>
+			<set name="vulnerabilities">bludgeoning</set>
+			<set name="conditionImmunities">exhaustion</set>
+			<set name="senses">passive Perception 10</set>
+			<set name="languages">one language of its creator</set>
+			<set name="challenge">1/2</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Goose Mother" type="Information" source="Monstrous Compendium Volume Four: Eldraine Creatures" id="ID_WOTC_MCV4_INFORMATION_GOOSE_MOTHER_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Huge fey, unaligned</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 12</li>
+				<li><strong>Hit Points</strong> 114 (12d12 + 36)</li>
+				<li><strong>Speed</strong> 40 ft., fly 40 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>17 (+3)</td><td>15 (+2)</td><td>17 (+3)</td><td>12 (+1)</td><td>18 (+4)</td><td>15 (+2)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Saving Throws</strong> Str +6, Int +4</li>
+				<li><strong>Skills</strong> Insight +7, Investigation +4, Perception +10</li>
+				<li><strong>Condition Immunities</strong> (Requires at Least Two Heads) blinded, charmed, deafened, frightened, stunned, unconscious</li>
+				<li><strong>Senses</strong> darkvision 60 ft., passive Perception 20</li>
+				<li><strong>Languages</strong> —</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 7 (2,900 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +3</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Legendary Resistance (3/Day).</em></strong> If the Goose Mother fails a saving throw, it can choose to succeed instead.</li>
+				<li><strong><em>Multiple Heads.</em></strong> The Goose Mother has five heads. One dies each time it takes 25 or more damage in a single turn, and the Goose Mother dies when all are dead. At the end of its turn, it grows two heads for each that died since its last turn, unless it took poison damage in that time, and regains 10 hit points per head regrown.</li>
+				<li><strong><em>Reactive Heads.</em></strong> For each head the Goose Mother has beyond one, it gets an extra reaction that can be used only for opportunity attacks.</li>
+				<li><strong><em>Wakeful.</em></strong> While the Goose Mother sleeps, at least one of its heads is awake.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> The Goose Mother makes as many Beak attacks as it has heads and one Wing attack.</li>
+				<li><strong><em>Beak.</em></strong> <em>Melee Weapon Attack:</em> +6 to hit, reach 10 ft., one target. <em>Hit:</em> 6 (1d6 + 3) bludgeoning damage.</li>
+				<li><strong><em>Wing.</em></strong> <em>Melee Weapon Attack:</em> +6 to hit, reach 10 ft., one target. <em>Hit:</em> 9 (1d12 + 3) bludgeoning damage. If the target is a Large or smaller creature, it must succeed on a DC 15 Strength saving throw or have the prone condition.</li>
+				<li><strong><em>Lullaby of Honks (Recharge 5–6; Requires at Least Two Heads).</em></strong> Each creature of the Goose Mother’s choice within 10 feet of it must make a DC 15 Constitution saving throw. On a failure, it takes 7 (2d6) thunder damage and has the unconscious condition for 8 hours, until it takes damage, or until another creature uses an action to wake it. On a success, it takes half as much damage only. The honks can be heard 300 feet away.</li>
+			</ul>
+		</description>
+		<setters>
+			<set name="size">Huge</set>
+			<set name="type">fey</set>
+			<set name="alignment">unaligned</set>
+			<set name="ac">12</set>
+			<set name="hp">114 (12d12 + 36)</set>
+			<set name="speed">40 ft., fly 40 ft.</set>
+			<set name="strength">17</set>
+			<set name="dexterity">15</set>
+			<set name="constitution">17</set>
+			<set name="intelligence">12</set>
+			<set name="wisdom">18</set>
+			<set name="charisma">15</set>
+			<set name="saves">Str +6, Int +4</set>
+			<set name="skills">Insight +7, Investigation +4, Perception +10</set>
+			<set name="conditionImmunities">(Requires at Least Two Heads) blinded, charmed, deafened, frightened, stunned, unconscious</set>
+			<set name="senses">darkvision 60 ft., passive Perception 20</set>
+			<set name="languages">—</set>
+			<set name="challenge">7</set>
+			<set name="proficiency">3</set>
+		</setters>
+	</element>
+
+	<element name="High Fae Impostor" type="Information" source="Monstrous Compendium Volume Four: Eldraine Creatures" id="ID_WOTC_MCV4_INFORMATION_HIGH_FAE_IMPOSTOR_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium fey, any alignment</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 15</li>
+				<li><strong>Hit Points</strong> 149 (23d8 + 46)</li>
+				<li><strong>Speed</strong> 30 ft., fly 30 ft. (hover)</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>13 (+1)</td><td>21 (+5)</td><td>15 (+2)</td><td>18 (+4)</td><td>16 (+3)</td><td>23 (+6)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Saving Throws</strong> Dex +9, Wis +7</li>
+				<li><strong>Skills</strong> Deception +14, Performance +10, Stealth +13</li>
+				<li><strong>Damage Resistances</strong> bludgeoning, piercing, and slashing from nonmagical attacks</li>
+				<li><strong>Senses</strong> darkvision 60 ft., passive Perception 13</li>
+				<li><strong>Languages</strong> Common, Sylvan</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 11 (7,200 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +4</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Magic Resistance.</em></strong> The high fae has advantage on saving throws against spells and other magical effects.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> The high fae makes two Fae Blade attacks and uses Vexing Prank once.</li>
+				<li><strong><em>Fae Blade.</em></strong> <em>Melee Weapon Attack:</em> +9 to hit, reach 5 ft., one target. <em>Hit:</em> 18 (3d8 + 5) force damage.</li>
+				<li><strong><em>Vexing Prank.</em></strong> One creature the high fae can see within 60 feet must make a DC 18 Wisdom saving throw. On a failure, it takes 21 (6d6) psychic damage and has the frightened condition until the start of the high fae’s next turn. On a success, it takes half as much damage only.</li>
+				<li><strong><em>Spellcasting.</em></strong> The high fae casts one of the following spells, requiring no material components and using Charisma as the spellcasting ability (spell save DC 18):</li>
+				<li style="margin-left:1em">At will: <em>friends, minor illusion</em></li>
+				<li style="margin-left:1em">1/day each: <em>enthrall, Nystul’s magic aura</em></li>
+				<li><strong><em>Loot Likeness.</em></strong> The high fae becomes a duplicate of a Small or Medium creature it can see. It keeps its statistics other than its size, and knows enough about the creature to pass as it. This ends if the high fae drops to 0 hit points, uses this again, or uses a bonus action to end it.</li>
+			</ul>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">fey</set>
+			<set name="alignment">any alignment</set>
+			<set name="ac">15</set>
+			<set name="hp">149 (23d8 + 46)</set>
+			<set name="speed">30 ft., fly 30 ft. (hover)</set>
+			<set name="strength">13</set>
+			<set name="dexterity">21</set>
+			<set name="constitution">15</set>
+			<set name="intelligence">18</set>
+			<set name="wisdom">16</set>
+			<set name="charisma">23</set>
+			<set name="saves">Dex +9, Wis +7</set>
+			<set name="skills">Deception +14, Performance +10, Stealth +13</set>
+			<set name="resistances">bludgeoning, piercing, and slashing from nonmagical attacks</set>
+			<set name="senses">darkvision 60 ft., passive Perception 13</set>
+			<set name="languages">Common, Sylvan</set>
+			<set name="challenge">11</set>
+			<set name="proficiency">4</set>
+		</setters>
+	</element>
+
+	<element name="High Fae Kindguard" type="Information" source="Monstrous Compendium Volume Four: Eldraine Creatures" id="ID_WOTC_MCV4_INFORMATION_HIGH_FAE_KINDGUARD_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium fey, any alignment</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 17 (natural armor)</li>
+				<li><strong>Hit Points</strong> 156 (24d8 + 48)</li>
+				<li><strong>Speed</strong> 40 ft., fly 60 ft. (hover)</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>22 (+6)</td><td>23 (+6)</td><td>15 (+2)</td><td>14 (+2)</td><td>17 (+3)</td><td>13 (+1)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Saving Throws</strong> Str +10, Dex +10</li>
+				<li><strong>Skills</strong> Acrobatics +10, Athletics +10, Perception +7</li>
+				<li><strong>Damage Resistances</strong> bludgeoning, piercing, and slashing from nonmagical attacks</li>
+				<li><strong>Senses</strong> darkvision 60 ft., passive Perception 17</li>
+				<li><strong>Languages</strong> Common, Sylvan</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 12 (8,400 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +4</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Evasion.</em></strong> If an effect lets the high fae make a Dexterity saving throw to take only half damage, it takes none on a success and only half on a failure, provided it isn’t incapacitated.</li>
+				<li><strong><em>Magic Resistance.</em></strong> The high fae has advantage on saving throws against spells and other magical effects.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> The high fae makes two Fae Claymore attacks and uses.</li>
+				<li><strong><em>Fae Claymore.</em></strong> <em>Melee Weapon Attack:</em> +10 to hit, reach 10 ft., one target. <em>Hit:</em> 20 (4d6 + 6) force damage, and its speed is reduced by 10 feet (minimum 5 feet) until the start of the high fae’s next turn.</li>
+				<li><strong><em>Tripping Feint.</em></strong> One Large or smaller creature the high fae can see within 10 feet must succeed on a DC 18 Dexterity saving throw or have the prone condition.</li>
+			</ul>
+			<h4 style="margin-top:10px">Bonus Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Darting Flight.</em></strong> The high fae moves up to its speed. This movement doesn’t provoke opportunity attacks.</li>
+				<li><strong><em>Parry and Riposte.</em></strong> The high fae adds 4 to its AC against one melee attack that would hit it, if it can see the attacker. Hit or miss, it then makes one Fae Claymore attack against the attacker.</li>
+			</ul>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">fey</set>
+			<set name="alignment">any alignment</set>
+			<set name="ac">17 (natural armor)</set>
+			<set name="hp">156 (24d8 + 48)</set>
+			<set name="speed">40 ft., fly 60 ft. (hover)</set>
+			<set name="strength">22</set>
+			<set name="dexterity">23</set>
+			<set name="constitution">15</set>
+			<set name="intelligence">14</set>
+			<set name="wisdom">17</set>
+			<set name="charisma">13</set>
+			<set name="saves">Str +10, Dex +10</set>
+			<set name="skills">Acrobatics +10, Athletics +10, Perception +7</set>
+			<set name="resistances">bludgeoning, piercing, and slashing from nonmagical attacks</set>
+			<set name="senses">darkvision 60 ft., passive Perception 17</set>
+			<set name="languages">Common, Sylvan</set>
+			<set name="challenge">12</set>
+			<set name="proficiency">4</set>
+		</setters>
+	</element>
+
+	<element name="High Fae Mage" type="Information" source="Monstrous Compendium Volume Four: Eldraine Creatures" id="ID_WOTC_MCV4_INFORMATION_HIGH_FAE_MAGE_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium fey (sorcerer), any alignment</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 14 (17 with mage armor)</li>
+				<li><strong>Hit Points</strong> 148 (27d8 + 27)</li>
+				<li><strong>Speed</strong> 30 ft., fly 30 ft. (hover)</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>11 (+0)</td><td>18 (+4)</td><td>12 (+1)</td><td>17 (+3)</td><td>15 (+2)</td><td>24 (+7)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Saving Throws</strong> Int +7, Wis +6, Cha +11</li>
+				<li><strong>Skills</strong> Arcana +11, Investigation +7, Nature +7</li>
+				<li><strong>Damage Resistances</strong> bludgeoning, piercing, and slashing from nonmagical attacks</li>
+				<li><strong>Senses</strong> darkvision 60 ft., passive Perception 12</li>
+				<li><strong>Languages</strong> Common, Sylvan</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 12 (8,400 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +4</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Magic Resistance.</em></strong> The high fae has advantage on saving throws against spells and other magical effects.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> The high fae makes two Elemental Strike attacks.</li>
+				<li><strong><em>Elemental Strike.</em></strong> <em>Melee or Ranged Spell Attack:</em> +11 to hit, reach 5 ft. or range 60 ft., one target. <em>Hit:</em> 18 (2d10 + 7) acid, cold, fire, force, lightning, or thunder damage (the high fae’s choice).</li>
+				<li><strong><em>Negotiate Life (Recharge 5–6).</em></strong> Up to three creatures the high fae can see within 60 feet must each make a DC 19 Constitution saving throw, taking 26 (4d12) necrotic damage on a failure, or half as much damage on a success. The high fae then regains 30 hit points.</li>
+				<li><strong><em>Spellcasting.</em></strong> The high fae casts one of the following spells, requiring no material components and using Charisma as the spellcasting ability (spell save DC 19):</li>
+				<li style="margin-left:1em">At will: <em>dancing lights, detect magic, druidcraft, mage armor (self only)</em></li>
+				<li style="margin-left:1em">2/day each: <em>faerie fire, gust of wind, mirror image</em></li>
+				<li><strong><em>Fae Counterspell.</em></strong> When a creature the high fae can see casts a spell with verbal, somatic, or material components, it takes 10 (3d6) psychic damage and must succeed on a DC 19 Charisma saving throw or the spell fails. The spell slot isn’t expended.</li>
+			</ul>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">fey (sorcerer)</set>
+			<set name="alignment">any alignment</set>
+			<set name="ac">14 (17 with mage armor)</set>
+			<set name="hp">148 (27d8 + 27)</set>
+			<set name="speed">30 ft., fly 30 ft. (hover)</set>
+			<set name="strength">11</set>
+			<set name="dexterity">18</set>
+			<set name="constitution">12</set>
+			<set name="intelligence">17</set>
+			<set name="wisdom">15</set>
+			<set name="charisma">24</set>
+			<set name="saves">Int +7, Wis +6, Cha +11</set>
+			<set name="skills">Arcana +11, Investigation +7, Nature +7</set>
+			<set name="resistances">bludgeoning, piercing, and slashing from nonmagical attacks</set>
+			<set name="senses">darkvision 60 ft., passive Perception 12</set>
+			<set name="languages">Common, Sylvan</set>
+			<set name="challenge">12</set>
+			<set name="proficiency">4</set>
+		</setters>
+	</element>
+
+	<element name="High Fae Noble" type="Information" source="Monstrous Compendium Volume Four: Eldraine Creatures" id="ID_WOTC_MCV4_INFORMATION_HIGH_FAE_NOBLE_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium fey, any alignment</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 17</li>
+				<li><strong>Hit Points</strong> 175 (27d8 + 54)</li>
+				<li><strong>Speed</strong> 40 ft., fly 40 ft. (hover)</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>13 (+1)</td><td>25 (+7)</td><td>15 (+2)</td><td>19 (+4)</td><td>18 (+4)</td><td>22 (+6)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Saving Throws</strong> Dex +12, Int +9, Wis +9, Cha +11</li>
+				<li><strong>Skills</strong> History +9, Insight +14, Perception +9</li>
+				<li><strong>Damage Resistances</strong> bludgeoning, piercing, and slashing from nonmagical attacks</li>
+				<li><strong>Condition Immunities</strong> charmed, exhaustion, frightened</li>
+				<li><strong>Senses</strong> darkvision 60 ft., passive Perception 19</li>
+				<li><strong>Languages</strong> Common, Sylvan, telepathy 120 ft.</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 13 (10,000 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +5</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Aura of Overwhelming Splendor.</em></strong> Each creature of the high fae’s choice that starts its turn within 5 feet of it must succeed on a DC 19 Wisdom saving throw or have the charmed and incapacitated conditions until the start of its next turn.</li>
+				<li><strong><em>Legendary Resistance (3/Day).</em></strong> If the high fae fails a saving throw, it can choose to succeed instead.</li>
+				<li><strong><em>Magic Resistance.</em></strong> The high fae has advantage on saving throws against spells and other magical effects.</li>
+				<li><strong><em>Action Multiattack.</em></strong> The high fae makes two Fae Blade attacks. It can replace one of these attacks with Stunning Soliloquy if available.</li>
+				<li><strong><em>Fae Blade.</em></strong> <em>Melee Weapon Attack:</em> +12 to hit, reach 5 ft., one target. <em>Hit:</em> 20 (3d8 + 7) force damage.</li>
+				<li><strong><em>Stunning Soliloquy (Recharge 5–6).</em></strong> Each creature of the high fae’s choice within 30 feet of it must succeed on a DC 19 Wisdom saving throw or have the stunned condition for 1 minute. The target repeats the save at the end of each of its turns, ending the effect on a success.</li>
+				<li><strong><em>Spellcasting.</em></strong> The high fae casts one of the following spells, requiring no material components and using Charisma as the spellcasting ability (spell save DC 19):</li>
+				<li style="margin-left:1em">At will: <em>detect magic, prestidigitation, suggestion</em></li>
+				<li style="margin-left:1em">1/day each: <em>major image, zone of truth</em></li>
+			</ul>
+			<h4 style="margin-top:10px">Reactions</h4>
+			<p>The high fae can take up to three reactions per round but only one per turn.</p>
+			<ul class="unstyled">
+				<li><strong><em>Capricious Step.</em></strong> After taking damage, the high fae teleports with its equipment to an unoccupied space it can see within 30 feet and has the invisible condition until the end of the high fae’s next turn.</li>
+				<li><strong><em>Ridicule.</em></strong> When a creature misses the high fae with an attack roll, the high fae deals 5 (2d4) psychic damage to it.</li>
+			</ul>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">fey</set>
+			<set name="alignment">any alignment</set>
+			<set name="ac">17</set>
+			<set name="hp">175 (27d8 + 54)</set>
+			<set name="speed">40 ft., fly 40 ft. (hover)</set>
+			<set name="strength">13</set>
+			<set name="dexterity">25</set>
+			<set name="constitution">15</set>
+			<set name="intelligence">19</set>
+			<set name="wisdom">18</set>
+			<set name="charisma">22</set>
+			<set name="saves">Dex +12, Int +9, Wis +9, Cha +11</set>
+			<set name="skills">History +9, Insight +14, Perception +9</set>
+			<set name="resistances">bludgeoning, piercing, and slashing from nonmagical attacks</set>
+			<set name="conditionImmunities">charmed, exhaustion, frightened</set>
+			<set name="senses">darkvision 60 ft., passive Perception 19</set>
+			<set name="languages">Common, Sylvan, telepathy 120 ft.</set>
+			<set name="challenge">13</set>
+			<set name="proficiency">5</set>
+		</setters>
+	</element>
+
+	<element name="Knight of Eldraine" type="Information" source="Monstrous Compendium Volume Four: Eldraine Creatures" id="ID_WOTC_MCV4_INFORMATION_KNIGHT_OF_ELDRAINE_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium humanoid (human), any alignment</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 20 (plate, shield)</li>
+				<li><strong>Hit Points</strong> 78 (12d8 + 24)</li>
+				<li><strong>Speed</strong> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>16 (+3)</td><td>12 (+1)</td><td>14 (+2)</td><td>13 (+1)</td><td>11 (+0)</td><td>13 (+1)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Saving Throws</strong> Con +4, Wis +2</li>
+				<li><strong>Senses</strong> passive Perception 10</li>
+				<li><strong>Languages</strong> Common</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 3 (700 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Knightly Virtue.</em></strong> The knight has one of these traits, depending on its court:</li>
+				<li style="margin-left:1em"><strong>Courage (Embereth).</strong> The knight has advantage on Wisdom checks and Wisdom saving throws.</li>
+				<li style="margin-left:1em"><strong>Knowledge (Vantress).</strong> The knight has advantage on Intelligence checks and Intelligence saving throws.</li>
+				<li style="margin-left:1em"><strong>Loyalty (Ardenvale).</strong> The knight has advantage on Charisma checks and Charisma saving throws.</li>
+				<li style="margin-left:1em"><strong>Persistence (Locthwain).</strong> The knight has advantage on Constitution saving throws.</li>
+				<li style="margin-left:1em"><strong>Strength (Garenbrig).</strong> The knight has advantage on Strength checks and Strength saving throws.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Lance.</em></strong> <em>Melee Weapon Attack:</em> +5 to hit, reach 10 ft., one target. <em>Hit:</em> 9 (1d12 + 3) piercing damage plus 9 (2d8) radiant damage.</li>
+				<li><strong><em>Longsword.</em></strong> <em>Melee Weapon Attack:</em> +5 to hit, reach 5 ft., one target. <em>Hit:</em> 7 (1d8 + 3) slashing damage, or 8 (1d10 + 3) slashing damage if used with two hands, plus 9 (2d8) radiant damage.</li>
+				<li><strong><em>Heavy Crossbow.</em></strong> <em>Ranged Weapon Attack:</em> +3 to hit, range 100/400 ft., one target. <em>Hit:</em> 6 (1d10 + 1) piercing damage plus 9 (2d8) radiant damage.</li>
+			</ul>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">humanoid (human)</set>
+			<set name="alignment">any alignment</set>
+			<set name="ac">20 (plate, shield)</set>
+			<set name="hp">78 (12d8 + 24)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">16</set>
+			<set name="dexterity">12</set>
+			<set name="constitution">14</set>
+			<set name="intelligence">13</set>
+			<set name="wisdom">11</set>
+			<set name="charisma">13</set>
+			<set name="saves">Con +4, Wis +2</set>
+			<set name="senses">passive Perception 10</set>
+			<set name="languages">Common</set>
+			<set name="challenge">3</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Nightmare Haunt" type="Information" source="Monstrous Compendium Volume Four: Eldraine Creatures" id="ID_WOTC_MCV4_INFORMATION_NIGHTMARE_HAUNT_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium aberration, typically neutral evil</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 13</li>
+				<li><strong>Hit Points</strong> 44 (8d8 + 8)</li>
+				<li><strong>Speed</strong> 30 ft., climb 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>14 (+2)</td><td>17 (+3)</td><td>13 (+1)</td><td>9 (-1)</td><td>12 (+1)</td><td>17 (+3)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Damage Immunities</strong> psychic</li>
+				<li><strong>Condition Immunities</strong> blinded, charmed, exhaustion, frightened</li>
+				<li><strong>Senses</strong> blindsight 120 ft. (can’t see beyond this radius), passive Perception 11</li>
+				<li><strong>Languages</strong> Deep Speech, telepathy 120 ft.</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 5 (1,800 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +3</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Magic Resistance.</em></strong> The nightmare haunt has advantage on saving throws against spells and other magical effects.</li>
+				<li><strong><em>Somnophage.</em></strong> At the start of its turn, the nightmare haunt gains temporary hit points equal to 5 × the number of unconscious creatures within 30 feet of it.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> The nightmare haunt makes two Claw attacks.</li>
+				<li><strong><em>Claw.</em></strong> <em>Melee Weapon Attack:</em> +6 to hit, reach 5 ft., one target. <em>Hit:</em> 6 (1d6 + 3) slashing damage plus 9 (2d8) psychic damage.</li>
+				<li><strong><em>Tendrils of Slumber (Recharge 5–6).</em></strong> Tendrils cover a 20-foot square of ground the nightmare haunt can see within 30 feet for 1 minute or until it uses this again. The area is difficult terrain for others. Another creature that enters it for the first time on a turn or starts its turn there must succeed on a DC 14 Strength saving throw or take 11 (2d10) necrotic damage and have the restrained condition. A creature that starts its turn restrained by the tendrils repeats the save, ending the effect on a success. On a failure, it has the unconscious condition instead, until it leaves the area, takes damage, or is targeted by <em>remove curse</em> or similar magic.</li>
+				<li><strong><em>Shadow Stealth.</em></strong> While in dim light or darkness, the nightmare haunt takes the Hide action.</li>
+			</ul>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">aberration</set>
+			<set name="alignment">typically neutral evil</set>
+			<set name="ac">13</set>
+			<set name="hp">44 (8d8 + 8)</set>
+			<set name="speed">30 ft., climb 30 ft.</set>
+			<set name="strength">14</set>
+			<set name="dexterity">17</set>
+			<set name="constitution">13</set>
+			<set name="intelligence">9</set>
+			<set name="wisdom">12</set>
+			<set name="charisma">17</set>
+			<set name="immunities">psychic</set>
+			<set name="conditionImmunities">blinded, charmed, exhaustion, frightened</set>
+			<set name="senses">blindsight 120 ft. (can’t see beyond this radius), passive Perception 11</set>
+			<set name="languages">Deep Speech, telepathy 120 ft.</set>
+			<set name="challenge">5</set>
+			<set name="proficiency">3</set>
+		</setters>
+	</element>
+
+	<element name="Ogre Chitterlord" type="Information" source="Monstrous Compendium Volume Four: Eldraine Creatures" id="ID_WOTC_MCV4_INFORMATION_OGRE_CHITTERLORD_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Large giant (druid), any alignment</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 12 (hide armor)</li>
+				<li><strong>Hit Points</strong> 52 (7d10 + 14)</li>
+				<li><strong>Speed</strong> 40 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>19 (+4)</td><td>10 (+0)</td><td>15 (+2)</td><td>5 (-3)</td><td>12 (+1)</td><td>9 (-1)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Saving Throws</strong> Wis +3</li>
+				<li><strong>Skills</strong> Animal Handling +3, Nature +1</li>
+				<li><strong>Senses</strong> darkvision 60 ft., passive Perception 11</li>
+				<li><strong>Languages</strong> Common, Giant</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 3 (700 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Speak with Rats.</em></strong> The ogre can verbally communicate simple concepts to ordinary rats and giant rats.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> The ogre makes two Club attacks, two Rat-Tail Whip attacks, or one of each.</li>
+				<li><strong><em>Club.</em></strong> <em>Melee Weapon Attack:</em> +6 to hit, reach 5 ft., one target. <em>Hit:</em> 15 (2d10 + 4) bludgeoning damage.</li>
+				<li><strong><em>Rat-Tail Whip.</em></strong> <em>Melee Weapon Attack:</em> +6 to hit, reach 10 ft., one target. <em>Hit:</em> 13 (2d8 + 4) slashing damage, and a Large or smaller target is pulled 5 feet toward the ogre.</li>
+				<li><strong><em>Spellcasting.</em></strong> The ogre casts one of the following spells, requiring no material components and using Wisdom as the spellcasting ability (spell save DC 11):</li>
+				<li style="margin-left:1em">At will: <em>beast sense (rats only), druidcraft, entangle</em></li>
+				<li style="margin-left:1em">1/day each: <em>animal messenger (rats only), stinking cloud</em></li>
+				<li><strong><em>Call Rats (1/Day).</em></strong> 1d4 giant rats appear in unoccupied spaces the ogre can see within 30 feet. They are its allies, obey its spoken commands, and act right after it on its initiative count. They remain for 1 hour, until the ogre dies, or until it dismisses them as a bonus action.</li>
+			</ul>
+		</description>
+		<setters>
+			<set name="size">Large</set>
+			<set name="type">giant (druid)</set>
+			<set name="alignment">any alignment</set>
+			<set name="ac">12 (hide armor)</set>
+			<set name="hp">52 (7d10 + 14)</set>
+			<set name="speed">40 ft.</set>
+			<set name="strength">19</set>
+			<set name="dexterity">10</set>
+			<set name="constitution">15</set>
+			<set name="intelligence">5</set>
+			<set name="wisdom">12</set>
+			<set name="charisma">9</set>
+			<set name="saves">Wis +3</set>
+			<set name="skills">Animal Handling +3, Nature +1</set>
+			<set name="senses">darkvision 60 ft., passive Perception 11</set>
+			<set name="languages">Common, Giant</set>
+			<set name="challenge">3</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Redtooth Werefox" type="Information" source="Monstrous Compendium Volume Four: Eldraine Creatures" id="ID_WOTC_MCV4_INFORMATION_REDTOOTH_WEREFOX_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium monstrosity (elf), any alignment</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 13</li>
+				<li><strong>Hit Points</strong> 60 (11d8 + 11)</li>
+				<li><strong>Speed</strong> 30 ft. in elf form; 40 ft. in fox and hybrid form</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>16 (+3)</td><td>17 (+3)</td><td>12 (+1)</td><td>11 (+0)</td><td>13 (+1)</td><td>10 (+0)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Skills</strong> Acrobatics +5, Perception +5, Survival +3</li>
+				<li><strong>Senses</strong> darkvision 60 ft., passive Perception 15</li>
+				<li><strong>Languages</strong> Common, Elvish (can’t speak in fox form)</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 3 (700 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> The werefox makes two Bite attacks, two Lance attacks, or one Bite attack and one Lance attack.</li>
+				<li><strong><em>Bite (Fox or Hybrid Form Only).</em></strong> <em>Melee Weapon Attack:</em> +5 to hit, reach 5 ft., one target. <em>Hit:</em> 8 (1d10 + 3) piercing damage If the werefox moved at least 20 feet straight toward a Medium or smaller target right before the hit, the target must succeed on a DC 13 Strength saving throw or have the prone condition.</li>
+				<li><strong><em>Lance (Elf or Hybrid Form Only).</em></strong> <em>Melee Weapon Attack:</em> +5 to hit, reach 10 ft., one target. <em>Hit:</em> 9 (1d12 + 3) piercing damage.</li>
+				<li><strong><em>Entangling Arrow (Elf or Hybrid Form Only).</em></strong> <em>Ranged Weapon Attack:</em> +5 to hit, range 150/600 ft., one target. <em>Hit:</em> 10 (2d6 + 3) piercing damage, and the target must succeed on a DC 11 Dexterity saving throw or have the restrained condition until the start of the werefox’s next turn.</li>
+				<li><strong><em>Change Shape.</em></strong> The werefox becomes a fox-elf hybrid, a fox, or an elf again. Its statistics other than speed stay the same, its equipment isn’t transformed, and it reverts to elf form if it dies.</li>
+				<li><strong><em>Vulpine Nimbleness (Fox or Hybrid Form Only).</em></strong> The werefox takes the Dash or Disengage action. Sewer King</li>
+			</ul>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">monstrosity (elf)</set>
+			<set name="alignment">any alignment</set>
+			<set name="ac">13</set>
+			<set name="hp">60 (11d8 + 11)</set>
+			<set name="speed">30 ft. in elf form; 40 ft. in fox and hybrid form</set>
+			<set name="strength">16</set>
+			<set name="dexterity">17</set>
+			<set name="constitution">12</set>
+			<set name="intelligence">11</set>
+			<set name="wisdom">13</set>
+			<set name="charisma">10</set>
+			<set name="skills">Acrobatics +5, Perception +5, Survival +3</set>
+			<set name="senses">darkvision 60 ft., passive Perception 15</set>
+			<set name="languages">Common, Elvish (can’t speak in fox form)</set>
+			<set name="challenge">3</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Sewer King" type="Information" source="Monstrous Compendium Volume Four: Eldraine Creatures" id="ID_WOTC_MCV4_INFORMATION_SEWER_KING_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium fiend, typically lawful evil</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 13 (natural armor)</li>
+				<li><strong>Hit Points</strong> 52 (8d8 + 16)</li>
+				<li><strong>Speed</strong> 40 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>18 (+4)</td><td>13 (+1)</td><td>14 (+2)</td><td>8 (-1)</td><td>12 (+1)</td><td>11 (+0)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Skills</strong> Perception +5, Stealth +3</li>
+				<li><strong>Damage Immunities</strong> poison</li>
+				<li><strong>Condition Immunities</strong> poisoned</li>
+				<li><strong>Senses</strong> darkvision 120 ft., passive Perception 15</li>
+				<li><strong>Languages</strong> Infernal, telepathy 30 ft.</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 2 (450 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Beast Speech.</em></strong> The sewer king can comprehend and verbally communicate with any Beast.</li>
+				<li><strong><em>Rancid Bite.</em></strong> <em>Melee Weapon Attack:</em> +6 to hit, reach 5 ft., one target. <em>Hit:</em> 8 (1d8 + 4) piercing damage plus 7 (2d6) acid damage A creature must succeed on a DC 12 Constitution saving throw or have the poisoned condition until the start of the sewer king’s next turn.</li>
+				<li><strong><em>Summon Swarm (1/Day).</em></strong> A swarm of rats appears in an unoccupied space the sewer king can see within 30 feet. It is an ally, obeys the sewer king, and acts right after it. It remains until it or the sewer king dies or the sewer king dismisses it as an action.</li>
+				<li><strong><em>Skitter.</em></strong> The sewer king moves up to its speed without provoking opportunity attacks.</li>
+			</ul>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">fiend</set>
+			<set name="alignment">typically lawful evil</set>
+			<set name="ac">13 (natural armor)</set>
+			<set name="hp">52 (8d8 + 16)</set>
+			<set name="speed">40 ft.</set>
+			<set name="strength">18</set>
+			<set name="dexterity">13</set>
+			<set name="constitution">14</set>
+			<set name="intelligence">8</set>
+			<set name="wisdom">12</set>
+			<set name="charisma">11</set>
+			<set name="skills">Perception +5, Stealth +3</set>
+			<set name="immunities">poison</set>
+			<set name="conditionImmunities">poisoned</set>
+			<set name="senses">darkvision 120 ft., passive Perception 15</set>
+			<set name="languages">Infernal, telepathy 30 ft.</set>
+			<set name="challenge">2</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Snapping Hydra" type="Information" source="Monstrous Compendium Volume Four: Eldraine Creatures" id="ID_WOTC_MCV4_INFORMATION_SNAPPING_HYDRA_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Huge monstrosity, unaligned</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 20 (natural armor)</li>
+				<li><strong>Hit Points</strong> 149 (13d12 + 65)</li>
+				<li><strong>Speed</strong> 30 ft., swim 40 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>21 (+5)</td><td>5 (-3)</td><td>21 (+5)</td><td>2 (-4)</td><td>16 (+3)</td><td>7 (-2)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Skills</strong> Perception +11</li>
+				<li><strong>Condition Immunities</strong> (Requires at Least Two Heads) blinded, charmed, deafened, frightened, stunned, unconscious</li>
+				<li><strong>Senses</strong> darkvision 60 ft., passive Perception 21</li>
+				<li><strong>Languages</strong> —</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 11 (7,200 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +4</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Amphibious.</em></strong> The hydra can breathe air and water.</li>
+				<li><strong><em>Multiple Heads.</em></strong> The hydra has five heads. One dies each time it takes 30 or more damage in a single turn, and the hydra dies when all are dead. At the end of its turn, it grows two heads for each that died since its last turn, unless it took cold damage in that time, and regains 10 hit points per head regrown.</li>
+				<li><strong><em>Reactive Heads.</em></strong> For each head the hydra has beyond one, it gets an extra reaction that can be used only for opportunity attacks.</li>
+				<li><strong><em>Wakeful.</em></strong> While the hydra sleeps, at least one of its heads is awake.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> The hydra makes as many Bite attacks as it has heads.</li>
+				<li><strong><em>Bite.</em></strong> <em>Melee Weapon Attack:</em> +9 to hit, reach 10 ft., one target. <em>Hit:</em> 14 (2d8 + 5) piercing damage.</li>
+				<li><strong><em>Shell Defense.</em></strong> The hydra withdraws into its shell until it emerges as a bonus action. It gains +4 AC and advantage on Strength and Constitution saving throws, and its heads can’t die. It also has the prone condition, speed 0, and disadvantage on Dexterity saving throws, and can’t take other actions or reactions.</li>
+			</ul>
+		</description>
+		<setters>
+			<set name="size">Huge</set>
+			<set name="type">monstrosity</set>
+			<set name="alignment">unaligned</set>
+			<set name="ac">20 (natural armor)</set>
+			<set name="hp">149 (13d12 + 65)</set>
+			<set name="speed">30 ft., swim 40 ft.</set>
+			<set name="strength">21</set>
+			<set name="dexterity">5</set>
+			<set name="constitution">21</set>
+			<set name="intelligence">2</set>
+			<set name="wisdom">16</set>
+			<set name="charisma">7</set>
+			<set name="skills">Perception +11</set>
+			<set name="conditionImmunities">(Requires at Least Two Heads) blinded, charmed, deafened, frightened, stunned, unconscious</set>
+			<set name="senses">darkvision 60 ft., passive Perception 21</set>
+			<set name="languages">—</set>
+			<set name="challenge">11</set>
+			<set name="proficiency">4</set>
+		</setters>
+	</element>
+
+	<element name="Specter of Night" type="Information" source="Monstrous Compendium Volume Four: Eldraine Creatures" id="ID_WOTC_MCV4_INFORMATION_SPECTER_OF_NIGHT_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Huge undead, typically neutral evil</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 15 (natural armor)</li>
+				<li><strong>Hit Points</strong> 142 (15d12 + 45)</li>
+				<li><strong>Speed</strong> 60 ft., fly 60 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>22 (+6)</td><td>18 (+4)</td><td>17 (+3)</td><td>12 (+1)</td><td>13 (+1)</td><td>12 (+1)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Saving Throws</strong> Dex +8, Wis +5</li>
+				<li><strong>Skills</strong> Perception +5</li>
+				<li><strong>Damage Resistances</strong> necrotic</li>
+				<li><strong>Damage Immunities</strong> poison</li>
+				<li><strong>Condition Immunities</strong> exhaustion, poisoned</li>
+				<li><strong>Senses</strong> darkvision 120 ft., passive Perception 15</li>
+				<li><strong>Languages</strong> understands Common but can’t speak</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 12 (8,400 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +4</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Legendary Resistance (3/Day).</em></strong> If the specter fails a saving throw, it can choose to succeed instead.</li>
+				<li><strong><em>Magic Resistance.</em></strong> The specter has advantage on saving throws against spells and other magical effects.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> The specter uses Mournful Keening if available, then makes one Hooves attack and one Reaping Scythe attack.</li>
+				<li><strong><em>Hooves.</em></strong> <em>Melee Weapon Attack:</em> +10 to hit, reach 10 ft., one target. <em>Hit:</em> 16 (3d6 + 6) bludgeoning damage plus 28 (8d6) necrotic damage. If the target is a Medium or smaller creature, it must succeed on a DC 18 Strength saving throw or have the prone condition.</li>
+				<li><strong><em>Mournful Keening (Recharge 6).</em></strong> Each non-Undead creature within 120 feet of the specter must succeed on a DC 15 Constitution saving throw or be marked for death for 1 minute, or until targeted by <em>remove curse</em> or similar magic. A marked creature can’t regain hit points and has disadvantage on death saving throws, and attack rolls against it have advantage.</li>
+				<li><strong><em>Reaping Scythe.</em></strong> <em>Melee Weapon Attack:</em> +10 to hit, reach 10 ft., one target. <em>Hit:</em> 12 (1d12 + 6) slashing damage plus 28 (8d6) necrotic damage A creature must succeed on a DC 15 Constitution saving throw or gain 1 level of exhaustion.</li>
+			</ul>
+		</description>
+		<setters>
+			<set name="size">Huge</set>
+			<set name="type">undead</set>
+			<set name="alignment">typically neutral evil</set>
+			<set name="ac">15 (natural armor)</set>
+			<set name="hp">142 (15d12 + 45)</set>
+			<set name="speed">60 ft., fly 60 ft.</set>
+			<set name="strength">22</set>
+			<set name="dexterity">18</set>
+			<set name="constitution">17</set>
+			<set name="intelligence">12</set>
+			<set name="wisdom">13</set>
+			<set name="charisma">12</set>
+			<set name="saves">Dex +8, Wis +5</set>
+			<set name="skills">Perception +5</set>
+			<set name="resistances">necrotic</set>
+			<set name="immunities">poison</set>
+			<set name="conditionImmunities">exhaustion, poisoned</set>
+			<set name="senses">darkvision 120 ft., passive Perception 15</set>
+			<set name="languages">understands Common but can’t speak</set>
+			<set name="challenge">12</set>
+			<set name="proficiency">4</set>
+		</setters>
+	</element>
+
+	<element name="Sweettooth Horror" type="Information" source="Monstrous Compendium Volume Four: Eldraine Creatures" id="ID_WOTC_MCV4_INFORMATION_SWEETTOOTH_HORROR_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Large fiend, typically neutral evil</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 14</li>
+				<li><strong>Hit Points</strong> 58 (9d10 + 9)</li>
+				<li><strong>Speed</strong> 40 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>15 (+2)</td><td>18 (+4)</td><td>12 (+1)</td><td>6 (-2)</td><td>8 (-1)</td><td>12 (+1)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Damage Vulnerabilities</strong> bludgeoning</li>
+				<li><strong>Damage Immunities</strong> poison</li>
+				<li><strong>Condition Immunities</strong> charmed, exhaustion, poisoned</li>
+				<li><strong>Senses</strong> darkvision 60 ft., passive Perception 9</li>
+				<li><strong>Languages</strong> —</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 4 (1,100 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Caramelization.</em></strong> When the horror takes fire damage, each creature within 30 feet of it must succeed on a DC 11 Wisdom saving throw or have the charmed condition. The target repeats the save at the end of each of its turns, ending the effect on a success.</li>
+				<li><strong><em>Magic Resistance.</em></strong> The horror has advantage on saving throws against spells and other magical effects.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> The horror makes one Bite attack and two Candy Cane attacks.</li>
+				<li><strong><em>Bite.</em></strong> <em>Melee Weapon Attack:</em> +6 to hit, reach 5 ft., one target. <em>Hit:</em> 11 (2d6 + 4) piercing damage plus 10 (3d6) acid damage.</li>
+				<li><strong><em>Candy Cane.</em></strong> <em>Melee Weapon Attack:</em> +6 to hit, reach 10 ft., one target. <em>Hit:</em> 8 (1d8 + 4) bludgeoning damage Against a Large or smaller creature, the horror can deal no damage and instead give it the prone condition and pull it up to 5 feet closer.</li>
+			</ul>
+		</description>
+		<setters>
+			<set name="size">Large</set>
+			<set name="type">fiend</set>
+			<set name="alignment">typically neutral evil</set>
+			<set name="ac">14</set>
+			<set name="hp">58 (9d10 + 9)</set>
+			<set name="speed">40 ft.</set>
+			<set name="strength">15</set>
+			<set name="dexterity">18</set>
+			<set name="constitution">12</set>
+			<set name="intelligence">6</set>
+			<set name="wisdom">8</set>
+			<set name="charisma">12</set>
+			<set name="vulnerabilities">bludgeoning</set>
+			<set name="immunities">poison</set>
+			<set name="conditionImmunities">charmed, exhaustion, poisoned</set>
+			<set name="senses">darkvision 60 ft., passive Perception 9</set>
+			<set name="languages">—</set>
+			<set name="challenge">4</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Tempest Hart" type="Information" source="Monstrous Compendium Volume Four: Eldraine Creatures" id="ID_WOTC_MCV4_INFORMATION_TEMPEST_HART_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Huge elemental, unaligned</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 13</li>
+				<li><strong>Hit Points</strong> 147 (14d12 + 56)</li>
+				<li><strong>Speed</strong> 50 ft., fly 50 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>21 (+5)</td><td>17 (+3)</td><td>18 (+4)</td><td>3 (-4)</td><td>18 (+4)</td><td>14 (+2)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Saving Throws</strong> Dex +7, Wis +8</li>
+				<li><strong>Skills</strong> Perception +12</li>
+				<li><strong>Damage Resistances</strong> bludgeoning, piercing, and slashing damage from nonmagical weapons</li>
+				<li><strong>Damage Immunities</strong> lightning, thunder</li>
+				<li><strong>Condition Immunities</strong> exhaustion</li>
+				<li><strong>Senses</strong> passive Perception 22</li>
+				<li><strong>Languages</strong> —</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 11 (7,200 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +4</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Legendary Resistance (3/Day).</em></strong> If the hart fails a saving throw, it can choose to succeed instead.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> The hart makes a Lightning Antlers attack and a Thunder Hooves attack.</li>
+				<li><strong><em>Lightning Antlers.</em></strong> <em>Melee Weapon Attack:</em> +9 to hit, reach 15 ft., one target. <em>Hit:</em> 16 (2d10 + 5) lightning damage A creature must succeed on a DC 16 Constitution saving throw or have the stunned condition until the start of the hart’s next turn.</li>
+				<li><strong><em>Thunder Hooves.</em></strong> <em>Melee Weapon Attack:</em> +9 to hit, reach 5 ft., one target. <em>Hit:</em> 14 (2d8 + 5) thunder damage.</li>
+			</ul>
+			<h4 style="margin-top:10px">Reactions</h4>
+			<p>The hart can take up to two reactions per round but only one per turn.</p>
+			<ul class="unstyled">
+				<li><strong><em>Entangling Growth.</em></strong> When a creature the hart can see within 120 feet hits it with an attack roll, the hart halves the damage, and beanstalks coil around the attacker. It must succeed on a DC 16 Strength saving throw or have the grappled condition (escape DC 16), and be restrained while grappled. The beanstalks vanish after 1 minute or when the hart is incapacitated or dies.</li>
+				<li><strong><em>Lightning Call.</em></strong> When the hart makes a saving throw, one creature it can see within 120 feet must make a DC 16 Dexterity saving throw, taking 19 (3d12) lightning damage on a failure, or half as much damage on a success.</li>
+			</ul>
+		</description>
+		<setters>
+			<set name="size">Huge</set>
+			<set name="type">elemental</set>
+			<set name="alignment">unaligned</set>
+			<set name="ac">13</set>
+			<set name="hp">147 (14d12 + 56)</set>
+			<set name="speed">50 ft., fly 50 ft.</set>
+			<set name="strength">21</set>
+			<set name="dexterity">17</set>
+			<set name="constitution">18</set>
+			<set name="intelligence">3</set>
+			<set name="wisdom">18</set>
+			<set name="charisma">14</set>
+			<set name="saves">Dex +7, Wis +8</set>
+			<set name="skills">Perception +12</set>
+			<set name="resistances">bludgeoning, piercing, and slashing damage from nonmagical weapons</set>
+			<set name="immunities">lightning, thunder</set>
+			<set name="conditionImmunities">exhaustion</set>
+			<set name="senses">passive Perception 22</set>
+			<set name="languages">—</set>
+			<set name="challenge">11</set>
+			<set name="proficiency">4</set>
+		</setters>
+	</element>
+
+	<element name="Treefolk" type="Information" source="Monstrous Compendium Volume Four: Eldraine Creatures" id="ID_WOTC_MCV4_INFORMATION_TREEFOLK_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Large plant (druid), any alignment</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 17 (natural armor)</li>
+				<li><strong>Hit Points</strong> 171 (18d10 + 72)</li>
+				<li><strong>Speed</strong> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>23 (+6)</td><td>12 (+1)</td><td>18 (+4)</td><td>10 (+0)</td><td>20 (+5)</td><td>11 (+0)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Saving Throws</strong> Con +8, Int +4, Wis +9</li>
+				<li><strong>Skills</strong> Insight +9, Nature +8, Perception +9</li>
+				<li><strong>Damage Vulnerabilities</strong> fire</li>
+				<li><strong>Damage Resistances</strong> bludgeoning, piercing</li>
+				<li><strong>Senses</strong> blindsight 30 ft., passive Perception 19</li>
+				<li><strong>Languages</strong> Common, Druidic, Sylvan</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 11 (7,200 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +4</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Plant Camouflage.</em></strong> The treefolk has advantage on Dexterity (Stealth) checks it makes in forest terrain.</li>
+				<li><strong><em>Tree Stride.</em></strong> Once on each of its turns, the treefolk can use 10 feet of movement to step into a living tree within 5 feet of it and out of another it can see within 60 feet, appearing within 5 feet of that tree. Both trees must be at least its size.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> The treefolk makes two Crushing Vine attacks, two Nightshade Bolt attacks, or one of each.</li>
+				<li><strong><em>Crushing Vine.</em></strong> <em>Melee Weapon Attack:</em> +10 to hit, reach 10 ft., one target. <em>Hit:</em> 25 (3d12 + 6) bludgeoning damage A creature has the grappled condition (escape DC 18) and is restrained while grappled. The treefolk can grapple up to six creatures this way.</li>
+				<li><strong><em>Nightshade Bolt.</em></strong> <em>Ranged Spell Attack:</em> +9 to hit, range 60 ft., one target. <em>Hit:</em> 33 (6d10) poison damage.</li>
+				<li><strong><em>Spellcasting.</em></strong> The treefolk casts one of the following spells, requiring no material components and using Wisdom as the spellcasting ability (spell save DC 17):</li>
+				<li style="margin-left:1em">At will: <em>detect poison and disease, druidcraft</em></li>
+				<li style="margin-left:1em">2/day each: <em>enlarge/reduce, speak with plants</em></li>
+				<li style="margin-left:1em">1/day: <em>commune with nature (as an action)</em></li>
+				<li><strong><em>Oaken Boon.</em></strong> One other creature the treefolk can see within 60 feet can use Tree Stride and gains 5 (2d4) temporary hit points at the start of each of its turns. This lasts for 1 minute, until the treefolk is incapacitated, or until it uses this again.</li>
+			</ul>
+		</description>
+		<setters>
+			<set name="size">Large</set>
+			<set name="type">plant (druid)</set>
+			<set name="alignment">any alignment</set>
+			<set name="ac">17 (natural armor)</set>
+			<set name="hp">171 (18d10 + 72)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">23</set>
+			<set name="dexterity">12</set>
+			<set name="constitution">18</set>
+			<set name="intelligence">10</set>
+			<set name="wisdom">20</set>
+			<set name="charisma">11</set>
+			<set name="saves">Con +8, Int +4, Wis +9</set>
+			<set name="skills">Insight +9, Nature +8, Perception +9</set>
+			<set name="vulnerabilities">fire</set>
+			<set name="resistances">bludgeoning, piercing</set>
+			<set name="senses">blindsight 30 ft., passive Perception 19</set>
+			<set name="languages">Common, Druidic, Sylvan</set>
+			<set name="challenge">11</set>
+			<set name="proficiency">4</set>
+		</setters>
+	</element>
+
+	<element name="Witchkite" type="Information" source="Monstrous Compendium Volume Four: Eldraine Creatures" id="ID_WOTC_MCV4_INFORMATION_WITCHKITE_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Huge dragon (warlock), typically chaotic evil</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 16 (natural armor)</li>
+				<li><strong>Hit Points</strong> 220 (21d12 + 84)</li>
+				<li><strong>Speed</strong> 40 ft., fly 80 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>23 (+6)</td><td>10 (+0)</td><td>18 (+4)</td><td>15 (+2)</td><td>17 (+3)</td><td>19 (+4)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Saving Throws</strong> Dex +5, Wis +8, Cha +9</li>
+				<li><strong>Skills</strong> Arcana +7, Perception +8, Stealth +5</li>
+				<li><strong>Damage Resistances</strong> fire, psychic</li>
+				<li><strong>Senses</strong> darkvision 120 ft., passive Perception 18</li>
+				<li><strong>Languages</strong> Draconic</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 15 (13,000 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +5</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Legendary Resistance (3/Day).</em></strong> If the witchkite fails a saving throw, it can choose to succeed instead.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> The witchkite makes two Rend attacks and uses Malevolent Flare once.</li>
+				<li><strong><em>Rend.</em></strong> <em>Melee Weapon Attack:</em> +11 to hit, reach 10 ft., one target. <em>Hit:</em> 16 (3d6 + 6) slashing damage.</li>
+				<li><strong><em>Malevolent Flare.</em></strong> One creature the witchkite can see within 60 feet must make a DC 17 Dexterity saving throw. On a success, it takes half the fire damage only. On a failure, it takes 22 (5d8) fire damage and one of these effects, as the witchkite chooses: it must use its reaction to make a melee attack against a creature the witchkite picks within its reach, or it takes 13 (2d12) psychic damage.</li>
+				<li><strong><em>Spellcasting.</em></strong> The witchkite casts one of the following spells, requiring no material components and using Charisma as the spellcasting ability (spell save DC 17):</li>
+				<li style="margin-left:1em">At will: <em>detect magic, minor illusion, speak with dead</em></li>
+				<li style="margin-left:1em">1/day each: <em>detect thoughts, dimension door, hold monster</em></li>
+			</ul>
+			<h4 style="margin-top:10px">Reactions</h4>
+			<p>The witchkite can take up to two reactions per round but only one per turn.</p>
+			<ul class="unstyled">
+				<li><strong><em>Enchanting Gaze.</em></strong> When a creature the witchkite can see moves within 10 feet of it, that creature must succeed on a DC 17 Wisdom saving throw or take 10 (3d6) psychic damage and have the charmed condition until the end of its next turn.</li>
+				<li><strong><em>Retribution.</em></strong> After taking damage from a melee attack, the witchkite makes one Rend attack against the attacker.</li>
+			</ul>
+		</description>
+		<setters>
+			<set name="size">Huge</set>
+			<set name="type">dragon (warlock)</set>
+			<set name="alignment">typically chaotic evil</set>
+			<set name="ac">16 (natural armor)</set>
+			<set name="hp">220 (21d12 + 84)</set>
+			<set name="speed">40 ft., fly 80 ft.</set>
+			<set name="strength">23</set>
+			<set name="dexterity">10</set>
+			<set name="constitution">18</set>
+			<set name="intelligence">15</set>
+			<set name="wisdom">17</set>
+			<set name="charisma">19</set>
+			<set name="saves">Dex +5, Wis +8, Cha +9</set>
+			<set name="skills">Arcana +7, Perception +8, Stealth +5</set>
+			<set name="resistances">fire, psychic</set>
+			<set name="senses">darkvision 120 ft., passive Perception 18</set>
+			<set name="languages">Draconic</set>
+			<set name="challenge">15</set>
+			<set name="proficiency">5</set>
+		</setters>
+	</element>
+
+	<element name="Witchstalker" type="Information" source="Monstrous Compendium Volume Four: Eldraine Creatures" id="ID_WOTC_MCV4_INFORMATION_WITCHSTALKER_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Large monstrosity, unaligned</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 13</li>
+				<li><strong>Hit Points</strong> 82 (11d10 + 22)</li>
+				<li><strong>Speed</strong> 60 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>18 (+4)</td><td>16 (+3)</td><td>15 (+2)</td><td>8 (-1)</td><td>12 (+1)</td><td>6 (-2)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Saving Throws</strong> Str +7, Wis +4</li>
+				<li><strong>Skills</strong> Perception +7, Stealth +6</li>
+				<li><strong>Senses</strong> truesight 60 ft., passive Perception 17</li>
+				<li><strong>Languages</strong> understands Common but can’t speak</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 6 (2,300 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +3</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Magic Resistance.</em></strong> The witchstalker has advantage on saving throws against spells and other magical effects.</li>
+				<li><strong><em>Smell Magic.</em></strong> The witchstalker senses the presence and location of magic within 120 feet. It has advantage on attack rolls against creatures that have cast a spell since the end of its last turn.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> The witchstalker makes two Bite attacks.</li>
+				<li><strong><em>Bite.</em></strong> <em>Melee Weapon Attack:</em> +7 to hit, reach 5 ft., one target. <em>Hit:</em> 14 (3d6 + 4) piercing damage. If the target is a Large or smaller creature, it must succeed on a DC 15 Strength saving throw or have the prone condition.</li>
+				<li><strong><em>Mind-Wracking Howl (Recharge 5–6).</em></strong> Each creature within 30 feet of the witchstalker that isn’t a Monstrosity must make a Wisdom saving throw (the book gives no DC). On a failure, it takes 24 (7d6) psychic damage and has disadvantage on Constitution saving throws to maintain concentration until the end of its next turn. On a success, it takes half as much damage only.</li>
+				<li><strong><em>Spell Stalk.</em></strong> After a creature within 120 feet casts a spell, the witchstalker teleports to an unoccupied space it can see within 5 feet of that creature and can make one Bite attack against it.</li>
+			</ul>
+		</description>
+		<setters>
+			<set name="size">Large</set>
+			<set name="type">monstrosity</set>
+			<set name="alignment">unaligned</set>
+			<set name="ac">13</set>
+			<set name="hp">82 (11d10 + 22)</set>
+			<set name="speed">60 ft.</set>
+			<set name="strength">18</set>
+			<set name="dexterity">16</set>
+			<set name="constitution">15</set>
+			<set name="intelligence">8</set>
+			<set name="wisdom">12</set>
+			<set name="charisma">6</set>
+			<set name="saves">Str +7, Wis +4</set>
+			<set name="skills">Perception +7, Stealth +6</set>
+			<set name="senses">truesight 60 ft., passive Perception 17</set>
+			<set name="languages">understands Common but can’t speak</set>
+			<set name="challenge">6</set>
+			<set name="proficiency">3</set>
+		</setters>
+	</element>
+</elements>

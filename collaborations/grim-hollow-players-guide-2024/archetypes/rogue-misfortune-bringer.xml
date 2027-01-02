@@ -1,0 +1,240 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Misfortune Bringer</name>
+		<description>Personal-use Aurora content for Grim Hollow: The Player’s Guide (2024 Rules). Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Misfortune Bringer" type="Archetype" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_ROGUE_MISFORTUNE_BRINGER">
+		<supports>Rogue Subclass</supports>
+		<description>
+			<p class="flavor">Break a mirror. Go on. They’ll be the unlucky one.</p>
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_ROGUE_MISFORTUNE_BRINGER_EVIL_EYE" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_ROGUE_MISFORTUNE_BRINGER_MISFORTUNIST" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_ROGUE_MISFORTUNE_BRINGER_STEAL_LUCK" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_ROGUE_MISFORTUNE_BRINGER_CURSE_CASTER" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_ROGUE_MISFORTUNE_BRINGER_IMPROVED_STEAL_LUCK" />
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 90</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_ROGUE_MISFORTUNE_BRINGER_EVIL_EYE" level="3" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_ROGUE_MISFORTUNE_BRINGER_MISFORTUNIST" level="3" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_ROGUE_MISFORTUNE_BRINGER_STEAL_LUCK" level="9" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_ROGUE_MISFORTUNE_BRINGER_CURSE_CASTER" level="13" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_ROGUE_MISFORTUNE_BRINGER_IMPROVED_STEAL_LUCK" level="17" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Evil Eye" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_ROGUE_MISFORTUNE_BRINGER_EVIL_EYE">
+		<description>
+			<p>As a Bonus Action, you curse a creature you can see within 60 feet for 1 minute, or until you curse another. You can Sneak Attack it whenever you don’t have Disadvantage.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 90</i></p>
+		</description>
+		<sheet alt="Evil Eye" action="Bonus Action">
+			<description>Curse a creature within 60 ft. for 1 minute. You can Sneak Attack it unless you have Disadvantage. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 3: Misfortunist" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_ROGUE_MISFORTUNE_BRINGER_MISFORTUNIST">
+		<description>
+			<p>You learn two Misfortunes, and another at Rogue levels 9, 13, and 17. You can replace one after a Long Rest. Each costs Jinx Points and targets a creature under your Evil Eye. You have 4 Jinx Points, or 6 from Rogue level 13, and regain them all on a Short or Long Rest. The save DC is 8 plus your Charisma or Intelligence modifier (your choice) plus your Proficiency Bonus.</p>
+			<table><thead><tr><td>Misfortune</td><td>Points</td><td>Effect</td></tr></thead><tr><td>Curse of the Befuddled</td><td>2</td><td>A creature you can see within 60 feet makes a Wisdom save or is Charmed for 10 minutes, or until you or your allies damage it. It then knows you Charmed it. Then the Evil Eye ends.</td></tr><tr><td>Curse of the Clumsy</td><td>3</td><td>When the creature moves at least 5 feet on its turn, it falls Prone and its Speed is 0 until the end of its turn. Then the Evil Eye ends.</td></tr><tr><td>Curse of the Debilitated</td><td>1</td><td>When the creature takes damage, it takes 1d12 Necrotic damage. Then the Evil Eye ends.</td></tr><tr><td>Curse of the Doomed</td><td>1</td><td>When you miss the creature with an attack roll, you reroll and use the new roll. Then the Evil Eye ends.</td></tr><tr><td>Curse of the Fearful</td><td>2</td><td>A creature you can see within 60 feet makes a Wisdom save or is Frightened for 1 minute, with a save at the end of each of its turns. Then the Evil Eye ends.</td></tr><tr><td>Curse of the Inept</td><td>1</td><td>After a creature you can see makes a D20 Test, it rerolls and uses the new roll. Then the Evil Eye ends.</td></tr><tr><td>Curse of the Insensate</td><td>3</td><td>A creature you can see makes a Wisdom save or is Blinded and Deafened for 1 minute, with a save at the end of each of its turns. Then the Evil Eye ends.</td></tr><tr><td>Curse of the Maimed</td><td>2</td><td>When you hit with a weapon or Unarmed Strike and roll a 19 or 20, you score a Critical Hit. Then the Evil Eye ends.</td></tr><tr><td>Curse of the Marked</td><td>2</td><td>Your Evil Eye lasts 1 hour, or until you mark another creature. You always know the direction and distance to the creature on the same plane.</td></tr><tr><td>Curse of the Plagued</td><td>1</td><td>When a creature you can see would regain Hit Points, it regains half, and can’t regain more until the start of your next turn. Then the Evil Eye ends.</td></tr><tr><td>Curse of the Somnolent</td><td>3</td><td>A creature you can see makes a Wisdom save or is Unconscious for 1 minute, until it takes damage or someone within 5 feet uses an action to wake it. Creatures that don’t sleep or are immune to Exhaustion succeed. Then the Evil Eye ends.</td></tr><tr><td>Curse of the Unlucky</td><td>3</td><td>Whenever the creature is about to make an attack roll or save, you can roll 1d4 and subtract it. This lasts as long as the Evil Eye.</td></tr></table>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 90</i></p>
+		</description>
+		<sheet alt="Jinx Points" usage="{{jinx points}}/Short Rest">
+			<description>Spend Jinx Points on Misfortunes against a creature under your Evil Eye. DC {{misfortune cha:dc}} (Charisma) or {{misfortune int:dc}} (Intelligence). [GHPG24]</description>
+		</sheet>
+		<rules>
+			<stat name="misfortune cha:dc" value="8" bonus="base" />
+			<stat name="misfortune cha:dc" value="proficiency" bonus="proficiency" />
+			<stat name="misfortune cha:dc" value="charisma:modifier" bonus="ability" />
+			<stat name="misfortune int:dc" value="8" bonus="base" />
+			<stat name="misfortune int:dc" value="proficiency" bonus="proficiency" />
+			<stat name="misfortune int:dc" value="intelligence:modifier" bonus="ability" />
+			<stat name="jinx points" value="4" bonus="base" />
+			<stat name="jinx points" value="2" level="13" />
+			<select type="Archetype Feature" name="Misfortune (3)" supports="Misfortune 2024" number="2" />
+			<select type="Archetype Feature" name="Misfortune (9)" supports="Misfortune 2024" level="9" />
+			<select type="Archetype Feature" name="Misfortune (13)" supports="Misfortune 2024" level="13" />
+			<select type="Archetype Feature" name="Misfortune (17)" supports="Misfortune 2024" level="17" />
+		</rules>
+	</element>
+
+	<element name="Level 9: Steal Luck" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_ROGUE_MISFORTUNE_BRINGER_STEAL_LUCK">
+		<description>
+			<p>When a creature you can see within 30 feet is about to make a D20 Test with Advantage, you can take a Reaction to cancel the Advantage and regain 1 Jinx Point. Once per Short or Long Rest, or three times per Long Rest from Rogue level 17.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 90</i></p>
+		</description>
+		<sheet alt="Steal Luck" action="Reaction">
+			<description level="9">1/Short Rest: cancel Advantage on a D20 Test within 30 ft. and regain 1 Jinx Point. [GHPG24]</description>
+			<description level="17">3/Long Rest: cancel Advantage on a D20 Test within 30 ft. and regain 1 Jinx Point. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 13: Curse Caster" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_ROGUE_MISFORTUNE_BRINGER_CURSE_CASTER">
+		<description>
+			<p>As a Magic action, you can spend 3 Jinx Points to cast <i>Bestow Curse</i>.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 90</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_BESTOW_CURSE" /></div>
+		</description>
+		<sheet alt="Curse Caster" action="Action" usage="3 Jinx Points">
+			<description>Cast Bestow Curse. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_BESTOW_CURSE" />
+		</rules>
+	</element>
+
+	<element name="Level 17: Improved Steal Luck" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_ROGUE_MISFORTUNE_BRINGER_IMPROVED_STEAL_LUCK">
+		<description>
+			<p>You can use Steal Luck three times per Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 90</i></p>
+		</description>
+		<sheet display="false" />
+	</element>
+
+	<element name="Curse of the Befuddled" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_ROGUE_MISFORTUNE_BRINGER_CURSE_OF_THE_BEFUDDLED">
+		<supports>Misfortune 2024</supports>
+		<compendium display="false" />
+		<description>
+			<p>2 Jinx Points. A creature you can see within 60 feet makes a Wisdom save or is Charmed for 10 minutes, or until you or your allies damage it. It then knows you Charmed it. Then the Evil Eye ends.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 91</i></p>
+		</description>
+		<sheet action="Action" usage="2 Jinx Points">
+			<description>A creature you can see within 60 feet makes a Wisdom save or is Charmed for 10 minutes, or until you or your allies damage it. It then knows you Charmed it. Then the Evil Eye ends. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Curse of the Clumsy" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_ROGUE_MISFORTUNE_BRINGER_CURSE_OF_THE_CLUMSY">
+		<supports>Misfortune 2024</supports>
+		<compendium display="false" />
+		<description>
+			<p>3 Jinx Points. When the creature moves at least 5 feet on its turn, it falls Prone and its Speed is 0 until the end of its turn. Then the Evil Eye ends.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 91</i></p>
+		</description>
+		<sheet action="Reaction" usage="3 Jinx Points">
+			<description>When the creature moves at least 5 feet on its turn, it falls Prone and its Speed is 0 until the end of its turn. Then the Evil Eye ends. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Curse of the Debilitated" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_ROGUE_MISFORTUNE_BRINGER_CURSE_OF_THE_DEBILITATED">
+		<supports>Misfortune 2024</supports>
+		<compendium display="false" />
+		<description>
+			<p>1 Jinx Point. When the creature takes damage, it takes 1d12 Necrotic damage. Then the Evil Eye ends.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 91</i></p>
+		</description>
+		<sheet action="Reaction" usage="1 Jinx Point">
+			<description>When the creature takes damage, it takes 1d12 Necrotic damage. Then the Evil Eye ends. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Curse of the Doomed" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_ROGUE_MISFORTUNE_BRINGER_CURSE_OF_THE_DOOMED">
+		<supports>Misfortune 2024</supports>
+		<compendium display="false" />
+		<description>
+			<p>1 Jinx Point. When you miss the creature with an attack roll, you reroll and use the new roll. Then the Evil Eye ends.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 91</i></p>
+		</description>
+		<sheet action="Reaction" usage="1 Jinx Point">
+			<description>When you miss the creature with an attack roll, you reroll and use the new roll. Then the Evil Eye ends. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Curse of the Fearful" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_ROGUE_MISFORTUNE_BRINGER_CURSE_OF_THE_FEARFUL">
+		<supports>Misfortune 2024</supports>
+		<compendium display="false" />
+		<description>
+			<p>2 Jinx Points. A creature you can see within 60 feet makes a Wisdom save or is Frightened for 1 minute, with a save at the end of each of its turns. Then the Evil Eye ends.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 91</i></p>
+		</description>
+		<sheet action="Action" usage="2 Jinx Points">
+			<description>A creature you can see within 60 feet makes a Wisdom save or is Frightened for 1 minute, with a save at the end of each of its turns. Then the Evil Eye ends. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Curse of the Inept" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_ROGUE_MISFORTUNE_BRINGER_CURSE_OF_THE_INEPT">
+		<supports>Misfortune 2024</supports>
+		<compendium display="false" />
+		<description>
+			<p>1 Jinx Point. After a creature you can see makes a D20 Test, it rerolls and uses the new roll. Then the Evil Eye ends.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 91</i></p>
+		</description>
+		<sheet action="Reaction" usage="1 Jinx Point">
+			<description>After a creature you can see makes a D20 Test, it rerolls and uses the new roll. Then the Evil Eye ends. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Curse of the Insensate" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_ROGUE_MISFORTUNE_BRINGER_CURSE_OF_THE_INSENSATE">
+		<supports>Misfortune 2024</supports>
+		<compendium display="false" />
+		<description>
+			<p>3 Jinx Points. A creature you can see makes a Wisdom save or is Blinded and Deafened for 1 minute, with a save at the end of each of its turns. Then the Evil Eye ends.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 91</i></p>
+		</description>
+		<sheet action="Action" usage="3 Jinx Points">
+			<description>A creature you can see makes a Wisdom save or is Blinded and Deafened for 1 minute, with a save at the end of each of its turns. Then the Evil Eye ends. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Curse of the Maimed" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_ROGUE_MISFORTUNE_BRINGER_CURSE_OF_THE_MAIMED">
+		<supports>Misfortune 2024</supports>
+		<compendium display="false" />
+		<description>
+			<p>2 Jinx Points. When you hit with a weapon or Unarmed Strike and roll a 19 or 20, you score a Critical Hit. Then the Evil Eye ends.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 91</i></p>
+		</description>
+		<sheet action="Reaction" usage="2 Jinx Points">
+			<description>When you hit with a weapon or Unarmed Strike and roll a 19 or 20, you score a Critical Hit. Then the Evil Eye ends. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Curse of the Marked" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_ROGUE_MISFORTUNE_BRINGER_CURSE_OF_THE_MARKED">
+		<supports>Misfortune 2024</supports>
+		<compendium display="false" />
+		<description>
+			<p>2 Jinx Points. Your Evil Eye lasts 1 hour, or until you mark another creature. You always know the direction and distance to the creature on the same plane.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 91</i></p>
+		</description>
+		<sheet action="Bonus Action" usage="2 Jinx Points">
+			<description>Your Evil Eye lasts 1 hour, or until you mark another creature. You always know the direction and distance to the creature on the same plane. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Curse of the Plagued" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_ROGUE_MISFORTUNE_BRINGER_CURSE_OF_THE_PLAGUED">
+		<supports>Misfortune 2024</supports>
+		<compendium display="false" />
+		<description>
+			<p>1 Jinx Point. When a creature you can see would regain Hit Points, it regains half, and can’t regain more until the start of your next turn. Then the Evil Eye ends.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 91</i></p>
+		</description>
+		<sheet action="Reaction" usage="1 Jinx Point">
+			<description>When a creature you can see would regain Hit Points, it regains half, and can’t regain more until the start of your next turn. Then the Evil Eye ends. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Curse of the Somnolent" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_ROGUE_MISFORTUNE_BRINGER_CURSE_OF_THE_SOMNOLENT">
+		<supports>Misfortune 2024</supports>
+		<compendium display="false" />
+		<description>
+			<p>3 Jinx Points. A creature you can see makes a Wisdom save or is Unconscious for 1 minute, until it takes damage or someone within 5 feet uses an action to wake it. Creatures that don’t sleep or are immune to Exhaustion succeed. Then the Evil Eye ends.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 91</i></p>
+		</description>
+		<sheet action="Action" usage="3 Jinx Points">
+			<description>A creature you can see makes a Wisdom save or is Unconscious for 1 minute, until it takes damage or someone within 5 feet uses an action to wake it. Creatures that don’t sleep or are immune to Exhaustion succeed. Then the Evil Eye ends. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Curse of the Unlucky" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_ROGUE_MISFORTUNE_BRINGER_CURSE_OF_THE_UNLUCKY">
+		<supports>Misfortune 2024</supports>
+		<compendium display="false" />
+		<description>
+			<p>3 Jinx Points. Whenever the creature is about to make an attack roll or save, you can roll 1d4 and subtract it. This lasts as long as the Evil Eye.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 91</i></p>
+		</description>
+		<sheet action="Bonus Action" usage="3 Jinx Points">
+			<description>Whenever the creature is about to make an attack roll or save, you can roll 1d4 and subtract it. This lasts as long as the Evil Eye. [GHPG24]</description>
+		</sheet>
+	</element>
+</elements>

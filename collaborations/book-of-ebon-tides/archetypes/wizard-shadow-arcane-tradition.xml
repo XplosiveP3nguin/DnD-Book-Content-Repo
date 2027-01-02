@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Shadow Arcane Tradition</name>
+		<description>Personal-use Aurora content for Book of Ebon Tides. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Shadow Arcane Tradition" type="Archetype" source="Book of Ebon Tides" id="ID_BET_ARCHETYPE_WIZARD_SHADOW_ARCANE_TRADITION">
+		<supports>Arcane Tradition</supports>
+		<description>
+			<p class="flavor">You wear a living shadow under your robes, and it is learning as fast as you are.</p>
+			<div element="ID_BET_ARCHETYPE_FEATURE_WIZARD_SHADOW_ARCANE_TRADITION_SHADOW_SYMBIOTE" />
+			<div element="ID_BET_ARCHETYPE_FEATURE_WIZARD_SHADOW_ARCANE_TRADITION_DARK_TRANSFUSION" />
+			<div element="ID_BET_ARCHETYPE_FEATURE_WIZARD_SHADOW_ARCANE_TRADITION_ORB_OF_NIGHT" />
+			<div element="ID_BET_ARCHETYPE_FEATURE_WIZARD_SHADOW_ARCANE_TRADITION_FROM_THE_SHADOWS" />
+			<div element="ID_BET_ARCHETYPE_FEATURE_WIZARD_SHADOW_ARCANE_TRADITION_SECOND_SKIN" />
+			<p><i>Source: Book of Ebon Tides, p. 47</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_BET_ARCHETYPE_FEATURE_WIZARD_SHADOW_ARCANE_TRADITION_SHADOW_SYMBIOTE" level="2" />
+			<grant type="Archetype Feature" id="ID_BET_ARCHETYPE_FEATURE_WIZARD_SHADOW_ARCANE_TRADITION_DARK_TRANSFUSION" level="2" />
+			<grant type="Archetype Feature" id="ID_BET_ARCHETYPE_FEATURE_WIZARD_SHADOW_ARCANE_TRADITION_ORB_OF_NIGHT" level="6" />
+			<grant type="Archetype Feature" id="ID_BET_ARCHETYPE_FEATURE_WIZARD_SHADOW_ARCANE_TRADITION_FROM_THE_SHADOWS" level="10" />
+			<grant type="Archetype Feature" id="ID_BET_ARCHETYPE_FEATURE_WIZARD_SHADOW_ARCANE_TRADITION_SECOND_SKIN" level="14" />
+		</rules>
+	</element>
+
+	<element name="Shadow Symbiote" type="Archetype Feature" source="Book of Ebon Tides" id="ID_BET_ARCHETYPE_FEATURE_WIZARD_SHADOW_ARCANE_TRADITION_SHADOW_SYMBIOTE">
+		<description>
+			<p>You bond a living shadow to your body. You have:</p>
+			<ul><li>Darkvision 60 feet, or 60 feet more if you already had it.</li><li>Sight in magical darkness within 30 feet.</li><li>Sunlight sensitivity: in sunlight, disadvantage on attack rolls and on Perception checks that rely on sight.</li></ul>
+			<p><i>Source: Book of Ebon Tides, p. 47</i></p>
+		</description>
+		<sheet>
+			<description>You see in magical darkness within 30 ft. In sunlight, disadvantage on attack rolls and sight-based Perception checks. [BET]</description>
+		</sheet>
+		<rules>
+			<grant type="Vision" id="ID_VISION_DARKVISION" />
+		</rules>
+	</element>
+
+	<element name="Dark Transfusion" type="Archetype Feature" source="Book of Ebon Tides" id="ID_BET_ARCHETYPE_FEATURE_WIZARD_SHADOW_ARCANE_TRADITION_DARK_TRANSFUSION">
+		<description>
+			<p>As a bonus action, you expend two spell slots to regain one slot of up to their combined level. For example, a 1st-level and a 2nd-level slot become one 3rd-level slot.</p>
+			<p><i>Source: Book of Ebon Tides, p. 47</i></p>
+		</description>
+		<sheet action="Bonus Action">
+			<description>Expend two spell slots to regain one of up to their combined level. [BET]</description>
+		</sheet>
+	</element>
+
+	<element name="Orb of Night" type="Archetype Feature" source="Book of Ebon Tides" id="ID_BET_ARCHETYPE_FEATURE_WIZARD_SHADOW_ARCANE_TRADITION_ORB_OF_NIGHT">
+		<description>
+			<p>When a creature makes an attack roll against you, before you know if it hits, you can use your reaction to surround yourself with a 10-foot-radius sphere of magical darkness until the start of your next turn. The attack has disadvantage if the attacker can’t see through it and relies on sight. If it hits anyway, you can’t use this on that attacker again until you finish a long rest.</p>
+			<p><i>Source: Book of Ebon Tides, p. 47</i></p>
+		</description>
+		<sheet action="Reaction">
+			<description>When attacked: 10-ft.-radius magical darkness around you until your next turn, giving the attack disadvantage. If it hits, you can’t use this on that attacker again until a long rest. [BET]</description>
+		</sheet>
+	</element>
+
+	<element name="From the Shadows" type="Archetype Feature" source="Book of Ebon Tides" id="ID_BET_ARCHETYPE_FEATURE_WIZARD_SHADOW_ARCANE_TRADITION_FROM_THE_SHADOWS">
+		<description>
+			<p>When you roll initiative in dim light or darkness, you are hidden from all creatures at least 10 feet away until you move, attack, or cast a spell.</p>
+			<p><i>Source: Book of Ebon Tides, p. 47</i></p>
+		</description>
+		<sheet>
+			<description>Rolling initiative in dim light or darkness: you are hidden from creatures 10+ ft. away until you move, attack, or cast a spell. [BET]</description>
+		</sheet>
+	</element>
+
+	<element name="Second Skin" type="Archetype Feature" source="Book of Ebon Tides" id="ID_BET_ARCHETYPE_FEATURE_WIZARD_SHADOW_ARCANE_TRADITION_SECOND_SKIN">
+		<description>
+			<p>In dim light or darkness, you have +2 to AC and resistance to bludgeoning, piercing, and slashing damage.</p>
+			<p><i>Source: Book of Ebon Tides, p. 47</i></p>
+		</description>
+		<sheet>
+			<description>In dim light or darkness: +2 AC and resistance to bludgeoning, piercing, and slashing damage. [BET]</description>
+		</sheet>
+	</element>
+</elements>
