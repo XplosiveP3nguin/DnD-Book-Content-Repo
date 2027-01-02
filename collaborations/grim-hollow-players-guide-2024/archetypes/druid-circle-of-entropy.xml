@@ -53,6 +53,14 @@
 		<sheet alt="Ruin Incarnate" action="Bonus Action">
 			<description>Expend a Wild Shape use. For 10 minutes: Advantage against Bloodied creatures, two attacks with the Attack action, and AC 17 + {{wisdom:modifier}} (min +1) if yours is lower. [GHPG24]</description>
 		</sheet>
+		<rules>
+			<stat name="many roads:bonus" value="wisdom:modifier" bonus="base" />
+			<stat name="many roads:bonus" value="1" bonus="base" />
+		</rules>
+		<app>
+			<switch name="Ruin Incarnate" minutes="10" requirements="!ID_GHPG24_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_ENTROPY_MANY_ROADS_TO_RUIN">You have Advantage on attack rolls against Bloodied creatures, attack twice with the Attack action, and your base AC is 17 plus your Wisdom modifier if it was lower.</switch>
+			<switch name="Ruin Incarnate" minutes="10" roll="{{many roads:bonus}}" on="Strength saves, Dexterity saves" requirements="ID_GHPG24_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_ENTROPY_MANY_ROADS_TO_RUIN">You have Advantage on attack rolls against Bloodied creatures, attack twice with the Attack action, and your base AC is 17 plus your Wisdom modifier if it was lower. Your weapons and Unarmed Strikes can deal Acid, Cold, Fire, Lightning or Necrotic damage.</switch>
+		</app>
 	</element>
 
 	<element name="Level 6: Many Roads to Ruin" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_ENTROPY_MANY_ROADS_TO_RUIN">

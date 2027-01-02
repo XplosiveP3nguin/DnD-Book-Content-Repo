@@ -80,6 +80,10 @@
 		<sheet alt="Weave the Elements">
 			<description>1 hour with an Herbalism Kit or a Long Rest: Resistance to Acid, Cold, Fire, Lightning, or Thunder until your next Long Rest. [GHPG24]</description>
 		</sheet>
+		<app>
+			<defence resist="Type you chose" />
+			<also>Acid, Cold, Fire, Lightning or Thunder, until you finish a Long Rest.</also>
+		</app>
 	</element>
 
 	<element name="Level 11: Witching Arrows" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_RANGER_PRIMORDIAL_ARCHER_WITCHING_ARROWS">
@@ -91,6 +95,12 @@
 		<sheet alt="Witching Arrows">
 			<description>Once per turn on a bow hit, expend a slot: Arcing, Entangling, Hexing, or Viper Shot (2d6, +2d6 per slot level above 1). [GHPG24]</description>
 		</sheet>
+		<app>
+			<also name="Arcing Shot" dice="2d6" type="lightning" gives="damage">To each creature hit. For each slot level above 1, roll it once more.</also>
+			<also name="Entangling Shot" dice="2d6" type="piercing" gives="damage">DC {{ranger:spellcasting:dc}} Strength save or Restrained. For each slot level above 1, roll it once more.</also>
+			<also name="Hexing Shot" dice="2d6" type="psychic" gives="damage">DC {{ranger:spellcasting:dc}} Wisdom save or Charmed or Frightened; half damage only on a success. For each slot level above 1, roll it once more.</also>
+			<also name="Viper Shot" dice="2d6" type="poison" gives="damage">DC {{ranger:spellcasting:dc}} Constitution save or Poisoned; half damage only on a success. For each slot level above 1, roll it once more.</also>
+		</app>
 	</element>
 
 	<element name="Level 15: Primordial Magic" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_RANGER_PRIMORDIAL_ARCHER_PRIMORDIAL_MAGIC">

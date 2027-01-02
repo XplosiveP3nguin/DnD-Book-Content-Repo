@@ -69,6 +69,9 @@
 		<sheet alt="Spell Shield" action="Bonus Action">
 			<description>Channel Divinity: a creature within 30 ft. gains 1d10 + {{level:cleric}} Temporary HP for 10 minutes, with Advantage on saves against spells and Resistance to their damage while they last. [GHPG24]</description>
 		</sheet>
+		<app>
+			<switch minutes="10" temp-hp="1d10+{{level:cleric}}" resist="Damage from spells">When the creature you shield is you. You also have Advantage on saves against spells. It ends when the Temporary Hit Points are gone.</switch>
+		</app>
 	</element>
 
 	<element name="Level 6: Rebuke Invoker" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_CLERIC_INQUISITION_DOMAIN_REBUKE_INVOKER">

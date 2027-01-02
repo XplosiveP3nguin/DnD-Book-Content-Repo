@@ -14,6 +14,10 @@
 		<sheet>
 			<description>Bite: 1d6 + Str or Dex Piercing damage. A creature with blood makes a DC {{transformation:dc}} Con save or takes 1d6 Necrotic damage, which you regain as HP. [GHPG24]</description>
 		</sheet>
+		<app>
+			<weapon name="Fanged Bite" dice="1d6" type="piercing" properties="Finesse" extra="1d6" extra-type="necrotic" extra-when="If the creature has blood and fails its Constitution save. You regain as many Hit Points." requirements="!ID_GHPG24_TRANSFORMATION_VAMPIRE_SOMAN_BLOODLINE">It isn’t a weapon or Unarmed Strike.</weapon>
+			<weapon name="Fanged Bite" dice="1d6" type="piercing" properties="Finesse" extra="1d8" extra-type="necrotic" extra-when="If the creature has blood and fails its Constitution save. You regain as many Hit Points." requirements="ID_GHPG24_TRANSFORMATION_VAMPIRE_SOMAN_BLOODLINE">With Advantage. It isn’t a weapon or Unarmed Strike.</weapon>
+		</app>
 	</element>
 
 	<element name="Soman Bloodline" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_VAMPIRE_SOMAN_BLOODLINE">
@@ -45,6 +49,9 @@
 			<stat name="strength" value="2" />
 			<stat name="innate speed:misc" value="10" />
 		</rules>
+		<app>
+			<weapon name="Claw" dice="1d8" type="slashing">It isn’t a weapon or Unarmed Strike.</weapon>
+		</app>
 	</element>
 
 	<element name="Strigoi Bloodline" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_VAMPIRE_STRIGOI_BLOODLINE">
@@ -72,6 +79,10 @@
 		<sheet>
 			<description>Uninvited in a residence: Disadvantage on D20 Tests and 1d4 Psychic damage each turn. Feed every 7 days (4 at Stage 2, 2 at Stage 3, 1 at Stage 4). [GHPG24]</description>
 		</sheet>
+		<app>
+			<switch name="Uninvited" harmful="true" disadvantage="all">Inside a private residence you weren’t invited into.</switch>
+			<also name="Uninvited: each turn" dice="1d4" type="psychic">Damage to you at the start of each of your turns there.</also>
+		</app>
 	</element>
 
 	<element name="Stage 1" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_VAMPIRE_STAGE_1">
@@ -233,6 +244,9 @@
 		<sheet>
 			<description>Sunlight deals 1d10 Radiant damage at the start of your turn. Under stress, a Con save (DC 16, or 20 at Stage 4) or your true form shows. [GHPG24]</description>
 		</sheet>
+		<app>
+			<also name="Sunlight" dice="1d10" type="radiant">Damage to you if you start your turn in it. Resistance and Immunity don’t help.</also>
+		</app>
 	</element>
 
 	<element name="Stage 3" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_VAMPIRE_STAGE_3">

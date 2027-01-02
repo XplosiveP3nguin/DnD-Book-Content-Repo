@@ -48,6 +48,11 @@
 		<sheet>
 			<description>During a long rest (1 hour in darkness), choose an effect for 24 hours: teleport up to half your speed between shadows; half cover after moving half your speed in shadow; or once per turn +{{proficiency}} cold damage on a weapon hit. [BET]</description>
 		</sheet>
+		<app>
+			<advantage on="Stealth" when="on your first check after a Shadow Jump, this turn" />
+			<switch name="Shadow Cover" turn="next" ac="2" roll="2" on="Dexterity saves">If you chose it: after moving at least half your speed in dim light or darkness.</switch>
+			<hit name="Shadow Chill" dice="{{proficiency}}" type="cold" with="weapons">If you chose it. Once on each of your turns.</hit>
+		</app>
 	</element>
 
 	<element name="Cloaked Dagger" type="Archetype Feature" source="Book of Ebon Tides" id="ID_BET_ARCHETYPE_FEATURE_ROGUE_UMBRAL_BINDER_CLOAKED_DAGGER">

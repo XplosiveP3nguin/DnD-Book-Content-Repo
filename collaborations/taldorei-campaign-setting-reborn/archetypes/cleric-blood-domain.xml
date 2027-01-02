@@ -83,6 +83,10 @@
 		<sheet action="Action">
 			<description>Channel Divinity: bond with a creature you see or whose blood you have (1 hour, concentration). Within 10 miles, use an action to learn its direction, distance, HP and conditions, or take 2d6 necrotic and share its sight or hearing (Con save negates and ends the bond). [TCSR]</description>
 		</sheet>
+		<app>
+			<switch name="Crimson Bond" minutes="60" target="true">It needs your concentration, as a spell does.</switch>
+			<also name="Reach for its senses" dice="2d6" type="necrotic">Damage to you. The creature then makes a DC {{cleric:spellcasting:dc}} Constitution save.</also>
+		</app>
 	</element>
 
 	<element name="Channel Divinity: Blood Puppet" type="Archetype Feature" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_ARCHETYPE_FEATURE_CLERIC_BLOOD_DOMAIN_CHANNEL_DIVINITY_BLOOD_PUPPET">
@@ -117,6 +121,10 @@
 			<description level="8">Once on each of your turns, a weapon hit deals an extra 1d8 necrotic damage. [TCSR]</description>
 			<description level="14">Once on each of your turns, a weapon hit deals an extra 2d8 necrotic damage. [TCSR]</description>
 		</sheet>
+		<app>
+			<hit name="Divine Strike" dice="1d8" type="necrotic" with="weapons">Once on each of your turns.</hit>
+			<hit name="Divine Strike" dice="2d8" type="necrotic" with="weapons" level="14">Once on each of your turns.</hit>
+		</app>
 	</element>
 
 	<element name="Vascular Corruption Aura" type="Archetype Feature" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_ARCHETYPE_FEATURE_CLERIC_BLOOD_DOMAIN_VASCULAR_CORRUPTION_AURA">

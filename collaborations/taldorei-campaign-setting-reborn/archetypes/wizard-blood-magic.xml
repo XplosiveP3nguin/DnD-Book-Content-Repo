@@ -34,6 +34,9 @@
 		<sheet>
 			<description>Below max HP, your body is an arcane focus. Skip a costly component by taking 1d10 necrotic damage per 50 gp (min. 1d10). [TCSR]</description>
 		</sheet>
+		<app>
+			<also dice="1d10" type="necrotic">Damage to you, which can’t be reduced. Roll it once for each 50 gp the component costs.</also>
+		</app>
 	</element>
 
 	<element name="Sanguine Burst" type="Archetype Feature" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_ARCHETYPE_FEATURE_WIZARD_BLOOD_MAGIC_SANGUINE_BURST">
@@ -78,5 +81,9 @@
 		<sheet>
 			<description>Regain {{proficiency}} extra HP from magical healing. While concentrating on a spell, resistance to nonmagical bludgeoning, piercing, and slashing damage. [TCSR]</description>
 		</sheet>
+		<app>
+			<also dice="{{proficiency}}" gives="healing" to="self">Each time a spell or magical effect restores hit points to you.</also>
+			<switch name="Thicker Than Water" resist="Bludgeoning (nonmagical), Piercing (nonmagical), Slashing (nonmagical)">While you concentrate on a spell.</switch>
+		</app>
 	</element>
 </elements>

@@ -45,6 +45,18 @@
 		<sheet alt="Mutate Shape" action="Bonus Action">
 			<description>In Wild Shape, expend a spell slot for Mutation Points equal to its level, and spend them on mutations. [GHPG24]</description>
 		</sheet>
+		<app>
+			<switch name="Natural Armor +1" ac="1">2 Mutation Points, until this Wild Shape ends.</switch>
+			<switch name="Natural Armor +2" ac="2">4 Mutation Points, until this Wild Shape ends.</switch>
+			<switch name="Natural Armor +3" ac="3">6 Mutation Points, until this Wild Shape ends.</switch>
+			<switch name="Creature of the Sea" swim="true">1 Mutation Point, until this Wild Shape ends. You breathe underwater. For 1 more point, your Swim Speed is twice your Speed.</switch>
+			<switch name="Creature of the Sky (30 ft.)" fly="30">3 Mutation Points, until this Wild Shape ends.</switch>
+			<switch name="Creature of the Sky (60 ft.)" fly="60">5 Mutation Points, until this Wild Shape ends.</switch>
+			<switch name="Mutated Darkvision" darkvision="60">1 Mutation Point, until this Wild Shape ends. If you already have Darkvision, you see 60 feet further.</switch>
+			<also name="Venomous Attacks (2 points)" dice="2d6" type="poison" gives="damage">Once per turn on a hit with the form’s attack. You can also force a DC {{druid:spellcasting:dc}} Constitution save against being Poisoned.</also>
+			<also name="Venomous Attacks (4 points)" dice="4d6" type="poison" gives="damage" />
+			<also name="Venomous Attacks (6 points)" dice="6d6" type="poison" gives="damage" />
+		</app>
 	</element>
 
 	<element name="Level 6: Unnatural and Unnerving" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_MUTATION_UNNATURAL_AND_UNNERVING">
@@ -66,6 +78,19 @@
 		<sheet alt="Endless Evolution">
 			<description>+{{wisdom:modifier}} (min 1) Mutation Points each time, and more mutations. [GHPG24]</description>
 		</sheet>
+		<rules>
+			<stat name="endless evolution:points" value="wisdom:modifier" bonus="base" />
+			<stat name="endless evolution:points" value="1" bonus="base" />
+		</rules>
+		<app>
+			<also>You gain {{endless evolution:points}} more Mutation Points whenever you gain any.</also>
+			<switch name="Eldritch Assault +1" weapon-attack="1" weapon-damage="1">2 Mutation Points, until this Wild Shape ends. Only the form’s attacks.</switch>
+			<switch name="Eldritch Assault +2" weapon-attack="2" weapon-damage="2">4 Mutation Points, until this Wild Shape ends. Only the form’s attacks.</switch>
+			<switch name="Eldritch Assault +3" weapon-attack="3" weapon-damage="3">6 Mutation Points, until this Wild Shape ends. Only the form’s attacks.</switch>
+			<switch name="Elemental Inurement" resist="Type you chose">2 Mutation Points, until this Wild Shape ends.</switch>
+			<switch name="Rapid Regeneration" turn-heal="endless evolution:points">5 Mutation Points, until this Wild Shape ends.</switch>
+			<switch name="Supernatural Hide" resist="Bludgeoning, Piercing, Slashing">5 Mutation Points, until this Wild Shape ends.</switch>
+		</app>
 	</element>
 
 	<element name="Level 14: Apex Predator" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_MUTATION_APEX_PREDATOR">
@@ -77,5 +102,8 @@
 		<sheet alt="Apex Predator" action="Action">
 			<description>Touch a Beast and expend a slot to mutate it. Once per turn, a Wild Shape hit deals +2d10 Force damage. [GHPG24]</description>
 		</sheet>
+		<app>
+			<also name="Evolved Attacks" dice="2d10" type="force" gives="damage">Once per turn, on a hit with a Wild Shape form’s attack.</also>
+		</app>
 	</element>
 </elements>

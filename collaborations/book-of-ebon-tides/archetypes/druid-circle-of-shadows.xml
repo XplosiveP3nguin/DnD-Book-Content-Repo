@@ -35,6 +35,10 @@
 		<sheet action="Bonus Action" usage="1 Wild Shape">
 			<description>For 10 minutes: Hide as a bonus action in dim light or darkness, pass through 1-inch gaps, and use your reaction to deal {{proficiency}} cold damage to a creature that hits you in melee. [BET]</description>
 		</sheet>
+		<app>
+			<switch name="Umbral Form" minutes="10" until="unable to act" requirements="!ID_BET_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_SHADOWS_SHADOW_MASS">You can Hide as a bonus action in dim light or darkness, and move through a space 1 inch wide.</switch>
+			<switch name="Umbral Form" minutes="10" until="unable to act" fly="speed" resist="Bludgeoning (nonmagical), Piercing (nonmagical), Slashing (nonmagical)" requirements="ID_BET_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_SHADOWS_SHADOW_MASS">You can hover, Hide as a bonus action in dim light or darkness, and move through a space 1 inch wide.</switch>
+		</app>
 	</element>
 
 	<element name="Circle of Shadows Spells" type="Archetype Feature" source="Book of Ebon Tides" id="ID_BET_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_SHADOWS_CIRCLE_OF_SHADOWS_SPELLS">

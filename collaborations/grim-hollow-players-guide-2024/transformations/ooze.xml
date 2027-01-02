@@ -20,12 +20,15 @@
 		<supports>GHPG24 Ooze Boon, GHPG24 Ooze Boon 1</supports>
 		<description>
 			<p>Each time you take on your Ooze Form, you can add one of these:</p>
-			<ul><li><b><i>Breathless.</i></b> You don’t need to breathe.</li><li><b><i>Disguise.</i></b> You change your apparent species, height by up to 1 foot, and weight, keeping the same arrangement of limbs. Seeing through it takes a Study action and an Intelligence (Investigation) check (DC 10 plus your Constitution modifier plus your Transformation Stage).</li><li><b><i>Transparent.</i></b> You have Advantage on Stealth checks.</li></ul>
+			<ul><li><b><i>Breathless.</i></b> You don’t need to breathe.</li><li><b><i>Disguise.</i></b> You change your apparent species, height by up to 1 foot, and weight, keeping the same arrangement of limbs. Seeing through it takes a Study action and an Intelligence (Investigation) check (DC 10 plus your Constitution modifier plus your Transformation Stage).</li><li><b><i>Transparent.</i></b> You have Advantage on Stealth checks until you leave the form.</li></ul>
 			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 159</i></p>
 		</description>
 		<sheet>
 			<description>Ooze Form also gives Breathless, Disguise (DC 10 + {{constitution:modifier}} + {{transformation:stage}}), or Transparent (Advantage on Stealth). [GHPG24]</description>
 		</sheet>
+		<app>
+			<switch name="Transparent" minutes="1" advantage="Stealth">In Ooze Form, if you chose it. It lasts as long as the form.</switch>
+		</app>
 	</element>
 
 	<element name="Slimy Mien" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_OOZE_SLIMY_MIEN">
@@ -145,6 +148,9 @@
 		<sheet>
 			<description>Ooze Form (10 minutes): melee attackers take 1d6 + {{transformation:stage}} Acid damage; nonmagical weapons and ammunition corrode. [GHPG24]</description>
 		</sheet>
+		<app>
+			<also dice="1d6+{{transformation:stage}}" type="acid" gives="damage">In Ooze Form: to a creature that hits you with a melee attack.</also>
+		</app>
 	</element>
 
 	<element name="Engulf" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_OOZE_ENGULF">
@@ -157,6 +163,9 @@
 		<sheet action="Action">
 			<description>Ooze Form (10 minutes): a creature your size or smaller within 5 ft. makes a DC 10 + {{strength:modifier}} + {{transformation:stage}} Str save or is engulfed (Restrained, suffocating, 4d6 Acid each turn). [GHPG24]</description>
 		</sheet>
+		<app>
+			<also dice="4d6" type="acid" gives="damage">To the engulfed creature at the start of each of its turns.</also>
+		</app>
 	</element>
 
 	<element name="Physical Deterioration (Flaw)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_OOZE_PHYSICAL_DETERIORATION_FLAW">

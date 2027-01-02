@@ -28,6 +28,9 @@
 		<sheet>
 			<description>When your Shadowsteel weapon reduces a creature to 0 HP, gain 1d8 Temporary HP for 1 hour. [GHPG24]</description>
 		</sheet>
+		<app>
+			<also dice="1d8" gives="temp-hp" to="self">When you reduce a creature to 0 Hit Points with the weapon. They last 1 hour.</also>
+		</app>
 	</element>
 
 	<element name="Debilitating Magic (Flaw)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_SHADOWSTEEL_GHOUL_DEBILITATING_MAGIC_FLAW">
@@ -112,6 +115,9 @@
 		<sheet>
 			<description>+4 damage with your Shadowsteel weapon. [GHPG24]</description>
 		</sheet>
+		<app>
+			<hit name="Shadowsteel Weapon Master" dice="4" with="melee">With the weapon you imbued.</hit>
+		</app>
 	</element>
 
 	<element name="Friendless (Flaw)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_SHADOWSTEEL_GHOUL_FRIENDLESS_FLAW">
@@ -220,6 +226,9 @@
 		<sheet>
 			<description>The first time you are Bloodied or reduced to 0 Hit Points after a Short or Long Rest, all living creatures within 60 feet make a DC 20 Constitution save. On a failure, a creature takes 4d10 Force damage and is Stunned until the end of its next turn. On a success, it takes half the damage only. [GHPG24]</description>
 		</sheet>
+		<app>
+			<also dice="4d10" type="force" gives="damage">Living creatures within 60 feet, half on a DC 20 Constitution save. On a failure also Stunned.</also>
+		</app>
 	</element>
 
 	<element name="Stage 4" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_SHADOWSTEEL_GHOUL_STAGE_4">

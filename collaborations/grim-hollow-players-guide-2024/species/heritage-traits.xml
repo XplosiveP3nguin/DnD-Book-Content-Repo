@@ -872,6 +872,9 @@
 		<sheet>
 			<description>When a Centered roll succeeds, a creature within 30 ft. has Advantage on its next attack roll or check before your next turn. [GHPG24]</description>
 		</sheet>
+		<app>
+			<also name="Centered Edge" beside="Centered">When that roll succeeds, a creature you choose within 30 feet has Advantage on its next attack roll or ability check before your next turn starts.</also>
+		</app>
 	</element>
 
 	<element name="Climber" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_CLIMBER">
@@ -1254,6 +1257,10 @@
 		<sheet>
 			<description>Fade Away: Advantage on the check, and it lasts until the end of your next turn. [GHPG24]</description>
 		</sheet>
+		<app>
+			<advantage on="Stealth" when="with Fade Away" />
+			<also name="Long Fade" beside="Fade Away">You reappear at the end of your next turn instead of its start.</also>
+		</app>
 	</element>
 
 	<element name="First Strike" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_FIRST_STRIKE">
@@ -1526,6 +1533,9 @@
 		<sheet>
 			<description>You know which way is north. Advantage on checks to avoid getting lost, navigate, or track. [GHPG24]</description>
 		</sheet>
+		<app>
+			<advantage on="Survival" when="to avoid getting lost, navigate, or track" />
+		</app>
 	</element>
 
 	<element name="Expert Orientation (Intrinsic Orientation)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_INTRINSIC_ORIENTATION_2">
@@ -1669,6 +1679,9 @@
 		<sheet>
 			<description>Advantage on a Lucky reroll. [GHPG24]</description>
 		</sheet>
+		<app>
+			<also name="Master of Fortune" beside="Lucky">You have Advantage on the reroll.</also>
+		</app>
 	</element>
 
 	<element name="Magical Fortification" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_MAGICAL_FORTIFICATION">
@@ -2127,6 +2140,10 @@
 		<sheet>
 			<description>Unarmed Strikes deal 1d6 + Str or Dex modifier Bludgeoning, Piercing, or Slashing damage. [GHPG24]</description>
 		</sheet>
+		<app>
+			<attack name="Natural Attack" ability="strength" with="unarmed" dice="1d6" />
+			<attack name="Natural Attack (Dexterity)" ability="dexterity" with="unarmed" dice="1d6" />
+		</app>
 	</element>
 
 	<element name="Swift Strike (Natural Attack)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_NATURAL_ATTACK_2">
@@ -2274,6 +2291,9 @@
 		<sheet>
 			<description>Advantage on Influence checks with Beasts and Plants. [GHPG24]</description>
 		</sheet>
+		<app>
+			<advantage on="Animal Handling, Deception, Intimidation, Performance, Persuasion" when="with the Influence action, on Beasts and Plants" />
+		</app>
 	</element>
 
 	<element name="Out of Phase" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_OUT_OF_PHASE">
@@ -2335,6 +2355,9 @@
 		<sheet action="Reaction">
 			<description>At the start of your turn, if an ally is within 5 ft. of a creature, Advantage on attacks against it this turn. [GHPG24]</description>
 		</sheet>
+		<app>
+			<switch turn="true" target="true" advantage="attacks">Against the creature you picked, which takes your Reaction.</switch>
+		</app>
 	</element>
 
 	<element name="Pack Instinct (Pack Tactics)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_PACK_TACTICS_2">
@@ -2386,6 +2409,10 @@
 		<sheet action="Action">
 			<description>+4 AC and Advantage on Str and Con saves, but Disadvantage on Dex saves, Speed 0, no Concentration or actions. Bonus Action to end. [GHPG24]</description>
 		</sheet>
+		<app>
+			<switch name="Personal Bastion" ac="4" speed="x0" advantage="Strength saves, Constitution saves" disadvantage="Dexterity saves" requirements="!ID_GHPG24_RACIAL_TRAIT_PERSONAL_BASTION_2">You have no Concentration and can’t take actions. A Bonus Action ends it.</switch>
+			<switch name="Personal Bastion" ac="4" speed="x0.5" advantage="Strength saves, Constitution saves" requirements="ID_GHPG24_RACIAL_TRAIT_PERSONAL_BASTION_2">You have no Concentration and can’t take actions. A Bonus Action ends it.</switch>
+		</app>
 	</element>
 
 	<element name="Mobile Bastion (Personal Bastion)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_PERSONAL_BASTION_2">
@@ -2633,6 +2660,9 @@
 		<sheet action="Reaction">
 			<description>Relentless Endurance leaves you at 1d6 + {{proficiency}} HP. Then spend up to five Hit Dice to regain HP. [GHPG24]</description>
 		</sheet>
+		<app>
+			<also name="Unparalleled Endurance" beside="Relentless Endurance" dice="1d6+{{proficiency}}">The Hit Points you have instead of 1. You can also take a Reaction to spend up to five Hit Dice and regain their total.</also>
+		</app>
 	</element>
 
 	<element name="Resilient Ears" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_RESILIENT_EARS">
@@ -2733,6 +2763,9 @@
 		<sheet>
 			<description>Advantage on Ruthless Response attacks. [GHPG24]</description>
 		</sheet>
+		<app>
+			<also name="Focused Ruthlessness" beside="Ruthless Response">You have Advantage on the attack.</also>
+		</app>
 	</element>
 
 	<element name="Shroud of the Wild" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_SHROUD_OF_THE_WILD">

@@ -68,6 +68,9 @@
 		<sheet>
 			<description>Once per turn, give up Advantage on an attack to attack another creature within 5 ft. of the first. [GHPG24]</description>
 		</sheet>
+		<app>
+			<also beside="attacks">once on each of your turns, give up Advantage to attack a different creature within 5 feet of the first</also>
+		</app>
 	</element>
 
 	<element name="Mobile Combatant" type="Feat" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_FEAT_MOBILE_COMBATANT">
@@ -83,6 +86,9 @@
 		<sheet>
 			<description>When you take the Attack action: +10 ft. Speed, and Opportunity Attacks against you have Disadvantage this turn. [GHPG24]</description>
 		</sheet>
+		<app>
+			<switch turn="true" speed="10">When you take the Attack action. Opportunity Attacks against you have Disadvantage.</switch>
+		</app>
 	</element>
 
 	<element name="Opportunist" type="Feat" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_FEAT_OPPORTUNIST">
@@ -98,6 +104,9 @@
 		<sheet>
 			<description>+2 to attack and damage rolls on attacks made with a Reaction. [GHPG24]</description>
 		</sheet>
+		<app>
+			<switch turn="true" weapon-attack="2" weapon-damage="2">Only for attacks you make as part of a Reaction.</switch>
+		</app>
 	</element>
 
 	<element name="Prone Defense" type="Feat" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_FEAT_PRONE_DEFENSE">

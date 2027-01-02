@@ -101,6 +101,9 @@
 		<sheet action="Reaction">
 			<description>When a creature enters or leaves your reach, it takes 1d12 bludgeoning damage and makes a Strength save (your spell save DC) or falls prone. [TCSR]</description>
 		</sheet>
+		<app>
+			<also dice="1d12" type="bludgeoning" gives="damage">The creature also makes a DC {{paladin:spellcasting:dc}} Strength save or is knocked prone.</also>
+		</app>
 	</element>
 
 	<element name="Mythic Swashbuckler" type="Archetype Feature" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_ARCHETYPE_FEATURE_PALADIN_OATH_OF_THE_OPEN_SEA_MYTHIC_SWASHBUCKLER">

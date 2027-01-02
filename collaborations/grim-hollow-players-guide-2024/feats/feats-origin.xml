@@ -17,6 +17,9 @@
 		<sheet>
 			<description>Aware of Small or larger creatures moving within 10 ft. Advantage on Perception by sound or smell. [GHPG24]</description>
 		</sheet>
+		<app>
+			<advantage on="Perception" when="that rely on sound or smell" />
+		</app>
 	</element>
 
 	<element name="Convincing Inquisitor" type="Feat" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_FEAT_CONVINCING_INQUISITOR">
@@ -32,6 +35,10 @@
 		<sheet>
 			<description>Influence: no Disadvantage vs. Hostile, Advantage vs. Indifferent, any ability for Intimidation or Persuasion. Catching a lie gives Advantage on Initiative against the liar for 1 hour. [GHPG24]</description>
 		</sheet>
+		<app>
+			<advantage on="Deception, Intimidation, Performance, Persuasion" when="with the Influence action, on Indifferent creatures" />
+			<advantage on="initiative" when="against a creature whose lie you exposed in the last hour" />
+		</app>
 	</element>
 
 	<element name="Deathbound" type="Feat" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_FEAT_DEATHBOUND">
@@ -46,6 +53,10 @@
 		<sheet>
 			<description>Advantage on Death Saves after two failures. Roll Hit Dice twice on a Short Rest and use the higher. [GHPG24]</description>
 		</sheet>
+		<app>
+			<advantage on="death saves" when="once you have two failures" />
+			<also>On a Short Rest, roll each Hit Die twice and use the higher.</also>
+		</app>
 	</element>
 
 	<element name="Fortune of the Thaumaturge" type="Feat" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_FEAT_FORTUNE_OF_THE_THAUMATURGE">
@@ -74,6 +85,9 @@
 		<sheet action="Reaction">
 			<description>Reduce forced movement by up to your Speed. Advantage on saves against conditions. [GHPG24]</description>
 		</sheet>
+		<app>
+			<advantage on="saves" when="against effects that would give you a condition" />
+		</app>
 	</element>
 
 	<element name="Insightful Collector" type="Feat" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_FEAT_INSIGHTFUL_COLLECTOR">
@@ -122,6 +136,10 @@
 		<sheet>
 			<description>Half rations. Advantage on Study checks. Lose 1 Exhaustion on a Short Rest and 2 on a Long Rest. [GHPG24]</description>
 		</sheet>
+		<app>
+			<advantage on="Intelligence checks" when="with the Study action" />
+			<also name="Shake It Off" gives="exhaustion" to="self">Once after each Short Rest, and once after a Long Rest, on top of the level every Long Rest takes away.</also>
+		</app>
 	</element>
 
 	<element name="Triage Expert" type="Feat" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_FEAT_TRIAGE_EXPERT">

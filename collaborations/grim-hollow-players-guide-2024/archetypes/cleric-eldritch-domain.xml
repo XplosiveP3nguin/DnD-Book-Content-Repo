@@ -57,6 +57,10 @@
 		<sheet alt="Eldritch Contagion">
 			<description>When you cast a spell with a slot, one target makes a Wis save or suffers a random eldritch effect (d8) for 1 minute. [GHPG24]</description>
 		</sheet>
+		<app>
+			<also name="Eldritch effect" beside="Eldritch Contagion, Prophecy of Doom" dice="1d8">1 can’t speak, 2 psychic damage each turn, 3 falls Prone, 4 Disadvantage on attacks and Perception, 5 an action or a Bonus Action, 6 Advantage on attacks by and against it, 7 Deafened and nearly blind, 8 Frightened.</also>
+			<also name="Eldritch effect, result 2" beside="Eldritch Contagion, Prophecy of Doom" dice="1d6" type="psychic" gives="damage">At the start of each of its turns.</also>
+		</app>
 	</element>
 
 	<element name="Level 3: Prophecy of Doom" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_CLERIC_ELDRITCH_DOMAIN_PROPHECY_OF_DOOM">
@@ -90,5 +94,8 @@
 		<sheet alt="Sing the Song that Ends the World">
 			<description>A failed save against Prophecy of Doom also deals 10d10 Psychic damage (once per creature per 10 minutes). [GHPG24]</description>
 		</sheet>
+		<app>
+			<also beside="Prophecy of Doom" dice="10d10" type="psychic" gives="damage">For a creature that fails its save, unless it took this damage in the last 10 minutes.</also>
+		</app>
 	</element>
 </elements>

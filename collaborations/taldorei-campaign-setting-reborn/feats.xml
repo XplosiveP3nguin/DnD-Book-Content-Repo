@@ -91,5 +91,12 @@
 		<sheet action="Bonus Action">
 			<description>Take 1d6 necrotic damage to gain a blood boon (1 hour). Expend it: +1d6 to an attack roll, +2d6 necrotic on a hit, or −1d4 to a Str, Dex, or Con save you cause. [TCSR]</description>
 		</sheet>
+		<app>
+			<also name="Vital Sacrifice: the price" dice="1d6" type="necrotic">Damage to you, which can’t be reduced.</also>
+			<switch name="Blood boon" minutes="60">Until you spend it on one of the three below.</switch>
+			<also name="Blood boon: attack roll" dice="1d6">Add it to an attack roll you make.</also>
+			<also name="Blood boon: damage" dice="2d6" type="necrotic" gives="damage">When you hit with an attack or a spell.</also>
+			<also name="Blood boon: a creature’s save" dice="1d4">Take it off a Strength, Dexterity or Constitution save that you caused.</also>
+		</app>
 	</element>
 </elements>

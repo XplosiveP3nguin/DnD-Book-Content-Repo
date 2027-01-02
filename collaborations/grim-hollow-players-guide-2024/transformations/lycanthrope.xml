@@ -15,6 +15,16 @@
 		<sheet action="Action">
 			<description>Hybrid form for {{transformation:stage}} hours: Str 18, +10 ft. Speed, Dash as a Bonus Action, Claw or Bite (1d8 + Str or Dex; one as a Bonus Action). No spellcasting. [GHPG24]</description>
 		</sheet>
+		<rules>
+			<stat name="hybrid form:minutes" value="60" bonus="base" requirements="[transformation:stage:1]" />
+			<stat name="hybrid form:minutes" value="120" bonus="base" requirements="[transformation:stage:2]" />
+			<stat name="hybrid form:minutes" value="180" bonus="base" requirements="[transformation:stage:3]" />
+			<stat name="hybrid form:minutes" value="240" bonus="base" requirements="[transformation:stage:4]" />
+		</rules>
+		<app>
+			<switch name="Hybrid form" minutes="hybrid form:minutes" speed="10">You can’t cast or concentrate on spells. Your Strength is 18 if it was lower: change that yourself. You can Dash as a Bonus Action.</switch>
+			<weapon name="Claw or Bite" dice="1d8" type="slashing" properties="Finesse">In hybrid form. One more as a Bonus Action after the Attack action. It isn’t an Unarmed Strike.</weapon>
+		</app>
 	</element>
 
 	<element name="Hybrid Bear Form" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_LYCANTHROPE_HYBRID_BEAR_FORM">
@@ -27,6 +37,16 @@
 		<sheet action="Action">
 			<description>Hybrid form for {{transformation:stage}} hours: Str 20, Climb Speed, Claw (1d8 + Str or Dex), Bonus Action to grapple after a hit. No spellcasting. [GHPG24]</description>
 		</sheet>
+		<rules>
+			<stat name="hybrid form:minutes" value="60" bonus="base" requirements="[transformation:stage:1]" />
+			<stat name="hybrid form:minutes" value="120" bonus="base" requirements="[transformation:stage:2]" />
+			<stat name="hybrid form:minutes" value="180" bonus="base" requirements="[transformation:stage:3]" />
+			<stat name="hybrid form:minutes" value="240" bonus="base" requirements="[transformation:stage:4]" />
+		</rules>
+		<app>
+			<switch name="Hybrid form" minutes="hybrid form:minutes">You can’t cast or concentrate on spells. Your Strength is 20 if it was lower: change that yourself. You have a Climb Speed equal to your Speed.</switch>
+			<weapon name="Claw" dice="1d8" type="slashing" properties="Finesse">In hybrid form. After a hit, a Bonus Action grapples the target. It isn’t an Unarmed Strike.</weapon>
+		</app>
 	</element>
 
 	<element name="Hybrid Rat Form" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_LYCANTHROPE_HYBRID_RAT_FORM">
@@ -39,6 +59,16 @@
 		<sheet action="Action">
 			<description>Hybrid form for {{transformation:stage}} hours: Dex 18, Hide or Disengage as a Bonus Action, Stealth Expertise, Claw or Bite (1d6 + Str or Dex; one as a Bonus Action). No spellcasting. [GHPG24]</description>
 		</sheet>
+		<rules>
+			<stat name="hybrid form:minutes" value="60" bonus="base" requirements="[transformation:stage:1]" />
+			<stat name="hybrid form:minutes" value="120" bonus="base" requirements="[transformation:stage:2]" />
+			<stat name="hybrid form:minutes" value="180" bonus="base" requirements="[transformation:stage:3]" />
+			<stat name="hybrid form:minutes" value="240" bonus="base" requirements="[transformation:stage:4]" />
+		</rules>
+		<app>
+			<switch name="Hybrid form" minutes="hybrid form:minutes">You can’t cast or concentrate on spells. Your Dexterity is 18 if it was lower: change that yourself. You can Hide or Disengage as a Bonus Action, and add twice your Proficiency Bonus to Stealth checks.</switch>
+			<weapon name="Claw or Bite" dice="1d6" type="slashing" properties="Finesse">In hybrid form. Advantage if an enemy of the target is within 5 feet of it. One more as a Bonus Action after the Attack action. It isn’t an Unarmed Strike.</weapon>
+		</app>
 	</element>
 
 	<element name="Lust for the Hunt (Flaw)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_LYCANTHROPE_LUST_FOR_THE_HUNT_FLAW">
@@ -93,6 +123,9 @@
 		<sheet>
 			<description>Hybrid form: Resistance to Bludgeoning, Piercing, and Slashing, except from magical and silvered weapons. [GHPG24]</description>
 		</sheet>
+		<app>
+			<switch resist="Bludgeoning (not silvered or magical), Piercing (not silvered or magical), Slashing (not silvered or magical)">While you are in hybrid form.</switch>
+		</app>
 	</element>
 
 	<element name="Kindred Form" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_LYCANTHROPE_KINDRED_FORM">
@@ -115,6 +148,9 @@
 		<sheet>
 			<description>In all forms, you have Vulnerability to Bludgeoning, Piercing, and Slashing damage from silvered weapons, and can’t have Resistance to it. [GHPG24]</description>
 		</sheet>
+		<app>
+			<also name="Silver Sensitivity">Silvered weapons deal double damage to you, in every form. Resistance doesn’t help.</also>
+		</app>
 	</element>
 
 	<element name="Stage 2" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_LYCANTHROPE_STAGE_2">
@@ -196,6 +232,9 @@
 		<sheet>
 			<description>Chosen hybrid form: speak and cast spells normally; allies within 20 ft. have Advantage on Wisdom checks and saves. [GHPG24]</description>
 		</sheet>
+		<app>
+			<also>In hybrid form by choice, allies within 20 feet have Advantage on Wisdom checks and saves. You can speak, and cast spells without costly components.</also>
+		</app>
 	</element>
 
 	<element name="Savage Instincts" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_LYCANTHROPE_SAVAGE_INSTINCTS">
@@ -207,6 +246,9 @@
 		<sheet>
 			<description>Hybrid form: +1d8 Claw and Bite damage against Bloodied creatures. [GHPG24]</description>
 		</sheet>
+		<app>
+			<hit name="Savage Instincts" dice="1d8" type="slashing" with="Claw, Claw or Bite">In hybrid form, against a Bloodied creature.</hit>
+		</app>
 	</element>
 
 	<element name="Ultimate Predator (Flaw)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_LYCANTHROPE_ULTIMATE_PREDATOR_FLAW">

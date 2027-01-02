@@ -77,6 +77,12 @@
 		<sheet>
 			<description>Beasts, fey, and plants you summon are immune to necrotic, poison, and being poisoned. They explode at 0 HP (or as an action): creatures within 5 ft. make a Con save or take necrotic damage by CR (1/4 or lower 1d4, 1/2 1d6, 1+ CR × d8, none {{proficiency}}d6). [TCSR]</description>
 		</sheet>
+		<app>
+			<also name="Toxic Demise (CR 1/4 or lower)" dice="1d4" type="necrotic" gives="damage">Creatures within 5 feet that fail a DC {{druid:spellcasting:dc}} Constitution save.</also>
+			<also name="Toxic Demise (CR 1/2)" dice="1d6" type="necrotic" gives="damage" />
+			<also name="Toxic Demise (CR 1 or higher)" dice="1d8" type="necrotic" gives="damage">Roll it once for each point of its CR.</also>
+			<also name="Toxic Demise (no CR)" dice="{{proficiency}}d6" type="necrotic" gives="damage" />
+		</app>
 	</element>
 
 	<element name="Incarnation of Corruption" type="Archetype Feature" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_THE_BLIGHTED_INCARNATION_OF_CORRUPTION">

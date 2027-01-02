@@ -139,6 +139,9 @@
 		<sheet>
 			<description>Divine Clemency also gives as many Temporary HP, Advantage on the next D20 Test, and ends Blinded, Deafened, Paralyzed, or Poisoned. [GHPG24]</description>
 		</sheet>
+		<app>
+			<also name="Cleanse Affliction" beside="Divine Clemency">The creature also gains Temporary Hit Points equal to the Hit Points restored, has Advantage on its next D20 Test within 1 minute, and is freed of Blinded, Deafened, Paralyzed or Poisoned (one).</also>
+		</app>
 	</element>
 
 	<element name="Protective Wings" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_SERAPH_PROTECTIVE_WINGS">
@@ -147,12 +150,16 @@
 		<description>
 			<p><b><i>Prerequisite.</i></b> Angelic Wings</p>
 			<p class="indent">While your Angelic Wings are out:</p>
-			<ul><li>When a weapon attack targets you or an ally within 5 feet, you can take a Reaction to give it Disadvantage. If it hits the ally, you take half the damage, rounded up, and the ally the rest.</li><li>You have Advantage on saves and checks to avoid or escape being Grappled.</li><li>Your Fly Speed increases by 10 feet.</li></ul>
+			<ul><li>When a weapon attack targets you or an ally within 5 feet, you can take a Reaction to give it Disadvantage. If it hits the ally, you take half the damage, rounded up, and the ally the rest.</li><li>You have Advantage on saves to avoid or end being Grappled. The same goes for checks to escape it.</li><li>Your Fly Speed increases by 10 feet.</li></ul>
 			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 168</i></p>
 		</description>
 		<sheet action="Reaction">
 			<description>With wings out: a weapon attack on you or an ally within 5 ft. has Disadvantage; share the damage if it hits the ally. +10 ft. Fly Speed. [GHPG24]</description>
 		</sheet>
+		<app>
+			<advantage on="checks" when="to avoid or escape being Grappled" />
+			<also name="Protective Wings" beside="Angelic Wings">Your Fly Speed is 10 feet higher.</also>
+		</app>
 	</element>
 
 	<element name="Bow of Celestial Judgement" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_SERAPH_BOW_OF_CELESTIAL_JUDGEMENT">
@@ -242,6 +249,10 @@
 		<sheet>
 			<description>On a 1 on a save, for 1 minute: 1d10 Psychic damage each turn, no healing or Temporary HP, Disadvantage on your first attack each round, and Advantage on the first save against your spells. [GHPG24]</description>
 		</sheet>
+		<app>
+			<switch name="Seraph Corruption" minutes="1" harmful="true">After a natural 1 on a save. You can’t regain Hit Points or have Temporary Hit Points, and your first attack each round has Disadvantage.</switch>
+			<also name="Seraph Corruption: each turn" dice="1d10" type="psychic">Damage to you at the start of each of your turns. It can’t be reduced.</also>
+		</app>
 	</element>
 
 	<element name="Stage 4" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_SERAPH_STAGE_4">
