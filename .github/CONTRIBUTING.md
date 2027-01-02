@@ -6,7 +6,7 @@ Please report problems here, not to Aurora Legacy or the Aurora character builde
 
 ## Reporting a problem
 
-Open an [issue](https://github.com/XplosiveP3nguin/DnD-Build-Content-Repo/issues) and say:
+Open an [issue](https://github.com/XplosiveP3nguin/DnD-Book-Content-Repo/issues) and say:
 
 - the book, and the name of the thing that's wrong
 - what the app shows

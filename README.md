@@ -1,4 +1,4 @@
-# DnD-Build-Content-Repo
+# DnD-Book-Content-Repo
 
 Rules content for our own D&D character app, which downloads it from here. This is an unofficial fan project for **personal use only**. It is **not for commercial use**: nothing here is sold, and nothing here may be used to make money.
 
@@ -44,11 +44,11 @@ These files are meant for use with books you already own. They are not a replace
 
 We claim no ownership of any of this material, and we grant no licence to it. This project is not affiliated with, endorsed by or sponsored by Wizards of the Coast, Blizzard Entertainment, Aurora Builder, Aurora Legacy or any other publisher.
 
-If you own the rights to something here and have a concern, please [open an issue](https://github.com/XplosiveP3nguin/DnD-Build-Content-Repo/issues) and we will look into it promptly.
+If you own the rights to something here and have a concern, please [open an issue](https://github.com/XplosiveP3nguin/DnD-Book-Content-Repo/issues) and we will look into it promptly.
 
 ## How the files are organised
 
 - `core`, `supplements`, `unearthed-arcana` and `collaborations` follow Aurora Legacy's layout.
-- The books we added are in `supplements`, one folder each: `adventures-in-faerun`, `arcana-unleashed`, `arcana-unleashed-deadfall`, `astarions-book-of-hungers`, `dnd-beyond-drops`, `eberron-forge-of-the-artificer`, `heroes-of-faerun`, `heroes-of-the-borderlands`, `lorwyn-first-light`, `netherils-fall`, `ravenloft-the-horror-within`, `welcome-to-the-hellfire-club` and `world-of-warcraft`. They need no index file, because the app downloads every `.xml` file in a book's folder when there is no index beside it.
+- The books we added are in `supplements`, one folder each: `adventure-atlas-the-mortuary`, `adventures-in-faerun`, `arcana-unleashed`, `arcana-unleashed-deadfall`, `astarions-book-of-hungers`, `dnd-beyond-drops`, `domains-of-delight`, `dragon-of-icespire-peak`, `eberron-forge-of-the-artificer`, `heroes-of-faerun`, `heroes-of-the-borderlands`, `hunt-for-the-thessalhydra`, `lorwyn-first-light`, `misplaced-monsters-volume-one`, `monstrous-compendium-4`, `mordenkainens-fiendish-folio`, `netherils-fall`, `ravenloft-the-horror-within`, `rick-and-morty-lost-dungeon-of-rickedness`, `thieves-gallery`, `wayfinders-guide-to-eberron`, `welcome-to-the-hellfire-club`, `world-of-warcraft`, `world-of-warcraft-deadmines` and `world-of-warcraft-icecrown-citadel`. They need no index file, because the app downloads every `.xml` file in a book's folder when there is no index beside it.
 - The playtest options we added are in `unearthed-arcana`, in the folders whose names start with `2025-` or `2026-`, and in `unpublished-playtest`. The other publishers' books are in `collaborations`. The app leaves both out of a character until you switch them on.
 - To bring in later changes from the baseline, merge the `master` branch of `https://github.com/AuroraLegacy/elements.git`. The files' download addresses point to this repository, so point any the merge brings in here too. The check in `.github/scripts` finds the ones that don't. It runs by itself only on a pull request, so run it by hand before pushing a merge.

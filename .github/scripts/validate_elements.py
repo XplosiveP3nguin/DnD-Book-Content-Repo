@@ -74,6 +74,19 @@ def get_changed_files(base_ref: str, repo_root: Path) -> list[str]:
     )
 
 
+def has_deleted_files(base_ref: str, repo_root: Path) -> bool:
+    """Whether a file an index may still list is gone, or has moved."""
+    output = run_git(
+        ["diff", "--name-only", "--no-renames", "--diff-filter=D", f"{base_ref}...HEAD"],
+        repo_root,
+    )
+    return any(is_elements_file(line.strip()) for line in output.splitlines())
+
+
+def get_index_files(repo_root: Path) -> list[str]:
+    return sorted(normalize_repo_path(line) for line in run_git(["ls-files", "*.index"], repo_root).splitlines())
+
+
 def get_file_status(base_ref: str, repo_root: Path, path: str) -> str:
     output = run_git(["diff", "--name-status", f"{base_ref}...HEAD", "--", path], repo_root)
     if not output.strip():
@@ -485,11 +498,13 @@ def main() -> int:
 
     try:
         changed_files = get_changed_files(args.base_ref, repo_root)
+        # An index that lists a deleted file didn't change itself, so look at all of them.
+        indexes = get_index_files(repo_root) if has_deleted_files(args.base_ref, repo_root) else []
     except subprocess.CalledProcessError as exc:
         print(exc.stderr or exc.stdout or str(exc), file=sys.stderr)
         return 2
 
-    if not changed_files:
+    if not changed_files and not indexes:
         print("No changed .index or .xml files to validate.")
         return 0
 
@@ -499,6 +514,8 @@ def main() -> int:
         repo_root,
         url_prefix,
     )
+
+    url_targets = sorted({*url_targets, *indexes})
 
     url_errors: dict[str, list[str]] = {}
     for path in url_targets:

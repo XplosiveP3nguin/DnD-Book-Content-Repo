@@ -3,7 +3,7 @@
 	<info>
 		<name>Monsters (Free Rules)</name>
 		<description>Stat blocks from the Monster Manual that are also in the free rules (SRD 5.1). This work includes material taken from the System Reference Document 5.1 (“SRD 5.1”) by Wizards of the Coast LLC, available at https://dnd.wizards.com/resources/systems-reference-document. The SRD 5.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.</description>
-		<update version="0.0.1">
+		<update version="0.0.2">
 			<file name="monsters-srd.xml" url="https://raw.githubusercontent.com/XplosiveP3nguin/DnD-Build-Content-Repo/master/core/monster-manual/dm/monsters-srd.xml" />
 		</update>
 	</info>
@@ -5924,7 +5924,7 @@
 			<ul class="unstyled">
 				<li><strong>Saving Throws</strong> Dex +4</li>
 				<li><strong>Damage Immunities</strong> poison, psychic</li>
-				<li><strong>Condition Immunities</strong> blinded, charmed, blinded, frightened, paralyzed, petrified, poisoned</li>
+				<li><strong>Condition Immunities</strong> blinded, charmed, deafened, frightened, paralyzed, petrified, poisoned</li>
 				<li><strong>Senses</strong> blindsight 60 ft. (blind beyond this radius), passive Perception 7</li>
 				<li><strong>Languages</strong> —</li>
 				<li style="margin-bottom:-1em"><strong>Challenge</strong> 1/4 (50 XP)</li>
@@ -5955,7 +5955,7 @@
 			<set name="charisma">1</set>
 			<set name="saves">Dex +4</set>
 			<set name="immunities">poison, psychic</set>
-			<set name="conditionImmunities">blinded, charmed, blinded, frightened, paralyzed, petrified, poisoned</set>
+			<set name="conditionImmunities">blinded, charmed, deafened, frightened, paralyzed, petrified, poisoned</set>
 			<set name="senses">blindsight 60 ft. (blind beyond this radius), passive Perception 7</set>
 			<set name="languages">—</set>
 			<set name="challenge">1/4</set>
@@ -11398,7 +11398,7 @@
 			<ul class="unstyled">
 				<li><strong>Damage Resistances</strong> acid</li>
 				<li><strong>Damage Immunities</strong> lightning, slashing</li>
-				<li><strong>Condition Immunities</strong> blinded, charmed, blinded, exhaustion, frightened, prone</li>
+				<li><strong>Condition Immunities</strong> blinded, charmed, deafened, exhaustion, frightened, prone</li>
 				<li><strong>Senses</strong> blindsight 60 ft. (blind beyond this radius), passive Perception 8</li>
 				<li><strong>Languages</strong> —</li>
 				<li style="margin-bottom:-1em"><strong>Challenge</strong> 2 (450 XP)</li>
@@ -11433,7 +11433,7 @@
 			<set name="charisma">1</set>
 			<set name="resistances">acid</set>
 			<set name="immunities">lightning, slashing</set>
-			<set name="conditionImmunities">blinded, charmed, blinded, exhaustion, frightened, prone</set>
+			<set name="conditionImmunities">blinded, charmed, deafened, exhaustion, frightened, prone</set>
 			<set name="senses">blindsight 60 ft. (blind beyond this radius), passive Perception 8</set>
 			<set name="languages">—</set>
 			<set name="challenge">2</set>
@@ -13132,7 +13132,7 @@
 			</table>
 			<ul class="unstyled">
 				<li><strong>Damage Immunities</strong> poison, psychic</li>
-				<li><strong>Condition Immunities</strong> blinded, charmed, blinded, frightened, paralyzed, petrified, poisoned</li>
+				<li><strong>Condition Immunities</strong> blinded, charmed, deafened, frightened, paralyzed, petrified, poisoned</li>
 				<li><strong>Senses</strong> blindsight 60 ft. (blind beyond this radius), passive Perception 6</li>
 				<li><strong>Languages</strong> —</li>
 				<li style="margin-bottom:-1em"><strong>Challenge</strong> 2 (450 XP)</li>
@@ -13163,7 +13163,7 @@
 			<set name="wisdom">3</set>
 			<set name="charisma">1</set>
 			<set name="immunities">poison, psychic</set>
-			<set name="conditionImmunities">blinded, charmed, blinded, frightened, paralyzed, petrified, poisoned</set>
+			<set name="conditionImmunities">blinded, charmed, deafened, frightened, paralyzed, petrified, poisoned</set>
 			<set name="senses">blindsight 60 ft. (blind beyond this radius), passive Perception 6</set>
 			<set name="languages">—</set>
 			<set name="challenge">2</set>
@@ -13710,7 +13710,7 @@
 				<li><strong>Skills</strong> Stealth +2</li>
 				<li><strong>Damage Resistances</strong> cold, fire</li>
 				<li><strong>Damage Immunities</strong> lightning</li>
-				<li><strong>Condition Immunities</strong> blinded, blinded, exhaustion</li>
+				<li><strong>Condition Immunities</strong> blinded, deafened, exhaustion</li>
 				<li><strong>Senses</strong> blindsight 60 ft. (blind beyond this radius), passive Perception 10</li>
 				<li><strong>Languages</strong> —</li>
 				<li style="margin-bottom:-1em"><strong>Challenge</strong> 5 (1,800 XP)</li>
@@ -13743,7 +13743,7 @@
 			<set name="skills">Stealth +2</set>
 			<set name="resistances">cold, fire</set>
 			<set name="immunities">lightning</set>
-			<set name="conditionImmunities">blinded, blinded, exhaustion</set>
+			<set name="conditionImmunities">blinded, deafened, exhaustion</set>
 			<set name="senses">blindsight 60 ft. (blind beyond this radius), passive Perception 10</set>
 			<set name="languages">—</set>
 			<set name="challenge">5</set>
@@ -13824,7 +13824,7 @@
 				<tr><td>1 (-5)</td><td>1 (-5)</td><td>10 (+0)</td><td>1 (-5)</td><td>3 (-4)</td><td>1 (-5)</td></tr>
 			</table>
 			<ul class="unstyled">
-				<li><strong>Condition Immunities</strong> blinded, blinded, frightened</li>
+				<li><strong>Condition Immunities</strong> blinded, deafened, frightened</li>
 				<li><strong>Senses</strong> blindsight 30 ft. (blind beyond this radius), passive Perception 6</li>
 				<li><strong>Languages</strong> —</li>
 				<li style="margin-bottom:-1em"><strong>Challenge</strong> 0 (10 XP)</li>
@@ -13852,7 +13852,7 @@
 			<set name="intelligence">1</set>
 			<set name="wisdom">3</set>
 			<set name="charisma">1</set>
-			<set name="conditionImmunities">blinded, blinded, frightened</set>
+			<set name="conditionImmunities">blinded, deafened, frightened</set>
 			<set name="senses">blindsight 30 ft. (blind beyond this radius), passive Perception 6</set>
 			<set name="languages">—</set>
 			<set name="challenge">0</set>
@@ -15876,7 +15876,7 @@
 				<tr><td>3 (-4)</td><td>1 (-5)</td><td>10 (+0)</td><td>1 (-5)</td><td>3 (-4)</td><td>1 (-5)</td></tr>
 			</table>
 			<ul class="unstyled">
-				<li><strong>Condition Immunities</strong> blinded, blinded, frightened</li>
+				<li><strong>Condition Immunities</strong> blinded, deafened, frightened</li>
 				<li><strong>Senses</strong> blindsight 30 ft. (blind beyond this radius), passive Perception 6</li>
 				<li><strong>Languages</strong> —</li>
 				<li style="margin-bottom:-1em"><strong>Challenge</strong> 1/4 (50 XP)</li>
@@ -15905,7 +15905,7 @@
 			<set name="intelligence">1</set>
 			<set name="wisdom">3</set>
 			<set name="charisma">1</set>
-			<set name="conditionImmunities">blinded, blinded, frightened</set>
+			<set name="conditionImmunities">blinded, deafened, frightened</set>
 			<set name="senses">blindsight 30 ft. (blind beyond this radius), passive Perception 6</set>
 			<set name="languages">—</set>
 			<set name="challenge">1/4</set>
