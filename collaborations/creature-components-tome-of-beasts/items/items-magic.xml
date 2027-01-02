@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Magic Items</name>
+		<description>Personal-use Aurora content for Creature Components: Tome of Beasts. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Lightning Arrow" type="Magic Item" source="Creature Components: Tome of Beasts" id="ID_CCTOB_MAGIC_ITEM_LIGHTNING_ARROW">
+		<description>
+			<p>An arrow of azza gremlin bone. It deals an extra 4d6 lightning damage, and the lightning leaps to each creature within 5 feet of the target that wears metal armor or holds a mostly metal weapon, dealing it 1d6.</p>
+			<p><i>Source: Creature Components: Tome of Beasts, p. 41</i></p>
+		</description>
+		<setters>
+			<set name="category">Magic Weapons</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="type" addition="Arrow">Weapon</set>
+			<set name="rarity">Rare</set>
+			<set name="stackable">true</set>
+		</setters>
+	</element>
+
+	<element name="Wing Blade" type="Magic Item" source="Creature Components: Tome of Beasts" id="ID_CCTOB_MAGIC_ITEM_WING_BLADE">
+		<description>
+			<p>You have a +1 bonus to attack and damage rolls with this blade of metallic eala feathers.</p>
+			<p class="indent">As a bonus action, you can change its metal. Every blade can be steel or silver, and some cold iron or adamantine. As part of the same bonus action, or as its own, you can set it alight with orange flame or put it out. It then sheds bright light for 20 feet and dim light for 20 more, and deals an extra 1d6 fire damage, until you sheathe or drop it.</p>
+			<p><i>Source: Creature Components: Tome of Beasts, p. 41</i></p>
+		</description>
+		<sheet action="Bonus Action">
+			<description>Change its metal (steel, silver, perhaps more) and light it: +1d6 fire damage, bright light 20 ft. [CCTOB]</description>
+		</sheet>
+		<setters>
+			<set name="category">Magic Weapons</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="weapon">Longsword</set>
+			<set name="type" addition="Longsword">Weapon</set>
+			<set name="attunement">true</set>
+			<set name="rarity">Rare</set>
+			<set name="enhancement">1</set>
+		</setters>
+	</element>
+
+	<element name="Spire Dart" type="Magic Item" source="Creature Components: Tome of Beasts" id="ID_CCTOB_MAGIC_ITEM_SPIRE_DART">
+		<description>
+			<p>It deals an extra 1d10 lightning damage. Each creature within 5 feet of the target must succeed on a DC 15 Dexterity save, with disadvantage in metal armor, or take 1d6 lightning damage.</p>
+			<p><i>Source: Creature Components: Tome of Beasts, p. 41</i></p>
+		</description>
+		<sheet>
+			<description>+1d10 lightning damage. Creatures within 5 ft. of the target: DC 15 Dexterity save (disadvantage in metal armor) or 1d6 lightning. [CCTOB]</description>
+		</sheet>
+		<setters>
+			<set name="category">Magic Weapons</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="weapon">Dart</set>
+			<set name="type" addition="Dart">Weapon</set>
+			<set name="rarity">Rare</set>
+		</setters>
+	</element>
+
+	<element name="Ghostwalk Leather" type="Magic Item" source="Creature Components: Tome of Beasts" id="ID_CCTOB_MAGIC_ITEM_GHOSTWALK_LEATHER">
+		<description>
+			<p>You have a +2 bonus to AC, and resistance to acid, cold, fire, or lightning damage (chosen when it is made). Perception checks to see you have disadvantage.</p>
+			<p class="indent">Once until the next dawn, you can cast <i>greater invisibility</i> with no concentration, and end it at will.</p>
+			<p><i>Source: Creature Components: Tome of Beasts, p. 42</i></p>
+		</description>
+		<sheet usage="1/Dawn">
+			<description>Cast Greater Invisibility without concentration. Resistance to one of acid, cold, fire, or lightning. Perception checks to see you have disadvantage. [CCTOB]</description>
+		</sheet>
+		<setters>
+			<set name="category">Magic Armor</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">body</set>
+			<set name="armor">Leather Armor</set>
+			<set name="type" addition="Leather Armor">Armor</set>
+			<set name="attunement">true</set>
+			<set name="rarity">Legendary</set>
+			<set name="enhancement">2</set>
+		</setters>
+		<rules>
+			<stat name="ac:misc" value="2" />
+		</rules>
+	</element>
+
+	<element name="Bota Pouch" type="Magic Item" source="Creature Components: Tome of Beasts" id="ID_CCTOB_MAGIC_ITEM_BOTA_POUCH">
+		<description>
+			<p>This waterskin holds half a gallon of any liquid, potions and acid included, which pours out at a command word. Ornate ones hold up to six liquids, each with its own word. A DC 15 Perception check finds the words hidden in the stitching. You can’t tell what is inside without pouring it.</p>
+			<p><i>Source: Creature Components: Tome of Beasts, p. 42</i></p>
+		</description>
+		<sheet>
+			<description>Holds half a gallon of one liquid (or up to six, each with its own command word). [CCTOB]</description>
+		</sheet>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">misc</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+		</setters>
+	</element>
+
+	<element name="Red Boots of the Fey" type="Magic Item" source="Creature Components: Tome of Beasts" id="ID_CCTOB_MAGIC_ITEM_RED_BOOTS_OF_THE_FEY">
+		<description>
+			<p>The boots have 3 charges, all regained daily at dawn. As an action, you can expend 1 to stomp. Each creature within 10 feet must succeed on a DC 14 Strength save or fall prone. A creature in the earth makes a Constitution save instead, taking 4d6 thunder damage, or half on a success.</p>
+			<p><i>Source: Creature Components: Tome of Beasts, p. 43</i></p>
+		</description>
+		<sheet action="Action">
+			<description>Creatures within 10 ft.: DC 14 Strength save or prone. Those underground: Constitution save, 4d6 thunder, half on a success. [CCTOB]</description>
+		</sheet>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">feet</set>
+			<set name="type">Wondrous Item</set>
+			<set name="attunement">true</set>
+			<set name="rarity">Rare</set>
+			<set name="charges">3</set>
+		</setters>
+	</element>
+
+	<element name="Shadhavar Flute" type="Magic Item" source="Creature Components: Tome of Beasts" id="ID_CCTOB_MAGIC_ITEM_SHADHAVAR_FLUTE">
+		<description>
+			<p>When a bard uses the flute to inspire an ally, the Bardic Inspiration die is one size larger.</p>
+			<p class="indent">As an action, a creature you can see must succeed on a DC 14 Wisdom save or be charmed for 1d4 rounds, incapacitated with a speed of 0.</p>
+			<p><i>Source: Creature Components: Tome of Beasts, p. 43</i></p>
+		</description>
+		<sheet action="Action">
+			<description>A creature you see: DC 14 Wisdom save or charmed, incapacitated, and speed 0 for 1d4 rounds. Your Bardic Inspiration die is one size larger. [CCTOB]</description>
+		</sheet>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">onehand</set>
+			<set name="type">Wondrous Item</set>
+			<set name="attunement">true</set>
+			<set name="rarity">Rare</set>
+		</setters>
+	</element>
+
+	<element name="Lenses of the Lynx" type="Magic Item" source="Creature Components: Tome of Beasts" id="ID_CCTOB_MAGIC_ITEM_LENSES_OF_THE_LYNX">
+		<description>
+			<p>You can see clearly through areas lightly or heavily obscured by fog, mist, or spells such as <i>fog cloud</i>.</p>
+			<p><i>Source: Creature Components: Tome of Beasts, p. 43</i></p>
+		</description>
+		<sheet>
+			<description>See clearly through fog, mist, and spells such as Fog Cloud. [CCTOB]</description>
+		</sheet>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">head</set>
+			<set name="type">Wondrous Item</set>
+			<set name="attunement">true</set>
+			<set name="rarity">Rare</set>
+		</setters>
+	</element>
+</elements>

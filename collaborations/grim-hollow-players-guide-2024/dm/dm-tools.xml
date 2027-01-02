@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Game Master’s Tools</name>
+		<description>Shadowsteel curse and transformation rules from Grim Hollow: The Player’s Guide (2024 Rules).</description>
+		<update version="0.0.1">
+			<file name="dm-tools.xml" url="https://raw.githubusercontent.com/XplosiveP3nguin/DnD-Build-Content-Repo/master/collaborations/grim-hollow-players-guide-2024/dm/dm-tools.xml" />
+		</update>
+	</info>
+
+	<element name="Shadowsteel Curses" type="Rule" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RULE_SHADOWSTEEL_CURSES">
+		<supports>DM Rule, Curse</supports>
+		<description>
+			<p>Casting one needs the Shadowsteel Adept feat, a spell slot of the curse’s level, and a Shadowsteel Focus. The caster must have spent at least 1 minute within 60 feet of the target. After that, the curse works from anywhere on the same plane. A Celestial or Fiend within 1 mile senses the casting.</p>
+			<p><b>Cost.</b> The caster gains 1 Exhaustion level per casting and loses 1 Hit Die, to a minimum of 0, for each active curse. The die returns when the curse is cured or culminates.</p>
+			<p><b>Spontaneous curses.</b> Without the feat, slot, or focus, one can arise from the dying breath of a betrayed lover, breaking a vow sworn in a powerful being’s name, betraying a Celestial, Fey, Fiend, or Undead of CR 8+, slaying a powerful figure corrupted by the Aether Kindred, or corrupting a person or place of great natural beauty.</p>
+			<table><thead><tr><td>Modifier</td><td>Effect on the save</td></tr></thead><tr><td>Special components</td><td>Disadvantage</td></tr><tr><td>Animosity: the target has wronged the caster</td><td>–2</td></tr><tr><td>Proximity: the caster can see the target</td><td>–2</td></tr><tr><td>Quick cast: the casting time is an action</td><td>Advantage</td></tr></table>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 207</i></p>
+		</description>
+	</element>
+
+	<element name="Shadowsteel Curse Progression" type="Rule" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RULE_SHADOWSTEEL_CURSE_PROGRESSION">
+		<supports>DM Rule, Curse</supports>
+		<description>
+			<p><b>Saving throw and initial effect.</b> A success still hurts. After a failure, the curse lies dormant until its triggering event. The target doesn’t know it is cursed unless the curse says so.</p>
+			<p><b>Escalation Check.</b> From Stage 1, the target rolls a d20 daily at dawn. The DC is the number of checks made for this stage, starting at 1, and the roll must be higher. On a failure, the curse moves to the next stage and the DC resets to 1. Effects are cumulative, and the later stage wins where they conflict.</p>
+			<p><b>Culmination.</b> A failure at Stage 3 ends the earlier effects and turns the target into the curse’s creature, an NPC. Only <i>Wish</i> or similar magic undoes it.</p>
+			<table><thead><tr><td>Stage</td><td>Cure</td></tr></thead><tr><td>1</td><td>1 casting of <i>Remove Curse</i> or <i>Greater Restoration</i> and 1 cure component</td></tr><tr><td>2</td><td>2 castings at once, by different casters, and 2 components</td></tr><tr><td>3</td><td>3 castings at once, by different casters, and 3 components</td></tr><tr><td>Culmination</td><td><i>Wish</i> or similar</td></tr></table>
+			<p><b>Cure components,</b> used up in the casting: a hag’s promise potion; hair of someone lost but not found; a raven killed, resurrected, and killed again; the highest pinecone of a forest; a clock that runs backward; a pearl touched by death; a book never read; a rose grown in darkness; or a life willingly given.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 209</i></p>
+		</description>
+	</element>
+
+	<element name="Transformation Stages" type="Rule" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RULE_TRANSFORMATION_STAGES">
+		<supports>DM Rule, Reward</supports>
+		<description>
+			<p>The GM and the whole table should agree before a character begins a transformation. Each has its own entry: equip its item on the character and choose the stage. Move to the next stage at a milestone in the story, using character level as a guide.</p>
+			<table><thead><tr><td>Character Level</td><td>Stage</td></tr></thead><tr><td>1–4</td><td>1</td></tr><tr><td>5–10</td><td>2</td></tr><tr><td>11–16</td><td>3</td></tr><tr><td>17–20</td><td>4</td></tr></table>
+			<p><b>Milestones for any transformation:</b> an exceptionally evil or good act, completing an ancient ritual, obtaining a powerful artifact, being cursed by a dark agent, being exalted by a patron or god, a pact with a powerful fey, or finding a place infused with great power.</p>
+			<p><b>Removal.</b> From Stage 1, most need <i>Wish</i> or similar magic. A Seraph can give up its power at any time, a Hag’s change can be reversed by a fey-led ritual in its first two stages, a Fiend must also perform a deed of great atonement, and a Lich’s can’t be undone.</p>
+			<p><b>Other characters</b> always choose how they react to a transformed companion, even where a flaw makes creatures Hostile.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 133</i></p>
+		</description>
+	</element>
+</elements>

@@ -1,0 +1,2223 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Magic Items</name>
+		<description>Personal-use Aurora content for Grim Hollow: The Campaign Guide (2025). Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Adder Stone" type="Magic Item" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_MAGIC_ITEM_ADDER_STONE">
+		<description>
+			<p>While you carry this stone, the first time you would be Paralyzed, it shatters and removes the condition.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 257</i></p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Rare</set>
+			<set name="cost" currency="gp">4000</set>
+		</setters>
+	</element>
+
+	<element name="Arcane Oil" type="Magic Item" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_MAGIC_ITEM_ARCANE_OIL">
+		<description>
+			<p>As a Bonus Action, you coat one weapon or up to 20 pieces of ammunition for 1 minute. Nonmagical ones gain +2 to attack and damage rolls. Magic ones instead ignore the hraptnon’s Immunity to magical weapons.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 257</i></p>
+		</description>
+		<sheet action="Bonus Action">
+			<description>Coat a weapon or 20 ammunition for 1 minute: +2 to attack and damage if nonmagical. [GHCG25]</description>
+		</sheet>
+		<setters>
+			<set name="category">Potions</set>
+			<set name="type">Potion</set>
+			<set name="rarity">Rare</set>
+			<set name="cost" currency="gp">4000</set>
+			<set name="stackable">true</set>
+		</setters>
+	</element>
+
+	<element name="Aether Blood" type="Magic Item" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_MAGIC_ITEM_AETHER_BLOOD">
+		<description>
+			<p>For 1 minute, your spell save DCs increase by 1, and a spell that can be cast at a higher level counts as 1 level higher.</p>
+			<p class="indent">You can safely use it a number of times equal to your Constitution modifier (minimum of 1). After that, you are addicted: you have Disadvantage on Strength and Constitution checks and saves, and attack rolls against you have Advantage. Another dose stops this until you finish a Long Rest. Addiction ends with <i>Greater Restoration</i> or 30 days without it. Each such dose also needs a DC 10 Charisma save, or your Speed is 20 feet lower for 1 minute.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 257</i></p>
+		</description>
+		<setters>
+			<set name="category">Potions</set>
+			<set name="type">Potion</set>
+			<set name="rarity">Rare</set>
+			<set name="cost" currency="gp">4000</set>
+			<set name="stackable">true</set>
+		</setters>
+	</element>
+
+	<element name="Arc Rifle" type="Magic Item" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_MAGIC_ITEM_ARC_RIFLE">
+		<description>
+			<p>It has 4 charges and regains 1d4 daily at dawn. As a Magic action, you can expend 1 to fire lightning in a 60-foot-long, 5-foot-wide Line. Each creature in it makes a DC 15 Dexterity save, taking 4d6 Lightning damage, or half on a success. If you expend the last charge, roll 1d20. On a 1, the rifle is ruined.</p>
+			<p class="indent">It is illegal in most of Etharis.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 257</i></p>
+		</description>
+		<sheet action="Action">
+			<description>60-ft. Line: DC 15 Dex save, 4d6 Lightning, half on a success. Regains 1d4 charges at dawn. [GHCG25]</description>
+		</sheet>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Very Rare</set>
+			<set name="cost" currency="gp">40000</set>
+			<set name="slot">twohand</set>
+			<set name="charges">4</set>
+		</setters>
+	</element>
+
+	<element name="Amulet of Curse Suppression" type="Magic Item" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_MAGIC_ITEM_AMULET_OF_CURSE_SUPPRESSION">
+		<description>
+			<p>While you are attuned to it, curses on you have no effect, as if removed by <i>Remove Curse</i>. They return in full when you remove it or end the Attunement.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 257</i></p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Very Rare</set>
+			<set name="attunement">true</set>
+			<set name="cost" currency="gp">40000</set>
+			<set name="slot">neck</set>
+		</setters>
+	</element>
+
+	<element name="Angelskin Armor" type="Magic Item" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_MAGIC_ITEM_ANGELSKIN_ARMOR">
+		<description>
+			<p>You have Resistance to Bludgeoning, Piercing, and Slashing damage. Any Celestial that sees this armor turns Hostile, and any Fiend wants it at any cost.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 257</i></p>
+		</description>
+		<setters>
+			<set name="category">Magic Armor</set>
+			<set name="type" addition="Leather Armor">Armor</set>
+			<set name="armor">Leather Armor</set>
+			<set name="rarity">Legendary</set>
+			<set name="attunement">true</set>
+			<set name="cost" currency="gp">200000</set>
+			<set name="slot">body</set>
+		</setters>
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_BLUDGEONING" />
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_PIERCING" />
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_SLASHING" />
+		</rules>
+	</element>
+
+	<element name="Ardor" type="Magic Item" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_MAGIC_ITEM_ARDOR">
+		<description>
+			<p>You have a +3 bonus to attack and damage rolls with this weapon. It deals an extra 2d10 Necrotic damage.</p>
+			<p class="indent">While holding it, you are immune to the Charmed, Frightened, Paralyzed, and Stunned conditions.</p>
+			<p class="indent"><b><i>Pursuit.</i></b> As a Bonus Action, you toss it to hover in your space. Then, as a Bonus Action, you can fly it up to 50 feet to a spot within 50 feet of you, and either grasp it if it is in reach or have it attack a creature within 5 feet of it, with your attack roll and ability modifier. It stops hovering if you grasp it, are more than 50 feet away, or die.</p>
+			<p class="indent"><b><i>Spells.</i></b> While it is on your person, you can take a Magic action to cast <i>Bane</i>, <i>Bestow Curse</i>, or <i>Incendiary Cloud</i> (save DC 18), each once until the next dawn.</p>
+			<p class="indent"><b><i>Destroying It.</i></b> Only a creature wielding Zeal can damage it. It has AC 21 and 300 Hit Points.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 258</i></p>
+		</description>
+		<sheet action="Bonus Action">
+			<description>Toss it to hover, then fly it 50 ft. and attack. It deals +2d10 Necrotic damage. [GHCG25]</description>
+		</sheet>
+		<setters>
+			<set name="category">Magic Weapons</set>
+			<set name="type" addition="Battleaxe">Weapon</set>
+			<set name="weapon">Battleaxe</set>
+			<set name="rarity">Artifact</set>
+			<set name="attunement">true</set>
+			<set name="enhancement">3</set>
+		</setters>
+	</element>
+
+	<element name="Zeal" type="Magic Item" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_MAGIC_ITEM_ZEAL">
+		<description>
+			<p>You have a +3 bonus to attack and damage rolls with this weapon. It deals an extra 2d10 Radiant damage.</p>
+			<p class="indent">While holding it, you are immune to the Charmed, Frightened, Paralyzed, and Stunned conditions.</p>
+			<p class="indent"><b><i>Pursuit.</i></b> As a Bonus Action, you toss it to hover in your space. Then, as a Bonus Action, you can fly it up to 50 feet to a spot within 50 feet of you, and either grasp it if it is in reach or have it attack a creature within 5 feet of it, with your attack roll and ability modifier. It stops hovering if you grasp it, are more than 50 feet away, or die.</p>
+			<p class="indent"><b><i>Spells.</i></b> While it is on your person, you can take a Magic action to cast <i>Beacon of Hope</i>, <i>Earthquake</i>, or <i>Heroism</i> (save DC 18), each once until the next dawn.</p>
+			<p class="indent"><b><i>Destroying It.</i></b> Only a creature wielding Ardor can damage it. It has AC 21 and 300 Hit Points.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 273</i></p>
+		</description>
+		<sheet action="Bonus Action">
+			<description>Toss it to hover, then fly it 50 ft. and attack. It deals +2d10 Radiant damage. [GHCG25]</description>
+		</sheet>
+		<setters>
+			<set name="category">Magic Weapons</set>
+			<set name="type" addition="Warhammer">Weapon</set>
+			<set name="weapon">Warhammer</set>
+			<set name="rarity">Artifact</set>
+			<set name="attunement">true</set>
+			<set name="enhancement">3</set>
+		</setters>
+	</element>
+
+	<element name="Armor of Zombie Flesh" type="Magic Item" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_MAGIC_ITEM_ARMOR_OF_ZOMBIE_FLESH">
+		<description>
+			<p>Your AC is 14 plus your Dexterity modifier. When you take Necrotic damage, you can take a Reaction to halve it, rounded down.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 258</i></p>
+		</description>
+		<sheet action="Reaction">
+			<description>Halve Necrotic damage you take. [GHCG25]</description>
+		</sheet>
+		<setters>
+			<set name="category">Magic Armor</set>
+			<set name="type" addition="Hide Armor">Armor</set>
+			<set name="armor">Hide Armor</set>
+			<set name="rarity">Rare</set>
+			<set name="attunement">true</set>
+			<set name="cost" currency="gp">4000</set>
+			<set name="slot">body</set>
+		</setters>
+		<rules>
+			<stat name="ac:armor of zombie flesh" value="14" bonus="base" />
+			<stat name="ac:armor of zombie flesh" value="dexterity:modifier" bonus="primary ability" />
+			<stat name="ac:calculation" value="ac:armor of zombie flesh" bonus="calculation" alt="Armor of Zombie Flesh" />
+		</rules>
+	</element>
+
+	<element name="Banshee Box" type="Magic Item" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_MAGIC_ITEM_BANSHEE_BOX">
+		<description>
+			<p>After holding this music box for 1 minute, you can take a Magic action to give it a sound or phrase of up to 1 minute, audible within 5, 30, or 120 feet. It loops while the box is open. The box closes if you go more than 300 feet away.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 258</i></p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Common</set>
+			<set name="cost" currency="gp">100</set>
+		</setters>
+	</element>
+
+	<element name="Blessed Reliquary" type="Magic Item" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_MAGIC_ITEM_BLESSED_RELIQUARY">
+		<description>
+			<ul><li>You have Advantage on saves caused by Undead.</li><li>You can use each of your Channel Divinity features one more time.</li><li>Once per Long Rest when you use Turn Undead, the targets have Disadvantage on their saves.</li></ul>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 258</i></p>
+		</description>
+		<sheet usage="1/Long Rest">
+			<description>Turn Undead: targets have Disadvantage. Advantage on saves caused by Undead. [GHCG25]</description>
+		</sheet>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Rare</set>
+			<set name="attunement">true</set>
+			<set name="cost" currency="gp">4000</set>
+		</setters>
+	</element>
+
+	<element name="Bliss" type="Magic Item" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_MAGIC_ITEM_BLISS">
+		<description>
+			<p>A Humanoid that eats this pellet has these effects for 1d4 hours:</p>
+			<ul><li>Immunity to the Frightened condition.</li><li>3d10 Temporary Hit Points.</li><li>Speed reduced by 15 feet.</li><li>Disadvantage on D20 Tests.</li><li>Creatures have Advantage on saves it causes.</li></ul>
+			<p class="indent">Then it must succeed on a DC 15 Constitution save or gain 1 Exhaustion level.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 258</i></p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+			<set name="cost" currency="gp">400</set>
+			<set name="stackable">true</set>
+		</setters>
+	</element>
+
+	<element name="Blood Capsule" type="Magic Item" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_MAGIC_ITEM_BLOOD_CAPSULE">
+		<description>
+			<p>Humanoid blood kept in this flask stays fresh for a year. It holds enough to sustain a vampire for one day.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 258</i></p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Common</set>
+			<set name="cost" currency="gp">100</set>
+		</setters>
+	</element>
+
+	<element name="Bow of Four" type="Magic Item" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_MAGIC_ITEM_BOW_OF_FOUR">
+		<description>
+			<p>As a Bonus Action while holding this bow, you summon a magic arrow, which lasts 1 minute. You can fire it with the Attack action. It deals only the damage listed. If you can fire more than one arrow, the others are normal.</p>
+			<ul><li><b><i>Air.</i></b> 4d8 Lightning</li><li><b><i>Earth.</i></b> 4d8 Bludgeoning</li><li><b><i>Fire.</i></b> 4d8 Fire</li><li><b><i>Water.</i></b> 4d8 Cold</li></ul>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 260</i></p>
+		</description>
+		<sheet action="Bonus Action">
+			<description>Summon an elemental arrow: 4d8 Lightning, Bludgeoning, Fire, or Cold damage on a hit. [GHCG25]</description>
+		</sheet>
+		<setters>
+			<set name="category">Magic Weapons</set>
+			<set name="type" addition="Longbow">Weapon</set>
+			<set name="weapon">Longbow</set>
+			<set name="rarity">Very Rare</set>
+			<set name="attunement">true</set>
+			<set name="cost" currency="gp">40000</set>
+		</setters>
+	</element>
+
+	<element name="Brazen Armor" type="Magic Item" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_MAGIC_ITEM_BRAZEN_ARMOR">
+		<description>
+			<p>You have a +1 bonus to AC and Resistance to Fire and Radiant damage.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 260</i></p>
+		</description>
+		<setters>
+			<set name="category">Magic Armor</set>
+			<set name="type" addition="Plate Armor">Armor</set>
+			<set name="armor">Plate Armor</set>
+			<set name="rarity">Very Rare</set>
+			<set name="attunement">true</set>
+			<set name="enhancement">1</set>
+			<set name="cost" currency="gp">40000</set>
+			<set name="slot">body</set>
+		</setters>
+		<rules>
+			<stat name="ac:misc" value="1" />
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_FIRE" />
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_RADIANT" />
+		</rules>
+	</element>
+
+	<element name="Cap of Bravery" type="Magic Item" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_MAGIC_ITEM_CAP_OF_BRAVERY">
+		<description>
+			<p>You and allies in a 30-foot Emanation have Advantage on saves to avoid or end effects that include the Frightened condition.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 260</i></p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+			<set name="cost" currency="gp">400</set>
+			<set name="slot">head</set>
+		</setters>
+	</element>
+
+	<element name="Carvaloth Scale Armor" type="Magic Item" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_MAGIC_ITEM_CARVALOTH_SCALE_ARMOR">
+		<description>
+			<p>Perception checks to see you have Disadvantage, and you have Advantage on Stealth checks.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 260</i></p>
+		</description>
+		<sheet>
+			<description>Advantage on Stealth checks. Perception checks to see you have Disadvantage. [GHCG25]</description>
+		</sheet>
+		<setters>
+			<set name="category">Magic Armor</set>
+			<set name="type" addition="Scale Mail">Armor</set>
+			<set name="armor">Scale Mail</set>
+			<set name="rarity">Uncommon</set>
+			<set name="cost" currency="gp">400</set>
+			<set name="slot">body</set>
+		</setters>
+	</element>
+
+	<element name="Caustic Rapier" type="Magic Item" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_MAGIC_ITEM_CAUSTIC_RAPIER">
+		<description>
+			<p>You have a +2 bonus to attack and damage rolls with this weapon. On a 19 or 20, the attack deals an extra 7 (2d6) Acid damage. You are immune to Acid damage while wielding it.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 260</i></p>
+		</description>
+		<sheet>
+			<description>On a 19–20: +2d6 Acid damage. Immune to Acid damage. [GHCG25]</description>
+		</sheet>
+		<setters>
+			<set name="category">Magic Weapons</set>
+			<set name="type" addition="Rapier">Weapon</set>
+			<set name="weapon">Rapier</set>
+			<set name="rarity">Rare</set>
+			<set name="attunement">true</set>
+			<set name="enhancement">2</set>
+			<set name="cost" currency="gp">4000</set>
+		</setters>
+	</element>
+
+	<element name="Cinder Coat" type="Magic Item" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_MAGIC_ITEM_CINDER_COAT">
+		<description>
+			<p>You have a +2 bonus to AC. The coat has 3 charges and regains 1d3 daily at dawn. When you hit a creature below its Hit Point maximum with a melee attack, you can expend 1 to deal an extra 1d10 Fire damage.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 260</i></p>
+		</description>
+		<sheet>
+			<description>Melee hit on a wounded creature: +1d10 Fire damage. Regains 1d3 at dawn. [GHCG25]</description>
+		</sheet>
+		<setters>
+			<set name="category">Magic Armor</set>
+			<set name="type" addition="Leather Armor">Armor</set>
+			<set name="armor">Leather Armor</set>
+			<set name="rarity">Very Rare</set>
+			<set name="attunement">true</set>
+			<set name="enhancement">2</set>
+			<set name="cost" currency="gp">40000</set>
+			<set name="slot">body</set>
+			<set name="charges">3</set>
+		</setters>
+		<rules>
+			<stat name="ac:misc" value="2" />
+		</rules>
+	</element>
+
+	<element name="Cloak of the Listener" type="Magic Item" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_MAGIC_ITEM_CLOAK_OF_THE_LISTENER">
+		<description>
+			<p>As a Magic action, you create one of these effects, each once until the next dawn:</p>
+			<ul><li><b><i>Ooze.</i></b> A 10-foot square of wax within 30 feet lasts 1 minute. A creature that enters it or starts its turn there must succeed on a DC 15 Dexterity save or be Grappled (escape DC 15).</li><li><b><i>Hide.</i></b> For 1 minute, you are Blinded but have Blindsight 120 feet, and hear all speech within 120 feet through any obstruction.</li></ul>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 260</i></p>
+		</description>
+		<sheet action="Action">
+			<description>Ooze (DC 15 Dex save or Grappled) or Hide (Blinded, Blindsight 120 ft.), each once until dawn. [GHCG25]</description>
+		</sheet>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Rare</set>
+			<set name="cost" currency="gp">4000</set>
+			<set name="slot">cloak</set>
+		</setters>
+	</element>
+
+	<element name="Cloak of the Mausgeist" type="Magic Item" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_MAGIC_ITEM_CLOAK_OF_THE_MAUSGEIST">
+		<description>
+			<ul><li>You have Advantage on Perception checks that rely on hearing.</li><li>You have Advantage on saves against spells and other magical effects.</li><li>As a Magic action, you can cast <i>Charm Person</i> (save DC 13) once until the next dawn.</li></ul>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 260</i></p>
+		</description>
+		<sheet action="Action" usage="1/Dawn">
+			<description>Cast Charm Person (DC 13). Advantage on saves against magic and on Perception by hearing. [GHCG25]</description>
+		</sheet>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Very Rare</set>
+			<set name="attunement">true</set>
+			<set name="cost" currency="gp">40000</set>
+			<set name="slot">cloak</set>
+		</setters>
+	</element>
+
+	<element name="Cloak of the Stygian Bat" type="Magic Item" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_MAGIC_ITEM_CLOAK_OF_THE_STYGIAN_BAT">
+		<description>
+			<p>You have Advantage on Perception checks that rely on hearing. As a Magic action once until the next dawn, you gain a Fly Speed of 30 feet and Blindsight 120 feet for 1 minute, with Advantage on Dexterity saves while in the air.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 261</i></p>
+		</description>
+		<sheet action="Action" usage="1/Dawn">
+			<description>For 1 minute: Fly 30 ft., Blindsight 120 ft., and Advantage on Dex saves while in the air. [GHCG25]</description>
+		</sheet>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Rare</set>
+			<set name="attunement">true</set>
+			<set name="cost" currency="gp">4000</set>
+			<set name="slot">cloak</set>
+		</setters>
+	</element>
+
+	<element name="Cloak of Therianthropy" type="Magic Item" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_MAGIC_ITEM_CLOAK_OF_THERIANTHROPY">
+		<description>
+			<p>You have Advantage on Athletics checks. As a Magic action once until the next dawn, you become a wolf, eagle, or seal for up to 1 hour, as <i>Polymorph</i>. You can end it as a Bonus Action.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 261</i></p>
+		</description>
+		<sheet action="Action" usage="1/Dawn">
+			<description>Become a wolf, eagle, or seal for up to 1 hour. Advantage on Athletics. [GHCG25]</description>
+		</sheet>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Rare</set>
+			<set name="attunement">true</set>
+			<set name="cost" currency="gp">4000</set>
+			<set name="slot">cloak</set>
+		</setters>
+	</element>
+
+	<element name="Coat of Lies" type="Magic Item" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_MAGIC_ITEM_COAT_OF_LIES">
+		<description>
+			<p>You have a +1 bonus to AC and Advantage on Deception checks. The coat has 3 charges, all regained at dawn. As a Bonus Action, you can expend 1 so that your next spell before the start of your next turn needs no Verbal or Somatic components.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 261</i></p>
+		</description>
+		<sheet action="Bonus Action">
+			<description>Your next spell needs no Verbal or Somatic components. Advantage on Deception. [GHCG25]</description>
+		</sheet>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Rare</set>
+			<set name="attunement" addition="by a Spellcaster">true</set>
+			<set name="cost" currency="gp">4000</set>
+			<set name="slot">cloak</set>
+			<set name="charges">3</set>
+		</setters>
+		<rules>
+			<stat name="ac:misc" value="1" />
+		</rules>
+	</element>
+
+	<element name="Coin of War and Fear" type="Magic Item" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_MAGIC_ITEM_COIN_OF_WAR_AND_FEAR">
+		<description>
+			<p>As a Magic action, you flip the coin and roll a d6 for a 1-minute boon. If you get the same boon again before the next dawn, you take 3d6 damage instead (Radiant for Empyreus, Necrotic for Beleth).</p>
+			<ul><li><b><i>Even: Empyreus.</i></b> +2 to AC, and 1d4 to your first attack roll each turn.</li><li><b><i>Odd: Beleth.</i></b> An enemy that ends its turn in a 10-foot Emanation must succeed on a DC 14 Wisdom save or be Frightened until the end of its next turn. Your weapon attacks deal an extra 1d6 Psychic damage to Frightened creatures.</li></ul>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 261</i></p>
+		</description>
+		<sheet action="Action">
+			<description>Flip (d6), 1 minute. Even: +2 AC and +1d4 to your first attack each turn. Odd: 10-ft. fear aura (DC 14 Wis) and +1d6 Psychic against Frightened creatures. [GHCG25]</description>
+		</sheet>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Rare</set>
+			<set name="attunement">true</set>
+			<set name="cost" currency="gp">4000</set>
+		</setters>
+	</element>
+
+	<element name="Coldrazor" type="Magic Item" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_MAGIC_ITEM_COLDRAZOR">
+		<description>
+			<p>You have a +3 bonus to attack and damage rolls with this weapon, and it deals an extra 14 (4d6) Cold damage. If one attack deals more than 20 Cold damage, the target must succeed on a DC 15 Constitution save or be Stunned until the end of its next turn. It returns to your hand after a ranged attack.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 261</i></p>
+		</description>
+		<sheet>
+			<description>+4d6 Cold damage. Over 20 Cold damage: DC 15 Con save or Stunned. Returns when thrown. [GHCG25]</description>
+		</sheet>
+		<setters>
+			<set name="category">Magic Weapons</set>
+			<set name="type" addition="Handaxe">Weapon</set>
+			<set name="weapon">Handaxe</set>
+			<set name="rarity">Legendary</set>
+			<set name="attunement">true</set>
+			<set name="enhancement">3</set>
+			<set name="cost" currency="gp">200000</set>
+		</setters>
+	</element>
+
+	<element name="Collar of the Undead" type="Magic Item" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_MAGIC_ITEM_COLLAR_OF_THE_UNDEAD">
+		<description>
+			<p>As a Magic action, you put the collar on a Large or smaller Humanoid dead for no more than 10 days. It returns to life with 1 Hit Point and its own statistics, but is Undead and doesn’t eat, sleep, or breathe.</p>
+			<p class="indent">As a Bonus Action, you can command it within 60 feet. Without orders, it Dodges and avoids harm. Its Hit Point maximum drops by 1d4 each dawn. At 0 Hit Points or a maximum of 0, it turns to dust. Removing the collar reduces it to 0 Hit Points.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 261</i></p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Very Rare</set>
+			<set name="cost" currency="gp">40000</set>
+		</setters>
+	</element>
+
+	<element name="Corrupted Tusk-Dagger" type="Magic Item" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_MAGIC_ITEM_CORRUPTED_TUSK_DAGGER">
+		<description>
+			<p>On a Critical Hit, this dagger deals 4d4 instead of 2d4, and the target must succeed on a DC 15 Constitution save or be Stunned until the end of its next turn.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 261</i></p>
+		</description>
+		<sheet>
+			<description>Critical Hit: 4d4 damage, and DC 15 Con save or Stunned. [GHCG25]</description>
+		</sheet>
+		<setters>
+			<set name="category">Magic Weapons</set>
+			<set name="type" addition="Dagger">Weapon</set>
+			<set name="weapon">Dagger</set>
+			<set name="rarity">Rare</set>
+			<set name="cost" currency="gp">4000</set>
+		</setters>
+	</element>
+
+	<element name="Crimson Mist" type="Magic Item" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_MAGIC_ITEM_CRIMSON_MIST">
+		<description>
+			<p>As a Magic action, you spray a target within 5 feet. For 1 minute, Beasts and others that must attack the nearest creature attack it instead, if it is within 60 feet of them.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 262</i></p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+			<set name="cost" currency="gp">400</set>
+			<set name="stackable">true</set>
+		</setters>
+	</element>
+
+	<element name="Crown of the Keppmir King" type="Magic Item" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_MAGIC_ITEM_CROWN_OF_THE_KEPPMIR_KING">
+		<description>
+			<p>You have Resistance to Cold damage, can breathe underwater, and your Constitution is 20 if it was lower.</p>
+			<p class="indent"><b><i>Curse.</i></b> Attuning curses you until <i>Remove Curse</i> or similar magic. You can’t remove the crown, and after 2d10 days you become a keppmir. <i>Identify</i> or attuning reveals this.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 262</i></p>
+		</description>
+		<sheet>
+			<description>You can breathe underwater. Cursed. [GHCG25]</description>
+		</sheet>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Very Rare</set>
+			<set name="attunement">true</set>
+			<set name="cost" currency="gp">40000</set>
+			<set name="slot">head</set>
+		</setters>
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_COLD" />
+			<stat name="constitution:score:set" value="20" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Dreams Leaves" type="Magic Item" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_MAGIC_ITEM_DREAMS_LEAVES">
+		<description>
+			<p>You can fall into a 1-hour trance, Unconscious, which damage ends early. If you complete it, you can take a Reaction once before the end of your next Long Rest to reroll a D20 Test. Using the Reaction addicts you: you have Disadvantage on saves until <i>Greater Restoration</i> or 30 days without the drug. Another dose stops this until you finish a Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 262</i></p>
+		</description>
+		<setters>
+			<set name="category">Potions</set>
+			<set name="type">Potion</set>
+			<set name="rarity">Uncommon</set>
+			<set name="cost" currency="gp">400</set>
+			<set name="stackable">true</set>
+		</setters>
+	</element>
+
+	<element name="Ectoplasmic Whip" type="Magic Item" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_MAGIC_ITEM_ECTOPLASMIC_WHIP">
+		<description>
+			<p>You have a +1 bonus to attack and damage rolls with this weapon, and Advantage on attack rolls with it against creatures that aren’t Undead.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 262</i></p>
+		</description>
+		<sheet>
+			<description>Advantage against creatures that aren’t Undead. [GHCG25]</description>
+		</sheet>
+		<setters>
+			<set name="category">Magic Weapons</set>
+			<set name="type" addition="Whip">Weapon</set>
+			<set name="weapon">Whip</set>
+			<set name="rarity">Rare</set>
+			<set name="attunement">true</set>
+			<set name="enhancement">1</set>
+			<set name="cost" currency="gp">4000</set>
+		</setters>
+	</element>
+
+	<element name="Elixir of Elemental Spittle" type="Magic Item" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_MAGIC_ITEM_ELIXIR_OF_ELEMENTAL_SPITTLE">
+		<description>
+			<p>For 1 minute, you can use a Bonus Action to spit at a creature within 5 feet, which must succeed on a DC 12 Dexterity save or take 2d6 damage of the source troll’s type. If it rolls a 20 on the save, you take 6d6 of that damage and the effect ends.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 263</i></p>
+		</description>
+		<sheet action="Bonus Action">
+			<description>For 1 minute, a creature within 5 ft.: DC 12 Dex save or 2d6 elemental damage. [GHCG25]</description>
+		</sheet>
+		<setters>
+			<set name="category">Potions</set>
+			<set name="type">Potion</set>
+			<set name="rarity">Rare</set>
+			<set name="cost" currency="gp">4000</set>
+			<set name="stackable">true</set>
+		</setters>
+	</element>
+
+	<element name="Elixir of Life Protection" type="Magic Item" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_MAGIC_ITEM_ELIXIR_OF_LIFE_PROTECTION">
+		<description>
+			<p>Your Hit Point maximum can’t be reduced for 10 minutes.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 263</i></p>
+		</description>
+		<setters>
+			<set name="category">Potions</set>
+			<set name="type">Potion</set>
+			<set name="rarity">Rare</set>
+			<set name="cost" currency="gp">4000</set>
+			<set name="stackable">true</set>
+		</setters>
+	</element>
+
+	<element name="Enchanted Feather" type="Magic Item" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_MAGIC_ITEM_ENCHANTED_FEATHER">
+		<description>
+			<p>As a Magic action, you cast <i>Remove Curse</i>. The feather then becomes nonmagical.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 263</i></p>
+		</description>
+		<sheet action="Action">
+			<description>Cast Remove Curse once. [GHCG25]</description>
+		</sheet>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+			<set name="cost" currency="gp">400</set>
+			<set name="stackable">true</set>
+		</setters>
+	</element>
+
+	<element name="Faerie Crown" type="Magic Item" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_MAGIC_ITEM_FAERIE_CROWN">
+		<description>
+			<p>When you first wear it after attuning, 1d6 + 3 butterflies appear. When a melee attack hits you, you can take a Reaction to have it miss and destroy one. When all are gone, the crown crumbles.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 263</i></p>
+		</description>
+		<sheet action="Reaction">
+			<description>When a melee attack hits you, destroy a butterfly (1d6 + 3) to make it miss. [GHCG25]</description>
+		</sheet>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Very Rare</set>
+			<set name="attunement">true</set>
+			<set name="cost" currency="gp">40000</set>
+			<set name="slot">head</set>
+		</setters>
+	</element>
+
+	<element name="Fin Symbiote" type="Magic Item" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_MAGIC_ITEM_FIN_SYMBIOTE">
+		<description>
+			<p>A Humanoid attunes by stitching this tendril into its skin.</p>
+			<ul><li>You have Advantage on Constitution saves.</li><li>When you would be moved against your will, you can take a Reaction to reduce it by 10 feet.</li><li>At Stage 1 or higher of the Aberrant Horror Transformation, your boons’ save DCs increase by 2.</li><li>You can’t end the Attunement by choice. If it is cut off, it regrows in 1d4 hours unless you receive <i>Remove Curse</i> first, which also ends the Attunement.</li></ul>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 263</i></p>
+		</description>
+		<sheet action="Reaction">
+			<description>Reduce forced movement by 10 ft. Advantage on Con saves. [GHCG25]</description>
+		</sheet>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Rare</set>
+			<set name="attunement" addition="by a Humanoid">true</set>
+			<set name="cost" currency="gp">4000</set>
+		</setters>
+	</element>
+
+	<element name="Flammable Tincture" type="Magic Item" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_MAGIC_ITEM_FLAMMABLE_TINCTURE">
+		<description>
+			<p>As a Magic action, you throw this vial up to 30 feet. The target must succeed on a DC 10 Dexterity save, or for 1 minute it loses Immunity and Resistance to Fire damage and has Vulnerability to it.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 263</i></p>
+		</description>
+		<sheet action="Action">
+			<description>30 ft., DC 10 Dex save or Vulnerability to Fire damage for 1 minute. [GHCG25]</description>
+		</sheet>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+			<set name="cost" currency="gp">400</set>
+			<set name="stackable">true</set>
+		</setters>
+	</element>
+
+	<element name="Full Moon Extract" type="Magic Item" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_MAGIC_ITEM_FULL_MOON_EXTRACT">
+		<description>
+			<p>For 1 hour, your Strength is 19 if it was lower, and you have Advantage on Strength checks and saves.</p>
+			<p class="indent">You can safely use it a number of times equal to your Constitution modifier (minimum of 1). After that, you are addicted: you have Disadvantage on Dexterity checks and saves, and attack rolls against you have Advantage. Another dose stops this until you finish a Long Rest. Addiction ends with <i>Greater Restoration</i> or 30 days without it. Each such dose also needs a DC 10 Charisma save. On a failure, for 1 minute you can’t take Bonus Actions or Reactions, and must move to and attack the nearest creature you sense on each turn.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 263</i></p>
+		</description>
+		<setters>
+			<set name="category">Potions</set>
+			<set name="type">Potion</set>
+			<set name="rarity">Uncommon</set>
+			<set name="cost" currency="gp">400</set>
+			<set name="stackable">true</set>
+		</setters>
+	</element>
+
+	<element name="Funeral Mask" type="Magic Item" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_MAGIC_ITEM_FUNERAL_MASK">
+		<description>
+			<p>As a Magic action once until the next dawn, you change your appearance and voice for 8 hours, even to another species, but not your size, basic shape, or statistics. A creature within 5 feet can use a Study action and a DC 20 Investigation check to see through it. At Stage 1 or higher of the Lich Transformation, you have +2 to AC while disguised.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 264</i></p>
+		</description>
+		<sheet action="Action" usage="1/Dawn">
+			<description>Change your appearance for 8 hours (Investigation DC 20). [GHCG25]</description>
+		</sheet>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Very Rare</set>
+			<set name="attunement">true</set>
+			<set name="cost" currency="gp">40000</set>
+			<set name="slot">head</set>
+		</setters>
+	</element>
+
+	<element name="Glass-Studded Armor" type="Magic Item" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_MAGIC_ITEM_GLASS_STUDDED_ARMOR">
+		<description>
+			<p>You have Resistance to Radiant damage. A creature that makes a melee attack against you takes 3 Piercing damage, hit or miss, unless it takes Disadvantage on the roll.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 264</i></p>
+		</description>
+		<sheet>
+			<description>Melee attackers take 3 Piercing damage, or have Disadvantage. [GHCG25]</description>
+		</sheet>
+		<setters>
+			<set name="category">Magic Armor</set>
+			<set name="type" addition="Studded Leather Armor">Armor</set>
+			<set name="armor">Studded Leather Armor</set>
+			<set name="rarity">Rare</set>
+			<set name="attunement">true</set>
+			<set name="cost" currency="gp">4000</set>
+			<set name="slot">body</set>
+		</setters>
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_RADIANT" />
+		</rules>
+	</element>
+
+	<element name="Gold Boar Ring" type="Magic Item" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_MAGIC_ITEM_GOLD_BOAR_RING">
+		<description>
+			<p>This ring sheds Bright Light in a 20-foot radius and Dim Light for 20 feet more, even where magic doesn’t work.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 264</i></p>
+		</description>
+		<setters>
+			<set name="category">Rings</set>
+			<set name="type">Ring</set>
+			<set name="rarity">Uncommon</set>
+			<set name="cost" currency="gp">400</set>
+			<set name="slot">ring</set>
+		</setters>
+	</element>
+
+	<element name="Gristaline" type="Magic Item" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_MAGIC_ITEM_GRISTALINE">
+		<description>
+			<p>For 1 hour, your Strength is 19 if it was lower, and you have Disadvantage on Intelligence checks and saves.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 264</i></p>
+		</description>
+		<setters>
+			<set name="category">Potions</set>
+			<set name="type">Potion</set>
+			<set name="rarity">Uncommon</set>
+			<set name="cost" currency="gp">400</set>
+			<set name="stackable">true</set>
+		</setters>
+	</element>
+
+	<element name="Heaven’s Herald" type="Magic Item" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_MAGIC_ITEM_HEAVENS_HERALD">
+		<description>
+			<p>As a Magic action once until the next dawn, you blow this trumpet, heard within 600 feet. Up to 12 willing creatures in that range are emboldened for 8 hours: immune to the Frightened condition, Advantage on Wisdom saves, and 2d10 more maximum and current Hit Points. A Fiend or Undead that blows it takes 8d6 Radiant damage.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 264</i></p>
+		</description>
+		<sheet action="Action" usage="1/Dawn">
+			<description>Up to 12 creatures within 600 ft., 8 hours: immune to Frightened, Advantage on Wis saves, +2d10 maximum HP. [GHCG25]</description>
+		</sheet>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Very Rare</set>
+			<set name="cost" currency="gp">40000</set>
+		</setters>
+	</element>
+
+	<element name="Hogs’ Wash" type="Magic Item" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_MAGIC_ITEM_HOGS_WASH">
+		<description>
+			<p>You gain the effect of <i>Remove Curse</i>. It also works as a component for curing a Shadowsteel curse.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 264</i></p>
+		</description>
+		<setters>
+			<set name="category">Potions</set>
+			<set name="type">Potion</set>
+			<set name="rarity">Rare</set>
+			<set name="cost" currency="gp">4000</set>
+			<set name="stackable">true</set>
+		</setters>
+	</element>
+
+	<element name="Grenade of Remorse" type="Magic Item" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_MAGIC_ITEM_GRENADE_OF_REMORSE">
+		<description>
+			<p>As a Magic action, you throw it up to 30 feet. Each Aberration, Fiend, and Undead in a 20-foot-radius Sphere makes a DC 17 Constitution save, taking 8d6 Psychic damage, or half on a success.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 264</i></p>
+		</description>
+		<sheet action="Action">
+			<description>30 ft., 20-ft.-radius Sphere: Aberrations, Fiends, and Undead make a DC 17 Con save, 8d6 Psychic, half on a success. [GHCG25]</description>
+		</sheet>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Rare</set>
+			<set name="cost" currency="gp">4000</set>
+			<set name="stackable">true</set>
+		</setters>
+	</element>
+
+	<element name="Humble Frock" type="Magic Item" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_MAGIC_ITEM_HUMBLE_FROCK">
+		<description>
+			<p>Without armor, Opportunity Attacks against you have Disadvantage. At Stage 2 or higher of the Seraph Transformation, you have Advantage on saves to keep from revealing your true nature.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 264</i></p>
+		</description>
+		<sheet>
+			<description>Without armor, Opportunity Attacks against you have Disadvantage. [GHCG25]</description>
+		</sheet>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+			<set name="attunement">true</set>
+			<set name="cost" currency="gp">400</set>
+		</setters>
+	</element>
+
+	<element name="Hunter’s Zeal" type="Magic Item" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_MAGIC_ITEM_HUNTERS_ZEAL">
+		<description>
+			<p>For 1 hour, you are immune to Poison damage and the Poisoned condition, and have Advantage on saves against being cursed. You then gain 1 Exhaustion level.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 264</i></p>
+		</description>
+		<setters>
+			<set name="category">Potions</set>
+			<set name="type">Potion</set>
+			<set name="rarity">Rare</set>
+			<set name="cost" currency="gp">4000</set>
+			<set name="stackable">true</set>
+		</setters>
+	</element>
+
+	<element name="Inquisitor’s Draught" type="Magic Item" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_MAGIC_ITEM_INQUISITORS_DRAUGHT">
+		<description>
+			<p>For 1 hour, you can’t attune to magic items, and can take an action to end all your Attunements, even to cursed items. If you are still attuned to any at the end, you die.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 265</i></p>
+		</description>
+		<setters>
+			<set name="category">Potions</set>
+			<set name="type">Potion</set>
+			<set name="rarity">Legendary</set>
+			<set name="cost" currency="gp">200000</set>
+			<set name="stackable">true</set>
+		</setters>
+	</element>
+
+	<element name="Iridescent Armor" type="Magic Item" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_MAGIC_ITEM_IRIDESCENT_ARMOR">
+		<description>
+			<p>You have a +1 bonus to AC. As a Magic action once until the next dawn, its cape becomes wings for 1 hour, with a Fly Speed of 30 feet. At Stage 1 or higher of the Fey Transformation, this is 2 hours and 60 feet.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 265</i></p>
+		</description>
+		<sheet action="Action" usage="1/Dawn">
+			<description>Fly Speed 30 ft. for 1 hour. [GHCG25]</description>
+		</sheet>
+		<setters>
+			<set name="category">Magic Armor</set>
+			<set name="type" addition="Breastplate">Armor</set>
+			<set name="armor">Breastplate</set>
+			<set name="rarity">Rare</set>
+			<set name="attunement">true</set>
+			<set name="enhancement">1</set>
+			<set name="cost" currency="gp">4000</set>
+			<set name="slot">body</set>
+		</setters>
+		<rules>
+			<stat name="ac:misc" value="1" />
+		</rules>
+	</element>
+
+	<element name="Iron Fangs" type="Magic Item" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_MAGIC_ITEM_IRON_FANGS">
+		<description>
+			<p>Your Bite attacks have a +2 bonus to attack and damage rolls, and deal Force or Piercing damage.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 265</i></p>
+		</description>
+		<sheet>
+			<description>+2 to attack and damage rolls with Bite attacks, which deal Force or Piercing damage. [GHCG25]</description>
+		</sheet>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Rare</set>
+			<set name="attunement">true</set>
+			<set name="cost" currency="gp">4000</set>
+		</setters>
+	</element>
+
+	<element name="Knifewing Cape" type="Magic Item" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_MAGIC_ITEM_KNIFEWING_CAPE">
+		<description>
+			<p>You have a +1 bonus to AC. You fall at 60 feet per round and take no damage from falling.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 265</i></p>
+		</description>
+		<sheet>
+			<description>You fall at 60 ft. per round with no damage. [GHCG25]</description>
+		</sheet>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Rare</set>
+			<set name="attunement">true</set>
+			<set name="cost" currency="gp">4000</set>
+			<set name="slot">cloak</set>
+		</setters>
+		<rules>
+			<stat name="ac:misc" value="1" />
+		</rules>
+	</element>
+
+	<element name="Light Drinker" type="Magic Item" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_MAGIC_ITEM_LIGHT_DRINKER">
+		<description>
+			<p>You have a +2 bonus to attack and damage rolls with this weapon, which deals Cold damage. You have Darkvision 60 feet and see in magical Darkness.</p>
+			<p class="indent">As a Bonus Action, it emits magical Darkness in a 20-foot radius, with only Dim Light for 20 feet more, for 1 minute. As a Magic action, you can change either by 5 feet, between 10 and 30. You can do this again after a Short or Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 265</i></p>
+		</description>
+		<sheet action="Bonus Action" usage="1/Short Rest">
+			<description>Magical Darkness in a 20-ft. radius for 1 minute. You see in magical Darkness. The sword deals Cold damage. [GHCG25]</description>
+		</sheet>
+		<setters>
+			<set name="category">Magic Weapons</set>
+			<set name="type" addition="Longsword">Weapon</set>
+			<set name="weapon">Longsword</set>
+			<set name="rarity">Very Rare</set>
+			<set name="attunement">true</set>
+			<set name="enhancement">2</set>
+			<set name="cost" currency="gp">40000</set>
+		</setters>
+		<rules>
+			<grant type="Vision" id="ID_VISION_DARKVISION" />
+		</rules>
+	</element>
+
+	<element name="Lindwyrm Venom" type="Magic Item" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_MAGIC_ITEM_LINDWYRM_VENOM">
+		<description>
+			<p>Delivered by ingestion or a wound. The creature must succeed on a DC 18 Constitution save or take 36 (8d8) Poison damage and be Poisoned for 1 minute, with Disadvantage on Strength and Dexterity checks and saves meanwhile.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 265</i></p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Very Rare</set>
+			<set name="cost" currency="gp">40000</set>
+			<set name="stackable">true</set>
+		</setters>
+	</element>
+
+	<element name="Living Net" type="Magic Item" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_MAGIC_ITEM_LIVING_NET">
+		<description>
+			<p>This works as a Net, but escaping takes a DC 15 Strength (Athletics) check. It has AC 15 and 15 Hit Points, and repairs itself 1 minute after being destroyed.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 265</i></p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+			<set name="cost" currency="gp">400</set>
+		</setters>
+	</element>
+
+	<element name="Lodestone Armor" type="Magic Item" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_MAGIC_ITEM_LODESTONE_ARMOR">
+		<description>
+			<p>As a Bonus Action, you attract loose stone for 1 minute, gaining +1 to AC and losing 5 feet of Speed. You can do this again while it is active, up to +4 and –20 feet. At that maximum, you can’t use it again until the duration ends.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 265</i></p>
+		</description>
+		<sheet action="Bonus Action">
+			<description>For 1 minute: +1 AC and –5 ft. Speed, stacking to +4 and –20 ft. [GHCG25]</description>
+		</sheet>
+		<setters>
+			<set name="category">Magic Armor</set>
+			<set name="type" addition="Plate Armor">Armor</set>
+			<set name="armor">Plate Armor</set>
+			<set name="rarity">Very Rare</set>
+			<set name="attunement">true</set>
+			<set name="cost" currency="gp">40000</set>
+			<set name="slot">body</set>
+		</setters>
+	</element>
+
+	<element name="Lycanthropy Antidote" type="Magic Item" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_MAGIC_ITEM_LYCANTHROPY_ANTIDOTE">
+		<description>
+			<p>Drinking this removes the curse of lycanthropy.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 265</i></p>
+		</description>
+		<setters>
+			<set name="category">Potions</set>
+			<set name="type">Potion</set>
+			<set name="rarity">Rare</set>
+			<set name="cost" currency="gp">4000</set>
+			<set name="stackable">true</set>
+		</setters>
+	</element>
+
+	<element name="Lycan Weapon" type="Magic Item" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_MAGIC_ITEM_LYCAN_WEAPON">
+		<description>
+			<p>You have a +2 bonus to attack and damage rolls with this weapon. A lycanthrope hit must succeed on a DC 10 Charisma save or return to its humanoid form. Vampires can’t regenerate its damage until they finish a Short Rest.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 266</i></p>
+		</description>
+		<sheet>
+			<description>Lycanthropes: DC 10 Cha save or return to humanoid form. Vampires can’t regenerate the damage until a Short Rest. [GHCG25]</description>
+		</sheet>
+		<setters>
+			<set name="category">Magic Weapons</set>
+			<set name="type" addition="Any">Weapon</set>
+			<set name="weapon">ID_INTERNAL_WEAPON_CATEGORY_SIMPLE_MELEE||ID_INTERNAL_WEAPON_CATEGORY_SIMPLE_RANGED||ID_INTERNAL_WEAPON_CATEGORY_MARTIAL_MELEE||ID_INTERNAL_WEAPON_CATEGORY_MARTIAL_RANGED</set>
+			<set name="rarity">Rare</set>
+			<set name="enhancement">2</set>
+			<set name="cost" currency="gp">4000</set>
+		</setters>
+	</element>
+
+	<element name="Magebane Bomb" type="Magic Item" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_MAGIC_ITEM_MAGEBANE_BOMB">
+		<description>
+			<p>You make a ranged weapon attack against a weapon, armor, or a spellcaster. On a hit, the target takes 3 (1d6) Acid damage. A weapon also has –1 to attack and damage rolls, or armor –1 to AC, until its owner finishes a Long Rest. A spellcaster has –1 to spell attack rolls and save DCs for 1 minute.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 266</i></p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Rare</set>
+			<set name="cost" currency="gp">4000</set>
+			<set name="stackable">true</set>
+		</setters>
+	</element>
+
+	<element name="Malleus Macabre" type="Magic Item" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_MAGIC_ITEM_MALLEUS_MACABRE">
+		<description>
+			<p>You have a +4 bonus to damage rolls with this weapon. It scores a Critical Hit on a 19 or 20, or on a 17–20 if your range was already wider.</p>
+			<p class="indent"><b><i>Curse.</i></b> Attuning curses you until you spend a year at least a mile away from it. You won’t part with the club, and have Disadvantage on attack rolls with other weapons while you see or hear a foe within 60 feet. After each Critical Hit with it, there is a 25% chance that it casts <i>Cloudkill</i> at level 9 centered on you.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 266</i></p>
+		</description>
+		<sheet>
+			<description>+4 damage. Critical Hit on 19–20 (17–20 if already wider), with a 25% chance of a level 9 Cloudkill on you. Cursed. [GHCG25]</description>
+		</sheet>
+		<setters>
+			<set name="category">Magic Weapons</set>
+			<set name="type" addition="Greatclub">Weapon</set>
+			<set name="weapon">Greatclub</set>
+			<set name="rarity">Very Rare</set>
+			<set name="attunement" addition="by a Fighter or Barbarian">true</set>
+			<set name="cost" currency="gp">40000</set>
+		</setters>
+	</element>
+
+	<element name="Mask of the Maestro" type="Magic Item" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_MAGIC_ITEM_MASK_OF_THE_MAESTRO">
+		<description>
+			<p>It has 3 charges. While wearing it, you can expend 1 to cast <i>Polymorph</i> on yourself for up to 1 minute.</p>
+			<p class="indent"><b><i>Curse.</i></b> Wearing it curses you until <i>Remove Curse</i> or similar magic. You can’t take it off.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 266</i></p>
+		</description>
+		<sheet>
+			<description>Cast Polymorph on yourself for up to 1 minute. Cursed. [GHCG25]</description>
+		</sheet>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+			<set name="cost" currency="gp">400</set>
+			<set name="slot">head</set>
+			<set name="charges">3</set>
+		</setters>
+	</element>
+
+	<element name="Magical Prosthetic" type="Magic Item" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_MAGIC_ITEM_MAGICAL_PROSTHETIC">
+		<description>
+			<p>A prosthetic that copies a wondrous item or ring worn on that body part, such as a leg with the effect of Boots of Elvenkind or a hand with that of a Ring of Protection. It has that item’s rarity (shown here as Rare) and counts as wearing one.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 266</i></p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Rare</set>
+			<set name="cost" currency="gp">4000</set>
+		</setters>
+	</element>
+
+	<element name="Morose Monocle" type="Magic Item" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_MAGIC_ITEM_MOROSE_MONOCLE">
+		<description>
+			<p>It blocks that eye’s normal sight. Within 60 feet, it shows only grief eaters and creatures in great pain, sorrow, or guilt, as white outlines. You have Advantage on Insight checks to read a creature’s emotions.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 266</i></p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+			<set name="cost" currency="gp">400</set>
+		</setters>
+	</element>
+
+	<element name="Mortal Coil" type="Magic Item" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_MAGIC_ITEM_MORTAL_COIL">
+		<description>
+			<p>If you die while wearing this ring, your soul enters it and your body stays alive and Stable at 0 Hit Points. When you regain Hit Points, your soul returns and the ring becomes a lump of lead.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 266</i></p>
+		</description>
+		<setters>
+			<set name="category">Rings</set>
+			<set name="type">Ring</set>
+			<set name="rarity">Very Rare</set>
+			<set name="attunement">true</set>
+			<set name="cost" currency="gp">40000</set>
+			<set name="slot">ring</set>
+		</setters>
+	</element>
+
+	<element name="Muscle Graft" type="Magic Item" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_MAGIC_ITEM_MUSCLE_GRAFT">
+		<description>
+			<p>It melds with your flesh. Your Strength increases by 2, to a maximum of 30. When you attune, you must succeed on a DC 15 Constitution save or your Constitution decreases by 2, to a minimum of 1.</p>
+			<p class="indent"><b><i>Curse.</i></b> Attuning curses you for 1 year or until <i>Remove Curse</i> or a similar spell, and you can’t end the Attunement. You crave rare meat and raw blood. At the end of each week, you must succeed on a DC 10 Constitution save or become a Vampire Spawn with no progenitor.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 267</i></p>
+		</description>
+		<sheet>
+			<description>Each week: DC 10 Con save or become a Vampire Spawn. Cursed. [GHCG25]</description>
+		</sheet>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Very Rare</set>
+			<set name="attunement">true</set>
+			<set name="cost" currency="gp">40000</set>
+		</setters>
+		<rules>
+			<stat name="strength" value="2" />
+			<stat name="strength:max" value="10" />
+		</rules>
+	</element>
+
+	<element name="Net of Maiden’s Hair" type="Magic Item" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_MAGIC_ITEM_NET_OF_MAIDENS_HAIR">
+		<description>
+			<p>You have Advantage on Persuasion checks and on checks to end being Grappled, which you can make as a Bonus Action.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 267</i></p>
+		</description>
+		<sheet action="Bonus Action">
+			<description>Make a check to escape a grapple, with Advantage. Advantage on Persuasion. [GHCG25]</description>
+		</sheet>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Rare</set>
+			<set name="attunement">true</set>
+			<set name="cost" currency="gp">4000</set>
+			<set name="slot">head</set>
+		</setters>
+	</element>
+
+	<element name="Nightmare Staff" type="Magic Item" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_MAGIC_ITEM_NIGHTMARE_STAFF">
+		<description>
+			<p>It has 3 charges, all regained at dusk. When a creature you can see within 60 feet damages you, you can take a Reaction to expend 1. It must succeed on a DC 13 Intelligence save or be Frightened until the end of its next turn, taking 2d6 Psychic damage if it was already Frightened.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 267</i></p>
+		</description>
+		<sheet action="Reaction">
+			<description>A creature within 60 ft. that damages you: DC 13 Int save or Frightened (2d6 Psychic if already Frightened). [GHCG25]</description>
+		</sheet>
+		<setters>
+			<set name="category">Staffs</set>
+			<set name="type">Staff</set>
+			<set name="rarity">Uncommon</set>
+			<set name="attunement">true</set>
+			<set name="cost" currency="gp">400</set>
+			<set name="slot">twohand</set>
+			<set name="charges">3</set>
+		</setters>
+	</element>
+
+	<element name="Paragon’s Plate" type="Magic Item" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_MAGIC_ITEM_PARAGONS_PLATE">
+		<description>
+			<p>You are immune to the Unconscious condition. At 0 Hit Points, you still make Death Saving Throws but can move and act. If you die, you can move and act for 1 more minute, without speech, spells, or Concentration.</p>
+			<p class="indent"><b><i>Curse.</i></b> Once attuned, you can’t remove the armor, and you fail all Death Saving Throws. <i>Identify</i> or attuning reveals this.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 267</i></p>
+		</description>
+		<sheet>
+			<description>At 0 HP you keep acting, but fail all Death Saves; after death, act for 1 more minute. Cursed. [GHCG25]</description>
+		</sheet>
+		<setters>
+			<set name="category">Magic Armor</set>
+			<set name="type" addition="Plate Armor">Armor</set>
+			<set name="armor">Plate Armor</set>
+			<set name="rarity">Legendary</set>
+			<set name="attunement">true</set>
+			<set name="cost" currency="gp">200000</set>
+			<set name="slot">body</set>
+		</setters>
+	</element>
+
+	<element name="Paralyzing Bolt" type="Magic Item" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_MAGIC_ITEM_PARALYZING_BOLT">
+		<description>
+			<p>A creature this bolt damages must succeed on a DC 15 Constitution save or be Paralyzed until the end of your next turn. It stops being magical once it hits.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 267</i></p>
+		</description>
+		<setters>
+			<set name="category">Magic Weapons</set>
+			<set name="type" addition="Crossbow Bolt">Weapon</set>
+			<set name="rarity">Uncommon</set>
+			<set name="cost" currency="gp">400</set>
+			<set name="stackable">true</set>
+		</setters>
+	</element>
+
+	<element name="Pharazorthok Sprout" type="Magic Item" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_MAGIC_ITEM_PHARAZORTHOK_SPROUT">
+		<description>
+			<p>As a Magic action, you plant it in your space, and it whispers to you telepathically. While it is planted within 30 feet, you have Truesight 30 feet. Anyone in its space can uproot it as a Magic action. After 1 minute in the ground, it becomes a Roper, Hostile to you and your allies.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 267</i></p>
+		</description>
+		<sheet action="Action">
+			<description>Plant it: Truesight 30 ft. while within 30 ft. Uproot it within 1 minute, or it becomes a Hostile Roper. [GHCG25]</description>
+		</sheet>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Very Rare</set>
+			<set name="cost" currency="gp">40000</set>
+		</setters>
+	</element>
+
+	<element name="Pigskin Armor" type="Magic Item" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_MAGIC_ITEM_PIGSKIN_ARMOR">
+		<description>
+			<p>This counts as Light armor. When a Critical Hit is scored on you, roll 1d20. On a 17–20, it is a normal hit. You snore uncontrollably in it, and eat twice as much.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 267</i></p>
+		</description>
+		<sheet>
+			<description>When you take a Critical Hit, roll 1d20: on 17–20 it’s a normal hit. Counts as Light armor. [GHCG25]</description>
+		</sheet>
+		<setters>
+			<set name="category">Magic Armor</set>
+			<set name="type" addition="Hide Armor">Armor</set>
+			<set name="armor">Hide Armor</set>
+			<set name="rarity">Uncommon</set>
+			<set name="cost" currency="gp">400</set>
+			<set name="slot">body</set>
+		</setters>
+	</element>
+
+	<element name="Potion of Glacial Resistance" type="Magic Item" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_MAGIC_ITEM_POTION_OF_GLACIAL_RESISTANCE">
+		<description>
+			<p>For 1 hour, you can breathe underwater and have Resistance to Cold damage.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 267</i></p>
+		</description>
+		<setters>
+			<set name="category">Potions</set>
+			<set name="type">Potion</set>
+			<set name="rarity">Rare</set>
+			<set name="cost" currency="gp">4000</set>
+			<set name="stackable">true</set>
+		</setters>
+	</element>
+
+	<element name="Potion of Harm" type="Magic Item" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_MAGIC_ITEM_POTION_OF_HARM">
+		<description>
+			<p>It can’t be told from a Potion of Heal without divination magic of level 3 or higher. Roll 1d4. That is your new Hit Point total. At 0 Hit Points, it causes a Death Saving Throw failure instead, and a Stable creature starts dying.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 267</i></p>
+		</description>
+		<setters>
+			<set name="category">Potions</set>
+			<set name="type">Potion</set>
+			<set name="rarity">Rare</set>
+			<set name="cost" currency="gp">4000</set>
+			<set name="stackable">true</set>
+		</setters>
+	</element>
+
+	<element name="Potion of Heal" type="Magic Item" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_MAGIC_ITEM_POTION_OF_HEAL">
+		<description>
+			<p>You regain all your Hit Points.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 268</i></p>
+		</description>
+		<setters>
+			<set name="category">Potions</set>
+			<set name="type">Potion</set>
+			<set name="rarity">Very Rare</set>
+			<set name="cost" currency="gp">40000</set>
+			<set name="stackable">true</set>
+		</setters>
+	</element>
+
+	<element name="Potion of Life Sharing" type="Magic Item" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_MAGIC_ITEM_POTION_OF_LIFE_SHARING">
+		<description>
+			<p>For 1 minute, you can use a Bonus Action to restore 4d6 Hit Points to a creature within 30 feet that you can see or hear. You take as much Necrotic damage, which can’t be reduced. You then gain 1 Exhaustion level.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 268</i></p>
+		</description>
+		<sheet action="Bonus Action">
+			<description>For 1 minute: a creature within 30 ft. regains 4d6 HP, and you take as much Necrotic damage. [GHCG25]</description>
+		</sheet>
+		<setters>
+			<set name="category">Potions</set>
+			<set name="type">Potion</set>
+			<set name="rarity">Rare</set>
+			<set name="cost" currency="gp">4000</set>
+			<set name="stackable">true</set>
+		</setters>
+	</element>
+
+	<element name="Potion of Malice" type="Magic Item" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_MAGIC_ITEM_POTION_OF_MALICE">
+		<description>
+			<p>You give off spores. Enemies within 10 feet must succeed on a DC 10 Wisdom save or target you with their attacks for 1 minute. Their weapon attacks have Disadvantage.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 268</i></p>
+		</description>
+		<setters>
+			<set name="category">Potions</set>
+			<set name="type">Potion</set>
+			<set name="rarity">Rare</set>
+			<set name="cost" currency="gp">4000</set>
+			<set name="stackable">true</set>
+		</setters>
+	</element>
+
+	<element name="Potion of Relentlessness" type="Magic Item" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_MAGIC_ITEM_POTION_OF_RELENTLESSNESS">
+		<description>
+			<p>For 1 minute, when you drop to 0 Hit Points, you can expend a Hit Die to have 1 instead. You must then succeed on a DC 15 Constitution save or gain 1 Exhaustion level per Hit Die spent this way.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 268</i></p>
+		</description>
+		<setters>
+			<set name="category">Potions</set>
+			<set name="type">Potion</set>
+			<set name="rarity">Very Rare</set>
+			<set name="cost" currency="gp">40000</set>
+			<set name="stackable">true</set>
+		</setters>
+	</element>
+
+	<element name="Profane Charm" type="Magic Item" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_MAGIC_ITEM_PROFANE_CHARM">
+		<description>
+			<p>While you wear it, <i>Detect Evil and Good</i> and similar effects see you as a Humanoid.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 268</i></p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+			<set name="cost" currency="gp">400</set>
+		</setters>
+	</element>
+
+	<element name="Quakescale Armor" type="Magic Item" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_MAGIC_ITEM_QUAKESCALE_ARMOR">
+		<description>
+			<p>You have Resistance to Thunder damage.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 268</i></p>
+		</description>
+		<setters>
+			<set name="category">Magic Armor</set>
+			<set name="type" addition="Scale Mail">Armor</set>
+			<set name="armor">Scale Mail</set>
+			<set name="rarity">Uncommon</set>
+			<set name="cost" currency="gp">400</set>
+			<set name="slot">body</set>
+		</setters>
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_THUNDER" />
+		</rules>
+	</element>
+
+	<element name="Queen’s Token" type="Magic Item" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_MAGIC_ITEM_QUEENS_TOKEN">
+		<description>
+			<p>While holding this acorn, you can cast <i>Wish</i>. It then returns to the faerie queen who gave it. If the wish would threaten her or her realm, it fails, and you turn into an oak tree until a <i>Wish</i> cast with a Queen’s Token restores you.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 268</i></p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Legendary</set>
+			<set name="cost" currency="gp">200000</set>
+		</setters>
+	</element>
+
+	<element name="Ready Gunk" type="Magic Item" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_MAGIC_ITEM_READY_GUNK">
+		<description>
+			<p>After you treat a weapon, shield, or other held item with this paste, you can use a Bonus Action to call it to your hand from within 30 feet. It works three times.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 268</i></p>
+		</description>
+		<sheet action="Bonus Action">
+			<description>Call a treated item to your hand from within 30 ft. (three times). [GHCG25]</description>
+		</sheet>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+			<set name="cost" currency="gp">400</set>
+			<set name="stackable">true</set>
+		</setters>
+	</element>
+
+	<element name="Resuscitation Bomb" type="Magic Item" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_MAGIC_ITEM_RESUSCITATION_BOMB">
+		<description>
+			<p>As a Magic action, you throw it up to 10 feet to fill a 30-foot-radius Sphere. The Incapacitated, Stunned, and Unconscious conditions end on creatures there. Dying creatures have Advantage on their next Death Saving Throw. Everyone else must succeed on a DC 15 Constitution save or be Poisoned for 1 minute.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 268</i></p>
+		</description>
+		<sheet action="Action">
+			<description>30-ft.-radius Sphere: ends Incapacitated, Stunned, and Unconscious; others make a DC 15 Con save or are Poisoned for 1 minute. [GHCG25]</description>
+		</sheet>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Rare</set>
+			<set name="cost" currency="gp">4000</set>
+			<set name="stackable">true</set>
+		</setters>
+	</element>
+
+	<element name="Ring of Hidden Desires" type="Magic Item" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_MAGIC_ITEM_RING_OF_HIDDEN_DESIRES">
+		<description>
+			<p>As a Magic action once until midnight, a creature you can see must succeed on a DC 13 Wisdom save or you learn its greatest desire. On a success, it is immune to the ring. Creatures with an Intelligence of 3 or lower are unaffected.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 270</i></p>
+		</description>
+		<sheet action="Action" usage="1/Day">
+			<description>A creature you see: DC 13 Wis save or you learn its greatest desire. [GHCG25]</description>
+		</sheet>
+		<setters>
+			<set name="category">Rings</set>
+			<set name="type">Ring</set>
+			<set name="rarity">Uncommon</set>
+			<set name="cost" currency="gp">400</set>
+			<set name="slot">ring</set>
+		</setters>
+	</element>
+
+	<element name="Ring of Nightmares" type="Magic Item" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_MAGIC_ITEM_RING_OF_NIGHTMARES">
+		<description>
+			<p>It has 3 charges and regains 1d3 daily at dawn. As a Bonus Action, you can expend 1 so that your next spell this turn deals Psychic damage. You are immune to magic that disturbs your sleep or causes nightmares.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 270</i></p>
+		</description>
+		<sheet action="Bonus Action">
+			<description>Your next spell this turn deals Psychic damage. [GHCG25]</description>
+		</sheet>
+		<setters>
+			<set name="category">Rings</set>
+			<set name="type">Ring</set>
+			<set name="rarity">Rare</set>
+			<set name="attunement" addition="by a Spellcaster">true</set>
+			<set name="cost" currency="gp">4000</set>
+			<set name="slot">ring</set>
+			<set name="charges">3</set>
+		</setters>
+	</element>
+
+	<element name="Ring of Radiation" type="Magic Item" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_MAGIC_ITEM_RING_OF_RADIATION">
+		<description>
+			<p>Your spells and abilities that deal Cold, Fire, or Lightning damage have double range.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 270</i></p>
+		</description>
+		<sheet>
+			<description>Double range on your Cold, Fire, and Lightning spells and abilities. [GHCG25]</description>
+		</sheet>
+		<setters>
+			<set name="category">Rings</set>
+			<set name="type">Ring</set>
+			<set name="rarity">Uncommon</set>
+			<set name="cost" currency="gp">400</set>
+			<set name="slot">ring</set>
+		</setters>
+	</element>
+
+	<element name="Ring of Veracity" type="Magic Item" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_MAGIC_ITEM_RING_OF_VERACITY">
+		<description>
+			<p>You have Advantage on Insight checks made with the Search action. As a Magic action once until the next dawn, you can cast <i>Zone of Truth</i> (save DC 15).</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 270</i></p>
+		</description>
+		<sheet action="Action" usage="1/Dawn">
+			<description>Cast Zone of Truth (DC 15). Advantage on Insight with the Search action. [GHCG25]</description>
+		</sheet>
+		<setters>
+			<set name="category">Rings</set>
+			<set name="type">Ring</set>
+			<set name="rarity">Uncommon</set>
+			<set name="attunement">true</set>
+			<set name="cost" currency="gp">400</set>
+			<set name="slot">ring</set>
+		</setters>
+	</element>
+
+	<element name="Rod of Ruin" type="Magic Item" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_MAGIC_ITEM_ROD_OF_RUIN">
+		<description>
+			<p>It has 3 charges, all regained at dusk. When a creature you can see within 60 feet damages you, you can take a Reaction to expend 1. It must succeed on a DC 15 Constitution save or gain 1 Exhaustion level. With the Lich Transformation, it has Disadvantage, and you gain 2d10 Temporary Hit Points when it fails.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 270</i></p>
+		</description>
+		<sheet action="Reaction">
+			<description>A creature within 60 ft. that damages you: DC 15 Con save or 1 Exhaustion. [GHCG25]</description>
+		</sheet>
+		<setters>
+			<set name="category">Rods</set>
+			<set name="type">Rod</set>
+			<set name="rarity">Rare</set>
+			<set name="attunement">true</set>
+			<set name="cost" currency="gp">4000</set>
+			<set name="slot">onehand</set>
+			<set name="charges">3</set>
+		</setters>
+	</element>
+
+	<element name="Rod of the Pack Master" type="Magic Item" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_MAGIC_ITEM_ROD_OF_THE_PACK_MASTER">
+		<description>
+			<p>As a Magic action once until the next dawn, you cast <i>Polymorph</i> on any number of willing Humanoids you can see within 30 feet, into Black Bears or Wolves. They keep their Intelligence, Wisdom, and Charisma. It lasts 24 hours without Concentration, and you can end it for any of them as a Magic action. With the Lycanthrope Transformation, you can use it from your teeth in hybrid or kindred form.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 270</i></p>
+		</description>
+		<sheet action="Action" usage="1/Dawn">
+			<description>Polymorph willing Humanoids within 30 ft. into Black Bears or Wolves for 24 hours. [GHCG25]</description>
+		</sheet>
+		<setters>
+			<set name="category">Rods</set>
+			<set name="type">Rod</set>
+			<set name="rarity">Very Rare</set>
+			<set name="attunement">true</set>
+			<set name="cost" currency="gp">40000</set>
+			<set name="slot">onehand</set>
+		</setters>
+	</element>
+
+	<element name="Sangromancer’s Vial" type="Magic Item" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_MAGIC_ITEM_SANGROMANCERS_VIAL">
+		<description>
+			<p>When you attune, you roll up to 10 of your Hit Dice and reduce your Hit Point maximum by the total. The vial holds that many Hit Dice, which you can expend for Sangromancy spells instead of your own. A Long Rest restores half of them. When the Attunement ends, your maximum returns after a Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 270</i></p>
+		</description>
+		<sheet>
+			<description>Holds up to 10 Hit Dice for Sangromancy spells; a Long Rest restores half. [GHCG25]</description>
+		</sheet>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Rare</set>
+			<set name="attunement">true</set>
+			<set name="cost" currency="gp">4000</set>
+		</setters>
+	</element>
+
+	<element name="Second Skin" type="Magic Item" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_MAGIC_ITEM_SECOND_SKIN">
+		<description>
+			<p>This harness melds into your flesh. Your AC is 14 plus your Dexterity modifier. When you take Bludgeoning, Piercing, or Slashing damage that isn’t from silver, you can take a Reaction to halve it, rounded down. You have Disadvantage on Charisma checks with lycanthropes.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 271</i></p>
+		</description>
+		<sheet action="Reaction">
+			<description>Halve Bludgeoning, Piercing, or Slashing damage that isn’t from silver. [GHCG25]</description>
+		</sheet>
+		<setters>
+			<set name="category">Magic Armor</set>
+			<set name="type" addition="Hide Armor">Armor</set>
+			<set name="armor">Hide Armor</set>
+			<set name="rarity">Very Rare</set>
+			<set name="attunement">true</set>
+			<set name="cost" currency="gp">40000</set>
+			<set name="slot">body</set>
+		</setters>
+		<rules>
+			<stat name="ac:second skin" value="14" bonus="base" />
+			<stat name="ac:second skin" value="dexterity:modifier" bonus="primary ability" />
+			<stat name="ac:calculation" value="ac:second skin" bonus="calculation" alt="Second Skin" />
+		</rules>
+	</element>
+
+	<element name="Soulbond Stone" type="Magic Item" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_MAGIC_ITEM_SOULBOND_STONE">
+		<description>
+			<p>Pressed to the chest of a creature dead for less than 1 minute, it captures a fragment of its soul. It has 3 charges. While holding it, you can expend 1 to cast <i>Speak with Dead</i> as if on that corpse. It shatters when the last is spent, and the soul is freed.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 271</i></p>
+		</description>
+		<sheet>
+			<description>Cast Speak with Dead on the captured soul. [GHCG25]</description>
+		</sheet>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Rare</set>
+			<set name="cost" currency="gp">4000</set>
+			<set name="charges">3</set>
+		</setters>
+	</element>
+
+	<element name="Shadowsteel Blade" type="Magic Item" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_MAGIC_ITEM_SHADOWSTEEL_BLADE">
+		<description>
+			<p>You have Advantage on attack rolls against targets in Medium or Heavy armor. A creature hit must succeed on a DC 14 Constitution save or be Stunned until the end of its next turn. Undead succeed automatically. If you roll a 1 on your first attack roll with it on your turn, you must make the same save or be Stunned until the end of your next turn.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 271</i></p>
+		</description>
+		<sheet>
+			<description>Advantage against Medium or Heavy armor. On a hit: DC 14 Con save or Stunned. On a 1 on your first attack, you make the save. [GHCG25]</description>
+		</sheet>
+		<setters>
+			<set name="category">Magic Weapons</set>
+			<set name="type" addition="Any Slashing Melee Weapon">Weapon</set>
+			<set name="weapon">ID_INTERNAL_WEAPON_GROUP_SWORDS||ID_INTERNAL_WEAPON_GROUP_AXES||Glaive||Halberd||Sickle||Whip</set>
+			<set name="rarity">Very Rare</set>
+			<set name="attunement">true</set>
+			<set name="cost" currency="gp">40000</set>
+		</setters>
+	</element>
+
+	<element name="Sizzling Serum" type="Magic Item" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_MAGIC_ITEM_SIZZLING_SERUM">
+		<description>
+			<p>As a Magic action, you throw it at a Construct or object within 30 feet, which makes a DC 15 Constitution save, taking 10d6 Fire damage, or half on a success.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 271</i></p>
+		</description>
+		<sheet action="Action">
+			<description>A Construct or object within 30 ft.: DC 15 Con save, 10d6 Fire, half on a success. [GHCG25]</description>
+		</sheet>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Rare</set>
+			<set name="cost" currency="gp">4000</set>
+			<set name="stackable">true</set>
+		</setters>
+	</element>
+
+	<element name="Staff of Briars" type="Magic Item" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_MAGIC_ITEM_STAFF_OF_BRIARS">
+		<description>
+			<p>It has 10 charges and regains 1d6 + 4 daily at dawn. As a Magic action, you can expend 1 to grow rose briars in a 20-foot square centered within 5 feet of you, which is Difficult Terrain. The briars are nonmagical. If you expend the last charge, roll 1d20. On a 1, the staff turns into petals.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 271</i></p>
+		</description>
+		<sheet action="Action">
+			<description>Briars make a 20-ft. square Difficult Terrain. [GHCG25]</description>
+		</sheet>
+		<setters>
+			<set name="category">Staffs</set>
+			<set name="type">Staff</set>
+			<set name="rarity">Uncommon</set>
+			<set name="cost" currency="gp">400</set>
+			<set name="slot">twohand</set>
+			<set name="charges">10</set>
+		</setters>
+	</element>
+
+	<element name="Staff of the Sorcerer King" type="Magic Item" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_MAGIC_ITEM_STAFF_OF_THE_SORCERER_KING">
+		<description>
+			<p>This staff works as a magic Spear with a +2 bonus to attack and damage rolls. You are proficient with it while attuned.</p>
+			<ul><li>You have a +2 bonus to spell attack rolls.</li><li>Humanoids have –2 to saves against your spells.</li><li>You have Advantage on saves against spells that target only you.</li></ul>
+			<p class="indent"><b><i>Curse.</i></b> Attuning curses you until <i>Remove Curse</i> or similar magic. You won’t part with the staff, and have Disadvantage on attack rolls with other weapons. Each midnight, you must succeed on a DC 17 Constitution save or your Hit Point maximum drops by 10, unless you are Undead. Only <i>Wish</i> restores it. At 0, you die and rise as a Wight.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 271</i></p>
+		</description>
+		<sheet>
+			<description>Humanoids have –2 on saves against your spells. Advantage on saves against spells that target only you. Each midnight: DC 17 Con save or –10 maximum HP. Cursed. [GHCG25]</description>
+		</sheet>
+		<setters>
+			<set name="category">Magic Weapons</set>
+			<set name="type" addition="Spear">Weapon</set>
+			<set name="weapon">Spear</set>
+			<set name="rarity">Legendary</set>
+			<set name="attunement">true</set>
+			<set name="enhancement">2</set>
+			<set name="cost" currency="gp">200000</set>
+		</setters>
+		<rules>
+			<stat name="spellcasting:attack" value="2" />
+		</rules>
+	</element>
+
+	<element name="Stalk Symbiote" type="Magic Item" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_MAGIC_ITEM_STALK_SYMBIOTE">
+		<description>
+			<p>A Humanoid attunes by stitching this eye into its scalp.</p>
+			<ul><li>You have Advantage on Perception checks, and being surprised doesn’t give you Disadvantage on Initiative.</li><li>At Stage 1 or higher of the Aberrant Horror Transformation, you have Blindsight 10 feet.</li><li>You can’t end the Attunement by choice. If it is cut off, it regrows in 1d4 hours unless you receive <i>Remove Curse</i> first, which also ends the Attunement.</li></ul>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 272</i></p>
+		</description>
+		<sheet>
+			<description>Advantage on Perception. No Disadvantage on Initiative when surprised. [GHCG25]</description>
+		</sheet>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Rare</set>
+			<set name="attunement" addition="by a Humanoid">true</set>
+			<set name="cost" currency="gp">4000</set>
+		</setters>
+	</element>
+
+	<element name="Star Metal Ring" type="Magic Item" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_MAGIC_ITEM_STAR_METAL_RING">
+		<description>
+			<p>Your Unarmed Strikes are magical and deal Force damage.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 272</i></p>
+		</description>
+		<sheet>
+			<description>Your Unarmed Strikes deal Force damage. [GHCG25]</description>
+		</sheet>
+		<setters>
+			<set name="category">Rings</set>
+			<set name="type">Ring</set>
+			<set name="rarity">Rare</set>
+			<set name="cost" currency="gp">4000</set>
+			<set name="slot">ring</set>
+		</setters>
+	</element>
+
+	<element name="Straitjacket" type="Magic Item" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_MAGIC_ITEM_STRAITJACKET">
+		<description>
+			<p>It takes 10 minutes to don or doff. Without armor or a shield, you add your Intelligence modifier to your AC. You cast spells without Somatic components, or Material ones with no GP value. You have Disadvantage on attack rolls with weapons and Unarmed Strikes. At Stage 1 or higher of the Aberrant Horror Transformation, you can roll twice on the Unstable Form table and choose.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 272</i></p>
+		</description>
+		<sheet>
+			<description>Spells need no Somatic or free Material components. Disadvantage on weapon and Unarmed Strike attacks. [GHCG25]</description>
+		</sheet>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Rare</set>
+			<set name="attunement">true</set>
+			<set name="cost" currency="gp">4000</set>
+			<set name="slot">body</set>
+		</setters>
+		<rules>
+			<stat name="ac:misc" value="intelligence:modifier" equipped="[armor:none],[shield:none]" />
+		</rules>
+	</element>
+
+	<element name="Suit of the Lamb" type="Magic Item" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_MAGIC_ITEM_SUIT_OF_THE_LAMB">
+		<description>
+			<p>You have Resistance to Lightning damage, and extreme cold weather doesn’t affect you.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 272</i></p>
+		</description>
+		<sheet>
+			<description>Extreme cold weather doesn’t affect you. [GHCG25]</description>
+		</sheet>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Rare</set>
+			<set name="cost" currency="gp">4000</set>
+		</setters>
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_LIGHTNING" />
+		</rules>
+	</element>
+
+	<element name="Sun Shades" type="Magic Item" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_MAGIC_ITEM_SUN_SHADES">
+		<description>
+			<p>You don these goggles as a Utilize action. While you wear them, you ignore Sunlight Sensitivity and other ill effects of sunlight, but your Darkvision doesn’t work.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 272</i></p>
+		</description>
+		<sheet>
+			<description>Ignore ill effects of sunlight. Your Darkvision doesn’t work. [GHCG25]</description>
+		</sheet>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+			<set name="cost" currency="gp">400</set>
+			<set name="slot">head</set>
+		</setters>
+	</element>
+
+	<element name="Talisman of Tormach" type="Magic Item" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_MAGIC_ITEM_TALISMAN_OF_TORMACH">
+		<description>
+			<p>When you kill a creature with a Melee weapon or Unarmed Strike, you gain 10 Temporary Hit Points for 1 minute. While you have any, your melee weapons and Unarmed Strikes deal an extra 1d6 Necrotic damage.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 272</i></p>
+		</description>
+		<sheet>
+			<description>On a melee kill: 10 Temporary HP for 1 minute, and +1d6 Necrotic melee damage while they last. [GHCG25]</description>
+		</sheet>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Rare</set>
+			<set name="attunement">true</set>
+			<set name="cost" currency="gp">4000</set>
+			<set name="slot">neck</set>
+		</setters>
+	</element>
+
+	<element name="Telltale Heart" type="Magic Item" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_MAGIC_ITEM_TELLTALE_HEART">
+		<description>
+			<p>When you become Frightened, you can make a DC 15 Wisdom save to end it. Once until the next dawn, you can give yourself Advantage on an Intelligence check while holding the stone.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 272</i></p>
+		</description>
+		<sheet usage="1/Dawn">
+			<description>Advantage on an Intelligence check. When Frightened, a DC 15 Wis save ends it. [GHCG25]</description>
+		</sheet>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+			<set name="attunement">true</set>
+			<set name="cost" currency="gp">400</set>
+		</setters>
+	</element>
+
+	<element name="Thought Talker Orbs" type="Magic Item" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_MAGIC_ITEM_THOUGHT_TALKER_ORBS">
+		<description>
+			<p>As a Magic action, you touch the two orbs together to activate them for 7 days. A creature that comes within 5 feet of the marble-sized Emitter Orb for the first time on a turn or starts its turn there makes a DC 13 Wisdom save. On a failure, whoever holds the fist-sized Receiver Orb knows its surface thoughts for 1 minute. On a success, it is immune for 24 hours.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 272</i></p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Rare</set>
+			<set name="cost" currency="gp">4000</set>
+		</setters>
+	</element>
+
+	<element name="Thricecall Mirror" type="Magic Item" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_MAGIC_ITEM_THRICECALL_MIRROR">
+		<description>
+			<p>As a Magic action, you speak an extraplanar being’s true name three times to summon it within 5 feet. It keeps its free will and owes you nothing. It can’t leave for 1 minute, then returns home unless it can travel between planes and chooses to stay.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 273</i></p>
+		</description>
+		<sheet action="Action">
+			<description>Summon an extraplanar being by its true name. It keeps its free will. [GHCG25]</description>
+		</sheet>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Very Rare</set>
+			<set name="cost" currency="gp">40000</set>
+		</setters>
+	</element>
+
+	<element name="Toadstool Toddy" type="Magic Item" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_MAGIC_ITEM_TOADSTOOL_TODDY">
+		<description>
+			<p>A Humanoid that drinks this is immune to Fire and Cold damage for 1 hour.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 273</i></p>
+		</description>
+		<setters>
+			<set name="category">Potions</set>
+			<set name="type">Potion</set>
+			<set name="rarity">Rare</set>
+			<set name="cost" currency="gp">4000</set>
+			<set name="stackable">true</set>
+		</setters>
+	</element>
+
+	<element name="Tormach’s Blessed Weapon" type="Magic Item" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_MAGIC_ITEM_TORMACHS_BLESSED_WEAPON">
+		<description>
+			<p>When you hit with this weapon, you can force the target to succeed on a DC 15 Strength save or fall Prone. Once a creature fails, you can’t do this until the next dawn. Each dawn, roll 1d20. On a 1 or 2, the blessing ends.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 273</i></p>
+		</description>
+		<sheet usage="1/Dawn">
+			<description>On a hit: DC 15 Str save or Prone (until one creature fails). [GHCG25]</description>
+		</sheet>
+		<setters>
+			<set name="category">Magic Weapons</set>
+			<set name="type" addition="Any Melee Weapon">Weapon</set>
+			<set name="weapon">ID_INTERNAL_WEAPON_CATEGORY_SIMPLE_MELEE||ID_INTERNAL_WEAPON_CATEGORY_MARTIAL_MELEE</set>
+			<set name="rarity">Common</set>
+			<set name="cost" currency="gp">100</set>
+		</setters>
+	</element>
+
+	<element name="Vilesmog Bomb" type="Magic Item" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_MAGIC_ITEM_VILESMOG_BOMB">
+		<description>
+			<p>As a Magic action, you throw it up to 30 feet to fill a 15-foot-radius Sphere for 2 rounds. A creature that enters it or starts its turn there loses Resistance and Immunity to Poison damage and has Vulnerability to it for 1 minute.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 273</i></p>
+		</description>
+		<sheet action="Action">
+			<description>30 ft., 15-ft.-radius Sphere for 2 rounds: Vulnerability to Poison damage for 1 minute. [GHCG25]</description>
+		</sheet>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+			<set name="cost" currency="gp">400</set>
+			<set name="stackable">true</set>
+		</setters>
+	</element>
+
+	<element name="Wand of Silence" type="Magic Item" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_MAGIC_ITEM_WAND_OF_SILENCE">
+		<description>
+			<p>It has 7 charges and regains 1d6 + 1 daily at dawn. You can expend 1 to cast <i>Silence</i> (the book gives a save DC of 15, though the spell has no save). If you expend the last charge, roll a d20. On a 1, the wand crumbles.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 273</i></p>
+		</description>
+		<sheet>
+			<description>Cast Silence. [GHCG25]</description>
+		</sheet>
+		<setters>
+			<set name="category">Wands</set>
+			<set name="type">Wand</set>
+			<set name="rarity">Uncommon</set>
+			<set name="attunement" addition="by a Spellcaster">true</set>
+			<set name="cost" currency="gp">400</set>
+			<set name="slot">onehand</set>
+			<set name="charges">7</set>
+		</setters>
+	</element>
+
+	<element name="Wand of the Poltergeist" type="Magic Item" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_MAGIC_ITEM_WAND_OF_THE_POLTERGEIST">
+		<description>
+			<p>It has 7 charges and regains 1d6 + 1 daily at dusk. You can cast these from it, with your spell save DC: <i>Animate Objects</i> (4 charges), <i>Major Image</i> (3), or <i>Shatter</i> (2). If you expend the last charge, roll a d20. On a 20, the wand is destroyed.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 273</i></p>
+		</description>
+		<sheet>
+			<description>Cast Animate Objects (4), Major Image (3), or Shatter (2). [GHCG25]</description>
+		</sheet>
+		<setters>
+			<set name="category">Wands</set>
+			<set name="type">Wand</set>
+			<set name="rarity">Very Rare</set>
+			<set name="attunement" addition="by a Spellcaster">true</set>
+			<set name="cost" currency="gp">40000</set>
+			<set name="slot">onehand</set>
+			<set name="charges">7</set>
+		</setters>
+	</element>
+
+	<element name="Wraps of Aphaeleon" type="Magic Item" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_MAGIC_ITEM_WRAPS_OF_APHAELEON">
+		<description>
+			<p>On your turn, you can spend 3 Focus Points to end the Incapacitated, Paralyzed, or Stunned condition on yourself, with no action.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 273</i></p>
+		</description>
+		<sheet usage="3 Focus Points">
+			<description>End Incapacitated, Paralyzed, or Stunned on yourself. [GHCG25]</description>
+		</sheet>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Rare</set>
+			<set name="attunement" addition="by a Monk">true</set>
+			<set name="cost" currency="gp">4000</set>
+			<set name="slot">hands</set>
+		</setters>
+	</element>
+
+	<element name="Dämglesvir (Aspirant)" type="Magic Item" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_MAGIC_ITEM_D_MGLESVIR_ASPIRANT">
+		<description>
+			<p>This is the Aspirant tier. You reach a higher tier by a milestone agreed with your GM. Use the version of this item for your tier.</p>
+			<p class="indent"><b><i>Aspirant.</i></b> You have a +2 bonus to attack and damage rolls with this sword. Any weapon you wield deals an extra 1d6 Force damage.</p>
+			<p class="indent"><b><i>Aspirant Curse.</i></b> You have Disadvantage on Constitution saves.</p>
+			<p class="indent"><b><i>Attunement.</i></b> You can’t end it by choice, won’t part with the artifact, and share delusions with everyone attuned to one of the four (DC 20 or higher Insight or Perception with the Search action sees through them). If the curse is ended or suppressed, the Attunement breaks.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 275</i></p>
+		</description>
+		<sheet>
+			<description>Your weapons deal +1d6 Force damage. Disadvantage on Con saves. [GHCG25]</description>
+		</sheet>
+		<setters>
+			<set name="category">Magic Weapons</set>
+			<set name="type" addition="Longsword">Weapon</set>
+			<set name="weapon">Longsword</set>
+			<set name="rarity">Artifact</set>
+			<set name="attunement">true</set>
+			<set name="enhancement">2</set>
+		</setters>
+	</element>
+
+	<element name="Dämglesvir (Adept)" type="Magic Item" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_MAGIC_ITEM_D_MGLESVIR_ADEPT">
+		<description>
+			<p>This is the Adept tier. It suits characters of level 5 to 10. You reach a higher tier by a milestone agreed with your GM. Use the version of this item for your tier.</p>
+			<p class="indent"><b><i>Aspirant.</i></b> You have a +2 bonus to attack and damage rolls with this sword. Any weapon you wield deals an extra 1d6 Force damage.</p>
+			<p class="indent"><b><i>Aspirant Curse.</i></b> You have Disadvantage on Constitution saves.</p>
+			<p class="indent"><b><i>Adept.</i></b> A creature the sword damages can’t regain Hit Points until the start of your next turn. With the Attack action, one attack can be a sweep: attack each creature of your choice in reach, a number of times equal to your Proficiency Bonus per Long Rest.</p>
+			<p class="indent"><b><i>Adept Curse.</i></b> Each hit with the sword reduces your Hit Point maximum by 1 until you finish a Long Rest.</p>
+			<p class="indent"><b><i>Attunement.</i></b> You can’t end it by choice, won’t part with the artifact, and share delusions with everyone attuned to one of the four (DC 20 or higher Insight or Perception with the Search action sees through them). If the curse is ended or suppressed, the Attunement breaks.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 275</i></p>
+		</description>
+		<sheet usage="{{proficiency}}/Long Rest">
+			<description>Sweep: attack each creature of your choice in reach. Your weapons deal +1d6 Force damage. Disadvantage on Con saves; each hit costs 1 maximum HP. [GHCG25]</description>
+		</sheet>
+		<setters>
+			<set name="category">Magic Weapons</set>
+			<set name="type" addition="Longsword">Weapon</set>
+			<set name="weapon">Longsword</set>
+			<set name="rarity">Artifact</set>
+			<set name="attunement">true</set>
+			<set name="enhancement">2</set>
+		</setters>
+	</element>
+
+	<element name="Dämglesvir (Master)" type="Magic Item" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_MAGIC_ITEM_D_MGLESVIR_MASTER">
+		<description>
+			<p>This is the Master tier. It suits characters of level 11 and above. You reach a higher tier by a milestone agreed with your GM. Use the version of this item for your tier.</p>
+			<p class="indent"><b><i>Aspirant.</i></b> You have a +2 bonus to attack and damage rolls with this sword. Any weapon you wield deals an extra 1d6 Force damage.</p>
+			<p class="indent"><b><i>Aspirant Curse.</i></b> You have Disadvantage on Constitution saves.</p>
+			<p class="indent"><b><i>Adept.</i></b> A creature the sword damages can’t regain Hit Points until the start of your next turn. With the Attack action, one attack can be a sweep: attack each creature of your choice in reach, a number of times equal to your Proficiency Bonus per Long Rest.</p>
+			<p class="indent"><b><i>Adept Curse.</i></b> Each hit with the sword reduces your Hit Point maximum by 1 until you finish a Long Rest.</p>
+			<p class="indent"><b><i>Master.</i></b> Once per Long Rest when you hit a creature with 100 Hit Points or fewer, it must succeed on a DC 20 Constitution save or die.</p>
+			<p class="indent"><b><i>Master Curse.</i></b> After you hit with the sword, you can’t regain Hit Points until the start of your next turn. You gain as many Temporary Hit Points instead.</p>
+			<p class="indent"><b><i>Attunement.</i></b> You can’t end it by choice, won’t part with the artifact, and share delusions with everyone attuned to one of the four (DC 20 or higher Insight or Perception with the Search action sees through them). If the curse is ended or suppressed, the Attunement breaks.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 275</i></p>
+		</description>
+		<sheet usage="{{proficiency}}/Long Rest">
+			<description>Sweep: attack each creature of your choice in reach. Once per Long Rest, slay a creature with 100 HP or fewer (DC 20 Con save). Your weapons deal +1d6 Force damage. Disadvantage on Con saves; each hit costs 1 maximum HP and turns healing into Temporary HP. [GHCG25]</description>
+		</sheet>
+		<setters>
+			<set name="category">Magic Weapons</set>
+			<set name="type" addition="Longsword">Weapon</set>
+			<set name="weapon">Longsword</set>
+			<set name="rarity">Artifact</set>
+			<set name="attunement">true</set>
+			<set name="enhancement">2</set>
+		</setters>
+	</element>
+
+	<element name="Hearthfire Breastplate (Aspirant)" type="Magic Item" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_MAGIC_ITEM_HEARTHFIRE_BREASTPLATE_ASPIRANT">
+		<description>
+			<p>This is the Aspirant tier. You reach a higher tier by a milestone agreed with your GM. Use the version of this item for your tier.</p>
+			<p class="indent"><b><i>Aspirant.</i></b> You have a +2 bonus to AC and saves. You can cast <i>Shield</i> a number of times equal to your Proficiency Bonus per Long Rest.</p>
+			<p class="indent"><b><i>Aspirant Curse.</i></b> You have Disadvantage on Dexterity saves, even when you aren’t wearing it.</p>
+			<p class="indent"><b><i>Attunement.</i></b> You can’t end it by choice, won’t part with the artifact, and share delusions with everyone attuned to one of the four (DC 20 or higher Insight or Perception with the Search action sees through them). If the curse is ended or suppressed, the Attunement breaks.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 276</i></p>
+		</description>
+		<sheet usage="{{proficiency}}/Long Rest">
+			<description>Cast Shield. Disadvantage on Dex saves. [GHCG25]</description>
+		</sheet>
+		<setters>
+			<set name="category">Magic Armor</set>
+			<set name="type" addition="Breastplate">Armor</set>
+			<set name="armor">Breastplate</set>
+			<set name="rarity">Artifact</set>
+			<set name="attunement">true</set>
+			<set name="enhancement">2</set>
+			<set name="slot">body</set>
+		</setters>
+		<rules>
+			<stat name="ac:misc" value="2" />
+			<stat name="strength:save:misc" value="2" />
+			<stat name="dexterity:save:misc" value="2" />
+			<stat name="constitution:save:misc" value="2" />
+			<stat name="intelligence:save:misc" value="2" />
+			<stat name="wisdom:save:misc" value="2" />
+			<stat name="charisma:save:misc" value="2" />
+		</rules>
+	</element>
+
+	<element name="Hearthfire Breastplate (Adept)" type="Magic Item" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_MAGIC_ITEM_HEARTHFIRE_BREASTPLATE_ADEPT">
+		<description>
+			<p>This is the Adept tier. It suits characters of level 5 to 10. You reach a higher tier by a milestone agreed with your GM. Use the version of this item for your tier.</p>
+			<p class="indent"><b><i>Aspirant.</i></b> You have a +2 bonus to AC and saves. You can cast <i>Shield</i> a number of times equal to your Proficiency Bonus per Long Rest.</p>
+			<p class="indent"><b><i>Aspirant Curse.</i></b> You have Disadvantage on Dexterity saves, even when you aren’t wearing it.</p>
+			<p class="indent"><b><i>Adept.</i></b> As a Magic action, up to six creatures you can see within 30 feet gain 1d4 + 5 Temporary Hit Points, a number of times equal to your Proficiency Bonus per Long Rest. Creatures other than you have +2 to AC while they have them.</p>
+			<p class="indent"><b><i>Adept Curse.</i></b> When an ally within 60 feet loses Temporary Hit Points to damage, you take Psychic damage equal to half of them, which can’t be reduced.</p>
+			<p class="indent"><b><i>Attunement.</i></b> You can’t end it by choice, won’t part with the artifact, and share delusions with everyone attuned to one of the four (DC 20 or higher Insight or Perception with the Search action sees through them). If the curse is ended or suppressed, the Attunement breaks.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 276</i></p>
+		</description>
+		<sheet usage="{{proficiency}}/Long Rest">
+			<description>Cast Shield; and as often, as a Magic action, up to six creatures within 30 ft. gain 1d4 + 5 Temporary HP (+2 AC while they last). Disadvantage on Dex saves. [GHCG25]</description>
+		</sheet>
+		<setters>
+			<set name="category">Magic Armor</set>
+			<set name="type" addition="Breastplate">Armor</set>
+			<set name="armor">Breastplate</set>
+			<set name="rarity">Artifact</set>
+			<set name="attunement">true</set>
+			<set name="enhancement">2</set>
+			<set name="slot">body</set>
+		</setters>
+		<rules>
+			<stat name="ac:misc" value="2" />
+			<stat name="strength:save:misc" value="2" />
+			<stat name="dexterity:save:misc" value="2" />
+			<stat name="constitution:save:misc" value="2" />
+			<stat name="intelligence:save:misc" value="2" />
+			<stat name="wisdom:save:misc" value="2" />
+			<stat name="charisma:save:misc" value="2" />
+		</rules>
+	</element>
+
+	<element name="Hearthfire Breastplate (Master)" type="Magic Item" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_MAGIC_ITEM_HEARTHFIRE_BREASTPLATE_MASTER">
+		<description>
+			<p>This is the Master tier. It suits characters of level 11 and above. You reach a higher tier by a milestone agreed with your GM. Use the version of this item for your tier.</p>
+			<p class="indent"><b><i>Aspirant.</i></b> You have a +2 bonus to AC and saves. You can cast <i>Shield</i> a number of times equal to your Proficiency Bonus per Long Rest.</p>
+			<p class="indent"><b><i>Aspirant Curse.</i></b> You have Disadvantage on Dexterity saves, even when you aren’t wearing it.</p>
+			<p class="indent"><b><i>Adept.</i></b> As a Magic action, up to six creatures you can see within 30 feet gain 1d4 + 5 Temporary Hit Points, a number of times equal to your Proficiency Bonus per Long Rest. Creatures other than you have +2 to AC while they have them.</p>
+			<p class="indent"><b><i>Adept Curse.</i></b> When an ally within 60 feet loses Temporary Hit Points to damage, you take Psychic damage equal to half of them, which can’t be reduced.</p>
+			<p class="indent"><b><i>Master.</i></b> Once per Long Rest when a creature you can see within 30 feet takes damage, you can take a Reaction to make it immune to all damage until the start of your next turn, including that damage.</p>
+			<p class="indent"><b><i>Master Curse.</i></b> When an ally you can see drops to 0 Hit Points, you are Frightened for 1 minute, or Paralyzed if it dies. You make a DC 16 Wisdom save at the end of each of your turns to end this.</p>
+			<p class="indent"><b><i>Attunement.</i></b> You can’t end it by choice, won’t part with the artifact, and share delusions with everyone attuned to one of the four (DC 20 or higher Insight or Perception with the Search action sees through them). If the curse is ended or suppressed, the Attunement breaks.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 276</i></p>
+		</description>
+		<sheet usage="{{proficiency}}/Long Rest">
+			<description>Cast Shield; and as often, as a Magic action, up to six creatures within 30 ft. gain 1d4 + 5 Temporary HP (+2 AC while they last). 1/Long Rest, Reaction: a creature within 30 ft. is immune to all damage until your next turn. Disadvantage on Dex saves. [GHCG25]</description>
+		</sheet>
+		<setters>
+			<set name="category">Magic Armor</set>
+			<set name="type" addition="Breastplate">Armor</set>
+			<set name="armor">Breastplate</set>
+			<set name="rarity">Artifact</set>
+			<set name="attunement">true</set>
+			<set name="enhancement">2</set>
+			<set name="slot">body</set>
+		</setters>
+		<rules>
+			<stat name="ac:misc" value="2" />
+			<stat name="strength:save:misc" value="2" />
+			<stat name="dexterity:save:misc" value="2" />
+			<stat name="constitution:save:misc" value="2" />
+			<stat name="intelligence:save:misc" value="2" />
+			<stat name="wisdom:save:misc" value="2" />
+			<stat name="charisma:save:misc" value="2" />
+		</rules>
+	</element>
+
+	<element name="Indorius’s Crown (Aspirant)" type="Magic Item" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_MAGIC_ITEM_INDORIUSS_CROWN_ASPIRANT">
+		<description>
+			<p>This is the Aspirant tier. You reach a higher tier by a milestone agreed with your GM. Use the version of this item for your tier.</p>
+			<p class="indent"><b><i>Aspirant.</i></b> You have Advantage on Charisma checks and saves. The crown has 12 charges and regains 2d4 + 4 at dawn. You can cast these from it (save DC 18): <i>Hellish Rebuke</i> (1), <i>Hold Person</i> (2), <i>Suggestion</i> (2), <i>Compulsion</i> (4), or <i>Dominate Person</i> (5).</p>
+			<p class="indent"><b><i>Aspirant Curse.</i></b> You have Disadvantage on Insight checks and Wisdom saves.</p>
+			<p class="indent"><b><i>Attunement.</i></b> You can’t end it by choice, won’t part with the artifact, and share delusions with everyone attuned to one of the four (DC 20 or higher Insight or Perception with the Search action sees through them). If the curse is ended or suppressed, the Attunement breaks.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 276</i></p>
+		</description>
+		<sheet>
+			<description>Cast Hellish Rebuke (1), Hold Person (2), Suggestion (2), Compulsion (4), or Dominate Person (5), DC 18. Advantage on Charisma checks and saves; Disadvantage on Insight and Wis saves. [GHCG25]</description>
+		</sheet>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Artifact</set>
+			<set name="attunement">true</set>
+			<set name="slot">head</set>
+			<set name="charges">12</set>
+		</setters>
+	</element>
+
+	<element name="Indorius’s Crown (Adept)" type="Magic Item" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_MAGIC_ITEM_INDORIUSS_CROWN_ADEPT">
+		<description>
+			<p>This is the Adept tier. It suits characters of level 5 to 10. You reach a higher tier by a milestone agreed with your GM. Use the version of this item for your tier.</p>
+			<p class="indent"><b><i>Aspirant.</i></b> You have Advantage on Charisma checks and saves. The crown has 12 charges and regains 2d4 + 4 at dawn. You can cast these from it (save DC 18): <i>Hellish Rebuke</i> (1), <i>Hold Person</i> (2), <i>Suggestion</i> (2), <i>Compulsion</i> (4), or <i>Dominate Person</i> (5).</p>
+			<p class="indent"><b><i>Aspirant Curse.</i></b> You have Disadvantage on Insight checks and Wisdom saves.</p>
+			<p class="indent"><b><i>Adept.</i></b> As a Bonus Action, a Friendly creature that can see or hear you must use its Reaction to make a weapon attack or Unarmed Strike, or cast a cantrip or a spell of level 2 or lower with a casting time of an action, a number of times equal to your Proficiency Bonus per Long Rest. While you aren’t Unconscious, Friendly creatures within 10 feet that can see or hear you add 1d4 to attack rolls and saves.</p>
+			<p class="indent"><b><i>Adept Curse.</i></b> When an ally within 10 feet misses an attack or fails an ability check, it is Frightened of you until the end of its next turn, even if immune.</p>
+			<p class="indent"><b><i>Attunement.</i></b> You can’t end it by choice, won’t part with the artifact, and share delusions with everyone attuned to one of the four (DC 20 or higher Insight or Perception with the Search action sees through them). If the curse is ended or suppressed, the Attunement breaks.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 276</i></p>
+		</description>
+		<sheet>
+			<description>Cast Hellish Rebuke (1), Hold Person (2), Suggestion (2), Compulsion (4), or Dominate Person (5), DC 18. Bonus Action, {{proficiency}}/Long Rest: a Friendly creature acts with its Reaction. Friendly creatures within 10 ft. add 1d4 to attacks and saves. [GHCG25]</description>
+		</sheet>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Artifact</set>
+			<set name="attunement">true</set>
+			<set name="slot">head</set>
+			<set name="charges">12</set>
+		</setters>
+	</element>
+
+	<element name="Indorius’s Crown (Master)" type="Magic Item" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_MAGIC_ITEM_INDORIUSS_CROWN_MASTER">
+		<description>
+			<p>This is the Master tier. It suits characters of level 11 and above. You reach a higher tier by a milestone agreed with your GM. Use the version of this item for your tier.</p>
+			<p class="indent"><b><i>Aspirant.</i></b> You have Advantage on Charisma checks and saves. The crown has 12 charges and regains 2d4 + 4 at dawn. You can cast these from it (save DC 18): <i>Hellish Rebuke</i> (1), <i>Hold Person</i> (2), <i>Suggestion</i> (2), <i>Compulsion</i> (4), or <i>Dominate Person</i> (5).</p>
+			<p class="indent"><b><i>Aspirant Curse.</i></b> You have Disadvantage on Insight checks and Wisdom saves.</p>
+			<p class="indent"><b><i>Adept.</i></b> As a Bonus Action, a Friendly creature that can see or hear you must use its Reaction to make a weapon attack or Unarmed Strike, or cast a cantrip or a spell of level 2 or lower with a casting time of an action, a number of times equal to your Proficiency Bonus per Long Rest. While you aren’t Unconscious, Friendly creatures within 10 feet that can see or hear you add 1d4 to attack rolls and saves.</p>
+			<p class="indent"><b><i>Adept Curse.</i></b> When an ally within 10 feet misses an attack or fails an ability check, it is Frightened of you until the end of its next turn, even if immune.</p>
+			<p class="indent"><b><i>Master.</i></b> After you roll a Charisma check, you can treat the roll as a 14. Once per Long Rest, you can cast <i>Dominate Monster</i> or <i>Power Word Stun</i> (save DC 18).</p>
+			<p class="indent"><b><i>Master Curse.</i></b> If you can’t see or hear a Friendly creature within 10 feet, you have Disadvantage on attack rolls and can’t concentrate on spells. Summoned and conjured creatures don’t count.</p>
+			<p class="indent"><b><i>Attunement.</i></b> You can’t end it by choice, won’t part with the artifact, and share delusions with everyone attuned to one of the four (DC 20 or higher Insight or Perception with the Search action sees through them). If the curse is ended or suppressed, the Attunement breaks.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 276</i></p>
+		</description>
+		<sheet>
+			<description>Cast Hellish Rebuke (1), Hold Person (2), Suggestion (2), Compulsion (4), or Dominate Person (5), DC 18. 1/Long Rest: Dominate Monster or Power Word Stun. Charisma checks can be a 14. Bonus Action, {{proficiency}}/Long Rest: a Friendly creature acts with its Reaction. Friendly creatures within 10 ft. add 1d4 to attacks and saves. [GHCG25]</description>
+		</sheet>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Artifact</set>
+			<set name="attunement">true</set>
+			<set name="slot">head</set>
+			<set name="charges">12</set>
+		</setters>
+	</element>
+
+	<element name="Ulmyr’s Eye (Aspirant)" type="Magic Item" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_MAGIC_ITEM_ULMYRS_EYE_ASPIRANT">
+		<description>
+			<p>This is the Aspirant tier. You reach a higher tier by a milestone agreed with your GM. Use the version of this item for your tier.</p>
+			<p class="indent"><b><i>Aspirant.</i></b> You know <i>Guidance</i>. The orb has 12 charges and regains 2d4 + 4 at dawn. You can cast these from it (save DC 18): <i>Augury</i> (2), <i>Detect Thoughts</i> (2), <i>Clairvoyance</i> (3), <i>Divination</i> (4), or <i>Scrying</i> (5).</p>
+			<p class="indent"><b><i>Aspirant Curse.</i></b> You have Disadvantage on Perception and Investigation checks.</p>
+			<p class="indent"><b><i>Attunement.</i></b> You can’t end it by choice, won’t part with the artifact, and share delusions with everyone attuned to one of the four (DC 20 or higher Insight or Perception with the Search action sees through them). If the curse is ended or suppressed, the Attunement breaks.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 277</i></p>
+		</description>
+		<sheet>
+			<description>Cast Augury (2), Detect Thoughts (2), Clairvoyance (3), Divination (4), or Scrying (5), DC 18. Disadvantage on Perception and Investigation. [GHCG25]</description>
+		</sheet>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Artifact</set>
+			<set name="attunement">true</set>
+			<set name="slot">onehand</set>
+			<set name="charges">12</set>
+		</setters>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_GUIDANCE" />
+		</rules>
+	</element>
+
+	<element name="Ulmyr’s Eye (Adept)" type="Magic Item" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_MAGIC_ITEM_ULMYRS_EYE_ADEPT">
+		<description>
+			<p>This is the Adept tier. It suits characters of level 5 to 10. You reach a higher tier by a milestone agreed with your GM. Use the version of this item for your tier.</p>
+			<p class="indent"><b><i>Aspirant.</i></b> You know <i>Guidance</i>. The orb has 12 charges and regains 2d4 + 4 at dawn. You can cast these from it (save DC 18): <i>Augury</i> (2), <i>Detect Thoughts</i> (2), <i>Clairvoyance</i> (3), <i>Divination</i> (4), or <i>Scrying</i> (5).</p>
+			<p class="indent"><b><i>Aspirant Curse.</i></b> You have Disadvantage on Perception and Investigation checks.</p>
+			<p class="indent"><b><i>Adept.</i></b> While holding the orb, when a creature you can see within 60 feet makes a D20 Test, you can take a Reaction to give it Advantage or Disadvantage, a number of times equal to your Proficiency Bonus per Long Rest. While holding it, you can cast a prepared spell with charges equal to its level instead of a slot.</p>
+			<p class="indent"><b><i>Adept Curse.</i></b> When you finish a Long Rest, you must succeed on a DC 14 Wisdom save or gain only the benefits of a Short Rest.</p>
+			<p class="indent"><b><i>Attunement.</i></b> You can’t end it by choice, won’t part with the artifact, and share delusions with everyone attuned to one of the four (DC 20 or higher Insight or Perception with the Search action sees through them). If the curse is ended or suppressed, the Attunement breaks.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 277</i></p>
+		</description>
+		<sheet>
+			<description>Cast Augury (2), Detect Thoughts (2), Clairvoyance (3), Divination (4), or Scrying (5), DC 18, or a prepared spell (charges = level). Reaction, {{proficiency}}/Long Rest: Advantage or Disadvantage on a D20 Test within 60 ft. Long Rest: DC 14 Wis save or only a Short Rest. [GHCG25]</description>
+		</sheet>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Artifact</set>
+			<set name="attunement">true</set>
+			<set name="slot">onehand</set>
+			<set name="charges">12</set>
+		</setters>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_GUIDANCE" />
+		</rules>
+	</element>
+
+	<element name="Ulmyr’s Eye (Master)" type="Magic Item" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_MAGIC_ITEM_ULMYRS_EYE_MASTER">
+		<description>
+			<p>This is the Master tier. It suits characters of level 11 and above. You reach a higher tier by a milestone agreed with your GM. Use the version of this item for your tier.</p>
+			<p class="indent"><b><i>Aspirant.</i></b> You know <i>Guidance</i>. The orb has 12 charges and regains 2d4 + 4 at dawn. You can cast these from it (save DC 18): <i>Augury</i> (2), <i>Detect Thoughts</i> (2), <i>Clairvoyance</i> (3), <i>Divination</i> (4), or <i>Scrying</i> (5).</p>
+			<p class="indent"><b><i>Aspirant Curse.</i></b> You have Disadvantage on Perception and Investigation checks.</p>
+			<p class="indent"><b><i>Adept.</i></b> While holding the orb, when a creature you can see within 60 feet makes a D20 Test, you can take a Reaction to give it Advantage or Disadvantage, a number of times equal to your Proficiency Bonus per Long Rest. While holding it, you can cast a prepared spell with charges equal to its level instead of a slot.</p>
+			<p class="indent"><b><i>Adept Curse.</i></b> When you finish a Long Rest, you must succeed on a DC 14 Wisdom save or gain only the benefits of a Short Rest.</p>
+			<p class="indent"><b><i>Master.</i></b> Once per Long Rest while holding the orb, you can cast <i>Foresight</i> with no Material component, for 1 hour.</p>
+			<p class="indent"><b><i>Master Curse.</i></b> When you roll Initiative, the orb casts <i>Phantasmal Killer</i> on you (save DC 14). Extreme distress can also trigger this.</p>
+			<p class="indent"><b><i>Attunement.</i></b> You can’t end it by choice, won’t part with the artifact, and share delusions with everyone attuned to one of the four (DC 20 or higher Insight or Perception with the Search action sees through them). If the curse is ended or suppressed, the Attunement breaks.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 277</i></p>
+		</description>
+		<sheet>
+			<description>Cast Augury (2), Detect Thoughts (2), Clairvoyance (3), Divination (4), or Scrying (5), DC 18, or a prepared spell (charges = level). 1/Long Rest: Foresight for 1 hour. Reaction, {{proficiency}}/Long Rest: Advantage or Disadvantage on a D20 Test within 60 ft. On Initiative, Phantasmal Killer targets you (DC 14). [GHCG25]</description>
+		</sheet>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Artifact</set>
+			<set name="attunement">true</set>
+			<set name="slot">onehand</set>
+			<set name="charges">12</set>
+		</setters>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_GUIDANCE" />
+		</rules>
+	</element>
+</elements>

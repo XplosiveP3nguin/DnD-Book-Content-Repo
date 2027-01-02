@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Parasite Patron</name>
+		<description>Personal-use Aurora content for Grim Hollow: The Player’s Guide (2024 Rules). Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Parasite Patron" type="Archetype" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_WARLOCK_PARASITE_PATRON">
+		<supports>Warlock Subclass</supports>
+		<description>
+			<p class="flavor">You’re never alone. You’re also never the only one eating.</p>
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_WARLOCK_PARASITE_PATRON_SPELL_SIPHON" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_WARLOCK_PARASITE_PATRON_PHYSICAL_SPECIMEN" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_WARLOCK_PARASITE_PATRON_SYMBIOTIC_SENTINEL" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_WARLOCK_PARASITE_PATRON_SPAWN_PAWN" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_WARLOCK_PARASITE_PATRON_LARVAL_REGENERATION" />
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 100</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_WARLOCK_PARASITE_PATRON_SPELL_SIPHON" level="3" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_WARLOCK_PARASITE_PATRON_PHYSICAL_SPECIMEN" level="3" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_WARLOCK_PARASITE_PATRON_SYMBIOTIC_SENTINEL" level="6" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_WARLOCK_PARASITE_PATRON_SPAWN_PAWN" level="10" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_WARLOCK_PARASITE_PATRON_LARVAL_REGENERATION" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Spell Siphon" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_WARLOCK_PARASITE_PATRON_SPELL_SIPHON">
+		<description>
+			<p>Right after a creature you can see within 60 feet casts a spell, you can take a Reaction to force a Charisma save against your spell save DC. On a failure, the book says it can’t cast “a spell” again for 8 hours, which reads as that spell. Meanwhile, if it was level 1 or higher and of a level you can cast, you have it prepared. You can hold spell levels up to 1 plus your Charisma modifier (minimum of 1) at once. You lose them if you are Incapacitated, die, or finish a Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 100</i></p>
+		</description>
+		<sheet alt="Spell Siphon" action="Reaction">
+			<description>When a creature within 60 ft. casts a spell: Cha save, or it loses the spell for 8 hours and you have it prepared. Hold up to {{spell siphon}} spell levels. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<stat name="spell siphon" value="1" bonus="base" />
+			<stat name="spell siphon" value="charisma:modifier" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Physical Specimen" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_WARLOCK_PARASITE_PATRON_PHYSICAL_SPECIMEN">
+		<description>
+			<p>As a Bonus Action once per Long Rest, you choose benefits up to your Charisma modifier (minimum of one) until you finish a Long Rest. You can swap one after each Short Rest.</p>
+			<ul><li>Your Hit Point maximum increases by your Warlock level.</li><li>You have Darkvision 60 feet, or 60 feet more.</li><li>Your Speed increases by 5 feet.</li><li>You have Advantage on saves to avoid or end being Poisoned.</li><li>Your jump distance is tripled, and you have a Climb Speed equal to your Speed.</li><li>You add your Charisma modifier to Athletics or Acrobatics checks.</li></ul>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 101</i></p>
+		</description>
+		<sheet alt="Physical Specimen" action="Bonus Action" usage="1/Long Rest">
+			<description>Choose {{charisma:modifier}} (min 1) physical benefits until your next Long Rest. Swap one after a Short Rest. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 6: Symbiotic Sentinel" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_WARLOCK_PARASITE_PATRON_SYMBIOTIC_SENTINEL">
+		<description>
+			<p>You can’t be surprised, have Advantage on Initiative rolls, and have Advantage on saves to avoid or end being Charmed or Frightened.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 101</i></p>
+		</description>
+		<sheet alt="Symbiotic Sentinel">
+			<description>Can’t be surprised. Advantage on Initiative, and on saves against Charmed and Frightened. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 10: Spawn Pawn" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_WARLOCK_PARASITE_PATRON_SPAWN_PAWN">
+		<description>
+			<p>You always have <i>Dominate Person</i> prepared and can cast it without a spell slot once per Long Rest. Damage can’t break your Concentration on it. A creature that succeeds on its save takes Psychic damage equal to your Warlock level.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 101</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_DOMINATE_PERSON" /></div>
+		</description>
+		<sheet alt="Spawn Pawn" usage="1/Long Rest">
+			<description>Cast Dominate Person without a slot. A successful save takes {{level:warlock}} Psychic damage, and damage can’t break your Concentration on it. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_DOMINATE_PERSON" spellcasting="Warlock" prepared="true" />
+		</rules>
+	</element>
+
+	<element name="Level 14: Larval Regeneration" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_WARLOCK_PARASITE_PATRON_LARVAL_REGENERATION">
+		<description>
+			<p>When you die, a parasite you control bursts from your corpse. It uses the Rat stat block with your Hit Points, Hit Dice, Intelligence, Wisdom, Charisma, class features, languages, and feats, but can’t cast spells. It vanishes if you return to life. Once per Long Rest.</p>
+			<p class="indent"><b><i>Burrowing Possession.</i></b> As a Magic action, it forces a Humanoid within 5 feet to make a Strength or Dexterity save (your choice) against your spell save DC. On a failure, it burrows in, dealing Piercing damage equal to your Warlock level. Inside, it can’t act, has Total Cover, and is immune to all damage but Psychic. On its turns, the creature can use an action to make a Constitution save to expel it within 5 feet. If the parasite is still inside when the creature’s turn ends, the creature takes Necrotic damage equal to twice your Warlock level. If this reduces it to 0 Hit Points, it dies, and you take over its body as if by <i>Reincarnate</i>, as its species.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 101</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_REINCARNATE" /></div>
+		</description>
+		<sheet alt="Larval Regeneration" usage="1/Long Rest">
+			<description>When you die, you become a parasite that can burrow into a Humanoid within 5 ft. (Str or Dex save) and take over its body if it dies. [GHPG24]</description>
+		</sheet>
+	</element>
+</elements>

@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Green Reaper</name>
+		<description>Personal-use Aurora content for Grim Hollow: The Player’s Guide (2024 Rules). Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Green Reaper" type="Archetype" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_RANGER_GREEN_REAPER">
+		<supports>Ranger Subclass</supports>
+		<description>
+			<p class="flavor">Nature provides. Specifically, it provides toxins.</p>
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_RANGER_GREEN_REAPER_ENVENOMED_ATTACK" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_RANGER_GREEN_REAPER_TOXIC_TRADECRAFT" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_RANGER_GREEN_REAPER_GREEN_REAPER_SPELLS" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_RANGER_GREEN_REAPER_POISON_CONTROL" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_RANGER_GREEN_REAPER_VARIEGATED_VEXATIONS" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_RANGER_GREEN_REAPER_PAIN_TOLERANCE" />
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 84</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_RANGER_GREEN_REAPER_ENVENOMED_ATTACK" level="3" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_RANGER_GREEN_REAPER_TOXIC_TRADECRAFT" level="3" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_RANGER_GREEN_REAPER_GREEN_REAPER_SPELLS" level="3" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_RANGER_GREEN_REAPER_POISON_CONTROL" level="7" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_RANGER_GREEN_REAPER_VARIEGATED_VEXATIONS" level="11" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_RANGER_GREEN_REAPER_PAIN_TOLERANCE" level="15" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Envenomed Attack" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_RANGER_GREEN_REAPER_ENVENOMED_ATTACK">
+		<description>
+			<p>As a Bonus Action, you coat a weapon or up to 20 pieces of ammunition with poison for 1 minute. It deals an extra 1d4 Poison damage on a hit, or 2d4 from Ranger level 11. You can do this a number of times equal to your Wisdom modifier (minimum of once) per Long Rest, or per Short or Long Rest from level 11.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 84</i></p>
+		</description>
+		<sheet alt="Envenomed Attack" action="Bonus Action" usage="{{envenomed attack:uses}}/Long Rest">
+			<description level="3">A weapon or 20 ammunition deals +1d4 Poison damage for 1 minute. [GHPG24]</description>
+			<description level="11">A weapon or 20 ammunition deals +2d4 Poison damage for 1 minute. Uses also return on a Short Rest. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<stat name="envenomed attack:uses" value="wisdom:modifier" bonus="base" />
+			<stat name="envenomed attack:uses" value="1" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Toxic Tradecraft" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_RANGER_GREEN_REAPER_TOXIC_TRADECRAFT">
+		<description>
+			<p>You gain a Poisoner’s Kit and proficiency with it, and double your Proficiency Bonus for checks with it. You can replace a lost kit with 1 hour of harvesting, even during a rest.</p>
+			<p class="indent">Once per turn when you deal Poison damage with a weapon attack, you can expend a spell slot. The attack deals an extra 1d6 Poison damage, and the target is Poisoned until the end of your next turn. You can also add one Toxin Effect allowed by the slot’s level, which lasts until the end of your next turn unless it says otherwise.</p>
+			<table><thead><tr><td>Slot</td><td>Toxin</td><td>Effect</td></tr></thead><tr><td>1+</td><td>Attenuate</td><td>While Poisoned: Disadvantage on Strength and Dexterity saves.</td></tr><tr><td>1+</td><td>Befuddled</td><td>While Poisoned: can’t speak, read, or write, and Disadvantage on Concentration saves.</td></tr><tr><td>1+</td><td>Uncoordinated</td><td>While Poisoned: no Reactions, Disengage, or Dodge.</td></tr><tr><td>2+</td><td>Debilitate</td><td>For 1 minute, it can’t regain Hit Points.</td></tr><tr><td>2+</td><td>Potent</td><td>For 1 minute, it loses Resistance to Poison damage.</td></tr><tr><td>2+</td><td>Suffer</td><td>For 1 minute, the first Poison damage it takes each turn deals an extra 1d6.</td></tr><tr><td>3+</td><td>Lingering</td><td>Poisoned for 10 minutes instead. It makes a Constitution save at the end of each of its turns to end this, with Disadvantage.</td></tr><tr><td>3+</td><td>Supernatural</td><td>When you damage it with a poisoned item, it loses Immunity to Poisoned and is Poisoned for 1 minute, with a Constitution save at the end of each of its turns to end both.</td></tr><tr><td>4+</td><td>Flesh Eating</td><td>Poisoned for 1 minute, taking 2d6 Acid damage at the start of each of its turns.</td></tr><tr><td>4+</td><td>Insensate</td><td>While Poisoned: also Blinded and Deafened.</td></tr><tr><td>4+</td><td>Paraplegia</td><td>While Poisoned: Speed 0 and Disadvantage on Dexterity saves.</td></tr><tr><td>5</td><td>Enhanced</td><td>One level 4 effect and one level 1 or 2 effect.</td></tr><tr><td>5</td><td>Stinging Application</td><td>For 1 minute, once per turn when you hit it with a poisoned item, an extra 5d6 Acid, Necrotic, or Poison damage.</td></tr></table>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 84</i></p>
+		</description>
+		<sheet alt="Toxic Tradecraft">
+			<description>Once per turn when a weapon attack deals Poison damage, expend a slot: +1d6 Poison, Poisoned until the end of your next turn, and a Toxin Effect. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_TOOL_PROFICIENCY_POISONERS_KIT" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Green Reaper Spells" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_RANGER_GREEN_REAPER_GREEN_REAPER_SPELLS">
+		<description>
+			<p>You always have these spells prepared from the level shown.</p>
+			<table><thead><tr><td>Ranger Level</td><td>Spells</td></tr></thead><tr><td>3</td><td><i>Detect Poison and Disease</i></td></tr><tr><td>5</td><td><i>Hold Person</i></td></tr><tr><td>9</td><td><i>Bestow Curse</i></td></tr><tr><td>13</td><td><i>Greater Invisibility</i></td></tr><tr><td>17</td><td><i>Cloudkill</i></td></tr></table>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 84</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_DETECT_POISON_AND_DISEASE" /><div element="ID_WOTC_PHB24_SPELL_HOLD_PERSON" /><div element="ID_WOTC_PHB24_SPELL_BESTOW_CURSE" /><div element="ID_WOTC_PHB24_SPELL_GREATER_INVISIBILITY" /><div element="ID_WOTC_PHB24_SPELL_CLOUDKILL" /></div>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_DETECT_POISON_AND_DISEASE" level="3" spellcasting="Ranger" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_HOLD_PERSON" level="5" spellcasting="Ranger" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_BESTOW_CURSE" level="9" spellcasting="Ranger" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_GREATER_INVISIBILITY" level="13" spellcasting="Ranger" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_CLOUDKILL" level="17" spellcasting="Ranger" prepared="true" />
+		</rules>
+	</element>
+
+	<element name="Level 7: Poison Control" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_RANGER_GREEN_REAPER_POISON_CONTROL">
+		<description>
+			<p>You have Resistance to Poison damage and Advantage on saves to avoid or end being Poisoned. You can cast <i>Protection from Poison</i> without a spell slot a number of times equal to your Wisdom modifier (minimum of once) per Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 84</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_PROTECTION_FROM_POISON" /></div>
+		</description>
+		<sheet alt="Poison Control" usage="{{poison control:uses}}/Long Rest">
+			<description>Cast Protection from Poison without a slot. Advantage on saves against Poisoned. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_POISON" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_PROTECTION_FROM_POISON" spellcasting="Ranger" />
+			<stat name="poison control:uses" value="wisdom:modifier" bonus="base" />
+			<stat name="poison control:uses" value="1" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Level 11: Variegated Vexations" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_RANGER_GREEN_REAPER_VARIEGATED_VEXATIONS">
+		<description>
+			<p>When you would deal Poison damage with a weapon attack, you can make it Acid or Necrotic.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 85</i></p>
+		</description>
+		<sheet alt="Variegated Vexations">
+			<description>Weapon Poison damage can be Acid or Necrotic. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 15: Pain Tolerance" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_RANGER_GREEN_REAPER_PAIN_TOLERANCE">
+		<description>
+			<p>Right before you take damage from a creature you can see within 60 feet, you can take a Reaction to gain Temporary Hit Points equal to the damage. Any left at the end of your next turn vanish. You can do this a number of times equal to your Wisdom modifier (minimum of once) per Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 85</i></p>
+		</description>
+		<sheet alt="Pain Tolerance" action="Reaction" usage="{{pain tolerance:uses}}/Long Rest">
+			<description>Before taking damage from a creature within 60 ft., gain that much Temporary HP until the end of your next turn. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<stat name="pain tolerance:uses" value="wisdom:modifier" bonus="base" />
+			<stat name="pain tolerance:uses" value="1" bonus="base" />
+		</rules>
+	</element>
+</elements>

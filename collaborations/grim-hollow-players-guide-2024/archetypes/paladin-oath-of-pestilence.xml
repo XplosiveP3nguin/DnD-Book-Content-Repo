@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Oath of Pestilence</name>
+		<description>Personal-use Aurora content for Grim Hollow: The Player’s Guide (2024 Rules). Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Oath of Pestilence" type="Archetype" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_PALADIN_OATH_OF_PESTILENCE">
+		<supports>Paladin Subclass</supports>
+		<description>
+			<p class="flavor">You’ve never taken a sick day. You’ve caused plenty.</p>
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_PALADIN_OATH_OF_PESTILENCE_DEBILITATING_FEVER" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_PALADIN_OATH_OF_PESTILENCE_ENTROPIC_INFECTION" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_PALADIN_OATH_OF_PESTILENCE_OATH_OF_PESTILENCE_SPELLS" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_PALADIN_OATH_OF_PESTILENCE_AURA_OF_RAMPANT_SICKNESS" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_PALADIN_OATH_OF_PESTILENCE_DISGUSTING_RESILIENCE" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_PALADIN_OATH_OF_PESTILENCE_PLAGUEBRINGER" />
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 80</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_PALADIN_OATH_OF_PESTILENCE_DEBILITATING_FEVER" level="3" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_PALADIN_OATH_OF_PESTILENCE_ENTROPIC_INFECTION" level="3" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_PALADIN_OATH_OF_PESTILENCE_OATH_OF_PESTILENCE_SPELLS" level="3" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_PALADIN_OATH_OF_PESTILENCE_AURA_OF_RAMPANT_SICKNESS" level="7" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_PALADIN_OATH_OF_PESTILENCE_DISGUSTING_RESILIENCE" level="15" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_PALADIN_OATH_OF_PESTILENCE_PLAGUEBRINGER" level="20" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Debilitating Fever" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_PALADIN_OATH_OF_PESTILENCE_DEBILITATING_FEVER">
+		<description>
+			<p>When you hit with a weapon or Unarmed Strike, you can expend a use of Channel Divinity to make the creature Poisoned and Incapacitated for 1 minute. It makes a Constitution save at the end of each of its turns to end this.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 80</i></p>
+		</description>
+		<sheet alt="Debilitating Fever">
+			<description>Channel Divinity on a hit: Poisoned and Incapacitated for 1 minute, Con save each turn to end. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 3: Entropic Infection" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_PALADIN_OATH_OF_PESTILENCE_ENTROPIC_INFECTION">
+		<description>
+			<p>As a Magic action, you expend a use of Channel Divinity on a creature you can see within 30 feet. For 1 minute, your damage to it deals an extra 2d6 Necrotic damage, and it loses Resistance and Immunity to Necrotic damage. It makes a Constitution save against your spell save DC at the end of each of its turns to end this.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 80</i></p>
+		</description>
+		<sheet alt="Entropic Infection" action="Action">
+			<description>Channel Divinity: for 1 minute, a creature within 30 ft. takes +2d6 Necrotic damage when you damage it and loses Necrotic Resistance and Immunity. Con save each turn to end. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 3: Oath of Pestilence Spells" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_PALADIN_OATH_OF_PESTILENCE_OATH_OF_PESTILENCE_SPELLS">
+		<description>
+			<p>You always have these spells prepared from the level shown.</p>
+			<table><thead><tr><td>Paladin Level</td><td>Spells</td></tr></thead><tr><td>3</td><td><i>Bane, Inflict Wounds</i></td></tr><tr><td>5</td><td><i>Acid Arrow, Ray of Enfeeblement</i></td></tr><tr><td>9</td><td><i>Flash Fever, Stinking Cloud</i></td></tr><tr><td>13</td><td><i>Blight, Confusion</i></td></tr><tr><td>17</td><td><i>Contagion, Insect Plague</i></td></tr></table>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 80</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_BANE" /><div element="ID_WOTC_PHB24_SPELL_INFLICT_WOUNDS" /><div element="ID_WOTC_PHB24_SPELL_MELFS_ACID_ARROW" /><div element="ID_WOTC_PHB24_SPELL_RAY_OF_ENFEEBLEMENT" /><div element="ID_GHPG24_SPELL_FLASH_FEVER" /><div element="ID_WOTC_PHB24_SPELL_STINKING_CLOUD" /><div element="ID_WOTC_PHB24_SPELL_BLIGHT" /><div element="ID_WOTC_PHB24_SPELL_CONFUSION" /><div element="ID_WOTC_PHB24_SPELL_CONTAGION" /><div element="ID_WOTC_PHB24_SPELL_INSECT_PLAGUE" /></div>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_BANE" level="3" spellcasting="Paladin" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_INFLICT_WOUNDS" level="3" spellcasting="Paladin" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_MELFS_ACID_ARROW" level="5" spellcasting="Paladin" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_RAY_OF_ENFEEBLEMENT" level="5" spellcasting="Paladin" prepared="true" />
+			<grant type="Spell" id="ID_GHPG24_SPELL_FLASH_FEVER" level="9" spellcasting="Paladin" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_STINKING_CLOUD" level="9" spellcasting="Paladin" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_BLIGHT" level="13" spellcasting="Paladin" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_CONFUSION" level="13" spellcasting="Paladin" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_CONTAGION" level="17" spellcasting="Paladin" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_INSECT_PLAGUE" level="17" spellcasting="Paladin" prepared="true" />
+		</rules>
+	</element>
+
+	<element name="Level 7: Aura of Rampant Sickness" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_PALADIN_OATH_OF_PESTILENCE_AURA_OF_RAMPANT_SICKNESS">
+		<description>
+			<p>When a creature in your Aura of Protection is about to make a D20 Test, you can take a Reaction to give it Disadvantage.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 80</i></p>
+		</description>
+		<sheet alt="Aura of Rampant Sickness" action="Reaction">
+			<description>Give a creature in your Aura of Protection Disadvantage on a D20 Test. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 15: Disgusting Resilience" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_PALADIN_OATH_OF_PESTILENCE_DISGUSTING_RESILIENCE">
+		<description>
+			<p>When you drop to 0 Hit Points without dying outright, you can spend any number of Hit Dice and reduce the damage by their total. If you are killed, your corpse bursts: each creature in a 20-foot Emanation makes a Constitution save against your spell save DC, taking 8d6 Necrotic damage, or half on a success.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 81</i></p>
+		</description>
+		<sheet alt="Disgusting Resilience">
+			<description>When you drop to 0 HP, spend Hit Dice to reduce the damage by their total. If killed, creatures within 20 ft.: Con save, 8d6 Necrotic, half on a success. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 20: Plaguebringer" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_PALADIN_OATH_OF_PESTILENCE_PLAGUEBRINGER">
+		<description>
+			<p>As a Bonus Action, you gain these benefits for 10 minutes. Once per Long Rest, or again by expending a level 5 spell slot.</p>
+			<ul><li><b><i>One with Plague.</i></b> You are immune to Poison damage and the Poisoned condition, and have Resistance to Necrotic damage.</li><li><b><i>Bolstered by Rot.</i></b> Your Hit Point maximum can’t be reduced.</li><li><b><i>Entropic Radiance.</i></b> An enemy that starts its turn in your Aura of Protection takes Necrotic damage equal to your Charisma modifier plus your Proficiency Bonus.</li></ul>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 81</i></p>
+		</description>
+		<sheet alt="Plaguebringer" action="Bonus Action" usage="1/Long Rest">
+			<description>For 10 minutes: immune to Poison and Poisoned, Resistance to Necrotic, HP maximum can’t drop, and enemies starting turns in your aura take {{plaguebringer}} Necrotic damage. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<stat name="plaguebringer" value="charisma:modifier" bonus="base" />
+			<stat name="plaguebringer" value="proficiency" />
+		</rules>
+	</element>
+</elements>

@@ -1,0 +1,326 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Living Crucible</name>
+		<description>Personal-use Aurora content for Grim Hollow: The Player’s Guide (2024 Rules). Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Living Crucible" type="Archetype" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FIGHTER_LIVING_CRUCIBLE">
+		<supports>Fighter Subclass</supports>
+		<description>
+			<p class="flavor">The label says poison. You call it breakfast.</p>
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_FIGHTER_LIVING_CRUCIBLE_COMPOUND_CREATOR" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_FIGHTER_LIVING_CRUCIBLE_STUDENT_OF_ALCHEMY" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_FIGHTER_LIVING_CRUCIBLE_LIVING_CAULDRON" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_FIGHTER_LIVING_CRUCIBLE_RAPID_CONSUMPTION" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_FIGHTER_LIVING_CRUCIBLE_TOXIN_TRANSMUTATION" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_FIGHTER_LIVING_CRUCIBLE_LIVING_CATALYST" />
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 75</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_FIGHTER_LIVING_CRUCIBLE_COMPOUND_CREATOR" level="3" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_FIGHTER_LIVING_CRUCIBLE_STUDENT_OF_ALCHEMY" level="3" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_FIGHTER_LIVING_CRUCIBLE_LIVING_CAULDRON" level="7" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_FIGHTER_LIVING_CRUCIBLE_RAPID_CONSUMPTION" level="10" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_FIGHTER_LIVING_CRUCIBLE_TOXIN_TRANSMUTATION" level="15" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_FIGHTER_LIVING_CRUCIBLE_LIVING_CATALYST" level="18" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Compound Creator" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_FIGHTER_LIVING_CRUCIBLE_COMPOUND_CREATOR">
+		<description>
+			<p><b><i>Compounds.</i></b> You learn three compounds, and two more at Fighter levels 7, 10, and 15. When you do, you can also replace one you know.</p>
+			<p class="indent"><b><i>Creating.</i></b> After a Long Rest while holding Alchemist’s Supplies, you can make any number of compounds. They vanish when consumed, poured out, or after your next Long Rest.</p>
+			<p class="indent"><b><i>Consuming.</i></b> As a Bonus Action, you consume one. You can benefit from up to 1 plus your Constitution modifier (minimum of one) per Long Rest. Different compounds overlap, but the same one doesn’t. Any other creature that consumes one makes a Constitution save (DC 8 + your Intelligence modifier + your Proficiency Bonus) or is Poisoned for 1 minute.</p>
+			<table><thead><tr><td>Compound</td><td>Effect</td></tr></thead><tr><td>Adrenal Injection</td><td>For 1 minute, your Speed increases by 10 feet, and once on each of your turns you can jump up to 30 feet by spending 10 feet of movement.</td></tr><tr><td>Allsense Injection</td><td>For 1 minute, you have Blindsight 30 feet.</td></tr><tr><td>Arcane Eye Oil</td><td>For 1 hour, you sense magical effects within 30 feet. You can take the Magic action to see an aura around a visible creature or object bearing magic, and learn the school if a spell made it. Blocked by 1 foot of stone, dirt, or wood, 1 inch of metal, or a thin sheet of lead.</td></tr><tr><td>Draught of Bear’s Endurance</td><td>For 10 minutes, Advantage on Constitution checks and saving throws.</td></tr><tr><td>Draught of Bull’s Strength</td><td>For 10 minutes, Advantage on Strength checks and saving throws.</td></tr><tr><td>Draught of Cat’s Grace</td><td>For 10 minutes, Advantage on Dexterity checks and saving throws.</td></tr><tr><td>Draught of Eagle’s Splendor</td><td>For 10 minutes, Advantage on Charisma checks and saving throws.</td></tr><tr><td>Draught of Fox’s Cunning</td><td>For 10 minutes, Advantage on Intelligence checks and saving throws.</td></tr><tr><td>Draught of Owl’s Wisdom</td><td>For 10 minutes, Advantage on Wisdom checks and saving throws.</td></tr><tr><td>Elfsight Oil</td><td>For 8 hours, you have Darkvision 120 feet.</td></tr><tr><td>Fleshknit Phosphate</td><td>For 1 minute, you regain Hit Points equal to your Proficiency Bonus at the start of each of your turns if you have at least 1.</td></tr><tr><td>Ironmind Injection</td><td>For 1 hour, Advantage on saves to avoid or end being Charmed or Frightened.</td></tr><tr><td>Liquid Courage</td><td>For 1 minute, you gain Temporary Hit Points equal to twice your Fighter level plus your Constitution modifier.</td></tr><tr><td>Liquid Rage</td><td>For 1 minute, your weapons and Unarmed Strikes deal an extra 1d4 damage.</td></tr><tr><td>Presto Powder</td><td>For 10 minutes, Advantage on Initiative rolls, and Dash or Disengage as a Bonus Action.</td></tr><tr><td>Spellshine Ointment</td><td>For 1 minute, Resistance to Force, Necrotic, Psychic, and Radiant damage.</td></tr><tr><td>Steelskin Ointment</td><td>For 1 minute, Resistance to Bludgeoning, Piercing, and Slashing damage.</td></tr><tr><td>Tenmen Tincture</td><td>For 1 hour, you count as one size larger for carrying capacity, and can use Topple in place of a Melee weapon’s own mastery property if you can use its mastery.</td></tr></table>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 75</i></p>
+		</description>
+		<sheet alt="Compound Creator" action="Bonus Action" usage="{{compounds}}/Long Rest">
+			<description>Consume a compound. Others who drink one: DC {{compounds:dc}} Con save or Poisoned for 1 minute. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<stat name="compounds:dc" value="8" bonus="base" />
+			<stat name="compounds:dc" value="proficiency" bonus="proficiency" />
+			<stat name="compounds:dc" value="intelligence:modifier" bonus="ability" />
+			<stat name="compounds" value="1" bonus="base" />
+			<stat name="compounds" value="constitution:modifier" />
+			<stat name="compounds" value="2" level="7" />
+			<stat name="compounds" value="2" level="18" />
+			<select type="Archetype Feature" name="Compound (3)" supports="Living Crucible Compound 2024" number="3" />
+			<select type="Archetype Feature" name="Compound (7)" supports="Living Crucible Compound 2024" level="7" number="2" />
+			<select type="Archetype Feature" name="Compound (10)" supports="Living Crucible Compound 2024" level="10" number="2" />
+			<select type="Archetype Feature" name="Compound (15)" supports="Living Crucible Compound 2024" level="15" number="2" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Student of Alchemy" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_FIGHTER_LIVING_CRUCIBLE_STUDENT_OF_ALCHEMY">
+		<description>
+			<p>You gain Alchemist’s Supplies and proficiency with them. Your Proficiency Bonus is doubled for checks with them.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 75</i></p>
+		</description>
+		<sheet alt="Student of Alchemy">
+			<description>Double your Proficiency Bonus for checks with Alchemist’s Supplies. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_TOOL_PROFICIENCY_ALCHEMISTS_SUPPLIES" />
+		</rules>
+	</element>
+
+	<element name="Level 7: Living Cauldron" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_FIGHTER_LIVING_CRUCIBLE_LIVING_CAULDRON">
+		<description>
+			<p>You can benefit from 3 plus your Constitution modifier in compounds (minimum of one), or 5 plus your Constitution modifier from Fighter level 18.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 75</i></p>
+		</description>
+		<sheet display="false" />
+	</element>
+
+	<element name="Level 10: Rapid Consumption" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_FIGHTER_LIVING_CRUCIBLE_RAPID_CONSUMPTION">
+		<description>
+			<p>When you use a Bonus Action to drink a compound, you can drink a second.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 75</i></p>
+		</description>
+		<sheet alt="Rapid Consumption">
+			<description>Drink two compounds with one Bonus Action. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 15: Toxin Transmutation" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_FIGHTER_LIVING_CRUCIBLE_TOXIN_TRANSMUTATION">
+		<description>
+			<p>You have Resistance to Poison damage. As a Bonus Action, you can end the Poisoned condition on yourself. Once per Long Rest when you do, you can gain Temporary Hit Points equal to your Fighter level.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 75</i></p>
+		</description>
+		<sheet alt="Toxin Transmutation" action="Bonus Action" usage="1/Long Rest">
+			<description>End the Poisoned condition on yourself (any number of times); once per Long Rest, also gain {{level:fighter}} Temporary HP. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_POISON" />
+		</rules>
+	</element>
+
+	<element name="Level 18: Living Catalyst" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_FIGHTER_LIVING_CRUCIBLE_LIVING_CATALYST">
+		<description>
+			<p>After a Long Rest, you can replace one compound you know.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 75</i></p>
+		</description>
+		<sheet alt="Living Catalyst">
+			<description>Replace one compound after a Long Rest. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Adrenal Injection" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_FIGHTER_LIVING_CRUCIBLE_COMPOUND_ADRENAL_INJECTION">
+		<supports>Living Crucible Compound 2024</supports>
+		<compendium display="false" />
+		<description>
+			<p>For 1 minute, your Speed increases by 10 feet, and once on each of your turns you can jump up to 30 feet by spending 10 feet of movement.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 75</i></p>
+		</description>
+		<sheet>
+			<description>For 1 minute, your Speed increases by 10 feet, and once on each of your turns you can jump up to 30 feet by spending 10 feet of movement. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Allsense Injection" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_FIGHTER_LIVING_CRUCIBLE_COMPOUND_ALLSENSE_INJECTION">
+		<supports>Living Crucible Compound 2024</supports>
+		<compendium display="false" />
+		<description>
+			<p>For 1 minute, you have Blindsight 30 feet.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 75</i></p>
+		</description>
+		<sheet>
+			<description>For 1 minute, you have Blindsight 30 feet. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Arcane Eye Oil" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_FIGHTER_LIVING_CRUCIBLE_COMPOUND_ARCANE_EYE_OIL">
+		<supports>Living Crucible Compound 2024</supports>
+		<compendium display="false" />
+		<description>
+			<p>For 1 hour, you sense magical effects within 30 feet. You can take the Magic action to see an aura around a visible creature or object bearing magic, and learn the school if a spell made it. Blocked by 1 foot of stone, dirt, or wood, 1 inch of metal, or a thin sheet of lead.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 75</i></p>
+		</description>
+		<sheet>
+			<description>For 1 hour, you sense magical effects within 30 feet. You can take the Magic action to see an aura around a visible creature or object bearing magic, and learn the school if a spell made it. Blocked by 1 foot of stone, dirt, or wood, 1 inch of metal, or a thin sheet of lead. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Draught of Bear’s Endurance" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_FIGHTER_LIVING_CRUCIBLE_COMPOUND_DRAUGHT_OF_BEARS_ENDURANCE">
+		<supports>Living Crucible Compound 2024</supports>
+		<compendium display="false" />
+		<description>
+			<p>For 10 minutes, Advantage on Constitution checks and saving throws.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 75</i></p>
+		</description>
+		<sheet>
+			<description>For 10 minutes, Advantage on Constitution checks and saving throws. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Draught of Bull’s Strength" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_FIGHTER_LIVING_CRUCIBLE_COMPOUND_DRAUGHT_OF_BULLS_STRENGTH">
+		<supports>Living Crucible Compound 2024</supports>
+		<compendium display="false" />
+		<description>
+			<p>For 10 minutes, Advantage on Strength checks and saving throws.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 75</i></p>
+		</description>
+		<sheet>
+			<description>For 10 minutes, Advantage on Strength checks and saving throws. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Draught of Cat’s Grace" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_FIGHTER_LIVING_CRUCIBLE_COMPOUND_DRAUGHT_OF_CATS_GRACE">
+		<supports>Living Crucible Compound 2024</supports>
+		<compendium display="false" />
+		<description>
+			<p>For 10 minutes, Advantage on Dexterity checks and saving throws.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 75</i></p>
+		</description>
+		<sheet>
+			<description>For 10 minutes, Advantage on Dexterity checks and saving throws. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Draught of Eagle’s Splendor" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_FIGHTER_LIVING_CRUCIBLE_COMPOUND_DRAUGHT_OF_EAGLES_SPLENDOR">
+		<supports>Living Crucible Compound 2024</supports>
+		<compendium display="false" />
+		<description>
+			<p>For 10 minutes, Advantage on Charisma checks and saving throws.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 75</i></p>
+		</description>
+		<sheet>
+			<description>For 10 minutes, Advantage on Charisma checks and saving throws. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Draught of Fox’s Cunning" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_FIGHTER_LIVING_CRUCIBLE_COMPOUND_DRAUGHT_OF_FOXS_CUNNING">
+		<supports>Living Crucible Compound 2024</supports>
+		<compendium display="false" />
+		<description>
+			<p>For 10 minutes, Advantage on Intelligence checks and saving throws.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 75</i></p>
+		</description>
+		<sheet>
+			<description>For 10 minutes, Advantage on Intelligence checks and saving throws. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Draught of Owl’s Wisdom" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_FIGHTER_LIVING_CRUCIBLE_COMPOUND_DRAUGHT_OF_OWLS_WISDOM">
+		<supports>Living Crucible Compound 2024</supports>
+		<compendium display="false" />
+		<description>
+			<p>For 10 minutes, Advantage on Wisdom checks and saving throws.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 75</i></p>
+		</description>
+		<sheet>
+			<description>For 10 minutes, Advantage on Wisdom checks and saving throws. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Elfsight Oil" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_FIGHTER_LIVING_CRUCIBLE_COMPOUND_ELFSIGHT_OIL">
+		<supports>Living Crucible Compound 2024</supports>
+		<compendium display="false" />
+		<description>
+			<p>For 8 hours, you have Darkvision 120 feet.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 75</i></p>
+		</description>
+		<sheet>
+			<description>For 8 hours, you have Darkvision 120 feet. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Fleshknit Phosphate" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_FIGHTER_LIVING_CRUCIBLE_COMPOUND_FLESHKNIT_PHOSPHATE">
+		<supports>Living Crucible Compound 2024</supports>
+		<compendium display="false" />
+		<description>
+			<p>For 1 minute, you regain Hit Points equal to your Proficiency Bonus at the start of each of your turns if you have at least 1.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 75</i></p>
+		</description>
+		<sheet>
+			<description>For 1 minute, you regain Hit Points equal to your Proficiency Bonus at the start of each of your turns if you have at least 1. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Ironmind Injection" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_FIGHTER_LIVING_CRUCIBLE_COMPOUND_IRONMIND_INJECTION">
+		<supports>Living Crucible Compound 2024</supports>
+		<compendium display="false" />
+		<description>
+			<p>For 1 hour, Advantage on saves to avoid or end being Charmed or Frightened.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 75</i></p>
+		</description>
+		<sheet>
+			<description>For 1 hour, Advantage on saves to avoid or end being Charmed or Frightened. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Liquid Courage" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_FIGHTER_LIVING_CRUCIBLE_COMPOUND_LIQUID_COURAGE">
+		<supports>Living Crucible Compound 2024</supports>
+		<compendium display="false" />
+		<description>
+			<p>For 1 minute, you gain Temporary Hit Points equal to twice your Fighter level plus your Constitution modifier.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 75</i></p>
+		</description>
+		<sheet>
+			<description>For 1 minute, you gain Temporary Hit Points equal to twice your Fighter level plus your Constitution modifier. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Liquid Rage" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_FIGHTER_LIVING_CRUCIBLE_COMPOUND_LIQUID_RAGE">
+		<supports>Living Crucible Compound 2024</supports>
+		<compendium display="false" />
+		<description>
+			<p>For 1 minute, your weapons and Unarmed Strikes deal an extra 1d4 damage.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 75</i></p>
+		</description>
+		<sheet>
+			<description>For 1 minute, your weapons and Unarmed Strikes deal an extra 1d4 damage. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Presto Powder" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_FIGHTER_LIVING_CRUCIBLE_COMPOUND_PRESTO_POWDER">
+		<supports>Living Crucible Compound 2024</supports>
+		<compendium display="false" />
+		<description>
+			<p>For 10 minutes, Advantage on Initiative rolls, and Dash or Disengage as a Bonus Action.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 75</i></p>
+		</description>
+		<sheet>
+			<description>For 10 minutes, Advantage on Initiative rolls, and Dash or Disengage as a Bonus Action. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Spellshine Ointment" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_FIGHTER_LIVING_CRUCIBLE_COMPOUND_SPELLSHINE_OINTMENT">
+		<supports>Living Crucible Compound 2024</supports>
+		<compendium display="false" />
+		<description>
+			<p>For 1 minute, Resistance to Force, Necrotic, Psychic, and Radiant damage.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 75</i></p>
+		</description>
+		<sheet>
+			<description>For 1 minute, Resistance to Force, Necrotic, Psychic, and Radiant damage. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Steelskin Ointment" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_FIGHTER_LIVING_CRUCIBLE_COMPOUND_STEELSKIN_OINTMENT">
+		<supports>Living Crucible Compound 2024</supports>
+		<compendium display="false" />
+		<description>
+			<p>For 1 minute, Resistance to Bludgeoning, Piercing, and Slashing damage.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 75</i></p>
+		</description>
+		<sheet>
+			<description>For 1 minute, Resistance to Bludgeoning, Piercing, and Slashing damage. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Tenmen Tincture" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_FIGHTER_LIVING_CRUCIBLE_COMPOUND_TENMEN_TINCTURE">
+		<supports>Living Crucible Compound 2024</supports>
+		<compendium display="false" />
+		<description>
+			<p>For 1 hour, you count as one size larger for carrying capacity, and can use Topple in place of a Melee weapon’s own mastery property if you can use its mastery.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 75</i></p>
+		</description>
+		<sheet>
+			<description>For 1 hour, you count as one size larger for carrying capacity, and can use Topple in place of a Melee weapon’s own mastery property if you can use its mastery. [GHPG24]</description>
+		</sheet>
+	</element>
+</elements>

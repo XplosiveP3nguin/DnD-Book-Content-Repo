@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Path of the Wrathful Dead</name>
+		<description>Personal-use Aurora content for Grim Hollow: The Player’s Guide (2024 Rules). Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Path of the Wrathful Dead" type="Archetype" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_BARBARIAN_PATH_OF_THE_WRATHFUL_DEAD">
+		<supports>Barbarian Subclass</supports>
+		<description>
+			<p class="flavor">The dead are furious, and you’ve agreed to do something about it.</p>
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_WRATHFUL_DEAD_RAGE_OF_THE_DEAD" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_WRATHFUL_DEAD_FINAL_NIGHT_CATHARSIS" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_WRATHFUL_DEAD_DARK_DOOM_REVISITED" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_WRATHFUL_DEAD_DEATH_IS_BUT_A_DOOR" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_WRATHFUL_DEAD_POWERED_BY_PATHOS" />
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 62</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_WRATHFUL_DEAD_RAGE_OF_THE_DEAD" level="3" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_WRATHFUL_DEAD_FINAL_NIGHT_CATHARSIS" level="3" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_WRATHFUL_DEAD_DARK_DOOM_REVISITED" level="6" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_WRATHFUL_DEAD_DEATH_IS_BUT_A_DOOR" level="10" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_WRATHFUL_DEAD_POWERED_BY_PATHOS" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Rage of the Dead" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_WRATHFUL_DEAD_RAGE_OF_THE_DEAD">
+		<description>
+			<p>While raging, you gain these benefits:</p>
+			<ul><li><b><i>Shadow Form.</i></b> You ignore Difficult Terrain and can move through creatures’ spaces, but can’t end your move there.</li><li><b><i>Shadowy Sidestep.</i></b> Your Speed increases by 10 feet, and Opportunity Attacks against you have Disadvantage.</li><li><b><i>Spectral Sight.</i></b> You see Invisible creatures and objects within 120 feet, and into the Ethereal Plane.</li></ul>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 62</i></p>
+		</description>
+		<sheet alt="Rage of the Dead">
+			<description>While raging: ignore Difficult Terrain, move through creatures, +10 ft. Speed, Opportunity Attacks against you have Disadvantage, see Invisible within 120 ft. and into the Ethereal Plane. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 3: Final Night Catharsis" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_WRATHFUL_DEAD_FINAL_NIGHT_CATHARSIS">
+		<description>
+			<p>You gain one emotion of your choice, which you can change after each Long Rest.</p>
+			<ul><li><b><i>Hate.</i></b> When you miss a creature, you have Advantage on your next attack roll against it before the end of your next turn.</li><li><b><i>Jealousy.</i></b> When a creature you have Grappled is about to make a check to escape, you can take a Reaction to give it Disadvantage.</li><li><b><i>Terror.</i></b> While Bloodied, you can take the Dash or Disengage action as a Bonus Action.</li></ul>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 62</i></p>
+		</description>
+		<sheet alt="Final Night Catharsis">
+			<description>Change your emotion after each Long Rest. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<select type="List" name="Final Night Catharsis">
+				<item id="1">Hate</item>
+				<item id="2">Jealousy</item>
+				<item id="3">Terror</item>
+			</select>
+		</rules>
+	</element>
+
+	<element name="Level 6: Dark Doom Revisited" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_WRATHFUL_DEAD_DARK_DOOM_REVISITED">
+		<description>
+			<p>Once per Rage, you take a Magic action to channel a traumatic death. Creatures of your choice in an Emanation around you save at the start of their turns. Damage is a number of d6s equal to your Rage Damage bonus.</p>
+			<ul><li><b><i>Contamination.</i></b> 10 feet. Constitution save (DC 8 + your Constitution modifier + your Proficiency Bonus) or Poison damage and Poisoned for 1 minute. An action ends the condition.</li><li><b><i>Hypothermia.</i></b> 10 feet. Constitution save (DC 8 + your Strength modifier + your Proficiency Bonus) or Cold damage and Speed halved for 1 minute. An action ends this.</li><li><b><i>Immolation.</i></b> 15 feet. Dexterity save (DC 8 + your Constitution modifier + your Proficiency Bonus) or Fire damage. An action spent falling Prone and rolling puts the fire out, as does dousing, submerging, or smothering it.</li></ul>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 63</i></p>
+		</description>
+		<sheet alt="Dark Doom Revisited" action="Action" usage="1/Rage">
+			<description>Choose Contamination (Con DC {{dark doom:dc}}, Poison), Hypothermia (Con DC {{dark doom strength:dc}}, Cold), or Immolation (Dex DC {{dark doom:dc}}, Fire). Damage: Rage Damage bonus in d6s. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<stat name="dark doom:dc" value="8" bonus="base" />
+			<stat name="dark doom:dc" value="proficiency" bonus="proficiency" />
+			<stat name="dark doom:dc" value="constitution:modifier" bonus="ability" />
+			<stat name="dark doom strength:dc" value="8" bonus="base" />
+			<stat name="dark doom strength:dc" value="proficiency" bonus="proficiency" />
+			<stat name="dark doom strength:dc" value="strength:modifier" bonus="ability" />
+		</rules>
+	</element>
+
+	<element name="Level 10: Death Is but a Door" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_WRATHFUL_DEAD_DEATH_IS_BUT_A_DOOR">
+		<description>
+			<p><b><i>Hard to Kill.</i></b> You have Advantage on Death Saving Throws and die after four failures instead of three.</p>
+			<p class="indent"><b><i>Return the Spirit.</i></b> You can cast <i>Cure Wounds</i>, <i>Raise Dead</i>, or <i>Revivify</i> without Material components, using Constitution. You gain Exhaustion levels: 1 for <i>Cure Wounds</i>, 2 for <i>Revivify</i>, 3 for <i>Raise Dead</i>. You can do this once per Long Rest, or again by expending two uses of Rage.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 63</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_CURE_WOUNDS" /><div element="ID_WOTC_PHB24_SPELL_RAISE_DEAD" /><div element="ID_WOTC_PHB24_SPELL_REVIVIFY" /></div>
+		</description>
+		<sheet alt="Death Is but a Door" usage="1/Long Rest">
+			<description>Cast Cure Wounds (1 Exhaustion), Revivify (2), or Raise Dead (3) without components (Constitution). Two uses of Rage restore this. Advantage on Death Saves; you die at four failures. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: Powered by Pathos" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_WRATHFUL_DEAD_POWERED_BY_PATHOS">
+		<description>
+			<p>Your Final Night Catharsis does more while you rage:</p>
+			<ul><li><b><i>Hate.</i></b> Your weapons and Unarmed Strikes score a Critical Hit on a 19 or 20.</li><li><b><i>Jealousy.</i></b> When a creature you can see starts its turn within 30 feet, you can take a Reaction to have spectral hands grab it. It makes a Strength or Dexterity save (DC 8 + your Constitution modifier + your Proficiency Bonus). On a failure, it is Grappled until the end of its turn. On a success, each foot of its movement costs 1 extra foot until then.</li><li><b><i>Terror.</i></b> When a creature you can see starts its turn within 30 feet, you can take a Reaction to halve its Speed and give Opportunity Attacks against it Advantage until the start of its next turn.</li></ul>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 63</i></p>
+		</description>
+		<sheet alt="Powered by Pathos">
+			<description>While raging. Hate: crit on 19–20. Jealousy (Reaction): DC {{dark doom:dc}} Str or Dex save or Grappled. Terror (Reaction): halve a creature’s Speed. [GHPG24]</description>
+		</sheet>
+	</element>
+</elements>

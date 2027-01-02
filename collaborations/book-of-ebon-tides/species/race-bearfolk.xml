@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Bearfolk</name>
+		<description>Personal-use Aurora content for Book of Ebon Tides. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Bite" type="Racial Trait" source="Book of Ebon Tides" id="ID_BET_RACIAL_TRAIT_BEARFOLK_BITE">
+		<description>
+			<p>Your jaws are natural weapons for unarmed strikes, dealing 1d6 + your Strength modifier piercing damage.</p>
+			<p><i>Source: Book of Ebon Tides, p. 23</i></p>
+		</description>
+		<sheet>
+			<description>Unarmed strike: 1d6 + {{strength:modifier}} piercing damage. [BET]</description>
+		</sheet>
+	</element>
+
+	<element name="Natural Armor" type="Racial Trait" source="Book of Ebon Tides" id="ID_BET_RACIAL_TRAIT_BEARFOLK_NATURAL_ARMOR">
+		<description>
+			<p>Your AC is 13 + your Dexterity modifier when you aren’t wearing armor.</p>
+			<p><i>Source: Book of Ebon Tides, p. 23</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="ac:natural armor bearfolk" value="13" bonus="base" />
+			<stat name="ac:natural armor bearfolk" value="dexterity:modifier" bonus="primary ability" />
+			<stat name="ac:calculation" value="ac:natural armor bearfolk" bonus="calculation" equipped="[armor:none]" alt="Natural Armor (Bearfolk)" />
+		</rules>
+	</element>
+
+	<element name="Powerful Build" type="Racial Trait" source="Book of Ebon Tides" id="ID_BET_RACIAL_TRAIT_BEARFOLK_POWERFUL_BUILD">
+		<description>
+			<p>You count as one size larger for carrying capacity and for what you can push, drag, or lift.</p>
+			<p><i>Source: Book of Ebon Tides, p. 23</i></p>
+		</description>
+		<sheet>
+			<description>You count as one size larger for carrying, pushing, dragging, and lifting. [BET]</description>
+		</sheet>
+		<rules>
+			<grant type="Grants" id="ID_INTERNAL_GRANTS_WEIGHT_CAPACITY_COUNTS_AS_LARGER" />
+		</rules>
+	</element>
+
+	<element name="Ursine Talent" type="Racial Trait" source="Book of Ebon Tides" id="ID_BET_RACIAL_TRAIT_BEARFOLK_URSINE_TALENT">
+		<description>
+			<p>You are proficient in Athletics and Perception.</p>
+			<p><i>Source: Book of Ebon Tides, p. 23</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_ATHLETICS" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_PROFICIENCY" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_PERCEPTION" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_PROFICIENCY" />
+			<select type="Proficiency" name="Skill Proficiency (Ursine Talent)" supports="Skill" number="2" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_PROFICIENCY" />
+		</rules>
+	</element>
+
+	<element name="Bearfolk" type="Race" source="Book of Ebon Tides" id="ID_BET_RACE_BEARFOLK">
+		<description>
+			<p class="flavor">Big, steadfast, and sworn to hold the dark at bay, you come from a people who guard each other first.</p>
+			<p class="indent"><b><i>Ability Score Increase.</i></b> +2 Strength.</p>
+			<p class="indent"><b><i>Age.</i></b> Adult in your late teens, living about 80 years.</p>
+			<p class="indent"><b><i>Size.</i></b> Up to 7 feet and broadly built. You are Medium.</p>
+			<p class="indent"><b><i>Speed.</i></b> 30 feet.</p>
+			<p class="indent"><b><i>Languages.</i></b> Common if you come from the mortal lands, or Umbral if you come from the Shadow Realm.</p>
+			<p class="indent"><b><i>Subrace.</i></b> Shadowborn Bearfolk.</p>
+			<div element="ID_BET_RACIAL_TRAIT_BEARFOLK_BITE" />
+			<div element="ID_BET_RACIAL_TRAIT_BEARFOLK_NATURAL_ARMOR" />
+			<div element="ID_BET_RACIAL_TRAIT_BEARFOLK_POWERFUL_BUILD" />
+			<div element="ID_BET_RACIAL_TRAIT_BEARFOLK_URSINE_TALENT" />
+			<p><i>Source: Book of Ebon Tides, p. 22</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="strength" value="2" requirements="!(ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI||ID_INTERNAL_GRANTS_BACKGROUND_ASI)" />
+			<select type="Ability Score Improvement" name="Custom Ability Score Improvement +2 (Bearfolk)" supports="Custom Ability Score Increase 2" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI,!ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<stat name="innate speed" value="30" bonus="base" />
+			<grant type="Size" id="ID_SIZE_MEDIUM" />
+			<select type="Language" name="Language (Bearfolk)" supports="ID_LANGUAGE_COMMON|ID_BET_LANGUAGE_UMBRAL" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<select type="Language" name="Customized Language (Bearfolk)" supports="Custom Race Language" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<grant type="Racial Trait" id="ID_BET_RACIAL_TRAIT_BEARFOLK_BITE" />
+			<grant type="Racial Trait" id="ID_BET_RACIAL_TRAIT_BEARFOLK_NATURAL_ARMOR" />
+			<grant type="Racial Trait" id="ID_BET_RACIAL_TRAIT_BEARFOLK_POWERFUL_BUILD" />
+			<grant type="Racial Trait" id="ID_BET_RACIAL_TRAIT_BEARFOLK_URSINE_TALENT" />
+			<select type="Sub Race" name="Bearfolk Subrace" supports="Bearfolk" />
+		</rules>
+	</element>
+
+	<element name="Cloak of Night" type="Racial Trait" source="Book of Ebon Tides" id="ID_BET_RACIAL_TRAIT_SHADOWBORN_BEARFOLK_CLOAK_OF_NIGHT">
+		<description>
+			<p>In dim light or darkness, you have advantage on Stealth checks and can Hide as a bonus action.</p>
+			<p><i>Source: Book of Ebon Tides, p. 24</i></p>
+		</description>
+		<sheet action="Bonus Action">
+			<description>In dim light or darkness: take the Hide action. Advantage on Stealth checks there. [BET]</description>
+		</sheet>
+	</element>
+
+	<element name="Shadowborn Bearfolk" type="Sub Race" source="Book of Ebon Tides" id="ID_BET_SUB_RACE_SHADOWBORN_BEARFOLK">
+		<supports>Bearfolk</supports>
+		<description>
+			<p>You were born in the Shadow Realm, gray-furred from the start and marked in black.</p>
+			<p class="indent"><b><i>Ability Score Increase.</i></b> +1 Dexterity.</p>
+			<p class="indent"><b><i>Darkvision.</i></b> 60 feet.</p>
+			<div element="ID_BET_RACIAL_TRAIT_SHADOWBORN_BEARFOLK_CLOAK_OF_NIGHT" />
+			<p><i>Source: Book of Ebon Tides, p. 24</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="dexterity" value="1" requirements="!(ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI||ID_INTERNAL_GRANTS_BACKGROUND_ASI)" />
+			<select type="Ability Score Improvement" name="Custom Ability Score Improvement +1 (Shadowborn Bearfolk)" supports="Custom Ability Score Increase 1" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI,!ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<grant type="Vision" id="ID_VISION_DARKVISION" />
+			<grant type="Racial Trait" id="ID_BET_RACIAL_TRAIT_SHADOWBORN_BEARFOLK_CLOAK_OF_NIGHT" />
+		</rules>
+	</element>
+</elements>

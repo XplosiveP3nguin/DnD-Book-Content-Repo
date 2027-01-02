@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Magic Items</name>
+		<description>Personal-use Aurora content for Tome of Beasts 3. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Dokkaebi Bangmangi" type="Magic Item" source="Tome of Beasts 3" id="ID_TOB3_MAGIC_ITEM_DOKKAEBI_BANGMANGI">
+		<description>
+			<p>This rod is a magic club with 3 charges. While holding it, you can use an action and 1 charge to teleport up to 50 pounds of one type of Tiny object, such as shoes or daggers, worth 100 gp at most in total, from within 1 mile to an unoccupied space you can see within 5 feet. If there are none in range, nothing happens and the charge isn’t spent. With no charges left, it is only a magic club. It regains its charges daily at dawn only in a dokkaebi’s hands.</p>
+			<p class="indent"><b><i>Curse.</i></b> If you attune without its original owner’s permission, the rod is cursed. The former owner of anything you summon knows at once that it is gone, and its general direction while within 1 mile.</p>
+			<p><i>Source: Tome of Beasts 3, p. 137</i></p>
+		</description>
+		<sheet action="Action">
+			<description>Teleport up to 50 lb. of one type of Tiny object (100 gp at most in total) from within 1 mile to within 5 ft. of you. [TOB3]</description>
+		</sheet>
+		<setters>
+			<set name="category">Rods</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">onehand</set>
+			<set name="type">Rod</set>
+			<set name="attunement">true</set>
+			<set name="rarity">Rare</set>
+			<set name="cursed">true</set>
+			<set name="charges">3</set>
+		</setters>
+	</element>
+
+	<element name="Net of Lightening" type="Magic Item" source="Tome of Beasts 3" id="ID_TOB3_MAGIC_ITEM_NET_OF_LIGHTENING">
+		<description>
+			<p>You have a +1 bonus to attack rolls with this seagrass net. It halves the weight of a creature restrained by it and of objects inside it, though it still can’t hold a creature larger than Large.</p>
+			<p class="indent">It has AC 10 and 10 hit points. It regains them all at dawn if it wasn’t destroyed and spent at least 10 minutes in saltwater since the last dawn.</p>
+			<p><i>Source: Tome of Beasts 3, p. 322</i></p>
+		</description>
+		<sheet>
+			<description>+1 to attack rolls only. Halves the weight of what it holds. AC 10, 10 HP. [TOB3]</description>
+		</sheet>
+		<setters>
+			<set name="category">Magic Weapons</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="weapon">Net</set>
+			<set name="type" addition="net">Weapon</set>
+			<set name="rarity">Common</set>
+		</setters>
+	</element>
+</elements>

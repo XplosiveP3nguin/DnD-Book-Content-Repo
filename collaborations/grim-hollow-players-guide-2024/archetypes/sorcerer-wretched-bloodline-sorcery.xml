@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Wretched Bloodline Sorcery</name>
+		<description>Personal-use Aurora content for Grim Hollow: The Player’s Guide (2024 Rules). Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Wretched Bloodline Sorcery" type="Archetype" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_SORCERER_WRETCHED_BLOODLINE_SORCERY">
+		<supports>Sorcerer Subclass</supports>
+		<description>
+			<p class="flavor">Great-grandmother broke a promise. You got the interest.</p>
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_SORCERER_WRETCHED_BLOODLINE_SORCERY_BAD_LUCK_CHARM" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_SORCERER_WRETCHED_BLOODLINE_SORCERY_BLOOD_TIES" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_SORCERER_WRETCHED_BLOODLINE_SORCERY_WRETCHED_CURSE" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_SORCERER_WRETCHED_BLOODLINE_SORCERY_SHARE_THE_BURDEN" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_SORCERER_WRETCHED_BLOODLINE_SORCERY_TERRIFYING_VISAGE" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_SORCERER_WRETCHED_BLOODLINE_SORCERY_VENGEFUL_SUMMONS" />
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 96</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_SORCERER_WRETCHED_BLOODLINE_SORCERY_BAD_LUCK_CHARM" level="3" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_SORCERER_WRETCHED_BLOODLINE_SORCERY_BLOOD_TIES" level="3" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_SORCERER_WRETCHED_BLOODLINE_SORCERY_WRETCHED_CURSE" level="3" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_SORCERER_WRETCHED_BLOODLINE_SORCERY_SHARE_THE_BURDEN" level="6" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_SORCERER_WRETCHED_BLOODLINE_SORCERY_TERRIFYING_VISAGE" level="14" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_SORCERER_WRETCHED_BLOODLINE_SORCERY_VENGEFUL_SUMMONS" level="18" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Bad Luck Charm" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_SORCERER_WRETCHED_BLOODLINE_SORCERY_BAD_LUCK_CHARM">
+		<description>
+			<p>As a Bonus Action, a creature you can see within 30 feet has Disadvantage on its next D20 Test before the start of your next turn. Once per Short or Long Rest, or again for 1 Sorcery Point.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 96</i></p>
+		</description>
+		<sheet alt="Bad Luck Charm" action="Bonus Action" usage="1/Short Rest">
+			<description>A creature within 30 ft. has Disadvantage on its next D20 Test before your next turn. 1 Sorcery Point restores this. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 3: Blood Ties" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_SORCERER_WRETCHED_BLOODLINE_SORCERY_BLOOD_TIES">
+		<description>
+			<p>You always have <i>Detect Evil and Good</i> prepared, and can cast it without a spell slot once per Short or Long Rest. Choose Fey, Fiend, or Undead as what cursed your ancestor. On each of your turns while you concentrate on the spell, creatures of that type have Disadvantage on attack rolls against you and can’t possess, charm, or frighten you.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 97</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_DETECT_EVIL_AND_GOOD" /></div>
+		</description>
+		<sheet alt="Blood Ties" usage="1/Short Rest">
+			<description>Cast Detect Evil and Good without a slot. While you concentrate on it, your chosen type has Disadvantage on attacks against you and can’t possess, charm, or frighten you. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_DETECT_EVIL_AND_GOOD" spellcasting="Sorcerer" prepared="true" />
+			<select type="List" name="Blood Ties">
+				<item id="1">Fey</item>
+				<item id="2">Fiend</item>
+				<item id="3">Undead</item>
+			</select>
+		</rules>
+	</element>
+
+	<element name="Level 3: Wretched Curse" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_SORCERER_WRETCHED_BLOODLINE_SORCERY_WRETCHED_CURSE">
+		<description>
+			<p>You carry one inherited curse:</p>
+			<ul><li><b><i>Hulking.</i></b> You have Disadvantage on Stealth checks to move quietly. Your Hit Point maximum increases by your Sorcerer level, and you count as one size larger for carrying capacity.</li><li><b><i>Nocturnal.</i></b> You have Disadvantage on sight-based Perception checks in sunlight. You see normally in Dim Light and Darkness, magical or not, within 120 feet.</li><li><b><i>Plaguebearer.</i></b> You have Disadvantage on Persuasion checks against an Indifferent Humanoid within 5 feet. You are immune to the Poisoned condition and have Resistance to Necrotic damage.</li></ul>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 97</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Archetype Feature" name="Wretched Curse" supports="Wretched Curse 2024" />
+		</rules>
+	</element>
+
+	<element name="Level 6: Share the Burden" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_SORCERER_WRETCHED_BLOODLINE_SORCERY_SHARE_THE_BURDEN">
+		<description>
+			<p>You always have <i>Bestow Curse</i> prepared. You can cast it for 3 Sorcery Points instead of a spell slot. It then needs no Concentration and has a range of 60 feet.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 97</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_BESTOW_CURSE" /></div>
+		</description>
+		<sheet alt="Share the Burden" usage="3 Sorcery Points">
+			<description>Cast Bestow Curse at 60 ft. with no Concentration. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_BESTOW_CURSE" spellcasting="Sorcerer" prepared="true" />
+		</rules>
+	</element>
+
+	<element name="Level 14: Terrifying Visage" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_SORCERER_WRETCHED_BLOODLINE_SORCERY_TERRIFYING_VISAGE">
+		<description>
+			<p>As a Bonus Action, you take on the look of what cursed your ancestor for 10 minutes. During this time, you can take a Magic action to make creatures of your choice you can see within 30 feet make a Wisdom save or be Frightened until the end of your next turn. You also gain a benefit by your Blood Ties type. Once per Long Rest.</p>
+			<ul><li><b><i>Fey.</i></b> As a Bonus Action, teleport up to 30 feet to a space you can see.</li><li><b><i>Fiend.</i></b> Resistance to Cold and Fire damage.</li><li><b><i>Undead.</i></b> When you take damage other than Radiant, you can take a Reaction to reduce it by half your Sorcerer level.</li></ul>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 97</i></p>
+		</description>
+		<sheet alt="Terrifying Visage" action="Bonus Action" usage="1/Long Rest">
+			<description>For 10 minutes, a Magic action frightens creatures within 30 ft. (Wis save). Fey: teleport 30 ft. Fiend: Resistance to Cold and Fire. Undead: Reaction to reduce damage by {{level:sorcerer:half}}. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 18: Vengeful Summons" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_SORCERER_WRETCHED_BLOODLINE_SORCERY_VENGEFUL_SUMMONS">
+		<description>
+			<p>As a Magic action, you spend 5 Sorcery Points to summon a creature within 60 feet by your Blood Ties type: a Lamia or Troll (Fey); a Barbed Devil, Incubus, or Succubus (Fiend); or a Ghost or Wraith (Undead). It lasts 10 minutes, until it drops to 0 Hit Points, or until you summon another. It is an ally that acts right after you and obeys your commands, or Dodges without any.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 97</i></p>
+		</description>
+		<sheet alt="Vengeful Summons" action="Action" usage="5 Sorcery Points">
+			<description>Summon a Lamia or Troll (Fey), Barbed Devil, Incubus, or Succubus (Fiend), or Ghost or Wraith (Undead) for 10 minutes. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Hulking" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_SORCERER_WRETCHED_BLOODLINE_SORCERY_HULKING">
+		<supports>Wretched Curse 2024</supports>
+		<compendium display="false" />
+		<description>
+			<p>You have Disadvantage on Stealth checks to move quietly. Your Hit Point maximum increases by your Sorcerer level, and you count as one size larger for carrying capacity.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 97</i></p>
+		</description>
+		<sheet>
+			<description>Disadvantage on Stealth checks to move quietly. One size larger for carrying capacity. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<stat name="hp" value="level:sorcerer" />
+		</rules>
+	</element>
+
+	<element name="Nocturnal" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_SORCERER_WRETCHED_BLOODLINE_SORCERY_NOCTURNAL">
+		<supports>Wretched Curse 2024</supports>
+		<compendium display="false" />
+		<description>
+			<p>You have Disadvantage on sight-based Perception checks in sunlight. You see normally in Dim Light and Darkness, magical or not, within 120 feet.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 97</i></p>
+		</description>
+		<sheet>
+			<description>Disadvantage on sight-based Perception in sunlight. See normally in any darkness within 120 ft. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Plaguebearer" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_SORCERER_WRETCHED_BLOODLINE_SORCERY_PLAGUEBEARER">
+		<supports>Wretched Curse 2024</supports>
+		<compendium display="false" />
+		<description>
+			<p>You have Disadvantage on Persuasion checks against an Indifferent Humanoid within 5 feet. You are immune to the Poisoned condition and have Resistance to Necrotic damage.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 97</i></p>
+		</description>
+		<sheet>
+			<description>Immune to Poisoned. Disadvantage on Persuasion against Indifferent Humanoids within 5 ft. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_NECROTIC" />
+		</rules>
+	</element>
+</elements>

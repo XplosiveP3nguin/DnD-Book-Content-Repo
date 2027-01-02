@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Nightwatcher</name>
+		<description>Personal-use Aurora content for Grim Hollow: The Player’s Guide (2024 Rules). Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Nightwatcher" type="Archetype" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FIGHTER_NIGHTWATCHER">
+		<supports>Fighter Subclass</supports>
+		<description>
+			<p class="flavor">Someone has to work the late shift.</p>
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_FIGHTER_NIGHTWATCHER_SKILLED_GUARDIAN" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_FIGHTER_NIGHTWATCHER_EVER_VIGILANT" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_FIGHTER_NIGHTWATCHER_SIZE_UP" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_FIGHTER_NIGHTWATCHER_NIGHT_STALKER" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_FIGHTER_NIGHTWATCHER_READY_FOR_ACTION" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_FIGHTER_NIGHTWATCHER_BEAT_DOWN" />
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 76</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_FIGHTER_NIGHTWATCHER_SKILLED_GUARDIAN" level="3" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_FIGHTER_NIGHTWATCHER_EVER_VIGILANT" level="3" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_FIGHTER_NIGHTWATCHER_SIZE_UP" level="7" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_FIGHTER_NIGHTWATCHER_NIGHT_STALKER" level="10" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_FIGHTER_NIGHTWATCHER_READY_FOR_ACTION" level="15" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_FIGHTER_NIGHTWATCHER_BEAT_DOWN" level="18" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Skilled Guardian" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_FIGHTER_NIGHTWATCHER_SKILLED_GUARDIAN">
+		<description>
+			<p>You gain proficiency in two of Deception, History, Insight, Intimidation, Investigation, Perception, and Stealth, and Expertise in one skill you are proficient in.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 76</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Proficiency" name="Skilled Guardian" supports="ID_PROFICIENCY_SKILL_DECEPTION|ID_PROFICIENCY_SKILL_HISTORY|ID_PROFICIENCY_SKILL_INSIGHT|ID_PROFICIENCY_SKILL_INTIMIDATION|ID_PROFICIENCY_SKILL_INVESTIGATION|ID_PROFICIENCY_SKILL_PERCEPTION|ID_PROFICIENCY_SKILL_STEALTH" number="2"  />
+			<select type="Proficiency" name="Skilled Guardian (Expertise)" supports="Skill Expertise" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Ever Vigilant" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_FIGHTER_NIGHTWATCHER_EVER_VIGILANT">
+		<description>
+			<p>You have Darkvision 60 feet, or 60 feet more if you already have it.</p>
+			<p class="indent">You have Advantage on Initiative rolls and Wisdom (Perception) checks.</p>
+			<p class="indent"><b><i>Warning Shout.</i></b> When you roll Initiative, you can take a Reaction to warn creatures of your choice within 30 feet that can see or hear you. Each can take a Reaction to have Advantage on its Initiative roll and move up to half its Speed without provoking Opportunity Attacks. Once per Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 76</i></p>
+		</description>
+		<sheet alt="Ever Vigilant" action="Reaction" usage="1/Long Rest">
+			<description>Advantage on Initiative and Perception. When you roll Initiative, creatures within 30 ft. can use a Reaction for Advantage on theirs and to move half their Speed safely. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<grant type="Vision" id="ID_VISION_DARKVISION" />
+		</rules>
+	</element>
+
+	<element name="Level 7: Size Up" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_FIGHTER_NIGHTWATCHER_SIZE_UP">
+		<description>
+			<p>As a Bonus Action, you assess a creature you can see within 30 feet. Until the start of your next turn, when it attacks you or a creature within 5 feet of you, you can take a Reaction to give the roll Disadvantage and give Resistance to that damage.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 76</i></p>
+		</description>
+		<sheet alt="Size Up" action="Bonus Action">
+			<description>Assess a creature within 30 ft. Until your next turn, your Reaction gives its attack on you or someone within 5 ft. Disadvantage, and Resistance to the damage. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 10: Night Stalker" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_FIGHTER_NIGHTWATCHER_NIGHT_STALKER">
+		<description>
+			<p><b><i>Blindsight.</i></b> As a Bonus Action, you gain Blindsight 30 feet for 10 minutes. Once per Short or Long Rest.</p>
+			<p class="indent"><b><i>Slippery.</i></b> Opportunity Attacks against you have Disadvantage. Entirely within Dim Light or Darkness, your movement provokes none.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 76</i></p>
+		</description>
+		<sheet alt="Night Stalker" action="Bonus Action" usage="1/Short Rest">
+			<description>Blindsight 30 ft. for 10 minutes. Opportunity Attacks against you have Disadvantage; none in Dim Light or Darkness. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 15: Ready for Action" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_FIGHTER_NIGHTWATCHER_READY_FOR_ACTION">
+		<description>
+			<p>You can treat an Initiative d20 roll of 9 or lower as a 10. On an 18–20, you can take one additional action, except the Magic action, on your first turn.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 76</i></p>
+		</description>
+		<sheet alt="Ready for Action">
+			<description>Initiative d20 rolls of 9 or lower count as 10. On 18–20, one extra action (not Magic) on your first turn. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 18: Beat Down" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_FIGHTER_NIGHTWATCHER_BEAT_DOWN">
+		<description>
+			<p>Right after you miss a creature under your Size Up with an attack roll, you can take a Bonus Action or Reaction to make a melee attack against it with Advantage.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 76</i></p>
+		</description>
+		<sheet alt="Beat Down">
+			<description>After missing a sized-up creature, use a Bonus Action or Reaction for a melee attack with Advantage. [GHPG24]</description>
+		</sheet>
+	</element>
+</elements>

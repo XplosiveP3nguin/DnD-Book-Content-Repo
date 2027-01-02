@@ -1,0 +1,234 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>College of Adventurers</name>
+		<description>Personal-use Aurora content for Grim Hollow: The Player’s Guide (2024 Rules). Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="College of Adventurers" type="Archetype" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_BARD_COLLEGE_OF_ADVENTURERS">
+		<supports>Bard Subclass</supports>
+		<description>
+			<p class="flavor">Jack of all trades? You took that as a challenge.</p>
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_ADVENTURERS_TALENTED_ADVENTURER" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_ADVENTURERS_PARTY_PLANNER" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_ADVENTURERS_WELL_ROUNDED" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_ADVENTURERS_IMPROVISATIONAL_TALENT" />
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 64</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_ADVENTURERS_TALENTED_ADVENTURER" level="3" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_ADVENTURERS_PARTY_PLANNER" level="3" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_ADVENTURERS_WELL_ROUNDED" level="6" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_ADVENTURERS_IMPROVISATIONAL_TALENT" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Talented Adventurer" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_ADVENTURERS_TALENTED_ADVENTURER">
+		<description>
+			<p>You learn one adventurer’s talent, and another at Bard levels 6 and 14.</p>
+			<ul><li><b><i>Barbarian.</i></b> As a Bonus Action while not in Heavy armor, you enter a rampage for 1 minute: Resistance to Bludgeoning, Piercing, and Slashing damage, and no Concentration. It ends early if you use a Bonus Action to end it or are Incapacitated. Once per Long Rest.</li><li><b><i>Cleric.</i></b> As a Bonus Action, choose a creature within 30 feet. For 10 minutes, it gains Temporary Hit Points equal to half your Bard level plus your Charisma modifier. When it hits with a weapon or Unarmed Strike, it can lose all that remain to deal that much extra Radiant damage. Once per Short or Long Rest.</li><li><b><i>Druid.</i></b> You can cast <i>Polymorph</i> on yourself without a spell slot, into a Beast with a Challenge Rating up to half your Bard level. Once per Long Rest.</li><li><b><i>Fighter.</i></b> You gain proficiency with Martial weapons, training with Shields, and a Fighting Style feat.</li><li><b><i>Monk.</i></b> Without armor or a Shield, your base AC is 10 plus your Dexterity and Charisma modifiers. Your Unarmed Strikes can use Dexterity and deal 1d6. After you cast a spell with a casting time of an action or take the Attack action, you can make an Unarmed Strike as a Bonus Action.</li><li><b><i>Paladin.</i></b> Once per turn when you hit with a melee weapon or Unarmed Strike, you can expend a spell slot to deal an extra 1d6 Radiant damage plus 1d6 per slot level, and 1d6 more against a Fiend or an Undead. Once per Short or Long Rest.</li><li><b><i>Ranger.</i></b> You always have <i>Hunter’s Mark</i> prepared and can cast it as a level 5 spell without a slot once per Long Rest.</li><li><b><i>Rogue.</i></b> You can take the Dash, Disengage, or Hide action as a Bonus Action.</li><li><b><i>Sorcerer.</i></b> Choose Careful, Distant, Empowered, Extended, Seeking, Subtle, or Transmuted Spell. When you cast a Bard spell, you can apply it as if you had paid its cost. Once per Short or Long Rest.</li><li><b><i>Warlock.</i></b> You learn one Eldritch Invocation, using your Bard level for its requirements. You can replace it when you gain a Bard level.</li><li><b><i>Wizard.</i></b> You prepare two Wizard spells of a level you can cast. They count as Bard spells but not against your prepared spells. You can replace one when you gain a Bard level.</li></ul>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 64</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Archetype Feature" name="Adventurer’s Talent (3)" supports="Adventurer Talent" level="3" />
+			<select type="Archetype Feature" name="Adventurer’s Talent (6)" supports="Adventurer Talent" level="6" />
+			<select type="Archetype Feature" name="Adventurer’s Talent (14)" supports="Adventurer Talent" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Party Planner" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_ADVENTURERS_PARTY_PLANNER">
+		<description>
+			<p>While a creature has one of your Bardic Inspiration dice, it can take the Help action as a Bonus Action.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 64</i></p>
+		</description>
+		<sheet alt="Party Planner">
+			<description>A creature with your Bardic Inspiration die can take the Help action as a Bonus Action. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 6: Well-Rounded" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_ADVENTURERS_WELL_ROUNDED">
+		<description>
+			<p>You gain proficiency with one type of Artisan’s Tools and in one skill, and learn one language.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 64</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Proficiency" name="Well-Rounded (Artisan’s Tools)" supports="Artisan tools" />
+			<select type="Proficiency" name="Well-Rounded (Skill)" supports="Skill" />
+			<select type="Language" name="Well-Rounded (Language)" supports="Standard||Exotic||Rare" />
+		</rules>
+	</element>
+
+	<element name="Level 14: Improvisational Talent" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_ADVENTURERS_IMPROVISATIONAL_TALENT">
+		<description>
+			<p>After a Long Rest, you can replace one adventurer’s talent you know with another.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 64</i></p>
+		</description>
+		<sheet alt="Improvisational Talent">
+			<description>Replace one talent after a Long Rest. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Adventurer’s Talent: Barbarian" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_ADVENTURERS_ADVENTURERS_TALENT_BARBARIAN">
+		<supports>Adventurer Talent</supports>
+		<compendium display="false" />
+		<description>
+			<p>As a Bonus Action while not in Heavy armor, you enter a rampage for 1 minute: Resistance to Bludgeoning, Piercing, and Slashing damage, and no Concentration. It ends early if you use a Bonus Action to end it or are Incapacitated. Once per Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 65</i></p>
+		</description>
+		<sheet action="Bonus Action" usage="1/Long Rest">
+			<description>For 1 minute, Resistance to Bludgeoning, Piercing, and Slashing damage; you can’t maintain Concentration. Not in Heavy armor. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Adventurer’s Talent: Cleric" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_ADVENTURERS_ADVENTURERS_TALENT_CLERIC">
+		<supports>Adventurer Talent</supports>
+		<compendium display="false" />
+		<description>
+			<p>As a Bonus Action, choose a creature within 30 feet. For 10 minutes, it gains Temporary Hit Points equal to half your Bard level plus your Charisma modifier. When it hits with a weapon or Unarmed Strike, it can lose all that remain to deal that much extra Radiant damage. Once per Short or Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 65</i></p>
+		</description>
+		<sheet action="Bonus Action" usage="1/Short Rest">
+			<description>A creature within 30 ft. gains {{level:bard:half}} + {{charisma:modifier}} Temporary HP for 10 minutes, and can spend them all on a hit as Radiant damage. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Adventurer’s Talent: Druid" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_ADVENTURERS_ADVENTURERS_TALENT_DRUID">
+		<supports>Adventurer Talent</supports>
+		<compendium display="false" />
+		<description>
+			<p>You can cast <i>Polymorph</i> on yourself without a spell slot, into a Beast with a Challenge Rating up to half your Bard level. Once per Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 65</i></p>
+		</description>
+		<sheet usage="1/Long Rest">
+			<description>Cast Polymorph on yourself without a slot (maximum CR half your Bard level). [GHPG24]</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_POLYMORPH" />
+		</rules>
+	</element>
+
+	<element name="Adventurer’s Talent: Fighter" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_ADVENTURERS_ADVENTURERS_TALENT_FIGHTER">
+		<supports>Adventurer Talent</supports>
+		<compendium display="false" />
+		<description>
+			<p>You gain proficiency with Martial weapons, training with Shields, and a Fighting Style feat.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 65</i></p>
+		</description>
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_WEAPON_PROFICIENCY_MARTIAL_WEAPONS" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_ARMOR_PROFICIENCY_SHIELDS" />
+			<grant type="Grants" id="ID_INTERNAL_GRANTS_FIGHTING_STYLE_FEATURE" />
+			<select type="Feat" name="Fighting Style (Adventurer’s Talent)" supports="Fighting Style" />
+		</rules>
+	</element>
+
+	<element name="Adventurer’s Talent: Monk" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_ADVENTURERS_ADVENTURERS_TALENT_MONK">
+		<supports>Adventurer Talent</supports>
+		<compendium display="false" />
+		<description>
+			<p>Without armor or a Shield, your base AC is 10 plus your Dexterity and Charisma modifiers. Your Unarmed Strikes can use Dexterity and deal 1d6. After you cast a spell with a casting time of an action or take the Attack action, you can make an Unarmed Strike as a Bonus Action.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 65</i></p>
+		</description>
+		<sheet action="Bonus Action">
+			<description>After casting a spell with an action or taking the Attack action, make an Unarmed Strike (1d6, Dexterity if you like). [GHPG24]</description>
+		</sheet>
+		<rules>
+			<stat name="ac:adventurers talent monk" value="10" bonus="base" />
+			<stat name="ac:adventurers talent monk" value="dexterity:modifier" bonus="primary ability" />
+			<stat name="ac:adventurers talent monk" value="charisma:modifier" bonus="secondary ability" />
+			<stat name="ac:calculation" value="ac:adventurers talent monk" bonus="calculation" equipped="[armor:none],[shield:none]" alt="Adventurer’s Talent (Monk)" />
+		</rules>
+	</element>
+
+	<element name="Adventurer’s Talent: Paladin" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_ADVENTURERS_ADVENTURERS_TALENT_PALADIN">
+		<supports>Adventurer Talent</supports>
+		<compendium display="false" />
+		<description>
+			<p>Once per turn when you hit with a melee weapon or Unarmed Strike, you can expend a spell slot to deal an extra 1d6 Radiant damage plus 1d6 per slot level, and 1d6 more against a Fiend or an Undead. Once per Short or Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 65</i></p>
+		</description>
+		<sheet usage="1/Short Rest">
+			<description>On a melee hit, expend a slot: +1d6 Radiant and +1d6 per slot level (+1d6 vs. Fiends and Undead). [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Adventurer’s Talent: Ranger" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_ADVENTURERS_ADVENTURERS_TALENT_RANGER">
+		<supports>Adventurer Talent</supports>
+		<compendium display="false" />
+		<description>
+			<p>You always have <i>Hunter’s Mark</i> prepared and can cast it as a level 5 spell without a slot once per Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 65</i></p>
+		</description>
+		<sheet usage="1/Long Rest">
+			<description>Cast Hunter’s Mark at level 5 without a slot. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_HUNTERS_MARK" prepared="true" spellcasting="Bard" />
+		</rules>
+	</element>
+
+	<element name="Adventurer’s Talent: Rogue" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_ADVENTURERS_ADVENTURERS_TALENT_ROGUE">
+		<supports>Adventurer Talent</supports>
+		<compendium display="false" />
+		<description>
+			<p>You can take the Dash, Disengage, or Hide action as a Bonus Action.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 65</i></p>
+		</description>
+		<sheet action="Bonus Action">
+			<description>Dash, Disengage, or Hide. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Adventurer’s Talent: Sorcerer" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_ADVENTURERS_ADVENTURERS_TALENT_SORCERER">
+		<supports>Adventurer Talent</supports>
+		<compendium display="false" />
+		<description>
+			<p>Choose Careful, Distant, Empowered, Extended, Seeking, Subtle, or Transmuted Spell. When you cast a Bard spell, you can apply it as if you had paid its cost. Once per Short or Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 65</i></p>
+		</description>
+		<sheet usage="1/Short Rest">
+			<description>Apply your chosen Metamagic option to a Bard spell. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<select type="List" name="Metamagic (Adventurer’s Talent)">
+				<item id="1">Careful Spell</item>
+				<item id="2">Distant Spell</item>
+				<item id="3">Empowered Spell</item>
+				<item id="4">Extended Spell</item>
+				<item id="5">Seeking Spell</item>
+				<item id="6">Subtle Spell</item>
+				<item id="7">Transmuted Spell</item>
+			</select>
+		</rules>
+	</element>
+
+	<element name="Adventurer’s Talent: Warlock" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_ADVENTURERS_ADVENTURERS_TALENT_WARLOCK">
+		<supports>Adventurer Talent</supports>
+		<compendium display="false" />
+		<description>
+			<p>You learn one Eldritch Invocation, using your Bard level for its requirements. You can replace it when you gain a Bard level.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 65</i></p>
+		</description>
+		<sheet>
+			<description>Use your Bard level for invocation requirements. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<select type="Class Feature" name="Eldritch Invocation (Adventurer’s Talent)" supports="Eldritch Invocation||PHB24 Eldritch Invocation" />
+		</rules>
+	</element>
+
+	<element name="Adventurer’s Talent: Wizard" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_ADVENTURERS_ADVENTURERS_TALENT_WIZARD">
+		<supports>Adventurer Talent</supports>
+		<compendium display="false" />
+		<description>
+			<p>You prepare two Wizard spells of a level you can cast. They count as Bard spells but not against your prepared spells. You can replace one when you gain a Bard level.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 65</i></p>
+		</description>
+		<rules>
+			<select type="Spell" name="Wizard Spell (Adventurer’s Talent)" supports="Wizard, $(spellcasting:slots)" number="2" spellcasting="Bard" />
+		</rules>
+	</element>
+</elements>

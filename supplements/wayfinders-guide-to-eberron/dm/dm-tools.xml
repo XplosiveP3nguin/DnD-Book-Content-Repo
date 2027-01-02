@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Dungeon Master’s Tools</name>
+		<description>Eldritch machines, magic item crafting, and everyday magic in Eberron.</description>
+		<update version="0.0.1">
+			<file name="dm-tools.xml" url="https://raw.githubusercontent.com/XplosiveP3nguin/DnD-Build-Content-Repo/master/supplements/wayfinders-guide-to-eberron/dm/dm-tools.xml" />
+		</update>
+	</info>
+
+	<element name="Eldritch Machines" type="Rule" source="Wayfinder’s Guide to Eberron" id="ID_WGTE_RULE_ELDRITCH_MACHINES">
+		<supports>DM Rule, Treasure</supports>
+		<description>
+			<p>These magic items are too big to move. Making one takes rare components, and often a manifest zone or planes drawing near.</p>
+			<p><b><i>Dimensional Seal (legendary).</i></b> Within 2 miles of this stone slab, conjuration magic, teleportation, and planar travel don’t work, and manifest zones lose their effects.</p>
+			<p><b><i>Mabaran Resonator (legendary, requires attunement).</i></b> While it is active, a creature that dies within 2 miles rises 1 round later as a zombie under the attuned creature’s control, or as a stronger undead if you choose.</p>
+			<p><b><i>Master’s Call (legendary).</i></b> While attuned and within 1 mile of it, you sense all warforged within 10 miles, and have advantage on Charisma-based checks against warforged. While touching it, you can use an action to send a warforged within 10 miles a message of up to 25 words. It must succeed on a Wisdom save (DC 14 + your Intelligence modifier) or obey, as <i>suggestion</i>, for 8 hours or until the task is done, with no concentration. You can control up to eight at once.</p>
+			<p><b><i>Spell Sink (legendary).</i></b> It creates an <i>antimagic field</i> with a 3-mile radius. It may simply negate magic, or be storing it up for something worse.</p>
+			<p><b><i>Storm Spire (very rare, requires attunement by a creature with the Greater Mark of Storm).</i></b> You sense the weather within 100 miles, and can predict it for 24 hours. Within 60 feet of the spire, you can use an action to cast <i>call lightning</i> or <i>gust of wind</i> at 5th level, with Intelligence. Within 5 feet, you can cast <i>control weather</i> as a 10-minute ritual, centered on a point within 100 miles and affecting 10 miles around it. You can also use an action to change the weather within 10 miles of the spire, with no concentration, even at the same time.</p>
+			<p><i>Source: Wayfinder’s Guide to Eberron, p. 118</i></p>
+		</description>
+	</element>
+
+	<element name="Magic Item Crafting in Eberron" type="Rule" source="Wayfinder’s Guide to Eberron" id="ID_WGTE_RULE_MAGIC_ITEM_CRAFTING_IN_EBERRON">
+		<supports>DM Rule, Downtime</supports>
+		<description>
+			<p><b><i>Schema.</i></b> To make an item, you first need its schema. You can find one, or develop it with Arcana, Religion (divine casters), or Nature (druids and rangers), given a high enough bonus. The DM may rule any item out.</p>
+			<table><thead><tr><td>Rarity</td><td>Workweeks for Schema</td><td>Least Skill Bonus</td><td>CR of Ingredient’s Guardian</td><td>Workweeks to Make*</td><td>Cost*</td></tr></thead><tr><td>Common</td><td>3 days</td><td>+2</td><td>1–3</td><td>1</td><td>50 gp</td></tr><tr><td>Uncommon</td><td>1</td><td>+4</td><td>4–8</td><td>2</td><td>200 gp</td></tr><tr><td>Rare</td><td>3</td><td>+6</td><td>9–12</td><td>10</td><td>2,000 gp</td></tr><tr><td>Very Rare</td><td>8</td><td>+8</td><td>13–18</td><td>25</td><td>20,000 gp</td></tr><tr><td>Legendary</td><td>16</td><td>+10</td><td>19+</td><td>20 (50 in <i>Xanathar’s Guide</i>)</td><td>100,000 gp</td></tr></table>
+			<p>* Halved for a consumable. A fine dragonshard can lower the cost by 10 percent, and the right planar alignment can lower the time or cost.</p>
+			<p><b><i>Complications.</i></b> There is a 10 percent chance of one for every 5 workweeks spent.</p>
+			<table><thead><tr><td>d6</td><td>Complication</td></tr></thead><tr><td>1</td><td>A dragonmarked house takes an interest in the work.</td></tr><tr><td>2</td><td>A mishap creates a temporary manifest zone.</td></tr><tr><td>3</td><td>You need one more rare component.</td></tr><tr><td>4</td><td>The planes interfere. You must wait for their alignment to change.</td></tr><tr><td>5</td><td>One of Eberron’s conspiracies notices you.</td></tr><tr><td>6</td><td>The item becomes sentient.</td></tr></table>
+			<p><i>Source: Wayfinder’s Guide to Eberron, p. 47</i></p>
+		</description>
+	</element>
+
+	<element name="Magewrights and Wandslingers" type="Rule" source="Wayfinder’s Guide to Eberron" id="ID_WGTE_RULE_MAGEWRIGHTS_AND_WANDSLINGERS">
+		<supports>DM Rule, NPC</supports>
+		<description>
+			<p><b><i>Magewrights.</i></b> These professionals know one to four cantrips or spells and have no spell slots. They cast the spells as rituals of up to 1 hour, usually with dragonshards worth 25 gp for a 1st-level spell, 50 gp for 2nd, and double for each level after. Their versions may be narrower than usual, or better at one thing.</p>
+			<table><thead><tr><td>Magewright</td><td>Services</td></tr></thead><tr><td>Chef</td><td><i>Prestidigitation</i>, <i>purify food and drink</i>, and <i>gentle repose</i> (food only)</td></tr><tr><td>Healer</td><td><i>Spare the dying</i>, <i>detect poison and disease</i>, and <i>lesser restoration</i> (1 hour, 50 gp); Medicine and herbalism kit</td></tr><tr><td>Launderer</td><td><i>Mending</i> and <i>prestidigitation</i> (fabric only)</td></tr><tr><td>Lamplighter</td><td><i>Light</i> and <i>continual flame</i> (1 hour, 50 gp); tinker’s tools</td></tr><tr><td>Locksmith</td><td><i>Arcane lock</i> (1 hour, 50 gp) and <i>knock</i> (50 gp); thieves’ and tinker’s tools</td></tr><tr><td>Medium</td><td><i>Speak with dead</i> (100 gp)</td></tr><tr><td>Oracle</td><td><i>Augury</i> (50 gp) and <i>divination</i> (1 hour, 200 gp)</td></tr></table>
+			<p><b><i>Wandslingers.</i></b> They know at least two attack cantrips, and usually one 1st-level spell, each cast once per long rest. The best know up to three spells of up to 3rd level. They can’t cast without an arcane focus.</p>
+			<p><i>Source: Wayfinder’s Guide to Eberron, p. 42</i></p>
+		</description>
+	</element>
+
+	<element name="Magical Services and Travel in Khorvaire" type="Rule" source="Wayfinder’s Guide to Eberron" id="ID_WGTE_RULE_MAGICAL_SERVICES_AND_TRAVEL_IN_KHORVAIRE">
+		<supports>DM Rule, Travel, Settlement</supports>
+		<description>
+			<table><thead><tr><td>Magic</td><td>Where It Is Found</td><td>Item Price</td></tr></thead><tr><td>Cantrips, 1st level, common items</td><td>Anywhere</td><td>50–100 gp</td></tr><tr><td>2nd–3rd level, uncommon items</td><td>Cities, at a price</td><td>100–500 gp</td></tr><tr><td>4th–5th level, rare items</td><td>The dragonmarked houses, rarely</td><td>2,000–20,000 gp</td></tr><tr><td>6th level or higher, very rare and legendary items</td><td>Legends and ruins</td><td>Not sold</td></tr></table>
+			<table><thead><tr><td>Service</td><td>Cost</td></tr></thead><tr><td>Letter to another city</td><td>A few cp</td></tr><tr><td>Delivery within a city</td><td>Up to 5 sp</td></tr><tr><td>Speaking stone message (1 minute per 10 miles)</td><td>1 gp per 5 words</td></tr><tr><td><i>Sending</i></td><td>200 gp</td></tr><tr><td><i>Raise dead</i></td><td>5,000 gp in dragonshards</td></tr><tr><td><i>Teleportation circle</i></td><td>1,000 gp</td></tr></table>
+			<table><thead><tr><td>Transport</td><td>Speed</td><td>Cost</td></tr></thead><tr><td>Elemental galleon</td><td>20 mph</td><td>Twice a normal passage</td></tr><tr><td>Lightning rail</td><td>30 mph</td><td>Twice an inn stay of the same quality (1–4 gp a day)</td></tr><tr><td>Airship</td><td>20–40 mph</td><td>Five times an inn stay of the same quality</td></tr></table>
+			<p><i>Source: Wayfinder’s Guide to Eberron, p. 41</i></p>
+		</description>
+	</element>
+
+	<element name="Falling in Sharn" type="Rule" source="Wayfinder’s Guide to Eberron" id="ID_WGTE_RULE_FALLING_IN_SHARN">
+		<supports>DM Rule, Hazard, Settlement</supports>
+		<description>
+			<p>Major bridges in the middle and upper wards have <i>feather fall</i> enchantments that trigger by themselves. Otherwise, roll:</p>
+			<table><thead><tr><td>d10</td><td>What Happens</td></tr></thead><tr><td>1</td><td>You fall hundreds of feet to the ground.</td></tr><tr><td>2</td><td>You fall 3d6 × 10 feet to a bridge, slowed if it is a major one in an upper or middle ward.</td></tr><tr><td>3</td><td>You fall 2d4 × 10 feet into a passing skycoach.</td></tr><tr><td>4</td><td>You fall 4d4 × 5 feet to an outcropping or statue, and are stranded there.</td></tr><tr><td>5</td><td>A hippogriff passes. A DC 15 Acrobatics check catches its leg.</td></tr><tr><td>6</td><td>A giant owl catches you, and wants a reward.</td></tr><tr><td>7</td><td>A magewright casts <i>feather fall</i> on you.</td></tr><tr><td>8</td><td>You land on a small air elemental, which breaks your fall.</td></tr><tr><td>9</td><td>An angel appears and catches you.</td></tr><tr><td>10</td><td>You slip into the plane of Syrania.</td></tr></table>
+			<p><i>Source: Wayfinder’s Guide to Eberron, p. 142</i></p>
+		</description>
+	</element>
+
+	<element name="Optional: Two-Handed Arcane Focuses" type="Rule" source="Wayfinder’s Guide to Eberron" id="ID_WGTE_RULE_OPTIONAL_TWO_HANDED_ARCANE_FOCUSES">
+		<supports>DM Rule, Optional Rule</supports>
+		<description>
+			<p>When you cast a cantrip that needs an attack roll or save through a focus held in two hands, its range is 50 percent longer. A staff always takes two hands, and a rod one or two. Holding it covers the spell’s somatic components.</p>
+			<p><i>Source: Wayfinder’s Guide to Eberron, p. 114</i></p>
+		</description>
+	</element>
+
+	<element name="Optional: Environmental Elements" type="Rule" source="Wayfinder’s Guide to Eberron" id="ID_WGTE_RULE_OPTIONAL_ENVIRONMENTAL_ELEMENTS">
+		<supports>DM Rule, Optional Rule</supports>
+		<description>
+			<p>List a few features of the scene for the players, such as a chandelier, a fireplace, and a tray of drinks. Each turn, a player can work one into the description of an action. It is mostly for color, but you can reward a clever use with advantage or the like, such as an Acrobatics check to swing past enemies with no opportunity attacks.</p>
+			<p><i>Source: Wayfinder’s Guide to Eberron, p. 8</i></p>
+		</description>
+	</element>
+</elements>

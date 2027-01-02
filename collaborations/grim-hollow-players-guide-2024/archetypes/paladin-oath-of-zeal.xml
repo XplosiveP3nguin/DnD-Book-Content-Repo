@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Oath of Zeal</name>
+		<description>Personal-use Aurora content for Grim Hollow: The Player’s Guide (2024 Rules). Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Oath of Zeal" type="Archetype" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_PALADIN_OATH_OF_ZEAL">
+		<supports>Paladin Subclass</supports>
+		<description>
+			<p class="flavor">You’re not angry. You’re certain, which is worse.</p>
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_PALADIN_OATH_OF_ZEAL_MARK_OF_THE_HERETIC" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_PALADIN_OATH_OF_ZEAL_OATH_OF_ZEAL_SPELLS" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_PALADIN_OATH_OF_ZEAL_AURA_OF_CLARITY" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_PALADIN_OATH_OF_ZEAL_COMPEL_CONFESSION" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_PALADIN_OATH_OF_ZEAL_APOCALYPTIC_REVELATION" />
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 82</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_PALADIN_OATH_OF_ZEAL_MARK_OF_THE_HERETIC" level="3" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_PALADIN_OATH_OF_ZEAL_OATH_OF_ZEAL_SPELLS" level="3" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_PALADIN_OATH_OF_ZEAL_AURA_OF_CLARITY" level="7" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_PALADIN_OATH_OF_ZEAL_COMPEL_CONFESSION" level="15" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_PALADIN_OATH_OF_ZEAL_APOCALYPTIC_REVELATION" level="20" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Mark of the Heretic" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_PALADIN_OATH_OF_ZEAL_MARK_OF_THE_HERETIC">
+		<description>
+			<p>As a Bonus Action, you expend a use of Channel Divinity to mark a creature you can see within 30 feet for 1 minute. Your weapons and Unarmed Strikes score a Critical Hit against it on a 19 or 20. When it starts its turn, you can take a Reaction to make a melee attack against it if it is in reach.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 82</i></p>
+		</description>
+		<sheet alt="Mark of the Heretic" action="Bonus Action">
+			<description>Channel Divinity: mark a creature within 30 ft. for 1 minute. You crit on 19–20 against it, and can attack it as a Reaction when it starts its turn in reach. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 3: Oath of Zeal Spells" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_PALADIN_OATH_OF_ZEAL_OATH_OF_ZEAL_SPELLS">
+		<description>
+			<p>You always have these spells prepared from the level shown.</p>
+			<table><thead><tr><td>Paladin Level</td><td>Spells</td></tr></thead><tr><td>3</td><td><i>Detect Evil and Good, Hunter’s Mark</i></td></tr><tr><td>5</td><td><i>Detect Thoughts, Knock</i></td></tr><tr><td>9</td><td><i>Fear, Tongues</i></td></tr><tr><td>13</td><td><i>Divination, Locate Creature</i></td></tr><tr><td>17</td><td><i>Insect Plague, Scrying</i></td></tr></table>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 83</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_DETECT_EVIL_AND_GOOD" /><div element="ID_WOTC_PHB24_SPELL_HUNTERS_MARK" /><div element="ID_WOTC_PHB24_SPELL_DETECT_THOUGHTS" /><div element="ID_WOTC_PHB24_SPELL_KNOCK" /><div element="ID_WOTC_PHB24_SPELL_FEAR" /><div element="ID_WOTC_PHB24_SPELL_TONGUES" /><div element="ID_WOTC_PHB24_SPELL_DIVINATION" /><div element="ID_WOTC_PHB24_SPELL_LOCATE_CREATURE" /><div element="ID_WOTC_PHB24_SPELL_INSECT_PLAGUE" /><div element="ID_WOTC_PHB24_SPELL_SCRYING" /></div>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_DETECT_EVIL_AND_GOOD" level="3" spellcasting="Paladin" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_HUNTERS_MARK" level="3" spellcasting="Paladin" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_DETECT_THOUGHTS" level="5" spellcasting="Paladin" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_KNOCK" level="5" spellcasting="Paladin" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_FEAR" level="9" spellcasting="Paladin" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_TONGUES" level="9" spellcasting="Paladin" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_DIVINATION" level="13" spellcasting="Paladin" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_LOCATE_CREATURE" level="13" spellcasting="Paladin" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_INSECT_PLAGUE" level="17" spellcasting="Paladin" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SCRYING" level="17" spellcasting="Paladin" prepared="true" />
+		</rules>
+	</element>
+
+	<element name="Level 7: Aura of Clarity" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_PALADIN_OATH_OF_ZEAL_AURA_OF_CLARITY">
+		<description>
+			<p>You and allies in your Aura of Protection are immune to the Blinded condition, and it has no effect on a Blinded ally there. You can see Invisible creatures in the aura.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 83</i></p>
+		</description>
+		<sheet alt="Aura of Clarity">
+			<description>You and allies in your aura can’t be Blinded. You see Invisible creatures in it. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 15: Compel Confession" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_PALADIN_OATH_OF_ZEAL_COMPEL_CONFESSION">
+		<description>
+			<p>You can cast <i>Zone of Truth</i> without a spell slot. A creature that succeeds on its save takes 1d6 Psychic damage at the start of each of its turns in the zone until it chooses to fail.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 83</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_ZONE_OF_TRUTH" /></div>
+		</description>
+		<sheet alt="Compel Confession">
+			<description>Cast Zone of Truth without a slot. Creatures that save take 1d6 Psychic damage each turn until they choose to fail. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_ZONE_OF_TRUTH" spellcasting="Paladin" />
+		</rules>
+	</element>
+
+	<element name="Level 20: Apocalyptic Revelation" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_PALADIN_OATH_OF_ZEAL_APOCALYPTIC_REVELATION">
+		<description>
+			<p>As a Bonus Action, you gain these benefits for 1 minute. Once per Long Rest, or again by expending a level 5 spell slot.</p>
+			<ul><li><b><i>Blinding Glory.</i></b> Enemies that start their turn within 5 feet make a Constitution save against your spell save DC or are Blinded until the start of their next turn.</li><li><b><i>See the Truth.</i></b> You have Truesight 60 feet.</li><li><b><i>Smite the Heretic.</i></b> As a Bonus Action, choose a creature within 60 feet. You and your allies have Advantage on attack rolls against it.</li></ul>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 83</i></p>
+		</description>
+		<sheet alt="Apocalyptic Revelation" action="Bonus Action" usage="1/Long Rest">
+			<description>For 1 minute: Truesight 60 ft., enemies starting turns within 5 ft. make a Con save or are Blinded, and a Bonus Action gives you and allies Advantage against a creature within 60 ft. [GHPG24]</description>
+		</sheet>
+	</element>
+</elements>

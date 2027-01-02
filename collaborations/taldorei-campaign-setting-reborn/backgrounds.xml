@@ -1,0 +1,332 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Backgrounds</name>
+		<description>Personal-use Aurora content for Tal’Dorei Campaign Setting Reborn. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Ashari" type="Background" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_BACKGROUND_ASHARI">
+		<description>
+			<p>You belong to the Ashari, who guard the world from elemental chaos. Choose Pyrah (fire), Vesrah (water), Terrah (earth) or Zephrah (wind).</p>
+			<ul class="unstyled"><li><strong>Skill Proficiencies:</strong> Nature, and Arcana or Survival</li><li><strong>Tool Proficiencies:</strong> Herbalism kit</li><li><strong>Languages:</strong> Primordial (the dialect of your order’s element)</li><li><strong>Equipment:</strong> Traveler’s clothes, a staff carved with your tribe’s symbols, an herbalism kit and a pouch with 10 gp</li></ul>
+			<div element="ID_TCSR_BACKGROUND_FEATURE_ELEMENTAL_HARMONY" />
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 180</i></p>
+		</description>
+		<setters>
+			<set name="short">Nature, Arcana or Survival, Herbalism Kit, Primordial</set>
+		</setters>
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_NATURE" />
+			<select type="Proficiency" name="Skill Proficiency (Ashari)" supports="ID_PROFICIENCY_SKILL_ARCANA|ID_PROFICIENCY_SKILL_SURVIVAL" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_TOOL_PROFICIENCY_HERBALISM_KIT" />
+			<grant type="Language" id="ID_LANGUAGE_PRIMORDIAL" />
+			<grant type="Background Feature" id="ID_TCSR_BACKGROUND_FEATURE_ELEMENTAL_HARMONY" requirements="!ID_INTERNAL_GRANT_OPTIONAL_BACKGROUND_FEATURE" />
+			<select type="Background Feature" name="Optional Background Feature" supports="Background Feature" requirements="ID_INTERNAL_GRANT_OPTIONAL_BACKGROUND_FEATURE" />
+			<select type="List" name="Personality Trait" number="2">
+				<item id="1">My hands always need something to do.</item>
+				<item id="2">New places and new faces delight me.</item>
+				<item id="3">I meditate at dawn, and hate missing it.</item>
+				<item id="4">I see patterns everywhere, meaningful or not.</item>
+				<item id="5">Nothing gets between me and my mission.</item>
+				<item id="6">I speak plainly, whatever your rank.</item>
+				<item id="7">I carry a bit of my element with me.</item>
+				<item id="8">I greet strangers like old friends.</item>
+			</select>
+			<select type="List" name="Ideal">
+				<item id="1">Destiny. Everyone has a part, and I must find mine. (Neutral)</item>
+				<item id="2">Community. Keep people around you who will stand by you. (Good)</item>
+				<item id="3">Knowledge. I want to learn all I can of the Elemental Planes. (Neutral)</item>
+				<item id="4">Freedom. The elements should be free, and so should I. (Chaotic)</item>
+				<item id="5">Structure. Freedom works best within safe bounds. (Lawful)</item>
+				<item id="6">Virtuous Cycle. Help others, and help will come back. (Good)</item>
+			</select>
+			<select type="List" name="Bond">
+				<item id="1">A cousin I’ve never met lives with another Ashari tribe.</item>
+				<item id="2">My leader sees me as a successor, and I doubt I’m ready.</item>
+				<item id="3">Someone killed one of my family, and I mean to find them.</item>
+				<item id="4">My older sibling left on their Aramante and hasn’t returned.</item>
+				<item id="5">A giant eagle brought me to Zephrah as a baby. Who were my parents?</item>
+				<item id="6">My animal friends have my trust before any person.</item>
+			</select>
+			<select type="List" name="Flaw">
+				<item id="1">Big cities and crowds overwhelm me.</item>
+				<item id="2">Elemental power is dangerous, and I play with it anyway.</item>
+				<item id="3">Too long away from my element makes me surly.</item>
+				<item id="4">I think my people’s mission is pointless.</item>
+				<item id="5">I can’t stand people who don’t say what they mean.</item>
+				<item id="6">I look down on people who can’t work the elements.</item>
+			</select>
+		</rules>
+	</element>
+
+	<element name="Feature: Elemental Harmony" type="Background Feature" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_BACKGROUND_FEATURE_ELEMENTAL_HARMONY">
+		<supports>Background Feature</supports>
+		<description>
+			<p>As an action, you call on your order’s element.</p>
+			<ul><li><b><i>Pyrah.</i></b> Light or snuff out a flame the size of a small campfire or less.</li><li><b><i>Terrah.</i></b> A rock no larger than a gold coin appears in your hand for 1 minute.</li><li><b><i>Vesrah.</i></b> Create enough hot or cold water to fill a small cup.</li><li><b><i>Zephrah.</i></b> A puff of wind blows papers off a desk.</li></ul>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 180</i></p>
+		</description>
+		<sheet alt="Elemental Harmony" action="Action">
+			<description>Pyrah: light or snuff a small flame. Terrah: make a coin-sized rock for 1 minute. Vesrah: fill a small cup with hot or cold water. Zephrah: make a puff of wind. [TCSR]</description>
+		</sheet>
+	</element>
+
+	<element name="Clasp Member" type="Background" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_BACKGROUND_CLASP_MEMBER">
+		<description>
+			<p>You carry the brand of the Clasp, the crime syndicate with a hideout in every city of Tal’Dorei.</p>
+			<ul class="unstyled"><li><strong>Skill Proficiencies:</strong> Deception, and Sleight of Hand or Stealth</li><li><strong>Tool Proficiencies:</strong> Disguise kit, forgery kit or thieves’ tools</li><li><strong>Languages:</strong> Thieves’ Cant</li><li><strong>Equipment:</strong> Plain common clothes, a set of tools you are proficient with and a belt pouch with 10 gp</li></ul>
+			<div element="ID_TCSR_BACKGROUND_FEATURE_A_FAVOR_IN_TURN" />
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 181</i></p>
+		</description>
+		<setters>
+			<set name="short">Deception, Sleight of Hand or Stealth, 1 Kit, Thieves’ Cant</set>
+		</setters>
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_DECEPTION" />
+			<select type="Proficiency" name="Skill Proficiency (Clasp Member)" supports="ID_PROFICIENCY_SKILL_SLEIGHTOFHAND|ID_PROFICIENCY_SKILL_STEALTH" />
+			<select type="Proficiency" name="Tool Proficiency (Clasp Member)" supports="ID_PROFICIENCY_TOOL_PROFICIENCY_DISGUISE_KIT|ID_PROFICIENCY_TOOL_PROFICIENCY_FORGERY_KIT|ID_PROFICIENCY_TOOL_PROFICIENCY_THIEVES_TOOLS" />
+			<grant type="Language" id="ID_WOTC_PHB_LANGUAGE_THIEVES_CANT" />
+			<grant type="Background Feature" id="ID_TCSR_BACKGROUND_FEATURE_A_FAVOR_IN_TURN" requirements="!ID_INTERNAL_GRANT_OPTIONAL_BACKGROUND_FEATURE" />
+			<select type="Background Feature" name="Optional Background Feature" supports="Background Feature" requirements="ID_INTERNAL_GRANT_OPTIONAL_BACKGROUND_FEATURE" />
+			<select type="List" name="Personality Trait" number="2">
+				<item id="1">I take risks when the prize is worth it.</item>
+				<item id="2">Only people I trust see what I feel.</item>
+				<item id="3">I want allies, and call them friends when it helps.</item>
+				<item id="4">Most problems have a simple answer, and it’s a knife.</item>
+				<item id="5">Money talks. I don’t need to.</item>
+				<item id="6">I used to stay out of other people’s problems. Now look at me.</item>
+				<item id="7">Crime is a game, and I play to win.</item>
+				<item id="8">Some here are brutal. I’m not.</item>
+			</select>
+			<select type="List" name="Ideal">
+				<item id="1">By Any Means. The job gets done, whoever gets hurt. (Chaotic)</item>
+				<item id="2">Ambition. Every step takes me closer to being a Spireling. (Neutral)</item>
+				<item id="3">Decisiveness. Decide fast and act. (Neutral)</item>
+				<item id="4">Honor. The Clasp has room for good people, and I’m one. (Good)</item>
+				<item id="5">Family. What’s good for the Clasp is good for me. (Lawful)</item>
+				<item id="6">Self-Interest. I do what makes my own life better. (Evil)</item>
+			</select>
+			<select type="List" name="Bond">
+				<item id="1">I would do anything to protect my comrades.</item>
+				<item id="2">A Spireling took me in when I was an orphan.</item>
+				<item id="3">The Clasp saved my parents from the Chroma Conclave.</item>
+				<item id="4">The Myriad nearly killed me, so their enemy is my friend.</item>
+				<item id="5">My family needs the money I send, and doesn’t know where it comes from.</item>
+				<item id="6">I joined to be rich, powerful and loved.</item>
+			</select>
+			<select type="List" name="Flaw">
+				<item id="1">I’m hopelessly untidy and always losing things.</item>
+				<item id="2">Plans that go smoothly bore me.</item>
+				<item id="3">I need the crowds to cheer for me.</item>
+				<item id="4">Money runs through my fingers.</item>
+				<item id="5">I can’t work with anything but perfect tools.</item>
+				<item id="6">I avenge every slight, however small.</item>
+			</select>
+		</rules>
+	</element>
+
+	<element name="Feature: A Favor in Turn" type="Background Feature" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_BACKGROUND_FEATURE_A_FAVOR_IN_TURN">
+		<supports>Background Feature</supports>
+		<description>
+			<p>Near a center of Clasp activity, you can ask for a favor in 20 words or fewer. If a Spireling approves, the GM decides how it is done: muscle, a small loan, or a way out of jail. One day, often without warning, the Clasp will call in a favor of equal weight. Refusing it can get you killed.</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 181</i></p>
+		</description>
+		<sheet alt="A Favor in Turn">
+			<description>Near Clasp activity, ask for a favor (20 words or fewer). The Clasp will one day ask one in return. [TCSR]</description>
+		</sheet>
+	</element>
+
+	<element name="Lyceum Scholar" type="Background" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_BACKGROUND_LYCEUM_SCHOLAR">
+		<description>
+			<p>You study, or studied, at the Alabaster Lyceum in Emon, the finest school in Tal’Dorei.</p>
+			<ul class="unstyled"><li><strong>Skill Proficiencies:</strong> Two from Arcana, History and Persuasion</li><li><strong>Languages:</strong> Two of your choice</li><li><strong>Equipment:</strong> Fine clothes, a student uniform, a writing kit and a belt pouch with 10 gp</li></ul>
+			<div element="ID_TCSR_BACKGROUND_FEATURE_ACADEMIC_REQUISITION" />
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 183</i></p>
+		</description>
+		<setters>
+			<set name="short">2 of Arcana, History, Persuasion; 2 Languages</set>
+		</setters>
+		<rules>
+			<select type="Proficiency" name="Skill Proficiency (Lyceum Scholar)" supports="ID_PROFICIENCY_SKILL_ARCANA|ID_PROFICIENCY_SKILL_HISTORY|ID_PROFICIENCY_SKILL_PERSUASION" number="2"  />
+			<select type="Language" name="Language (Lyceum Scholar)" supports="Standard||Exotic" number="2" />
+			<grant type="Background Feature" id="ID_TCSR_BACKGROUND_FEATURE_ACADEMIC_REQUISITION" requirements="!ID_INTERNAL_GRANT_OPTIONAL_BACKGROUND_FEATURE" />
+			<select type="Background Feature" name="Optional Background Feature" supports="Background Feature" requirements="ID_INTERNAL_GRANT_OPTIONAL_BACKGROUND_FEATURE" />
+			<select type="List" name="Personality Trait" number="2">
+				<item id="1">I still can’t believe I got in.</item>
+				<item id="2">I wasted my school years daydreaming about monsters.</item>
+				<item id="3">Nothing beats a few meads and a good book with friends.</item>
+				<item id="4">Everyone at school was so dull. Be yourself!</item>
+				<item id="5">I’m happiest with my little squad around me.</item>
+				<item id="6">Don’t bother me, I’m studying.</item>
+				<item id="7">I’m sick of memorizing. I want to live.</item>
+				<item id="8">I’m tired. All the time.</item>
+			</select>
+			<select type="List" name="Ideal">
+				<item id="1">Preparedness. Study first, act later. (Neutral)</item>
+				<item id="2">Stardom. Every team needs a star, and that’s me. (Evil)</item>
+				<item id="3">Individuality. I won’t be put in a box. (Chaotic)</item>
+				<item id="4">Purpose. I learn so that I can make the world better. (Good)</item>
+				<item id="5">Code of Conduct. Rules help us all. (Lawful)</item>
+				<item id="6">Recreation. What’s study for, without a party after? (Chaotic)</item>
+			</select>
+			<select type="List" name="Bond">
+				<item id="1">I came alone and fell in love with Emon.</item>
+				<item id="2">One professor was kind and wise, and has my back.</item>
+				<item id="3">My family saved every copper to send me here.</item>
+				<item id="4">A school friend and I have been drifting apart.</item>
+				<item id="5">Discovery is all I care about.</item>
+				<item id="6">I would give up anything to protect the Lyceum.</item>
+			</select>
+			<select type="List" name="Flaw">
+				<item id="1">School taught me never to want to leave my room.</item>
+				<item id="2">I resent people with muscles.</item>
+				<item id="3">I’m always fretting about a test I have to retake.</item>
+				<item id="4">I studied so much that I have no friends.</item>
+				<item id="5">I judge people by their style.</item>
+				<item id="6">Nothing short of perfect will do.</item>
+			</select>
+		</rules>
+	</element>
+
+	<element name="Feature: Academic Requisition" type="Background Feature" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_BACKGROUND_FEATURE_ACADEMIC_REQUISITION">
+		<supports>Background Feature</supports>
+		<description>
+			<p>At the Lyceum or another major academic institution, you can borrow any set of tools. They are marked to sound an alarm if taken off the grounds. You also get services such as spellcasting there at a 25 percent discount, if the GM agrees.</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 183</i></p>
+		</description>
+		<sheet alt="Academic Requisition">
+			<description>Borrow any set of tools at a major academic institution (they stay on the grounds). 25% off services there. [TCSR]</description>
+		</sheet>
+	</element>
+
+	<element name="Reformed Cultist" type="Background" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_BACKGROUND_REFORMED_CULTIST">
+		<description>
+			<p>You once served a cult of a Betrayer God. You got out, and they don’t forgive.</p>
+			<ul class="unstyled"><li><strong>Skill Proficiencies:</strong> Deception, Religion</li><li><strong>Languages:</strong> One of your choice</li><li><strong>Equipment:</strong> Vestments and a holy symbol of your old cult, common clothes and a belt pouch with 15 gp</li></ul>
+			<div element="ID_TCSR_BACKGROUND_FEATURE_FELL_TEACHINGS" />
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 185</i></p>
+		</description>
+		<setters>
+			<set name="short">Deception, Religion, 1 Language</set>
+		</setters>
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_DECEPTION" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_RELIGION" />
+			<select type="Language" name="Language (Reformed Cultist)" supports="Standard||Exotic" />
+			<grant type="Background Feature" id="ID_TCSR_BACKGROUND_FEATURE_FELL_TEACHINGS" requirements="!ID_INTERNAL_GRANT_OPTIONAL_BACKGROUND_FEATURE" />
+			<select type="Background Feature" name="Optional Background Feature" supports="Background Feature" requirements="ID_INTERNAL_GRANT_OPTIONAL_BACKGROUND_FEATURE" />
+			<select type="List" name="Personality Trait" number="2">
+				<item id="1">I keep a dagger close in case they find me.</item>
+				<item id="2">Why can’t I have a normal life?</item>
+				<item id="3">I need a drink before anything stressful.</item>
+				<item id="4">Killing is fine for a good cause.</item>
+				<item id="5">I have stories that would make your skin crawl.</item>
+				<item id="6">I cry. Get used to it.</item>
+				<item id="7">Tell me your name again. I need to be sure.</item>
+				<item id="8">My mind never stops racing.</item>
+			</select>
+			<select type="List" name="Ideal">
+				<item id="1">Life. I was shackled long enough, and I deserve to be free. (Chaotic)</item>
+				<item id="2">Redemption. People can change if they choose to, and I help them. (Good)</item>
+				<item id="3">Power. The cult only held me back. (Evil)</item>
+				<item id="4">Vengeance. Its followers will suffer. (Any)</item>
+				<item id="5">Hierarchy. Good folk need the cult’s discipline to win. (Lawful)</item>
+				<item id="6">Reparations. I hurt people, and I owe a debt. (Good)</item>
+			</select>
+			<select type="List" name="Bond">
+				<item id="1">My cousin escaped with me, and I know they’re alive.</item>
+				<item id="2">A priest of a Prime Deity saved me.</item>
+				<item id="3">My rescuer left me with a saying I still don’t understand.</item>
+				<item id="4">A parent fled with me one night, and their courage saved us.</item>
+				<item id="5">A warrior I was sent to kill took pity on me.</item>
+				<item id="6">My old cult leader will die by my hand.</item>
+			</select>
+			<select type="List" name="Flaw">
+				<item id="1">The sight of blood brings it all back.</item>
+				<item id="2">Part of me thinks the cult was right about some things.</item>
+				<item id="3">I feel a rush when I see a life end.</item>
+				<item id="4">Any organized religion terrifies me.</item>
+				<item id="5">I lie about having secrets.</item>
+				<item id="6">I don’t trust easily.</item>
+			</select>
+		</rules>
+	</element>
+
+	<element name="Feature: Fell Teachings" type="Background Feature" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_BACKGROUND_FEATURE_FELL_TEACHINGS">
+		<supports>Background Feature</supports>
+		<description>
+			<p>Choose one of the Betrayer Gods. You have advantage on Intelligence (Religion) checks about that god’s faith, including secrets most worshipers don’t know. You and the GM can also create a secret you learned in the cult.</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 185</i></p>
+		</description>
+		<sheet alt="Fell Teachings">
+			<description>Advantage on Religion checks about your old god’s faith. You learned one of the cult’s secrets. [TCSR]</description>
+		</sheet>
+	</element>
+
+	<element name="Whitestone Rifle Corps" type="Background" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_BACKGROUND_WHITESTONE_RIFLE_CORPS">
+		<description>
+			<p>You trained with the defenders of Whitestone and swore to keep the secrets of its firearms. Decide whether you served in the Rifle Corps, the Pale Guard or the Whitestone Hunters, a secret group loyal to the de Rolo family.</p>
+			<ul class="unstyled"><li><strong>Skill Proficiencies:</strong> Two from Athletics, Perception and Survival</li><li><strong>Weapon Proficiencies:</strong> Firearms</li><li><strong>Languages:</strong> One of your choice</li><li><strong>Equipment:</strong> A musket or a pistol, common clothes and a pouch with 10 gp</li></ul>
+			<div element="ID_TCSR_BACKGROUND_FEATURE_LEGACY_OF_SECRECY" />
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 187</i></p>
+		</description>
+		<setters>
+			<set name="short">2 of Athletics, Perception, Survival; Firearms; 1 Language</set>
+		</setters>
+		<rules>
+			<select type="Proficiency" name="Skill Proficiency (Whitestone Rifle Corps)" supports="ID_PROFICIENCY_SKILL_ATHLETICS|ID_PROFICIENCY_SKILL_PERCEPTION|ID_PROFICIENCY_SKILL_SURVIVAL" number="2"  />
+			<grant type="Proficiency" id="ID_WOTC_PHB24_PROFICIENCY_WEAPON_PROFICIENCY_PISTOL" />
+			<grant type="Proficiency" id="ID_WOTC_PHB24_PROFICIENCY_WEAPON_PROFICIENCY_MUSKET" />
+			<select type="Language" name="Language (Whitestone Rifle Corps)" supports="Standard||Exotic" />
+			<grant type="Background Feature" id="ID_TCSR_BACKGROUND_FEATURE_LEGACY_OF_SECRECY" requirements="!ID_INTERNAL_GRANT_OPTIONAL_BACKGROUND_FEATURE" />
+			<select type="Background Feature" name="Optional Background Feature" supports="Background Feature" requirements="ID_INTERNAL_GRANT_OPTIONAL_BACKGROUND_FEATURE" />
+			<select type="List" name="Personality Trait" number="2">
+				<item id="1">My clothes and gear are always spotless.</item>
+				<item id="2">Let someone else talk. I’ll watch their back.</item>
+				<item id="3">I’m safe only with my rifle. And dagger. And hidden pistol.</item>
+				<item id="4">If you trust me with a secret, it means a lot.</item>
+				<item id="5">Strange bits of natural philosophy solve most problems.</item>
+				<item id="6">Everyone is so serious. Let’s have fun!</item>
+				<item id="7">Knowing what others don’t makes me feel special.</item>
+				<item id="8">Woods and mountains are home.</item>
+			</select>
+			<select type="List" name="Ideal">
+				<item id="1">Responsibility. I protect Whitestone and keep the de Rolos’ trust. (Lawful)</item>
+				<item id="2">Militarization. Everyone should have the best weapons. (Evil)</item>
+				<item id="3">Cooperation. We can solve anything together. (Good)</item>
+				<item id="4">Camaraderie. I want people to fight beside, and drink with after. (Any)</item>
+				<item id="5">Context. Right and wrong depend on the situation. (Chaotic)</item>
+				<item id="6">Secrecy. I keep my mouth shut and my ears open. (Neutral)</item>
+			</select>
+			<select type="List" name="Bond">
+				<item id="1">The Rifle Corps gave me a purpose.</item>
+				<item id="2">A comrade and I saved each other’s lives.</item>
+				<item id="3">Whitestone is the best city in Tal’Dorei.</item>
+				<item id="4">A noble I saved has my loyalty before the de Rolos.</item>
+				<item id="5">My weapon is my life.</item>
+				<item id="6">Whitestone cared for my family when we had nothing.</item>
+			</select>
+			<select type="List" name="Flaw">
+				<item id="1">These guns will spread anyway, so why guard mine?</item>
+				<item id="2">I brag about being in the Rifle Corps.</item>
+				<item id="3">I can’t go home until I recover my stolen weapon.</item>
+				<item id="4">I’m tired of protecting spoiled people.</item>
+				<item id="5">I shoot first and ask later.</item>
+				<item id="6">I still dream about the one time I killed someone.</item>
+			</select>
+		</rules>
+	</element>
+
+	<element name="Feature: Legacy of Secrecy" type="Background Feature" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_BACKGROUND_FEATURE_LEGACY_OF_SECRECY">
+		<supports>Background Feature</supports>
+		<description>
+			<p>Your commander gave you a musket or pistol. When you show it, people treat you differently, above all adventurers, mercenaries, guards, engineers and weapon enthusiasts. Whether they see a noble defender or a hoarder of power is up to the GM.</p>
+			<p class="indent"><b><i>Rifle Corps Relationship.</i></b> Choose or roll where you stand with the Corps now.</p>
+			<table><thead><tr><td>d6</td><td>Current relationship</td></tr></thead><tr><td>1</td><td>I retired honorably to seek my own adventures.</td></tr><tr><td>2</td><td>I’m on a mission to protect Whitestone or an ally.</td></tr><tr><td>3</td><td>Whitestone is in trouble, and I was sent for help.</td></tr><tr><td>4</td><td>I think firearms shouldn’t be secret, so I fled with my weapon.</td></tr><tr><td>5</td><td>I was separated from my company and need to get home.</td></tr><tr><td>6</td><td>My weapon was stolen. I built another, but can’t go home until I recover the original (Whitestone Hunters only).</td></tr></table>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 187</i></p>
+		</description>
+		<sheet alt="Legacy of Secrecy">
+			<description>Showing your firearm changes how people treat you, for better or worse. [TCSR]</description>
+		</sheet>
+	</element>
+</elements>

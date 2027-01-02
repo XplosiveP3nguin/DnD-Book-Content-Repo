@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Magic Items</name>
+		<description>Personal-use Aurora content for Grim Hollow: Player Pack. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Carvaloth Scale Armor" type="Magic Item" source="Grim Hollow: Player Pack" id="ID_GHPP_MAGIC_ITEM_CARVALOTH_SCALE_ARMOR">
+		<description>
+			<p>Perception checks to see you have disadvantage, and you have advantage on Stealth checks to hide from sight.</p>
+			<p><i>Source: Grim Hollow: Player Pack, PDF p. 24</i></p>
+		</description>
+		<sheet>
+			<description>Advantage on Stealth checks to hide from sight. Perception checks to see you have disadvantage. [GHPP]</description>
+		</sheet>
+		<setters>
+			<set name="category">Magic Armor</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">body</set>
+			<set name="armor">Scale Mail</set>
+			<set name="type" addition="Scale Mail">Armor</set>
+			<set name="rarity">Uncommon</set>
+		</setters>
+	</element>
+
+	<element name="Flammable Tincture" type="Magic Item" source="Grim Hollow: Player Pack" id="ID_GHPP_MAGIC_ITEM_FLAMMABLE_TINCTURE">
+		<description>
+			<p>As an action, you throw this vial at a target within 30 feet, which must succeed on a DC 10 Dexterity save or be vulnerable to fire damage for 1 minute, whatever its immunities and resistances.</p>
+			<p><i>Source: Grim Hollow: Player Pack, PDF p. 25</i></p>
+		</description>
+		<sheet action="Action">
+			<description>30 ft., DC 10 Dexterity save or vulnerable to fire damage for 1 minute. [GHPP]</description>
+		</sheet>
+		<setters>
+			<set name="category">Potions</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="type">Potion</set>
+			<set name="rarity">Uncommon</set>
+			<set name="stackable">true</set>
+		</setters>
+	</element>
+
+	<element name="Telltale Heart" type="Magic Item" source="Grim Hollow: Player Pack" id="ID_GHPP_MAGIC_ITEM_TELLTALE_HEART">
+		<description>
+			<p>You have advantage on saves against being frightened. If something would frighten you without a save, you can make a DC 15 Wisdom save to avoid it. Once per long rest, you can give yourself advantage on an Intelligence check while holding the stone.</p>
+			<p><i>Source: Grim Hollow: Player Pack, PDF p. 26</i></p>
+		</description>
+		<sheet usage="1/Long Rest">
+			<description>Advantage on an Intelligence check. Advantage on saves against being frightened. [GHPP]</description>
+		</sheet>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">misc</set>
+			<set name="type">Wondrous Item</set>
+			<set name="attunement">true</set>
+			<set name="rarity">Uncommon</set>
+		</setters>
+	</element>
+</elements>

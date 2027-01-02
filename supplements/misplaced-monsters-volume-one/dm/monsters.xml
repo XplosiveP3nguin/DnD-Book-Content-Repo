@@ -1,0 +1,403 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Monsters</name>
+		<description>Stat blocks from Misplaced Monsters: Volume One.</description>
+		<update version="0.0.1">
+			<file name="monsters.xml" url="https://raw.githubusercontent.com/XplosiveP3nguin/DnD-Build-Content-Repo/master/supplements/misplaced-monsters-volume-one/dm/monsters.xml" />
+		</update>
+	</info>
+
+	<element name="Coral" type="Information" source="Misplaced Monsters: Volume One" id="ID_WOTC_MISMV1_INFORMATION_CORAL_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Large fey, chaotic good</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 17 (natural armor)</li>
+				<li><strong>Hit Points</strong> 135 (18d10 + 36)</li>
+				<li><strong>Speed</strong> 10 ft., fly 60 ft., swim 60 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>20 (+5)</td><td>13 (+1)</td><td>15 (+2)</td><td>14 (+2)</td><td>18 (+4)</td><td>19 (+4)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Saving Throws</strong> Dex +5, Con +6, Wis +8, Cha +8</li>
+				<li><strong>Skills</strong> Arcana +6, Insight +8, Perception +8</li>
+				<li><strong>Damage Immunities</strong> poison</li>
+				<li><strong>Condition Immunities</strong> poisoned</li>
+				<li><strong>Senses</strong> blindsight 60 ft., passive Perception 18</li>
+				<li><strong>Languages</strong> Common, Primordial, Sylvan</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 9 (5,000 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +4</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Magic Resistance.</em></strong> Coral has advantage on saving throws against spells and other magical effects.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> Coral makes two Hoof attacks and uses Tail Thump.</li>
+				<li><strong><em>Hoof.</em></strong> <em>Melee Weapon Attack:</em> +9 to hit, reach 5 ft., one target. <em>Hit:</em> 12 (2d6 + 5) bludgeoning damage.</li>
+				<li><strong><em>Tail Thump.</em></strong> One creature Coral can see within 60 feet of her must make a DC 16 Dexterity saving throw. On a failure, it takes 22 (4d10) force damage and has the prone condition. On a success, it takes half as much damage only. A target reduced to 0 hit points dies and becomes fine dust.</li>
+			</ul>
+			<h4 style="margin-top:10px">Bonus Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Bubbles of Whimsy (2/Day).</em></strong> Magical bubbles float toward a creature Coral can see within 60 feet of herself. Roll a d6 for their effect:</li>
+				<li style="margin-left:1em"><strong>1–2: Bolstering Treat.</strong> 1d4 cookies appear in the target’s space. The target can use its reaction at once to eat one and gain 11 (2d8 + 2) temporary hit points. Leftover cookies do nothing.</li>
+				<li style="margin-left:1em"><strong>3–4: Sparkle Burst.</strong> Each creature within 5 feet of the target must succeed on a DC 16 Constitution saving throw or have the blinded condition until the start of Coral’s next turn.</li>
+				<li style="margin-left:1em"><strong>5–6: Stink Bomb Shield.</strong> A foul cloud gives the target half cover until the start of Coral’s next turn.</li>
+				<li><strong><em>Gift of Speech (1/Day).</em></strong> One Beast Coral can see within 10 feet of herself can understand and speak Common or Sylvan (Coral’s choice) for 10 minutes.</li>
+			</ul>
+			<p><em>Source: Misplaced Monsters: Volume One, p. 4</em></p>
+		</description>
+		<setters>
+			<set name="size">Large</set>
+			<set name="type">fey</set>
+			<set name="alignment">chaotic good</set>
+			<set name="ac">17 (natural armor)</set>
+			<set name="hp">135 (18d10 + 36)</set>
+			<set name="speed">10 ft., fly 60 ft., swim 60 ft.</set>
+			<set name="strength">20</set>
+			<set name="dexterity">13</set>
+			<set name="constitution">15</set>
+			<set name="intelligence">14</set>
+			<set name="wisdom">18</set>
+			<set name="charisma">19</set>
+			<set name="saves">Dex +5, Con +6, Wis +8, Cha +8</set>
+			<set name="skills">Arcana +6, Insight +8, Perception +8</set>
+			<set name="immunities">poison</set>
+			<set name="conditionImmunities">poisoned</set>
+			<set name="senses">blindsight 60 ft., passive Perception 18</set>
+			<set name="languages">Common, Primordial, Sylvan</set>
+			<set name="challenge">9</set>
+			<set name="proficiency">4</set>
+		</setters>
+	</element>
+
+	<element name="Dandylion" type="Information" source="Misplaced Monsters: Volume One" id="ID_WOTC_MISMV1_INFORMATION_DANDYLION_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Large fey, typically chaotic neutral</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 14</li>
+				<li><strong>Hit Points</strong> 90 (12d10 + 24)</li>
+				<li><strong>Speed</strong> 50 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>22 (+6)</td><td>19 (+4)</td><td>14 (+2)</td><td>16 (+3)</td><td>17 (+3)</td><td>18 (+4)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Saving Throws</strong> Str +9, Cha +7</li>
+				<li><strong>Skills</strong> Nature +9, Perception +6, Survival +6</li>
+				<li><strong>Senses</strong> darkvision 60 ft., passive Perception 16</li>
+				<li><strong>Languages</strong> Common, Sylvan</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 6 (2,300 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +3</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Magic Resistance.</em></strong> The dandylion has advantage on saving throws against spells and other magical effects.</li>
+				<li><strong><em>Pack Tactics.</em></strong> The dandylion has advantage on an attack roll against a creature if at least one of the dandylion’s allies is within 5 feet of the creature and the ally isn’t incapacitated.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> The dandylion makes one Bite attack and one Claws attack.</li>
+				<li><strong><em>Bite.</em></strong> <em>Melee Weapon Attack:</em> +9 to hit, reach 5 ft., one target. <em>Hit:</em> 13 (2d6 + 6) piercing damage.</li>
+				<li><strong><em>Claws.</em></strong> <em>Melee Weapon Attack:</em> +9 to hit, reach 5 ft., one target. <em>Hit:</em> 20 (4d6 + 6) slashing damage. If the dandylion moved at least 20 feet straight toward the target right before the hit, the target must succeed on a DC 17 Strength saving throw or have the prone condition. The dandylion can then make one Bite attack against a prone target as a bonus action.</li>
+				<li><strong><em>Rejuvenating Seedpods (2/Day).</em></strong> Seedpods fill a 10-foot-radius sphere centered on the dandylion. Each creature of its choice there can end one of these conditions on itself: blinded, deafened, paralyzed, or poisoned. Withered vegetation in the area recovers, and crops there give twice the normal harvest for the next year.</li>
+				<li><strong><em>Spellcasting.</em></strong> The dandylion casts one of the following spells, requiring no material components and using Charisma as the spellcasting ability (spell save DC 15):</li>
+				<li style="margin-left:1em">At will: <em>druidcraft, guidance, purify food and drink</em></li>
+				<li style="margin-left:1em">2/day each: <em>entangle, goodberry</em></li>
+				<li style="margin-left:1em">1/day: <em>speak with plants</em></li>
+			</ul>
+			<h4 style="margin-top:10px">Reactions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Roar of Pride.</em></strong> When a creature within 60 feet of the dandylion hits it with an attack roll, that creature must succeed on a DC 15 Wisdom saving throw or have the frightened condition until the end of the dandylion’s next turn.</li>
+			</ul>
+			<p><em>Source: Misplaced Monsters: Volume One, p. 6</em></p>
+		</description>
+		<setters>
+			<set name="size">Large</set>
+			<set name="type">fey</set>
+			<set name="alignment">typically chaotic neutral</set>
+			<set name="ac">14</set>
+			<set name="hp">90 (12d10 + 24)</set>
+			<set name="speed">50 ft.</set>
+			<set name="strength">22</set>
+			<set name="dexterity">19</set>
+			<set name="constitution">14</set>
+			<set name="intelligence">16</set>
+			<set name="wisdom">17</set>
+			<set name="charisma">18</set>
+			<set name="saves">Str +9, Cha +7</set>
+			<set name="skills">Nature +9, Perception +6, Survival +6</set>
+			<set name="senses">darkvision 60 ft., passive Perception 16</set>
+			<set name="languages">Common, Sylvan</set>
+			<set name="challenge">6</set>
+			<set name="proficiency">3</set>
+		</setters>
+	</element>
+
+	<element name="Rain" type="Information" source="Misplaced Monsters: Volume One" id="ID_WOTC_MISMV1_INFORMATION_RAIN_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Small celestial, lawful good</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 15 (natural armor)</li>
+				<li><strong>Hit Points</strong> 60 (11d6 + 22)</li>
+				<li><strong>Speed</strong> 30 ft., fly 120 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>10 (+0)</td><td>11 (+0)</td><td>14 (+2)</td><td>14 (+2)</td><td>18 (+4)</td><td>15 (+2)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Saving Throws</strong> Dex +3, Con +5, Wis +7</li>
+				<li><strong>Skills</strong> Acrobatics +3, Insight +7, Stealth +3</li>
+				<li><strong>Damage Resistances</strong> bludgeoning, piercing, and slashing from nonmagical attacks</li>
+				<li><strong>Damage Immunities</strong> fire, poison, radiant</li>
+				<li><strong>Condition Immunities</strong> charmed, paralyzed, poisoned</li>
+				<li><strong>Senses</strong> passive Perception 14</li>
+				<li><strong>Languages</strong> Celestial, Common</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 5 (1,800 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +3</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Fiery Wings.</em></strong> Rain’s wings shed bright light for 15 feet and dim light for another 15 feet. At the start of each of her turns, each creature of her choice within 5 feet of her takes 3 (1d6) fire damage. A creature that hits her with a melee attack takes 3 (1d6) fire damage.</li>
+				<li><strong><em>Magic Resistance.</em></strong> Rain has advantage on saving throws against spells and other magical effects.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> Rain makes two Hoof attacks.</li>
+				<li><strong><em>Hoof.</em></strong> <em>Melee Weapon Attack:</em> +3 to hit, reach 5 ft., one target. <em>Hit:</em> 5 (2d4) bludgeoning damage.</li>
+				<li><strong><em>Haloed Horn Burst (Recharge 5–6).</em></strong> Rain produces one of the following effects:</li>
+				<li style="margin-left:1em"><strong>Glitterstorm.</strong> Each creature in a 30-foot-long, 5-foot-wide line must make a DC 15 Dexterity saving throw, with disadvantage if it is evil, taking 21 (6d6) radiant damage on a failure, or half as much damage on a success. A creature reduced to 0 hit points dies and turns into glittery flowers.</li>
+				<li style="margin-left:1em"><strong>Healing Rainbows.</strong> Each creature of Rain’s choice in a 30-foot cone regains 18 (4d8) hit points.</li>
+			</ul>
+			<h4 style="margin-top:10px">Bonus Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Nimble Escape.</em></strong> Rain takes the Disengage or Hide action.</li>
+			</ul>
+			<p><em>Source: Misplaced Monsters: Volume One, p. 8</em></p>
+		</description>
+		<setters>
+			<set name="size">Small</set>
+			<set name="type">celestial</set>
+			<set name="alignment">lawful good</set>
+			<set name="ac">15 (natural armor)</set>
+			<set name="hp">60 (11d6 + 22)</set>
+			<set name="speed">30 ft., fly 120 ft.</set>
+			<set name="strength">10</set>
+			<set name="dexterity">11</set>
+			<set name="constitution">14</set>
+			<set name="intelligence">14</set>
+			<set name="wisdom">18</set>
+			<set name="charisma">15</set>
+			<set name="saves">Dex +3, Con +5, Wis +7</set>
+			<set name="skills">Acrobatics +3, Insight +7, Stealth +3</set>
+			<set name="resistances">bludgeoning, piercing, and slashing from nonmagical attacks</set>
+			<set name="immunities">fire, poison, radiant</set>
+			<set name="conditionImmunities">charmed, paralyzed, poisoned</set>
+			<set name="senses">passive Perception 14</set>
+			<set name="languages">Celestial, Common</set>
+			<set name="challenge">5</set>
+			<set name="proficiency">3</set>
+		</setters>
+	</element>
+
+	<element name="Scrapper" type="Information" source="Misplaced Monsters: Volume One" id="ID_WOTC_MISMV1_INFORMATION_SCRAPPER_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Large construct, unaligned</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 18 (natural armor)</li>
+				<li><strong>Hit Points</strong> 126 (12d10 + 60)</li>
+				<li><strong>Speed</strong> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>20 (+5)</td><td>10 (+0)</td><td>20 (+5)</td><td>3 (-4)</td><td>10 (+0)</td><td>1 (-5)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Skills</strong> Perception +6</li>
+				<li><strong>Damage Resistances</strong> lightning</li>
+				<li><strong>Damage Immunities</strong> poison, psychic</li>
+				<li><strong>Condition Immunities</strong> charmed, exhaustion, frightened, paralyzed, petrified, poisoned</li>
+				<li><strong>Senses</strong> darkvision 120 ft., passive Perception 16</li>
+				<li><strong>Languages</strong> understands the languages of its creator but can’t speak</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 8 (3,900 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +3</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Electrified Chassis.</em></strong> A creature within 5 feet of the scrapper that hits it with a melee attack takes 19 (3d12) lightning damage.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> The scrapper makes two Spike Punch attacks. It can replace one with a Wires attack.</li>
+				<li><strong><em>Spike Punch.</em></strong> <em>Melee Weapon Attack:</em> +8 to hit, reach 5 ft., one target. <em>Hit:</em> 14 (2d8 + 5) bludgeoning damage plus 5 (1d10) piercing damage.</li>
+				<li><strong><em>Wires.</em></strong> <em>Melee Weapon Attack:</em> +8 to hit, reach 20 ft., one Large or smaller creature. <em>Hit:</em> The target has the grappled condition (escape DC 16) and must succeed on a DC 16 Strength saving throw or be pulled into an unoccupied space within 5 feet of the scrapper and take 19 (3d12) lightning damage. The scrapper can have only one creature grappled this way at a time.</li>
+				<li><strong><em>Eye Beam (Recharge 5–6).</em></strong> One creature the scrapper can see within 120 feet of itself must make a DC 16 Dexterity saving throw, taking 44 (8d10) force damage on a failure, or half as much damage on a success.</li>
+			</ul>
+			<p><em>Source: Misplaced Monsters: Volume One, p. 10</em></p>
+		</description>
+		<setters>
+			<set name="size">Large</set>
+			<set name="type">construct</set>
+			<set name="alignment">unaligned</set>
+			<set name="ac">18 (natural armor)</set>
+			<set name="hp">126 (12d10 + 60)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">20</set>
+			<set name="dexterity">10</set>
+			<set name="constitution">20</set>
+			<set name="intelligence">3</set>
+			<set name="wisdom">10</set>
+			<set name="charisma">1</set>
+			<set name="skills">Perception +6</set>
+			<set name="resistances">lightning</set>
+			<set name="immunities">poison, psychic</set>
+			<set name="conditionImmunities">charmed, exhaustion, frightened, paralyzed, petrified, poisoned</set>
+			<set name="senses">darkvision 120 ft., passive Perception 16</set>
+			<set name="languages">understands the languages of its creator but can’t speak</set>
+			<set name="challenge">8</set>
+			<set name="proficiency">3</set>
+		</setters>
+	</element>
+
+	<element name="Seth the Shapeshifting Dragon" type="Information" source="Misplaced Monsters: Volume One" id="ID_WOTC_MISMV1_INFORMATION_SETH_THE_SHAPESHIFTING_DRAGON_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium dragon, neutral</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 17</li>
+				<li><strong>Hit Points</strong> 153 (18d8 + 72)</li>
+				<li><strong>Speed</strong> 50 ft., swim 50 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>16 (+3)</td><td>25 (+7)</td><td>19 (+4)</td><td>13 (+1)</td><td>15 (+2)</td><td>14 (+2)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Saving Throws</strong> Str +7, Dex +11, Con +8</li>
+				<li><strong>Skills</strong> Perception +6, Stealth +11</li>
+				<li><strong>Damage Resistances</strong> cold, fire</li>
+				<li><strong>Damage Immunities</strong> poison</li>
+				<li><strong>Condition Immunities</strong> grappled, poisoned, restrained</li>
+				<li><strong>Senses</strong> blindsight 30 ft., darkvision 120 ft., passive Perception 16</li>
+				<li><strong>Languages</strong> Aquan, Common, Draconic</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 10 (5,900 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +4</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Amphibious.</em></strong> Seth can breathe air and water.</li>
+				<li><strong><em>Invisible in Water.</em></strong> Seth has the invisible condition while fully immersed in water.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> Seth makes one Bite attack and two Claw attacks.</li>
+				<li><strong><em>Bite.</em></strong> <em>Melee Weapon Attack:</em> +11 to hit, reach 10 ft., one target. <em>Hit:</em> 10 (1d6 + 7) piercing damage plus 9 (2d8) cold damage.</li>
+				<li><strong><em>Claw.</em></strong> <em>Melee Weapon Attack:</em> +11 to hit, reach 5 ft., one target. <em>Hit:</em> 14 (2d6 + 7) slashing damage.</li>
+				<li><strong><em>Riptide Breath (Recharge 5–6).</em></strong> Each creature in a 30-foot cone must make a DC 16 Constitution saving throw. On a failure, it takes 36 (8d8) cold damage and has the incapacitated condition until the end of its next turn. On a success, it takes half as much damage only.</li>
+			</ul>
+			<h4 style="margin-top:10px">Bonus Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Change Shape.</em></strong> Seth becomes a Small Humanoid or a Tiny or Small Beast. He keeps his statistics other than his size. This ends if he drops to 0 hit points or uses another bonus action to end it.</li>
+				<li><strong><em>Superspeed (2/Day).</em></strong> Seth’s speed doubles while he maintains concentration, as if on a spell. Until then, attack rolls against him have disadvantage, and he can move through creatures and objects as if they were difficult terrain, taking 5 (1d10) force damage if he ends his turn inside an object.</li>
+			</ul>
+			<p><em>Source: Misplaced Monsters: Volume One, p. 12</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">dragon</set>
+			<set name="alignment">neutral</set>
+			<set name="ac">17</set>
+			<set name="hp">153 (18d8 + 72)</set>
+			<set name="speed">50 ft., swim 50 ft.</set>
+			<set name="strength">16</set>
+			<set name="dexterity">25</set>
+			<set name="constitution">19</set>
+			<set name="intelligence">13</set>
+			<set name="wisdom">15</set>
+			<set name="charisma">14</set>
+			<set name="saves">Str +7, Dex +11, Con +8</set>
+			<set name="skills">Perception +6, Stealth +11</set>
+			<set name="resistances">cold, fire</set>
+			<set name="immunities">poison</set>
+			<set name="conditionImmunities">grappled, poisoned, restrained</set>
+			<set name="senses">blindsight 30 ft., darkvision 120 ft., passive Perception 16</set>
+			<set name="languages">Aquan, Common, Draconic</set>
+			<set name="challenge">10</set>
+			<set name="proficiency">4</set>
+		</setters>
+	</element>
+
+	<element name="Sheldon the Blueberry Dragon" type="Information" source="Misplaced Monsters: Volume One" id="ID_WOTC_MISMV1_INFORMATION_SHELDON_THE_BLUEBERRY_DRAGON_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Large dragon, neutral good</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 16 (natural armor)</li>
+				<li><strong>Hit Points</strong> 142 (15d10 + 60)</li>
+				<li><strong>Speed</strong> 30 ft., fly 60 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>19 (+4)</td><td>13 (+1)</td><td>18 (+4)</td><td>17 (+3)</td><td>14 (+2)</td><td>16 (+3)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Saving Throws</strong> Dex +4, Con +7, Int +6</li>
+				<li><strong>Skills</strong> Acrobatics +7, Athletics +7, Performance +6</li>
+				<li><strong>Damage Resistances</strong> force, psychic</li>
+				<li><strong>Senses</strong> blindsight 30 ft., darkvision 120 ft., passive Perception 12</li>
+				<li><strong>Languages</strong> Common, Draconic, telepathy 120 ft.</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 7 (2,900 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +3</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Space Dweller.</em></strong> Sheldon can breathe normally in a vacuum.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> Sheldon makes two Bite attacks, two Blueberry Fling attacks, or one of each.</li>
+				<li><strong><em>Bite.</em></strong> <em>Melee Weapon Attack:</em> +7 to hit, reach 5 ft., one target. <em>Hit:</em> 7 (1d6 + 4) piercing damage plus 4 (1d8) psychic damage.</li>
+				<li><strong><em>Blueberry Fling.</em></strong> <em>Ranged Weapon Attack:</em> +7 to hit, range 30 ft., one creature. <em>Hit:</em> 11 (2d6 + 4) blueberry damage.</li>
+				<li><strong><em>Jetstream Breath (Recharge 5–6).</em></strong> Each creature in a 60-foot-long, 5-foot-wide line must make a DC 15 Strength saving throw. On a failure, it takes 21 (6d6) force damage, is pushed 15 feet away from Sheldon, and has the prone condition. On a success, it takes half as much damage only.</li>
+				<li><strong><em>Spellcasting (Psionics).</em></strong> Sheldon casts one of the following spells, requiring no components and using Intelligence as the spellcasting ability (spell save DC 14):</li>
+				<li style="margin-left:1em">At will: <em>light, mage hand (the hand is invisible)</em></li>
+				<li style="margin-left:1em">1/day each: <em>dimension door, telekinesis</em></li>
+			</ul>
+			<h4 style="margin-top:10px">Bonus Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Wind Dash (2/Day).</em></strong> Sheldon flies up to his speed without provoking opportunity attacks. Each creature then within 5 feet of him must succeed on a DC 15 Strength saving throw or have the prone condition.</li>
+			</ul>
+			<p><em>Source: Misplaced Monsters: Volume One, p. 14</em></p>
+		</description>
+		<setters>
+			<set name="size">Large</set>
+			<set name="type">dragon</set>
+			<set name="alignment">neutral good</set>
+			<set name="ac">16 (natural armor)</set>
+			<set name="hp">142 (15d10 + 60)</set>
+			<set name="speed">30 ft., fly 60 ft.</set>
+			<set name="strength">19</set>
+			<set name="dexterity">13</set>
+			<set name="constitution">18</set>
+			<set name="intelligence">17</set>
+			<set name="wisdom">14</set>
+			<set name="charisma">16</set>
+			<set name="saves">Dex +4, Con +7, Int +6</set>
+			<set name="skills">Acrobatics +7, Athletics +7, Performance +6</set>
+			<set name="resistances">force, psychic</set>
+			<set name="senses">blindsight 30 ft., darkvision 120 ft., passive Perception 12</set>
+			<set name="languages">Common, Draconic, telepathy 120 ft.</set>
+			<set name="challenge">7</set>
+			<set name="proficiency">3</set>
+		</setters>
+	</element>
+</elements>

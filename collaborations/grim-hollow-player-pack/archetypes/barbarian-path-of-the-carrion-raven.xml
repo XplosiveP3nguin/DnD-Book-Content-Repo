@@ -1,0 +1,299 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Path of the Carrion Raven</name>
+		<description>Personal-use Aurora content for Grim Hollow: Player Pack. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Path of the Carrion Raven" type="Archetype" source="Grim Hollow: Player Pack" id="ID_GHPP_ARCHETYPE_BARBARIAN_PATH_OF_THE_CARRION_RAVEN">
+		<supports>Primal Path</supports>
+		<description>
+			<p class="flavor">You fight by an old saga: a talking raven that wore the shape of every beast it had eaten.</p>
+			<div element="ID_GHPP_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_CARRION_RAVEN_MARTIAL_MANEUVERS_PATH_OF_THE_CARRION_RAVEN" />
+			<div element="ID_GHPP_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_CARRION_RAVEN_FERAL_CELERITY" />
+			<div element="ID_GHPP_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_CARRION_RAVEN_RAVENS_SPIRIT" />
+			<div element="ID_GHPP_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_CARRION_RAVEN_FEROCIOUS_RAGE" />
+			<div element="ID_GHPP_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_CARRION_RAVEN_VIOLENT_HUNGER" />
+			<p><i>Source: Grim Hollow: Player Pack, PDF p. 6</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_GHPP_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_CARRION_RAVEN_MARTIAL_MANEUVERS_PATH_OF_THE_CARRION_RAVEN" level="3" />
+			<grant type="Archetype Feature" id="ID_GHPP_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_CARRION_RAVEN_FERAL_CELERITY" level="3" />
+			<grant type="Archetype Feature" id="ID_GHPP_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_CARRION_RAVEN_RAVENS_SPIRIT" level="6" />
+			<grant type="Archetype Feature" id="ID_GHPP_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_CARRION_RAVEN_FEROCIOUS_RAGE" level="10" />
+			<grant type="Archetype Feature" id="ID_GHPP_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_CARRION_RAVEN_VIOLENT_HUNGER" level="14" />
+		</rules>
+	</element>
+
+	<element name="Martial Maneuvers (Path of the Carrion Raven)" type="Archetype Feature" source="Grim Hollow: Player Pack" id="ID_GHPP_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_CARRION_RAVEN_MARTIAL_MANEUVERS_PATH_OF_THE_CARRION_RAVEN">
+		<description>
+			<p>You learn three maneuvers, and one more at 6th, 10th, and 14th level. When you learn one, you can also replace one you know.</p>
+			<p class="indent"><b><i>Maneuver Points.</i></b> You have twice your barbarian level in maneuver points and regain them all when you finish a long rest.</p>
+			<p class="indent"><b><i>Using Maneuvers.</i></b> You can use one maneuver per turn. Some need concentration, as if on a spell. The save DC is 8 + your proficiency bonus + your Constitution modifier.</p>
+			<p><i>Source: Grim Hollow: Player Pack, PDF p. 6</i></p>
+		</description>
+		<sheet alt="Maneuver Points" usage="{{carrion raven maneuvers:points}}/Long Rest">
+			<description>Maneuver points. One maneuver per turn; save DC {{carrion raven maneuvers:dc}}. [GHPP]</description>
+		</sheet>
+		<rules>
+			<stat name="carrion raven maneuvers:dc" value="8" bonus="base" />
+			<stat name="carrion raven maneuvers:dc" value="proficiency" bonus="proficiency" />
+			<stat name="carrion raven maneuvers:dc" value="constitution:modifier" bonus="ability" />
+			<stat name="carrion raven maneuvers:points" value="level:barbarian" />
+			<stat name="carrion raven maneuvers:points" value="level:barbarian" />
+			<select type="Archetype Feature" name="Maneuvers (Path of the Carrion Raven)" supports="Carrion Raven Maneuver" number="3" />
+			<select type="Archetype Feature" name="Maneuver (Path of the Carrion Raven) (6)" supports="Carrion Raven Maneuver" level="6" />
+			<select type="Archetype Feature" name="Maneuver (Path of the Carrion Raven) (10)" supports="Carrion Raven Maneuver" level="10" />
+			<select type="Archetype Feature" name="Maneuver (Path of the Carrion Raven) (14)" supports="Carrion Raven Maneuver" level="14" />
+		</rules>
+	</element>
+
+	<element name="Feral Celerity" type="Archetype Feature" source="Grim Hollow: Player Pack" id="ID_GHPP_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_CARRION_RAVEN_FERAL_CELERITY">
+		<description>
+			<p>You can make one weapon attack as part of the bonus action to enter a rage. You can concentrate on maneuvers while raging, but still not on spells.</p>
+			<p><i>Source: Grim Hollow: Player Pack, PDF p. 7</i></p>
+		</description>
+		<sheet>
+			<description>Make one weapon attack as part of entering a rage. You can concentrate on maneuvers while raging. [GHPP]</description>
+		</sheet>
+	</element>
+
+	<element name="Raven’s Spirit" type="Archetype Feature" source="Grim Hollow: Player Pack" id="ID_GHPP_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_CARRION_RAVEN_RAVENS_SPIRIT">
+		<description>
+			<p>You gain proficiency in Animal Handling, or in Athletics, Nature, or Survival if you already have it. You can cast <i>speak with animals</i> as a ritual.</p>
+			<p><i>Source: Grim Hollow: Player Pack, PDF p. 7</i></p>
+			<div class="reference"><div element="ID_PHB_SPELL_SPEAK_WITH_ANIMALS" /></div>
+		</description>
+		<sheet>
+			<description>Cast Speak with Animals as a ritual. [GHPP]</description>
+		</sheet>
+		<rules>
+			<select type="Proficiency" name="Raven’s Spirit" supports="ID_PROFICIENCY_SKILL_ANIMALHANDLING|ID_PROFICIENCY_SKILL_ATHLETICS|ID_PROFICIENCY_SKILL_NATURE|ID_PROFICIENCY_SKILL_SURVIVAL" />
+		</rules>
+	</element>
+
+	<element name="Ferocious Rage" type="Archetype Feature" source="Grim Hollow: Player Pack" id="ID_GHPP_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_CARRION_RAVEN_FEROCIOUS_RAGE">
+		<description>
+			<p>When you enter your rage, creatures of your choice within 10 feet that can see you must succeed on a Wisdom save against your maneuver save DC or be frightened of you until the end of their next turn.</p>
+			<p><i>Source: Grim Hollow: Player Pack, PDF p. 7</i></p>
+		</description>
+		<sheet>
+			<description>On entering a rage, creatures of your choice within 10 ft.: DC {{carrion raven maneuvers:dc}} Wisdom save or frightened until the end of their next turn. [GHPP]</description>
+		</sheet>
+	</element>
+
+	<element name="Violent Hunger" type="Archetype Feature" source="Grim Hollow: Player Pack" id="ID_GHPP_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_CARRION_RAVEN_VIOLENT_HUNGER">
+		<description>
+			<p>Once per weapon attack, when one of its damage dice rolls its maximum, you can spend 1 maneuver point to roll another die of that type and add it to the damage.</p>
+			<p><i>Source: Grim Hollow: Player Pack, PDF p. 8</i></p>
+		</description>
+		<sheet usage="1 Maneuver Point">
+			<description>When a weapon damage die rolls its maximum, roll another and add it (once per attack). [GHPP]</description>
+		</sheet>
+	</element>
+
+	<element name="Apex Dominance" type="Archetype Feature" source="Grim Hollow: Player Pack" id="ID_GHPP_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_CARRION_RAVEN_MANEUVER_APEX_DOMINANCE">
+		<supports>Carrion Raven Maneuver</supports>
+		<compendium display="false" />
+		<description>
+			<p><i>5 maneuver points, action.</i> A creature within your reach makes a Strength save, with disadvantage if you are grappling it. It takes 6d10 force damage, or half on a success. If this reduces it to 0 hit points, it dies.</p>
+			<p><i>Source: Grim Hollow: Player Pack, PDF p. 8</i></p>
+		</description>
+		<sheet action="Action" usage="5 Maneuver Points">
+			<description>A creature within your reach makes a Strength save, with disadvantage if you are grappling it. It takes 6d10 force damage, or half on a success. If this reduces it to 0 hit points, it dies. [GHPP]</description>
+		</sheet>
+	</element>
+
+	<element name="Axolotl’s Regeneration" type="Archetype Feature" source="Grim Hollow: Player Pack" id="ID_GHPP_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_CARRION_RAVEN_MANEUVER_AXOLOTLS_REGENERATION">
+		<supports>Carrion Raven Maneuver</supports>
+		<compendium display="false" />
+		<description>
+			<p><i>2 or 6 maneuver points, bonus action.</i> You regain 1d12 + your Constitution modifier hit points. For 6 points, you also regrow a lost limb or organ.</p>
+			<p><i>Source: Grim Hollow: Player Pack, PDF p. 8</i></p>
+		</description>
+		<sheet action="Bonus Action" usage="2–6 Maneuver Points">
+			<description>You regain 1d12 + your Constitution modifier hit points. For 6 points, you also regrow a lost limb or organ. [GHPP]</description>
+		</sheet>
+	</element>
+
+	<element name="Bestial Transformation" type="Archetype Feature" source="Grim Hollow: Player Pack" id="ID_GHPP_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_CARRION_RAVEN_MANEUVER_BESTIAL_TRANSFORMATION">
+		<supports>Carrion Raven Maneuver</supports>
+		<compendium display="false" />
+		<description>
+			<p><i>8 maneuver points, action.</i> You cast <i>polymorph</i> on yourself with no material components, using Constitution. You can only become a beast of a CR up to half your level, and you keep your Intelligence, Wisdom, and Charisma.</p>
+			<p><i>Source: Grim Hollow: Player Pack, PDF p. 8</i></p>
+		</description>
+		<sheet action="Action" usage="8 Maneuver Points">
+			<description>You cast polymorph on yourself with no material components, using Constitution. You can only become a beast of a CR up to half your level, and you keep your Intelligence, Wisdom, and Charisma. [GHPP]</description>
+		</sheet>
+	</element>
+
+	<element name="Call of the Beast Lord" type="Archetype Feature" source="Grim Hollow: Player Pack" id="ID_GHPP_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_CARRION_RAVEN_MANEUVER_CALL_OF_THE_BEAST_LORD">
+		<supports>Carrion Raven Maneuver</supports>
+		<compendium display="false" />
+		<description>
+			<p><i>5 maneuver points, action.</i> A friendly beast of a CR up to your level appears within 60 feet, for 10 minutes or while you concentrate. It acts right after you and obeys your spoken commands (no action), and otherwise Dodges. It vanishes at 0 hit points.</p>
+			<p><i>Source: Grim Hollow: Player Pack, PDF p. 8</i></p>
+		</description>
+		<sheet action="Action" usage="5 Maneuver Points">
+			<description>A friendly beast of a CR up to your level appears within 60 feet, for 10 minutes or while you concentrate. It acts right after you and obeys your spoken commands (no action), and otherwise Dodges. It vanishes at 0 hit points. [GHPP]</description>
+		</sheet>
+	</element>
+
+	<element name="Carrion Feast" type="Archetype Feature" source="Grim Hollow: Player Pack" id="ID_GHPP_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_CARRION_RAVEN_MANEUVER_CARRION_FEAST">
+		<supports>Carrion Raven Maneuver</supports>
+		<compendium display="false" />
+		<description>
+			<p><i>4 maneuver points, action.</i> Make a melee weapon attack. On a hit, it deals an extra 5d6 necrotic damage, and you gain as many temporary hit points.</p>
+			<p><i>Source: Grim Hollow: Player Pack, PDF p. 8</i></p>
+		</description>
+		<sheet action="Action" usage="4 Maneuver Points">
+			<description>Make a melee weapon attack. On a hit, it deals an extra 5d6 necrotic damage, and you gain as many temporary hit points. [GHPP]</description>
+		</sheet>
+	</element>
+
+	<element name="Falcon’s Glide" type="Archetype Feature" source="Grim Hollow: Player Pack" id="ID_GHPP_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_CARRION_RAVEN_MANEUVER_FALCONS_GLIDE">
+		<supports>Carrion Raven Maneuver</supports>
+		<compendium display="false" />
+		<description>
+			<p><i>1 maneuver point, reaction.</i> When you fall, you fall at 60 feet per round for 1 minute, with no falling damage if you land in that time. As a bonus action on each of your turns meanwhile, you can spend 1 more point for a fly speed of 30 feet until the end of the turn.</p>
+			<p><i>Source: Grim Hollow: Player Pack, PDF p. 8</i></p>
+		</description>
+		<sheet action="Reaction" usage="1 Maneuver Point">
+			<description>When you fall, you fall at 60 feet per round for 1 minute, with no falling damage if you land in that time. As a bonus action on each of your turns meanwhile, you can spend 1 more point for a fly speed of 30 feet until the end of the turn. [GHPP]</description>
+		</sheet>
+	</element>
+
+	<element name="Feral Fighting" type="Archetype Feature" source="Grim Hollow: Player Pack" id="ID_GHPP_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_CARRION_RAVEN_MANEUVER_FERAL_FIGHTING">
+		<supports>Carrion Raven Maneuver</supports>
+		<compendium display="false" />
+		<description>
+			<p><i>1 maneuver point, bonus action.</i> Make one unarmed strike against a creature. It can deal 1d8 in place of its normal damage.</p>
+			<p><i>Source: Grim Hollow: Player Pack, PDF p. 8</i></p>
+		</description>
+		<sheet action="Bonus Action" usage="1 Maneuver Point">
+			<description>Make one unarmed strike against a creature. It can deal 1d8 in place of its normal damage. [GHPP]</description>
+		</sheet>
+	</element>
+
+	<element name="Hibernating Bear Recuperation" type="Archetype Feature" source="Grim Hollow: Player Pack" id="ID_GHPP_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_CARRION_RAVEN_MANEUVER_HIBERNATING_BEAR_RECUPERATION">
+		<supports>Carrion Raven Maneuver</supports>
+		<compendium display="false" />
+		<description>
+			<p><i>5 maneuver points, action.</i> You sleep for 10 minutes, with resistance to all damage except psychic. When you take damage, you choose whether to wake. If you sleep the full time, you gain the benefits of a short rest, end poisons affecting you, and lose one level of exhaustion. You can then spend any number of Hit Dice, each plus your Constitution modifier, to gain that many temporary hit points.</p>
+			<p><i>Source: Grim Hollow: Player Pack, PDF p. 9</i></p>
+		</description>
+		<sheet action="Action" usage="5 Maneuver Points">
+			<description>You sleep for 10 minutes, with resistance to all damage except psychic. When you take damage, you choose whether to wake. If you sleep the full time, you gain the benefits of a short rest, end poisons affecting you, and lose one level of exhaustion. You can then spend any number of Hit Dice, each plus your Constitution modifier, to gain that many temporary hit points. [GHPP]</description>
+		</sheet>
+	</element>
+
+	<element name="Pack Leader" type="Archetype Feature" source="Grim Hollow: Player Pack" id="ID_GHPP_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_CARRION_RAVEN_MANEUVER_PACK_LEADER">
+		<supports>Carrion Raven Maneuver</supports>
+		<compendium display="false" />
+		<description>
+			<p><i>1 maneuver point, reaction.</i> When an enemy within 5 feet of you is attacked, that attack has advantage, and you make a melee attack against it too.</p>
+			<p><i>Source: Grim Hollow: Player Pack, PDF p. 9</i></p>
+		</description>
+		<sheet action="Reaction" usage="1 Maneuver Point">
+			<description>When an enemy within 5 feet of you is attacked, that attack has advantage, and you make a melee attack against it too. [GHPP]</description>
+		</sheet>
+	</element>
+
+	<element name="Predator’s Howl" type="Archetype Feature" source="Grim Hollow: Player Pack" id="ID_GHPP_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_CARRION_RAVEN_MANEUVER_PREDATORS_HOWL">
+		<supports>Carrion Raven Maneuver</supports>
+		<compendium display="false" />
+		<description>
+			<p><i>2 maneuver points, bonus action.</i> Two creatures within 30 feet make a Wisdom save. On a failure, one is frightened until the start of your next turn, and takes an extra 1d6 psychic damage each time a weapon attack damages it meanwhile.</p>
+			<p><i>Source: Grim Hollow: Player Pack, PDF p. 9</i></p>
+		</description>
+		<sheet action="Bonus Action" usage="2 Maneuver Points">
+			<description>Two creatures within 30 feet make a Wisdom save. On a failure, one is frightened until the start of your next turn, and takes an extra 1d6 psychic damage each time a weapon attack damages it meanwhile. [GHPP]</description>
+		</sheet>
+	</element>
+
+	<element name="Shape of the Behemoth" type="Archetype Feature" source="Grim Hollow: Player Pack" id="ID_GHPP_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_CARRION_RAVEN_MANEUVER_SHAPE_OF_THE_BEHEMOTH">
+		<supports>Carrion Raven Maneuver</supports>
+		<compendium display="false" />
+		<description>
+			<p><i>3 maneuver points, action.</i> For 1 minute or while you concentrate, you are one size larger (up to Large), your reach is 5 feet longer, your weapon attacks deal an extra 1d6 damage, and you gain 1d6 temporary hit points at the start of each of your turns.</p>
+			<p><i>Source: Grim Hollow: Player Pack, PDF p. 9</i></p>
+		</description>
+		<sheet action="Action" usage="3 Maneuver Points">
+			<description>For 1 minute or while you concentrate, you are one size larger (up to Large), your reach is 5 feet longer, your weapon attacks deal an extra 1d6 damage, and you gain 1d6 temporary hit points at the start of each of your turns. [GHPP]</description>
+		</sheet>
+	</element>
+
+	<element name="Slippery Otter" type="Archetype Feature" source="Grim Hollow: Player Pack" id="ID_GHPP_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_CARRION_RAVEN_MANEUVER_SLIPPERY_OTTER">
+		<supports>Carrion Raven Maneuver</supports>
+		<compendium display="false" />
+		<description>
+			<p><i>1 maneuver point, bonus action.</i> For 1 hour, you have a swim speed of 30 feet and can hold your breath for twice your Constitution score in minutes. In water, you can Dash as a bonus action.</p>
+			<p><i>Source: Grim Hollow: Player Pack, PDF p. 9</i></p>
+		</description>
+		<sheet action="Bonus Action" usage="1 Maneuver Point">
+			<description>For 1 hour, you have a swim speed of 30 feet and can hold your breath for twice your Constitution score in minutes. In water, you can Dash as a bonus action. [GHPP]</description>
+		</sheet>
+	</element>
+
+	<element name="Snout of the Bloodhound" type="Archetype Feature" source="Grim Hollow: Player Pack" id="ID_GHPP_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_CARRION_RAVEN_MANEUVER_SNOUT_OF_THE_BLOODHOUND">
+		<supports>Carrion Raven Maneuver</supports>
+		<compendium display="false" />
+		<description>
+			<p><i>1 maneuver point, 1 minute.</i> For 1 hour, you have advantage on Perception checks and on Survival checks to track, add your proficiency bonus to initiative, and have no disadvantage on attacks against invisible creatures.</p>
+			<p><i>Source: Grim Hollow: Player Pack, PDF p. 9</i></p>
+		</description>
+		<sheet action="1 minute" usage="1 Maneuver Point">
+			<description>For 1 hour, you have advantage on Perception checks and on Survival checks to track, add your proficiency bonus to initiative, and have no disadvantage on attacks against invisible creatures. [GHPP]</description>
+		</sheet>
+	</element>
+
+	<element name="Stoic Oxen Spirit" type="Archetype Feature" source="Grim Hollow: Player Pack" id="ID_GHPP_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_CARRION_RAVEN_MANEUVER_STOIC_OXEN_SPIRIT">
+		<supports>Carrion Raven Maneuver</supports>
+		<compendium display="false" />
+		<description>
+			<p><i>2 maneuver points, reaction.</i> When you become charmed or frightened, you end the condition. You have advantage on attack rolls against its source until the end of your next turn.</p>
+			<p><i>Source: Grim Hollow: Player Pack, PDF p. 9</i></p>
+		</description>
+		<sheet action="Reaction" usage="2 Maneuver Points">
+			<description>When you become charmed or frightened, you end the condition. You have advantage on attack rolls against its source until the end of your next turn. [GHPP]</description>
+		</sheet>
+	</element>
+
+	<element name="Trampling Bull" type="Archetype Feature" source="Grim Hollow: Player Pack" id="ID_GHPP_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_CARRION_RAVEN_MANEUVER_TRAMPLING_BULL">
+		<supports>Carrion Raven Maneuver</supports>
+		<compendium display="false" />
+		<description>
+			<p><i>3 maneuver points, bonus action.</i> You move up to your speed, through the spaces of creatures of your size or smaller. Each of them must succeed on a Strength save or fall prone and take 1d8 + your Strength modifier bludgeoning damage. You must end in an unoccupied space.</p>
+			<p><i>Source: Grim Hollow: Player Pack, PDF p. 9</i></p>
+		</description>
+		<sheet action="Bonus Action" usage="3 Maneuver Points">
+			<description>You move up to your speed, through the spaces of creatures of your size or smaller. Each of them must succeed on a Strength save or fall prone and take 1d8 + your Strength modifier bludgeoning damage. You must end in an unoccupied space. [GHPP]</description>
+		</sheet>
+	</element>
+
+	<element name="Tusks of the Rampaging Mammoth" type="Archetype Feature" source="Grim Hollow: Player Pack" id="ID_GHPP_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_CARRION_RAVEN_MANEUVER_TUSKS_OF_THE_RAMPAGING_MAMMOTH">
+		<supports>Carrion Raven Maneuver</supports>
+		<compendium display="false" />
+		<description>
+			<p><i>3 maneuver points, action.</i> Make a melee weapon attack against a creature within 5 feet. On a hit, it deals an extra 3d12 damage and pushes a Huge or smaller creature 15 feet.</p>
+			<p><i>Source: Grim Hollow: Player Pack, PDF p. 9</i></p>
+		</description>
+		<sheet action="Action" usage="3 Maneuver Points">
+			<description>Make a melee weapon attack against a creature within 5 feet. On a hit, it deals an extra 3d12 damage and pushes a Huge or smaller creature 15 feet. [GHPP]</description>
+		</sheet>
+	</element>
+
+	<element name="Woolly Beast’s Hide" type="Archetype Feature" source="Grim Hollow: Player Pack" id="ID_GHPP_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_CARRION_RAVEN_MANEUVER_WOOLLY_BEASTS_HIDE">
+		<supports>Carrion Raven Maneuver</supports>
+		<compendium display="false" />
+		<description>
+			<p><i>2+ maneuver points, reaction.</i> When an attack hits you, roll 1d6 for every 2 points you spend. Reduce the damage by the total, then gain as many temporary hit points.</p>
+			<p><i>Source: Grim Hollow: Player Pack, PDF p. 10</i></p>
+		</description>
+		<sheet action="Reaction" usage="2–40 Maneuver Points">
+			<description>When an attack hits you, roll 1d6 for every 2 points you spend. Reduce the damage by the total, then gain as many temporary hit points. [GHPP]</description>
+		</sheet>
+	</element>
+</elements>

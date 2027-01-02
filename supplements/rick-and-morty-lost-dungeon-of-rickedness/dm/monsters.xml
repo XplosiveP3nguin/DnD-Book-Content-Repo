@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Monsters</name>
+		<description>Stat blocks from Dungeons &amp; Dragons vs. Rick and Morty.</description>
+		<update version="0.0.1">
+			<file name="monsters.xml" url="https://raw.githubusercontent.com/XplosiveP3nguin/DnD-Build-Content-Repo/master/supplements/rick-and-morty-lost-dungeon-of-rickedness/dm/monsters.xml" />
+		</update>
+	</info>
+
+	<element name="Giant Floor Mimic" type="Information" source="Dungeons &amp; Dragons vs. Rick and Morty" id="ID_RMLDR_INFORMATION_GIANT_FLOOR_MIMIC_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Large monstrosity (shapechanger), neutral</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 12 (natural armor)</li>
+				<li><strong>Hit Points</strong> 75 (10d10 + 20)</li>
+				<li><strong>Speed</strong> 0 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>17 (+3)</td><td>12 (+1)</td><td>15 (+2)</td><td>5 (-3)</td><td>13 (+1)</td><td>8 (-1)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Skills</strong> Stealth +5</li>
+				<li><strong>Damage Immunities</strong> acid</li>
+				<li><strong>Condition Immunities</strong> prone</li>
+				<li><strong>Senses</strong> darkvision 60 ft., passive Perception 11</li>
+				<li><strong>Languages</strong> —</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 3 (700 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Shapechanger.</em></strong> The pseudopod can use its action to polymorph into an object or back into its true, amorphous form. Its statistics are the same in each form. It reverts to its true form if it dies.</li>
+				<li><strong><em>Adhesive (Object Form Only).</em></strong> The pseudopod adheres to anything that touches it. A Huge or smaller creature adhered to it is also grappled by it (escape DC 13). Ability checks made to escape this grapple have disadvantage.</li>
+				<li><strong><em>False Appearance (Object Form Only).</em></strong> While The pseudopod remains motionless, it is indistinguishable from an ordinary object.</li>
+				<li><strong><em>Grappler.</em></strong> The pseudopod has advantage on attack rolls against any creature grappled by it.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> The pseudopod makes three attacks: two with its pseudopods and one with its bite.</li>
+				<li><strong><em>Pseudopod.</em></strong> <em>Melee Weapon Attack:</em> +5 to hit, reach 5 ft., one target. <em>Hit:</em> 7 (1d8 + 3) bludgeoning damage. If The pseudopod is in object form, the target is subjected to its Adhesive trait.</li>
+				<li><strong><em>Bite.</em></strong> <em>Melee Weapon Attack:</em> +5 to hit, reach 5 ft., one target. <em>Hit:</em> 7 (1d8 + 3) piercing damage plus 4 (1d8) acid damage.</li>
+			</ul>
+			<p><em>Source: Dungeons &amp; Dragons vs. Rick and Morty, p. 25</em></p>
+		</description>
+		<setters>
+			<set name="size">Large</set>
+			<set name="type">monstrosity (shapechanger)</set>
+			<set name="alignment">neutral</set>
+			<set name="ac">12 (natural armor)</set>
+			<set name="hp">75 (10d10 + 20)</set>
+			<set name="speed">0 ft.</set>
+			<set name="strength">17</set>
+			<set name="dexterity">12</set>
+			<set name="constitution">15</set>
+			<set name="intelligence">5</set>
+			<set name="wisdom">13</set>
+			<set name="charisma">8</set>
+			<set name="skills">Stealth +5</set>
+			<set name="immunities">acid</set>
+			<set name="conditionImmunities">prone</set>
+			<set name="senses">darkvision 60 ft., passive Perception 11</set>
+			<set name="languages">—</set>
+			<set name="challenge">3</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Lycanthropickle" type="Information" source="Dungeons &amp; Dragons vs. Rick and Morty" id="ID_RMLDR_INFORMATION_LYCANTHROPICKLE_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Small plant, neutral evil</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 13 (natural armor)</li>
+				<li><strong>Hit Points</strong> 4 (1d6 + 1)</li>
+				<li><strong>Speed</strong> 20 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>6 (-2)</td><td>13 (+1)</td><td>12 (+1)</td><td>4 (-3)</td><td>8 (-1)</td><td>3 (-4)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Skills</strong> Stealth +3</li>
+				<li><strong>Damage Vulnerabilities</strong> fire</li>
+				<li><strong>Condition Immunities</strong> blinded, deafened</li>
+				<li><strong>Senses</strong> blindsight 60 ft. (blind beyond this radius), passive Perception 9</li>
+				<li><strong>Languages</strong> understands Common but doesn’t speak</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 1/8 (25 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>False Appearance.</em></strong> While The claws remains motionless, it is indistinguishable from a pickle.</li>
+				<li><strong><em>Curse of Lycanthropickling.</em></strong> A humanoid wounded by The claws has a 20 percent chance of being cursed for 3 days. Each long rest it spends in brine adds 1 day. If it embraces the curse, it can take on pickle form (no statistics, just a pickle) or hybrid form (these statistics) at will, and tends toward evil.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Claws.</em></strong> <em>Melee Weapon Attack:</em> +3 to hit, reach 5 ft., one target. <em>Hit:</em> 3 (1d4 + 1) piercing damage.</li>
+			</ul>
+			<p><em>Source: Dungeons &amp; Dragons vs. Rick and Morty, p. 12</em></p>
+		</description>
+		<setters>
+			<set name="size">Small</set>
+			<set name="type">plant</set>
+			<set name="alignment">neutral evil</set>
+			<set name="ac">13 (natural armor)</set>
+			<set name="hp">4 (1d6 + 1)</set>
+			<set name="speed">20 ft.</set>
+			<set name="strength">6</set>
+			<set name="dexterity">13</set>
+			<set name="constitution">12</set>
+			<set name="intelligence">4</set>
+			<set name="wisdom">8</set>
+			<set name="charisma">3</set>
+			<set name="skills">Stealth +3</set>
+			<set name="vulnerabilities">fire</set>
+			<set name="conditionImmunities">blinded, deafened</set>
+			<set name="senses">blindsight 60 ft. (blind beyond this radius), passive Perception 9</set>
+			<set name="languages">understands Common but doesn’t speak</set>
+			<set name="challenge">1/8</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Meeseeks" type="Information" source="Dungeons &amp; Dragons vs. Rick and Morty" id="ID_RMLDR_INFORMATION_MEESEEKS_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium humanoid, neutral good</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 10</li>
+				<li><strong>Hit Points</strong> 4 (1d8)</li>
+				<li><strong>Speed</strong> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>10 (+0)</td><td>10 (+0)</td><td>10 (+0)</td><td>10 (+0)</td><td>10 (+0)</td><td>10 (+0)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Damage Immunities</strong> all damage</li>
+				<li><strong>Senses</strong> passive Perception 10</li>
+				<li><strong>Languages</strong> Common</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 0 (10 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>One Purpose.</em></strong> The talk exists to fulfill one purpose given by its summoner, then vanishes. It won’t fight, and is no good at puzzles. It can press its box to call others to help.</li>
+				<li><strong><em>Breaking Point.</em></strong> If its purpose can’t be fulfilled, The talk turns hostile to its summoner after 1d4 hours.</li>
+				<li><strong><em>Loud.</em></strong> Creatures with The talk have disadvantage on Dexterity (Stealth) checks.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Club.</em></strong> <em>Melee Weapon Attack:</em> +2 to hit, reach 5 ft., one target. <em>Hit:</em> 2 (1d4) bludgeoning damage.</li>
+			</ul>
+			<p><em>Source: Dungeons &amp; Dragons vs. Rick and Morty, p. 17</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">humanoid</set>
+			<set name="alignment">neutral good</set>
+			<set name="ac">10</set>
+			<set name="hp">4 (1d8)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">10</set>
+			<set name="dexterity">10</set>
+			<set name="constitution">10</set>
+			<set name="intelligence">10</set>
+			<set name="wisdom">10</set>
+			<set name="charisma">10</set>
+			<set name="immunities">all damage</set>
+			<set name="senses">passive Perception 10</set>
+			<set name="languages">Common</set>
+			<set name="challenge">0</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+</elements>

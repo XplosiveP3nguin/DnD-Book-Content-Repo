@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Daemonologist</name>
+		<description>Personal-use Aurora content for Grim Hollow: The Player’s Guide (2024 Rules). Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Daemonologist" type="Archetype" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_WIZARD_DAEMONOLOGIST">
+		<supports>Wizard Subclass</supports>
+		<description>
+			<p class="flavor">Heaven and hell both keep records. You keep copies.</p>
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_WIZARD_DAEMONOLOGIST_FAIR_AND_FOUL" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_WIZARD_DAEMONOLOGIST_STOLEN_SECRETS" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_WIZARD_DAEMONOLOGIST_BORROWED_TONGUES_AND_HIDES" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_WIZARD_DAEMONOLOGIST_UNEARTHLY_COUNTENANCE" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_WIZARD_DAEMONOLOGIST_ETERNAL_WAR_ERUPTION" />
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 102</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_WIZARD_DAEMONOLOGIST_FAIR_AND_FOUL" level="3" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_WIZARD_DAEMONOLOGIST_STOLEN_SECRETS" level="3" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_WIZARD_DAEMONOLOGIST_BORROWED_TONGUES_AND_HIDES" level="6" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_WIZARD_DAEMONOLOGIST_UNEARTHLY_COUNTENANCE" level="10" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_WIZARD_DAEMONOLOGIST_ETERNAL_WAR_ERUPTION" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Fair and Foul" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_WIZARD_DAEMONOLOGIST_FAIR_AND_FOUL">
+		<description>
+			<p>These spells are added to your spellbook for free as you reach each level. After each Long Rest, choose to siphon power from Arch Daemons or Arch Seraphs. You can prepare your choice’s spells, but not the other’s.</p>
+			<table><thead><tr><td>Wizard Level</td><td>Arch Daemon</td></tr></thead><tr><td>3</td><td><i>Bane, Toll the Dead</i></td></tr><tr><td>5</td><td><i>Fear</i></td></tr><tr><td>7</td><td><i>Dark Sacrament</i></td></tr><tr><td>9</td><td><i>Geas</i></td></tr></table>
+			<table><thead><tr><td>Wizard Level</td><td>Arch Seraph</td></tr></thead><tr><td>3</td><td><i>Aid, Bless, Word of Radiance</i></td></tr><tr><td>5</td><td><i>Revivify</i></td></tr><tr><td>7</td><td><i>Guardian of Faith</i></td></tr><tr><td>9</td><td><i>Greater Restoration</i></td></tr></table>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 102</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_BANE" /><div element="ID_WOTC_PHB24_SPELL_TOLL_THE_DEAD" /><div element="ID_WOTC_PHB24_SPELL_FEAR" /><div element="ID_GHPG24_SPELL_DARK_SACRAMENT" /><div element="ID_WOTC_PHB24_SPELL_GEAS" /><div element="ID_WOTC_PHB24_SPELL_AID" /><div element="ID_WOTC_PHB24_SPELL_BLESS" /><div element="ID_WOTC_PHB24_SPELL_WORD_OF_RADIANCE" /><div element="ID_WOTC_PHB24_SPELL_REVIVIFY" /><div element="ID_WOTC_PHB24_SPELL_GUARDIAN_OF_FAITH" /><div element="ID_WOTC_PHB24_SPELL_GREATER_RESTORATION" /></div>
+		</description>
+		<sheet alt="Fair and Foul">
+			<description>After each Long Rest, choose Arch Daemons or Arch Seraphs; you can’t prepare the other’s spells. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_BANE" level="3" spellcasting="Wizard" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_TOLL_THE_DEAD" level="3" spellcasting="Wizard" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_FEAR" level="5" spellcasting="Wizard" />
+			<grant type="Spell" id="ID_GHPG24_SPELL_DARK_SACRAMENT" level="7" spellcasting="Wizard" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_GEAS" level="9" spellcasting="Wizard" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_AID" level="3" spellcasting="Wizard" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_BLESS" level="3" spellcasting="Wizard" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_WORD_OF_RADIANCE" level="3" spellcasting="Wizard" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_REVIVIFY" level="5" spellcasting="Wizard" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_GUARDIAN_OF_FAITH" level="7" spellcasting="Wizard" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_GREATER_RESTORATION" level="9" spellcasting="Wizard" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Stolen Secrets" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_WIZARD_DAEMONOLOGIST_STOLEN_SECRETS">
+		<description>
+			<p>You gain an Eldritch Invocation, and another at Wizard levels 6 and 14. Your Wizard level counts as your Warlock level for requirements, and you can use Intelligence instead of Charisma for them. You can replace one when you gain a Wizard level, unless another depends on it.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 102</i></p>
+		</description>
+		<sheet alt="Stolen Secrets">
+			<description>Use your Wizard level and Intelligence for your invocations. Replace one when you gain a Wizard level. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<select type="Class Feature" name="Eldritch Invocation (Wizard 3)" supports="Eldritch Invocation||PHB24 Eldritch Invocation" level="3" />
+			<select type="Class Feature" name="Eldritch Invocation (Wizard 6)" supports="Eldritch Invocation||PHB24 Eldritch Invocation" level="6" />
+			<select type="Class Feature" name="Eldritch Invocation (Wizard 14)" supports="Eldritch Invocation||PHB24 Eldritch Invocation" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 6: Borrowed Tongues and Hides" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_WIZARD_DAEMONOLOGIST_BORROWED_TONGUES_AND_HIDES">
+		<description>
+			<p>While you siphon from Arch Daemons, you have Resistance to Necrotic damage and can understand and be understood by Fiends that know a language. From Arch Seraphs, it is Resistance to Radiant damage and Celestials. As a Bonus Action once per Long Rest, you can change sides.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 103</i></p>
+		</description>
+		<sheet alt="Borrowed Tongues and Hides" action="Bonus Action" usage="1/Long Rest">
+			<description>Switch sides. Arch Daemons: Necrotic Resistance and speech with Fiends. Arch Seraphs: Radiant Resistance and speech with Celestials. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 10: Unearthly Countenance" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_WIZARD_DAEMONOLOGIST_UNEARTHLY_COUNTENANCE">
+		<description>
+			<p>As a Bonus Action, for 10 minutes you have Advantage on Charisma checks and a Fly Speed of 60 feet, and your Arch Daemon and Arch Seraph spells are cast one slot level higher than the slot used. Once per Long Rest, or again by expending a level 5+ spell slot.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 103</i></p>
+		</description>
+		<sheet alt="Unearthly Countenance" action="Bonus Action" usage="1/Long Rest">
+			<description>For 10 minutes: Advantage on Charisma checks, Fly 60 ft., and Arch Daemon and Arch Seraph spells count one slot level higher. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: Eternal War Eruption" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_WIZARD_DAEMONOLOGIST_ETERNAL_WAR_ERUPTION">
+		<description>
+			<p>As a Magic action, creatures in a 30-foot-radius Sphere within 120 feet make a Charisma save against your spell save DC. On a failure, a creature takes 4d10 Necrotic and 4d10 Radiant damage and is Blinded until the end of its next turn. On a success, it takes half the damage only. You can also switch sides and regain one Wizard spell slot of level 5 or lower. Once per Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 103</i></p>
+		</description>
+		<sheet alt="Eternal War Eruption" action="Action" usage="1/Long Rest">
+			<description>30-ft.-radius Sphere within 120 ft.: Cha save, 4d10 Necrotic + 4d10 Radiant and Blinded, or half damage. You can switch sides and regain a slot (level 5 or lower). [GHPG24]</description>
+		</sheet>
+	</element>
+</elements>

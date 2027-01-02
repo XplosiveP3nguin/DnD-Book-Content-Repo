@@ -1,0 +1,337 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Monsters</name>
+		<description>Stat blocks from Dragon of Icespire Peak.</description>
+		<update version="0.0.1">
+			<file name="monsters.xml" url="https://raw.githubusercontent.com/XplosiveP3nguin/DnD-Build-Content-Repo/master/supplements/dragon-of-icespire-peak/dm/monsters.xml" />
+		</update>
+	</info>
+
+	<element name="Anchorite of Talos" type="Information" source="Dragon of Icespire Peak" id="ID_WOTC_DIP_INFORMATION_ANCHORITE_OF_TALOS_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium humanoid (half-orc, shapechanger), neutral evil</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 13 (hide armor)</li>
+				<li><strong>Hit Points</strong> 58 (9d8 + 18)</li>
+				<li><strong>Speed</strong> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>16 (+3)</td><td>13 (+1)</td><td>14 (+2)</td><td>9 (-1)</td><td>15 (+2)</td><td>12 (+1)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Skills</strong> Nature +1, Stealth +3, Survival +4</li>
+				<li><strong>Senses</strong> darkvision 60 ft., passive Perception 12</li>
+				<li><strong>Languages</strong> Common, Orc</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 3 (700 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Innate Spellcasting.</em></strong> The anchorite’s innate spellcasting ability is Wisdom (spell save DC 12). It can innately cast the following spells, requiring no material components:</li>
+				<li style="margin-left:1em">1/day each: <em>augury, bless, lightning bolt (8d6 damage), revivify</em></li>
+				<li style="margin-left:1em">3/day: <em>thunderwave (2d8 damage)</em></li>
+				<li><strong><em>Shapechanger.</em></strong> The anchorite can use its action to polymorph into a boar or back into its true humanoid form. Its statistics stay the same, its equipment isn’t transformed, and it reverts if it dies.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Clawed Gauntlet (Humanoid Form Only).</em></strong> <em>Melee Weapon Attack:</em> +5 to hit, reach 5 ft., one target. <em>Hit:</em> 5 (1d4 + 3) slashing damage.</li>
+				<li><strong><em>Tusk (Boar Form Only).</em></strong> <em>Melee Weapon Attack:</em> +5 to hit, reach 5 ft., one target. <em>Hit:</em> 6 (1d6 + 3) slashing damage.</li>
+			</ul>
+			<p><em>Source: Dragon of Icespire Peak, p. 51</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">humanoid (half-orc, shapechanger)</set>
+			<set name="alignment">neutral evil</set>
+			<set name="ac">13 (hide armor)</set>
+			<set name="hp">58 (9d8 + 18)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">16</set>
+			<set name="dexterity">13</set>
+			<set name="constitution">14</set>
+			<set name="intelligence">9</set>
+			<set name="wisdom">15</set>
+			<set name="charisma">12</set>
+			<set name="skills">Nature +1, Stealth +3, Survival +4</set>
+			<set name="senses">darkvision 60 ft., passive Perception 12</set>
+			<set name="languages">Common, Orc</set>
+			<set name="challenge">3</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Cow" type="Information" source="Dragon of Icespire Peak" id="ID_WOTC_DIP_INFORMATION_COW_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Large beast, unaligned</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 10</li>
+				<li><strong>Hit Points</strong> 15 (2d10 + 4)</li>
+				<li><strong>Speed</strong> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>18 (+4)</td><td>10 (+0)</td><td>14 (+2)</td><td>2 (-4)</td><td>10 (+0)</td><td>4 (-3)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Senses</strong> passive Perception 10</li>
+				<li><strong>Languages</strong> —</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 1/4 (50 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Charge.</em></strong> If the cow moves at least 20 feet straight toward a target and then hits it with a gore attack on the same turn, the target takes an extra 7 (2d6) piercing damage.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Gore.</em></strong> <em>Melee Weapon Attack:</em> +6 to hit, reach 5 ft., one target. <em>Hit:</em> 7 (1d6 + 4) piercing damage.</li>
+			</ul>
+			<p><em>Source: Dragon of Icespire Peak, p. 55</em></p>
+		</description>
+		<setters>
+			<set name="size">Large</set>
+			<set name="type">beast</set>
+			<set name="alignment">unaligned</set>
+			<set name="ac">10</set>
+			<set name="hp">15 (2d10 + 4)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">18</set>
+			<set name="dexterity">10</set>
+			<set name="constitution">14</set>
+			<set name="intelligence">2</set>
+			<set name="wisdom">10</set>
+			<set name="charisma">4</set>
+			<set name="senses">passive Perception 10</set>
+			<set name="languages">—</set>
+			<set name="challenge">1/4</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Don-Jon Raskin" type="Information" source="Dragon of Icespire Peak" id="ID_WOTC_DIP_INFORMATION_DON_JON_RASKIN_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium humanoid (human), neutral</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 10</li>
+				<li><strong>Hit Points</strong> 44 (8d8 + 8)</li>
+				<li><strong>Speed</strong> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>11 (+0)</td><td>10 (+0)</td><td>13 (+1)</td><td>12 (+1)</td><td>10 (+0)</td><td>14 (+2)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Saving Throws</strong> Dex +2, Con +3</li>
+				<li><strong>Skills</strong> Deception +4, Persuasion +4</li>
+				<li><strong>Senses</strong> passive Perception 10</li>
+				<li><strong>Languages</strong> Common, Dwarvish</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 1/2 (100 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Brave.</em></strong> Don-Jon has advantage on saving throws against being frightened.</li>
+				<li><strong><em>Not Dead Yet (Recharges after a Long Rest).</em></strong> If damage reduces Don-Jon to 0 hit points, he drops to 1 hit point instead and has advantage on attack rolls until the end of his next turn.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> Don-Jon makes three melee attacks.</li>
+				<li><strong><em>Dagger.</em></strong> <em>Melee or Ranged Weapon Attack:</em> +2 to hit, reach 5 ft. or range 20/60 ft., one target. <em>Hit:</em> 2 (1d4) piercing damage.</li>
+				<li><strong><em>Sling.</em></strong> <em>Ranged Weapon Attack:</em> +2 to hit, range 30/120 ft., one target. <em>Hit:</em> 2 (1d4) bludgeoning damage.</li>
+			</ul>
+			<p><em>Source: Dragon of Icespire Peak, p. 56</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">humanoid (human)</set>
+			<set name="alignment">neutral</set>
+			<set name="ac">10</set>
+			<set name="hp">44 (8d8 + 8)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">11</set>
+			<set name="dexterity">10</set>
+			<set name="constitution">13</set>
+			<set name="intelligence">12</set>
+			<set name="wisdom">10</set>
+			<set name="charisma">14</set>
+			<set name="saves">Dex +2, Con +3</set>
+			<set name="skills">Deception +4, Persuasion +4</set>
+			<set name="senses">passive Perception 10</set>
+			<set name="languages">Common, Dwarvish</set>
+			<set name="challenge">1/2</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Falcon the Hunter" type="Information" source="Dragon of Icespire Peak" id="ID_WOTC_DIP_INFORMATION_FALCON_THE_HUNTER_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium humanoid (human), neutral good</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 14 (studded leather)</li>
+				<li><strong>Hit Points</strong> 112 (15d8 + 45)</li>
+				<li><strong>Speed</strong> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>14 (+2)</td><td>15 (+2)</td><td>16 (+3)</td><td>10 (+0)</td><td>16 (+3)</td><td>15 (+2)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Saving Throws</strong> Dex +4, Wis +5</li>
+				<li><strong>Skills</strong> Athletics +4, Perception +7, Survival +5</li>
+				<li><strong>Senses</strong> passive Perception 17</li>
+				<li><strong>Languages</strong> Common</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 4 (1,100 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Archer.</em></strong> A longbow or shortbow deals one extra die of its damage when Falcon hits with it (included in his longbow attack).</li>
+				<li><strong><em>Sharpshooter.</em></strong> Falcon’s ranged weapon attacks ignore half cover and three-quarters cover.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> Falcon makes three melee attacks or two ranged attacks.</li>
+				<li><strong><em>Longsword.</em></strong> <em>Melee Weapon Attack:</em> +4 to hit, reach 5 ft., one target. <em>Hit:</em> 6 (1d8 + 2) slashing damage, or 7 (1d10 + 2) slashing damage if used with two hands.</li>
+				<li><strong><em>Longbow.</em></strong> <em>Ranged Weapon Attack:</em> +4 to hit, range 150/600 ft., one target. <em>Hit:</em> 11 (2d8 + 2) piercing damage.</li>
+			</ul>
+			<p><em>Source: Dragon of Icespire Peak, p. 56</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">humanoid (human)</set>
+			<set name="alignment">neutral good</set>
+			<set name="ac">14 (studded leather)</set>
+			<set name="hp">112 (15d8 + 45)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">14</set>
+			<set name="dexterity">15</set>
+			<set name="constitution">16</set>
+			<set name="intelligence">10</set>
+			<set name="wisdom">16</set>
+			<set name="charisma">15</set>
+			<set name="saves">Dex +4, Wis +5</set>
+			<set name="skills">Athletics +4, Perception +7, Survival +5</set>
+			<set name="senses">passive Perception 17</set>
+			<set name="languages">Common</set>
+			<set name="challenge">4</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Gorthok the Thunder Boar" type="Information" source="Dragon of Icespire Peak" id="ID_WOTC_DIP_INFORMATION_GORTHOK_THE_THUNDER_BOAR_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Huge monstrosity, chaotic evil</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 15 (natural armor)</li>
+				<li><strong>Hit Points</strong> 73 (7d12 + 28)</li>
+				<li><strong>Speed</strong> 50 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>20 (+5)</td><td>11 (+0)</td><td>19 (+4)</td><td>6 (-2)</td><td>10 (+0)</td><td>14 (+2)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Damage Resistances</strong> bludgeoning, piercing, and slashing from nonmagical attacks</li>
+				<li><strong>Damage Immunities</strong> lightning, thunder</li>
+				<li><strong>Senses</strong> darkvision 60 ft., passive Perception 10</li>
+				<li><strong>Languages</strong> —</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 6 (2,300 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +3</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Relentless (Recharges after a Short or Long Rest).</em></strong> If Gorthok takes 27 damage or less that would reduce it to 0 hit points, it is reduced to 1 hit point instead.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> Gorthok makes one attack with its lightning tusks and one with its thunder hooves.</li>
+				<li><strong><em>Lightning Tusks.</em></strong> <em>Melee Weapon Attack:</em> +8 to hit, reach 10 ft., one target. <em>Hit:</em> 12 (2d6 + 5) slashing damage plus 7 (2d6) lightning damage.</li>
+				<li><strong><em>Thunder Hooves.</em></strong> <em>Melee Weapon Attack:</em> +8 to hit, reach 10 ft., one target. <em>Hit:</em> 12 (2d6 + 5) bludgeoning damage plus 7 (2d6) thunder damage.</li>
+				<li><strong><em>Lightning Bolt (Recharge 6).</em></strong> One creature Gorthok can see within 120 feet of it must make a DC 15 Dexterity saving throw, taking 18 (4d8) lightning damage on a failure, or half as much damage on a success.</li>
+			</ul>
+			<p><em>Source: Dragon of Icespire Peak, p. 58</em></p>
+		</description>
+		<setters>
+			<set name="size">Huge</set>
+			<set name="type">monstrosity</set>
+			<set name="alignment">chaotic evil</set>
+			<set name="ac">15 (natural armor)</set>
+			<set name="hp">73 (7d12 + 28)</set>
+			<set name="speed">50 ft.</set>
+			<set name="strength">20</set>
+			<set name="dexterity">11</set>
+			<set name="constitution">19</set>
+			<set name="intelligence">6</set>
+			<set name="wisdom">10</set>
+			<set name="charisma">14</set>
+			<set name="resistances">bludgeoning, piercing, and slashing from nonmagical attacks</set>
+			<set name="immunities">lightning, thunder</set>
+			<set name="senses">darkvision 60 ft., passive Perception 10</set>
+			<set name="languages">—</set>
+			<set name="challenge">6</set>
+			<set name="proficiency">3</set>
+		</setters>
+	</element>
+
+	<element name="Rock Gnome Recluse" type="Information" source="Dragon of Icespire Peak" id="ID_WOTC_DIP_INFORMATION_ROCK_GNOME_RECLUSE_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Small humanoid (gnome), chaotic neutral</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 10 (13 with mage armor)</li>
+				<li><strong>Hit Points</strong> 7 (2d6)</li>
+				<li><strong>Speed</strong> 25 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>6 (-2)</td><td>11 (+0)</td><td>10 (+0)</td><td>15 (+2)</td><td>10 (+0)</td><td>13 (+1)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Skills</strong> Arcana +4, History +4</li>
+				<li><strong>Senses</strong> darkvision 60 ft., passive Perception 10</li>
+				<li><strong>Languages</strong> Common, Gnomish</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 1/4 (50 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Gnome Cunning.</em></strong> The gnome has advantage on Intelligence, Wisdom, and Charisma saving throws against magic.</li>
+				<li><strong><em>Spellcasting.</em></strong> The gnome is a 2nd-level spellcaster. Its spellcasting ability is Intelligence (spell save DC 12, +4 to hit with spell attacks). It has the following wizard spells prepared:</li>
+				<li style="margin-left:1em">Cantrips (at will): <em>mage hand, prestidigitation, ray of frost (see “Actions” below)</em></li>
+				<li style="margin-left:1em">1st level (3 slots): <em>detect magic, mage armor, magic missile (see “Actions” below), shield</em></li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Magic Missile (Expends a 1st-Level Spell Slot).</em></strong> Three darts each hit a creature the gnome chooses within 120 feet of it and deal 3 (1d4 + 1) force damage.</li>
+				<li><strong><em>Ray of Frost.</em></strong> <em>Ranged Spell Attack:</em> +4 to hit, range 60 ft., one creature. <em>Hit:</em> 4 (1d8) cold damage, and the target’s speed is reduced by 10 feet until the start of the gnome’s next turn.</li>
+			</ul>
+			<p><em>Source: Dragon of Icespire Peak, p. 62</em></p>
+		</description>
+		<setters>
+			<set name="size">Small</set>
+			<set name="type">humanoid (gnome)</set>
+			<set name="alignment">chaotic neutral</set>
+			<set name="ac">10 (13 with mage armor)</set>
+			<set name="hp">7 (2d6)</set>
+			<set name="speed">25 ft.</set>
+			<set name="strength">6</set>
+			<set name="dexterity">11</set>
+			<set name="constitution">10</set>
+			<set name="intelligence">15</set>
+			<set name="wisdom">10</set>
+			<set name="charisma">13</set>
+			<set name="skills">Arcana +4, History +4</set>
+			<set name="senses">darkvision 60 ft., passive Perception 10</set>
+			<set name="languages">Common, Gnomish</set>
+			<set name="challenge">1/4</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+</elements>

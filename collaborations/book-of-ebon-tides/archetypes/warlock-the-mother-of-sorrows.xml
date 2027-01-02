@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>The Mother of Sorrows</name>
+		<description>Personal-use Aurora content for Book of Ebon Tides. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="The Mother of Sorrows" type="Archetype" source="Book of Ebon Tides" id="ID_BET_ARCHETYPE_WARLOCK_THE_MOTHER_OF_SORROWS">
+		<supports>Otherworldly Patron</supports>
+		<description>
+			<p class="flavor">She was made from the grief of parents who buried their children, and she has not forgiven anyone.</p>
+			<div element="ID_BET_ARCHETYPE_FEATURE_WARLOCK_THE_MOTHER_OF_SORROWS_EXPANDED_SPELL_LIST_THE_MOTHER_OF_SORROWS" />
+			<div element="ID_BET_ARCHETYPE_FEATURE_WARLOCK_THE_MOTHER_OF_SORROWS_POISON_SOUL" />
+			<div element="ID_BET_ARCHETYPE_FEATURE_WARLOCK_THE_MOTHER_OF_SORROWS_VENOMOUS_MARK" />
+			<div element="ID_BET_ARCHETYPE_FEATURE_WARLOCK_THE_MOTHER_OF_SORROWS_SICKENING_REVENGE" />
+			<div element="ID_BET_ARCHETYPE_FEATURE_WARLOCK_THE_MOTHER_OF_SORROWS_DARK_INOCULATION" />
+			<div element="ID_BET_ARCHETYPE_FEATURE_WARLOCK_THE_MOTHER_OF_SORROWS_TOUCH_OF_SORROW" />
+			<p><i>Source: Book of Ebon Tides, p. 46</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_BET_ARCHETYPE_FEATURE_WARLOCK_THE_MOTHER_OF_SORROWS_EXPANDED_SPELL_LIST_THE_MOTHER_OF_SORROWS" level="1" />
+			<grant type="Archetype Feature" id="ID_BET_ARCHETYPE_FEATURE_WARLOCK_THE_MOTHER_OF_SORROWS_POISON_SOUL" level="1" />
+			<grant type="Archetype Feature" id="ID_BET_ARCHETYPE_FEATURE_WARLOCK_THE_MOTHER_OF_SORROWS_VENOMOUS_MARK" level="1" />
+			<grant type="Archetype Feature" id="ID_BET_ARCHETYPE_FEATURE_WARLOCK_THE_MOTHER_OF_SORROWS_SICKENING_REVENGE" level="6" />
+			<grant type="Archetype Feature" id="ID_BET_ARCHETYPE_FEATURE_WARLOCK_THE_MOTHER_OF_SORROWS_DARK_INOCULATION" level="10" />
+			<grant type="Archetype Feature" id="ID_BET_ARCHETYPE_FEATURE_WARLOCK_THE_MOTHER_OF_SORROWS_TOUCH_OF_SORROW" level="14" />
+		</rules>
+	</element>
+
+	<element name="Expanded Spell List (The Mother of Sorrows)" type="Archetype Feature" source="Book of Ebon Tides" id="ID_BET_ARCHETYPE_FEATURE_WARLOCK_THE_MOTHER_OF_SORROWS_EXPANDED_SPELL_LIST_THE_MOTHER_OF_SORROWS">
+		<description>
+			<p>These spells are added to the warlock spell list for you.</p>
+			<table><thead><tr><td>Spell Level</td><td>Spells</td></tr></thead><tr><td>1st</td><td><i>Detect Poison and Disease, Inflict Wounds</i></td></tr><tr><td>2nd</td><td><i>Ray of Enfeeblement, Silence</i></td></tr><tr><td>3rd</td><td><i>Stinking Cloud, Vampiric Touch</i></td></tr><tr><td>4th</td><td><i>Greater Invisibility, Phantasmal Killer</i></td></tr><tr><td>5th</td><td><i>Cloudkill, Contagion</i></td></tr></table>
+			<p><i>Source: Book of Ebon Tides, p. 46</i></p>
+		</description>
+		<sheet display="false" />
+		<spellcasting name="Warlock" extend="true">
+			<extend>ID_PHB_SPELL_DETECT_POISON_AND_DISEASE</extend>
+			<extend>ID_PHB_SPELL_INFLICT_WOUNDS</extend>
+			<extend>ID_PHB_SPELL_RAY_OF_ENFEEBLEMENT</extend>
+			<extend>ID_PHB_SPELL_SILENCE</extend>
+			<extend>ID_PHB_SPELL_STINKING_CLOUD</extend>
+			<extend>ID_PHB_SPELL_VAMPIRIC_TOUCH</extend>
+			<extend>ID_PHB_SPELL_GREATER_INVISIBILITY</extend>
+			<extend>ID_PHB_SPELL_PHANTASMAL_KILLER</extend>
+			<extend>ID_PHB_SPELL_CLOUDKILL</extend>
+			<extend>ID_PHB_SPELL_CONTAGION</extend>
+		</spellcasting>
+	</element>
+
+	<element name="Poison Soul" type="Archetype Feature" source="Book of Ebon Tides" id="ID_BET_ARCHETYPE_FEATURE_WARLOCK_THE_MOTHER_OF_SORROWS_POISON_SOUL">
+		<description>
+			<p>Poison damage you deal ignores resistance and immunity.</p>
+			<p><i>Source: Book of Ebon Tides, p. 46</i></p>
+		</description>
+		<sheet>
+			<description>Poison damage you deal ignores resistance and immunity. [BET]</description>
+		</sheet>
+	</element>
+
+	<element name="Venomous Mark" type="Archetype Feature" source="Book of Ebon Tides" id="ID_BET_ARCHETYPE_FEATURE_WARLOCK_THE_MOTHER_OF_SORROWS_VENOMOUS_MARK">
+		<description>
+			<p>As a bonus action, you curse a creature you can see within 30 feet for 1 minute, or until it or you die or you are incapacitated. Once per spell, when you hit it with a spell attack, it takes an extra 1d6 poison damage. If it drops to 0 hit points first, you can use a bonus action on a later turn to curse another. Only one creature can be marked at a time.</p>
+			<p><i>Source: Book of Ebon Tides, p. 46</i></p>
+		</description>
+		<sheet action="Bonus Action">
+			<description>A creature within 30 ft. is cursed for 1 minute: once per spell, your spell attack hits deal it +1d6 poison damage. If it drops to 0 HP, you can move the curse as a bonus action. [BET]</description>
+		</sheet>
+	</element>
+
+	<element name="Sickening Revenge" type="Archetype Feature" source="Book of Ebon Tides" id="ID_BET_ARCHETYPE_FEATURE_WARLOCK_THE_MOTHER_OF_SORROWS_SICKENING_REVENGE">
+		<description>
+			<p>When a creature damages you, you can use your reaction to force it to make a Constitution save against your spell save DC or be poisoned for 1 minute, repeating the save at the end of each of its turns. You can do this once per short or long rest.</p>
+			<p><i>Source: Book of Ebon Tides, p. 46</i></p>
+		</description>
+		<sheet action="Reaction" usage="1/Short Rest">
+			<description>A creature that damages you: Constitution save vs. your spell save DC or poisoned for 1 minute (save at the end of each turn). [BET]</description>
+		</sheet>
+	</element>
+
+	<element name="Dark Inoculation" type="Archetype Feature" source="Book of Ebon Tides" id="ID_BET_ARCHETYPE_FEATURE_WARLOCK_THE_MOTHER_OF_SORROWS_DARK_INOCULATION">
+		<description>
+			<p>You are immune to disease, poison damage, and the poisoned condition.</p>
+			<p><i>Source: Book of Ebon Tides, p. 46</i></p>
+		</description>
+		<sheet>
+			<description>Immune to disease and the poisoned condition. [BET]</description>
+		</sheet>
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_IMMUNITY_POISON" />
+		</rules>
+	</element>
+
+	<element name="Touch of Sorrow" type="Archetype Feature" source="Book of Ebon Tides" id="ID_BET_ARCHETYPE_FEATURE_WARLOCK_THE_MOTHER_OF_SORROWS_TOUCH_OF_SORROW">
+		<description>
+			<p>When you hit a creature with an attack, you can force it to make a Wisdom save or be paralyzed and poisoned for 24 hours. The paralysis ends if it takes damage or is no longer poisoned. You can do this once per short or long rest.</p>
+			<p><i>Source: Book of Ebon Tides, p. 46</i></p>
+		</description>
+		<sheet usage="1/Short Rest">
+			<description>On a hit: Wisdom save vs. your spell save DC or paralyzed and poisoned for 24 hours. Damage ends the paralysis. [BET]</description>
+		</sheet>
+	</element>
+</elements>

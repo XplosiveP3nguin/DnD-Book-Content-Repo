@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Light Weaver</name>
+		<description>Personal-use Aurora content for Book of Ebon Tides. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Light Weaver" type="Archetype" source="Book of Ebon Tides" id="ID_BET_ARCHETYPE_SORCERER_LIGHT_WEAVER">
+		<supports>Sorcerous Origin</supports>
+		<description>
+			<p class="flavor">Light and dark trade places in you from one moment to the next.</p>
+			<div element="ID_BET_ARCHETYPE_FEATURE_SORCERER_LIGHT_WEAVER_TRICK_OF_THE_LIGHT" />
+			<div element="ID_BET_ARCHETYPE_FEATURE_SORCERER_LIGHT_WEAVER_FLICKERING_AURA" />
+			<div element="ID_BET_ARCHETYPE_FEATURE_SORCERER_LIGHT_WEAVER_REFRACTION_SHIELD" />
+			<div element="ID_BET_ARCHETYPE_FEATURE_SORCERER_LIGHT_WEAVER_AURA_MAGNIFICATION" />
+			<div element="ID_BET_ARCHETYPE_FEATURE_SORCERER_LIGHT_WEAVER_SPELL_BLIND" />
+			<p><i>Source: Book of Ebon Tides, p. 45</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_BET_ARCHETYPE_FEATURE_SORCERER_LIGHT_WEAVER_TRICK_OF_THE_LIGHT" level="1" />
+			<grant type="Archetype Feature" id="ID_BET_ARCHETYPE_FEATURE_SORCERER_LIGHT_WEAVER_FLICKERING_AURA" level="1" />
+			<grant type="Archetype Feature" id="ID_BET_ARCHETYPE_FEATURE_SORCERER_LIGHT_WEAVER_REFRACTION_SHIELD" level="6" />
+			<grant type="Archetype Feature" id="ID_BET_ARCHETYPE_FEATURE_SORCERER_LIGHT_WEAVER_AURA_MAGNIFICATION" level="14" />
+			<grant type="Archetype Feature" id="ID_BET_ARCHETYPE_FEATURE_SORCERER_LIGHT_WEAVER_SPELL_BLIND" level="18" />
+		</rules>
+	</element>
+
+	<element name="Trick of the Light" type="Archetype Feature" source="Book of Ebon Tides" id="ID_BET_ARCHETYPE_FEATURE_SORCERER_LIGHT_WEAVER_TRICK_OF_THE_LIGHT">
+		<description>
+			<p>You see normally in darkness, magical or not, within 60 feet.</p>
+			<p><i>Source: Book of Ebon Tides, p. 45</i></p>
+		</description>
+		<sheet>
+			<description>You see normally in magical and nonmagical darkness within 60 ft. [BET]</description>
+		</sheet>
+	</element>
+
+	<element name="Flickering Aura" type="Archetype Feature" source="Book of Ebon Tides" id="ID_BET_ARCHETYPE_FEATURE_SORCERER_LIGHT_WEAVER_FLICKERING_AURA">
+		<description>
+			<p>You are light-shifted or dark-shifted, and can change this after a long rest.</p>
+			<p class="indent">As an action, you emit an aura in a 15-foot-radius sphere: bright light if light-shifted, or nonmagical darkness if dark-shifted. As a bonus action, you can change its radius by 5 feet, between 10 and 30. It dispels light or darkness that it overlaps from spells of your highest available slot’s level or lower.</p>
+			<p><i>Source: Book of Ebon Tides, p. 45</i></p>
+		</description>
+		<sheet action="Action">
+			<description>15-ft.-radius aura of bright light (light-shifted) or darkness (dark-shifted). Bonus action: change it by 5 ft. (10–30 ft.). Dispels light or darkness of your highest available slot’s level or lower. [BET]</description>
+		</sheet>
+	</element>
+
+	<element name="Refraction Shield" type="Archetype Feature" source="Book of Ebon Tides" id="ID_BET_ARCHETYPE_FEATURE_SORCERER_LIGHT_WEAVER_REFRACTION_SHIELD">
+		<description>
+			<p>As a bonus action, you spend 3 sorcery points for a shield of light that lasts 10 minutes or until you fall unconscious. When a creature within 5 feet hits you with a melee attack, it takes 2d8 radiant damage if you are light-shifted, or 2d8 necrotic damage if dark-shifted.</p>
+			<p><i>Source: Book of Ebon Tides, p. 45</i></p>
+		</description>
+		<sheet action="Bonus Action" usage="3 Sorcery Points">
+			<description>For 10 minutes, a creature within 5 ft. that hits you in melee takes 2d8 radiant (light-shifted) or necrotic (dark-shifted) damage. [BET]</description>
+		</sheet>
+	</element>
+
+	<element name="Aura Magnification" type="Archetype Feature" source="Book of Ebon Tides" id="ID_BET_ARCHETYPE_FEATURE_SORCERER_LIGHT_WEAVER_AURA_MAGNIFICATION">
+		<description>
+			<p>Your Flickering Aura is sunlight if you are light-shifted, or magical darkness if dark-shifted.</p>
+			<p><i>Source: Book of Ebon Tides, p. 45</i></p>
+		</description>
+		<sheet>
+			<description>Your Flickering Aura is sunlight or magical darkness. [BET]</description>
+		</sheet>
+	</element>
+
+	<element name="Spell Blind" type="Archetype Feature" source="Book of Ebon Tides" id="ID_BET_ARCHETYPE_FEATURE_SORCERER_LIGHT_WEAVER_SPELL_BLIND">
+		<description>
+			<p>As an action, you spend 5 sorcery points to empower your Flickering Aura for 1 minute or until your concentration ends. Each hostile creature that starts its turn within 60 feet of you must succeed on a Constitution save or be blinded until then.</p>
+			<p><i>Source: Book of Ebon Tides, p. 45</i></p>
+		</description>
+		<sheet action="Action" usage="5 Sorcery Points">
+			<description>Concentration, 1 minute: hostile creatures that start their turn within 60 ft. make a Constitution save or are blinded until it ends. [BET]</description>
+		</sheet>
+	</element>
+</elements>

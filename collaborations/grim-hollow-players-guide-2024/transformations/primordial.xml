@@ -1,0 +1,324 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Primordial Transformation</name>
+		<description>Personal-use Aurora content for Grim Hollow: The Player’s Guide (2024 Rules). Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Primordial Form" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_PRIMORDIAL_PRIMORDIAL_FORM">
+		<supports>GHPG24 Primordial Granted Boon</supports>
+		<description>
+			<p>You are also an Elemental. Your Constitution increases by 1, to a maximum of 20.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 163</i></p>
+		</description>
+		<sheet>
+			<description>You are also an Elemental. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<stat name="constitution" value="1" />
+		</rules>
+	</element>
+
+	<element name="Elemental Affinity" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_PRIMORDIAL_ELEMENTAL_AFFINITY">
+		<supports>GHPG24 Primordial Granted Boon</supports>
+		<description>
+			<p>Choose one element:</p>
+			<ul><li><b><i>Air.</i></b> You have Resistance to Lightning damage. Once on each of your turns, you can make an attack with a Ranged weapon or ranged spell with Advantage, if there is air around you.</li><li><b><i>Earth.</i></b> You have Resistance to Bludgeoning damage. When you gain Temporary Hit Points, you gain more equal to your Proficiency Bonus.</li><li><b><i>Fire.</i></b> You have Resistance to Fire damage, and add your Constitution modifier when you deal Fire damage.</li><li><b><i>Water.</i></b> You have Resistance to Cold damage. When a creature within 30 feet regains Hit Points, you can take a Reaction to restore 1d6 more.</li></ul>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 163</i></p>
+		</description>
+		<rules>
+			<select type="Racial Trait" name="Elemental Affinity" supports="GHPG24 Elemental Affinity" />
+		</rules>
+	</element>
+
+	<element name="Planar Binding (Flaw)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_PRIMORDIAL_PLANAR_BINDING_FLAW">
+		<supports>GHPG24 Primordial Flaw</supports>
+		<description>
+			<p>You have Disadvantage on Death Saving Throws.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 163</i></p>
+		</description>
+		<sheet>
+			<description>You have Disadvantage on Death Saving Throws. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Stage 1" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_PRIMORDIAL_STAGE_1">
+		<supports>GHPG24 Primordial Stage</supports>
+		<description>
+			<p>Primordial, Stage 1.</p>
+			<div element="ID_GHPG24_TRANSFORMATION_PRIMORDIAL_PRIMORDIAL_FORM" />
+			<div element="ID_GHPG24_TRANSFORMATION_PRIMORDIAL_ELEMENTAL_AFFINITY" />
+			<div element="ID_GHPG24_TRANSFORMATION_PRIMORDIAL_PLANAR_BINDING_FLAW" />
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 163</i></p>
+		</description>
+		<rules>
+			<stat name="transformation:dc" value="8" bonus="base" />
+			<stat name="transformation:dc" value="proficiency" />
+			<stat name="transformation:uses" value="proficiency" bonus="base" />
+			<stat name="transformation:stage" value="1" />
+			<stat name="transformation:dc" value="1" />
+			<stat name="transformation:uses" value="1" />
+			<grant type="Racial Trait" id="ID_GHPG24_TRANSFORMATION_PRIMORDIAL_PRIMORDIAL_FORM" />
+			<grant type="Racial Trait" id="ID_GHPG24_TRANSFORMATION_PRIMORDIAL_ELEMENTAL_AFFINITY" />
+			<grant type="Racial Trait" id="ID_GHPG24_TRANSFORMATION_PRIMORDIAL_PLANAR_BINDING_FLAW" />
+		</rules>
+	</element>
+
+	<element name="Dual Nature" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_PRIMORDIAL_DUAL_NATURE">
+		<supports>GHPG24 Primordial Boon, GHPG24 Primordial Boon 2</supports>
+		<description>
+			<p>You add a second element to your Elemental Affinity.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 163</i></p>
+		</description>
+		<rules>
+			<select type="Racial Trait" name="Elemental Affinity (Dual Nature)" supports="GHPG24 Elemental Affinity" />
+		</rules>
+	</element>
+
+	<element name="Elemental Surge" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_PRIMORDIAL_ELEMENTAL_SURGE">
+		<supports>GHPG24 Primordial Boon, GHPG24 Primordial Boon 2</supports>
+		<description>
+			<p>As a Magic action, you use one of these. Each adds one die per Transformation Stage above 2. You can do this a number of times equal to your Constitution modifier per Long Rest.</p>
+			<ul><li><b><i>Lightning Strike.</i></b> A ranged attack (proficient, Constitution) against a creature within 60 feet: 3d8 plus your Constitution modifier Lightning damage. Then you can use a Bonus Action to attack another creature within 30 feet of the first the same way.</li><li><b><i>Earth Shard.</i></b> A creature within 30 feet makes a Constitution save, taking 3d6 plus your Constitution modifier Bludgeoning damage, or half on a success. You gain Temporary Hit Points equal to half the damage.</li><li><b><i>Flame Wave.</i></b> Each creature in a 15-foot Cone makes a Dexterity save (DC 8 plus your Constitution modifier plus your Transformation Stage) or takes 2d8 plus your Constitution modifier Fire damage.</li><li><b><i>Aquatic Rejuvenation.</i></b> A creature you can see within 60 feet regains 2d8 plus your Constitution modifier Hit Points.</li></ul>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 163</i></p>
+		</description>
+		<sheet action="Action" usage="{{constitution:modifier}}/Long Rest">
+			<description>Lightning Strike (60 ft., 3d8 + {{constitution:modifier}}), Earth Shard (30 ft., Con save, 3d6 + {{constitution:modifier}}), Flame Wave (15-ft. Cone, Dex save, 2d8 + {{constitution:modifier}}), or Aquatic Rejuvenation (60 ft., 2d8 + {{constitution:modifier}} HP). +1 die per stage above 2. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Roiling Elements (Flaw)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_PRIMORDIAL_ROILING_ELEMENTS_FLAW">
+		<supports>GHPG24 Primordial Flaw</supports>
+		<description>
+			<p>You can keep your old appearance, but stress can reveal you: becoming Bloodied, falling Unconscious, meeting Elementals or their powers, being Charmed or Frightened, or using your Primordial powers. The GM can then call for a Constitution save (DC 13 at Stage 2, 16 at Stage 3, 20 at Stage 4). On a failure, you have Disadvantage on all D20 Tests for 1 minute.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 163</i></p>
+		</description>
+		<sheet>
+			<description>You can keep your old appearance, but stress can reveal you: becoming Bloodied, falling Unconscious, meeting Elementals or their powers, being Charmed or Frightened, or using your Primordial powers. The GM can then call for a Constitution save (DC 13 at Stage 2, 16 at Stage 3, 20 at Stage 4). On a failure, you have Disadvantage on all D20 Tests for 1 minute. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Stage 2" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_PRIMORDIAL_STAGE_2">
+		<supports>GHPG24 Primordial Stage</supports>
+		<description>
+			<p>Primordial, Stage 2. You also have everything from the stages before it.</p>
+			<div element="ID_GHPG24_TRANSFORMATION_PRIMORDIAL_ROILING_ELEMENTS_FLAW" />
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 163</i></p>
+		</description>
+		<rules>
+			<grant type="Racial Trait" id="ID_GHPG24_TRANSFORMATION_PRIMORDIAL_STAGE_1" />
+			<stat name="transformation:stage" value="1" />
+			<stat name="transformation:dc" value="1" />
+			<stat name="transformation:uses" value="1" />
+			<grant type="Racial Trait" id="ID_GHPG24_TRANSFORMATION_PRIMORDIAL_ROILING_ELEMENTS_FLAW" />
+			<select type="Racial Trait" name="Stage 2 Boon (Primordial)" supports="GHPG24 Primordial Boon 2" />
+		</rules>
+	</element>
+
+	<element name="Aura of Awakening" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_PRIMORDIAL_AURA_OF_AWAKENING">
+		<supports>GHPG24 Primordial Boon, GHPG24 Primordial Boon 3</supports>
+		<description>
+			<p>Choose one aura, which you can change after a Long Rest:</p>
+			<ul><li><b><i>Light as Air.</i></b> When you or an ally you can see within 30 feet makes a Dexterity save, it adds your Constitution modifier.</li><li><b><i>Forged in Fire.</i></b> When an ally within 10 feet deals melee damage, you can take a Reaction to make it Fire and add 2d6.</li><li><b><i>Heart of Stone.</i></b> You can take Disadvantage on Initiative to take a Reaction: you and creatures of your choice within 30 feet gain 1d10 plus your Constitution modifier Temporary Hit Points. While they have them, they can’t be knocked Prone, except by falling Unconscious.</li><li><b><i>Fluid Movement.</i></b> When an ally within 30 feet moves or tries to escape a Grapple, you can take a Reaction. Until the end of its turn, its Speed increases by 10 feet, its movement provokes no Opportunity Attacks, and it has Advantage to escape.</li></ul>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 164</i></p>
+		</description>
+		<sheet>
+			<description>Choose Light as Air, Forged in Fire, Heart of Stone, or Fluid Movement after a Long Rest. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<select type="List" name="Aura of Awakening">
+				<item id="1">Light as Air</item>
+				<item id="2">Forged in Fire</item>
+				<item id="3">Heart of Stone</item>
+				<item id="4">Fluid Movement</item>
+			</select>
+		</rules>
+	</element>
+
+	<element name="Primeval Body" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_PRIMORDIAL_PRIMEVAL_BODY">
+		<supports>GHPG24 Primordial Boon, GHPG24 Primordial Boon 3</supports>
+		<description>
+			<p>You don’t sleep, breathe, eat, or age. You gain Resistance to Bludgeoning, Cold, Fire, or Lightning damage, or Immunity if you already have Resistance to it.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 164</i></p>
+		</description>
+		<sheet>
+			<description>You don’t sleep, breathe, eat, or age. If you already had the chosen Resistance, you have Immunity. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<select type="Condition" name="Primeval Body" supports="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_BLUDGEONING|ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_COLD|ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_FIRE|ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_LIGHTNING" />
+		</rules>
+	</element>
+
+	<element name="Master of Many" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_PRIMORDIAL_MASTER_OF_MANY">
+		<supports>GHPG24 Primordial Boon, GHPG24 Primordial Boon 3</supports>
+		<requirements>ID_GHPG24_TRANSFORMATION_PRIMORDIAL_DUAL_NATURE</requirements>
+		<description>
+			<p><b><i>Prerequisite.</i></b> Dual Nature</p>
+			<p class="indent">You add a third element to your Elemental Affinity.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 164</i></p>
+		</description>
+		<rules>
+			<select type="Racial Trait" name="Elemental Affinity (Master of Many)" supports="GHPG24 Elemental Affinity" />
+		</rules>
+	</element>
+
+	<element name="Elemental Imbalance (Flaw)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_PRIMORDIAL_ELEMENTAL_IMBALANCE_FLAW">
+		<supports>GHPG24 Primordial Flaw</supports>
+		<description>
+			<p>When you take Acid, Cold, Fire, Lightning, or Thunder damage, roll 1d6. On a 1, you have Vulnerability to that damage, even if you had Resistance or Immunity, and creatures within 5 feet take the original amount, or half with a DC 15 Constitution save.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 164</i></p>
+		</description>
+		<sheet>
+			<description>When you take Acid, Cold, Fire, Lightning, or Thunder damage, roll 1d6. On a 1, you have Vulnerability to that damage, even if you had Resistance or Immunity, and creatures within 5 feet take the original amount, or half with a DC 15 Constitution save. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Stage 3" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_PRIMORDIAL_STAGE_3">
+		<supports>GHPG24 Primordial Stage</supports>
+		<description>
+			<p>Primordial, Stage 3. You also have everything from the stages before it.</p>
+			<div element="ID_GHPG24_TRANSFORMATION_PRIMORDIAL_ELEMENTAL_IMBALANCE_FLAW" />
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 164</i></p>
+		</description>
+		<rules>
+			<grant type="Racial Trait" id="ID_GHPG24_TRANSFORMATION_PRIMORDIAL_STAGE_2" />
+			<stat name="transformation:stage" value="1" />
+			<stat name="transformation:dc" value="1" />
+			<stat name="transformation:uses" value="1" />
+			<grant type="Racial Trait" id="ID_GHPG24_TRANSFORMATION_PRIMORDIAL_ELEMENTAL_IMBALANCE_FLAW" />
+			<select type="Racial Trait" name="Stage 3 Boon (Primordial)" supports="GHPG24 Primordial Boon 3" />
+		</rules>
+	</element>
+
+	<element name="Primordial Aura" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_PRIMORDIAL_PRIMORDIAL_AURA">
+		<supports>GHPG24 Primordial Boon, GHPG24 Primordial Boon 4</supports>
+		<requirements>ID_GHPG24_TRANSFORMATION_PRIMORDIAL_AURA_OF_AWAKENING</requirements>
+		<description>
+			<p><b><i>Prerequisite.</i></b> Aura of Awakening</p>
+			<p class="indent">Creatures of your choice within 15 feet have Resistance to Bludgeoning, Cold, Fire, or Lightning damage, or Immunity if they already have Resistance. You choose the type after a Short or Long Rest, and can change it as a Bonus Action.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 165</i></p>
+		</description>
+		<sheet action="Bonus Action">
+			<description>Change the type: creatures of your choice within 15 ft. have Resistance to Bludgeoning, Cold, Fire, or Lightning (Immunity if already resistant). [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Elemental Mastery" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_PRIMORDIAL_ELEMENTAL_MASTERY">
+		<supports>GHPG24 Primordial Boon, GHPG24 Primordial Boon 4</supports>
+		<requirements>ID_GHPG24_TRANSFORMATION_PRIMORDIAL_MASTER_OF_MANY</requirements>
+		<description>
+			<p><b><i>Prerequisite.</i></b> Master of Many</p>
+			<p class="indent">You add the last element to your Elemental Affinity. When a creature hits you with a melee attack, you can take a Reaction to force a Dexterity save. It takes 6d6 Bludgeoning, Cold, Fire, or Lightning damage, or half on a success. The book names no DC. You can do this a number of times equal to your Constitution modifier per Long Rest. Until the end of your next turn:</p>
+			<ul><li><b><i>Air.</i></b> Your ranged attacks have Advantage.</li><li><b><i>Earth.</i></b> You gain 20 Temporary Hit Points at the start of your turn.</li><li><b><i>Fire.</i></b> At the start of your turn, creatures of your choice within 5 feet take 2d6 Fire damage.</li><li><b><i>Water.</i></b> A creature you can see within 60 feet that regains Hit Points from Hit Dice or magic regains 20 more.</li></ul>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 165</i></p>
+		</description>
+		<sheet action="Reaction" usage="{{constitution:modifier}}/Long Rest">
+			<description>When hit in melee: Dex save, 6d6 Bludgeoning, Cold, Fire, or Lightning, half on a success. Your elements surge until the end of your next turn. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<select type="Racial Trait" name="Elemental Affinity (Elemental Mastery)" supports="GHPG24 Elemental Affinity" />
+		</rules>
+	</element>
+
+	<element name="Primordial Chaos (Flaw)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_PRIMORDIAL_PRIMORDIAL_CHAOS_FLAW">
+		<supports>GHPG24 Primordial Flaw</supports>
+		<description>
+			<p>When you roll a 1 on a save against a spell, you take 8d6 Force damage, ignoring Resistance and Immunity, on top of the spell’s effect.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 165</i></p>
+		</description>
+		<sheet>
+			<description>When you roll a 1 on a save against a spell, you take 8d6 Force damage, ignoring Resistance and Immunity, on top of the spell’s effect. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Stage 4" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_PRIMORDIAL_STAGE_4">
+		<supports>GHPG24 Primordial Stage</supports>
+		<description>
+			<p>Primordial, Stage 4. You also have everything from the stages before it.</p>
+			<div element="ID_GHPG24_TRANSFORMATION_PRIMORDIAL_PRIMORDIAL_CHAOS_FLAW" />
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 165</i></p>
+		</description>
+		<rules>
+			<grant type="Racial Trait" id="ID_GHPG24_TRANSFORMATION_PRIMORDIAL_STAGE_3" />
+			<stat name="transformation:stage" value="1" />
+			<stat name="transformation:dc" value="1" />
+			<stat name="transformation:uses" value="1" />
+			<grant type="Racial Trait" id="ID_GHPG24_TRANSFORMATION_PRIMORDIAL_PRIMORDIAL_CHAOS_FLAW" />
+			<select type="Racial Trait" name="Stage 4 Boon (Primordial)" supports="GHPG24 Primordial Boon 4" />
+		</rules>
+	</element>
+
+	<element name="Primordial Transformation" type="Item" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ITEM_PRIMORDIAL_TRANSFORMATION">
+		<description>
+			<p><i>Equip this item to become one, and choose your stage. It stays hidden from the inventory on the character sheet.</i></p>
+			<p class="indent">Your GM decides when a transformation starts and when you reach a new stage, tied to an event in the story. As a guide: Stage 1 at character levels 1–4, Stage 2 at 5–10, Stage 3 at 11–16, and Stage 4 at 17–20.</p>
+			<table><thead><tr><td>Stage</td><td>Boons</td><td>Flaw</td></tr></thead><tr><td>1</td><td>Primordial Form, Elemental Affinity</td><td>Planar Binding</td></tr><tr><td>2</td><td>choose 1 of Dual Nature, Elemental Surge</td><td>Roiling Elements</td></tr><tr><td>3</td><td>choose 1 of Aura of Awakening, Primeval Body, Master of Many</td><td>Elemental Imbalance</td></tr><tr><td>4</td><td>choose 1 of Primordial Aura, Elemental Mastery</td><td>Primordial Chaos</td></tr></table>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 163</i></p>
+		</description>
+		<setters>
+			<set name="keywords">Grim Hollow, transformation, primordial</set>
+			<set name="category">Additional Feature</set>
+			<set name="slot">misc</set>
+			<set name="inventory-hidden">true</set>
+		</setters>
+		<rules>
+			<select type="Racial Trait" name="Transformation Stage (Primordial)" supports="GHPG24 Primordial Stage" />
+		</rules>
+	</element>
+
+	<element name="Elemental Affinity: Air" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_PRIMORDIAL_AFFINITY_AIR">
+		<supports>GHPG24 Elemental Affinity</supports>
+		<description>
+			<p>You have Resistance to Lightning damage. Once on each of your turns, you can make an attack with a Ranged weapon or ranged spell with Advantage, if there is air around you.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 163</i></p>
+		</description>
+		<sheet>
+			<description>Once per turn, Advantage on a ranged weapon or spell attack. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_LIGHTNING" />
+		</rules>
+	</element>
+
+	<element name="Elemental Affinity: Earth" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_PRIMORDIAL_AFFINITY_EARTH">
+		<supports>GHPG24 Elemental Affinity</supports>
+		<description>
+			<p>You have Resistance to Bludgeoning damage. When you gain Temporary Hit Points, you gain more equal to your Proficiency Bonus.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 163</i></p>
+		</description>
+		<sheet>
+			<description>+{{proficiency}} whenever you gain Temporary HP. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_BLUDGEONING" />
+		</rules>
+	</element>
+
+	<element name="Elemental Affinity: Fire" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_PRIMORDIAL_AFFINITY_FIRE">
+		<supports>GHPG24 Elemental Affinity</supports>
+		<description>
+			<p>You have Resistance to Fire damage, and add your Constitution modifier when you deal Fire damage.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 163</i></p>
+		</description>
+		<sheet>
+			<description>+{{constitution:modifier}} to your Fire damage. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_FIRE" />
+		</rules>
+	</element>
+
+	<element name="Elemental Affinity: Water" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_PRIMORDIAL_AFFINITY_WATER">
+		<supports>GHPG24 Elemental Affinity</supports>
+		<description>
+			<p>You have Resistance to Cold damage. When a creature within 30 feet regains Hit Points, you can take a Reaction to restore 1d6 more.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 163</i></p>
+		</description>
+		<sheet action="Reaction">
+			<description>A creature within 30 ft. that regains HP regains 1d6 more. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_COLD" />
+		</rules>
+	</element>
+</elements>

@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Feats</name>
+		<description>Personal-use Aurora content for Tal’Dorei Campaign Setting Reborn. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Cruel" type="Feat" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_FEAT_CRUEL">
+		<description>
+			<p>You gain a number of cruelty dice (d6s) equal to your proficiency bonus, and regain them all when you finish a long rest. You can roll one per turn, spending it:</p>
+			<ul><li>When you deal damage to a creature, to deal that much extra damage.</li><li>When you score a critical hit, to gain that many temporary hit points.</li><li>When you make a Charisma (Intimidation) check, to add it to the check.</li></ul>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 190</i></p>
+		</description>
+		<sheet usage="{{proficiency}}/Long Rest">
+			<description>Once per turn, spend a d6: add it to damage you deal, to an Intimidation check, or gain it as temporary HP when you crit. [TCSR]</description>
+		</sheet>
+	</element>
+
+	<element name="Flash Recall" type="Feat" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_FEAT_FLASH_RECALL">
+		<prerequisite>Spellcasting feature from a class that prepares spells</prerequisite>
+		<description>
+			<p>As a bonus action, you prepare a spell of 1st level or higher from your spellbook (wizards) or your class list, of a level you have slots for. It replaces a prepared spell of equal or higher level. You can’t use this again until you finish a short or long rest.</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 190</i></p>
+		</description>
+		<sheet action="Bonus Action" usage="1/Short Rest">
+			<description>Swap a prepared spell for an unprepared one of equal or lower level. [TCSR]</description>
+		</sheet>
+	</element>
+
+	<element name="Mystic Conflux" type="Feat" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_FEAT_MYSTIC_CONFLUX">
+		<description>
+			<p>You can attune to up to four magic items at once. You can also cast <i>identify</i> without a spell slot or material components, once per long rest.</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 190</i></p>
+			<div class="reference"><div element="ID_PHB_SPELL_IDENTIFY" /></div>
+		</description>
+		<sheet usage="1/Long Rest">
+			<description>Cast identify without a slot or material components. You can attune to four magic items. [TCSR]</description>
+		</sheet>
+		<rules>
+			<stat name="attunement:max" value="1" />
+			<grant type="Spell" id="ID_PHB_SPELL_IDENTIFY" />
+		</rules>
+	</element>
+
+	<element name="Remarkable Recovery" type="Feat" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_FEAT_REMARKABLE_RECOVERY">
+		<description>
+			<p><b><i>Ability Score Increase.</i></b> Your Constitution increases by 1, to a maximum of 20.</p>
+			<p class="indent">When you are stabilized while dying, you regain hit points equal to your Constitution modifier (minimum 1). When a spell, potion, or class feature restores hit points to you, you regain extra hit points equal to your Constitution modifier (minimum 1).</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 190</i></p>
+		</description>
+		<sheet>
+			<description>Regain {{constitution:modifier}} HP when stabilized, and {{constitution:modifier}} extra HP from spells, potions, and class features (min. 1). [TCSR]</description>
+		</sheet>
+		<rules>
+			<stat name="constitution" value="1" />
+		</rules>
+	</element>
+
+	<element name="Spelldriver" type="Feat" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_FEAT_SPELLDRIVER">
+		<requirements>[character:11]</requirements>
+		<prerequisite>Character level 11 or higher; Spellcasting or Pact Magic feature</prerequisite>
+		<description>
+			<p>When you cast a spell of 1st level or higher as a bonus action, you can also use your action to cast another spell of 1st level or higher. If you cast two or more spells in a turn, only one can be 3rd level or higher.</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 190</i></p>
+		</description>
+		<sheet>
+			<description>After a bonus action spell of 1st level or higher, you can cast another as an action. Only one spell in a turn can be 3rd level or higher. [TCSR]</description>
+		</sheet>
+	</element>
+
+	<element name="Thrown Arms Master" type="Feat" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_FEAT_THROWN_ARMS_MASTER">
+		<description>
+			<p><b><i>Ability Score Increase.</i></b> Your Strength or Dexterity increases by 1, to a maximum of 20.</p>
+			<ul><li>Simple and martial melee weapons without the thrown property have it for you: range 20/60 feet for one-handed weapons, 15/30 for two-handed.</li><li>Weapons that already have it gain 20 feet of normal range and 40 feet of long range.</li><li>When you miss with a thrown light weapon, it returns to your hand at the end of your turn unless something stops it. You can catch and stow as many as you threw.</li></ul>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 191</i></p>
+		</description>
+		<sheet>
+			<description>Melee weapons gain thrown (20/60 ft., two-handed 15/30 ft.). Weapons that have it gain +20/+40 ft. Light weapons that miss return at the end of your turn. [TCSR]</description>
+		</sheet>
+		<rules>
+			<select type="Ability Score Improvement" name="Thrown Arms Master" supports="ID_PHB_FEAT_ASI_STRENGTH|ID_PHB_FEAT_ASI_DEXTERITY" />
+		</rules>
+	</element>
+
+	<element name="Vital Sacrifice" type="Feat" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_FEAT_VITAL_SACRIFICE">
+		<description>
+			<p>As a bonus action, you can take 1d6 necrotic damage, which can’t be reduced, to gain a blood boon for 1 hour. You can expend it to do one of these:</p>
+			<ul><li>Add 1d6 to an attack roll you make.</li><li>Deal an extra 2d6 necrotic damage when you hit with an attack or spell.</li><li>Reduce a creature’s Strength, Dexterity, or Constitution save that you caused by 1d4.</li></ul>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 191</i></p>
+		</description>
+		<sheet action="Bonus Action">
+			<description>Take 1d6 necrotic damage to gain a blood boon (1 hour). Expend it: +1d6 to an attack roll, +2d6 necrotic on a hit, or −1d4 to a Str, Dex, or Con save you cause. [TCSR]</description>
+		</sheet>
+	</element>
+</elements>

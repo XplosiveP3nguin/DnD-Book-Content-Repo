@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Ratatosk</name>
+		<description>Personal-use Aurora content for Book of Ebon Tides. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Grounded Celestial" type="Racial Trait" source="Book of Ebon Tides" id="ID_BET_RACIAL_TRAIT_RATATOSK_GROUNDED_CELESTIAL">
+		<description>
+			<p>You are humanoid, but effects that target celestials affect you too.</p>
+			<p><i>Source: Book of Ebon Tides, p. 34</i></p>
+		</description>
+		<sheet>
+			<description>Effects that target celestials also affect you. [BET]</description>
+		</sheet>
+	</element>
+
+	<element name="Sharp Tusks" type="Racial Trait" source="Book of Ebon Tides" id="ID_BET_RACIAL_TRAIT_RATATOSK_SHARP_TUSKS">
+		<description>
+			<p>Your tusks are natural weapons for unarmed strikes, dealing 1 piercing damage plus 1d4 psychic damage.</p>
+			<p><i>Source: Book of Ebon Tides, p. 34</i></p>
+		</description>
+		<sheet>
+			<description>Unarmed strike: 1 piercing damage plus 1d4 psychic damage. [BET]</description>
+		</sheet>
+	</element>
+
+	<element name="Telepathic" type="Racial Trait" source="Book of Ebon Tides" id="ID_BET_RACIAL_TRAIT_RATATOSK_TELEPATHIC">
+		<description>
+			<p>You can speak telepathically to a creature you can see within 10 feet per level you have. It needs to understand a language, but not one you share.</p>
+			<p><i>Source: Book of Ebon Tides, p. 34</i></p>
+		</description>
+		<sheet>
+			<description>Telepathy with a creature you can see within 10 ft. per level. [BET]</description>
+		</sheet>
+	</element>
+
+	<element name="Ratatosk" type="Race" source="Book of Ebon Tides" id="ID_BET_RACE_RATATOSK">
+		<description>
+			<p class="flavor">You are a squirrel-sized gossip of the World Tree, and nobody’s secrets are safe.</p>
+			<p class="indent"><b><i>Ability Score Increase.</i></b> +2 Dexterity, and your Strength decreases by 2.</p>
+			<p class="indent"><b><i>Age.</i></b> Adult at 10, living up to 180 years.</p>
+			<p class="indent"><b><i>Speed.</i></b> 25 feet, and a climb speed of 10 feet.</p>
+			<p class="indent"><b><i>Darkvision.</i></b> 60 feet.</p>
+			<p class="indent"><b><i>Languages.</i></b> You understand, read, and write Celestial and Common, but you speak by telepathy.</p>
+			<p class="indent"><b><i>Subrace.</i></b> Ekorre or Tradvakt, which sets your size.</p>
+			<div element="ID_BET_RACIAL_TRAIT_RATATOSK_GROUNDED_CELESTIAL" />
+			<div element="ID_BET_RACIAL_TRAIT_RATATOSK_SHARP_TUSKS" />
+			<div element="ID_BET_RACIAL_TRAIT_RATATOSK_TELEPATHIC" />
+			<p><i>Source: Book of Ebon Tides, p. 33</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="dexterity" value="2" requirements="!(ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI||ID_INTERNAL_GRANTS_BACKGROUND_ASI)" />
+			<stat name="strength" value="-2" requirements="!(ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI||ID_INTERNAL_GRANTS_BACKGROUND_ASI)" />
+			<select type="Ability Score Improvement" name="Custom Ability Score Improvement +2 (Ratatosk)" supports="Custom Ability Score Increase 2" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI,!ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<stat name="innate speed" value="25" bonus="base" />
+			<grant type="Vision" id="ID_VISION_DARKVISION" />
+			<stat name="innate speed:climb" value="10" bonus="base" />
+			<grant type="Language" id="ID_LANGUAGE_CELESTIAL" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<grant type="Language" id="ID_LANGUAGE_COMMON" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<select type="Language" name="Customized Language (Ratatosk)" supports="Custom Race Language" number="2" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<grant type="Racial Trait" id="ID_BET_RACIAL_TRAIT_RATATOSK_GROUNDED_CELESTIAL" />
+			<grant type="Racial Trait" id="ID_BET_RACIAL_TRAIT_RATATOSK_SHARP_TUSKS" />
+			<grant type="Racial Trait" id="ID_BET_RACIAL_TRAIT_RATATOSK_TELEPATHIC" />
+			<select type="Sub Race" name="Ratatosk Subrace" supports="Ratatosk" />
+		</rules>
+	</element>
+
+	<element name="Blessing of Yggdrasil" type="Racial Trait" source="Book of Ebon Tides" id="ID_BET_RACIAL_TRAIT_EKORRE_BLESSING_OF_YGGDRASIL">
+		<description>
+			<p>You know <i>message</i> and <i>vicious mockery</i>. At 5th level, you can cast <i>mirror image</i> once per long rest. Charisma is your spellcasting ability for them.</p>
+			<p><i>Source: Book of Ebon Tides, p. 34</i></p>
+			<div class="reference"><div element="ID_PHB_SPELL_MESSAGE" /><div element="ID_PHB_SPELL_VICIOUS_MOCKERY" /><div element="ID_PHB_SPELL_MIRROR_IMAGE" /></div>
+		</description>
+		<sheet>
+			<description level="1">Charisma is your spellcasting ability for Message and Vicious Mockery. [BET]</description>
+			<description level="5">Cast Mirror Image once per long rest. Charisma is your spellcasting ability for it, Message, and Vicious Mockery. [BET]</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_PHB_SPELL_MESSAGE" />
+			<grant type="Spell" id="ID_PHB_SPELL_VICIOUS_MOCKERY" />
+			<grant type="Spell" id="ID_PHB_SPELL_MIRROR_IMAGE" level="5" />
+		</rules>
+	</element>
+
+	<element name="Diminutive Weapons" type="Racial Trait" source="Book of Ebon Tides" id="ID_BET_RACIAL_TRAIT_EKORRE_DIMINUTIVE_WEAPONS">
+		<description>
+			<p>You wield light and finesse weapons normally. Other weapons count as two-handed and have disadvantage on attack rolls, and you can’t use heavy ones. Weapons made for Tiny creatures work normally.</p>
+			<p><i>Source: Book of Ebon Tides, p. 35</i></p>
+		</description>
+		<sheet>
+			<description>Weapons that aren’t light or finesse need two hands and have disadvantage. You can’t use heavy weapons. [BET]</description>
+		</sheet>
+	</element>
+
+	<element name="Ekorre" type="Sub Race" source="Book of Ebon Tides" id="ID_BET_SUB_RACE_EKORRE">
+		<supports>Ratatosk</supports>
+		<description>
+			<p>The clever tusks carry news, and plenty of rumor, across the planes.</p>
+			<p class="indent"><b><i>Ability Score Increase.</i></b> +1 Intelligence or Charisma.</p>
+			<p class="indent"><b><i>Size.</i></b> About 1½ feet tall. You are Tiny.</p>
+			<div element="ID_BET_RACIAL_TRAIT_EKORRE_BLESSING_OF_YGGDRASIL" />
+			<div element="ID_BET_RACIAL_TRAIT_EKORRE_DIMINUTIVE_WEAPONS" />
+			<p><i>Source: Book of Ebon Tides, p. 34</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Increase (Ekorre)" supports="ID_INTERNAL_ASI_INTELLIGENCE|ID_INTERNAL_ASI_CHARISMA" />
+			<grant type="Size" id="ID_SIZE_TINY" />
+			<grant type="Racial Trait" id="ID_BET_RACIAL_TRAIT_EKORRE_BLESSING_OF_YGGDRASIL" />
+			<grant type="Racial Trait" id="ID_BET_RACIAL_TRAIT_EKORRE_DIMINUTIVE_WEAPONS" />
+		</rules>
+	</element>
+
+	<element name="War Chatter" type="Racial Trait" source="Book of Ebon Tides" id="ID_BET_RACIAL_TRAIT_TRADVAKT_WAR_CHATTER">
+		<description>
+			<p>As a bonus action, a non-ratatosk creature within 30 feet that can hear you must succeed on a Charisma save (DC 8 + your proficiency bonus + your Constitution modifier) or have disadvantage on attack rolls until the start of your next turn. You can do this once per short or long rest.</p>
+			<p><i>Source: Book of Ebon Tides, p. 35</i></p>
+		</description>
+		<sheet action="Bonus Action" usage="1/Short Rest">
+			<description>A non-ratatosk within 30 ft. that hears you: DC {{war chatter:dc}} Charisma save or disadvantage on attack rolls until your next turn. [BET]</description>
+		</sheet>
+		<rules>
+			<stat name="war chatter:dc" value="8" bonus="base" />
+			<stat name="war chatter:dc" value="proficiency" bonus="proficiency" />
+			<stat name="war chatter:dc" value="constitution:modifier" bonus="ability" />
+		</rules>
+	</element>
+
+	<element name="Tradvakt" type="Sub Race" source="Book of Ebon Tides" id="ID_BET_SUB_RACE_TRADVAKT">
+		<supports>Ratatosk</supports>
+		<description>
+			<p>The tree protectors are larger, more orderly, and trained for war from a young age.</p>
+			<p class="indent"><b><i>Ability Score Increase.</i></b> +1 Constitution.</p>
+			<p class="indent"><b><i>Size.</i></b> 2 to 3½ feet tall. You are Small.</p>
+			<div element="ID_BET_RACIAL_TRAIT_TRADVAKT_WAR_CHATTER" />
+			<p><i>Source: Book of Ebon Tides, p. 35</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="constitution" value="1" requirements="!(ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI||ID_INTERNAL_GRANTS_BACKGROUND_ASI)" />
+			<select type="Ability Score Improvement" name="Custom Ability Score Improvement +1 (Tradvakt)" supports="Custom Ability Score Increase 1" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI,!ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<grant type="Size" id="ID_SIZE_SMALL" />
+			<grant type="Racial Trait" id="ID_BET_RACIAL_TRAIT_TRADVAKT_WAR_CHATTER" />
+		</rules>
+	</element>
+</elements>

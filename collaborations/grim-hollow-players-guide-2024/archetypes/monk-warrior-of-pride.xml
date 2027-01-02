@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Warrior of Pride</name>
+		<description>Personal-use Aurora content for Grim Hollow: The Player’s Guide (2024 Rules). Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Warrior of Pride" type="Archetype" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_MONK_WARRIOR_OF_PRIDE">
+		<supports>Monk Subclass</supports>
+		<description>
+			<p class="flavor">You aren’t arrogant. You’re accurate.</p>
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_PRIDE_TALL_TALES" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_PRIDE_ASSERTIVE_ATTACKER" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_PRIDE_BRUISED_EGO" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_PRIDE_IRRATIONAL_RETALIATION" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_PRIDE_REDOUBLED_EFFORTS" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_PRIDE_EVER_PRIDEFUL" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_PRIDE_EGOTISTICAL" />
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 78</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_PRIDE_TALL_TALES" level="3" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_PRIDE_ASSERTIVE_ATTACKER" level="3" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_PRIDE_BRUISED_EGO" level="3" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_PRIDE_IRRATIONAL_RETALIATION" level="6" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_PRIDE_REDOUBLED_EFFORTS" level="6" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_PRIDE_EVER_PRIDEFUL" level="11" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_PRIDE_EGOTISTICAL" level="17" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Tall Tales" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_PRIDE_TALL_TALES">
+		<description>
+			<p>You gain proficiency in Deception, Intimidation, Performance, or Persuasion.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 78</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Proficiency" name="Tall Tales" supports="ID_PROFICIENCY_SKILL_DECEPTION|ID_PROFICIENCY_SKILL_INTIMIDATION|ID_PROFICIENCY_SKILL_PERFORMANCE|ID_PROFICIENCY_SKILL_PERSUASION" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Assertive Attacker" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_PRIDE_ASSERTIVE_ATTACKER">
+		<description>
+			<p>While Bloodied, you add your Wisdom modifier to damage with Unarmed Strikes and Monk weapons.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 78</i></p>
+		</description>
+		<sheet alt="Assertive Attacker">
+			<description>While Bloodied, +{{wisdom:modifier}} damage with Unarmed Strikes and Monk weapons. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 3: Bruised Ego" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_PRIDE_BRUISED_EGO">
+		<description>
+			<p>When you expend a Focus Point, you can gain Temporary Hit Points equal to your Wisdom modifier (minimum of 1), or twice that while Bloodied.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 78</i></p>
+		</description>
+		<sheet alt="Bruised Ego">
+			<description>When you expend a Focus Point, gain {{wisdom:modifier}} (min 1) Temporary HP, doubled while Bloodied. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 6: Irrational Retaliation" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_PRIDE_IRRATIONAL_RETALIATION">
+		<description>
+			<p>When a creature damages you, you can take a Reaction and expend 1 Focus Point to have Advantage on attack rolls against it until the end of your next turn.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 78</i></p>
+		</description>
+		<sheet alt="Irrational Retaliation" action="Reaction" usage="1 Focus Point">
+			<description>When a creature damages you, gain Advantage on attacks against it until the end of your next turn. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 6: Redoubled Efforts" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_PRIDE_REDOUBLED_EFFORTS">
+		<description>
+			<p>When you score a Critical Hit while Bloodied, you roll one more damage die for the attack’s extra damage.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 78</i></p>
+		</description>
+		<sheet alt="Redoubled Efforts">
+			<description>While Bloodied, Critical Hits roll one more damage die. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 11: Ever Prideful" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_PRIDE_EVER_PRIDEFUL">
+		<description>
+			<p>When you drop to 0 Hit Points without dying outright, you can expend 1 Focus Point to enter a trance:</p>
+			<ul><li>You are immune to the Unconscious condition.</li><li>You can’t speak, cast spells, or concentrate.</li><li>A Critical Hit causes 1 Death Saving Throw failure instead of 2.</li></ul>
+			<p class="indent">At the start of each turn at 0 Hit Points, you must expend 1 Focus Point to maintain it, and you make Death Saving Throws as normal.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 78</i></p>
+		</description>
+		<sheet alt="Ever Prideful" usage="1 Focus Point">
+			<description>At 0 HP, stay conscious in a trance. No speech, spells, or Concentration; Death Saves continue, and a Critical Hit causes only 1 failure. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 17: Egotistical" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_PRIDE_EGOTISTICAL">
+		<description>
+			<p>You count as Bloodied whenever your Hit Points are below your maximum.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 78</i></p>
+		</description>
+		<sheet alt="Egotistical">
+			<description>You are Bloodied whenever you are below maximum HP. [GHPG24]</description>
+		</sheet>
+	</element>
+</elements>

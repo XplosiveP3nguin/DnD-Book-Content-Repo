@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Coven Patron</name>
+		<description>Personal-use Aurora content for Grim Hollow: The Player’s Guide (2024 Rules). Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Coven Patron" type="Archetype" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_WARLOCK_COVEN_PATRON">
+		<supports>Warlock Subclass</supports>
+		<description>
+			<p class="flavor">She was so nice about the contract. That should have been the clue.</p>
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_WARLOCK_COVEN_PATRON_COVEN_SPELLS" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_WARLOCK_COVEN_PATRON_HAGS_EYE" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_WARLOCK_COVEN_PATRON_HAGS_GUILE" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_WARLOCK_COVEN_PATRON_HAGS_VISAGE" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_WARLOCK_COVEN_PATRON_HAGS_CRAFT" />
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 98</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_WARLOCK_COVEN_PATRON_COVEN_SPELLS" level="3" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_WARLOCK_COVEN_PATRON_HAGS_EYE" level="3" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_WARLOCK_COVEN_PATRON_HAGS_GUILE" level="6" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_WARLOCK_COVEN_PATRON_HAGS_VISAGE" level="10" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_WARLOCK_COVEN_PATRON_HAGS_CRAFT" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Coven Spells" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_WARLOCK_COVEN_PATRON_COVEN_SPELLS">
+		<description>
+			<p>You always have these spells prepared from the level shown.</p>
+			<table><thead><tr><td>Warlock Level</td><td>Spells</td></tr></thead><tr><td>3</td><td><i>Hold Person, Identify, Locate Object, Ray of Sickness</i></td></tr><tr><td>5</td><td><i>Bestow Curse, Counterspell</i></td></tr><tr><td>7</td><td><i>Phantasmal Killer, Polymorph</i></td></tr><tr><td>9</td><td><i>Divination, Locate Creature</i></td></tr><tr><td>17</td><td><i>Contact Other Plane, Scrying</i></td></tr></table>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 98</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_HOLD_PERSON" /><div element="ID_WOTC_PHB24_SPELL_IDENTIFY" /><div element="ID_WOTC_PHB24_SPELL_LOCATE_OBJECT" /><div element="ID_WOTC_PHB24_SPELL_RAY_OF_SICKNESS" /><div element="ID_WOTC_PHB24_SPELL_BESTOW_CURSE" /><div element="ID_WOTC_PHB24_SPELL_COUNTERSPELL" /><div element="ID_WOTC_PHB24_SPELL_PHANTASMAL_KILLER" /><div element="ID_WOTC_PHB24_SPELL_POLYMORPH" /><div element="ID_WOTC_PHB24_SPELL_DIVINATION" /><div element="ID_WOTC_PHB24_SPELL_LOCATE_CREATURE" /><div element="ID_WOTC_PHB24_SPELL_CONTACT_OTHER_PLANE" /><div element="ID_WOTC_PHB24_SPELL_SCRYING" /></div>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_HOLD_PERSON" level="3" spellcasting="Warlock" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_IDENTIFY" level="3" spellcasting="Warlock" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_LOCATE_OBJECT" level="3" spellcasting="Warlock" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_RAY_OF_SICKNESS" level="3" spellcasting="Warlock" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_BESTOW_CURSE" level="5" spellcasting="Warlock" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_COUNTERSPELL" level="5" spellcasting="Warlock" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_PHANTASMAL_KILLER" level="7" spellcasting="Warlock" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_POLYMORPH" level="7" spellcasting="Warlock" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_DIVINATION" level="9" spellcasting="Warlock" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_LOCATE_CREATURE" level="9" spellcasting="Warlock" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_CONTACT_OTHER_PLANE" level="17" spellcasting="Warlock" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SCRYING" level="17" spellcasting="Warlock" prepared="true" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Hag’s Eye" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_WARLOCK_COVEN_PATRON_HAGS_EYE">
+		<description>
+			<p>You have a Hag’s Eye, an accessory that works as an Arcane Focus for your Warlock spells. Your patron can see through it. While you have it, you can cast <i>Hex</i> without a spell slot a number of times equal to your Charisma modifier (minimum of once) per Long Rest. From Warlock level 10, you can also cast <i>Bestow Curse</i> without a slot once per Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 98</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_HEX" /><div element="ID_WOTC_PHB24_SPELL_BESTOW_CURSE" /></div>
+		</description>
+		<sheet alt="Hag’s Eye" usage="{{hags eye:uses}}/Long Rest">
+			<description level="3">Cast Hex without a slot. [GHPG24]</description>
+			<description level="10">Cast Hex without a slot. Once per Long Rest, also Bestow Curse. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_HEX" spellcasting="Warlock" />
+			<stat name="hags eye:uses" value="charisma:modifier" bonus="base" />
+			<stat name="hags eye:uses" value="1" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Level 6: Hag’s Guile" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_WARLOCK_COVEN_PATRON_HAGS_GUILE">
+		<description>
+			<p>You know <i>Minor Illusion</i>, or another Warlock cantrip if you already know it. When a creature takes a Study action to examine your illusion, you can take a Reaction to give the check Disadvantage. The first time a creature succeeds on such a check against your illusion spell, you can have it take 1d6 Psychic damage plus 1d6 per level of the slot used. You can deal this damage a number of times equal to your Charisma modifier (minimum of once) per Short or Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 98</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_MINOR_ILLUSION" /></div>
+		</description>
+		<sheet alt="Hag’s Guile" action="Reaction" usage="{{hags guile:uses}}/Short Rest">
+			<description>Disadvantage on a Study check against your illusion (any number of times). When someone sees through one: 1d6 + 1d6 per slot level Psychic damage. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_MINOR_ILLUSION" spellcasting="Warlock" />
+			<stat name="hags guile:uses" value="charisma:modifier" bonus="base" />
+			<stat name="hags guile:uses" value="1" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Level 10: Hag’s Visage" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_WARLOCK_COVEN_PATRON_HAGS_VISAGE">
+		<description>
+			<p>As a Magic action, your face becomes your patron’s for 1 minute, or until you dismiss it or are Incapacitated. Once per Long Rest. Each gaze targets a Humanoid within 30 feet that you can see and that can see you, with a Wisdom save against your spell save DC.</p>
+			<ul><li><b><i>Horrifying Gaze.</i></b> Bonus Action. The save has Disadvantage. On a failure, it is Frightened for 1 minute, with a save at the end of each of its turns.</li><li><b><i>Paralyzing Gaze.</i></b> Magic action, on a Frightened target. On a failure, it is Paralyzed. On a success, it takes Necrotic damage equal to your Warlock level, is no longer Frightened, and is safe from your gazes until you finish a Long Rest.</li><li><b><i>Death Gaze.</i></b> Magic action, on a Paralyzed target. The save has Advantage. On a failure, it drops to 0 Hit Points. On a success, it takes Necrotic damage equal to twice your Warlock level, is no longer Paralyzed, and is safe from your gazes until you finish a Long Rest.</li></ul>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 99</i></p>
+		</description>
+		<sheet alt="Hag’s Visage" action="Action" usage="1/Long Rest">
+			<description>For 1 minute, use Horrifying (Bonus Action), Paralyzing, and Death Gaze (Magic actions) on Humanoids within 30 ft. Wis save. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: Hag’s Craft" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_WARLOCK_COVEN_PATRON_HAGS_CRAFT">
+		<description>
+			<p><b><i>Hag’s Cauldron.</i></b> You can expend a spell slot to turn a vessel into a magic cauldron for 10 minutes. During that time, you can take the Magic action to pour out three Common, two Uncommon, or one Rare potion, which last until the end of your next Short or Long Rest. Once per Long Rest.</p>
+			<p class="indent"><b><i>Minor Heartstone.</i></b> After a Long Rest, you can expend a spell slot to imbue a gemstone worth at least 10 GP. For 24 hours, its bearer is immune to the Poisoned condition and can cast <i>Blink</i> once without a spell slot. Then it crumbles.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 99</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_BLINK" /></div>
+		</description>
+		<sheet alt="Hag’s Craft" action="Action" usage="1/Long Rest">
+			<description>Expend a slot: a cauldron pours three Common, two Uncommon, or one Rare potion. After a Long Rest, a slot and a 10 GP gem make a Minor Heartstone for 24 hours. [GHPG24]</description>
+		</sheet>
+	</element>
+</elements>

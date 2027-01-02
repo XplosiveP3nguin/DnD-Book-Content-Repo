@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Game Master’s Tools</name>
+		<description>Dark fantasy rules from Grim Hollow: The Campaign Guide (2025).</description>
+		<update version="0.0.1">
+			<file name="dm-tools.xml" url="https://raw.githubusercontent.com/XplosiveP3nguin/DnD-Build-Content-Repo/master/collaborations/grim-hollow-campaign-guide-2025/dm/dm-tools.xml" />
+		</update>
+	</info>
+
+	<element name="Tougher Monsters" type="Rule" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_RULE_TOUGHER_MONSTERS">
+		<supports>DM Rule, Encounter</supports>
+		<description>
+			<p>To make encounters harder without more damage, give monsters more Hit Points:</p>
+			<ul><li><b>Sturdier:</b> 75% of the maximum their Hit Dice allow, plus the usual Constitution bonus.</li><li><b>Toughest:</b> the full maximum.</li></ul>
+			<p>To go further, add monsters (start with the lowest CR), use higher CRs, or send them in waves.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 285</i></p>
+		</description>
+	</element>
+
+	<element name="Alternative Rest System" type="Rule" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_RULE_ALTERNATIVE_REST_SYSTEM">
+		<supports>DM Rule, Optional Rule</supports>
+		<description>
+			<p>These replace Short and Long Rests. You need at least 1 Hit Point to start any of them.</p>
+			<table><thead><tr><td>Rest</td><td>Length</td><td>Where</td></tr></thead><tr><td>Quick</td><td>1 hour of light activity</td><td>Anywhere</td></tr><tr><td>Short</td><td>8 hours: 6 of sleep, 2 of light activity</td><td>Anywhere you can sleep undisturbed</td></tr><tr><td>Long</td><td>32 hours: two 6-hour sleeps with 16 hours of light activity between</td><td>A safe place with shelter, warmth, food, and water. Needing a watch rules it out</td></tr></table>
+			<p><b>Quick Rest.</b> Spend Hit Dice to regain Hit Points.</p>
+			<p><b>Short Rest.</b> Regain half your Hit Dice (minimum of 1), then spend any. Lose 1 Exhaustion level. Short Rest features recharge. Wait 8 hours before another Short or Long Rest.</p>
+			<p><b>Long Rest.</b> Regain all Hit Points and Hit Dice. A lowered Hit Point maximum or ability score returns to normal. Lose all Exhaustion. Grievous Wounds can be treated. Long Rest features recharge. Wait 16 hours before another Short or Long Rest.</p>
+			<p><b>Interruptions.</b> It is stopped by rolling Initiative, casting a spell other than a cantrip, or taking damage. Leaving safety also stops a Long Rest. A stopped rest gives nothing, except that a Short Rest counts as a Quick Rest after 1 hour, and a Long Rest as a Short Rest after 8 hours with 6 of sleep (once per Long Rest).</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 286</i></p>
+		</description>
+	</element>
+
+	<element name="Grievous Wounds" type="Rule" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_RULE_GRIEVOUS_WOUNDS">
+		<supports>DM Rule, Optional Rule</supports>
+		<description>
+			<p>A character reduced to 0 Hit Points rolls 2d10 and subtracts the number of Grievous Wounds they have. If they already have the result and it isn’t marked †, they take the next lowest one they lack.</p>
+			<table><thead><tr><td>2d10</td><td>Wound</td></tr></thead><tr><td>3 or less</td><td><b>Permanent Wound.</b> † Roll on the Permanent Wounds table.</td></tr><tr><td>4</td><td><b>Festering Wound.</b> You have the Poisoned condition, even if immune, and Disadvantage on Constitution saves meanwhile.</td></tr><tr><td>5</td><td><b>Internal Bleeding.</b> † Your Hit Point maximum is reduced by three times your level.</td></tr><tr><td>6</td><td><b>Wracked with Pain.</b> You have Disadvantage on Dexterity saves.</td></tr><tr><td>7</td><td><b>Concussion.</b> You have the Dazed condition.</td></tr><tr><td>8</td><td><b>Laceration.</b> You have the Bleeding condition.</td></tr><tr><td>9</td><td><b>Deep Wound.</b> † At 0 Hit Points, you start with one failed Death Saving Throw.</td></tr><tr><td>10</td><td><b>Battered.</b> † You gain 1 Exhaustion level.</td></tr><tr><td>11</td><td><b>Injured Wrist.</b> † You can’t hold objects in one hand or take actions that need that arm.</td></tr><tr><td>12</td><td><b>Damaged Eardrum.</b> You have the Deafened condition.</td></tr><tr><td>13</td><td><b>System Shock.</b> You have Disadvantage on Initiative.</td></tr><tr><td>14</td><td><b>Injured Leg.</b> † Your Speed is 10 feet lower (minimum of 5), can’t be increased, and you can’t Dash.</td></tr><tr><td>15</td><td><b>Torn Muscle.</b> † Subtract 1d4 from damage you deal with weapons and Unarmed Strikes. The die grows by a size each time, to 1d12. After that, take Injured Leg instead.</td></tr><tr><td>16</td><td><b>Stymied Recovery.</b> You can spend at most your Constitution modifier (minimum of 1) in Hit Dice per Short or Quick Rest.</td></tr><tr><td>17</td><td><b>Severe Swelling.</b> You have Disadvantage on Performance and Persuasion checks.</td></tr><tr><td>18+</td><td><b>Close Call.</b> † You have 1 Hit Point and the Prone condition instead of 0 Hit Points.</td></tr></table>
+			<p><b>Treatment.</b> After a Long Rest, a Medicine check removes all Grievous Wounds, but not Permanent Wounds. The DC is 10 plus the number of wounds. One use of a Healer’s Kit succeeds automatically.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 288</i></p>
+		</description>
+	</element>
+
+	<element name="Permanent Wounds" type="Rule" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_RULE_PERMANENT_WOUNDS">
+		<supports>DM Rule, Optional Rule</supports>
+		<description>
+			<p><i>Regenerate</i> removes one Permanent Wound. Prosthetics and magic items can offset some. Results marked † can be taken again.</p>
+			<table><thead><tr><td>1d10</td><td>Wound</td></tr></thead><tr><td>1</td><td><b>Fatal Wound.</b> You are dead, but can be raised as normal.</td></tr><tr><td>2</td><td><b>Lost Arm.</b> † You can’t use that arm for a weapon, a shield, or Somatic components.</td></tr><tr><td>3</td><td><b>Lost Leg.</b> † Your Speed is 15 feet lower (minimum of 5), can’t be increased, and you can’t Dash. A second time, lower it by 15 more.</td></tr><tr><td>4</td><td><b>Lost Eye.</b> † You have Disadvantage on Perception and Investigation checks that rely on sight. A second time, you are Blinded.</td></tr><tr><td>5</td><td><b>Dizzy Spells.</b> On odd-numbered rounds, you can take an action or a Bonus Action, but not both, before the start of your next turn.</td></tr><tr><td>6</td><td><b>Scarred Lungs.</b> Your Hit Point maximum is reduced by your level, and by 1 more each level.</td></tr><tr><td>7</td><td><b>Hideous Scar.</b> You have Disadvantage on Performance and Persuasion checks, and Advantage on Intimidation checks.</td></tr><tr><td>8</td><td><b>Adrenaline Rush.</b> While you are Bloodied, Critical Hits against you are normal hits. Otherwise, attack rolls against you are Critical Hits on a 19 or 20.</td></tr><tr><td>9</td><td><b>Hesitant.</b> After a Short or Long Rest, you are Frightened even if you succeed on your first save against it.</td></tr><tr><td>10</td><td><b>Old Pain.</b> When you roll a 1 on a D20 Test, you have the Incapacitated condition until the end of your next turn.</td></tr></table>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 289</i></p>
+		</description>
+	</element>
+
+	<element name="New Conditions" type="Rule" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_RULE_NEW_CONDITIONS">
+		<supports>DM Rule, Optional Rule</supports>
+		<description>
+			<p><b>Bleeding.</b> You can regain Hit Points only by spending Hit Dice or finishing a Long Rest. It ends when you finish a Quick, Short, or Long Rest.</p>
+			<p><b>Corruption.</b> You can’t have Heroic Inspiration or give it to others. It is cumulative: each time you receive it, you gain 1 Corruption level. At level 6, you die or become a creature of the GM’s choice, under the GM’s control. <i>Greater Restoration</i>, <i>Heal</i>, or <i>Wish</i> removes all levels.</p>
+			<p><b>Dazed.</b> You can’t maintain Concentration.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 290</i></p>
+		</description>
+	</element>
+
+	<element name="Mutation Checks" type="Rule" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_RULE_MUTATION_CHECKS">
+		<supports>DM Rule, Hazard, Optional Rule</supports>
+		<description>
+			<p><b>The check.</b> A DC 8 + character level Constitution save. On a failure, the character gains 1 Corruption level and rolls on the Great Beast Mutations table, ignoring a mutation they already have. Mutations last until they have no Corruption levels or finish a Long Rest.</p>
+			<p><b>How often.</b> Near the Great Beast, as often as the start of each round. Farther away, once per scene or encounter.</p>
+			<p><b>Other triggers:</b></p>
+			<ul><li>Failing a save against a powerful creature with transformative magic.</li><li>Losing Concentration on a spell.</li><li>Receiving a condition you already have.</li><li>Breaking a deal with a powerful immortal.</li><li>Traveling from the Material Plane to another plane.</li><li>A devastating event outside combat.</li><li>Succeeding on a Death Saving Throw after two failures.</li></ul>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 291</i></p>
+		</description>
+	</element>
+
+	<element name="Great Beast Mutations" type="Rule" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_RULE_GREAT_BEAST_MUTATIONS">
+		<supports>DM Rule, Hazard, Optional Rule</supports>
+		<description>
+			<p>Roll after a failed Mutation check.</p>
+			<table><thead><tr><td>1d20</td><td>Mutation</td></tr></thead><tr><td>1</td><td>Roll twice, ignoring this result.</td></tr><tr><td>2</td><td><b>Spawning Pit.</b> 1d3 hostile Swarms of Crawling Claws, Insects, or Rats appear within 10 feet of you, and again the first time you are Bloodied after you roll Initiative.</td></tr><tr><td>3</td><td><b>Bloodless.</b> You can’t spend Hit Dice for any reason.</td></tr><tr><td>4</td><td><b>Corporeal Decay.</b> You take 1d8 Necrotic damage per level, and count as Undead as well as your other types.</td></tr><tr><td>5</td><td><b>Lignify.</b> You have Vulnerability to Fire damage, and your Speeds are 5 feet lower per Corruption level.</td></tr><tr><td>6</td><td><b>Scion of the Beast.</b> As a Magic action, you and a creature you can see within 60 feet each make a Mutation check.</td></tr><tr><td>7</td><td><b>Third Eye.</b> You have Advantage on saves to avoid or end the Blinded condition, and Disadvantage on Perception checks.</td></tr><tr><td>8</td><td><b>Extra Digits.</b> You have Advantage on checks to avoid being disarmed, and Disadvantage on Sleight of Hand checks.</td></tr><tr><td>9</td><td><b>Chameleon.</b> You have Advantage on Stealth checks and Disadvantage on Charisma checks.</td></tr><tr><td>10</td><td><b>Oily Skin.</b> You have Advantage on checks to escape a grapple, and Vulnerability to Cold and Fire damage.</td></tr><tr><td>11</td><td><b>Corrosive Blood.</b> The first time you are Bloodied after you roll Initiative, creatures within 5 feet take Acid damage equal to your level.</td></tr><tr><td>12</td><td><b>Sticky Feet.</b> You have a Climb Speed of 15 feet, but your Speed is 10 feet lower.</td></tr><tr><td>13</td><td><b>Luminescent.</b> You shed Dim Light for 30 feet and have Disadvantage on Stealth checks.</td></tr><tr><td>14</td><td><b>Thinning Blood.</b> You have the Bleeding condition.</td></tr><tr><td>15</td><td><b>Stone Shell.</b> You have Resistance to Piercing and Slashing damage, and Vulnerability to Acid and Thunder damage.</td></tr><tr><td>16</td><td><b>Arcane Conduit.</b> Add your Corruption level to your spell save DC and spell attack rolls. Make a Mutation check whenever you cast a spell with a slot.</td></tr><tr><td>17</td><td><b>Malformed Wings.</b> You have a Fly Speed of 20 feet and can’t move any other way.</td></tr><tr><td>18</td><td><b>Blood-Fueled Frenzy.</b> While you are Bloodied, you have Advantage on melee attack rolls, and attack rolls against you have Advantage. On each turn, you must move as close as you can to the nearest Bloodied creature you can see and, if within 5 feet, attack it with the Attack action.</td></tr><tr><td>19</td><td><b>Eldritch Combustion.</b> If you drop to 0 Hit Points, you die at once, and each creature within 20 feet makes a Mutation check.</td></tr><tr><td>20</td><td><b>Permanent Transformation.</b> You gain the Aberrant Horror Transformation, or the next stage of a Transformation you have.</td></tr></table>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 292</i></p>
+		</description>
+	</element>
+
+	<element name="Diseases of Etharis" type="Rule" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_RULE_DISEASES_OF_ETHARIS">
+		<supports>DM Rule, Disease</supports>
+		<description>
+			<table><thead><tr><td>Kind</td><td>Constitution Save</td><td>Cure</td></tr></thead><tr><td>Natural</td><td>DC 10, or higher for harsher ones</td><td>Medicine, or magic such as <i>Lesser Restoration</i></td></tr><tr><td>Magical</td><td>DC 15, sometimes with other effects</td><td>Stronger magic. Its Exhaustion can’t be removed by rest or typical magic</td></tr><tr><td>Curse</td><td>DC 20 for the Weeping Pox</td><td><i>Wish</i>, and even that may fail</td></tr></table>
+			<p><b>Course.</b> An exposed creature makes the save. On a failure, it gains 1 Exhaustion level. Every two days, it repeats the save, with Disadvantage if it didn’t finish a Long Rest in that time. A failure adds another level. A success ends the disease. At 6 levels, it dies.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 292</i></p>
+		</description>
+	</element>
+
+	<element name="Weeping Pox" type="Rule" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_RULE_WEEPING_POX">
+		<supports>DM Rule, Disease, Curse</supports>
+		<description>
+			<p><b>Exposure.</b> A creature makes a DC 20 Constitution save once per day of exposure. On a success, it is safe for 24 hours. On a failure, symptoms begin within 24 hours.</p>
+			<p><b>First 72 hours.</b> Fever, sharpened senses, and overexcitement. It makes a DC 20 Constitution save each day. If any fails, it becomes critical at the end of this time.</p>
+			<p><b>Critical.</b> Delirium, burning fever, great thirst, and weeping lesions. Nearly all die within another 72 hours, though the toughest last almost two weeks. It is a curse disease, so only <i>Wish</i> or similar magic might cure it.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 293</i></p>
+		</description>
+	</element>
+
+	<element name="Legendary Templates" type="Rule" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_RULE_LEGENDARY_TEMPLATES">
+		<supports>DM Rule, Monster, Template</supports>
+		<description>
+			<p>Choose a monster of CR 3 or higher with no Legendary Actions, and add the template that suits it. The monster has 3 Legendary Action uses, expends one right after another creature’s turn, and regains all of them at the start of each of its turns.</p>
+			<p><b>Bruiser</b></p>
+			<ul><li><b>Charge.</b> It moves up to half its Speed straight toward an enemy. If it ends within 5 feet, it can make a weapon attack or Unarmed Strike, which knocks the target Prone on a hit.</li><li><b>Fortify.</b> It has +3 to AC until the end of its next turn. Once per round.</li><li><b>Heal.</b> It regains 1d10 + its CR Hit Points. Once per round.</li></ul>
+			<p><b>Commander</b> (4 uses in its lair)</p>
+			<ul><li><b>Maneuver Ally.</b> Up to three allies it can see within 30 feet, that can see and hear it, can take a Reaction to move up to half their Speed without provoking Opportunity Attacks.</li><li><b>Command Ally.</b> One such ally can take a Reaction to make a weapon attack or Unarmed Strike with Advantage. On a hit, it regains its Reaction.</li><li><b>Summon Allies (Costs 3).</b> 1d4 + 1 Friendly creatures of up to a quarter of its CR (rounded down) appear within 30 feet, if any are at hand. Once per hour.</li></ul>
+			<p><b>Practiced Spellcaster</b></p>
+			<ul><li><b>Cast Cantrip.</b> It casts a cantrip or an at-will spell.</li><li><b>Teleport.</b> It teleports up to 120 feet to a space it can see. Once per round.</li><li><b>Cast a Spell (Costs 3).</b> It casts one of its spells, using a slot as normal.</li></ul>
+			<p><b>Skirmisher</b></p>
+			<ul><li><b>Move.</b> It moves up to its Speed without provoking Opportunity Attacks.</li><li><b>Weapon Attack.</b> It makes a weapon attack or Unarmed Strike.</li><li><b>Calculated Strike (Costs 3).</b> It makes a weapon attack or Unarmed Strike, which is a Critical Hit if it hits.</li></ul>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 294</i></p>
+		</description>
+	</element>
+
+	<element name="Resolve and Beast Dice" type="Rule" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_RULE_RESOLVE_AND_BEAST_DICE">
+		<supports>DM Rule, Optional Rule</supports>
+		<description>
+			<p>The players share a Resolve Pool and the GM has a Beast Pool. Each starts a campaign with 1d6 and holds up to 6d6, and everyone knows both sizes. At the end of a session, a pool that is at least two dice behind gains one.</p>
+			<p><b>Gaining Resolve Dice.</b> True heroism in hard circumstances, self-sacrifice or kindness that lifts the party, or overcoming a horror that added a Beast Die.</p>
+			<p><b>Gaining Beast Dice.</b> Callous, selfish, or evil acts by the characters, such as killing an innocent, or a truly horrific sight or foe. Ordinary fear effects don’t count.</p>
+			<p><b>Resolve abilities</b></p>
+			<table><thead><tr><td>Ability</td><td>Dice</td><td>Effect</td></tr></thead><tr><td>Hasty Recovery</td><td>1</td><td>During a Short Rest, lose 1 Exhaustion level. Once during that rest, you can add the die to a save.</td></tr><tr><td>Inner Strength</td><td>1</td><td>Use the die in place of a Hit Die you would expend.</td></tr><tr><td>Final Push</td><td>2</td><td>Add both to a Death Saving Throw after you roll it.</td></tr><tr><td>I’ve Just the Thing</td><td>Any</td><td>On your turn, you have a nonmagical item worth up to 10 GP per die.</td></tr><tr><td>Blaze of Glory</td><td>6</td><td>On your turn, up to six creatures within 120 feet have Advantage on D20 Tests, Resistance to all damage, and double damage rolls until the end of your next turn.</td></tr></table>
+			<p><b>Beast abilities</b></p>
+			<table><thead><tr><td>Ability</td><td>Dice</td><td>Effect</td></tr></thead><tr><td>Bitter Disposition</td><td>1</td><td>An NPC starts one step less friendly: Friendly to Indifferent, or Indifferent to Hostile.</td></tr><tr><td>Death Rattle</td><td>1</td><td>When a character drops to 0 Hit Points, roll it. On a 5 or 6, they fail a Death Saving Throw.</td></tr><tr><td>Outnumbered</td><td>Any</td><td>At the start of an encounter, add one creature per die, each of a CR up to half the party’s average level, rounded down.</td></tr><tr><td>Affliction</td><td>4</td><td>A character or important NPC gains a Shadowsteel curse, a curse disease, or a Transformation (ask the player first).</td></tr><tr><td>The Beast</td><td>6</td><td>The Great Beast, or another lasting threat to the region, appears near the characters.</td></tr></table>
+			<p><b>Etharis abilities</b> (either pool)</p>
+			<table><thead><tr><td>Ability</td><td>Dice</td><td>Effect</td></tr></thead><tr><td>Minor Fate</td><td>1</td><td>Add it to a D20 Test after the roll but before the result is known.</td></tr><tr><td>Bolster</td><td>2</td><td>Raise a creature’s Hit Point maximum by the total for 8 hours.</td></tr><tr><td>Brutal Strike</td><td>2</td><td>When you hit with an attack roll, the target is Bleeding, Dazed, or Stunned for 1 round.</td></tr><tr><td>Stroke of Luck</td><td>2</td><td>Make a small change to the scene: add a minor item or feature, move an object 5 feet, or shift the weather or light slightly.</td></tr></table>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 295</i></p>
+		</description>
+	</element>
+</elements>

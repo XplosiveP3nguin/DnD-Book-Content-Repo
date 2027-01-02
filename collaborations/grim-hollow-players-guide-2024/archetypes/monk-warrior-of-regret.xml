@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Warrior of Regret</name>
+		<description>Personal-use Aurora content for Grim Hollow: The Player’s Guide (2024 Rules). Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Warrior of Regret" type="Archetype" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_MONK_WARRIOR_OF_REGRET">
+		<supports>Monk Subclass</supports>
+		<description>
+			<p class="flavor">You can’t outrun your past, so you taught it to punch.</p>
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_REGRET_SHADE_OF_REGRET" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_REGRET_THE_ROAD_NOT_TRAVELED" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_REGRET_AID_NOT_GIVEN" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_REGRET_CRUSHING_GUILT" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_REGRET_RELIVE_THE_PAST" />
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 79</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_REGRET_SHADE_OF_REGRET" level="3" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_REGRET_THE_ROAD_NOT_TRAVELED" level="3" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_REGRET_AID_NOT_GIVEN" level="6" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_REGRET_CRUSHING_GUILT" level="11" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_REGRET_RELIVE_THE_PAST" level="17" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Shade of Regret" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_REGRET_SHADE_OF_REGRET">
+		<description>
+			<p>Once per turn on your turn, you can expend 1 Focus Point (no action) to create an intangible shade of yourself within 10 feet. It lasts until the end of your next turn, or until you dismiss it or are Incapacitated.</p>
+			<ul><li><b><i>Shade Strike.</i></b> Your Flurry of Blows attacks can come from the shade. They deal Necrotic or Force damage.</li><li><b><i>Move.</i></b> As a Bonus Action, you move the shade up to 60 feet to a space you can see within 60 feet of you.</li></ul>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 79</i></p>
+		</description>
+		<sheet alt="Shade of Regret" usage="1 Focus Point">
+			<description>Create a shade within 10 ft. until the end of your next turn. Flurry of Blows can come from it (Necrotic or Force). Bonus Action: move it up to 60 ft. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 3: The Road Not Traveled" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_REGRET_THE_ROAD_NOT_TRAVELED">
+		<description>
+			<p>When you take the Dash action, instead of moving, you can teleport yourself or an ally within 60 feet to your shade.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 79</i></p>
+		</description>
+		<sheet alt="The Road Not Traveled">
+			<description>When you Dash, teleport yourself or an ally within 60 ft. to your shade instead. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 6: Aid Not Given" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_REGRET_AID_NOT_GIVEN">
+		<description>
+			<p>As a Bonus Action, you can take the Help action, or touch a creature to restore Hit Points equal to a roll of your Martial Arts die plus your Wisdom modifier. You can do either from the shade’s space.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 79</i></p>
+		</description>
+		<sheet alt="Aid Not Given" action="Bonus Action">
+			<description>Help, or touch to restore Martial Arts die + {{wisdom:modifier}} HP. Works from your shade’s space. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 11: Crushing Guilt" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_REGRET_CRUSHING_GUILT">
+		<description>
+			<p>You can expend 3 Focus Points to release a wave of guilt. Creatures of your choice in a 20-foot Emanation from you or your shade make a Wisdom save against your Focus save DC. On a failure, a creature takes Psychic damage equal to three rolls of your Martial Arts die and falls Prone. On a success, it takes half the damage only.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 79</i></p>
+		</description>
+		<sheet alt="Crushing Guilt" usage="3 Focus Points">
+			<description>20-ft. Emanation from you or your shade: Wis save, three Martial Arts dice of Psychic damage and Prone, or half damage. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 17: Relive the Past" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_REGRET_RELIVE_THE_PAST">
+		<description>
+			<p>Your shade lasts 10 minutes. After Flurry of Blows, it can make one more Unarmed Strike. You can use Stunning Strike through Shade Strike.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 79</i></p>
+		</description>
+		<sheet alt="Relive the Past">
+			<description>The shade lasts 10 minutes, makes one more strike after Flurry of Blows, and can carry Stunning Strike. [GHPG24]</description>
+		</sheet>
+	</element>
+</elements>

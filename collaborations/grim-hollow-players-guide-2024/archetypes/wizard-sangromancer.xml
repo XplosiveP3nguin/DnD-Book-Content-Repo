@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Sangromancer</name>
+		<description>Personal-use Aurora content for Grim Hollow: The Player’s Guide (2024 Rules). Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Sangromancer" type="Archetype" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_WIZARD_SANGROMANCER">
+		<supports>Wizard Subclass</supports>
+		<description>
+			<p class="flavor">Magic runs in your blood. You let it out.</p>
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_WIZARD_SANGROMANCER_SANGROMANCY_SAVANT" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_WIZARD_SANGROMANCER_FULL_BLOODED" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_WIZARD_SANGROMANCER_SANGUINE_VIGOR" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_WIZARD_SANGROMANCER_BLOOD_FOR_BLOOD" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_WIZARD_SANGROMANCER_RED_RENEWAL" />
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 105</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_WIZARD_SANGROMANCER_SANGROMANCY_SAVANT" level="3" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_WIZARD_SANGROMANCER_FULL_BLOODED" level="3" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_WIZARD_SANGROMANCER_SANGUINE_VIGOR" level="6" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_WIZARD_SANGROMANCER_BLOOD_FOR_BLOOD" level="10" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_WIZARD_SANGROMANCER_RED_RENEWAL" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Sangromancy Savant" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_WIZARD_SANGROMANCER_SANGROMANCY_SAVANT">
+		<description>
+			<p>Sangromancy spells count as Wizard spells for you. You add two Sangromancy spells of level 2 or lower to your spellbook for free, and one more each time you gain a new level of spell slots.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 105</i></p>
+		</description>
+		<sheet alt="Sangromancy Savant">
+			<description>Sangromancy spells count as Wizard spells for you. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<select type="Spell" name="Sangromancy Savant" supports="Sangromancy, $(spellcasting:slots)" number="2" spellcasting="Wizard" />
+			<select type="Spell" name="Sangromancy Savant (5)" supports="Sangromancy, $(spellcasting:slots)" level="5" spellcasting="Wizard" />
+			<select type="Spell" name="Sangromancy Savant (7)" supports="Sangromancy, $(spellcasting:slots)" level="7" spellcasting="Wizard" />
+			<select type="Spell" name="Sangromancy Savant (9)" supports="Sangromancy, $(spellcasting:slots)" level="9" spellcasting="Wizard" />
+			<select type="Spell" name="Sangromancy Savant (11)" supports="Sangromancy, $(spellcasting:slots)" level="11" spellcasting="Wizard" />
+			<select type="Spell" name="Sangromancy Savant (13)" supports="Sangromancy, $(spellcasting:slots)" level="13" spellcasting="Wizard" />
+			<select type="Spell" name="Sangromancy Savant (15)" supports="Sangromancy, $(spellcasting:slots)" level="15" spellcasting="Wizard" />
+			<select type="Spell" name="Sangromancy Savant (17)" supports="Sangromancy, $(spellcasting:slots)" level="17" spellcasting="Wizard" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Full-Blooded" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_WIZARD_SANGROMANCER_FULL_BLOODED">
+		<description>
+			<p>You have a pool of Sangromancy Dice, d12s numbering 1 plus your Wizard level. You can expend them instead of Hit Dice when you cast Sangromancy spells. You regain one on a Short Rest and all on a Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 105</i></p>
+		</description>
+		<sheet alt="Full-Blooded" usage="{{sangromancy dice}}d12/Long Rest">
+			<description>Spend instead of Hit Dice on Sangromancy spells. Regain 1 on a Short Rest. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<stat name="sangromancy dice" value="1" bonus="base" />
+			<stat name="sangromancy dice" value="level:wizard" />
+		</rules>
+	</element>
+
+	<element name="Level 6: Sanguine Vigor" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_WIZARD_SANGROMANCER_SANGUINE_VIGOR">
+		<description>
+			<p>Your Hit Point maximum increases by 6, and by 1 each time you gain a Wizard level. When you cast a Sangromancy spell with a spell slot, you regain Hit Points equal to the slot’s level.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 105</i></p>
+		</description>
+		<sheet alt="Sanguine Vigor">
+			<description>Casting a Sangromancy spell with a slot restores HP equal to its level. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<stat name="hp" value="level:wizard" />
+		</rules>
+	</element>
+
+	<element name="Level 10: Blood for Blood" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_WIZARD_SANGROMANCER_BLOOD_FOR_BLOOD">
+		<description>
+			<p>Once on each of your turns when you deal damage with a Wizard spell, you can spend and roll a Hit Die or Sangromancy Die to deal that much extra damage to one creature. If it is Bloodied, you can roll twice and use the higher.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 105</i></p>
+		</description>
+		<sheet alt="Blood for Blood">
+			<description>Once per turn when a Wizard spell deals damage, spend a die to add its roll against one creature (roll twice if it’s Bloodied). [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: Red Renewal" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_WIZARD_SANGROMANCER_RED_RENEWAL">
+		<description>
+			<p>When you finish a Short Rest, you can regain Hit Dice and Sangromancy Dice equal to half your Wizard level. Once per Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 105</i></p>
+		</description>
+		<sheet alt="Red Renewal" usage="1/Long Rest">
+			<description>On a Short Rest, regain {{level:wizard:half}} Hit Dice and Sangromancy Dice. [GHPG24]</description>
+		</sheet>
+	</element>
+</elements>

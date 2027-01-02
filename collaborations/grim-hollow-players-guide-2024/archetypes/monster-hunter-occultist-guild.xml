@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Occultist Guild</name>
+		<description>Personal-use Aurora content for Grim Hollow: The Player’s Guide (2024 Rules). Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Occultist Guild" type="Archetype" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_MONSTER_HUNTER_OCCULTIST_GUILD">
+		<supports>Monster Hunter Subclass</supports>
+		<description>
+			<p class="flavor">Some fear magic and some study it. You do both, professionally.</p>
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_MONSTER_HUNTER_OCCULTIST_GUILD_ACOLYTE_OF_THE_OCCULT" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_MONSTER_HUNTER_OCCULTIST_GUILD_SPELLCASTING" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_MONSTER_HUNTER_OCCULTIST_GUILD_ARCANE_INTERFERENCE" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_MONSTER_HUNTER_OCCULTIST_GUILD_MAGE_HUNTER" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_MONSTER_HUNTER_OCCULTIST_GUILD_OCCULT_KNOWLEDGE" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_MONSTER_HUNTER_OCCULTIST_GUILD_MAGICAL_AEGIS" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_MONSTER_HUNTER_OCCULTIST_GUILD_ARCANE_RESPONSE" />
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 56</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_MONSTER_HUNTER_OCCULTIST_GUILD_ACOLYTE_OF_THE_OCCULT" level="3" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_MONSTER_HUNTER_OCCULTIST_GUILD_SPELLCASTING" level="3" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_MONSTER_HUNTER_OCCULTIST_GUILD_ARCANE_INTERFERENCE" level="3" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_MONSTER_HUNTER_OCCULTIST_GUILD_MAGE_HUNTER" level="7" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_MONSTER_HUNTER_OCCULTIST_GUILD_OCCULT_KNOWLEDGE" level="10" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_MONSTER_HUNTER_OCCULTIST_GUILD_MAGICAL_AEGIS" level="15" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_MONSTER_HUNTER_OCCULTIST_GUILD_ARCANE_RESPONSE" level="18" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Acolyte of the Occult" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_MONSTER_HUNTER_OCCULTIST_GUILD_ACOLYTE_OF_THE_OCCULT">
+		<description>
+			<p>You have proficiency in Arcana.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 57</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_ARCANA" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Spellcasting" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_MONSTER_HUNTER_OCCULTIST_GUILD_SPELLCASTING">
+		<description>
+			<p>Intelligence is your spellcasting ability for Wizard spells, and you can use an Arcane Focus.</p>
+			<p class="indent"><b><i>Cantrips.</i></b> You know two Wizard cantrips, and a third from Monster Hunter level 10. You can replace one when you gain a Monster Hunter level.</p>
+			<p class="indent"><b><i>Prepared Spells.</i></b> You prepare three level 1 Wizard spells (<i>Burning Hands</i>, <i>Detect Magic</i>, and <i>Protection from Evil and Good</i> are recommended), and more as the table shows, each of a level you have slots for. You can replace one when you gain a Monster Hunter level.</p>
+			<table><thead><tr><td>Level</td><td>Cantrips</td><td>Prepared</td><td>1st</td><td>2nd</td><td>3rd</td><td>4th</td></tr></thead><tr><td>3</td><td>2</td><td>3</td><td>2</td><td>—</td><td>—</td><td>—</td></tr><tr><td>4</td><td>2</td><td>4</td><td>3</td><td>—</td><td>—</td><td>—</td></tr><tr><td>5</td><td>2</td><td>4</td><td>3</td><td>—</td><td>—</td><td>—</td></tr><tr><td>6</td><td>2</td><td>4</td><td>3</td><td>—</td><td>—</td><td>—</td></tr><tr><td>7</td><td>2</td><td>5</td><td>4</td><td>2</td><td>—</td><td>—</td></tr><tr><td>8</td><td>2</td><td>6</td><td>4</td><td>2</td><td>—</td><td>—</td></tr><tr><td>9</td><td>2</td><td>6</td><td>4</td><td>2</td><td>—</td><td>—</td></tr><tr><td>10</td><td>3</td><td>7</td><td>4</td><td>3</td><td>—</td><td>—</td></tr><tr><td>11</td><td>3</td><td>8</td><td>4</td><td>3</td><td>—</td><td>—</td></tr><tr><td>12</td><td>3</td><td>8</td><td>4</td><td>3</td><td>—</td><td>—</td></tr><tr><td>13</td><td>3</td><td>9</td><td>4</td><td>3</td><td>2</td><td>—</td></tr><tr><td>14</td><td>3</td><td>10</td><td>4</td><td>3</td><td>2</td><td>—</td></tr><tr><td>15</td><td>3</td><td>10</td><td>4</td><td>3</td><td>2</td><td>—</td></tr><tr><td>16</td><td>3</td><td>11</td><td>4</td><td>3</td><td>3</td><td>—</td></tr><tr><td>17</td><td>3</td><td>11</td><td>4</td><td>3</td><td>3</td><td>—</td></tr><tr><td>18</td><td>3</td><td>11</td><td>4</td><td>3</td><td>3</td><td>—</td></tr><tr><td>19</td><td>3</td><td>12</td><td>4</td><td>3</td><td>3</td><td>1</td></tr><tr><td>20</td><td>3</td><td>13</td><td>4</td><td>3</td><td>3</td><td>1</td></tr></table>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 57</i></p>
+		</description>
+		<sheet alt="Spellcasting">
+			<description>Replace one cantrip and one spell when you gain a Monster Hunter level. [GHPG24]</description>
+		</sheet>
+		<spellcasting name="Occultist Guild" ability="Intelligence" allowReplace="true">
+			<list>Wizard</list>
+		</spellcasting>
+		<rules>
+			<grant type="Grants" id="ID_INTERNAL_GRANTS_SPELLCASTING_FEATURE" />
+			<grant type="Grants" id="ID_INTERNAL_GRANT_MULTICLASS_SPELLCASTING_SLOTS_THIRD" requirements="ID_INTERNAL_GRANT_MULTICLASS" />
+			<stat name="occultist guild:spellcasting:slots:1" value="2" level="3" />
+			<stat name="occultist guild:spellcasting:slots:1" value="1" level="4" />
+			<stat name="occultist guild:spellcasting:slots:1" value="1" level="7" />
+			<stat name="occultist guild:spellcasting:slots:2" value="2" level="7" />
+			<stat name="occultist guild:spellcasting:slots:2" value="1" level="10" />
+			<stat name="occultist guild:spellcasting:slots:3" value="2" level="13" />
+			<stat name="occultist guild:spellcasting:slots:3" value="1" level="16" />
+			<stat name="occultist guild:spellcasting:slots:4" value="1" level="19" />
+			<select type="Spell" name="Cantrip (Occultist Guild)" supports="Wizard, 0" level="3" number="2" spellcasting="Occultist Guild" />
+			<select type="Spell" name="Cantrip (Occultist Guild)" supports="Wizard, 0" level="10" spellcasting="Occultist Guild" />
+			<select type="Spell" name="Spell (Occultist Guild)" supports="$(spellcasting:list), $(spellcasting:slots)" level="3" number="3" spellcasting="Occultist Guild" />
+			<select type="Spell" name="Spell (Occultist Guild)" supports="$(spellcasting:list), $(spellcasting:slots)" level="4" spellcasting="Occultist Guild" />
+			<select type="Spell" name="Spell (Occultist Guild)" supports="$(spellcasting:list), $(spellcasting:slots)" level="7" spellcasting="Occultist Guild" />
+			<select type="Spell" name="Spell (Occultist Guild)" supports="$(spellcasting:list), $(spellcasting:slots)" level="8" spellcasting="Occultist Guild" />
+			<select type="Spell" name="Spell (Occultist Guild)" supports="$(spellcasting:list), $(spellcasting:slots)" level="10" spellcasting="Occultist Guild" />
+			<select type="Spell" name="Spell (Occultist Guild)" supports="$(spellcasting:list), $(spellcasting:slots)" level="11" spellcasting="Occultist Guild" />
+			<select type="Spell" name="Spell (Occultist Guild)" supports="$(spellcasting:list), $(spellcasting:slots)" level="13" spellcasting="Occultist Guild" />
+			<select type="Spell" name="Spell (Occultist Guild)" supports="$(spellcasting:list), $(spellcasting:slots)" level="14" spellcasting="Occultist Guild" />
+			<select type="Spell" name="Spell (Occultist Guild)" supports="$(spellcasting:list), $(spellcasting:slots)" level="16" spellcasting="Occultist Guild" />
+			<select type="Spell" name="Spell (Occultist Guild)" supports="$(spellcasting:list), $(spellcasting:slots)" level="19" spellcasting="Occultist Guild" />
+			<select type="Spell" name="Spell (Occultist Guild)" supports="$(spellcasting:list), $(spellcasting:slots)" level="20" spellcasting="Occultist Guild" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Arcane Interference" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_MONSTER_HUNTER_OCCULTIST_GUILD_ARCANE_INTERFERENCE">
+		<description>
+			<p>You have Advantage on saves against spells cast by types in your Monster Grimoire. When a creature you can see within 60 feet casts a spell or makes a spell attack, you can use Studied Response against it before the spell is cast.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 57</i></p>
+		</description>
+		<sheet alt="Arcane Interference">
+			<description>Advantage on saves against grimoire types’ spells. Use Studied Response when a creature you can see within 60 ft. casts a spell. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 7: Mage Hunter" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_MONSTER_HUNTER_OCCULTIST_GUILD_MAGE_HUNTER">
+		<description>
+			<p>Humanoids that can cast spells count as a type in your Monster Grimoire. Creatures in it have Disadvantage on Concentration saves against your damage.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 57</i></p>
+		</description>
+		<sheet alt="Mage Hunter">
+			<description>Spellcasting Humanoids count as a grimoire type. Grimoire types have Disadvantage on Concentration saves from your damage. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 10: Occult Knowledge" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_MONSTER_HUNTER_OCCULTIST_GUILD_OCCULT_KNOWLEDGE">
+		<description>
+			<p>You can cast your prepared spells that have the Ritual tag as Rituals. You also learn two Ritual spells from the Cleric, Druid, or Wizard lists. From level 14, you can replace one of them with a Ritual spell from any list.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 57</i></p>
+		</description>
+		<sheet alt="Occult Knowledge">
+			<description>Cast prepared Ritual spells as Rituals. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<select type="Spell" name="Occult Knowledge" supports="(Cleric||Druid||Wizard),Ritual" number="2" spellcasting="Occultist Guild" />
+		</rules>
+	</element>
+
+	<element name="Level 15: Magical Aegis" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_MONSTER_HUNTER_OCCULTIST_GUILD_MAGICAL_AEGIS">
+		<description>
+			<p>While you aren’t Incapacitated, you and allies in a 20-foot Emanation from you have Advantage on saves against spells cast by types in your Monster Grimoire. You always have <i>Counterspell</i> prepared and can cast it once per Long Rest without a spell slot.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 57</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_COUNTERSPELL" /></div>
+		</description>
+		<sheet alt="Magical Aegis" action="Reaction" usage="1/Long Rest">
+			<description>Cast Counterspell without a slot. You and allies within 20 ft. have Advantage on saves against grimoire types’ spells. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_COUNTERSPELL" spellcasting="Occultist Guild" prepared="true" />
+		</rules>
+	</element>
+
+	<element name="Level 18: Arcane Response" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_MONSTER_HUNTER_OCCULTIST_GUILD_ARCANE_RESPONSE">
+		<description>
+			<p>When you use Studied Response, you can cast a spell instead of attacking. It must have a casting time of an action and target only that creature.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 57</i></p>
+		</description>
+		<sheet alt="Arcane Response">
+			<description>Studied Response can be a spell with a casting time of an action that targets only that creature. [GHPG24]</description>
+		</sheet>
+	</element>
+</elements>

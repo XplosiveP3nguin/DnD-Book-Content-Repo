@@ -23,8 +23,9 @@ We have built on that baseline since:
   - Ravenloft: The Horrors Within
   - World of Warcraft
 - **Dungeon Master content.** Monster stat blocks, and the rules and tables for running a game, are in a `dm` folder inside each book's folder, or in files ending in `-monsters.xml` under `supplements/misc` and `supplements/dnd-beyond`. This also brought in the monsters of Stranger Things: Welcome to the Hellfire Club.
+- **Smaller releases.** Monsters, magic items and rules from Adventure Atlas: The Mortuary, Domains of Delight, Dragon of Icespire Peak, Dungeons & Dragons vs. Rick and Morty, Hunt for the Thessalhydra, Misplaced Monsters: Volume One, Monstrous Compendium Volume Four, Mordenkainen's Fiendish Folio, Thieves' Gallery, Wayfinder's Guide to Eberron, and World of Warcraft: Deadmines and Icecrown Citadel.
 - **Playtest options.** We have added Unearthed Arcana from 2025 and 2026, and some options from the 2022–23 playtests that were never published.
-- **Other publishers' books.** We have added Exploring Eberron, Grim Hollow: The Players Guide and Grim Hollow: The Campaign Guide, all for the 2014 rules.
+- **Other publishers' books.** We have added Exploring Eberron, both editions of Grim Hollow: The Players Guide and Grim Hollow: The Campaign Guide, Grim Hollow: Player Pack, Tal'Dorei Campaign Setting Reborn, Book of Ebon Tides, Tome of Beasts 2 and 3, and Creature Components: Tome of Beasts.
 
 Please report problems with this version here, not to Aurora Legacy.
 
@@ -36,7 +37,9 @@ These files are meant for use with books you already own. They are not a replace
 
 - Dungeons & Dragons, its settings and its rules text belong to Wizards of the Coast LLC.
 - Warcraft and World of Warcraft, with their characters and settings, belong to Blizzard Entertainment, Inc.
-- Exploring Eberron belongs to Keith Baker Presents, and both Grim Hollow books to Ghostfire Gaming.
+- Exploring Eberron belongs to Keith Baker Presents, and the Grim Hollow books to Ghostfire Gaming.
+- Tal'Dorei Campaign Setting Reborn belongs to Darrington Press, Book of Ebon Tides and the Tome of Beasts books to Kobold Press, and Creature Components to Playground Adventures.
+- The creatures of Tome of Beasts 2 and 3 are Open Game Content, apart from the named ones in Tome of Beasts 3. The licence is in `LICENSE.md` in each book's folder.
 - Content from other publishers, and all images, belong to their respective owners.
 
 We claim no ownership of any of this material, and we grant no licence to it. This project is not affiliated with, endorsed by or sponsored by Wizards of the Coast, Blizzard Entertainment, Aurora Builder, Aurora Legacy or any other publisher.

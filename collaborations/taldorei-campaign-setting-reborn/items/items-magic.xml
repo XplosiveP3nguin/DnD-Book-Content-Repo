@@ -1,0 +1,1600 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Magic Items</name>
+		<description>Personal-use Aurora content for Tal’Dorei Campaign Setting Reborn. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Boots of Haste" type="Magic Item" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_MAGIC_ITEM_BOOTS_OF_HASTE">
+		<description>
+			<p>While you wear these boots, you can click your heels to cast <i>haste</i> on yourself as a bonus action, with no lethargy when it ends. It can’t be used again until the next dawn.</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 194</i></p>
+			<div class="reference"><div element="ID_PHB_SPELL_HASTE" /></div>
+		</description>
+		<sheet action="Bonus Action" usage="1/Day">
+			<description>Cast haste on yourself, with no lethargy when it ends. [TCSR]</description>
+		</sheet>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">boots</set>
+			<set name="type">Wondrous Item</set>
+			<set name="attunement">true</set>
+			<set name="rarity">Very Rare</set>
+		</setters>
+	</element>
+
+	<element name="Boots of the Vigilant" type="Magic Item" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_MAGIC_ITEM_BOOTS_OF_THE_VIGILANT">
+		<description>
+			<p>After you roll initiative, you can add a d8 to the roll. It can’t be used again until the next dawn.</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 194</i></p>
+		</description>
+		<sheet usage="1/Day">
+			<description>Add 1d8 to your initiative after you roll. [TCSR]</description>
+		</sheet>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">boots</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+		</setters>
+	</element>
+
+	<element name="Cataclysm Bolts" type="Magic Item" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_MAGIC_ITEM_CATACLYSM_BOLTS">
+		<description>
+			<p>Steel crossbow bolts, usually kept in sets of ten. A hit deals normal damage, then you roll a d6:</p>
+			<table><thead><tr><td>d6</td><td>Effect</td></tr></thead><tr><td>1–2</td><td>The target and each creature within 5 feet take 3d8 fire damage.</td></tr><tr><td>3–4</td><td>The target and each creature within 5 feet must succeed on a DC 17 Dexterity save or take 1d10 cold damage and be restrained until the end of your next turn.</td></tr><tr><td>5</td><td>The target takes 2d6 necrotic damage and must succeed on a DC 16 Strength save or be stunned until the end of your next turn.</td></tr><tr><td>6</td><td>Shrapnel makes six more ranged attacks against the target, each +7 to hit for 1d6 piercing damage.</td></tr></table>
+			<p class="indent">A bolt that hits loses its magic.</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 194</i></p>
+		</description>
+		<setters>
+			<set name="category">Magic Weapons</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="type">Ammunition</set>
+			<set name="rarity">Very Rare</set>
+			<set name="stackable">true</set>
+		</setters>
+	</element>
+
+	<element name="Coat of the Crest" type="Magic Item" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_MAGIC_ITEM_COAT_OF_THE_CREST">
+		<description>
+			<p>You have a +1 bonus to AC while wearing this brocade coat, which can go over light armor.</p>
+			<p class="indent">It has 3 charges and regains 1d3 daily at dawn. When an attack targets you, you can use your reaction and 1 charge to gain resistance to one of its damage types until the start of your next turn, including against that attack.</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 194</i></p>
+		</description>
+		<sheet action="Reaction">
+			<description>When an attack targets you, gain resistance to one of its damage types until the start of your next turn. Regains 1d3 charges at dawn. [TCSR]</description>
+		</sheet>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">body</set>
+			<set name="type">Wondrous Item</set>
+			<set name="attunement">true</set>
+			<set name="rarity">Rare</set>
+			<set name="charges">3</set>
+		</setters>
+		<rules>
+			<stat name="ac:misc" value="1" />
+		</rules>
+	</element>
+
+	<element name="Corecut Dagger" type="Magic Item" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_MAGIC_ITEM_CORECUT_DAGGER">
+		<description>
+			<p>You have a +1 bonus to attack and damage rolls with this hooked dagger. On a hit, you can spend 1 Hit Die to deal an extra 3d6 necrotic damage.</p>
+			<p class="indent"><b><i>Curse.</i></b> Attuning curses you until <i>remove curse</i> or similar magic ends it. Getting rid of the dagger doesn’t. <i>Identify</i> reveals the curse. You must spend 1 Hit Die to regain hit points from magical healing, and you die if you spend all your Hit Dice.</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 195</i></p>
+		</description>
+		<sheet>
+			<description>On a hit, spend 1 Hit Die for +3d6 necrotic. Cursed: magical healing costs you 1 Hit Die each time, and you die if you run out. [TCSR]</description>
+		</sheet>
+		<setters>
+			<set name="category">Magic Weapons</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="weapon">Dagger</set>
+			<set name="type" addition="dagger">Weapon</set>
+			<set name="attunement">true</set>
+			<set name="rarity">Very Rare</set>
+			<set name="cursed">true</set>
+			<set name="enhancement">1</set>
+		</setters>
+	</element>
+
+	<element name="Dagger of Denial" type="Magic Item" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_MAGIC_ITEM_DAGGER_OF_DENIAL">
+		<description>
+			<p>You have a +2 bonus to attack and damage rolls with this silver stiletto.</p>
+			<p class="indent">As an action, you can seal a keyhole with its point. Nothing can unlock it until the dagger is put in it again, though the door or container can still be broken. Sealing one keyhole unseals the last.</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 195</i></p>
+		</description>
+		<sheet action="Action">
+			<description>Seal a keyhole so nothing can unlock it until the dagger is put in it again. [TCSR]</description>
+		</sheet>
+		<setters>
+			<set name="category">Magic Weapons</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="weapon">Dagger</set>
+			<set name="type" addition="dagger">Weapon</set>
+			<set name="attunement">true</set>
+			<set name="rarity">Rare</set>
+			<set name="enhancement">2</set>
+		</setters>
+	</element>
+
+	<element name="Doublet of Dramatic Demise" type="Magic Item" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_MAGIC_ITEM_DOUBLET_OF_DRAMATIC_DEMISE">
+		<description>
+			<p>When you drop to 0 hit points while wearing this satin jacket, you aren’t unconscious. You are incapacitated with speed 0, but can talk. You make death saves as normal, but a 1 kills you at once, with a loud gasp.</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 195</i></p>
+		</description>
+		<sheet>
+			<description>At 0 HP you are incapacitated with speed 0, not unconscious, and can talk. A 1 on a death save kills you. [TCSR]</description>
+		</sheet>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">body</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Common</set>
+		</setters>
+	</element>
+
+	<element name="Echo Stone" type="Magic Item" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_MAGIC_ITEM_ECHO_STONE">
+		<description>
+			<p>Squeeze this river stone as an action, and for 1 minute it glows and records all sound within 15 feet. It then repeats the recording at the same volume every 5 minutes until squeezed again as an action. Squeezing it twice as an action replays its last recording instead.</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 195</i></p>
+		</description>
+		<sheet action="Action">
+			<description>Record all sound within 15 ft. for 1 minute, replayed every 5 minutes until squeezed again. Squeeze twice to replay the last recording. [TCSR]</description>
+		</sheet>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">misc</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+		</setters>
+	</element>
+
+	<element name="Graz’tchar, the Decadent End" type="Magic Item" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_MAGIC_ITEM_GRAZTCHAR_THE_DECADENT_END">
+		<description>
+			<p>You have a +3 bonus to attack and damage rolls with this magic greatsword.</p>
+			<p class="indent"><b><i>Corrosive Submission.</i></b> When you hit a creature with an Intelligence of 4 or higher, it takes an extra 3d6 acid damage and must succeed on a DC 17 Charisma save or be charmed by you for 1 hour. If you attack it while it is charmed this way, the extra damage is 10d6 and the charm ends. Once it saves or the charm ends, it can’t be charmed this way for 24 hours.</p>
+			<p class="indent"><b><i>Hidden Nature.</i></b> Everyone sees the acid damage as radiant. <i>True seeing</i> or similar magic shows a rusted, pitted blade dripping acid.</p>
+			<p class="indent"><b><i>Sentience.</i></b> Neutral evil, Intelligence 14, Wisdom 12, Charisma 18, hearing and darkvision out to 120 feet. It speaks, reads, and understands Common, and is telepathic with its wielder. It sounds like a wise, sad king. A DC 26 Wisdom (Insight) check hears the malice in it.</p>
+			<p class="indent"><b><i>Personality.</i></b> It is the voice of the Demon Prince of Indulgence, who wants its wielder to sow chaos. If you defy it for long, it can try to control you: DC 17 Charisma save, or you are charmed for 24 hours. Once an hour it can make you take one action, which you believe was your own idea. The charm ends if that harms someone you hold dear. Once you save or the charm ends, you are immune for 24 hours.</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 195</i></p>
+		</description>
+		<sheet>
+			<description>A creature hit (Int 4+) takes +3d6 acid and makes a DC 17 Cha save or is charmed by you for 1 hour. Attacking it while charmed deals +10d6 acid instead and ends the charm. [TCSR]</description>
+		</sheet>
+		<setters>
+			<set name="category">Magic Weapons</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="weapon">Greatsword</set>
+			<set name="type" addition="greatsword">Weapon</set>
+			<set name="attunement">true</set>
+			<set name="rarity">Legendary</set>
+			<set name="enhancement">3</set>
+		</setters>
+	</element>
+
+	<element name="Inescapable Lash" type="Magic Item" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_MAGIC_ITEM_INESCAPABLE_LASH">
+		<description>
+			<p>You have a +1 bonus to attack and damage rolls with this whip, which has a reach of 20 feet. When you hit a creature or object, you can try to grapple it as a bonus action.</p>
+			<p class="indent">While it is grappled, you can use an action to pull it up to 20 feet toward you, or to restrain it until you let go. It can use an action to escape with a Strength (Athletics) or Dexterity (Acrobatics) check against DC 8 + your proficiency bonus + your Strength modifier.</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 196</i></p>
+		</description>
+		<sheet action="Bonus Action">
+			<description>Reach 20 ft. On a hit, grapple as a bonus action. Action: pull the target 20 ft. toward you, or restrain it (escape DC {{inescapable lash:dc}}). [TCSR]</description>
+		</sheet>
+		<setters>
+			<set name="category">Magic Weapons</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="weapon">Whip</set>
+			<set name="type" addition="whip">Weapon</set>
+			<set name="attunement">true</set>
+			<set name="rarity">Rare</set>
+			<set name="enhancement">1</set>
+		</setters>
+		<rules>
+			<stat name="inescapable lash:dc" value="8" bonus="base" />
+			<stat name="inescapable lash:dc" value="proficiency" bonus="proficiency" />
+			<stat name="inescapable lash:dc" value="strength:modifier" bonus="ability" />
+		</rules>
+	</element>
+
+	<element name="Magician’s Judge" type="Magic Item" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_MAGIC_ITEM_MAGICIANS_JUDGE">
+		<description>
+			<p>When you hit a creature with this magic greatsword, you can cast <i>dispel magic</i> from it on the target as part of the attack. Or you can cast it on any target as an action. For any check, use +3 or your spellcasting ability modifier, whichever is higher. It can’t be used again until the next dawn.</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 196</i></p>
+			<div class="reference"><div element="ID_PHB_SPELL_DISPEL_MAGIC" /></div>
+		</description>
+		<sheet usage="1/Day">
+			<description>Cast dispel magic on a creature you hit, or on any target as an action (+3 or your spellcasting modifier for the check). [TCSR]</description>
+		</sheet>
+		<setters>
+			<set name="category">Magic Weapons</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="weapon">Greatsword</set>
+			<set name="type" addition="greatsword">Weapon</set>
+			<set name="rarity">Rare</set>
+		</setters>
+	</element>
+
+	<element name="Mirror of Infinite Transpondence" type="Magic Item" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_MAGIC_ITEM_MIRROR_OF_INFINITE_TRANSPONDENCE">
+		<description>
+			<p>These silver hand mirrors come in pairs. As an action, you turn the pair into two sides of one window for 10 minutes, even across planes. After three uses, from either end, they don’t work again until the next dawn.</p>
+			<p class="indent">If one is found alone, the GM decides who has the other.</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 196</i></p>
+		</description>
+		<sheet action="Action" usage="3/Day">
+			<description>Open a visual link with the paired mirror for 10 minutes, even across planes (3 uses shared by both). [TCSR]</description>
+		</sheet>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">misc</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Very Rare</set>
+		</setters>
+	</element>
+
+	<element name="Raven’s Slumber" type="Magic Item" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_MAGIC_ITEM_RAVENS_SLUMBER">
+		<description>
+			<p>A black crystal pendant that opens onto a tiny pocket dimension. You can use it as an improvised weapon for a melee or ranged attack against a Large or smaller creature. On a hit, it must succeed on a DC 10 Wisdom save, which it can choose to fail, or be trapped inside. It holds one creature, which can see out. You can release it within 5 feet of you as a bonus action.</p>
+			<p class="indent">If your companion creature from a class feature, or a beast you tamed, drops to 0 hit points within 100 feet of you, it is drawn inside and stabilized, if the pendant is empty.</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 197</i></p>
+		</description>
+		<sheet action="Bonus Action">
+			<description>Hit a Large or smaller creature: DC 10 Wis save or it is trapped inside. Release it as a bonus action. Your companion is drawn in and stabilized when it drops to 0 HP within 100 ft. [TCSR]</description>
+		</sheet>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">neck</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Very Rare</set>
+		</setters>
+	</element>
+
+	<element name="Rod of Mercurial Form" type="Magic Item" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_MAGIC_ITEM_ROD_OF_MERCURIAL_FORM">
+		<description>
+			<p>As a bonus action, a creature holding this steel rod can name a simple or martial weapon to turn it into an ordinary one. As a ranged weapon, it makes its own ammunition, which vanishes after each attack.</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 197</i></p>
+		</description>
+		<sheet action="Bonus Action">
+			<description>Turn the rod into any simple or martial weapon. Ranged forms make their own ammunition. [TCSR]</description>
+		</sheet>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">misc</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+		</setters>
+	</element>
+
+	<element name="Stormrider Boots" type="Magic Item" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_MAGIC_ITEM_STORMRIDER_BOOTS">
+		<description>
+			<p>You can activate these boots as part of your movement. Until the end of your turn, you have a flying speed of 90 feet, and opportunity attacks against you have disadvantage. A hostile creature you move within 5 feet of must succeed on a DC 15 Dexterity save or take 3d8 lightning damage, once per turn.</p>
+			<p class="indent">It can’t be used again until the next dawn.</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 197</i></p>
+		</description>
+		<sheet usage="1/Day">
+			<description>Until the end of your turn: fly 90 ft., opportunity attacks have disadvantage, and hostile creatures you pass within 5 ft. make a DC 15 Dex save or take 3d8 lightning. [TCSR]</description>
+		</sheet>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">boots</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Rare</set>
+		</setters>
+	</element>
+
+	<element name="Summer’s Dance" type="Magic Item" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_MAGIC_ITEM_SUMMERS_DANCE">
+		<description>
+			<p>You have a +1 bonus to attack and damage rolls with this golden scimitar. It has 3 charges and regains 1 daily at dawn. While wielding it, you can expend 1 charge as a bonus action to cast <i>misty step</i>.</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 197</i></p>
+			<div class="reference"><div element="ID_PHB_SPELL_MISTY_STEP" /></div>
+		</description>
+		<sheet action="Bonus Action">
+			<description>Cast misty step. Regains 1 charge at dawn. [TCSR]</description>
+		</sheet>
+		<setters>
+			<set name="category">Magic Weapons</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="weapon">Scimitar</set>
+			<set name="type" addition="scimitar">Weapon</set>
+			<set name="attunement">true</set>
+			<set name="rarity">Rare</set>
+			<set name="enhancement">1</set>
+			<set name="charges">3</set>
+		</setters>
+	</element>
+
+	<element name="Tinkertop Boltblaster 1000" type="Magic Item" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_MAGIC_ITEM_TINKERTOP_BOLTBLASTER_1000">
+		<description>
+			<p>You have a +1 bonus to attack and damage rolls with this contraption. When you roll a 20 on an attack roll with it, you can attack again with it right after the critical hit. When you roll a 1, you must succeed on a DC 14 Dexterity save or take 1d6 piercing damage from its springs.</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 197</i></p>
+		</description>
+		<sheet>
+			<description>On a 20, attack again with it. On a 1, DC 14 Dex save or take 1d6 piercing. [TCSR]</description>
+		</sheet>
+		<setters>
+			<set name="category">Magic Weapons</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="weapon">Hand Crossbow</set>
+			<set name="type" addition="hand crossbow">Weapon</set>
+			<set name="attunement">true</set>
+			<set name="rarity">Very Rare</set>
+			<set name="enhancement">1</set>
+		</setters>
+	</element>
+
+	<element name="Earthboard" type="Magic Item" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_MAGIC_ITEM_EARTHBOARD">
+		<description>
+			<p>A granite board nine feet long and two feet wide. It weighs 40 pounds while you are attuned to it. While you stand on it:</p>
+			<ul><li>Your speed is 60 feet across solid ground, but not liquid.</li><li>Off a ramp of solid earth, you can long jump up to 60 feet. When you land, you can slam down, and each creature on the ground within 20 feet must succeed on a DC 14 Strength save or fall prone.</li><li>You have a burrowing speed of 20 feet through earth and solid rock, leaving a 5-foot-wide tunnel. As an action, you can make it 60 feet until the start of your next turn.</li></ul>
+			<p class="indent">The board moves with you until you dismount (no action). The benefits end if you end your turn off it.</p>
+			<p class="indent">Ashari make these tools and rarely share them. The GM can rule that others need 24 hours of training with an Ashari to attune.</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 198</i></p>
+		</description>
+		<sheet action="Action">
+			<description>While standing on it: speed 60 ft. on solid ground, 60-ft. long jump from a ramp (DC 14 Str save within 20 ft. or fall prone), burrow 20 ft. (action: 60 ft. until your next turn). [TCSR]</description>
+		</sheet>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">misc</set>
+			<set name="type">Wondrous Item</set>
+			<set name="attunement">true</set>
+			<set name="rarity">Rare</set>
+		</setters>
+	</element>
+
+	<element name="Flamefriend Lantern" type="Magic Item" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_MAGIC_ITEM_FLAMEFRIEND_LANTERN">
+		<description>
+			<p>A small fire elemental lives in this wrought-iron lantern. To attune, you must also succeed on a DC 10 Charisma check to bond with it.</p>
+			<p class="indent"><b><i>Light and Flame.</i></b> You can ask it to glow (no action), with bright light in a radius you choose up to 60 feet and dim light for the same distance again. You can cast <i>produce flame</i> from it at will (Wisdom).</p>
+			<p class="indent"><b><i>Elemental Essence.</i></b> As an action, you gain one of these for 1 hour: resistance to fire damage; or a creature that hits you with a melee attack takes fire damage equal to your proficiency bonus; or you can cast <i>burning hands</i> (3rd level, DC 15) once. It can’t be used again until the next dawn.</p>
+			<p class="indent"><b><i>Willful Attunement.</i></b> Attunement ends if you anger the elemental, such as by dousing it or attacking a peaceful elemental. Until you make amends, you have disadvantage on the check to attune again.</p>
+			<p class="indent">Ashari make these tools and rarely share them. The GM can rule that others need 24 hours of training with an Ashari to attune.</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 198</i></p>
+			<div class="reference"><div element="ID_PHB_SPELL_PRODUCE_FLAME" /><div element="ID_PHB_SPELL_BURNING_HANDS" /></div>
+		</description>
+		<sheet action="Action" usage="1/Day">
+			<description>For 1 hour: fire resistance, or melee attackers take {{proficiency}} fire damage, or one casting of burning hands (3rd level, DC 15). At will: light up to 60 ft., and produce flame. [TCSR]</description>
+		</sheet>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">misc</set>
+			<set name="type">Wondrous Item</set>
+			<set name="attunement">true</set>
+			<set name="rarity">Rare</set>
+		</setters>
+	</element>
+
+	<element name="Oceanic Weapon" type="Magic Item" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_MAGIC_ITEM_OCEANIC_WEAPON">
+		<description>
+			<p>You have a +1 bonus to attack and damage rolls with this weapon, and ignore the usual penalties for ranged weapon attacks underwater. While holding it in front of you with both hands, you have a swimming speed of 30 feet.</p>
+			<p class="indent">While holding it, you can use an action to cast <i>water breathing</i>. It can’t be used again until the next dawn.</p>
+			<p class="indent">Ashari make these tools and rarely share them. The GM can rule that others need 24 hours of training with an Ashari to attune.</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 199</i></p>
+			<div class="reference"><div element="ID_PHB_SPELL_WATER_BREATHING" /></div>
+		</description>
+		<sheet action="Action" usage="1/Day">
+			<description>Cast water breathing. No ranged penalties underwater. Swim 30 ft. while holding it in both hands. [TCSR]</description>
+		</sheet>
+		<setters>
+			<set name="category">Magic Weapons</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="type" addition="any ranged or thrown">Weapon</set>
+			<set name="attunement">true</set>
+			<set name="rarity">Rare</set>
+			<set name="enhancement">1</set>
+		</setters>
+	</element>
+
+	<element name="Skysail" type="Magic Item" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_MAGIC_ITEM_SKYSAIL">
+		<description>
+			<p>Bat-like wings on a wooden pole, which works as a quarterstaff with the wings folded. While riding it open, you have a flying speed of 60 feet, but can’t gain altitude and must descend at least 10 feet by the end of each of your turns.</p>
+			<p class="indent">While touching it, you can use an action to cast <i>fly</i> on yourself for 1 minute without concentration. It ends if you lose contact. It can’t be used again until the next dawn, or until the skysail is immersed in powerful elemental air.</p>
+			<p class="indent">Ashari make these tools and rarely share them. The GM can rule that others need 24 hours of training with an Ashari to attune.</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 199</i></p>
+			<div class="reference"><div element="ID_PHB_SPELL_FLY" /></div>
+		</description>
+		<sheet action="Action" usage="1/Day">
+			<description>Cast fly on yourself for 1 minute (no concentration). Otherwise glide: fly 60 ft., descending at least 10 ft. each turn. [TCSR]</description>
+		</sheet>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">misc</set>
+			<set name="type">Wondrous Item</set>
+			<set name="attunement">true</set>
+			<set name="rarity">Rare</set>
+		</setters>
+	</element>
+
+	<element name="Agony (Dormant)" type="Magic Item" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_MAGIC_ITEM_AGONY_DORMANT">
+		<description>
+			<p>A Vestige of Divergence. It starts dormant, and the GM decides when a moment of growth awakens and then exalts it.</p>
+			<p class="indent">You have a +2 bonus to attack and damage rolls with this weapon.</p>
+			<p class="indent">A creature you damage with it is marked for 10 minutes or until you damage another. When you hit a marked creature with it, it takes an extra 1d6 piercing damage.</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 202</i></p>
+		</description>
+		<sheet>
+			<description>A creature you damage is marked. Hits on a marked creature deal +1d6 piercing. [TCSR]</description>
+		</sheet>
+		<setters>
+			<set name="category">Magic Weapons</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="weapon">Flail</set>
+			<set name="type" addition="flail">Weapon</set>
+			<set name="attunement" addition="by a creature of non-good alignment">true</set>
+			<set name="rarity">Legendary</set>
+			<set name="enhancement">2</set>
+		</setters>
+	</element>
+
+	<element name="Agony (Awakened)" type="Magic Item" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_MAGIC_ITEM_AGONY_AWAKENED">
+		<description>
+			<p>A Vestige of Divergence. It starts dormant, and the GM decides when a moment of growth awakens and then exalts it.</p>
+			<p class="indent">You have a +2 bonus to attack and damage rolls with this weapon.</p>
+			<p class="indent">A creature you damage with it is marked for 10 minutes or until you damage another. When you hit a marked creature with it, it takes an extra 1d8 piercing damage. It also has disadvantage on Constitution checks and saves. When you reduce a creature to 0 hit points with Agony, you can make another melee attack with it as a bonus action.</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 202</i></p>
+		</description>
+		<sheet action="Bonus Action">
+			<description>Hits on a marked creature deal +1d8 piercing, and it has disadvantage on Con checks and saves. Reduce a creature to 0 HP: attack again as a bonus action. [TCSR]</description>
+		</sheet>
+		<setters>
+			<set name="category">Magic Weapons</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="weapon">Flail</set>
+			<set name="type" addition="flail">Weapon</set>
+			<set name="attunement" addition="by a creature of non-good alignment">true</set>
+			<set name="rarity">Legendary</set>
+			<set name="enhancement">2</set>
+		</setters>
+	</element>
+
+	<element name="Agony (Exalted)" type="Magic Item" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_MAGIC_ITEM_AGONY_EXALTED">
+		<description>
+			<p>A Vestige of Divergence. It starts dormant, and the GM decides when a moment of growth awakens and then exalts it.</p>
+			<p class="indent">You have a +3 bonus to attack and damage rolls with this weapon.</p>
+			<p class="indent">A creature you damage with it is marked for 10 minutes or until you damage another. When you hit a marked creature with it, it takes an extra 2d8 piercing damage. It also has disadvantage on Constitution checks and saves. When you reduce a creature to 0 hit points with Agony, you can make another melee attack with it as a bonus action.</p>
+			<p class="indent">On a critical hit, the target must succeed on a DC 17 Wisdom save or be frightened of you for 1 minute. On a success, it is immune to this for 24 hours.</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 202</i></p>
+		</description>
+		<sheet action="Bonus Action">
+			<description>Hits on a marked creature deal +2d8 piercing, and it has disadvantage on Con checks and saves. Reduce a creature to 0 HP: attack again as a bonus action. Crits frighten (DC 17 Wis). [TCSR]</description>
+		</sheet>
+		<setters>
+			<set name="category">Magic Weapons</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="weapon">Flail</set>
+			<set name="type" addition="flail">Weapon</set>
+			<set name="attunement" addition="by a creature of non-good alignment">true</set>
+			<set name="rarity">Legendary</set>
+			<set name="enhancement">3</set>
+		</setters>
+	</element>
+
+	<element name="Armor of the Valiant Soul (Dormant)" type="Magic Item" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_MAGIC_ITEM_ARMOR_OF_THE_VALIANT_SOUL_DORMANT">
+		<description>
+			<p>A Vestige of Divergence. It starts dormant, and the GM decides when a moment of growth awakens and then exalts it.</p>
+			<p class="indent">You have a +1 bonus to AC while wearing this armor.</p>
+			<p class="indent">You can cast <i>command</i> (save DC 14). It can’t be used again until you finish a long rest.</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 202</i></p>
+			<div class="reference"><div element="ID_PHB_SPELL_COMMAND" /></div>
+		</description>
+		<sheet usage="1/Long Rest">
+			<description>Cast command (DC 14). [TCSR]</description>
+		</sheet>
+		<setters>
+			<set name="category">Magic Armor</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">body</set>
+			<set name="armor">Scale Mail</set>
+			<set name="type" addition="scale mail">Armor</set>
+			<set name="attunement">true</set>
+			<set name="rarity">Legendary</set>
+		</setters>
+		<rules>
+			<stat name="ac:misc" value="1" />
+		</rules>
+	</element>
+
+	<element name="Armor of the Valiant Soul (Awakened)" type="Magic Item" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_MAGIC_ITEM_ARMOR_OF_THE_VALIANT_SOUL_AWAKENED">
+		<description>
+			<p>A Vestige of Divergence. It starts dormant, and the GM decides when a moment of growth awakens and then exalts it.</p>
+			<p class="indent">You have a +2 bonus to AC while wearing this armor.</p>
+			<p class="indent">You have resistance to acid damage and are immune to the frightened condition.</p>
+			<p class="indent">You can cast <i>command</i> (save DC 16, up to three creatures). It can’t be used again until you finish a long rest.</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 202</i></p>
+			<div class="reference"><div element="ID_PHB_SPELL_COMMAND" /></div>
+		</description>
+		<sheet usage="1/Long Rest">
+			<description>Cast command (DC 16, up to 3 creatures). You can’t be frightened. [TCSR]</description>
+		</sheet>
+		<setters>
+			<set name="category">Magic Armor</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">body</set>
+			<set name="armor">Scale Mail</set>
+			<set name="type" addition="scale mail">Armor</set>
+			<set name="attunement">true</set>
+			<set name="rarity">Legendary</set>
+		</setters>
+		<rules>
+			<stat name="ac:misc" value="2" />
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_ACID" />
+		</rules>
+	</element>
+
+	<element name="Armor of the Valiant Soul (Exalted)" type="Magic Item" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_MAGIC_ITEM_ARMOR_OF_THE_VALIANT_SOUL_EXALTED">
+		<description>
+			<p>A Vestige of Divergence. It starts dormant, and the GM decides when a moment of growth awakens and then exalts it.</p>
+			<p class="indent">You have a +3 bonus to AC while wearing this armor.</p>
+			<p class="indent">You are immune to acid damage and the frightened condition. While you are conscious, friendly creatures within 15 feet of you are also immune to being frightened.</p>
+			<p class="indent">You can cast <i>command</i> (save DC 18, up to five creatures). It can’t be used again until you finish a long rest.</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 202</i></p>
+			<div class="reference"><div element="ID_PHB_SPELL_COMMAND" /></div>
+		</description>
+		<sheet usage="1/Long Rest">
+			<description>Cast command (DC 18, up to 5 creatures). You and friends within 15 ft. can’t be frightened. [TCSR]</description>
+		</sheet>
+		<setters>
+			<set name="category">Magic Armor</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">body</set>
+			<set name="armor">Scale Mail</set>
+			<set name="type" addition="scale mail">Armor</set>
+			<set name="attunement">true</set>
+			<set name="rarity">Legendary</set>
+		</setters>
+		<rules>
+			<stat name="ac:misc" value="3" />
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_IMMUNITY_ACID" />
+		</rules>
+	</element>
+
+	<element name="Cabal’s Ruin (Dormant)" type="Magic Item" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_MAGIC_ITEM_CABALS_RUIN_DORMANT">
+		<description>
+			<p>A Vestige of Divergence. It starts dormant, and the GM decides when a moment of growth awakens and then exalts it.</p>
+			<p class="indent">This cloak has 4 charges and regains 1d4 daily at dawn. When you hit with an attack, you can expend any number to deal an extra 1d6 lightning damage each, to one target. When an enemy’s spell targets you, you can use your reaction to regain charges equal to its level. It still affects you. You can do this once per short or long rest.</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 203</i></p>
+		</description>
+		<sheet>
+			<description>Expend charges on a hit for +1d6 lightning each. Reaction (1/short rest): regain charges equal to the level of a spell that targets you. [TCSR]</description>
+		</sheet>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">cloak</set>
+			<set name="type">Wondrous Item</set>
+			<set name="attunement">true</set>
+			<set name="rarity">Legendary</set>
+			<set name="charges">4</set>
+		</setters>
+	</element>
+
+	<element name="Cabal’s Ruin (Awakened)" type="Magic Item" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_MAGIC_ITEM_CABALS_RUIN_AWAKENED">
+		<description>
+			<p>A Vestige of Divergence. It starts dormant, and the GM decides when a moment of growth awakens and then exalts it.</p>
+			<p class="indent">This cloak has 6 charges and regains 1d4 + 2 daily at dawn. When you hit with an attack, you can expend any number to deal an extra 1d6 lightning damage each, to one target. When an enemy’s spell targets you, you can use your reaction to regain charges equal to its level. It still affects you. You can do this once per short or long rest.</p>
+			<p class="indent">You have advantage on saves against spells and other magical effects. When you absorb a spell, you also gain resistance to one of its damage types until the end of your next turn.</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 203</i></p>
+		</description>
+		<sheet>
+			<description>Expend charges on a hit for +1d6 lightning each. Reaction (1/short rest): absorb a spell that targets you for charges equal to its level, and resistance to one of its damage types. Advantage on saves against magic. [TCSR]</description>
+		</sheet>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">cloak</set>
+			<set name="type">Wondrous Item</set>
+			<set name="attunement">true</set>
+			<set name="rarity">Legendary</set>
+			<set name="charges">6</set>
+		</setters>
+	</element>
+
+	<element name="Cabal’s Ruin (Exalted)" type="Magic Item" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_MAGIC_ITEM_CABALS_RUIN_EXALTED">
+		<description>
+			<p>A Vestige of Divergence. It starts dormant, and the GM decides when a moment of growth awakens and then exalts it.</p>
+			<p class="indent">This cloak has 10 charges and regains 1d6 + 4 daily at dawn. When you hit with an attack, you can expend any number to deal an extra 1d6 lightning damage each, to one target. When an enemy’s spell targets you, you can use your reaction to regain charges equal to its level. It still affects you. You can do this once per short or long rest.</p>
+			<p class="indent">You have advantage on saves against spells and other magical effects. When you absorb a spell, you also gain resistance to one of its damage types until the end of your next turn.</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 203</i></p>
+		</description>
+		<sheet>
+			<description>Expend charges on a hit for +1d6 lightning each. Reaction (1/short rest): absorb a spell that targets you for charges equal to its level, and resistance to one of its damage types. Advantage on saves against magic. [TCSR]</description>
+		</sheet>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">cloak</set>
+			<set name="type">Wondrous Item</set>
+			<set name="attunement">true</set>
+			<set name="rarity">Legendary</set>
+			<set name="charges">10</set>
+		</setters>
+	</element>
+
+	<element name="Circlet of Barbed Vision (Dormant)" type="Magic Item" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_MAGIC_ITEM_CIRCLET_OF_BARBED_VISION_DORMANT">
+		<description>
+			<p>A Vestige of Divergence. It starts dormant, and the GM decides when a moment of growth awakens and then exalts it.</p>
+			<p class="indent">You have advantage on initiative rolls, but your Charisma drops by 2. Taking the circlet off restores it and deals you 4d6 psychic damage. After you see an attack roll you make, you can use your reaction to add 5 to it, once per short or long rest.</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 203</i></p>
+		</description>
+		<sheet action="Reaction" usage="1/Short Rest">
+			<description>Add 5 to your attack roll. Advantage on initiative. Taking it off deals you 4d6 psychic. [TCSR]</description>
+		</sheet>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">head</set>
+			<set name="type">Wondrous Item</set>
+			<set name="attunement" addition="by a creature of non-good alignment">true</set>
+			<set name="rarity">Legendary</set>
+		</setters>
+		<rules>
+			<stat name="charisma" value="-2" />
+		</rules>
+	</element>
+
+	<element name="Circlet of Barbed Vision (Awakened)" type="Magic Item" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_MAGIC_ITEM_CIRCLET_OF_BARBED_VISION_AWAKENED">
+		<description>
+			<p>A Vestige of Divergence. It starts dormant, and the GM decides when a moment of growth awakens and then exalts it.</p>
+			<p class="indent">You have advantage on initiative rolls, but your Charisma drops by 2. Taking the circlet off restores it and deals you 4d6 psychic damage. After you see an attack roll you make, you can use your reaction to add 5 to it, twice per short or long rest.</p>
+			<p class="indent">You have resistance to poison damage and are immune to the poisoned condition.</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 203</i></p>
+		</description>
+		<sheet action="Reaction" usage="2/Short Rest">
+			<description>Add 5 to your attack roll. Advantage on initiative. Taking it off deals you 4d6 psychic. You can’t be poisoned. [TCSR]</description>
+		</sheet>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">head</set>
+			<set name="type">Wondrous Item</set>
+			<set name="attunement" addition="by a creature of non-good alignment">true</set>
+			<set name="rarity">Legendary</set>
+		</setters>
+		<rules>
+			<stat name="charisma" value="-2" />
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_POISON" />
+		</rules>
+	</element>
+
+	<element name="Circlet of Barbed Vision (Exalted)" type="Magic Item" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_MAGIC_ITEM_CIRCLET_OF_BARBED_VISION_EXALTED">
+		<description>
+			<p>A Vestige of Divergence. It starts dormant, and the GM decides when a moment of growth awakens and then exalts it.</p>
+			<p class="indent">You have advantage on initiative rolls, but your Charisma drops by 2. Taking the circlet off restores it and deals you 4d6 psychic damage. After you see an attack roll you make, you can use your reaction to add 5 to it, three times per short or long rest.</p>
+			<p class="indent">You are immune to poison damage and the poisoned condition, and have truesight out to 60 feet.</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 203</i></p>
+		</description>
+		<sheet action="Reaction" usage="3/Short Rest">
+			<description>Add 5 to your attack roll. Advantage on initiative. Taking it off deals you 4d6 psychic. You can’t be poisoned. Truesight 60 ft. [TCSR]</description>
+		</sheet>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">head</set>
+			<set name="type">Wondrous Item</set>
+			<set name="attunement" addition="by a creature of non-good alignment">true</set>
+			<set name="rarity">Legendary</set>
+		</setters>
+		<rules>
+			<stat name="charisma" value="-2" />
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_IMMUNITY_POISON" />
+		</rules>
+	</element>
+
+	<element name="Condemner (Dormant)" type="Magic Item" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_MAGIC_ITEM_CONDEMNER_DORMANT">
+		<description>
+			<p>A Vestige of Divergence. It starts dormant, and the GM decides when a moment of growth awakens and then exalts it. The book calls it both a heavy crossbow and a hand crossbow.</p>
+			<p class="indent">You have a +1 bonus to attack and damage rolls with this weapon.</p>
+			<p class="indent">A hit deals an extra 1d4 poison damage. Instead of dealing damage on a hit, you can cast <i>fog cloud</i> or <i>silence</i> centered on the target’s space. Each can’t be used again until you finish a short or long rest.</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 204</i></p>
+			<div class="reference"><div element="ID_PHB_SPELL_FOG_CLOUD" /><div element="ID_PHB_SPELL_SILENCE" /></div>
+		</description>
+		<sheet>
+			<description>A hit deals +1d4 poison, or casts fog cloud or silence on the target’s space instead of damage (each 1/short rest). [TCSR]</description>
+		</sheet>
+		<setters>
+			<set name="category">Magic Weapons</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="weapon">Heavy Crossbow</set>
+			<set name="type" addition="heavy crossbow">Weapon</set>
+			<set name="attunement">true</set>
+			<set name="rarity">Legendary</set>
+			<set name="enhancement">1</set>
+		</setters>
+	</element>
+
+	<element name="Condemner (Awakened)" type="Magic Item" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_MAGIC_ITEM_CONDEMNER_AWAKENED">
+		<description>
+			<p>A Vestige of Divergence. It starts dormant, and the GM decides when a moment of growth awakens and then exalts it. The book calls it both a heavy crossbow and a hand crossbow.</p>
+			<p class="indent">You have a +2 bonus to attack and damage rolls with this weapon.</p>
+			<p class="indent">A hit deals an extra 1d6 poison damage. Instead of dealing damage on a hit, you can cast <i>fog cloud</i> or <i>silence</i> centered on the target’s space, or <i>hold person</i> (DC 15) on the target. Each can’t be used again until you finish a short or long rest.</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 204</i></p>
+			<div class="reference"><div element="ID_PHB_SPELL_FOG_CLOUD" /><div element="ID_PHB_SPELL_SILENCE" /></div>
+		</description>
+		<sheet>
+			<description>A hit deals +1d6 poison, or casts fog cloud, silence, or hold person (DC 15) instead of damage (each 1/short rest). [TCSR]</description>
+		</sheet>
+		<setters>
+			<set name="category">Magic Weapons</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="weapon">Heavy Crossbow</set>
+			<set name="type" addition="heavy crossbow">Weapon</set>
+			<set name="attunement">true</set>
+			<set name="rarity">Legendary</set>
+			<set name="enhancement">2</set>
+		</setters>
+	</element>
+
+	<element name="Condemner (Exalted)" type="Magic Item" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_MAGIC_ITEM_CONDEMNER_EXALTED">
+		<description>
+			<p>A Vestige of Divergence. It starts dormant, and the GM decides when a moment of growth awakens and then exalts it. The book calls it both a heavy crossbow and a hand crossbow.</p>
+			<p class="indent">You have a +3 bonus to attack and damage rolls with this weapon.</p>
+			<p class="indent">A hit deals an extra 1d8 poison damage. Instead of dealing damage on a hit, you can cast <i>fog cloud</i> or <i>silence</i> centered on the target’s space, or <i>hold person</i> or <i>blight</i> (DC 17) on the target. Each can’t be used again until you finish a short or long rest.</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 204</i></p>
+			<div class="reference"><div element="ID_PHB_SPELL_FOG_CLOUD" /><div element="ID_PHB_SPELL_SILENCE" /></div>
+		</description>
+		<sheet>
+			<description>A hit deals +1d8 poison, or casts fog cloud, silence, hold person, or blight (DC 17) instead of damage (each 1/short rest). [TCSR]</description>
+		</sheet>
+		<setters>
+			<set name="category">Magic Weapons</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="weapon">Heavy Crossbow</set>
+			<set name="type" addition="heavy crossbow">Weapon</set>
+			<set name="attunement">true</set>
+			<set name="rarity">Legendary</set>
+			<set name="enhancement">3</set>
+		</setters>
+	</element>
+
+	<element name="Deathwalker’s Ward (Dormant)" type="Magic Item" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_MAGIC_ITEM_DEATHWALKERS_WARD_DORMANT">
+		<description>
+			<p>A Vestige of Divergence. It starts dormant, and the GM decides when a moment of growth awakens and then exalts it.</p>
+			<p class="indent">You have a +1 bonus to AC while wearing this armor. You have advantage on death saving throws.</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 204</i></p>
+		</description>
+		<sheet>
+			<description>You have advantage on death saving throws. [TCSR]</description>
+		</sheet>
+		<setters>
+			<set name="category">Magic Armor</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">body</set>
+			<set name="armor">Studded Leather</set>
+			<set name="type" addition="studded leather">Armor</set>
+			<set name="attunement">true</set>
+			<set name="rarity">Legendary</set>
+		</setters>
+		<rules>
+			<stat name="ac:misc" value="1" />
+		</rules>
+	</element>
+
+	<element name="Deathwalker’s Ward (Awakened)" type="Magic Item" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_MAGIC_ITEM_DEATHWALKERS_WARD_AWAKENED">
+		<description>
+			<p>A Vestige of Divergence. It starts dormant, and the GM decides when a moment of growth awakens and then exalts it.</p>
+			<p class="indent">You have a +2 bonus to AC while wearing this armor. You have advantage on death saving throws. You have resistance to acid, cold, fire, lightning, necrotic, or poison damage, your choice. You can change it when you finish a short rest.</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 204</i></p>
+		</description>
+		<sheet>
+			<description>You have advantage on death saving throws. Resistance to one of acid, cold, fire, lightning, necrotic, or poison (change on a short rest). [TCSR]</description>
+		</sheet>
+		<setters>
+			<set name="category">Magic Armor</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">body</set>
+			<set name="armor">Studded Leather</set>
+			<set name="type" addition="studded leather">Armor</set>
+			<set name="attunement">true</set>
+			<set name="rarity">Legendary</set>
+		</setters>
+		<rules>
+			<stat name="ac:misc" value="2" />
+		</rules>
+	</element>
+
+	<element name="Deathwalker’s Ward (Exalted)" type="Magic Item" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_MAGIC_ITEM_DEATHWALKERS_WARD_EXALTED">
+		<description>
+			<p>A Vestige of Divergence. It starts dormant, and the GM decides when a moment of growth awakens and then exalts it.</p>
+			<p class="indent">You have a +3 bonus to AC while wearing this armor. You have advantage on death saving throws. You have resistance to acid, cold, fire, lightning, necrotic, or poison damage, your choice. You can change it when you finish a short rest.</p>
+			<p class="indent">As a bonus action, you grow raven wings for 1 hour, with a flying speed of 60 feet. This can’t be used again until you finish a long rest.</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 204</i></p>
+		</description>
+		<sheet action="Bonus Action" usage="1/Long Rest">
+			<description>Grow wings for 1 hour: fly 60 ft. You have advantage on death saving throws. Resistance to one chosen damage type (change on a short rest). [TCSR]</description>
+		</sheet>
+		<setters>
+			<set name="category">Magic Armor</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">body</set>
+			<set name="armor">Studded Leather</set>
+			<set name="type" addition="studded leather">Armor</set>
+			<set name="attunement">true</set>
+			<set name="rarity">Legendary</set>
+		</setters>
+		<rules>
+			<stat name="ac:misc" value="3" />
+		</rules>
+	</element>
+
+	<element name="Fenthras (Dormant)" type="Magic Item" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_MAGIC_ITEM_FENTHRAS_DORMANT">
+		<description>
+			<p>A Vestige of Divergence. It starts dormant, and the GM decides when a moment of growth awakens and then exalts it.</p>
+			<p class="indent">You have a +1 bonus to attack and damage rolls with this weapon.</p>
+			<p class="indent">You can declare an attack an oracle shot, to sense the area around the arrow with your normal senses.</p>
+			<p class="indent">A six-foot tree grows from the corpse of a creature it kills, over 1 minute.</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 205</i></p>
+		</description>
+		<sheet>
+			<description>Oracle shot: sense the area around the arrow. [TCSR]</description>
+		</sheet>
+		<setters>
+			<set name="category">Magic Weapons</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="weapon">Longbow</set>
+			<set name="type" addition="longbow">Weapon</set>
+			<set name="attunement">true</set>
+			<set name="rarity">Legendary</set>
+			<set name="enhancement">1</set>
+		</setters>
+	</element>
+
+	<element name="Fenthras (Awakened)" type="Magic Item" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_MAGIC_ITEM_FENTHRAS_AWAKENED">
+		<description>
+			<p>A Vestige of Divergence. It starts dormant, and the GM decides when a moment of growth awakens and then exalts it.</p>
+			<p class="indent">You have a +2 bonus to attack and damage rolls with this weapon. A hit deals an extra 1d4 lightning damage.</p>
+			<p class="indent">You can declare an attack an oracle shot, to sense the area around the arrow with your normal senses.</p>
+			<p class="indent">When you hit, you can make it a bramble shot, once per short or long rest. It deals an extra 3d8 piercing damage, and the target must succeed on a DC 15 Strength save or be restrained by brambles. It repeats the save at the end of each of its turns, ending the effect on a success.</p>
+			<p class="indent">A six-foot tree grows from the corpse of a creature it kills, over 1 minute.</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 205</i></p>
+		</description>
+		<sheet usage="1/Short Rest">
+			<description>Bramble shot on a hit: +3d8 piercing, DC 15 Str save or restrained. Hits deal +1d4 lightning. Oracle shot: sense the area around the arrow. [TCSR]</description>
+		</sheet>
+		<setters>
+			<set name="category">Magic Weapons</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="weapon">Longbow</set>
+			<set name="type" addition="longbow">Weapon</set>
+			<set name="attunement">true</set>
+			<set name="rarity">Legendary</set>
+			<set name="enhancement">2</set>
+		</setters>
+	</element>
+
+	<element name="Fenthras (Exalted)" type="Magic Item" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_MAGIC_ITEM_FENTHRAS_EXALTED">
+		<description>
+			<p>A Vestige of Divergence. It starts dormant, and the GM decides when a moment of growth awakens and then exalts it.</p>
+			<p class="indent">You have a +3 bonus to attack and damage rolls with this weapon. A hit deals an extra 1d6 lightning damage.</p>
+			<p class="indent">You can declare an attack an oracle shot, to sense the area around the arrow with your normal senses.</p>
+			<p class="indent">When you hit, you can make it a bramble shot, twice per short or long rest. It deals an extra 3d8 piercing damage, and the target must succeed on a DC 17 Strength save or be restrained by brambles. It repeats the save at the end of each of its turns, ending the effect on a success.</p>
+			<p class="indent">A six-foot tree grows from the corpse of a creature it kills, over 1 minute.</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 205</i></p>
+		</description>
+		<sheet usage="2/Short Rest">
+			<description>Bramble shot on a hit: +3d8 piercing, DC 17 Str save or restrained. Hits deal +1d6 lightning. Oracle shot: sense the area around the arrow. [TCSR]</description>
+		</sheet>
+		<setters>
+			<set name="category">Magic Weapons</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="weapon">Longbow</set>
+			<set name="type" addition="longbow">Weapon</set>
+			<set name="attunement">true</set>
+			<set name="rarity">Legendary</set>
+			<set name="enhancement">3</set>
+		</setters>
+	</element>
+
+	<element name="Honor’s Last Stand (Dormant)" type="Magic Item" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_MAGIC_ITEM_HONORS_LAST_STAND_DORMANT">
+		<description>
+			<p>A Vestige of Divergence. It starts dormant, and the GM decides when a moment of growth awakens and then exalts it.</p>
+			<p class="indent">You have a +1 bonus to AC while holding this shield, on top of its normal bonus. You can’t be knocked prone.</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 206</i></p>
+		</description>
+		<sheet>
+			<description>You can’t be knocked prone. [TCSR]</description>
+		</sheet>
+		<setters>
+			<set name="category">Magic Armor</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">secondary</set>
+			<set name="armor">Shield</set>
+			<set name="type" addition="shield">Armor</set>
+			<set name="attunement" addition="by a creature of non-evil alignment">true</set>
+			<set name="rarity">Legendary</set>
+		</setters>
+		<rules>
+			<stat name="ac:misc" value="1" />
+		</rules>
+	</element>
+
+	<element name="Honor’s Last Stand (Awakened)" type="Magic Item" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_MAGIC_ITEM_HONORS_LAST_STAND_AWAKENED">
+		<description>
+			<p>A Vestige of Divergence. It starts dormant, and the GM decides when a moment of growth awakens and then exalts it.</p>
+			<p class="indent">You have a +2 bonus to AC while holding this shield, on top of its normal bonus. You can’t be knocked prone. A creature you successfully shove takes 2d6 force damage. When a creature within 5 feet misses you with an attack, you can use your reaction to try to shove it.</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 206</i></p>
+		</description>
+		<sheet action="Reaction">
+			<description>When a creature within 5 ft. misses you, try to shove it. Shoved creatures take 2d6 force. You can’t be knocked prone. [TCSR]</description>
+		</sheet>
+		<setters>
+			<set name="category">Magic Armor</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">secondary</set>
+			<set name="armor">Shield</set>
+			<set name="type" addition="shield">Armor</set>
+			<set name="attunement" addition="by a creature of non-evil alignment">true</set>
+			<set name="rarity">Legendary</set>
+		</setters>
+		<rules>
+			<stat name="ac:misc" value="2" />
+		</rules>
+	</element>
+
+	<element name="Honor’s Last Stand (Exalted)" type="Magic Item" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_MAGIC_ITEM_HONORS_LAST_STAND_EXALTED">
+		<description>
+			<p>A Vestige of Divergence. It starts dormant, and the GM decides when a moment of growth awakens and then exalts it.</p>
+			<p class="indent">You have a +3 bonus to AC while holding this shield, on top of its normal bonus. You can’t be knocked prone. A creature you successfully shove takes 2d6 force damage. When a creature within 5 feet misses you with an attack, you can use your reaction to try to shove it.</p>
+			<p class="indent">You can move a shoved creature up to 15 feet away. As a bonus action, you give an ally within 5 feet of you a +3 bonus to AC until the start of your next turn or until it leaves that range.</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 206</i></p>
+		</description>
+		<sheet action="Reaction">
+			<description>When a creature within 5 ft. misses you, try to shove it. Shoved creatures take 2d6 force and move up to 15 ft. Bonus action: an ally within 5 ft. gains +3 AC until your next turn. You can’t be knocked prone. [TCSR]</description>
+		</sheet>
+		<setters>
+			<set name="category">Magic Armor</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">secondary</set>
+			<set name="armor">Shield</set>
+			<set name="type" addition="shield">Armor</set>
+			<set name="attunement" addition="by a creature of non-evil alignment">true</set>
+			<set name="rarity">Legendary</set>
+		</setters>
+		<rules>
+			<stat name="ac:misc" value="3" />
+		</rules>
+	</element>
+
+	<element name="Kiss of the Changebringer (Dormant)" type="Magic Item" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_MAGIC_ITEM_KISS_OF_THE_CHANGEBRINGER_DORMANT">
+		<description>
+			<p>A Vestige of Divergence. It starts dormant, and the GM decides when a moment of growth awakens and then exalts it.</p>
+			<p class="indent">You have a +1 bonus to saving throws and are immune to the grappled condition.</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 206</i></p>
+			<div class="reference"><div element="ID_PHB_SPELL_BLINK" /></div>
+		</description>
+		<sheet>
+			<description>You can’t be grappled. [TCSR]</description>
+		</sheet>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">neck</set>
+			<set name="type">Wondrous Item</set>
+			<set name="attunement">true</set>
+			<set name="rarity">Legendary</set>
+		</setters>
+		<rules>
+			<stat name="strength:save:misc" value="1" />
+			<stat name="dexterity:save:misc" value="1" />
+			<stat name="constitution:save:misc" value="1" />
+			<stat name="intelligence:save:misc" value="1" />
+			<stat name="wisdom:save:misc" value="1" />
+			<stat name="charisma:save:misc" value="1" />
+		</rules>
+	</element>
+
+	<element name="Kiss of the Changebringer (Awakened)" type="Magic Item" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_MAGIC_ITEM_KISS_OF_THE_CHANGEBRINGER_AWAKENED">
+		<description>
+			<p>A Vestige of Divergence. It starts dormant, and the GM decides when a moment of growth awakens and then exalts it.</p>
+			<p class="indent">You have a +2 bonus to saving throws and are immune to the grappled and restrained conditions.</p>
+			<p class="indent">You can use an action to cast <i>blink</i> on yourself, once per long rest.</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 206</i></p>
+			<div class="reference"><div element="ID_PHB_SPELL_BLINK" /></div>
+		</description>
+		<sheet action="Action" usage="1/Long Rest">
+			<description>Cast blink. You can’t be grappled or restrained. [TCSR]</description>
+		</sheet>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">neck</set>
+			<set name="type">Wondrous Item</set>
+			<set name="attunement">true</set>
+			<set name="rarity">Legendary</set>
+		</setters>
+		<rules>
+			<stat name="strength:save:misc" value="2" />
+			<stat name="dexterity:save:misc" value="2" />
+			<stat name="constitution:save:misc" value="2" />
+			<stat name="intelligence:save:misc" value="2" />
+			<stat name="wisdom:save:misc" value="2" />
+			<stat name="charisma:save:misc" value="2" />
+		</rules>
+	</element>
+
+	<element name="Kiss of the Changebringer (Exalted)" type="Magic Item" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_MAGIC_ITEM_KISS_OF_THE_CHANGEBRINGER_EXALTED">
+		<description>
+			<p>A Vestige of Divergence. It starts dormant, and the GM decides when a moment of growth awakens and then exalts it.</p>
+			<p class="indent">You have a +3 bonus to saving throws and are immune to the grappled, paralyzed, petrified, and restrained conditions.</p>
+			<p class="indent">You can use an action to cast <i>blink</i> on yourself, once per long rest.</p>
+			<p class="indent">When you make an attack roll, ability check, or saving throw, you can roll another d20 before you know the outcome, and choose which to use. This can’t be used again until you finish a short or long rest.</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 206</i></p>
+			<div class="reference"><div element="ID_PHB_SPELL_BLINK" /></div>
+		</description>
+		<sheet usage="1/Short Rest">
+			<description>Roll another d20 for an attack roll, check, or save, and choose which to use. Also blink (1/long rest). You can’t be grappled, paralyzed, petrified, or restrained. [TCSR]</description>
+		</sheet>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">neck</set>
+			<set name="type">Wondrous Item</set>
+			<set name="attunement">true</set>
+			<set name="rarity">Legendary</set>
+		</setters>
+		<rules>
+			<stat name="strength:save:misc" value="3" />
+			<stat name="dexterity:save:misc" value="3" />
+			<stat name="constitution:save:misc" value="3" />
+			<stat name="intelligence:save:misc" value="3" />
+			<stat name="wisdom:save:misc" value="3" />
+			<stat name="charisma:save:misc" value="3" />
+		</rules>
+	</element>
+
+	<element name="Mythcarver (Dormant)" type="Magic Item" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_MAGIC_ITEM_MYTHCARVER_DORMANT">
+		<description>
+			<p>A Vestige of Divergence. It starts dormant, and the GM decides when a moment of growth awakens and then exalts it.</p>
+			<p class="indent">You have a +1 bonus to attack and damage rolls with this weapon.</p>
+			<p class="indent">It has the finesse property. When you give an ally Bardic Inspiration, you have advantage on attacks with it until the end of your turn.</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 207</i></p>
+		</description>
+		<sheet>
+			<description>Finesse. Advantage on attacks with it until the end of your turn after you give Bardic Inspiration. [TCSR]</description>
+		</sheet>
+		<setters>
+			<set name="category">Magic Weapons</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="weapon">Longsword</set>
+			<set name="type" addition="longsword">Weapon</set>
+			<set name="attunement" addition="by a bard">true</set>
+			<set name="rarity">Legendary</set>
+			<set name="enhancement">1</set>
+		</setters>
+	</element>
+
+	<element name="Mythcarver (Awakened)" type="Magic Item" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_MAGIC_ITEM_MYTHCARVER_AWAKENED">
+		<description>
+			<p>A Vestige of Divergence. It starts dormant, and the GM decides when a moment of growth awakens and then exalts it.</p>
+			<p class="indent">You have a +2 bonus to attack and damage rolls with this weapon. A hit deals an extra 1d6 force damage.</p>
+			<p class="indent">It has the finesse property. When you give an ally Bardic Inspiration, you have advantage on attacks with it until the end of your turn. When you use Bardic Inspiration on an enemy while wielding it, that enemy has disadvantage on its next saving throw.</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 207</i></p>
+		</description>
+		<sheet>
+			<description>Finesse. +1d6 force on a hit. Advantage on attacks with it until the end of your turn after you give Bardic Inspiration. An enemy you use it on has disadvantage on its next save. [TCSR]</description>
+		</sheet>
+		<setters>
+			<set name="category">Magic Weapons</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="weapon">Longsword</set>
+			<set name="type" addition="longsword">Weapon</set>
+			<set name="attunement" addition="by a bard">true</set>
+			<set name="rarity">Legendary</set>
+			<set name="enhancement">2</set>
+		</setters>
+	</element>
+
+	<element name="Mythcarver (Exalted)" type="Magic Item" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_MAGIC_ITEM_MYTHCARVER_EXALTED">
+		<description>
+			<p>A Vestige of Divergence. It starts dormant, and the GM decides when a moment of growth awakens and then exalts it.</p>
+			<p class="indent">You have a +3 bonus to attack and damage rolls with this weapon. A hit deals an extra 1d6 force damage.</p>
+			<p class="indent">It has the finesse property. When you give an ally Bardic Inspiration, you have advantage on attacks with it until the end of your turn. When you use Bardic Inspiration on an enemy while wielding it, that enemy has disadvantage on its next saving throw.</p>
+			<p class="indent">As an action, you make four melee attacks with the sword, then gain 1 level of exhaustion. This can’t be used again until you finish a long rest.</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 207</i></p>
+		</description>
+		<sheet action="Action" usage="1/Long Rest">
+			<description>Make four melee attacks, then gain 1 exhaustion. Finesse. +1d6 force on a hit. Bardic Inspiration gives you advantage with it this turn, or an enemy disadvantage on its next save. [TCSR]</description>
+		</sheet>
+		<setters>
+			<set name="category">Magic Weapons</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="weapon">Longsword</set>
+			<set name="type" addition="longsword">Weapon</set>
+			<set name="attunement" addition="by a bard">true</set>
+			<set name="rarity">Legendary</set>
+			<set name="enhancement">3</set>
+		</setters>
+	</element>
+
+	<element name="Plate of the Dawnmartyr (Dormant)" type="Magic Item" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_MAGIC_ITEM_PLATE_OF_THE_DAWNMARTYR_DORMANT">
+		<description>
+			<p>A Vestige of Divergence. It starts dormant, and the GM decides when a moment of growth awakens and then exalts it.</p>
+			<p class="indent">You have a +1 bonus to AC while wearing this armor.</p>
+			<p class="indent">When a creature within 5 feet of you hits you with a melee attack, you can use your reaction to deal it 1d6 fire damage.</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 208</i></p>
+		</description>
+		<sheet action="Reaction">
+			<description>When a creature within 5 ft. hits you in melee, it takes 1d6 fire. [TCSR]</description>
+		</sheet>
+		<setters>
+			<set name="category">Magic Armor</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">body</set>
+			<set name="armor">Plate</set>
+			<set name="type" addition="plate">Armor</set>
+			<set name="attunement">true</set>
+			<set name="rarity">Legendary</set>
+		</setters>
+		<rules>
+			<stat name="ac:misc" value="1" />
+		</rules>
+	</element>
+
+	<element name="Plate of the Dawnmartyr (Awakened)" type="Magic Item" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_MAGIC_ITEM_PLATE_OF_THE_DAWNMARTYR_AWAKENED">
+		<description>
+			<p>A Vestige of Divergence. It starts dormant, and the GM decides when a moment of growth awakens and then exalts it.</p>
+			<p class="indent">You have a +2 bonus to AC while wearing this armor. You have resistance to fire damage and are immune to the frightened condition.</p>
+			<p class="indent">When a creature within 5 feet of you hits you with a melee attack, you can use your reaction to deal it 2d6 fire damage.</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 208</i></p>
+		</description>
+		<sheet action="Reaction">
+			<description>When a creature within 5 ft. hits you in melee, it takes 2d6 fire. You can’t be frightened. [TCSR]</description>
+		</sheet>
+		<setters>
+			<set name="category">Magic Armor</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">body</set>
+			<set name="armor">Plate</set>
+			<set name="type" addition="plate">Armor</set>
+			<set name="attunement">true</set>
+			<set name="rarity">Legendary</set>
+		</setters>
+		<rules>
+			<stat name="ac:misc" value="2" />
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_FIRE" />
+		</rules>
+	</element>
+
+	<element name="Plate of the Dawnmartyr (Exalted)" type="Magic Item" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_MAGIC_ITEM_PLATE_OF_THE_DAWNMARTYR_EXALTED">
+		<description>
+			<p>A Vestige of Divergence. It starts dormant, and the GM decides when a moment of growth awakens and then exalts it.</p>
+			<p class="indent">You have a +3 bonus to AC while wearing this armor. You have resistance to fire damage and are immune to the frightened condition.</p>
+			<p class="indent">When a creature within 5 feet of you hits you with a melee attack, you can use your reaction to deal it 2d6 fire or radiant damage (your choice).</p>
+			<p class="indent">When you are reduced to 0 hit points, you can regain 1 hit point and stand up. Each enemy within 10 feet takes 2d6 fire or radiant damage (your choice). This can’t be used again until you finish a long rest.</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 208</i></p>
+		</description>
+		<sheet action="Reaction">
+			<description>When a creature within 5 ft. hits you in melee, it takes 2d6 fire or radiant. 1/long rest, at 0 HP: regain 1 HP, stand, and enemies within 10 ft. take 2d6 fire or radiant. You can’t be frightened. [TCSR]</description>
+		</sheet>
+		<setters>
+			<set name="category">Magic Armor</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">body</set>
+			<set name="armor">Plate</set>
+			<set name="type" addition="plate">Armor</set>
+			<set name="attunement">true</set>
+			<set name="rarity">Legendary</set>
+		</setters>
+		<rules>
+			<stat name="ac:misc" value="3" />
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_FIRE" />
+		</rules>
+	</element>
+
+	<element name="Pyremaul (Dormant)" type="Magic Item" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_MAGIC_ITEM_PYREMAUL_DORMANT">
+		<description>
+			<p>A Vestige of Divergence. It starts dormant, and the GM decides when a moment of growth awakens and then exalts it.</p>
+			<p class="indent">You have a +1 bonus to attack rolls with this maul, and a hit deals an extra 1d6 fire damage. It can shed bright light for 30 feet and dim light for 30 more (no action).</p>
+			<p class="indent">The bonus applies to attack rolls but not damage, so it isn’t automatic here.</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 208</i></p>
+		</description>
+		<sheet>
+			<description>Hits deal +1d6 fire. Sheds light at will. +1 to attack rolls only. [TCSR]</description>
+		</sheet>
+		<setters>
+			<set name="category">Magic Weapons</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="weapon">Maul</set>
+			<set name="type" addition="maul">Weapon</set>
+			<set name="attunement">true</set>
+			<set name="rarity">Legendary</set>
+		</setters>
+	</element>
+
+	<element name="Pyremaul (Awakened)" type="Magic Item" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_MAGIC_ITEM_PYREMAUL_AWAKENED">
+		<description>
+			<p>A Vestige of Divergence. It starts dormant, and the GM decides when a moment of growth awakens and then exalts it.</p>
+			<p class="indent">You have a +2 bonus to attack rolls with this maul, and a hit deals an extra 2d6 fire damage. It can shed bright light for 30 feet and dim light for 30 more (no action).</p>
+			<p class="indent">As an action, you slam it into the ground to cast <i>burning hands</i> (2nd level, save DC 15), once per short or long rest. On a critical hit, the target must succeed on a DC 15 Strength save or be knocked prone.</p>
+			<p class="indent">The bonus applies to attack rolls but not damage, so it isn’t automatic here.</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 208</i></p>
+			<div class="reference"><div element="ID_PHB_SPELL_BURNING_HANDS" /></div>
+		</description>
+		<sheet action="Action" usage="1/Short Rest">
+			<description>Cast burning hands (2nd level, DC 15). Hits deal +2d6 fire. Crits knock prone (DC 15 Str). +2 to attack rolls only. [TCSR]</description>
+		</sheet>
+		<setters>
+			<set name="category">Magic Weapons</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="weapon">Maul</set>
+			<set name="type" addition="maul">Weapon</set>
+			<set name="attunement">true</set>
+			<set name="rarity">Legendary</set>
+		</setters>
+	</element>
+
+	<element name="Pyremaul (Exalted)" type="Magic Item" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_MAGIC_ITEM_PYREMAUL_EXALTED">
+		<description>
+			<p>A Vestige of Divergence. It starts dormant, and the GM decides when a moment of growth awakens and then exalts it.</p>
+			<p class="indent">You have a +3 bonus to attack rolls with this maul, and a hit deals an extra 3d6 fire damage. It can shed bright light for 30 feet and dim light for 30 more (no action).</p>
+			<p class="indent">As an action, you slam it into the ground to cast <i>burning hands</i> (3rd level, save DC 17), once per short or long rest. On a critical hit, the target must succeed on a DC 17 Strength save or be knocked prone. The critical hit also deals another 3d6 fire damage.</p>
+			<p class="indent">When you kill a creature with it, you can take 10d10 fire damage, which can’t be reduced and kills you if it drops you to 0 hit points, to turn its corpse and nonmagical gear to ash. Only <i>true resurrection</i> or <i>wish</i> can restore it. This can’t be used again for 7 days.</p>
+			<p class="indent">The bonus applies to attack rolls but not damage, so it isn’t automatic here.</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 208</i></p>
+			<div class="reference"><div element="ID_PHB_SPELL_BURNING_HANDS" /></div>
+		</description>
+		<sheet action="Action" usage="1/Short Rest">
+			<description>Cast burning hands (3rd level, DC 17). Hits deal +3d6 fire. Crits deal another 3d6 fire and knock prone (DC 17 Str). Once per 7 days, take 10d10 fire to burn a creature you killed to ash. +3 to attack rolls only. [TCSR]</description>
+		</sheet>
+		<setters>
+			<set name="category">Magic Weapons</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="weapon">Maul</set>
+			<set name="type" addition="maul">Weapon</set>
+			<set name="attunement">true</set>
+			<set name="rarity">Legendary</set>
+		</setters>
+	</element>
+
+	<element name="Spire of Conflux (Dormant)" type="Magic Item" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_MAGIC_ITEM_SPIRE_OF_CONFLUX_DORMANT">
+		<description>
+			<p>A Vestige of Divergence. It starts dormant, and the GM decides when a moment of growth awakens and then exalts it.</p>
+			<p class="indent">While holding this staff, you have a +1 bonus to spell attack rolls and spell save DC.</p>
+			<p class="indent">It has 8 charges and regains 1d4 + 2 daily at dawn. While holding it, you can expend charges to cast these from it with your spell save DC: <i>burning hands</i> (1 charge), <i>fireball</i> (3).</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 209</i></p>
+		</description>
+		<sheet>
+			<description>Cast burning hands (1 charge), fireball (3). [TCSR]</description>
+		</sheet>
+		<setters>
+			<set name="category">Staffs</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">twohand</set>
+			<set name="type">Staff</set>
+			<set name="attunement" addition="by a spellcaster">true</set>
+			<set name="rarity">Legendary</set>
+			<set name="charges">8</set>
+		</setters>
+		<rules>
+			<stat name="spellcasting:attack" value="1" bonus="spire of conflux" />
+			<stat name="spellcasting:dc" value="1" bonus="spire of conflux" />
+		</rules>
+	</element>
+
+	<element name="Spire of Conflux (Awakened)" type="Magic Item" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_MAGIC_ITEM_SPIRE_OF_CONFLUX_AWAKENED">
+		<description>
+			<p>A Vestige of Divergence. It starts dormant, and the GM decides when a moment of growth awakens and then exalts it.</p>
+			<p class="indent">While holding this staff, you have a +1 bonus to spell attack rolls and spell save DC.</p>
+			<p class="indent">It has 12 charges and regains 1d6 + 2 daily at dawn. While holding it, you can expend charges to cast these from it with your spell save DC: <i>burning hands</i> (1 charge), <i>fireball</i> (3), <i>ice storm</i> (4), <i>conjure elemental</i> (5).</p>
+			<p class="indent">When a spell you cast deals bludgeoning, cold, fire, lightning, or thunder damage, you can reroll a 1 on a damage die and must use the new roll.</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 209</i></p>
+		</description>
+		<sheet>
+			<description>Cast burning hands (1 charge), fireball (3), ice storm (4), conjure elemental (5). Reroll 1s on damage dice of bludgeoning, cold, fire, lightning, or thunder spells. [TCSR]</description>
+		</sheet>
+		<setters>
+			<set name="category">Staffs</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">twohand</set>
+			<set name="type">Staff</set>
+			<set name="attunement" addition="by a spellcaster">true</set>
+			<set name="rarity">Legendary</set>
+			<set name="charges">12</set>
+		</setters>
+		<rules>
+			<stat name="spellcasting:attack" value="1" bonus="spire of conflux" />
+			<stat name="spellcasting:dc" value="1" bonus="spire of conflux" />
+		</rules>
+	</element>
+
+	<element name="Spire of Conflux (Exalted)" type="Magic Item" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_MAGIC_ITEM_SPIRE_OF_CONFLUX_EXALTED">
+		<description>
+			<p>A Vestige of Divergence. It starts dormant, and the GM decides when a moment of growth awakens and then exalts it.</p>
+			<p class="indent">While holding this staff, you have a +2 bonus to spell attack rolls and spell save DC.</p>
+			<p class="indent">It has 20 charges and regains 1d6 + 4 daily at dawn. While holding it, you can expend charges to cast these from it with your spell save DC: <i>burning hands</i> (1 charge), <i>fireball</i> (3), <i>ice storm</i> (4), <i>conjure elemental</i> (5), <i>chain lightning</i> (6), <i>fire storm</i> (7).</p>
+			<p class="indent">When a spell you cast deals bludgeoning, cold, fire, lightning, or thunder damage, you can reroll a 1 on a damage die and must use the new roll.</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 209</i></p>
+		</description>
+		<sheet>
+			<description>Cast burning hands (1 charge), fireball (3), ice storm (4), conjure elemental (5), chain lightning (6), fire storm (7). Reroll 1s on damage dice of bludgeoning, cold, fire, lightning, or thunder spells. [TCSR]</description>
+		</sheet>
+		<setters>
+			<set name="category">Staffs</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">twohand</set>
+			<set name="type">Staff</set>
+			<set name="attunement" addition="by a spellcaster">true</set>
+			<set name="rarity">Legendary</set>
+			<set name="charges">20</set>
+		</setters>
+		<rules>
+			<stat name="spellcasting:attack" value="2" bonus="spire of conflux" />
+			<stat name="spellcasting:dc" value="2" bonus="spire of conflux" />
+		</rules>
+	</element>
+
+	<element name="Star Razor (Dormant)" type="Magic Item" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_MAGIC_ITEM_STAR_RAZOR_DORMANT">
+		<description>
+			<p>A Vestige of Divergence. It starts dormant, and the GM decides when a moment of growth awakens and then exalts it.</p>
+			<p class="indent">While holding it, you can use a bonus action to speak <i>Galas-var</i> and make it glow (bright light 20 feet, dim light 20 more) or stop. It also stops if you drop or sheathe it. While it glows, you have a +1 bonus to attack and damage rolls with it and resistance to radiant damage.</p>
+			<p class="indent">You can use an action to cast <i>faerie fire</i> from it (save DC 13, no components). Each can’t be cast from it again until the next dawn.</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 210</i></p>
+			<div class="reference"><div element="ID_PHB_SPELL_FAERIE_FIRE" /></div>
+		</description>
+		<sheet action="Bonus Action">
+			<description>Glow (20 ft./20 ft.): +1 to attacks and damage (included), radiant resistance. Action: cast faerie fire (DC 13, 1/day). [TCSR]</description>
+		</sheet>
+		<setters>
+			<set name="category">Magic Weapons</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="weapon">Longsword</set>
+			<set name="type" addition="longsword">Weapon</set>
+			<set name="attunement">true</set>
+			<set name="rarity">Legendary</set>
+			<set name="enhancement">1</set>
+		</setters>
+	</element>
+
+	<element name="Star Razor (Awakened)" type="Magic Item" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_MAGIC_ITEM_STAR_RAZOR_AWAKENED">
+		<description>
+			<p>A Vestige of Divergence. It starts dormant, and the GM decides when a moment of growth awakens and then exalts it.</p>
+			<p class="indent">While holding it, you can use a bonus action to speak <i>Galas-var</i> and make it glow (bright light 20 feet, dim light 20 more) or stop. It also stops if you drop or sheathe it. While it glows, you have a +2 bonus to attack and damage rolls with it and resistance to radiant damage.</p>
+			<p class="indent">You can use an action to cast <i>faerie fire</i> or <i>see invisibility</i> from it (save DC 15, no components). Each can’t be cast from it again until the next dawn.</p>
+			<p class="indent">When a creature within 5 feet of you hits you with a melee attack, you can use your reaction to deal it 1d8 radiant damage.</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 210</i></p>
+			<div class="reference"><div element="ID_PHB_SPELL_FAERIE_FIRE" /></div>
+		</description>
+		<sheet action="Bonus Action">
+			<description>Glow (20 ft./20 ft.): +2 to attacks and damage (included), radiant resistance. Action: cast faerie fire (DC 15) or see invisibility (each 1/day). Reaction when hit in melee: 1d8 radiant to the attacker. [TCSR]</description>
+		</sheet>
+		<setters>
+			<set name="category">Magic Weapons</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="weapon">Longsword</set>
+			<set name="type" addition="longsword">Weapon</set>
+			<set name="attunement">true</set>
+			<set name="rarity">Legendary</set>
+			<set name="enhancement">2</set>
+		</setters>
+	</element>
+
+	<element name="Star Razor (Exalted)" type="Magic Item" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_MAGIC_ITEM_STAR_RAZOR_EXALTED">
+		<description>
+			<p>A Vestige of Divergence. It starts dormant, and the GM decides when a moment of growth awakens and then exalts it.</p>
+			<p class="indent">While holding it, you can use a bonus action to speak <i>Galas-var</i> and make it glow (bright light 20 feet, dim light 20 more) or stop. It also stops if you drop or sheathe it. While it glows, you have a +3 bonus to attack and damage rolls with it and resistance to radiant damage.</p>
+			<p class="indent">You can use an action to cast <i>faerie fire</i>, <i>see invisibility</i>, or <i>fly</i> from it (save DC 17, no components). Each can’t be cast from it again until the next dawn.</p>
+			<p class="indent">When a creature within 5 feet of you hits you with a melee attack, you can use your reaction to deal it 1d12 radiant damage, then teleport to an unoccupied space you can see within 15 feet.</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 210</i></p>
+			<div class="reference"><div element="ID_PHB_SPELL_FAERIE_FIRE" /></div>
+		</description>
+		<sheet action="Bonus Action">
+			<description>Glow (20 ft./20 ft.): +3 to attacks and damage (included), radiant resistance. Action: cast faerie fire (DC 17), see invisibility, or fly (each 1/day). Reaction when hit in melee: 1d12 radiant to the attacker, and teleport 15 ft. [TCSR]</description>
+		</sheet>
+		<setters>
+			<set name="category">Magic Weapons</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="weapon">Longsword</set>
+			<set name="type" addition="longsword">Weapon</set>
+			<set name="attunement">true</set>
+			<set name="rarity">Legendary</set>
+			<set name="enhancement">3</set>
+		</setters>
+	</element>
+
+	<element name="Titanstone Knuckles (Dormant)" type="Magic Item" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_MAGIC_ITEM_TITANSTONE_KNUCKLES_DORMANT">
+		<description>
+			<p>A Vestige of Divergence. It starts dormant, and the GM decides when a moment of growth awakens and then exalts it.</p>
+			<p class="indent">Your Strength is 22 while you wear these gauntlets. Your weapon attacks deal double damage to objects and structures.</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 211</i></p>
+		</description>
+		<sheet>
+			<description>Weapon attacks deal double damage to objects and structures. [TCSR]</description>
+		</sheet>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">hands</set>
+			<set name="type">Wondrous Item</set>
+			<set name="attunement">true</set>
+			<set name="rarity">Legendary</set>
+		</setters>
+		<rules>
+			<stat name="strength:score:set" value="22" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Titanstone Knuckles (Awakened)" type="Magic Item" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_MAGIC_ITEM_TITANSTONE_KNUCKLES_AWAKENED">
+		<description>
+			<p>A Vestige of Divergence. It starts dormant, and the GM decides when a moment of growth awakens and then exalts it.</p>
+			<p class="indent">Your Strength is 24 while you wear these gauntlets. Your weapon attacks deal double damage to objects and structures.</p>
+			<p class="indent">You can use an action to cast <i>enlarge/reduce</i> on yourself (enlarge only) for 10 minutes, once per long rest.</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 211</i></p>
+		</description>
+		<sheet action="Action" usage="1/Long Rest">
+			<description>Enlarge yourself for 10 minutes. Weapon attacks deal double damage to objects and structures. [TCSR]</description>
+		</sheet>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">hands</set>
+			<set name="type">Wondrous Item</set>
+			<set name="attunement">true</set>
+			<set name="rarity">Legendary</set>
+		</setters>
+		<rules>
+			<stat name="strength:score:set" value="24" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Titanstone Knuckles (Exalted)" type="Magic Item" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_MAGIC_ITEM_TITANSTONE_KNUCKLES_EXALTED">
+		<description>
+			<p>A Vestige of Divergence. It starts dormant, and the GM decides when a moment of growth awakens and then exalts it.</p>
+			<p class="indent">Your Strength is 26 while you wear these gauntlets. Your weapon attacks deal double damage to objects and structures.</p>
+			<p class="indent">You can use an action to cast <i>enlarge/reduce</i> on yourself (enlarge only) for 10 minutes, once per long rest. While enlarged this way, you have resistance to cold, fire, lightning, and thunder damage.</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 211</i></p>
+		</description>
+		<sheet action="Action" usage="1/Long Rest">
+			<description>Enlarge yourself for 10 minutes, with resistance to cold, fire, lightning, and thunder. Weapon attacks deal double damage to objects and structures. [TCSR]</description>
+		</sheet>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">hands</set>
+			<set name="type">Wondrous Item</set>
+			<set name="attunement">true</set>
+			<set name="rarity">Legendary</set>
+		</setters>
+		<rules>
+			<stat name="strength:score:set" value="26" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Whisper (Dormant)" type="Magic Item" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_MAGIC_ITEM_WHISPER_DORMANT">
+		<description>
+			<p>A Vestige of Divergence. It starts dormant, and the GM decides when a moment of growth awakens and then exalts it.</p>
+			<p class="indent">You have a +1 bonus to attack and damage rolls with this weapon.</p>
+			<p class="indent">On a critical hit, the target must succeed on a DC 13 Wisdom save or be frightened of you for 1 minute. On a success, it is immune to this for 24 hours.</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 211</i></p>
+		</description>
+		<sheet>
+			<description>Crits frighten (DC 13 Wis, 1 minute). [TCSR]</description>
+		</sheet>
+		<setters>
+			<set name="category">Magic Weapons</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="weapon">Dagger</set>
+			<set name="type" addition="dagger">Weapon</set>
+			<set name="attunement">true</set>
+			<set name="rarity">Legendary</set>
+			<set name="enhancement">1</set>
+		</setters>
+	</element>
+
+	<element name="Whisper (Awakened)" type="Magic Item" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_MAGIC_ITEM_WHISPER_AWAKENED">
+		<description>
+			<p>A Vestige of Divergence. It starts dormant, and the GM decides when a moment of growth awakens and then exalts it.</p>
+			<p class="indent">You have a +2 bonus to attack and damage rolls with this weapon. A hit deals an extra 1d6 psychic damage.</p>
+			<p class="indent">On a critical hit, the target must succeed on a DC 15 Wisdom save or be frightened of you for 1 minute. On a success, it is immune to this for 24 hours.</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 211</i></p>
+		</description>
+		<sheet>
+			<description>+1d6 psychic on a hit. Crits frighten (DC 15 Wis, 1 minute). [TCSR]</description>
+		</sheet>
+		<setters>
+			<set name="category">Magic Weapons</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="weapon">Dagger</set>
+			<set name="type" addition="dagger">Weapon</set>
+			<set name="attunement">true</set>
+			<set name="rarity">Legendary</set>
+			<set name="enhancement">2</set>
+		</setters>
+	</element>
+
+	<element name="Whisper (Exalted)" type="Magic Item" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_MAGIC_ITEM_WHISPER_EXALTED">
+		<description>
+			<p>A Vestige of Divergence. It starts dormant, and the GM decides when a moment of growth awakens and then exalts it.</p>
+			<p class="indent">You have a +3 bonus to attack and damage rolls with this weapon. A hit deals an extra 1d8 psychic damage.</p>
+			<p class="indent">On a critical hit, the target must succeed on a DC 17 Wisdom save or be frightened of you for 1 minute. On a success, it is immune to this for 24 hours.</p>
+			<p class="indent">When you make a ranged attack with it, you can merge with the blade as part of the attack. On a hit, you appear in an unoccupied space within 5 feet of the target. On a miss, you appear where the dagger lands, usually 1d6 × 5 feet from the target. Either way, it is in your hand.</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 211</i></p>
+		</description>
+		<sheet>
+			<description>+1d8 psychic on a hit. Crits frighten (DC 17 Wis, 1 minute). Throw it to teleport next to the target. [TCSR]</description>
+		</sheet>
+		<setters>
+			<set name="category">Magic Weapons</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="weapon">Dagger</set>
+			<set name="type" addition="dagger">Weapon</set>
+			<set name="attunement">true</set>
+			<set name="rarity">Legendary</set>
+			<set name="enhancement">3</set>
+		</setters>
+	</element>
+
+	<element name="Wraps of Dyamak (Dormant)" type="Magic Item" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_MAGIC_ITEM_WRAPS_OF_DYAMAK_DORMANT">
+		<description>
+			<p>A Vestige of Divergence. It starts dormant, and the GM decides when a moment of growth awakens and then exalts it.</p>
+			<p class="indent">You have a +1 bonus to attack and damage rolls with unarmed strikes. When you finish a short or long rest, you gain temporary hit points equal to your total ki points.</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 212</i></p>
+			<div class="reference"><div element="ID_PHB_SPELL_MISTY_STEP" /></div>
+		</description>
+		<sheet>
+			<description>+1 to unarmed attack and damage rolls. Gain {{level:monk}} temporary HP when you finish a rest. [TCSR]</description>
+		</sheet>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">hands</set>
+			<set name="type">Wondrous Item</set>
+			<set name="attunement" addition="by a monk">true</set>
+			<set name="rarity">Legendary</set>
+		</setters>
+	</element>
+
+	<element name="Wraps of Dyamak (Awakened)" type="Magic Item" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_MAGIC_ITEM_WRAPS_OF_DYAMAK_AWAKENED">
+		<description>
+			<p>A Vestige of Divergence. It starts dormant, and the GM decides when a moment of growth awakens and then exalts it.</p>
+			<p class="indent">You have a +2 bonus to attack and damage rolls with unarmed strikes. When you finish a short or long rest, you gain temporary hit points equal to your total ki points.</p>
+			<p class="indent">You can cast <i>misty step</i> as a bonus action. You can’t do so again until you finish a short or long rest or score a critical hit with an unarmed strike against a hostile creature.</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 212</i></p>
+			<div class="reference"><div element="ID_PHB_SPELL_MISTY_STEP" /></div>
+		</description>
+		<sheet action="Bonus Action" usage="1/Short Rest">
+			<description>Cast misty step (also recharges on an unarmed crit). +2 to unarmed attack and damage rolls. Gain {{level:monk}} temporary HP when you finish a rest. [TCSR]</description>
+		</sheet>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">hands</set>
+			<set name="type">Wondrous Item</set>
+			<set name="attunement" addition="by a monk">true</set>
+			<set name="rarity">Legendary</set>
+		</setters>
+	</element>
+
+	<element name="Wraps of Dyamak (Exalted)" type="Magic Item" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_MAGIC_ITEM_WRAPS_OF_DYAMAK_EXALTED">
+		<description>
+			<p>A Vestige of Divergence. It starts dormant, and the GM decides when a moment of growth awakens and then exalts it.</p>
+			<p class="indent">You have a +3 bonus to attack and damage rolls with unarmed strikes. When you finish a short or long rest, you gain temporary hit points equal to your total ki points.</p>
+			<p class="indent">You can cast <i>misty step</i> as a bonus action. You can’t do so again until you finish a short or long rest or score a critical hit with an unarmed strike against a hostile creature.</p>
+			<p class="indent">When you hit with an unarmed strike, you can deal an extra 6d6 necrotic damage and regain that many hit points. You can’t do so again until you finish a long rest or score a critical hit with an unarmed strike against a hostile creature.</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 212</i></p>
+			<div class="reference"><div element="ID_PHB_SPELL_MISTY_STEP" /></div>
+		</description>
+		<sheet action="Bonus Action" usage="1/Short Rest">
+			<description>Cast misty step. Ravenous strike (1/long rest): +6d6 necrotic on an unarmed hit, and regain that many HP. Both recharge on an unarmed crit. +3 to unarmed attack and damage rolls. Gain {{level:monk}} temporary HP when you finish a rest. [TCSR]</description>
+		</sheet>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">hands</set>
+			<set name="type">Wondrous Item</set>
+			<set name="attunement" addition="by a monk">true</set>
+			<set name="rarity">Legendary</set>
+		</setters>
+	</element>
+</elements>

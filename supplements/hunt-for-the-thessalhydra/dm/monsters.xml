@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Monsters</name>
+		<description>Stat blocks from Stranger Things: Hunt for the Thessalhydra.</description>
+		<update version="0.0.1">
+			<file name="monsters.xml" url="https://raw.githubusercontent.com/XplosiveP3nguin/DnD-Build-Content-Repo/master/supplements/hunt-for-the-thessalhydra/dm/monsters.xml" />
+		</update>
+	</info>
+
+	<element name="Demogorgon (Upside Down)" type="Information" source="Stranger Things: Hunt for the Thessalhydra" id="ID_WOTC_STHT_INFORMATION_DEMOGORGON_UPSIDE_DOWN_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Medium monstrosity, unaligned</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 15 (natural armor)</li>
+				<li><strong>Hit Points</strong> 60 (8d8 + 24)</li>
+				<li><strong>Speed</strong> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>16 (+3)</td><td>12 (+1)</td><td>16 (+3)</td><td>3 (-4)</td><td>12 (+1)</td><td>5 (-3)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Skills</strong> Perception +3, Stealth +5</li>
+				<li><strong>Senses</strong> blindsight 60 ft., passive Perception 13</li>
+				<li><strong>Languages</strong> —</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 4 (1,100 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Keen Smell.</em></strong> The demogorgon has advantage on Wisdom (Perception) checks that rely on smell.</li>
+				<li><strong><em>Blood Frenzy.</em></strong> The demogorgon has advantage on melee attack rolls against any creature that doesn’t have all its hit points.</li>
+				<li><strong><em>Regeneration.</em></strong> The demogorgon regains 10 hit points at the start of its turn. Acid or fire damage stops this at the start of the demogorgon’s next turn. It dies only if it starts its turn with 0 hit points and doesn’t regenerate.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> The demogorgon makes one attack with its bite and two with its claws.</li>
+				<li><strong><em>Bite.</em></strong> <em>Melee Weapon Attack:</em> +5 to hit, reach 5 ft., one target. <em>Hit:</em> 7 (1d8 + 3) piercing damage.</li>
+				<li><strong><em>Claw.</em></strong> <em>Melee Weapon Attack:</em> +5 to hit, reach 5 ft., one target. <em>Hit:</em> 12 (2d8 + 3) slashing damage.</li>
+			</ul>
+			<p><em>Source: Stranger Things: Hunt for the Thessalhydra, p. 41</em></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">monstrosity</set>
+			<set name="alignment">unaligned</set>
+			<set name="ac">15 (natural armor)</set>
+			<set name="hp">60 (8d8 + 24)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">16</set>
+			<set name="dexterity">12</set>
+			<set name="constitution">16</set>
+			<set name="intelligence">3</set>
+			<set name="wisdom">12</set>
+			<set name="charisma">5</set>
+			<set name="skills">Perception +3, Stealth +5</set>
+			<set name="senses">blindsight 60 ft., passive Perception 13</set>
+			<set name="languages">—</set>
+			<set name="challenge">4</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Thessalhydra" type="Information" source="Stranger Things: Hunt for the Thessalhydra" id="ID_WOTC_STHT_INFORMATION_THESSALHYDRA_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Huge monstrosity, unaligned</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 14 (natural armor)</li>
+				<li><strong>Hit Points</strong> 69 (6d12 + 30)</li>
+				<li><strong>Speed</strong> 30 ft., swim 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>19 (+4)</td><td>12 (+1)</td><td>20 (+5)</td><td>5 (-3)</td><td>10 (+0)</td><td>7 (-2)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Skills</strong> Perception +4</li>
+				<li><strong>Damage Immunities</strong> acid</li>
+				<li><strong>Condition Immunities</strong> blinded, charmed, deafened, frightened, stunned</li>
+				<li><strong>Senses</strong> darkvision 60 ft., passive Perception 14</li>
+				<li><strong>Languages</strong> —</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 4 (1,100 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +2</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> The thessalhydra makes one maw attack and one Flurry of Bites.</li>
+				<li><strong><em>Flurry of Bites.</em></strong> <em>Melee Weapon Attack:</em> +7 to hit, reach 10 ft., one target. <em>Hit:</em> 7 (1d6 + 4) piercing damage plus 10 (4d4) poison damage.</li>
+				<li><strong><em>Maw.</em></strong> <em>Melee Weapon Attack:</em> +7 to hit, reach 5 ft., one target. <em>Hit:</em> 9 (1d10 + 4) piercing damage plus 5 (1d10) acid damage.</li>
+				<li><strong><em>Tail Pincer.</em></strong> <em>Melee Weapon Attack:</em> +7 to hit, reach 10 ft., one target. <em>Hit:</em> 10 (1d12 + 4) slashing damage, and the target is grappled. It can use its action to escape with a DC 14 Strength (Athletics) or Dexterity (Acrobatics) check. Until the grapple ends, the thessalhydra can’t use its tail pincer.</li>
+				<li><strong><em>Acid Saliva (Recharge 5–6).</em></strong> Each creature within 10 feet of a point the thessalhydra can see within 30 feet must make a DC 15 Dexterity saving throw, taking 18 (4d8) acid damage on a failure, or half as much damage on a success.</li>
+			</ul>
+			<h4 style="margin-top:10px">Legendary Actions</h4>
+			<p>The thessalhydra can take 2 legendary actions, choosing from the options below. Only one legendary action option can be used at a time and only at the end of another creature’s turn. The thessalhydra regains spent legendary actions at the start of its turn.</p>
+			<ul class="unstyled">
+				<li><strong><em>Detect.</em></strong> The thessalhydra makes a Wisdom (Perception) check with advantage.</li>
+				<li><strong><em>Tail Swipe.</em></strong> The thessalhydra makes a tail pincer attack.</li>
+			</ul>
+			<p><em>Source: Stranger Things: Hunt for the Thessalhydra, p. 46</em></p>
+		</description>
+		<setters>
+			<set name="size">Huge</set>
+			<set name="type">monstrosity</set>
+			<set name="alignment">unaligned</set>
+			<set name="ac">14 (natural armor)</set>
+			<set name="hp">69 (6d12 + 30)</set>
+			<set name="speed">30 ft., swim 30 ft.</set>
+			<set name="strength">19</set>
+			<set name="dexterity">12</set>
+			<set name="constitution">20</set>
+			<set name="intelligence">5</set>
+			<set name="wisdom">10</set>
+			<set name="charisma">7</set>
+			<set name="skills">Perception +4</set>
+			<set name="immunities">acid</set>
+			<set name="conditionImmunities">blinded, charmed, deafened, frightened, stunned</set>
+			<set name="senses">darkvision 60 ft., passive Perception 14</set>
+			<set name="languages">—</set>
+			<set name="challenge">4</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+</elements>

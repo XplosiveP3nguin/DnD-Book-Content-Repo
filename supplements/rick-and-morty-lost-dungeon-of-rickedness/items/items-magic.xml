@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Magic Items</name>
+		<description>Personal-use Aurora content for Dungeons &amp; Dragons vs. Rick and Morty. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Concertina of Ice" type="Magic Item" source="Dungeons &amp; Dragons vs. Rick and Morty" id="ID_RMLDR_MAGIC_ITEM_CONCERTINA_OF_ICE">
+		<description>
+			<p>While playing this concertina, you can use an action to freeze an area of mist or water solid, up to 30 feet in diameter and 6 inches deep. You can’t do so again until the next dawn. (The book doesn’t name this item.)</p>
+			<p><i>Source: Dungeons &amp; Dragons vs. Rick and Morty, PDF p. 27</i></p>
+		</description>
+		<sheet action="Action" usage="1/Dawn">
+			<description>Freeze mist or water solid, up to 30 ft. across and 6 in. deep. [RMLDR]</description>
+		</sheet>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">onehand</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Rare</set>
+		</setters>
+	</element>
+
+	<element name="Meeseeks Box" type="Magic Item" source="Dungeons &amp; Dragons vs. Rick and Morty" id="ID_RMLDR_MAGIC_ITEM_MEESEEKS_BOX">
+		<description>
+			<p>Pressing the button summons a Meeseeks, which lives only to fulfill one purpose you give it. Away from its pedestal, roll a d20 each time and add the number of Meeseeks summoned so far. If the total is higher than 20, the box implodes. (The book gives no rarity.)</p>
+			<p><i>Source: Dungeons &amp; Dragons vs. Rick and Morty, PDF p. 17</i></p>
+		</description>
+		<sheet>
+			<description>Press the button to summon a Meeseeks. Roll d20 + the number summoned so far: over 20, the box implodes. [RMLDR]</description>
+		</sheet>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">misc</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Unknown</set>
+		</setters>
+	</element>
+
+	<element name="Gemstone Crown" type="Magic Item" source="Dungeons &amp; Dragons vs. Rick and Morty" id="ID_RMLDR_MAGIC_ITEM_GEMSTONE_CROWN">
+		<description>
+			<p>This crown is worth 800 gp and works as <i>winged boots</i>, though flying feels like being tugged along by the head. In the adventure, it vanishes when you leave.</p>
+			<p><i>Source: Dungeons &amp; Dragons vs. Rick and Morty, PDF p. 30</i></p>
+		</description>
+		<sheet>
+			<description>Fly for up to 4 hours at your walking speed, as winged boots. [RMLDR]</description>
+		</sheet>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">head</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Unknown</set>
+		</setters>
+	</element>
+
+	<element name="Sapphire Tiara" type="Magic Item" source="Dungeons &amp; Dragons vs. Rick and Morty" id="ID_RMLDR_MAGIC_ITEM_SAPPHIRE_TIARA">
+		<description>
+			<p>This tiara is worth 900 gp. Once until the next dawn, you can cast <i>fireball</i> (save DC 12) from it. In the adventure, it vanishes when you leave.</p>
+			<p><i>Source: Dungeons &amp; Dragons vs. Rick and Morty, PDF p. 30</i></p>
+			<div class="reference"><div element="ID_PHB_SPELL_FIREBALL" /></div>
+		</description>
+		<sheet action="Action" usage="1/Dawn">
+			<description>Cast Fireball (save DC 12). [RMLDR]</description>
+		</sheet>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">head</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Unknown</set>
+		</setters>
+	</element>
+
+	<element name="Golden Top Hat" type="Magic Item" source="Dungeons &amp; Dragons vs. Rick and Morty" id="ID_RMLDR_MAGIC_ITEM_GOLDEN_TOP_HAT">
+		<description>
+			<p>This hat is worth 500 gp. You have a +5 bonus to all saving throws while wearing it. In the adventure, it vanishes when you leave.</p>
+			<p><i>Source: Dungeons &amp; Dragons vs. Rick and Morty, PDF p. 30</i></p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">head</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Unknown</set>
+		</setters>
+		<rules>
+			<stat name="strength:save:misc" value="5" />
+			<stat name="dexterity:save:misc" value="5" />
+			<stat name="constitution:save:misc" value="5" />
+			<stat name="intelligence:save:misc" value="5" />
+			<stat name="wisdom:save:misc" value="5" />
+			<stat name="charisma:save:misc" value="5" />
+		</rules>
+	</element>
+
+	<element name="Bowl of Balanced Gems" type="Magic Item" source="Dungeons &amp; Dragons vs. Rick and Morty" id="ID_RMLDR_MAGIC_ITEM_BOWL_OF_BALANCED_GEMS">
+		<description>
+			<p>This bowl of rolling gems, balanced on your head, is worth 1,000 gp. You have a +5 bonus to all ability checks while wearing it. In the adventure, it vanishes when you leave.</p>
+			<p><i>Source: Dungeons &amp; Dragons vs. Rick and Morty, PDF p. 30</i></p>
+		</description>
+		<sheet>
+			<description>+5 bonus to all ability checks. [RMLDR]</description>
+		</sheet>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">head</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Unknown</set>
+		</setters>
+	</element>
+</elements>

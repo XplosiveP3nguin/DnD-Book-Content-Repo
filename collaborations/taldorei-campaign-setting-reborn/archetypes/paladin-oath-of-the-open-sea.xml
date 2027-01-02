@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Oath of the Open Sea</name>
+		<description>Personal-use Aurora content for Tal’Dorei Campaign Setting Reborn. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Oath of the Open Sea" type="Archetype" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_ARCHETYPE_PALADIN_OATH_OF_THE_OPEN_SEA">
+		<supports>Sacred Oath</supports>
+		<description>
+			<p class="flavor">The horizon belongs to everyone. You sail against whoever says otherwise.</p>
+			<div element="ID_TCSR_ARCHETYPE_FEATURE_PALADIN_OATH_OF_THE_OPEN_SEA_TENETS_OF_THE_OPEN_SEA" />
+			<div element="ID_TCSR_ARCHETYPE_FEATURE_PALADIN_OATH_OF_THE_OPEN_SEA_OATH_OF_THE_OPEN_SEA_SPELLS" />
+			<div element="ID_TCSR_ARCHETYPE_FEATURE_PALADIN_OATH_OF_THE_OPEN_SEA_CHANNEL_DIVINITY_MARINE_LAYER" />
+			<div element="ID_TCSR_ARCHETYPE_FEATURE_PALADIN_OATH_OF_THE_OPEN_SEA_CHANNEL_DIVINITY_FURY_OF_THE_TIDES" />
+			<div element="ID_TCSR_ARCHETYPE_FEATURE_PALADIN_OATH_OF_THE_OPEN_SEA_AURA_OF_LIBERATION" />
+			<div element="ID_TCSR_ARCHETYPE_FEATURE_PALADIN_OATH_OF_THE_OPEN_SEA_STORMY_WATERS" />
+			<div element="ID_TCSR_ARCHETYPE_FEATURE_PALADIN_OATH_OF_THE_OPEN_SEA_MYTHIC_SWASHBUCKLER" />
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 174</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_TCSR_ARCHETYPE_FEATURE_PALADIN_OATH_OF_THE_OPEN_SEA_TENETS_OF_THE_OPEN_SEA" level="3" />
+			<grant type="Archetype Feature" id="ID_TCSR_ARCHETYPE_FEATURE_PALADIN_OATH_OF_THE_OPEN_SEA_OATH_OF_THE_OPEN_SEA_SPELLS" level="3" />
+			<grant type="Archetype Feature" id="ID_TCSR_ARCHETYPE_FEATURE_PALADIN_OATH_OF_THE_OPEN_SEA_CHANNEL_DIVINITY_MARINE_LAYER" level="3" />
+			<grant type="Archetype Feature" id="ID_TCSR_ARCHETYPE_FEATURE_PALADIN_OATH_OF_THE_OPEN_SEA_CHANNEL_DIVINITY_FURY_OF_THE_TIDES" level="3" />
+			<grant type="Archetype Feature" id="ID_TCSR_ARCHETYPE_FEATURE_PALADIN_OATH_OF_THE_OPEN_SEA_AURA_OF_LIBERATION" level="7" />
+			<grant type="Archetype Feature" id="ID_TCSR_ARCHETYPE_FEATURE_PALADIN_OATH_OF_THE_OPEN_SEA_STORMY_WATERS" level="15" />
+			<grant type="Archetype Feature" id="ID_TCSR_ARCHETYPE_FEATURE_PALADIN_OATH_OF_THE_OPEN_SEA_MYTHIC_SWASHBUCKLER" level="20" />
+		</rules>
+	</element>
+
+	<element name="Tenets of the Open Sea" type="Archetype Feature" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_ARCHETYPE_FEATURE_PALADIN_OATH_OF_THE_OPEN_SEA_TENETS_OF_THE_OPEN_SEA">
+		<description>
+			<p><b><i>Live Free.</i></b> Everyone should chart their own path. Strike down those who would dominate others.</p>
+			<p class="indent"><b><i>Trust the Skies.</i></b> Heed what wind and storm tell you.</p>
+			<p class="indent"><b><i>Adapt Like the Water.</i></b> Flow around obstacles, or become one.</p>
+			<p class="indent"><b><i>Explore the Uncharted.</i></b> Seek out mysteries, and you will find those who hide their crimes.</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 175</i></p>
+		</description>
+		<sheet display="false" />
+	</element>
+
+	<element name="Oath of the Open Sea Spells" type="Archetype Feature" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_ARCHETYPE_FEATURE_PALADIN_OATH_OF_THE_OPEN_SEA_OATH_OF_THE_OPEN_SEA_SPELLS">
+		<description>
+			<p>You always have these spells prepared.</p>
+			<table><thead><tr><td>Paladin Level</td><td>Spells</td></tr></thead><tr><td>3</td><td><i>Create or Destroy Water, Expeditious Retreat</i></td></tr><tr><td>5</td><td><i>Augury, Misty Step</i></td></tr><tr><td>9</td><td><i>Call Lightning, Freedom of the Waves</i></td></tr><tr><td>13</td><td><i>Control Water, Freedom of Movement</i></td></tr><tr><td>17</td><td><i>Commune with Nature, Freedom of the Winds</i></td></tr></table>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 175</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Spell" id="ID_PHB_SPELL_CREATE_OR_DESTROY_WATER" level="3" spellcasting="Paladin" prepared="true" />
+			<grant type="Spell" id="ID_PHB_SPELL_EXPEDITIOUS_RETREAT" level="3" spellcasting="Paladin" prepared="true" />
+			<grant type="Spell" id="ID_PHB_SPELL_AUGURY" level="5" spellcasting="Paladin" prepared="true" />
+			<grant type="Spell" id="ID_PHB_SPELL_MISTY_STEP" level="5" spellcasting="Paladin" prepared="true" />
+			<grant type="Spell" id="ID_PHB_SPELL_CALL_LIGHTNING" level="9" spellcasting="Paladin" prepared="true" />
+			<grant type="Spell" id="ID_TCSR_SPELL_FREEDOM_OF_THE_WAVES" level="9" spellcasting="Paladin" prepared="true" />
+			<grant type="Spell" id="ID_PHB_SPELL_CONTROL_WATER" level="13" spellcasting="Paladin" prepared="true" />
+			<grant type="Spell" id="ID_PHB_SPELL_FREEDOM_OF_MOVEMENT" level="13" spellcasting="Paladin" prepared="true" />
+			<grant type="Spell" id="ID_PHB_SPELL_COMMUNE_WITH_NATURE" level="17" spellcasting="Paladin" prepared="true" />
+			<grant type="Spell" id="ID_TCSR_SPELL_FREEDOM_OF_THE_WINDS" level="17" spellcasting="Paladin" prepared="true" />
+		</rules>
+	</element>
+
+	<element name="Channel Divinity: Marine Layer" type="Archetype Feature" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_ARCHETYPE_FEATURE_PALADIN_OATH_OF_THE_OPEN_SEA_CHANNEL_DIVINITY_MARINE_LAYER">
+		<description>
+			<p>As an action, you surround yourself with fog out to 20 feet for 10 minutes. It moves with you, spreads around corners, and can’t be dispersed unless you end it (no action). The area is heavily obscured, but only lightly for you and creatures within 5 feet of you.</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 175</i></p>
+		</description>
+		<sheet action="Action">
+			<description>Channel Divinity: fog out to 20 ft. moves with you for 10 minutes. Heavily obscured, but only lightly for you and creatures within 5 ft. of you. [TCSR]</description>
+		</sheet>
+	</element>
+
+	<element name="Channel Divinity: Fury of the Tides" type="Archetype Feature" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_ARCHETYPE_FEATURE_PALADIN_OATH_OF_THE_OPEN_SEA_CHANNEL_DIVINITY_FURY_OF_THE_TIDES">
+		<description>
+			<p>As a bonus action, for 1 minute, once per turn when you hit a creature with a weapon attack you can push it 10 feet away. If it is pushed into an obstacle or another creature, it takes bludgeoning damage equal to your Charisma modifier.</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 175</i></p>
+		</description>
+		<sheet action="Bonus Action">
+			<description>Channel Divinity: for 1 minute, once per turn a weapon hit can push the target 10 ft. If it hits an obstacle or creature, it takes {{charisma:modifier}} bludgeoning damage. [TCSR]</description>
+		</sheet>
+	</element>
+
+	<element name="Aura of Liberation" type="Archetype Feature" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_ARCHETYPE_FEATURE_PALADIN_OATH_OF_THE_OPEN_SEA_AURA_OF_LIBERATION">
+		<description>
+			<p>While you aren’t incapacitated, you and creatures you choose within 10 feet of you can’t be grappled or restrained, and ignore penalties on movement and attacks underwater. A creature that enters already grappled or restrained can spend 5 feet of movement to escape, unless the restraints are magical. At 18th level, the range is 30 feet.</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 176</i></p>
+		</description>
+		<sheet>
+			<description level="7">You and creatures you choose within 10 ft. can’t be grappled or restrained and ignore underwater penalties. [TCSR]</description>
+			<description level="18">You and creatures you choose within 30 ft. can’t be grappled or restrained and ignore underwater penalties. [TCSR]</description>
+		</sheet>
+	</element>
+
+	<element name="Stormy Waters" type="Archetype Feature" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_ARCHETYPE_FEATURE_PALADIN_OATH_OF_THE_OPEN_SEA_STORMY_WATERS">
+		<description>
+			<p>When a creature moves into or out of your reach, you can use your reaction to deal 1d12 bludgeoning damage to it. It must also succeed on a Strength save against your spell save DC or be knocked prone.</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 176</i></p>
+		</description>
+		<sheet action="Reaction">
+			<description>When a creature enters or leaves your reach, it takes 1d12 bludgeoning damage and makes a Strength save (your spell save DC) or falls prone. [TCSR]</description>
+		</sheet>
+	</element>
+
+	<element name="Mythic Swashbuckler" type="Archetype Feature" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_ARCHETYPE_FEATURE_PALADIN_OATH_OF_THE_OPEN_SEA_MYTHIC_SWASHBUCKLER">
+		<description>
+			<p>As an action, you gain these benefits for 1 minute:</p>
+			<ul><li>Advantage on Strength (Athletics) checks, and a climbing speed equal to your walking speed, or double the climbing speed you have.</li><li>Advantage on attack rolls against a creature within 5 feet of you if no other creature is within 5 feet of you.</li><li>You can Dash or Disengage as a bonus action.</li><li>Advantage on Dexterity checks, and on Dexterity saves against effects you can see.</li></ul>
+			<p class="indent">You can’t use this again until you finish a long rest.</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 176</i></p>
+		</description>
+		<sheet action="Action" usage="1/Long Rest">
+			<description>For 1 minute: advantage on Athletics and Dexterity checks and Dex saves against effects you see, a climbing speed, Dash or Disengage as a bonus action, and advantage on attacks against a lone creature within 5 ft. [TCSR]</description>
+		</sheet>
+	</element>
+</elements>

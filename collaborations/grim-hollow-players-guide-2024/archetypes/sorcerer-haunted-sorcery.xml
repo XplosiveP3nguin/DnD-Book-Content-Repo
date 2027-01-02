@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Haunted Sorcery</name>
+		<description>Personal-use Aurora content for Grim Hollow: The Player’s Guide (2024 Rules). Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Haunted Sorcery" type="Archetype" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_SORCERER_HAUNTED_SORCERY">
+		<supports>Sorcerer Subclass</supports>
+		<description>
+			<p class="flavor">You have a ghost. The ghost says it has you.</p>
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_SORCERER_HAUNTED_SORCERY_HAUNTED_SPELLS" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_SORCERER_HAUNTED_SORCERY_SIXTH_SENSE" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_SORCERER_HAUNTED_SORCERY_PHANTOM_COMPANION" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_SORCERER_HAUNTED_SORCERY_STRENGTH_OF_SPIRIT" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_SORCERER_HAUNTED_SORCERY_DEATHLY_PALLOR" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_SORCERER_HAUNTED_SORCERY_PHANTOM_POSSESSION" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_SORCERER_HAUNTED_SORCERY_BECOME_DEATH" />
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 95</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_SORCERER_HAUNTED_SORCERY_HAUNTED_SPELLS" level="3" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_SORCERER_HAUNTED_SORCERY_SIXTH_SENSE" level="3" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_SORCERER_HAUNTED_SORCERY_PHANTOM_COMPANION" level="3" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_SORCERER_HAUNTED_SORCERY_STRENGTH_OF_SPIRIT" level="6" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_SORCERER_HAUNTED_SORCERY_DEATHLY_PALLOR" level="6" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_SORCERER_HAUNTED_SORCERY_PHANTOM_POSSESSION" level="14" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_SORCERER_HAUNTED_SORCERY_BECOME_DEATH" level="18" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Haunted Spells" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_SORCERER_HAUNTED_SORCERY_HAUNTED_SPELLS">
+		<description>
+			<p>You always have these spells prepared from the level shown.</p>
+			<table><thead><tr><td>Sorcerer Level</td><td>Spells</td></tr></thead><tr><td>3</td><td><i>Bane, Chill Touch, Invisibility, See Invisibility, Unseen Servant</i></td></tr><tr><td>5</td><td><i>Fly, Speak with Dead</i></td></tr><tr><td>7</td><td><i>Death Ward, Greater Invisibility</i></td></tr><tr><td>9</td><td><i>Little Death, Telekinesis</i></td></tr></table>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 95</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_BANE" /><div element="ID_WOTC_PHB24_SPELL_CHILL_TOUCH" /><div element="ID_WOTC_PHB24_SPELL_INVISIBILITY" /><div element="ID_WOTC_PHB24_SPELL_SEE_INVISIBILITY" /><div element="ID_WOTC_PHB24_SPELL_UNSEEN_SERVANT" /><div element="ID_WOTC_PHB24_SPELL_FLY" /><div element="ID_WOTC_PHB24_SPELL_SPEAK_WITH_DEAD" /><div element="ID_WOTC_PHB24_SPELL_DEATH_WARD" /><div element="ID_WOTC_PHB24_SPELL_GREATER_INVISIBILITY" /><div element="ID_GHPG24_SPELL_LITTLE_DEATH" /><div element="ID_WOTC_PHB24_SPELL_TELEKINESIS" /></div>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_BANE" level="3" spellcasting="Sorcerer" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_CHILL_TOUCH" level="3" spellcasting="Sorcerer" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_INVISIBILITY" level="3" spellcasting="Sorcerer" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SEE_INVISIBILITY" level="3" spellcasting="Sorcerer" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_UNSEEN_SERVANT" level="3" spellcasting="Sorcerer" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_FLY" level="5" spellcasting="Sorcerer" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SPEAK_WITH_DEAD" level="5" spellcasting="Sorcerer" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_DEATH_WARD" level="7" spellcasting="Sorcerer" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_GREATER_INVISIBILITY" level="7" spellcasting="Sorcerer" prepared="true" />
+			<grant type="Spell" id="ID_GHPG24_SPELL_LITTLE_DEATH" level="9" spellcasting="Sorcerer" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_TELEKINESIS" level="9" spellcasting="Sorcerer" prepared="true" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Sixth Sense" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_SORCERER_HAUNTED_SORCERY_SIXTH_SENSE">
+		<description>
+			<p>You can add your Charisma modifier to Initiative rolls.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 95</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="initiative" value="charisma:modifier" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Phantom Companion" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_SORCERER_HAUNTED_SORCERY_PHANTOM_COMPANION">
+		<description>
+			<p>You learn <i>Find Familiar</i> and can cast it as a Magic action without a spell slot. The familiar is an Undead in the form of a Specter. As a Magic action, you can make it Invisible until it attacks or you cast a spell through it. It then leaves no tracks and can be followed only by magic, though anything it carries stays visible. When you take the Attack action, you can give up one attack to let it use its Reaction for Life Drain.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 95</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_FIND_FAMILIAR" /></div>
+		</description>
+		<sheet alt="Phantom Companion" action="Action">
+			<description>Cast Find Familiar without a slot (an Undead Specter), or make your phantom Invisible. Give up one attack for its Life Drain. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_FIND_FAMILIAR" spellcasting="Sorcerer" />
+		</rules>
+	</element>
+
+	<element name="Level 6: Strength of Spirit" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_SORCERER_HAUNTED_SORCERY_STRENGTH_OF_SPIRIT">
+		<description>
+			<p>Your familiar’s Hit Point maximum increases by four times your Sorcerer level. You can cast spells from its space. When you use your action to cast a spell, you can use a Bonus Action to have it use its Reaction for Life Drain.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 95</i></p>
+		</description>
+		<sheet alt="Strength of Spirit" action="Bonus Action">
+			<description>After casting a spell with your action, your phantom uses Life Drain. It has +4 × your Sorcerer level HP, and you can cast from its space. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 6: Deathly Pallor" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_SORCERER_HAUNTED_SORCERY_DEATHLY_PALLOR">
+		<description>
+			<p>You have Resistance to Necrotic damage, and your Sorcerer spells can deal Necrotic damage instead of their normal type.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 96</i></p>
+		</description>
+		<sheet alt="Deathly Pallor">
+			<description>Your Sorcerer spells can deal Necrotic damage instead. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_NECROTIC" />
+		</rules>
+	</element>
+
+	<element name="Level 14: Phantom Possession" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_SORCERER_HAUNTED_SORCERY_PHANTOM_POSSESSION">
+		<description>
+			<p>As a Magic action, your phantom tries to possess a creature within 5 feet of it, which makes a Charisma save against your spell save DC. On a success, it can’t be possessed this way for 24 hours. On a failure, the phantom controls it for 1 minute. The creature’s Hit Points, Hit Dice, Strength, Dexterity, Constitution, Speed, and senses replace the phantom’s.</p>
+			<p class="indent">You can command the phantom telepathically within 100 feet, with no action, and use your Reaction to have the creature take one. The creature repeats the save whenever it takes damage. Once per Short or Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 96</i></p>
+		</description>
+		<sheet alt="Phantom Possession" action="Action" usage="1/Short Rest">
+			<description>A creature within 5 ft. of your phantom: Cha save or possessed for 1 minute, repeating the save when damaged. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 18: Become Death" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_SORCERER_HAUNTED_SORCERY_BECOME_DEATH">
+		<description>
+			<p>When you drop to 0 Hit Points without dying outright, you can drop to 1 instead and gain Temporary Hit Points equal to half your Hit Point maximum. At the start of each of your turns, you lose 10 of them, and creatures of your choice within 30 feet take 10 Necrotic damage. While you have them, you have Resistance to all damage, a Fly Speed of 30 feet with hover, and can move through occupied spaces as Difficult Terrain. Once per Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 96</i></p>
+		</description>
+		<sheet alt="Become Death" usage="1/Long Rest">
+			<description>At 0 HP, drop to 1 and gain half your maximum as Temporary HP. Lose 10 each turn, dealing 10 Necrotic damage within 30 ft. Resistance to all damage and Fly 30 ft. while they last. [GHPG24]</description>
+		</sheet>
+	</element>
+</elements>

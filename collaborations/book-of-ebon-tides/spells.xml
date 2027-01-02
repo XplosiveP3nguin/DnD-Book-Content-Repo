@@ -1,0 +1,1227 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Spells</name>
+		<description>Personal-use Aurora content for Book of Ebon Tides. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Bitter Wind" type="Spell" source="Book of Ebon Tides" id="ID_BET_SPELL_BITTER_WIND">
+		<supports>Druid, Sorcerer, Wizard, Spell Saving Throw</supports>
+		<description>
+			<p>Freezing wind blows from you in a line 120 feet long and 20 feet wide. A creature that starts its turn there must succeed on a Strength save or be pushed 30 feet along the line away from you, take 1d12 cold damage, and fall prone. It has disadvantage in cold weather or in dark or shadowy conditions. Moving closer to you in the line costs 2 feet per foot.</p>
+			<p class="indent">As a bonus action on your turns, you can change the line’s direction. The wind disperses gas and puts out small flames.</p>
+			<p class="indent"><i>Tradition: weather.</i></p>
+			<p class="indent"><b><i>At Higher Levels.</i></b> With a 4th-level slot or higher, the save has disadvantage and the damage increases by 1d12 per slot level above 3rd.</p>
+			<p><i>Source: Book of Ebon Tides, p. 56</i></p>
+		</description>
+		<setters>
+			<set name="keywords"></set>
+			<set name="level">3</set>
+			<set name="school">Evocation</set>
+			<set name="time">1 action</set>
+			<set name="duration">Concentration, up to 1 minute</set>
+			<set name="range">Self (120-foot line)</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a birch wood fan</set>
+			<set name="isConcentration">true</set>
+			<set name="isRitual">false</set>
+		</setters>
+	</element>
+
+	<element name="Blade of Blood and Bone" type="Spell" source="Book of Ebon Tides" id="ID_BET_SPELL_BLADE_OF_BLOOD_AND_BONE">
+		<supports>Paladin, Ranger, Warlock, Spell Attack</supports>
+		<description>
+			<p>You cut yourself with the material component, which disappears, and your hit point maximum drops by 3. As a bonus action, you can draw a magic blade of your own bone and blood, or slide it back into your body to hide it. You are proficient with it, use your spell attack bonus, and deal 1d6 slashing damage on a hit. When the spell ends, the component returns and your hit point maximum is restored.</p>
+			<p class="indent"><b><i>At Higher Levels.</i></b> The damage increases by 1d6 for every two slot levels above 2nd, and your hit point maximum drops by a further amount equal to the slot’s level (from a 2nd-level slot).</p>
+			<p><i>Source: Book of Ebon Tides, p. 56</i></p>
+		</description>
+		<setters>
+			<set name="keywords"></set>
+			<set name="level">1</set>
+			<set name="school">Necromancy</set>
+			<set name="time">1 action</set>
+			<set name="duration">24 hours</set>
+			<set name="range">Self</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a dagger or shortsword, which isn’t consumed</set>
+			<set name="isConcentration">false</set>
+			<set name="isRitual">false</set>
+		</setters>
+	</element>
+
+	<element name="Bright Sparks" type="Spell" source="Book of Ebon Tides" id="ID_BET_SPELL_BRIGHT_SPARKS">
+		<supports>Bard, Cleric, Sorcerer, Wizard</supports>
+		<description>
+			<p>Sparks from your fingers shed bright blue light for 60 feet until the start of your next turn. Perception checks to spot creatures hidden in shadows there have advantage.</p>
+			<p class="indent"><i>Tradition: illumination.</i></p>
+			<p><i>Source: Book of Ebon Tides, p. 57</i></p>
+		</description>
+		<setters>
+			<set name="keywords"></set>
+			<set name="level">0</set>
+			<set name="school">Evocation</set>
+			<set name="time">1 action</set>
+			<set name="duration">1 round</set>
+			<set name="range">Self</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">false</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">flint and steel</set>
+			<set name="isConcentration">false</set>
+			<set name="isRitual">false</set>
+		</setters>
+	</element>
+
+	<element name="Charnel Banquet" type="Spell" source="Book of Ebon Tides" id="ID_BET_SPELL_CHARNEL_BANQUET">
+		<supports>Bard, Sorcerer, Wizard, Spell Saving Throw</supports>
+		<description>
+			<p>Creatures of your choice can eat the rotting flesh of any creature. One that does regains 10d6 hit points, half its expended Hit Dice (minimum 1), loses half its levels of exhaustion (minimum 1), and gains the benefits of a short rest. At the end, each must succeed on a Constitution save or be poisoned for 1 hour.</p>
+			<p class="indent"><b><i>At Higher Levels.</i></b> With a 9th-level slot, they lose all exhaustion and regain all expended Hit Dice.</p>
+			<p><i>Source: Book of Ebon Tides, p. 57</i></p>
+		</description>
+		<setters>
+			<set name="keywords"></set>
+			<set name="level">7</set>
+			<set name="school">Necromancy</set>
+			<set name="time">1 minute</set>
+			<set name="duration">10 minutes</set>
+			<set name="range">Self (30-foot radius)</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a silk handkerchief</set>
+			<set name="isConcentration">false</set>
+			<set name="isRitual">true</set>
+		</setters>
+	</element>
+
+	<element name="Child of Light and Darkness" type="Spell" source="Book of Ebon Tides" id="ID_BET_SPELL_CHILD_OF_LIGHT_AND_DARKNESS">
+		<supports>Cleric, Sorcerer, Wizard, Spell Saving Throw</supports>
+		<description>
+			<p>Roll a d20 at the end of each of your turns. On 1–10, you become a being of searing light; on 11–20, one of bone-chilling darkness. In either form, you are immune to bludgeoning, piercing, and slashing damage from nonmagical attacks, and attack rolls against you have disadvantage.</p>
+			<p class="indent"><b><i>Light.</i></b> You shed bright light for 60 feet and dim light for 60 more. You are immune to fire damage and resistant to radiant damage. Once per turn as a bonus action, you can teleport to a space you can see in that light.</p>
+			<p class="indent"><b><i>Darkness.</i></b> You are immune to cold damage and resistant to necrotic damage. Once per turn as a bonus action, up to three Large or smaller creatures within 30 feet must succeed on a Strength save or be pulled or pushed up to 20 feet straight toward or away from you.</p>
+			<p class="indent"><i>Tradition: illumination.</i></p>
+			<p><i>Source: Book of Ebon Tides, p. 57</i></p>
+		</description>
+		<setters>
+			<set name="keywords"></set>
+			<set name="level">8</set>
+			<set name="school">Transmutation</set>
+			<set name="time">1 action</set>
+			<set name="duration">1 minute</set>
+			<set name="range">Self</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a pebble from the Shadow Realm left in the sun</set>
+			<set name="isConcentration">false</set>
+			<set name="isRitual">false</set>
+		</setters>
+	</element>
+
+	<element name="Conjure Ferryman" type="Spell" source="Book of Ebon Tides" id="ID_BET_SPELL_CONJURE_FERRYMAN">
+		<supports>Cleric, Wizard</supports>
+		<description>
+			<p>Standing on a shore or riverbank, you summon a ferry spirit and its boat. It is friendly, rolls its own initiative, and takes you and up to one companion per level across the water or along it (no action). Without orders, it only defends itself. It vanishes at 0 hit points.</p>
+			<p class="indent">If your concentration breaks, it turns hostile and can’t be dismissed, vanishing 1 hour after you summoned it. It uses the statistics of a <i>lesser lunar devil</i> (in this book) or a <i>bearded devil</i>.</p>
+			<p class="indent"><b><i>At Higher Levels.</i></b> With a 3rd-level slot or higher, it can cross into the Ethereal Plane and back out on other water (barbed devil statistics). With a 5th-level slot or higher, it can travel the River Styx between planes (lunar devil or bone devil).</p>
+			<p><i>Source: Book of Ebon Tides, p. 57</i></p>
+		</description>
+		<setters>
+			<set name="keywords"></set>
+			<set name="level">2</set>
+			<set name="school">Conjuration</set>
+			<set name="time">1 action</set>
+			<set name="duration">Concentration, up to 1 hour</set>
+			<set name="range">90 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">two copper coins</set>
+			<set name="isConcentration">true</set>
+			<set name="isRitual">false</set>
+		</setters>
+	</element>
+
+	<element name="Conjure Giant" type="Spell" source="Book of Ebon Tides" id="ID_BET_SPELL_CONJURE_GIANT">
+		<supports>Druid, Wizard</supports>
+		<description>
+			<p>You summon a giant of CR 7 or lower. It is friendly, rolls its own initiative, and obeys your spoken commands (no action) that fit its alignment. Without them, it only defends itself. It vanishes at 0 hit points. If your concentration breaks, it turns hostile and can’t be dismissed, vanishing 1 hour after you summoned it.</p>
+			<p class="indent"><b><i>Fey Casters.</i></b> A fey caster can summon a giant of 1 CR higher by bargaining for a full round and giving it a token of thanks. The giant then makes a Wisdom save. On a success, the caster loses control of it.</p>
+			<p class="indent"><b><i>At Higher Levels.</i></b> The CR increases by 1 per slot level above 6th.</p>
+			<p><i>Source: Book of Ebon Tides, p. 58</i></p>
+		</description>
+		<setters>
+			<set name="keywords"></set>
+			<set name="level">6</set>
+			<set name="school">Conjuration</set>
+			<set name="time">1 action</set>
+			<set name="duration">Concentration, up to 1 hour</set>
+			<set name="range">90 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">false</set>
+			<set name="materialComponent"></set>
+			<set name="isConcentration">true</set>
+			<set name="isRitual">false</set>
+		</setters>
+	</element>
+
+	<element name="Deep Roots of the Moon" type="Spell" source="Book of Ebon Tides" id="ID_BET_SPELL_DEEP_ROOTS_OF_THE_MOON">
+		<supports>Cleric, Druid</supports>
+		<description>
+			<p>You fix a shadow road between two points. It holds against weather, mundane change, and shadow tides, but not wear, breaking, or magic such as <i>dispel magic</i>.</p>
+			<p class="indent">You can include a prayer or offering as a key. Those who know it can use one or two effects you add, such as travel at up to double speed, or locking and unlocking portals outside the Shadow Realm. Those who don’t can’t enter the road from outside.</p>
+			<p><i>Source: Book of Ebon Tides, p. 58</i></p>
+		</description>
+		<setters>
+			<set name="keywords"></set>
+			<set name="level">3</set>
+			<set name="school">Evocation</set>
+			<set name="time">1 action</set>
+			<set name="duration">Permanent</set>
+			<set name="range">10 miles per caster</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">false</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">moonstones worth 50+ gp per mile for a road within the Shadow Realm, or opals worth 500+ gp per mile for one to another plane</set>
+			<set name="isConcentration">false</set>
+			<set name="isRitual">true</set>
+		</setters>
+	</element>
+
+	<element name="Doom of False Friends" type="Spell" source="Book of Ebon Tides" id="ID_BET_SPELL_DOOM_OF_FALSE_FRIENDS">
+		<supports>Bard, Sorcerer, Wizard, Spell Saving Throw</supports>
+		<description>
+			<p>Two creatures that can hear and see you make Charisma saves. One that fails must use its movement and action to move toward and attack the other, hunting it if it goes out of range. At the end of each turn when it can’t see the other target, it repeats the save, freeing itself on a success. Once all targets have saved, you are stunned until the end of your next turn.</p>
+			<p class="indent"><b><i>At Higher Levels.</i></b> With a 9th-level slot, you target two more creatures. Each chooses on its turn which target it acts against.</p>
+			<p><i>Source: Book of Ebon Tides, p. 58</i></p>
+		</description>
+		<setters>
+			<set name="keywords"></set>
+			<set name="level">8</set>
+			<set name="school">Enchantment</set>
+			<set name="time">1 action</set>
+			<set name="duration">Concentration, up to 1 minute</set>
+			<set name="range">60 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a pink rose petal</set>
+			<set name="isConcentration">true</set>
+			<set name="isRitual">false</set>
+		</setters>
+	</element>
+
+	<element name="Doom of Poor Fortune" type="Spell" source="Book of Ebon Tides" id="ID_BET_SPELL_DOOM_OF_POOR_FORTUNE">
+		<supports>Bard, Cleric, Paladin, Sorcerer, Wizard, Spell Saving Throw</supports>
+		<description>
+			<p>When the target makes an ability check, it must first succeed on a Charisma save or the check fails. This lasts even if it leaves the range. If the check (or a save or attack affected by a higher slot) succeeds in the end, you take 1 psychic damage. If you lose concentration, you take 1d4.</p>
+			<p class="indent"><b><i>At Higher Levels.</i></b> Effects add up. <i>2nd or higher:</i> when the target must make a save, it makes a Charisma save instead, unless the original is harder. <i>4th or higher:</i> it must succeed on a Charisma save before an attack roll or the attack fails. <i>8th or higher:</i> the spell doesn’t need concentration.</p>
+			<p><i>Source: Book of Ebon Tides, p. 59</i></p>
+		</description>
+		<setters>
+			<set name="keywords"></set>
+			<set name="level">1</set>
+			<set name="school">Necromancy</set>
+			<set name="time">1 action</set>
+			<set name="duration">Concentration, up to 1 minute</set>
+			<set name="range">30 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a dead clover</set>
+			<set name="isConcentration">true</set>
+			<set name="isRitual">false</set>
+		</setters>
+	</element>
+
+	<element name="Doom of Stacked Stones" type="Spell" source="Book of Ebon Tides" id="ID_BET_SPELL_DOOM_OF_STACKED_STONES">
+		<supports>Druid, Sorcerer, Wizard, Spell Saving Throw</supports>
+		<description>
+			<p>You and three creatures of your choice make a Constitution save when you cast this and at the start of each of your turns. On a failure, a creature is restrained. If one of the three chosen creatures fails, up to two others within 30 feet of it must make the same save.</p>
+			<p class="indent">Each further failure worsens it by one step, adding to the last; each success eases it by one. A target other than you that succeeds while only restrained is free. You save every round.</p>
+			<table><thead><tr><td>Failures</td><td>Condition</td></tr></thead><tr><td>1</td><td>Restrained</td></tr><tr><td>2</td><td>Incapacitated</td></tr><tr><td>3</td><td>Stunned</td></tr><tr><td>4</td><td>Paralyzed</td></tr><tr><td>5</td><td>Petrified</td></tr></table>
+			<p class="indent">All recover when the spell ends except the petrified, who can see, hear, and smell, and need no food or air. <i>Dispel magic</i>, <i>greater restoration</i>, or similar magic restores them. If <i>shatter</i> is cast on one, it must succeed on a Constitution save or die. If you are petrified, the spell ends once everyone has saved.</p>
+			<p><i>Source: Book of Ebon Tides, p. 59</i></p>
+		</description>
+		<setters>
+			<set name="keywords"></set>
+			<set name="level">6</set>
+			<set name="school">Transmutation</set>
+			<set name="time">1 action</set>
+			<set name="duration">Concentration, up to 1 minute</set>
+			<set name="range">30 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a granite pebble</set>
+			<set name="isConcentration">true</set>
+			<set name="isRitual">false</set>
+		</setters>
+	</element>
+
+	<element name="Doom of Summer Years" type="Spell" source="Book of Ebon Tides" id="ID_BET_SPELL_DOOM_OF_SUMMER_YEARS">
+		<supports>Cleric, Sorcerer, Wizard, Spell Saving Throw</supports>
+		<description>
+			<p>A living creature makes a Constitution save when you cast this and at the start of each of your turns, growing 1d4 + 1 years younger on a success or 1 year on a failure (as printed), down to infancy. It keeps its memories, scores, and features, but gains one level of exhaustion per 5 years lost. A Medium creature can’t use heavy weapons as a child, or any weapons or tools as an infant.</p>
+			<p class="indent">If the spell lasts the full minute, the change is permanent until <i>remove curse</i> or <i>greater restoration</i>. Otherwise, it reverts. If you lose concentration without meaning to, you gain as much exhaustion as the target did.</p>
+			<p><i>Source: Book of Ebon Tides, p. 59</i></p>
+		</description>
+		<setters>
+			<set name="keywords"></set>
+			<set name="level">7</set>
+			<set name="school">Transmutation</set>
+			<set name="time">1 action</set>
+			<set name="duration">Concentration, up to 1 minute</set>
+			<set name="range">30 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">sand from an hourglass</set>
+			<set name="isConcentration">true</set>
+			<set name="isRitual">false</set>
+		</setters>
+	</element>
+
+	<element name="Drayfn’s Bane of Excellence" type="Spell" source="Book of Ebon Tides" id="ID_BET_SPELL_DRAYFNS_BANE_OF_EXCELLENCE">
+		<supports>Bard, Cleric, Sorcerer, Warlock, Wizard, Spell Saving Throw</supports>
+		<description>
+			<p>The target must succeed on a Charisma save, or its next check, attack roll, or save that rolls a 20 on the d20 has no effect. This affects two 20s at 5th level, three at 11th, and four at 17th.</p>
+			<p><i>Source: Book of Ebon Tides, p. 60</i></p>
+		</description>
+		<setters>
+			<set name="keywords"></set>
+			<set name="level">0</set>
+			<set name="school">Necromancy</set>
+			<set name="time">1 action</set>
+			<set name="duration">Concentration, up to 1 minute</set>
+			<set name="range">30 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">false</set>
+			<set name="materialComponent"></set>
+			<set name="isConcentration">true</set>
+			<set name="isRitual">false</set>
+		</setters>
+	</element>
+
+	<element name="Drayfn’s Blunted Blade" type="Spell" source="Book of Ebon Tides" id="ID_BET_SPELL_DRAYFNS_BLUNTED_BLADE">
+		<supports>Bard, Cleric, Paladin, Ranger, Sorcerer, Warlock, Wizard, Spell Saving Throw</supports>
+		<description>
+			<p>A creature holding a manufactured, nonmagical weapon must succeed on a Strength save, or it rolls all weapon damage dice twice and takes the lower result. If the spell lasts the full minute, the weapon is destroyed. Otherwise, it returns to normal.</p>
+			<p><i>Source: Book of Ebon Tides, p. 60</i></p>
+		</description>
+		<setters>
+			<set name="keywords"></set>
+			<set name="level">2</set>
+			<set name="school">Transmutation</set>
+			<set name="time">1 action</set>
+			<set name="duration">Concentration, up to 1 minute</set>
+			<set name="range">30 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a rusty shard of iron</set>
+			<set name="isConcentration">true</set>
+			<set name="isRitual">false</set>
+		</setters>
+	</element>
+
+	<element name="Drayfn’s Curse of Incompetence" type="Spell" source="Book of Ebon Tides" id="ID_BET_SPELL_DRAYFNS_CURSE_OF_INCOMPETENCE">
+		<supports>Bard, Cleric, Druid, Paladin, Sorcerer, Warlock, Wizard, Spell Saving Throw</supports>
+		<description>
+			<p>A creature with an Intelligence of 3 or higher must succeed on an Intelligence save or be unable to add its proficiency bonus to ability checks, attack rolls, or saves. It repeats the save at the end of each of its turns, ending the effect on a success.</p>
+			<p class="indent"><b><i>At Higher Levels.</i></b> <i>5th:</i> concentration, up to 10 minutes. <i>6th:</i> concentration, up to 1 hour. <i>7th or higher:</i> 1 hour, with no concentration.</p>
+			<p><i>Source: Book of Ebon Tides, p. 60</i></p>
+		</description>
+		<setters>
+			<set name="keywords"></set>
+			<set name="level">4</set>
+			<set name="school">Necromancy</set>
+			<set name="time">1 action</set>
+			<set name="duration">Concentration, up to 1 minute</set>
+			<set name="range">30 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a teardrop</set>
+			<set name="isConcentration">true</set>
+			<set name="isRitual">false</set>
+		</setters>
+	</element>
+
+	<element name="Drizzle" type="Spell" source="Book of Ebon Tides" id="ID_BET_SPELL_DRIZZLE">
+		<supports>Druid, Wizard</supports>
+		<description>
+			<p>A light rain dampens a 20-foot square. It puts out nothing larger than a candle and can’t be drunk. After 1 minute the ground is wet, and after 10 it is slightly muddy, without slowing movement. In freezing weather, it may leave thin ice.</p>
+			<p class="indent"><i>Tradition: weather.</i></p>
+			<p><i>Source: Book of Ebon Tides, p. 60</i></p>
+		</description>
+		<setters>
+			<set name="keywords"></set>
+			<set name="level">0</set>
+			<set name="school">Conjuration</set>
+			<set name="time">1 action</set>
+			<set name="duration">Concentration</set>
+			<set name="range">20 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">false</set>
+			<set name="materialComponent"></set>
+			<set name="isConcentration">true</set>
+			<set name="isRitual">false</set>
+		</setters>
+	</element>
+
+	<element name="Ebon Tide" type="Spell" source="Book of Ebon Tides" id="ID_BET_SPELL_EBON_TIDE">
+		<supports>Cleric, Druid, Wizard, Spell Saving Throw</supports>
+		<description>
+			<p>Winds and currents of shadow matter fill a 100-foot-radius circle on the ground, which becomes difficult terrain. Each creature touching the ground must succeed on a Constitution save or gain one level of exhaustion. When you cast this and at the end of each turn you concentrate on it, each creature on the ground there must succeed on a Dexterity save or fall prone.</p>
+			<p class="indent"><b><i>Structures.</i></b> A structure touching the ground there takes 30 bludgeoning damage when you cast this and at the start of each of your turns. At 0 hit points it sinks. Each creature inside makes a Constitution save, taking 2d12 necrotic damage, falling prone, and being blinded for 1 round on a failure, or taking half damage only on a success.</p>
+			<p class="indent">The GM can add up to two of these:</p>
+			<ul><li><b><i>Hills and Hollows.</i></b> At the start of your next turn, 1d4 hills, cliffs, or hollows form. A cliff or hollow beneath a structure collapses it. They can redirect water.</li><li><b><i>Rivers, Shores, and Waters.</i></b> One body of water changes its course at the start of your next turn.</li><li><b><i>Shadow Mire.</i></b> All ground in the area is shadow mire for the duration.</li></ul>
+			<p><i>Source: Book of Ebon Tides, p. 60</i></p>
+		</description>
+		<setters>
+			<set name="keywords"></set>
+			<set name="level">7</set>
+			<set name="school">Evocation</set>
+			<set name="time">1 action</set>
+			<set name="duration">Concentration, up to 1 minute</set>
+			<set name="range">500 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a bottle of shadows</set>
+			<set name="isConcentration">true</set>
+			<set name="isRitual">false</set>
+		</setters>
+	</element>
+
+	<element name="Elf Shot" type="Spell" source="Book of Ebon Tides" id="ID_BET_SPELL_ELF_SHOT">
+		<supports>Bard, Sorcerer, Wizard, Spell Attack</supports>
+		<description>
+			<p>You mime a shot from a tiny bow and make a ranged spell attack. On a hit, the target is pushed 5 feet in a random direction (d8), and its speed is 0 until the end of its next turn. Until the spell ends, you can use an action on each of your turns to attack again.</p>
+			<p class="indent"><i>Tradition: fey.</i></p>
+			<p><i>Source: Book of Ebon Tides, p. 61</i></p>
+		</description>
+		<setters>
+			<set name="keywords"></set>
+			<set name="level">1</set>
+			<set name="school">Enchantment</set>
+			<set name="time">1 action</set>
+			<set name="duration">Concentration, up to 1 minute</set>
+			<set name="range">60 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">false</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a pixie arrow</set>
+			<set name="isConcentration">true</set>
+			<set name="isRitual">false</set>
+		</setters>
+	</element>
+
+	<element name="Emerald Goblet" type="Spell" source="Book of Ebon Tides" id="ID_BET_SPELL_EMERALD_GOBLET">
+		<supports>Cleric, Paladin, Wizard</supports>
+		<description>
+			<p>You turn a drinking vessel into a green goblet of green potion. A creature that drinks from it is protected from shadow corruption for 1 day. It also has advantage on checks to gather food in the Shadow Realm, and darkvision 30 feet, or 30 feet more if it already had it.</p>
+			<p class="indent"><i>Tradition: fey.</i></p>
+			<p><i>Source: Book of Ebon Tides, p. 61</i></p>
+		</description>
+		<setters>
+			<set name="keywords"></set>
+			<set name="level">1</set>
+			<set name="school">Abjuration</set>
+			<set name="time">1 action</set>
+			<set name="duration">24 hours</set>
+			<set name="range">Touch</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a powdered acorn, which the spell consumes, and a drinking vessel</set>
+			<set name="isConcentration">false</set>
+			<set name="isRitual">false</set>
+		</setters>
+	</element>
+
+	<element name="Faerie Toast" type="Spell" source="Book of Ebon Tides" id="ID_BET_SPELL_FAERIE_TOAST">
+		<supports>Bard, Cleric, Druid, Paladin, Ranger, Spell Saving Throw</supports>
+		<description>
+			<p>You and up to five others, all within 10 feet throughout the casting, drink to the fey courts. Choose one toast:</p>
+			<ul><li><b><i>Commiseration.</i></b> Spellcasters among you can form or join a hag coven, sharing spell slots and spells known.</li><li><b><i>Friendship.</i></b> You all become fey, and gain 2d6 status in the Shadow Realm or the Bright Lands.</li><li><b><i>Husbandry.</i></b> You can all talk with beasts, with no special influence over them.</li><li><b><i>Nightmares.</i></b> The first time a creature comes within 30 feet of one of you, it must succeed on a Wisdom save or be frightened of you all for 1 minute.</li><li><b><i>Playfulness.</i></b> For 10 rounds within the duration, each of you has a fly speed equal to your walking speed, falling if you end your turn in the air.</li><li><b><i>Restfulness.</i></b> You all have advantage on saves against being charmed, and magic can’t put you to sleep.</li></ul>
+			<p class="indent"><i>Tradition: fey.</i></p>
+			<p><i>Source: Book of Ebon Tides, p. 61</i></p>
+		</description>
+		<setters>
+			<set name="keywords"></set>
+			<set name="level">3</set>
+			<set name="school">Transmutation</set>
+			<set name="time">1 minute</set>
+			<set name="duration">8 hours</set>
+			<set name="range">Touch</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">wine worth 100 gp, which the spell consumes, and a cup for each participant</set>
+			<set name="isConcentration">false</set>
+			<set name="isRitual">true</set>
+		</setters>
+	</element>
+
+	<element name="Feast of Flesh" type="Spell" source="Book of Ebon Tides" id="ID_BET_SPELL_FEAST_OF_FLESH">
+		<supports>Bard, Druid, Sorcerer, Warlock, Wizard, Spell Saving Throw</supports>
+		<description>
+			<p>The target must succeed on a Charisma save or hunger for its own kind. It can pinpoint creatures of its type within 150 feet by scent. On its turn, it must move toward the nearest by the fastest way and, within 5 feet, use its bonus action to bite it: it is proficient, and deals 1d6 + its Strength modifier damage. With none in 150 feet, it attacks the closest living creature.</p>
+			<p class="indent">It repeats the save at the end of each of its turns, and with advantage whenever it takes damage. On a success, the spell ends and it is poisoned for 1 hour, unless it is used to such meals.</p>
+			<p><i>Source: Book of Ebon Tides, p. 62</i></p>
+		</description>
+		<setters>
+			<set name="keywords"></set>
+			<set name="level">5</set>
+			<set name="school">Transmutation</set>
+			<set name="time">1 action</set>
+			<set name="duration">Concentration, up to 1 minute</set>
+			<set name="range">30 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">false</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">an animal tooth and a drop of your blood</set>
+			<set name="isConcentration">true</set>
+			<set name="isRitual">false</set>
+		</setters>
+	</element>
+
+	<element name="Fire Dance" type="Spell" source="Book of Ebon Tides" id="ID_BET_SPELL_FIRE_DANCE">
+		<supports>Bard, Sorcerer, Warlock, Wizard, Spell Saving Throw</supports>
+		<description>
+			<p>You twirl two sources of fire. Creatures of your choice in the area that see it must succeed on a Wisdom save, with advantage if you or your companions are fighting them, or be charmed for the duration. Those that can’t be charmed succeed automatically. While charmed, a creature is incapacitated with a speed of 0. It ends for a creature that takes damage or is shaken awake with an action. The spell ends if you are incapacitated.</p>
+			<p class="indent"><i>Tradition: elemental.</i></p>
+			<p><i>Source: Book of Ebon Tides, p. 62</i></p>
+		</description>
+		<setters>
+			<set name="keywords"></set>
+			<set name="level">4</set>
+			<set name="school">Illusion</set>
+			<set name="time">1 action</set>
+			<set name="duration">Concentration, up to 1 hour</set>
+			<set name="range">120 feet</set>
+			<set name="hasVerbalComponent">false</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">burning rags, torches, or similar fire in both hands</set>
+			<set name="isConcentration">true</set>
+			<set name="isRitual">false</set>
+		</setters>
+	</element>
+
+	<element name="Fireflies" type="Spell" source="Book of Ebon Tides" id="ID_BET_SPELL_FIREFLIES">
+		<supports>Cleric, Druid</supports>
+		<description>
+			<p>Fireflies light a 15-foot-radius sphere and settle on hidden or invisible creatures. Attack rolls against invisible creatures there don’t have disadvantage, though theirs still have advantage. Hide actions taken there have disadvantage.</p>
+			<p class="indent"><i>Tradition: fey.</i></p>
+			<p><i>Source: Book of Ebon Tides, p. 62</i></p>
+		</description>
+		<setters>
+			<set name="keywords"></set>
+			<set name="level">1</set>
+			<set name="school">Evocation</set>
+			<set name="time">1 action</set>
+			<set name="duration">1 hour</set>
+			<set name="range">60 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">false</set>
+			<set name="materialComponent"></set>
+			<set name="isConcentration">false</set>
+			<set name="isRitual">false</set>
+		</setters>
+	</element>
+
+	<element name="Flowering" type="Spell" source="Book of Ebon Tides" id="ID_BET_SPELL_FLOWERING">
+		<supports>Cleric, Druid, Spell Saving Throw</supports>
+		<description>
+			<p>Fragrant flowers grow from an inanimate object. An unwilling creature holding it can make a Dexterity save to prevent this. After 1 minute, their scent may attract bees and other pollinators.</p>
+			<p><i>Source: Book of Ebon Tides, p. 62</i></p>
+		</description>
+		<setters>
+			<set name="keywords"></set>
+			<set name="level">0</set>
+			<set name="school">Transmutation</set>
+			<set name="time">1 action</set>
+			<set name="duration">Concentration</set>
+			<set name="range">20 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">false</set>
+			<set name="hasMaterialComponent">false</set>
+			<set name="materialComponent"></set>
+			<set name="isConcentration">true</set>
+			<set name="isRitual">false</set>
+		</setters>
+	</element>
+
+	<element name="Gloaming" type="Spell" source="Book of Ebon Tides" id="ID_BET_SPELL_GLOAMING">
+		<supports>Sorcerer, Warlock, Wizard</supports>
+		<description>
+			<p>Magical twilight fills a 50-foot-radius sphere and spreads around corners. Darkvision sees through it, and normal light can illuminate it. Ranged attacks through it have disadvantage. Cast on an object worn or carried, it moves with it, and covering the object blocks it. Light from a spell of 2nd level or higher that it overlaps dispels it.</p>
+			<p class="indent"><i>Tradition: shadow.</i></p>
+			<p><i>Source: Book of Ebon Tides, p. 62</i></p>
+		</description>
+		<setters>
+			<set name="keywords"></set>
+			<set name="level">1</set>
+			<set name="school">Evocation</set>
+			<set name="time">1 action</set>
+			<set name="duration">Concentration, up to 1 minute</set>
+			<set name="range">60 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">false</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a piece of smoked glass</set>
+			<set name="isConcentration">true</set>
+			<set name="isRitual">false</set>
+		</setters>
+	</element>
+
+	<element name="Grim Harvest" type="Spell" source="Book of Ebon Tides" id="ID_BET_SPELL_GRIM_HARVEST">
+		<supports>Cleric, Druid, Warlock, Wizard, Spell Saving Throw</supports>
+		<description>
+			<p>You target a creature at 0 hit points that is dying or died within the last round. If dying, it must succeed on a Constitution save or die. When you next cast a spell within 1 minute, you gain 1d10 + your spellcasting ability modifier temporary hit points, and one of these affects that spell’s target:</p>
+			<ul><li><b><i>Clumsiness.</i></b> Its speed is halved and it has disadvantage on Dexterity checks and saves for 1 minute, or until it succeeds on a Constitution save at the end of one of its turns.</li><li><b><i>Fatiguing.</i></b> It makes a Constitution save, gaining 1d4 levels of exhaustion on a failure or 1 on a success.</li><li><b><i>Vampiric.</i></b> You regain half the damage you dealt (to one target).</li><li><b><i>Weakness.</i></b> Its melee hits deal minimum damage for 1 minute, or until it succeeds on a Constitution save at the end of one of its turns.</li><li><b><i>Withering.</i></b> The spell deals 4 more of its damage dice, and all its damage is necrotic.</li></ul>
+			<p><i>Source: Book of Ebon Tides, p. 63</i></p>
+		</description>
+		<setters>
+			<set name="keywords"></set>
+			<set name="level">6</set>
+			<set name="school">Necromancy</set>
+			<set name="time">1 bonus action</set>
+			<set name="duration">Instantaneous</set>
+			<set name="range">Self (30-foot radius)</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a pinch of gray sand and a bone chip</set>
+			<set name="isConcentration">false</set>
+			<set name="isRitual">false</set>
+		</setters>
+	</element>
+
+	<element name="Grim Shadows" type="Spell" source="Book of Ebon Tides" id="ID_BET_SPELL_GRIM_SHADOWS">
+		<supports>Warlock, Wizard, Spell Saving Throw</supports>
+		<description>
+			<p>Spear-like shadows fill a 15-foot square of ground and give creatures inside half cover. A creature that enters for the first time on a turn or starts its turn there must succeed on a Dexterity save or take 1d8 piercing damage and be blinded until the spell ends. One that is already blinded takes 1d8 piercing damage when it starts its turn there. A blinded creature can use its action to make a Dexterity or Wisdom save, regaining its sight on a success.</p>
+			<p class="indent"><i>Tradition: shadow.</i></p>
+			<p><i>Source: Book of Ebon Tides, p. 64</i></p>
+		</description>
+		<setters>
+			<set name="keywords"></set>
+			<set name="level">3</set>
+			<set name="school">Conjuration</set>
+			<set name="time">1 action</set>
+			<set name="duration">Concentration, up to 1 minute</set>
+			<set name="range">60 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">false</set>
+			<set name="materialComponent"></set>
+			<set name="isConcentration">true</set>
+			<set name="isRitual">false</set>
+		</setters>
+	</element>
+
+	<element name="Hero of Fable" type="Spell" source="Book of Ebon Tides" id="ID_BET_SPELL_HERO_OF_FABLE">
+		<supports>Bard, Cleric, Paladin, Spell Saving Throw</supports>
+		<description>
+			<p>The target has advantage on ability checks, attack rolls, and saves. Creatures also have advantage when they attack it or make a save against its spells and effects. An unwilling target can avoid this with a Charisma save.</p>
+			<p class="indent"><i>Tradition: fey.</i></p>
+			<p class="indent"><b><i>At Higher Levels.</i></b> You can target one more creature per slot level above 6th.</p>
+			<p><i>Source: Book of Ebon Tides, p. 64</i></p>
+		</description>
+		<setters>
+			<set name="keywords"></set>
+			<set name="level">5</set>
+			<set name="school">Enchantment</set>
+			<set name="time">1 action</set>
+			<set name="duration">Concentration, up to 1 minute</set>
+			<set name="range">60 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">false</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a crown of laurel leaves</set>
+			<set name="isConcentration">true</set>
+			<set name="isRitual">false</set>
+		</setters>
+	</element>
+
+	<element name="Hibernation" type="Spell" source="Book of Ebon Tides" id="ID_BET_SPELL_HIBERNATION">
+		<supports>Druid, Ranger, Spell Saving Throw</supports>
+		<description>
+			<p>The next creature you touch regains 1d6 hit points and falls unconscious for 10 minutes per hit point regained. If unwilling, it can make a Constitution save to resist, and repeats the save at the end of each of its turns. It wakes if it takes damage or someone uses an action to rouse it. Undead and creatures immune to being charmed aren’t affected.</p>
+			<p class="indent"><b><i>At Higher Levels.</i></b> With a 3rd-level slot or higher, you can touch one willing creature per slot level.</p>
+			<p><i>Source: Book of Ebon Tides, p. 64</i></p>
+		</description>
+		<setters>
+			<set name="keywords"></set>
+			<set name="level">2</set>
+			<set name="school">Necromancy</set>
+			<set name="time">1 action</set>
+			<set name="duration">1 hour</set>
+			<set name="range">Touch</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">false</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a tuft of bear fur</set>
+			<set name="isConcentration">false</set>
+			<set name="isRitual">false</set>
+		</setters>
+	</element>
+
+	<element name="Knife of Fate" type="Spell" source="Book of Ebon Tides" id="ID_BET_SPELL_KNIFE_OF_FATE">
+		<supports>Cleric, Druid, Sorcerer, Wizard, Spell Saving Throw</supports>
+		<description>
+			<p>A creature you can see must succeed on a Wisdom save or have its fate bound to one of its allies at random. Any damage or condition one would suffer, the other suffers instead. A creature can be bound to only one other at a time. It lasts until either gains a level, is targeted by <i>heal</i>, or shares in a <i>heroes’ feast</i>.</p>
+			<p><i>Source: Book of Ebon Tides, p. 64</i></p>
+		</description>
+		<setters>
+			<set name="keywords"></set>
+			<set name="level">4</set>
+			<set name="school">Necromancy</set>
+			<set name="time">1 action</set>
+			<set name="duration">Until dispelled</set>
+			<set name="range">60 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a silver knife</set>
+			<set name="isConcentration">false</set>
+			<set name="isRitual">false</set>
+		</setters>
+	</element>
+
+	<element name="Krail’s Maggot" type="Spell" source="Book of Ebon Tides" id="ID_BET_SPELL_KRAILS_MAGGOT">
+		<supports>Druid, Ranger, Warlock, Spell Attack</supports>
+		<description>
+			<p>A maggot grows inside a creature. Make a melee spell attack. On a hit, it deals 1d8 + your spellcasting ability modifier necrotic damage. As a bonus action on your later turns, you can repeat the attack.</p>
+			<p class="indent">As an action, the target can attack the maggot with a piercing or slashing melee weapon, splitting the damage evenly with itself. The maggot has AC equal to your spell save DC and 8 hit points per slot level. The spell ends if it dies.</p>
+			<p class="indent"><b><i>At Higher Levels.</i></b> The damage increases by 1d8 per slot level above 2nd.</p>
+			<p><i>Source: Book of Ebon Tides, p. 65</i></p>
+		</description>
+		<setters>
+			<set name="keywords"></set>
+			<set name="level">2</set>
+			<set name="school">Necromancy</set>
+			<set name="time">1 action</set>
+			<set name="duration">Concentration, up to 1 minute</set>
+			<set name="range">60 feet</set>
+			<set name="hasVerbalComponent">false</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a live maggot</set>
+			<set name="isConcentration">true</set>
+			<set name="isRitual">false</set>
+		</setters>
+	</element>
+
+	<element name="Krail’s Rot" type="Spell" source="Book of Ebon Tides" id="ID_BET_SPELL_KRAILS_ROT">
+		<supports>Cleric, Druid, Sorcerer, Wizard, Spell Saving Throw</supports>
+		<description>
+			<p>The target must succeed on a Constitution save or take 3d8 necrotic damage at the start of each of its turns. At 0 hit points, it has disadvantage on death saves.</p>
+			<p class="indent">If it dies, you can raise it as a zombie as a bonus action, and command it as a bonus action within 60 feet, along with any others you raised this way or with similar spells. You control it for 24 hours, or 24 more each time you expend a slot of 5th level or higher before that ends. Without commands, it only defends itself.</p>
+			<p class="indent"><b><i>At Higher Levels.</i></b> <i>7th:</i> 6d8 damage, and it rises as a ghoul. <i>9th:</i> 9d8 damage, and it rises as a ghast.</p>
+			<p><i>Source: Book of Ebon Tides, p. 65</i></p>
+		</description>
+		<setters>
+			<set name="keywords"></set>
+			<set name="level">5</set>
+			<set name="school">Necromancy</set>
+			<set name="time">1 action</set>
+			<set name="duration">Concentration, up to 1 minute</set>
+			<set name="range">60 feet</set>
+			<set name="hasVerbalComponent">false</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a drop of blood, a piece of flesh, and a pinch of bone dust</set>
+			<set name="isConcentration">true</set>
+			<set name="isRitual">false</set>
+		</setters>
+	</element>
+
+	<element name="Krail’s Rupture" type="Spell" source="Book of Ebon Tides" id="ID_BET_SPELL_KRAILS_RUPTURE">
+		<supports>Druid, Paladin, Ranger, Sorcerer, Warlock, Wizard, Spell Saving Throw</supports>
+		<description>
+			<p>You break a grapple by passing through the grappler’s body and out the other side. It makes a Constitution save, taking 3d12 necrotic damage, or half on a success. If you were swallowed, you exit its body whatever the damage, and fall prone within 10 feet of it.</p>
+			<p class="indent"><b><i>At Higher Levels.</i></b> The damage increases by 1d12 per slot level above 2nd.</p>
+			<p><i>Source: Book of Ebon Tides, p. 65</i></p>
+		</description>
+		<setters>
+			<set name="keywords"></set>
+			<set name="level">2</set>
+			<set name="school">Necromancy</set>
+			<set name="time">1 reaction, which you take when you are grappled or swallowed whole</set>
+			<set name="duration">Instantaneous</set>
+			<set name="range">Touch</set>
+			<set name="hasVerbalComponent">false</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">false</set>
+			<set name="materialComponent"></set>
+			<set name="isConcentration">false</set>
+			<set name="isRitual">false</set>
+		</setters>
+	</element>
+
+	<element name="Leiloch’s Arduous Shuffle" type="Spell" source="Book of Ebon Tides" id="ID_BET_SPELL_LEILOCHS_ARDUOUS_SHUFFLE">
+		<supports>Bard, Warlock</supports>
+		<description>
+			<p>Each creature in the area with fewer hit points than you must dance: its speed is halved, it can’t take reactions, and it can make only one weapon or spell attack on its turn. Creatures that can’t be charmed are immune. At the start of its turn, a creature can take 1d4 levels of exhaustion to end this on itself. A short rest removes all exhaustion from this spell.</p>
+			<p class="indent"><i>Tradition: fey.</i></p>
+			<p><i>Source: Book of Ebon Tides, p. 65</i></p>
+		</description>
+		<setters>
+			<set name="keywords"></set>
+			<set name="level">7</set>
+			<set name="school">Enchantment</set>
+			<set name="time">1 action</set>
+			<set name="duration">Concentration, up to 1 minute</set>
+			<set name="range">Self (20-foot radius)</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">false</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a gray ribbon</set>
+			<set name="isConcentration">true</set>
+			<set name="isRitual">false</set>
+		</setters>
+	</element>
+
+	<element name="Leiloch’s Interminable Yarn" type="Spell" source="Book of Ebon Tides" id="ID_BET_SPELL_LEILOCHS_INTERMINABLE_YARN">
+		<supports>Bard, Warlock, Spell Saving Throw</supports>
+		<description>
+			<p>Creatures of your choice in the area must stop and listen to your story, failing Investigation, Insight, and Perception checks automatically, with passive scores of 0. Creatures that are deafened or can’t be charmed are immune. A creature can pull away, but must succeed on a Wisdom save or fall unconscious for 1 minute. The spell ends if you are incapacitated or can’t speak.</p>
+			<p class="indent"><i>Tradition: fey.</i></p>
+			<p><i>Source: Book of Ebon Tides, p. 66</i></p>
+		</description>
+		<setters>
+			<set name="keywords"></set>
+			<set name="level">5</set>
+			<set name="school">Enchantment</set>
+			<set name="time">1 action</set>
+			<set name="duration">Concentration, up to 10 minutes</set>
+			<set name="range">Self (20-foot radius)</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">false</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a scroll with a prepared speech</set>
+			<set name="isConcentration">true</set>
+			<set name="isRitual">false</set>
+		</setters>
+	</element>
+
+	<element name="Leiloch’s Irritating Kazoo" type="Spell" source="Book of Ebon Tides" id="ID_BET_SPELL_LEILOCHS_IRRITATING_KAZOO">
+		<supports>Bard, Warlock, Spell Saving Throw</supports>
+		<description>
+			<p>Creatures within 10 feet that can hear you make a Constitution save. On a failure, a creature takes 1d6 thunder damage at the start of each of your turns and can’t cast spells with verbal components, repeating the save at the end of each of its turns. On a success, it takes 1d6 thunder damage and can’t cast such spells until the end of its next turn.</p>
+			<p class="indent"><i>Tradition: fey.</i></p>
+			<p><i>Source: Book of Ebon Tides, p. 66</i></p>
+		</description>
+		<setters>
+			<set name="keywords"></set>
+			<set name="level">2</set>
+			<set name="school">Enchantment</set>
+			<set name="time">1 action</set>
+			<set name="duration">Concentration, up to 1 minute</set>
+			<set name="range">Self</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">false</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a wooden kazoo</set>
+			<set name="isConcentration">true</set>
+			<set name="isRitual">false</set>
+		</setters>
+	</element>
+
+	<element name="Lost" type="Spell" source="Book of Ebon Tides" id="ID_BET_SPELL_LOST">
+		<supports>Bard, Cleric, Druid, Ranger, Spell Saving Throw</supports>
+		<description>
+			<p>The target must succeed on a Wisdom save or forget all locations, landmarks, and routes, even those it knows best. <i>Remove curse</i> or <i>greater restoration</i> ends this.</p>
+			<p class="indent"><i>Tradition: fey.</i></p>
+			<p class="indent"><b><i>At Higher Levels.</i></b> You can target one more creature per slot level above 3rd, all within 30 feet of each other. <i>5th or higher:</i> 8 hours. <i>7th or higher:</i> 24 hours. <i>9th:</i> until dispelled.</p>
+			<p><i>Source: Book of Ebon Tides, p. 66</i></p>
+		</description>
+		<setters>
+			<set name="keywords"></set>
+			<set name="level">3</set>
+			<set name="school">Enchantment</set>
+			<set name="time">1 action</set>
+			<set name="duration">1 hour</set>
+			<set name="range">30 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">false</set>
+			<set name="materialComponent"></set>
+			<set name="isConcentration">false</set>
+			<set name="isRitual">false</set>
+		</setters>
+	</element>
+
+	<element name="Lost and Wandering" type="Spell" source="Book of Ebon Tides" id="ID_BET_SPELL_LOST_AND_WANDERING">
+		<supports>Bard, Cleric, Druid, Ranger, Spell Saving Throw</supports>
+		<description>
+			<p>As <i>lost</i>, and the target must also wander off at a walk, attacking only in self-defense. After 16 hours, it repeats the Wisdom save. On a failure, it falls into an exhausted long rest. <i>Remove curse</i> or <i>greater restoration</i> ends this.</p>
+			<p class="indent"><i>Tradition: fey.</i></p>
+			<p class="indent"><b><i>At Higher Levels.</i></b> You can target one more creature per slot level above 5th, all within 30 feet of each other. <i>7th or higher:</i> a target wanders a second day, with a save after it wakes. <i>9th:</i> every day for a week.</p>
+			<p><i>Source: Book of Ebon Tides, p. 66</i></p>
+		</description>
+		<setters>
+			<set name="keywords"></set>
+			<set name="level">5</set>
+			<set name="school">Enchantment</set>
+			<set name="time">1 action</set>
+			<set name="duration">24 hours</set>
+			<set name="range">30 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">false</set>
+			<set name="materialComponent"></set>
+			<set name="isConcentration">false</set>
+			<set name="isRitual">false</set>
+		</setters>
+	</element>
+
+	<element name="Lunar Transfer" type="Spell" source="Book of Ebon Tides" id="ID_BET_SPELL_LUNAR_TRANSFER">
+		<supports>Druid, Sorcerer, Wizard, Spell Saving Throw</supports>
+		<description>
+			<p>A moonbeam carries one sleeping creature, or an object that fits in a 10-foot cube, to a place you know on the same plane. An object can’t be held by an unwilling creature. An unwilling creature makes a Wisdom save; on a success, you appear at the destination instead. A creature wakes on arrival. The GM rolls a d20:</p>
+			<table><thead><tr><td>d20</td><td>Druid Grove or Circle</td><td>Memento</td><td>Very Familiar</td><td>Seen Casually</td><td>Viewed Once</td><td>Description</td><td>False Destination</td></tr></thead><tr><td>1</td><td>Similar</td><td>Mishap</td><td>Mishap</td><td>Mishap</td><td>Mishap</td><td>Mishap</td><td>Mishap</td></tr><tr><td>2–5</td><td>Off target</td><td>Similar</td><td>Similar</td><td>Similar</td><td>Mishap</td><td>Mishap</td><td>Mishap</td></tr><tr><td>6–9</td><td>On target</td><td>Off target</td><td>Off target</td><td>Similar</td><td>Similar</td><td>Similar</td><td>Mishap</td></tr><tr><td>10–13</td><td>On target</td><td>On target</td><td>Off target</td><td>Off target</td><td>Off target</td><td>Similar</td><td>Similar</td></tr><tr><td>14–17</td><td>On target</td><td>On target</td><td>On target</td><td>On target</td><td>On target</td><td>Off target</td><td>Similar</td></tr><tr><td>18–20</td><td>On target</td><td>On target</td><td>On target</td><td>On target</td><td>On target</td><td>On target</td><td>Similar</td></tr></table>
+			<ul><li><b><i>On target.</i></b> It appears where you want.</li><li><b><i>Off target.</i></b> It appears 1d20 × 5 miles away in a random direction, but no more than half the distance traveled.</li><li><b><i>Similar.</i></b> It appears in the nearest place that looks or feels similar.</li><li><b><i>Mishap.</i></b> It takes 2d12 force damage, and the GM rolls again.</li></ul>
+			<p class="indent">A druid grove must be hallowed, and a teleportation circle one whose sigils you know. A memento was taken from the place within six months.</p>
+			<p class="indent"><i>Tradition: fey.</i></p>
+			<p><i>Source: Book of Ebon Tides, p. 67</i></p>
+		</description>
+		<setters>
+			<set name="keywords"></set>
+			<set name="level">4</set>
+			<set name="school">Conjuration</set>
+			<set name="time">1 minute</set>
+			<set name="duration">Instantaneous</set>
+			<set name="range">200 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">an opal worth 500 gp, which the spell consumes</set>
+			<set name="isConcentration">false</set>
+			<set name="isRitual">false</set>
+		</setters>
+	</element>
+
+	<element name="Moonlight Sending" type="Spell" source="Book of Ebon Tides" id="ID_BET_SPELL_MOONLIGHT_SENDING">
+		<supports>Cleric, Druid, Sorcerer, Wizard, Spell Attack</supports>
+		<description>
+			<p>You call a fiend to attack a distant foe. Make a spell attack roll to see which one comes:</p>
+			<table><thead><tr><td>Roll</td><td>Fiend</td><td>CR</td></tr></thead><tr><td>1–4</td><td>None; the sending fails</td><td>—</td></tr><tr><td>5–8</td><td>Wind demon or quasit</td><td>1–2</td></tr><tr><td>9–12</td><td>Rattok demon or bearded devil</td><td>3–4</td></tr><tr><td>13–16</td><td>Lesser lunar devil or vrock</td><td>4–6</td></tr><tr><td>17–20</td><td>Lunar devil or hezrou</td><td>8</td></tr><tr><td>21+</td><td>Alnaar or horned devil</td><td>9–11</td></tr></table>
+			<p class="indent">You must then succeed on a DC 10 Persuasion check to send it after a creature you choose on your plane, usually by night. On a failure, it refuses, and the offering and bowl are lost.</p>
+			<p class="indent">If it can’t reach or find the target, make a DC 15 Persuasion check. On a success, it returns, reports, and vanishes. On a failure, it returns to demand another offering, and attacks you if you don’t provide one at once.</p>
+			<p class="indent"><i>Tradition: fey.</i></p>
+			<p><i>Source: Book of Ebon Tides, p. 68</i></p>
+		</description>
+		<setters>
+			<set name="keywords"></set>
+			<set name="level">4</set>
+			<set name="school">Conjuration</set>
+			<set name="time">1 action</set>
+			<set name="duration">Instantaneous</set>
+			<set name="range">Self</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">gems, incense, and oils worth 400+ gp, which the spell consumes, burned in an alabaster bowl</set>
+			<set name="isConcentration">false</set>
+			<set name="isRitual">false</set>
+		</setters>
+	</element>
+
+	<element name="Obfuscate Object" type="Spell" source="Book of Ebon Tides" id="ID_BET_SPELL_OBFUSCATE_OBJECT">
+		<supports>Bard, Warlock</supports>
+		<description>
+			<p>While you are in dim light, an object no larger than a shortsword becomes easy to overlook. It must be held, on your person, or unattended. You have advantage on Sleight of Hand checks to hide it. You can affect two objects at 5th level, three at 11th, and four at 17th.</p>
+			<p class="indent"><i>Tradition: shadow.</i></p>
+			<p><i>Source: Book of Ebon Tides, p. 68</i></p>
+		</description>
+		<setters>
+			<set name="keywords"></set>
+			<set name="level">0</set>
+			<set name="school">Illusion</set>
+			<set name="time">1 bonus action</set>
+			<set name="duration">Concentration, up to 1 minute</set>
+			<set name="range">10 feet</set>
+			<set name="hasVerbalComponent">false</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">false</set>
+			<set name="materialComponent"></set>
+			<set name="isConcentration">true</set>
+			<set name="isRitual">false</set>
+		</setters>
+	</element>
+
+	<element name="Ominous Winds" type="Spell" source="Book of Ebon Tides" id="ID_BET_SPELL_OMINOUS_WINDS">
+		<supports>Bard, Cleric, Druid, Sorcerer, Wizard, Spell Saving Throw</supports>
+		<description>
+			<p>Up to three creatures you can see must succeed on Charisma saves or roll a d12 and subtract it from each attack roll and save they make until the spell ends.</p>
+			<p class="indent"><b><i>At Higher Levels.</i></b> You can target one more creature per slot level above 2nd.</p>
+			<p><i>Source: Book of Ebon Tides, p. 68</i></p>
+		</description>
+		<setters>
+			<set name="keywords"></set>
+			<set name="level">2</set>
+			<set name="school">Enchantment</set>
+			<set name="time">1 action</set>
+			<set name="duration">Concentration, up to 1 minute</set>
+			<set name="range">60 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a cracked bone</set>
+			<set name="isConcentration">true</set>
+			<set name="isRitual">false</set>
+		</setters>
+	</element>
+
+	<element name="Orros Mark of Fate" type="Spell" source="Book of Ebon Tides" id="ID_BET_SPELL_ORROS_MARK_OF_FATE">
+		<supports>Cleric, Sorcerer, Wizard, Spell Saving Throw</supports>
+		<description>
+			<p>You succeed on the failed save instead, still suffering any effects of a success. A creature you can see within 30 feet must then make the same save, with disadvantage, as if it were the original target.</p>
+			<p><i>Source: Book of Ebon Tides, p. 69</i></p>
+		</description>
+		<setters>
+			<set name="keywords"></set>
+			<set name="level">3</set>
+			<set name="school">Necromancy</set>
+			<set name="time">1 reaction, which you take when you fail a saving throw</set>
+			<set name="duration">Instantaneous</set>
+			<set name="range">Self</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a small iron shield</set>
+			<set name="isConcentration">false</set>
+			<set name="isRitual">false</set>
+		</setters>
+	</element>
+
+	<element name="Polychromatic Bubble" type="Spell" source="Book of Ebon Tides" id="ID_BET_SPELL_POLYCHROMATIC_BUBBLE">
+		<supports>Bard, Sorcerer, Wizard, Spell Saving Throw</supports>
+		<description>
+			<p>A bubble surrounds a Large or smaller creature or object: a 5-foot-radius sphere with 10 hit points and AC equal to your spell save DC. With its contents, it rises 10 feet at the start of each of your turns, up to 30 feet.</p>
+			<p class="indent">A creature that starts its turn inside can’t see or hear anything outside, and must succeed on a Wisdom save or be charmed by you and the bubble until the start of its next turn. So must a creature outside that targets the bubble with an attack.</p>
+			<p class="indent"><i>Tradition: fey.</i></p>
+			<p class="indent"><b><i>At Higher Levels.</i></b> You create one more bubble per slot level above 4th.</p>
+			<p><i>Source: Book of Ebon Tides, p. 69</i></p>
+		</description>
+		<setters>
+			<set name="keywords"></set>
+			<set name="level">4</set>
+			<set name="school">Conjuration</set>
+			<set name="time">1 action</set>
+			<set name="duration">Concentration, up to 1 minute</set>
+			<set name="range">90 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a chip of soap and a drop of oil</set>
+			<set name="isConcentration">true</set>
+			<set name="isRitual">false</set>
+		</setters>
+	</element>
+
+	<element name="Portho’s Portal" type="Spell" source="Book of Ebon Tides" id="ID_BET_SPELL_PORTHOS_PORTAL">
+		<supports>Cleric, Sorcerer, Wizard</supports>
+		<description>
+			<p>You open a semicircular portal, 5 to 20 feet across, to an exact place where you have stood in a mortal or fey realm. Whatever passes through its front appears in the nearest unoccupied space on the other side. Deities and planar rulers can stop it opening in their presence or domain.</p>
+			<p class="indent"><i>Tradition: liminal.</i></p>
+			<p class="indent"><b><i>At Higher Levels.</i></b> <i>5th:</i> it can last 1 week. <i>6th or higher:</i> it is permanent until ended by <i>radiant beacon</i> or <i>wish</i>.</p>
+			<p><i>Source: Book of Ebon Tides, p. 69</i></p>
+		</description>
+		<setters>
+			<set name="keywords"></set>
+			<set name="level">4</set>
+			<set name="school">Conjuration</set>
+			<set name="time">1 hour</set>
+			<set name="duration">24 hours</set>
+			<set name="range">10 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a silver latch or key worth 100 gp, which the spell consumes</set>
+			<set name="isConcentration">false</set>
+			<set name="isRitual">false</set>
+		</setters>
+	</element>
+
+	<element name="Pratfall" type="Spell" source="Book of Ebon Tides" id="ID_BET_SPELL_PRATFALL">
+		<supports>Bard, Sorcerer, Warlock, Wizard, Spell Saving Throw</supports>
+		<description>
+			<p>You cause one of these, which affects a creature only one at a time:</p>
+			<ul><li><b><i>Puddle.</i></b> Dexterity save, or it can’t use bonus actions on its next turn.</li><li><b><i>Sneeze.</i></b> Constitution save, or it has disadvantage on its first attack roll on its next turn.</li><li><b><i>Strobe.</i></b> Constitution save, or its passive Perception is halved until the end of its next turn.</li><li><b><i>Ear clap.</i></b> Constitution save, or it loses concentration.</li><li><b><i>Trousers.</i></b> Dexterity save, or until the end of its next turn it has disadvantage on its next attack with a two-handed weapon, or loses its shield’s AC bonus.</li></ul>
+			<p><i>Source: Book of Ebon Tides, p. 70</i></p>
+		</description>
+		<setters>
+			<set name="keywords"></set>
+			<set name="level">1</set>
+			<set name="school">Conjuration</set>
+			<set name="time">1 action</set>
+			<set name="duration">Instantaneous</set>
+			<set name="range">60 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">false</set>
+			<set name="materialComponent"></set>
+			<set name="isConcentration">false</set>
+			<set name="isRitual">false</set>
+		</setters>
+	</element>
+
+	<element name="Radiant Beacon" type="Spell" source="Book of Ebon Tides" id="ID_BET_SPELL_RADIANT_BEACON">
+		<supports>Druid, Sorcerer, Wizard, Spell Saving Throw</supports>
+		<description>
+			<p>A pillar of light fills your space and 5 feet around you. Each other creature there makes a Constitution save, taking 4d8 radiant damage and being blinded until the start of your next turn, or taking half damage only on a success. Undead and oozes have disadvantage. The pillar then moves with you, shedding sunlight: bright for 10 feet and dim for 20 more. It can be seen from 10 miles away outdoors at night, or 5 at twilight.</p>
+			<p class="indent"><i>Tradition: illumination.</i></p>
+			<p><i>Source: Book of Ebon Tides, p. 70</i></p>
+		</description>
+		<setters>
+			<set name="keywords"></set>
+			<set name="level">5</set>
+			<set name="school">Evocation</set>
+			<set name="time">1 action</set>
+			<set name="duration">Concentration, up to 1 minute</set>
+			<set name="range">Self (5-foot radius)</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a piece of amber</set>
+			<set name="isConcentration">true</set>
+			<set name="isRitual">false</set>
+		</setters>
+	</element>
+
+	<element name="Shadow Adaptation" type="Spell" source="Book of Ebon Tides" id="ID_BET_SPELL_SHADOW_ADAPTATION">
+		<supports>Sorcerer, Warlock, Wizard</supports>
+		<description>
+			<p>You are immune to shadow corruption and have resistance to necrotic damage. You have advantage on saves against effects that reduce your Strength score or hit point maximum.</p>
+			<p class="indent"><i>Tradition: shadow.</i></p>
+			<p><i>Source: Book of Ebon Tides, p. 70</i></p>
+		</description>
+		<setters>
+			<set name="keywords"></set>
+			<set name="level">2</set>
+			<set name="school">Abjuration</set>
+			<set name="time">1 action</set>
+			<set name="duration">8 hours</set>
+			<set name="range">Self</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a scrap of black cloth</set>
+			<set name="isConcentration">false</set>
+			<set name="isRitual">false</set>
+		</setters>
+	</element>
+
+	<element name="Shadow Portal" type="Spell" source="Book of Ebon Tides" id="ID_BET_SPELL_SHADOW_PORTAL">
+		<supports>Bard, Sorcerer, Warlock, Wizard</supports>
+		<description>
+			<p>You make a door in a wall, tree, or similar structure within 10 feet, bound to a second one up to 200 feet away, which you can picture or describe by distance and direction. Any creature that passes through the near door appears at the far one. The spell ends early if someone closes the far door as a bonus action.</p>
+			<p class="indent"><i>Tradition: liminal, shadow.</i></p>
+			<p class="indent"><b><i>At Higher Levels.</i></b> With a 5th-level slot or higher, it can open the door to a shadow road, which may need special components. Without them, the spell is wasted.</p>
+			<p><i>Source: Book of Ebon Tides, p. 70</i></p>
+		</description>
+		<setters>
+			<set name="keywords"></set>
+			<set name="level">3</set>
+			<set name="school">Conjuration</set>
+			<set name="time">1 action</set>
+			<set name="duration">1 minute</set>
+			<set name="range">200 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">false</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a silver door latch worth 50 gp, which the spell consumes</set>
+			<set name="isConcentration">false</set>
+			<set name="isRitual">false</set>
+		</setters>
+	</element>
+
+	<element name="Spider Song" type="Spell" source="Book of Ebon Tides" id="ID_BET_SPELL_SPIDER_SONG">
+		<supports>Bard, Sorcerer, Warlock, Wizard, Spell Saving Throw</supports>
+		<description>
+			<p>Webs of shadow fill a 20-foot cube, which is lightly obscured and gives half cover. Every other round, you can create another cube in range, and the previous one vanishes 1 round later.</p>
+			<p class="indent">A creature that enters or starts its turn there must succeed on a Dexterity save or be incapacitated while it stays in the shadows. It can make a Strength check against your spell save DC each round to break free. <i>Daylight</i> removes one cube.</p>
+			<p class="indent"><i>Tradition: shadow.</i></p>
+			<p><i>Source: Book of Ebon Tides, p. 71</i></p>
+		</description>
+		<setters>
+			<set name="keywords"></set>
+			<set name="level">4</set>
+			<set name="school">Conjuration</set>
+			<set name="time">1 action</set>
+			<set name="duration">Concentration, up to 10 minutes</set>
+			<set name="range">60 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">false</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a leg from a song spider, or a tiny lute strung with spider silk</set>
+			<set name="isConcentration">true</set>
+			<set name="isRitual">false</set>
+		</setters>
+	</element>
+
+	<element name="Storm Door" type="Spell" source="Book of Ebon Tides" id="ID_BET_SPELL_STORM_DOOR">
+		<supports>Cleric, Druid, Wizard, Spell Saving Throw</supports>
+		<description>
+			<p>You teleport up to 120 feet to a space you can see. Each creature within 5 feet of the space you left and of the one you reach makes a Dexterity save, taking 1d12 lightning damage, or half on a success. As a bonus action on your turns, you can do this again. If you cast this outdoors, a storm gathers within 1 minute and follows you; the damage is then 2d12 and the distance 240 feet.</p>
+			<p class="indent"><i>Tradition: liminal, weather.</i></p>
+			<p class="indent"><b><i>At Higher Levels.</i></b> With a 5th-level slot or higher, a creature within 5 feet of you can travel with you, unharmed by the lightning.</p>
+			<p><i>Source: Book of Ebon Tides, p. 71</i></p>
+		</description>
+		<setters>
+			<set name="keywords"></set>
+			<set name="level">4</set>
+			<set name="school">Conjuration</set>
+			<set name="time">1 action</set>
+			<set name="duration">Concentration, up to 10 minutes</set>
+			<set name="range">Self</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a fulgurite</set>
+			<set name="isConcentration">true</set>
+			<set name="isRitual">false</set>
+		</setters>
+	</element>
+
+	<element name="Ugly Duckling" type="Spell" source="Book of Ebon Tides" id="ID_BET_SPELL_UGLY_DUCKLING">
+		<supports>Bard, Sorcerer, Wizard, Spell Saving Throw</supports>
+		<description>
+			<p>The target must succeed on a Charisma save or have disadvantage on Charisma checks, and anyone it speaks to is indifferent to it. When it succeeds on a Charisma check, it repeats the save, ending the spell on a success.</p>
+			<p class="indent"><i>Tradition: fey.</i></p>
+			<p class="indent"><b><i>At Higher Levels.</i></b> You can target one more creature per slot level above 2nd.</p>
+			<p><i>Source: Book of Ebon Tides, p. 71</i></p>
+		</description>
+		<setters>
+			<set name="keywords"></set>
+			<set name="level">2</set>
+			<set name="school">Enchantment</set>
+			<set name="time">1 action</set>
+			<set name="duration">Concentration, up to 1 hour</set>
+			<set name="range">30 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a shard of mirror</set>
+			<set name="isConcentration">true</set>
+			<set name="isRitual">false</set>
+		</setters>
+	</element>
+</elements>

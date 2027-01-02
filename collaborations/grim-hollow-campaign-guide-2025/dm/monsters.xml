@@ -1,0 +1,1424 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Monsters</name>
+		<description>Stat blocks from Grim Hollow: The Campaign Guide (2025).</description>
+		<update version="0.0.1">
+			<file name="monsters.xml" url="https://raw.githubusercontent.com/XplosiveP3nguin/DnD-Build-Content-Repo/master/collaborations/grim-hollow-campaign-guide-2025/dm/monsters.xml" />
+		</update>
+	</info>
+
+	<element name="Augustine Preceptor" type="Information" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_INFORMATION_AUGUSTINE_PRECEPTOR_STATBLOCK">
+		<description>
+			<h4 style="margin-top:0px" />
+			<p style="margin-bottom:5px"><i>Medium Humanoid, Neutral</i></p>
+			<ul class="unstyled mb">
+				<li style="margin-bottom:-1em"><b>AC</b> 12</li>
+				<li style="text-align:right; margin-top:-1em"><b>Initiative</b> +6 (16)</li>
+				<li><b>HP</b> 104 (16d8 + 32)</li>
+				<li><b>Speed</b> 30 ft., Fly 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:2px;margin-bottom:10px">
+				<tr style="font-size:8px"><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td></tr>
+				<tr><td><b>STR</b></td><td>9</td><td>−1</td><td>−1</td><td><b>DEX</b></td><td>14</td><td>+2</td><td>+2</td><td><b>CON</b></td><td>14</td><td>+2</td><td>+6</td></tr>
+				<tr><td><b>INT</b></td><td>20</td><td>+5</td><td>+9</td><td><b>WIS</b></td><td>13</td><td>+1</td><td>+1</td><td><b>CHA</b></td><td>11</td><td>+0</td><td>+0</td></tr>
+			</table>
+			<ul class="unstyled mb">
+				<li><b>Skills</b> Animal Handling +5, Arcana +9, History +9, Investigation +9, Medicine +5, Nature +9</li>
+				<li><b>Senses</b> Passive Perception 11</li>
+				<li><b>Languages</b> Any five languages</li>
+				<li><b>CR</b> 9 (XP 5,000; PB +4)</li>
+			</ul>
+			<h4 style="margin-top:5px">Traits</h4>
+				<p><b><i>Academic Specialty.</i></b> The preceptor has one specialty: biothurge (Medicine, Poison), blastwright (Arcana, Fire), or decosopher (Nature, Acid). It has advantage on ability checks with that skill and Resistance to that damage.</p>
+			<h4 style="margin-top:5px">Actions</h4>
+				<p><b><i>Multiattack.</i></b> The preceptor makes three Scalpel attacks. It can replace one with an Acid Flask, Incendiary Bomb, or Neurotoxic Cloud.</p>
+				<p><b><i>Scalpel.</i></b> <i>Melee Attack Roll:</i> +9, reach 5 ft. <i>Hit:</i> 7 (1d4 + 5) Slashing damage plus 7 (2d6) Poison damage.</p>
+				<p><b><i>Acid Flask (Decosopher).</i></b> <i>Melee or Ranged Attack Roll:</i> +9, reach 5 ft. or range 60 ft. <i>Hit:</i> 12 (2d6 + 5) Acid damage, and 7 (2d6) Acid damage at the end of its next turn.</p>
+				<p><b><i>Incendiary Bomb (Blastwright).</i></b> <i>Melee or Ranged Attack Roll:</i> +9, reach 5 ft. or range 60 ft. <i>Hit:</i> 18 (4d8) Fire damage, and the target has the Prone condition.</p>
+				<p><b><i>Neurotoxic Cloud (Biothurge).</i></b> <i>Constitution Saving Throw:</i> DC 17, each creature in a 20-foot Cone. <i>Failure:</i> 10 (3d6) Necrotic damage, and the target has the Poisoned condition for 1 minute. <i>Success:</i> Half damage only.</p>
+				<p><b><i>Spellcasting.</i></b> The preceptor casts one of these spells with no Material components, using Intelligence (spell save DC 17, +9 to hit with spell attacks):</p>
+				<p style="text-indent: -1em; margin-left: 1em; margin-top: 0px; margin-bottom:-15px"><b>At Will: </b><i>Light, Mage Hand, Prestidigitation</i></p>
+				<p style="text-indent: -1em; margin-left: 1em"><b>1/Day Each: </b><i>Acid Arrow, Animate Dead, Banishment, Detect Magic, Dispel Magic, Enhance Ability, Fireball, Levitate, Magic Circle, Misty Step, Summon Dragon, Unseen Servant</i></p>
+			<h4 style="margin-top:5px">Bonus Actions</h4>
+				<p><b><i>Impromptu Golem (Biothurge, 1/Day).</i></b> Spare body parts become a Zombie until the end of the preceptor’s next turn or until destroyed. A Bonus Action extends this by 1 round.</p>
+				<p><b><i>Latent Decoction (Decosopher, 1/Day).</i></b> The preceptor has the effect of its choice of <i>Haste</i>, a Potion of Healing (superior), a Potion of Speed, or <i>Water Breathing</i>.</p>
+				<p><b><i>Magitek Interference (Blastwright, 1/Day).</i></b> One magic item or golem stops working until the start of the preceptor’s next turn. If it is held or is a creature, a successful DC 17 Intelligence saving throw resists this.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 195</i></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">Humanoid</set>
+			<set name="alignment">Neutral</set>
+			<set name="ac">12</set>
+			<set name="initiative">+6</set>
+			<set name="hp">104 (16d8 + 32)</set>
+			<set name="speed">30 ft., Fly 30 ft.</set>
+			<set name="strength">9</set>
+			<set name="dexterity">14</set>
+			<set name="constitution">14</set>
+			<set name="intelligence">20</set>
+			<set name="wisdom">13</set>
+			<set name="charisma">11</set>
+			<set name="saves">Con +6, Int +9</set>
+			<set name="skills">Animal Handling +5, Arcana +9, History +9, Investigation +9, Medicine +5, Nature +9</set>
+			<set name="senses">Passive Perception 11</set>
+			<set name="languages">Any five languages</set>
+			<set name="challenge">9</set>
+			<set name="proficiency">4</set>
+		</setters>
+	</element>
+
+	<element name="Augustine Trade Factor" type="Information" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_INFORMATION_AUGUSTINE_TRADE_FACTOR_STATBLOCK">
+		<description>
+			<h4 style="margin-top:0px" />
+			<p style="margin-bottom:5px"><i>Medium Humanoid, Neutral</i></p>
+			<ul class="unstyled mb">
+				<li style="margin-bottom:-1em"><b>AC</b> 13</li>
+				<li style="text-align:right; margin-top:-1em"><b>Initiative</b> +2 (12)</li>
+				<li><b>HP</b> 33 (6d8 + 6)</li>
+				<li><b>Speed</b> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:2px;margin-bottom:10px">
+				<tr style="font-size:8px"><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td></tr>
+				<tr><td><b>STR</b></td><td>8</td><td>−1</td><td>−1</td><td><b>DEX</b></td><td>14</td><td>+2</td><td>+2</td><td><b>CON</b></td><td>12</td><td>+1</td><td>+1</td></tr>
+				<tr><td><b>INT</b></td><td>15</td><td>+2</td><td>+4</td><td><b>WIS</b></td><td>13</td><td>+1</td><td>+1</td><td><b>CHA</b></td><td>17</td><td>+3</td><td>+5</td></tr>
+			</table>
+			<ul class="unstyled mb">
+				<li><b>Skills</b> Deception +5, Insight +3, Intimidation +5, Persuasion +5</li>
+				<li><b>Gear</b> Rapier</li>
+				<li><b>Senses</b> Passive Perception 11</li>
+				<li><b>Languages</b> Any three languages</li>
+				<li><b>CR</b> 2 (XP 450; PB +2)</li>
+			</ul>
+			<h4 style="margin-top:5px">Traits</h4>
+				<p><b><i>Silver Tongue.</i></b> The trade factor has advantage on Deception, Insight, and Persuasion checks about trade deals or contracts.</p>
+			<h4 style="margin-top:5px">Actions</h4>
+				<p><b><i>Multiattack.</i></b> The trade factor makes two Rapier attacks.</p>
+				<p><b><i>Rapier.</i></b> <i>Melee Attack Roll:</i> +5, reach 5 ft. <i>Hit:</i> 5 (1d8 + 1) Piercing damage plus 3 (1d6) Poison damage.</p>
+			<h4 style="margin-top:5px">Bonus Actions</h4>
+				<p><b><i>Gold Talks.</i></b> The trade factor throws 10 GP to a creature within 30 feet, which must succeed on a DC 13 Wisdom saving throw or have the Charmed condition until the end of the trade factor’s next turn.</p>
+			<h4 style="margin-top:5px">Reactions</h4>
+				<p><b><i>Paper Shield (1/Day).</i></b> <i>Trigger:</i> A creature the trade factor can see makes an attack roll against it. <i>Response:</i> The trade factor produces a warded document and gives the roll disadvantage.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 195</i></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">Humanoid</set>
+			<set name="alignment">Neutral</set>
+			<set name="ac">13</set>
+			<set name="initiative">+2</set>
+			<set name="hp">33 (6d8 + 6)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">8</set>
+			<set name="dexterity">14</set>
+			<set name="constitution">12</set>
+			<set name="intelligence">15</set>
+			<set name="wisdom">13</set>
+			<set name="charisma">17</set>
+			<set name="saves">Int +4, Cha +5</set>
+			<set name="skills">Deception +5, Insight +3, Intimidation +5, Persuasion +5</set>
+			<set name="gear">Rapier</set>
+			<set name="senses">Passive Perception 11</set>
+			<set name="languages">Any three languages</set>
+			<set name="challenge">2</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Avatar of Slaughter" type="Information" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_INFORMATION_AVATAR_OF_SLAUGHTER_STATBLOCK">
+		<description>
+			<h4 style="margin-top:0px" />
+			<p style="margin-bottom:5px"><i>Large Fiend, Chaotic Evil</i></p>
+			<ul class="unstyled mb">
+				<li style="margin-bottom:-1em"><b>AC</b> 17</li>
+				<li style="text-align:right; margin-top:-1em"><b>Initiative</b> +6 (16)</li>
+				<li><b>HP</b> 262 (25d10 + 125)</li>
+				<li><b>Speed</b> 60 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:2px;margin-bottom:10px">
+				<tr style="font-size:8px"><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td></tr>
+				<tr><td><b>STR</b></td><td>26</td><td>+8</td><td>+13</td><td><b>DEX</b></td><td>14</td><td>+2</td><td>+2</td><td><b>CON</b></td><td>20</td><td>+5</td><td>+10</td></tr>
+				<tr><td><b>INT</b></td><td>10</td><td>+0</td><td>+0</td><td><b>WIS</b></td><td>14</td><td>+2</td><td>+2</td><td><b>CHA</b></td><td>8</td><td>−1</td><td>−1</td></tr>
+			</table>
+			<ul class="unstyled mb">
+				<li><b>Skills</b> Athletics +13</li>
+				<li><b>Resistances</b> Bludgeoning, Cold, Fire, Lightning, Piercing, Slashing</li>
+				<li><b>Immunities</b> Poison; Charmed, Frightened, Poisoned</li>
+				<li><b>Senses</b> Darkvision 120 ft., Passive Perception 12</li>
+				<li><b>Languages</b> All languages known before the curse</li>
+				<li><b>CR</b> 14 (XP 11,500; PB +5)</li>
+			</ul>
+			<h4 style="margin-top:5px">Traits</h4>
+				<p><b><i>Blood Frenzy.</i></b> The avatar has advantage on attack rolls against any creature that doesn’t have all its Hit Points.</p>
+				<p><b><i>Imprison in Weapon.</i></b> When a melee weapon attack by a creature within 5 feet reduces the avatar to 0 Hit Points, its spirit enters that weapon. The weapon gains the properties and curse of a Berserker Axe but keeps its own type. While cursed, it is sentient and speaks telepathically to its wielder, urging violence.</p>
+				<p><b><i>Magic Resistance.</i></b> The avatar has advantage on saves against spells and other magical effects.</p>
+				<p><b><i>Rejuvenation.</i></b> If the avatar is destroyed and not imprisoned in a weapon, it reforms with all its Hit Points in 1d6 days, unless <i>Wish</i> is cast on its remains.</p>
+				<p><b><i>Silver Weakness.</i></b> Silver weapons ignore the avatar’s Resistance to Bludgeoning, Piercing, and Slashing damage.</p>
+				<p><b><i>Standing Leap.</i></b> The avatar’s Long Jump is up to 60 feet and its High Jump up to 30 feet, with or without a running start.</p>
+			<h4 style="margin-top:5px">Actions</h4>
+				<p><b><i>Multiattack.</i></b> The avatar makes four Fist attacks. It can replace one with a Gore attack.</p>
+				<p><b><i>Fist.</i></b> <i>Melee Attack Roll:</i> +13, reach 5 ft. <i>Hit:</i> 17 (2d8 + 8) Bludgeoning damage.</p>
+				<p><b><i>Gore.</i></b> <i>Melee Attack Roll:</i> +13, reach 5 ft. <i>Hit:</i> 26 (4d8 + 8) Piercing damage. If the target is Large or smaller and the avatar moved 20+ feet straight toward it right before the hit, it takes an extra 9 (2d8) Piercing damage and has the Stunned condition until the end of its next turn.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 300</i></p>
+		</description>
+		<setters>
+			<set name="size">Large</set>
+			<set name="type">Fiend</set>
+			<set name="alignment">Chaotic Evil</set>
+			<set name="ac">17</set>
+			<set name="initiative">+6</set>
+			<set name="hp">262 (25d10 + 125)</set>
+			<set name="speed">60 ft.</set>
+			<set name="strength">26</set>
+			<set name="dexterity">14</set>
+			<set name="constitution">20</set>
+			<set name="intelligence">10</set>
+			<set name="wisdom">14</set>
+			<set name="charisma">8</set>
+			<set name="saves">Str +13, Con +10</set>
+			<set name="skills">Athletics +13</set>
+			<set name="resistances">Bludgeoning, Cold, Fire, Lightning, Piercing, Slashing</set>
+			<set name="immunities">Poison; Charmed, Frightened, Poisoned</set>
+			<set name="senses">Darkvision 120 ft., Passive Perception 12</set>
+			<set name="languages">All languages known before the curse</set>
+			<set name="challenge">14</set>
+			<set name="proficiency">5</set>
+		</setters>
+	</element>
+
+	<element name="Bloated Gastromorph" type="Information" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_INFORMATION_BLOATED_GASTROMORPH_STATBLOCK">
+		<description>
+			<h4 style="margin-top:0px" />
+			<p style="margin-bottom:5px"><i>Gargantuan Monstrosity, Chaotic Evil</i></p>
+			<ul class="unstyled mb">
+				<li style="margin-bottom:-1em"><b>AC</b> 17</li>
+				<li style="text-align:right; margin-top:-1em"><b>Initiative</b> +2 (12)</li>
+				<li><b>HP</b> 217 (14d20 + 70)</li>
+				<li><b>Speed</b> 25 ft., Climb 25 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:2px;margin-bottom:10px">
+				<tr style="font-size:8px"><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td></tr>
+				<tr><td><b>STR</b></td><td>21</td><td>+5</td><td>+9</td><td><b>DEX</b></td><td>7</td><td>−2</td><td>−2</td><td><b>CON</b></td><td>21</td><td>+5</td><td>+9</td></tr>
+				<tr><td><b>INT</b></td><td>11</td><td>+0</td><td>+0</td><td><b>WIS</b></td><td>15</td><td>+2</td><td>+6</td><td><b>CHA</b></td><td>5</td><td>−3</td><td>−3</td></tr>
+			</table>
+			<ul class="unstyled mb">
+				<li><b>Skills</b> Perception +6</li>
+				<li><b>Immunities</b> Poison; Poisoned</li>
+				<li><b>Senses</b> Darkvision 120 ft., Passive Perception 16</li>
+				<li><b>Languages</b> All languages known before the curse</li>
+				<li><b>CR</b> 11 (XP 7,200; PB +4)</li>
+			</ul>
+			<h4 style="margin-top:5px">Traits</h4>
+				<p><b><i>Regeneration.</i></b> The gastromorph regains 10 Hit Points at the start of each of its turns. Acid or Fire damage stops this on its next turn. It dies only if it starts its turn with 0 Hit Points and doesn’t regenerate.</p>
+				<p><b><i>Spider Climb.</i></b> The gastromorph can climb difficult surfaces, including along ceilings, without needing to make an ability check.</p>
+			<h4 style="margin-top:5px">Actions</h4>
+				<p><b><i>Multiattack.</i></b> The gastromorph makes three Claw attacks. It can replace one with a Tongue attack.</p>
+				<p><b><i>Claw.</i></b> <i>Melee Attack Roll:</i> +9, reach 10 ft. <i>Hit:</i> 18 (3d8 + 5) Slashing damage, and the target has the Grappled condition (escape DC 15) and is moved up to 5 feet toward the gastromorph.</p>
+				<p><b><i>Bite.</i></b> <i>Melee Attack Roll:</i> +9, reach 5 ft. <i>Hit:</i> 27 (4d10 + 5) Piercing damage.</p>
+				<p><b><i>Tongue (Recharge 5–6).</i></b> <i>Melee Attack Roll:</i> +9, reach 25 ft. <i>Hit:</i> 31 (4d12 + 5) Acid damage, and the target makes a DC 17 Constitution saving throw. <i>Failure:</i> It has the Paralyzed condition and is moved up to 20 feet toward the gastromorph. The target repeats the save at the end of each of its turns, ending the effect on a success.</p>
+			<h4 style="margin-top:5px">Bonus Actions</h4>
+				<p><b><i>Swallow.</i></b> <i>Strength Saving Throw:</i> DC 17, one Large or smaller creature Grappled by the gastromorph (it can hold two). <i>Failure:</i> The target is swallowed and no longer Grappled. It has the Blinded and Restrained conditions, has Total Cover from outside, and takes 21 (6d6) Acid damage at the start of each of the gastromorph’s turns. If the gastromorph takes 40+ damage on one turn from a creature inside it, it regurgitates everyone at the end of that turn, each Prone within 10 feet. If it dies, swallowed creatures are no longer Restrained and can escape using 15 feet of movement, ending Prone.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 301</i></p>
+		</description>
+		<setters>
+			<set name="size">Gargantuan</set>
+			<set name="type">Monstrosity</set>
+			<set name="alignment">Chaotic Evil</set>
+			<set name="ac">17</set>
+			<set name="initiative">+2</set>
+			<set name="hp">217 (14d20 + 70)</set>
+			<set name="speed">25 ft., Climb 25 ft.</set>
+			<set name="strength">21</set>
+			<set name="dexterity">7</set>
+			<set name="constitution">21</set>
+			<set name="intelligence">11</set>
+			<set name="wisdom">15</set>
+			<set name="charisma">5</set>
+			<set name="saves">Str +9, Con +9, Wis +6</set>
+			<set name="skills">Perception +6</set>
+			<set name="immunities">Poison; Poisoned</set>
+			<set name="senses">Darkvision 120 ft., Passive Perception 16</set>
+			<set name="languages">All languages known before the curse</set>
+			<set name="challenge">11</set>
+			<set name="proficiency">4</set>
+		</setters>
+	</element>
+
+	<element name="Body Snatcher" type="Information" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_INFORMATION_BODY_SNATCHER_STATBLOCK">
+		<description>
+			<h4 style="margin-top:0px" />
+			<p style="margin-bottom:5px"><i>Medium Monstrosity, Neutral Evil</i></p>
+			<ul class="unstyled mb">
+				<li style="margin-bottom:-1em"><b>AC</b> 15</li>
+				<li style="text-align:right; margin-top:-1em"><b>Initiative</b> +2 (12)</li>
+				<li><b>HP</b> 123 (19d8 + 38)</li>
+				<li><b>Speed</b> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:2px;margin-bottom:10px">
+				<tr style="font-size:8px"><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td></tr>
+				<tr><td><b>STR</b></td><td>18</td><td>+4</td><td>+4</td><td><b>DEX</b></td><td>15</td><td>+2</td><td>+5</td><td><b>CON</b></td><td>14</td><td>+2</td><td>+2</td></tr>
+				<tr><td><b>INT</b></td><td>7</td><td>−2</td><td>−2</td><td><b>WIS</b></td><td>14</td><td>+2</td><td>+2</td><td><b>CHA</b></td><td>10</td><td>+0</td><td>+3</td></tr>
+			</table>
+			<ul class="unstyled mb">
+				<li><b>Skills</b> Athletics +7, Deception +7, Stealth +8</li>
+				<li><b>Immunities</b> Lightning</li>
+				<li><b>Senses</b> Darkvision 60 ft., Passive Perception 12</li>
+				<li><b>Languages</b> All languages known before the curse and by its host</li>
+				<li><b>CR</b> 6 (XP 2,300; PB +3)</li>
+			</ul>
+			<h4 style="margin-top:5px">Traits</h4>
+				<p><b><i>Electric Invigoration.</i></b> When the body snatcher would take Lightning damage, it instead gains Temporary Hit Points equal to half of it, rounded down, and recharges Electric Torrent.</p>
+				<p><b><i>Skin Sack.</i></b> The body snatcher looks exactly like its host and can’t be detected by nonmagical means. If it drops to 0 Hit Points within 24 hours of entering its host, the host regurgitates it, and has the Unconscious condition and 1 Hit Point.</p>
+			<h4 style="margin-top:5px">Actions</h4>
+				<p><b><i>Multiattack.</i></b> The body snatcher makes two Slam attacks.</p>
+				<p><b><i>Slam.</i></b> <i>Melee Attack Roll:</i> +7, reach 5 ft. <i>Hit:</i> 11 (2d6 + 4) Bludgeoning damage, and the target must succeed on a DC 15 Strength saving throw or have the Grappled condition (escape DC 15). A surprised creature fails automatically. The body snatcher can grapple one creature at a time.</p>
+				<p><b><i>Invade.</i></b> <i>Strength Saving Throw:</i> DC 15, one Humanoid Grappled by the body snatcher. <i>Failure:</i> The body snatcher leaves its host and enters the target, regaining all its Hit Points and recharging Electric Torrent. If it was in the old host for less than 24 hours, that creature has the Unconscious condition and 1 Hit Point. Otherwise, it is a lifeless skin.</p>
+				<p><b><i>Electric Torrent (Recharge 5–6).</i></b> <i>Dexterity Saving Throw:</i> DC 15, each other creature within 20 feet of the body snatcher. <i>Failure:</i> 28 (8d6) Lightning damage. <i>Success:</i> Half damage.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 302</i></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">Monstrosity</set>
+			<set name="alignment">Neutral Evil</set>
+			<set name="ac">15</set>
+			<set name="initiative">+2</set>
+			<set name="hp">123 (19d8 + 38)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">18</set>
+			<set name="dexterity">15</set>
+			<set name="constitution">14</set>
+			<set name="intelligence">7</set>
+			<set name="wisdom">14</set>
+			<set name="charisma">10</set>
+			<set name="saves">Dex +5, Cha +3</set>
+			<set name="skills">Athletics +7, Deception +7, Stealth +8</set>
+			<set name="immunities">Lightning</set>
+			<set name="senses">Darkvision 60 ft., Passive Perception 12</set>
+			<set name="languages">All languages known before the curse and by its host</set>
+			<set name="challenge">6</set>
+			<set name="proficiency">3</set>
+		</setters>
+	</element>
+
+	<element name="Dream Whisperer" type="Information" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_INFORMATION_DREAM_WHISPERER_STATBLOCK">
+		<description>
+			<h4 style="margin-top:0px" />
+			<p style="margin-bottom:5px"><i>Medium Aberration, Neutral Evil</i></p>
+			<ul class="unstyled mb">
+				<li style="margin-bottom:-1em"><b>AC</b> 15</li>
+				<li style="text-align:right; margin-top:-1em"><b>Initiative</b> +7 (17)</li>
+				<li><b>HP</b> 130 (20d8 + 40)</li>
+				<li><b>Speed</b> 35 ft., Climb 35 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:2px;margin-bottom:10px">
+				<tr style="font-size:8px"><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td></tr>
+				<tr><td><b>STR</b></td><td>11</td><td>+0</td><td>+0</td><td><b>DEX</b></td><td>18</td><td>+4</td><td>+7</td><td><b>CON</b></td><td>15</td><td>+2</td><td>+2</td></tr>
+				<tr><td><b>INT</b></td><td>6</td><td>−2</td><td>−2</td><td><b>WIS</b></td><td>15</td><td>+2</td><td>+2</td><td><b>CHA</b></td><td>9</td><td>−1</td><td>−1</td></tr>
+			</table>
+			<ul class="unstyled mb">
+				<li><b>Skills</b> Perception +5, Stealth +7</li>
+				<li><b>Resistances</b> Psychic</li>
+				<li><b>Senses</b> Darkvision 120 ft., Passive Perception 15</li>
+				<li><b>Languages</b> All languages known before the curse</li>
+				<li><b>CR</b> 7 (XP 2,900; PB +3)</li>
+			</ul>
+			<h4 style="margin-top:5px">Traits</h4>
+				<p><b><i>Aura of Confusion.</i></b> A creature that starts its turn or moves within 25 feet of the dream whisperer must succeed on a DC 13 Intelligence saving throw or be affected as if it had failed its save against <i>Confusion</i>.</p>
+				<p><b><i>Magic Resistance.</i></b> The dream whisperer has advantage on saves against spells and other magical effects.</p>
+				<p><b><i>Spider Climb.</i></b> The dream whisperer can climb difficult surfaces, including along ceilings, without needing to make an ability check.</p>
+			<h4 style="margin-top:5px">Actions</h4>
+				<p><b><i>Multiattack.</i></b> The dream whisperer makes three Claw attacks.</p>
+				<p><b><i>Claw.</i></b> <i>Melee Attack Roll:</i> +7, reach 10 ft. <i>Hit:</i> 13 (2d8 + 4) Slashing damage, and the target makes a DC 13 Intelligence saving throw. <i>Failure:</i> The dream whisperer has advantage on attack rolls against it for 1 minute, and it rolls 1d6 for a lost memory. <i>Remove Curse</i> restores the memory.</p>
+				<p><b><i>1.</i></b> It deeply suspects someone of the GM’s choice and believes it must act first.</p>
+				<p><b><i>2.</i></b> It forgets a loved one of the GM’s choice and meets them as a stranger.</p>
+				<p><b><i>3.</i></b> It is convinced that it can’t win and might as well give up.</p>
+				<p><b><i>4.</i></b> It forgets how to speak one language of the GM’s choice.</p>
+				<p><b><i>5.</i></b> It forgets where something important is, of the GM’s choice.</p>
+				<p><b><i>6.</i></b> It forgets something trivial.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 303</i></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">Aberration</set>
+			<set name="alignment">Neutral Evil</set>
+			<set name="ac">15</set>
+			<set name="initiative">+7</set>
+			<set name="hp">130 (20d8 + 40)</set>
+			<set name="speed">35 ft., Climb 35 ft.</set>
+			<set name="strength">11</set>
+			<set name="dexterity">18</set>
+			<set name="constitution">15</set>
+			<set name="intelligence">6</set>
+			<set name="wisdom">15</set>
+			<set name="charisma">9</set>
+			<set name="saves">Dex +7</set>
+			<set name="skills">Perception +5, Stealth +7</set>
+			<set name="resistances">Psychic</set>
+			<set name="senses">Darkvision 120 ft., Passive Perception 15</set>
+			<set name="languages">All languages known before the curse</set>
+			<set name="challenge">7</set>
+			<set name="proficiency">3</set>
+		</setters>
+	</element>
+
+	<element name="Ebon Syndicate Elite Assassin" type="Information" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_INFORMATION_EBON_SYNDICATE_ELITE_ASSASSIN_STATBLOCK">
+		<description>
+			<h4 style="margin-top:0px" />
+			<p style="margin-bottom:5px"><i>Medium or Small Humanoid, Neutral</i></p>
+			<ul class="unstyled mb">
+				<li style="margin-bottom:-1em"><b>AC</b> 17</li>
+				<li style="text-align:right; margin-top:-1em"><b>Initiative</b> +13 (23)</li>
+				<li><b>HP</b> 162 (25d8 + 50)</li>
+				<li><b>Speed</b> 30 ft., Climb 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:2px;margin-bottom:10px">
+				<tr style="font-size:8px"><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td></tr>
+				<tr><td><b>STR</b></td><td>10</td><td>+0</td><td>+0</td><td><b>DEX</b></td><td>20</td><td>+5</td><td>+9</td><td><b>CON</b></td><td>14</td><td>+2</td><td>+2</td></tr>
+				<tr><td><b>INT</b></td><td>14</td><td>+2</td><td>+6</td><td><b>WIS</b></td><td>16</td><td>+3</td><td>+3</td><td><b>CHA</b></td><td>16</td><td>+3</td><td>+3</td></tr>
+			</table>
+			<ul class="unstyled mb">
+				<li><b>Skills</b> Deception +7, Insight +7, Perception +11, Sleight of Hand +9, Stealth +13</li>
+				<li><b>Gear</b> Daggers, Heavy Crossbow, Studded Leather Armor</li>
+				<li><b>Senses</b> Passive Perception 21</li>
+				<li><b>Languages</b> Thieves’ Cant plus three other languages</li>
+				<li><b>CR</b> 10 (XP 5,900; PB +4)</li>
+			</ul>
+			<h4 style="margin-top:5px">Traits</h4>
+				<p><b><i>Customized Poison.</i></b> The first time each turn that the assassin deals weapon damage to a creature, choose one:</p>
+				<p><b><i>Abduction.</i></b> The target makes a DC 15 Wisdom saving throw. <i>Failure:</i> It has the Unconscious condition for 1 minute, until it takes damage or a creature within 5 feet uses an action to wake it. <i>Success:</i> It has the Incapacitated condition until the end of its next turn.</p>
+				<p><b><i>Annihilation.</i></b> The target takes 28 (8d6) Poison damage.</p>
+				<p><b><i>Debilitation.</i></b> The target takes 17 (5d6) Poison damage and has the Poisoned condition until the start of the assassin’s next turn.</p>
+				<p><b><i>Suffocation.</i></b> The target has the Poisoned condition for 1 minute, and can’t speak or breathe meanwhile.</p>
+				<p><b><i>Evasion.</i></b> If an effect lets the assassin make a Dexterity saving throw to take only half damage, it takes none on a success and half on a failure, unless it has the Incapacitated condition.</p>
+			<h4 style="margin-top:5px">Actions</h4>
+				<p><b><i>Multiattack.</i></b> The assassin makes three Dagger attacks or one Heavy Crossbow attack.</p>
+				<p><b><i>Dagger.</i></b> <i>Melee or Ranged Attack Roll:</i> +9, reach 5 ft. or range 20/60 ft. <i>Hit:</i> 15 (4d4 + 5) Piercing damage.</p>
+				<p><b><i>Heavy Crossbow.</i></b> <i>Ranged Attack Roll:</i> +9, range 100/400 ft. <i>Hit:</i> 27 (4d10 + 5) Piercing damage.</p>
+			<h4 style="margin-top:5px">Bonus Actions</h4>
+				<p><b><i>Cunning Action.</i></b> The assassin takes the Dash, Disengage, or Hide action.</p>
+			<h4 style="margin-top:5px">Reactions</h4>
+				<p><b><i>Smoke Bomb (2/Day).</i></b> <i>Trigger:</i> The assassin takes damage from another creature. <i>Response:</i> A 20-foot-radius Sphere is Heavily Obscured for 1 minute or until a strong wind. The assassin can move up to its Speed and take the Hide action.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 207</i></p>
+		</description>
+		<setters>
+			<set name="size">Medium or Small</set>
+			<set name="type">Humanoid</set>
+			<set name="alignment">Neutral</set>
+			<set name="ac">17</set>
+			<set name="initiative">+13</set>
+			<set name="hp">162 (25d8 + 50)</set>
+			<set name="speed">30 ft., Climb 30 ft.</set>
+			<set name="strength">10</set>
+			<set name="dexterity">20</set>
+			<set name="constitution">14</set>
+			<set name="intelligence">14</set>
+			<set name="wisdom">16</set>
+			<set name="charisma">16</set>
+			<set name="saves">Dex +9, Int +6</set>
+			<set name="skills">Deception +7, Insight +7, Perception +11, Sleight of Hand +9, Stealth +13</set>
+			<set name="gear">Daggers, Heavy Crossbow, Studded Leather Armor</set>
+			<set name="senses">Passive Perception 21</set>
+			<set name="languages">Thieves’ Cant plus three other languages</set>
+			<set name="challenge">10</set>
+			<set name="proficiency">4</set>
+		</setters>
+	</element>
+
+	<element name="Ebon Syndicate Enforcer" type="Information" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_INFORMATION_EBON_SYNDICATE_ENFORCER_STATBLOCK">
+		<description>
+			<h4 style="margin-top:0px" />
+			<p style="margin-bottom:5px"><i>Medium or Small Humanoid, Neutral</i></p>
+			<ul class="unstyled mb">
+				<li style="margin-bottom:-1em"><b>AC</b> 15</li>
+				<li style="text-align:right; margin-top:-1em"><b>Initiative</b> +3 (13)</li>
+				<li><b>HP</b> 52 (8d8 + 16)</li>
+				<li><b>Speed</b> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:2px;margin-bottom:10px">
+				<tr style="font-size:8px"><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td></tr>
+				<tr><td><b>STR</b></td><td>15</td><td>+2</td><td>+4</td><td><b>DEX</b></td><td>16</td><td>+3</td><td>+5</td><td><b>CON</b></td><td>14</td><td>+2</td><td>+2</td></tr>
+				<tr><td><b>INT</b></td><td>10</td><td>+0</td><td>+0</td><td><b>WIS</b></td><td>12</td><td>+1</td><td>+1</td><td><b>CHA</b></td><td>12</td><td>+1</td><td>+1</td></tr>
+			</table>
+			<ul class="unstyled mb">
+				<li><b>Skills</b> Athletics +4, Stealth +5</li>
+				<li><b>Gear</b> Dagger, Fighting Chain, Studded Leather Armor</li>
+				<li><b>Senses</b> Passive Perception 11</li>
+				<li><b>Languages</b> Thieves’ Cant plus three other languages</li>
+				<li><b>CR</b> 2 (XP 450; PB +2)</li>
+			</ul>
+			<h4 style="margin-top:5px">Actions</h4>
+				<p><b><i>Multiattack.</i></b> The enforcer makes two attacks with its Dagger and Fighting Chain in any combination.</p>
+				<p><b><i>Dagger.</i></b> <i>Melee or Ranged Attack Roll:</i> +5, reach 5 ft. or range 20/60 ft. <i>Hit:</i> 5 (1d4 + 3) Piercing damage.</p>
+				<p><b><i>Fighting Chain.</i></b> <i>Melee Attack Roll:</i> +5, reach 5 ft. <i>Hit:</i> 6 (1d6 + 3) Bludgeoning damage, and the target has the Grappled condition (escape DC 12). The chain can hold one creature.</p>
+			<h4 style="margin-top:5px">Bonus Actions</h4>
+				<p><b><i>Strangle.</i></b> A target Grappled by the Fighting Chain takes 4 (1d4 + 2) Bludgeoning damage and can’t speak until the start of the enforcer’s next turn or until the grapple ends.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 207</i></p>
+		</description>
+		<setters>
+			<set name="size">Medium or Small</set>
+			<set name="type">Humanoid</set>
+			<set name="alignment">Neutral</set>
+			<set name="ac">15</set>
+			<set name="initiative">+3</set>
+			<set name="hp">52 (8d8 + 16)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">15</set>
+			<set name="dexterity">16</set>
+			<set name="constitution">14</set>
+			<set name="intelligence">10</set>
+			<set name="wisdom">12</set>
+			<set name="charisma">12</set>
+			<set name="saves">Str +4, Dex +5</set>
+			<set name="skills">Athletics +4, Stealth +5</set>
+			<set name="gear">Dagger, Fighting Chain, Studded Leather Armor</set>
+			<set name="senses">Passive Perception 11</set>
+			<set name="languages">Thieves’ Cant plus three other languages</set>
+			<set name="challenge">2</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Free Swords Archer" type="Information" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_INFORMATION_FREE_SWORDS_ARCHER_STATBLOCK">
+		<description>
+			<h4 style="margin-top:0px" />
+			<p style="margin-bottom:5px"><i>Medium or Small Humanoid, Lawful Neutral</i></p>
+			<ul class="unstyled mb">
+				<li style="margin-bottom:-1em"><b>AC</b> 18</li>
+				<li style="text-align:right; margin-top:-1em"><b>Initiative</b> +4 (14)</li>
+				<li><b>HP</b> 75 (10d8 + 30)</li>
+				<li><b>Speed</b> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:2px;margin-bottom:10px">
+				<tr style="font-size:8px"><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td></tr>
+				<tr><td><b>STR</b></td><td>16</td><td>+3</td><td>+3</td><td><b>DEX</b></td><td>14</td><td>+2</td><td>+2</td><td><b>CON</b></td><td>14</td><td>+2</td><td>+2</td></tr>
+				<tr><td><b>INT</b></td><td>10</td><td>+0</td><td>+0</td><td><b>WIS</b></td><td>10</td><td>+0</td><td>+0</td><td><b>CHA</b></td><td>10</td><td>+0</td><td>+0</td></tr>
+			</table>
+			<ul class="unstyled mb">
+				<li><b>Skills</b> Athletics +5, Insight +2, Perception +6</li>
+				<li><b>Gear</b> Longsword, Longbow, Breastplate, Shield</li>
+				<li><b>Senses</b> Passive Perception 16</li>
+				<li><b>Languages</b> Any three languages</li>
+				<li><b>CR</b> 4 (XP 1,100; PB +2)</li>
+			</ul>
+			<h4 style="margin-top:5px">Traits</h4>
+				<p><b><i>Arms Expert.</i></b> The archer can don or doff its shield whenever it changes weapons.</p>
+				<p><b><i>Group Discipline.</i></b> The archer has advantage on saves while an ally is within 5 feet and neither has the Incapacitated condition.</p>
+				<p><b><i>Individual Skill.</i></b> The first time on a turn that the archer deals damage with an attack, it deals an extra 1d8 if no ally is within 5 feet of it.</p>
+				<p><b><i>Power Shot.</i></b> The first time on its turn that the archer deals damage with a Ranged weapon, it deals an extra 9 (2d8) Piercing damage, and the target’s Speed is 10 feet lower until the end of the archer’s next turn.</p>
+			<h4 style="margin-top:5px">Actions</h4>
+				<p><b><i>Multiattack.</i></b> The archer makes two Longsword or Longbow attacks.</p>
+				<p><b><i>Longsword.</i></b> <i>Melee Attack Roll:</i> +5, reach 5 ft. <i>Hit:</i> 7 (1d8 + 3) Slashing damage.</p>
+				<p><b><i>Longbow.</i></b> <i>Ranged Attack Roll:</i> +4, range 150/600 ft. <i>Hit:</i> 6 (1d8 + 2) Piercing damage.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 202</i></p>
+		</description>
+		<setters>
+			<set name="size">Medium or Small</set>
+			<set name="type">Humanoid</set>
+			<set name="alignment">Lawful Neutral</set>
+			<set name="ac">18</set>
+			<set name="initiative">+4</set>
+			<set name="hp">75 (10d8 + 30)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">16</set>
+			<set name="dexterity">14</set>
+			<set name="constitution">14</set>
+			<set name="intelligence">10</set>
+			<set name="wisdom">10</set>
+			<set name="charisma">10</set>
+			<set name="skills">Athletics +5, Insight +2, Perception +6</set>
+			<set name="gear">Longsword, Longbow, Breastplate, Shield</set>
+			<set name="senses">Passive Perception 16</set>
+			<set name="languages">Any three languages</set>
+			<set name="challenge">4</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Free Swords Battlemage" type="Information" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_INFORMATION_FREE_SWORDS_BATTLEMAGE_STATBLOCK">
+		<description>
+			<h4 style="margin-top:0px" />
+			<p style="margin-bottom:5px"><i>Medium or Small Humanoid, Lawful Neutral</i></p>
+			<ul class="unstyled mb">
+				<li style="margin-bottom:-1em"><b>AC</b> 18</li>
+				<li style="text-align:right; margin-top:-1em"><b>Initiative</b> +4 (14)</li>
+				<li><b>HP</b> 75 (10d8 + 30)</li>
+				<li><b>Speed</b> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:2px;margin-bottom:10px">
+				<tr style="font-size:8px"><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td></tr>
+				<tr><td><b>STR</b></td><td>16</td><td>+3</td><td>+3</td><td><b>DEX</b></td><td>14</td><td>+2</td><td>+2</td><td><b>CON</b></td><td>14</td><td>+2</td><td>+2</td></tr>
+				<tr><td><b>INT</b></td><td>16</td><td>+3</td><td>+5</td><td><b>WIS</b></td><td>10</td><td>+0</td><td>+0</td><td><b>CHA</b></td><td>10</td><td>+0</td><td>+0</td></tr>
+			</table>
+			<ul class="unstyled mb">
+				<li><b>Skills</b> Arcana +5, Athletics +5, Insight +2, Perception +2</li>
+				<li><b>Gear</b> Longsword, Longbow, Breastplate, Shield</li>
+				<li><b>Senses</b> Passive Perception 12</li>
+				<li><b>Languages</b> Any three languages</li>
+				<li><b>CR</b> 4 (XP 1,100; PB +2)</li>
+			</ul>
+			<h4 style="margin-top:5px">Traits</h4>
+				<p><b><i>Arms Expert.</i></b> The battlemage can don or doff its shield whenever it changes weapons.</p>
+				<p><b><i>Group Discipline.</i></b> The battlemage has advantage on saves while an ally is within 5 feet and neither has the Incapacitated condition.</p>
+				<p><b><i>Individual Skill.</i></b> The first time on a turn that the battlemage deals damage with an attack, it deals an extra 1d8 if no ally is within 5 feet of it.</p>
+			<h4 style="margin-top:5px">Actions</h4>
+				<p><b><i>Multiattack.</i></b> The battlemage makes two Longsword or Longbow attacks.</p>
+				<p><b><i>Longsword.</i></b> <i>Melee Attack Roll:</i> +5, reach 5 ft. <i>Hit:</i> 7 (1d8 + 3) Slashing damage.</p>
+				<p><b><i>Longbow.</i></b> <i>Ranged Attack Roll:</i> +4, range 150/600 ft. <i>Hit:</i> 6 (1d8 + 2) Piercing damage.</p>
+			<h4 style="margin-top:5px">Bonus Actions</h4>
+				<p><b><i>Battle Spellcasting.</i></b> The battlemage casts one of these spells with no Material components, using Intelligence (spell save DC 13):</p>
+				<p style="text-indent: -1em; margin-left: 1em; margin-top: 0px"><b>1/Day Each: </b><i>Dispel Magic, Fireball, Haste</i></p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 202</i></p>
+		</description>
+		<setters>
+			<set name="size">Medium or Small</set>
+			<set name="type">Humanoid</set>
+			<set name="alignment">Lawful Neutral</set>
+			<set name="ac">18</set>
+			<set name="initiative">+4</set>
+			<set name="hp">75 (10d8 + 30)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">16</set>
+			<set name="dexterity">14</set>
+			<set name="constitution">14</set>
+			<set name="intelligence">16</set>
+			<set name="wisdom">10</set>
+			<set name="charisma">10</set>
+			<set name="saves">Int +5</set>
+			<set name="skills">Arcana +5, Athletics +5, Insight +2, Perception +2</set>
+			<set name="gear">Longsword, Longbow, Breastplate, Shield</set>
+			<set name="senses">Passive Perception 12</set>
+			<set name="languages">Any three languages</set>
+			<set name="challenge">4</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Free Swords Captain" type="Information" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_INFORMATION_FREE_SWORDS_CAPTAIN_STATBLOCK">
+		<description>
+			<h4 style="margin-top:0px" />
+			<p style="margin-bottom:5px"><i>Medium or Small Humanoid, Neutral</i></p>
+			<ul class="unstyled mb">
+				<li style="margin-bottom:-1em"><b>AC</b> 20</li>
+				<li style="text-align:right; margin-top:-1em"><b>Initiative</b> +9 (19)</li>
+				<li><b>HP</b> 161 (19d8 + 76)</li>
+				<li><b>Speed</b> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:2px;margin-bottom:10px">
+				<tr style="font-size:8px"><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td></tr>
+				<tr><td><b>STR</b></td><td>21</td><td>+5</td><td>+9</td><td><b>DEX</b></td><td>20</td><td>+5</td><td>+9</td><td><b>CON</b></td><td>18</td><td>+4</td><td>+8</td></tr>
+				<tr><td><b>INT</b></td><td>14</td><td>+2</td><td>+2</td><td><b>WIS</b></td><td>16</td><td>+3</td><td>+7</td><td><b>CHA</b></td><td>14</td><td>+2</td><td>+2</td></tr>
+			</table>
+			<ul class="unstyled mb">
+				<li><b>Skills</b> Athletics +9, Insight +7, Perception +7</li>
+				<li><b>Gear</b> Longsword, Longbow, Plate Armor, Shield</li>
+				<li><b>Senses</b> Passive Perception 17</li>
+				<li><b>Languages</b> Any four languages</li>
+				<li><b>CR</b> 10 (XP 5,900; PB +4)</li>
+			</ul>
+			<h4 style="margin-top:5px">Traits</h4>
+				<p><b><i>Arms Expert.</i></b> The captain can don or doff its shield whenever it changes weapons.</p>
+				<p><b><i>Field Commander.</i></b> Allies within 60 feet that can see or hear the captain have advantage on saves.</p>
+			<h4 style="margin-top:5px">Actions</h4>
+				<p><b><i>Multiattack.</i></b> The captain makes three Longsword or Longbow attacks in any combination.</p>
+				<p><b><i>Longsword.</i></b> <i>Melee Attack Roll:</i> +9, reach 5 ft. <i>Hit:</i> 14 (2d8 + 5) Slashing damage.</p>
+				<p><b><i>Longbow.</i></b> <i>Ranged Attack Roll:</i> +9, range 150/600 ft. <i>Hit:</i> 14 (2d8 + 5) Piercing damage.</p>
+			<h4 style="margin-top:5px">Bonus Actions</h4>
+				<p><b><i>Tactical Advance.</i></b> Each Free Swords ally within 30 feet of the captain can take a Reaction to move up to half its Speed without provoking Opportunity Attacks.</p>
+			<h4 style="margin-top:5px">Reactions</h4>
+				<p><b><i>Tactical Response.</i></b> <i>Trigger:</i> An attack roll hits the captain or a Free Swords ally it can see. <i>Response:</i> One Free Swords ally within 90 feet that can see or hear the captain can take a Reaction to move up to its Speed and make one weapon attack against the attacker.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 201</i></p>
+		</description>
+		<setters>
+			<set name="size">Medium or Small</set>
+			<set name="type">Humanoid</set>
+			<set name="alignment">Neutral</set>
+			<set name="ac">20</set>
+			<set name="initiative">+9</set>
+			<set name="hp">161 (19d8 + 76)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">21</set>
+			<set name="dexterity">20</set>
+			<set name="constitution">18</set>
+			<set name="intelligence">14</set>
+			<set name="wisdom">16</set>
+			<set name="charisma">14</set>
+			<set name="saves">Str +9, Dex +9, Con +8, Wis +7</set>
+			<set name="skills">Athletics +9, Insight +7, Perception +7</set>
+			<set name="gear">Longsword, Longbow, Plate Armor, Shield</set>
+			<set name="senses">Passive Perception 17</set>
+			<set name="languages">Any four languages</set>
+			<set name="challenge">10</set>
+			<set name="proficiency">4</set>
+		</setters>
+	</element>
+
+	<element name="Free Swords Infiltrator" type="Information" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_INFORMATION_FREE_SWORDS_INFILTRATOR_STATBLOCK">
+		<description>
+			<h4 style="margin-top:0px" />
+			<p style="margin-bottom:5px"><i>Medium or Small Humanoid, Lawful Neutral</i></p>
+			<ul class="unstyled mb">
+				<li style="margin-bottom:-1em"><b>AC</b> 18</li>
+				<li style="text-align:right; margin-top:-1em"><b>Initiative</b> +4 (14)</li>
+				<li><b>HP</b> 75 (10d8 + 30)</li>
+				<li><b>Speed</b> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:2px;margin-bottom:10px">
+				<tr style="font-size:8px"><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td></tr>
+				<tr><td><b>STR</b></td><td>16</td><td>+3</td><td>+3</td><td><b>DEX</b></td><td>14</td><td>+2</td><td>+2</td><td><b>CON</b></td><td>14</td><td>+2</td><td>+2</td></tr>
+				<tr><td><b>INT</b></td><td>10</td><td>+0</td><td>+0</td><td><b>WIS</b></td><td>10</td><td>+0</td><td>+0</td><td><b>CHA</b></td><td>10</td><td>+0</td><td>+0</td></tr>
+			</table>
+			<ul class="unstyled mb">
+				<li><b>Skills</b> Athletics +5, Insight +2, Perception +2, Stealth +7</li>
+				<li><b>Gear</b> Longsword, Longbow, Breastplate, Shield</li>
+				<li><b>Senses</b> Passive Perception 12</li>
+				<li><b>Languages</b> Any three languages</li>
+				<li><b>CR</b> 4 (XP 1,100; PB +2)</li>
+			</ul>
+			<h4 style="margin-top:5px">Traits</h4>
+				<p><b><i>Arms Expert.</i></b> The infiltrator can don or doff its shield whenever it changes weapons.</p>
+				<p><b><i>Group Discipline.</i></b> The infiltrator has advantage on saves while an ally is within 5 feet and neither has the Incapacitated condition.</p>
+				<p><b><i>Individual Skill.</i></b> The first time on a turn that the infiltrator deals damage with an attack, it deals an extra 1d8 if no ally is within 5 feet of it.</p>
+				<p><b><i>Poisonous Blade.</i></b> The first time on its turn that the infiltrator deals damage with a Melee weapon, it deals an extra 10 (3d6) Poison damage, and the target has the Poisoned condition until the end of the infiltrator’s next turn.</p>
+			<h4 style="margin-top:5px">Actions</h4>
+				<p><b><i>Multiattack.</i></b> The infiltrator makes two Longsword or Longbow attacks.</p>
+				<p><b><i>Longsword.</i></b> <i>Melee Attack Roll:</i> +5, reach 5 ft. <i>Hit:</i> 7 (1d8 + 3) Slashing damage.</p>
+				<p><b><i>Longbow.</i></b> <i>Ranged Attack Roll:</i> +4, range 150/600 ft. <i>Hit:</i> 6 (1d8 + 2) Piercing damage.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 202</i></p>
+		</description>
+		<setters>
+			<set name="size">Medium or Small</set>
+			<set name="type">Humanoid</set>
+			<set name="alignment">Lawful Neutral</set>
+			<set name="ac">18</set>
+			<set name="initiative">+4</set>
+			<set name="hp">75 (10d8 + 30)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">16</set>
+			<set name="dexterity">14</set>
+			<set name="constitution">14</set>
+			<set name="intelligence">10</set>
+			<set name="wisdom">10</set>
+			<set name="charisma">10</set>
+			<set name="skills">Athletics +5, Insight +2, Perception +2, Stealth +7</set>
+			<set name="gear">Longsword, Longbow, Breastplate, Shield</set>
+			<set name="senses">Passive Perception 12</set>
+			<set name="languages">Any three languages</set>
+			<set name="challenge">4</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Free Swords Sapper" type="Information" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_INFORMATION_FREE_SWORDS_SAPPER_STATBLOCK">
+		<description>
+			<h4 style="margin-top:0px" />
+			<p style="margin-bottom:5px"><i>Medium or Small Humanoid, Lawful Neutral</i></p>
+			<ul class="unstyled mb">
+				<li style="margin-bottom:-1em"><b>AC</b> 18</li>
+				<li style="text-align:right; margin-top:-1em"><b>Initiative</b> +6 (16)</li>
+				<li><b>HP</b> 75 (10d8 + 30)</li>
+				<li><b>Speed</b> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:2px;margin-bottom:10px">
+				<tr style="font-size:8px"><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td></tr>
+				<tr><td><b>STR</b></td><td>16</td><td>+3</td><td>+3</td><td><b>DEX</b></td><td>14</td><td>+2</td><td>+2</td><td><b>CON</b></td><td>14</td><td>+2</td><td>+2</td></tr>
+				<tr><td><b>INT</b></td><td>10</td><td>+0</td><td>+0</td><td><b>WIS</b></td><td>10</td><td>+0</td><td>+0</td><td><b>CHA</b></td><td>10</td><td>+0</td><td>+0</td></tr>
+			</table>
+			<ul class="unstyled mb">
+				<li><b>Skills</b> Athletics +5, Insight +2, Perception +2</li>
+				<li><b>Gear</b> Longsword, Longbow, Breastplate, Shield</li>
+				<li><b>Senses</b> Passive Perception 12</li>
+				<li><b>Languages</b> Any three languages</li>
+				<li><b>CR</b> 4 (XP 1,100; PB +2)</li>
+			</ul>
+			<h4 style="margin-top:5px">Traits</h4>
+				<p><b><i>Arms Expert.</i></b> The sapper can don or doff its shield whenever it changes weapons.</p>
+				<p><b><i>Group Discipline.</i></b> The sapper has advantage on saves while an ally is within 5 feet and neither has the Incapacitated condition.</p>
+				<p><b><i>Individual Skill.</i></b> The first time on a turn that the sapper deals damage with an attack, it deals an extra 1d8 if no ally is within 5 feet of it.</p>
+			<h4 style="margin-top:5px">Actions</h4>
+				<p><b><i>Multiattack.</i></b> The sapper makes two Longsword or Longbow attacks.</p>
+				<p><b><i>Longsword.</i></b> <i>Melee Attack Roll:</i> +5, reach 5 ft. <i>Hit:</i> 7 (1d8 + 3) Slashing damage.</p>
+				<p><b><i>Longbow.</i></b> <i>Ranged Attack Roll:</i> +4, range 150/600 ft. <i>Hit:</i> 6 (1d8 + 2) Piercing damage.</p>
+			<h4 style="margin-top:5px">Bonus Actions</h4>
+				<p><b><i>Acid Bomb (2/Day).</i></b> <i>Dexterity Saving Throw:</i> DC 15, each creature in a 20-foot-radius Sphere within 60 feet. <i>Failure:</i> 22 (4d8 + 4) Acid damage. <i>Success:</i> Half damage. <i>Failure or Success:</i> The area is Heavily Obscured for 1 minute or until a strong wind.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 202</i></p>
+		</description>
+		<setters>
+			<set name="size">Medium or Small</set>
+			<set name="type">Humanoid</set>
+			<set name="alignment">Lawful Neutral</set>
+			<set name="ac">18</set>
+			<set name="initiative">+6</set>
+			<set name="hp">75 (10d8 + 30)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">16</set>
+			<set name="dexterity">14</set>
+			<set name="constitution">14</set>
+			<set name="intelligence">10</set>
+			<set name="wisdom">10</set>
+			<set name="charisma">10</set>
+			<set name="skills">Athletics +5, Insight +2, Perception +2</set>
+			<set name="gear">Longsword, Longbow, Breastplate, Shield</set>
+			<set name="senses">Passive Perception 12</set>
+			<set name="languages">Any three languages</set>
+			<set name="challenge">4</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Free Swords Veteran" type="Information" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_INFORMATION_FREE_SWORDS_VETERAN_STATBLOCK">
+		<description>
+			<h4 style="margin-top:0px" />
+			<p style="margin-bottom:5px"><i>Medium or Small Humanoid, Lawful Neutral</i></p>
+			<ul class="unstyled mb">
+				<li style="margin-bottom:-1em"><b>AC</b> 18</li>
+				<li style="text-align:right; margin-top:-1em"><b>Initiative</b> +4 (14)</li>
+				<li><b>HP</b> 65 (10d8 + 20)</li>
+				<li><b>Speed</b> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:2px;margin-bottom:10px">
+				<tr style="font-size:8px"><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td></tr>
+				<tr><td><b>STR</b></td><td>16</td><td>+3</td><td>+3</td><td><b>DEX</b></td><td>14</td><td>+2</td><td>+2</td><td><b>CON</b></td><td>14</td><td>+2</td><td>+2</td></tr>
+				<tr><td><b>INT</b></td><td>10</td><td>+0</td><td>+0</td><td><b>WIS</b></td><td>10</td><td>+0</td><td>+0</td><td><b>CHA</b></td><td>10</td><td>+0</td><td>+0</td></tr>
+			</table>
+			<ul class="unstyled mb">
+				<li><b>Skills</b> Athletics +5, Insight +2, Perception +2</li>
+				<li><b>Gear</b> Longsword, Longbow, Breastplate, Shield</li>
+				<li><b>Senses</b> Passive Perception 12</li>
+				<li><b>Languages</b> Any three languages</li>
+				<li><b>CR</b> 3 (XP 700; PB +2)</li>
+			</ul>
+			<h4 style="margin-top:5px">Traits</h4>
+				<p><b><i>Arms Expert.</i></b> The veteran can don or doff its shield whenever it changes weapons.</p>
+				<p><b><i>Group Discipline.</i></b> The veteran has advantage on saves while an ally is within 5 feet and neither has the Incapacitated condition.</p>
+				<p><b><i>Individual Skill.</i></b> The first time on a turn that the veteran deals damage with an attack, it deals an extra 1d8 if no ally is within 5 feet of it.</p>
+			<h4 style="margin-top:5px">Actions</h4>
+				<p><b><i>Multiattack.</i></b> The veteran makes two Longsword or Longbow attacks.</p>
+				<p><b><i>Longsword.</i></b> <i>Melee Attack Roll:</i> +5, reach 5 ft. <i>Hit:</i> 7 (1d8 + 3) Slashing damage.</p>
+				<p><b><i>Longbow.</i></b> <i>Ranged Attack Roll:</i> +4, range 150/600 ft. <i>Hit:</i> 6 (1d8 + 2) Piercing damage.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 201</i></p>
+		</description>
+		<setters>
+			<set name="size">Medium or Small</set>
+			<set name="type">Humanoid</set>
+			<set name="alignment">Lawful Neutral</set>
+			<set name="ac">18</set>
+			<set name="initiative">+4</set>
+			<set name="hp">65 (10d8 + 20)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">16</set>
+			<set name="dexterity">14</set>
+			<set name="constitution">14</set>
+			<set name="intelligence">10</set>
+			<set name="wisdom">10</set>
+			<set name="charisma">10</set>
+			<set name="skills">Athletics +5, Insight +2, Perception +2</set>
+			<set name="gear">Longsword, Longbow, Breastplate, Shield</set>
+			<set name="senses">Passive Perception 12</set>
+			<set name="languages">Any three languages</set>
+			<set name="challenge">3</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Herald of Calamity" type="Information" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_INFORMATION_HERALD_OF_CALAMITY_STATBLOCK">
+		<description>
+			<h4 style="margin-top:0px" />
+			<p style="margin-bottom:5px"><i>Medium Undead, Chaotic Evil</i></p>
+			<ul class="unstyled mb">
+				<li style="margin-bottom:-1em"><b>AC</b> 17</li>
+				<li style="text-align:right; margin-top:-1em"><b>Initiative</b> +5 (15)</li>
+				<li><b>HP</b> 130 (20d8 + 40)</li>
+				<li><b>Speed</b> 0 ft., Fly 40 ft. (hover)</li>
+			</ul>
+			<table style="text-align:center;margin-top:2px;margin-bottom:10px">
+				<tr style="font-size:8px"><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td></tr>
+				<tr><td><b>STR</b></td><td>7</td><td>−2</td><td>−2</td><td><b>DEX</b></td><td>16</td><td>+3</td><td>+3</td><td><b>CON</b></td><td>14</td><td>+2</td><td>+2</td></tr>
+				<tr><td><b>INT</b></td><td>19</td><td>+4</td><td>+8</td><td><b>WIS</b></td><td>18</td><td>+4</td><td>+8</td><td><b>CHA</b></td><td>17</td><td>+3</td><td>+7</td></tr>
+			</table>
+			<ul class="unstyled mb">
+				<li><b>Skills</b> Perception +8</li>
+				<li><b>Resistances</b> Acid, Bludgeoning, Cold, Fire, Lightning, Piercing, Slashing, Thunder</li>
+				<li><b>Immunities</b> Necrotic, Poison; Charmed, Exhaustion, Grappled, Paralyzed, Petrified, Poisoned, Prone, Restrained</li>
+				<li><b>Senses</b> Darkvision 60 ft., Passive Perception 18</li>
+				<li><b>Languages</b> All languages known before the curse</li>
+				<li><b>CR</b> 9 (XP 5,000; PB +4)</li>
+			</ul>
+			<h4 style="margin-top:5px">Traits</h4>
+				<p><b><i>Aura of Calamity.</i></b> Creatures other than the herald in a 30-foot Emanation from it have disadvantage on D20 Tests. When one takes damage from something other than a creature, such as a trap, hazard, or fall, it takes the maximum.</p>
+				<p><b><i>Incorporeal Movement.</i></b> The herald can move through creatures and objects as if they were Difficult Terrain. It takes 5 (1d10) Force damage if it ends its turn inside an object.</p>
+				<p><b><i>Invisibility.</i></b> The herald has the Invisible condition unless it is in moonlight.</p>
+			<h4 style="margin-top:5px">Actions</h4>
+				<p><b><i>Multiattack.</i></b> The herald makes two Life Drain attacks.</p>
+				<p><b><i>Life Drain.</i></b> <i>Melee Attack Roll:</i> +7, reach 5 ft. <i>Hit:</i> 21 (4d8 + 3) Necrotic damage, and the herald regains half as many Hit Points.</p>
+			<h4 style="margin-top:5px">Reactions</h4>
+				<p><b><i>Mishap.</i></b> <i>Trigger:</i> An attack roll hits the herald. <i>Response:</i> The herald has +6 to AC against the attack. If this makes it miss, it targets a creature of the herald’s choice within 5 feet of the herald instead, using the same roll.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 304</i></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">Undead</set>
+			<set name="alignment">Chaotic Evil</set>
+			<set name="ac">17</set>
+			<set name="initiative">+5</set>
+			<set name="hp">130 (20d8 + 40)</set>
+			<set name="speed">0 ft., Fly 40 ft. (hover)</set>
+			<set name="strength">7</set>
+			<set name="dexterity">16</set>
+			<set name="constitution">14</set>
+			<set name="intelligence">19</set>
+			<set name="wisdom">18</set>
+			<set name="charisma">17</set>
+			<set name="saves">Int +8, Wis +8, Cha +7</set>
+			<set name="skills">Perception +8</set>
+			<set name="resistances">Acid, Bludgeoning, Cold, Fire, Lightning, Piercing, Slashing, Thunder</set>
+			<set name="immunities">Necrotic, Poison; Charmed, Exhaustion, Grappled, Paralyzed, Petrified, Poisoned, Prone, Restrained</set>
+			<set name="senses">Darkvision 60 ft., Passive Perception 18</set>
+			<set name="languages">All languages known before the curse</set>
+			<set name="challenge">9</set>
+			<set name="proficiency">4</set>
+		</setters>
+	</element>
+
+	<element name="Mind Siphon" type="Information" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_INFORMATION_MIND_SIPHON_STATBLOCK">
+		<description>
+			<h4 style="margin-top:0px" />
+			<p style="margin-bottom:5px"><i>Large Aberration, Neutral Evil</i></p>
+			<ul class="unstyled mb">
+				<li style="margin-bottom:-1em"><b>AC</b> 16</li>
+				<li style="text-align:right; margin-top:-1em"><b>Initiative</b> +6 (16)</li>
+				<li><b>HP</b> 154 (22d10 + 44)</li>
+				<li><b>Speed</b> 40 ft., Climb 40 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:2px;margin-bottom:10px">
+				<tr style="font-size:8px"><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td></tr>
+				<tr><td><b>STR</b></td><td>18</td><td>+4</td><td>+8</td><td><b>DEX</b></td><td>14</td><td>+2</td><td>+6</td><td><b>CON</b></td><td>15</td><td>+2</td><td>+6</td></tr>
+				<tr><td><b>INT</b></td><td>19</td><td>+4</td><td>+8</td><td><b>WIS</b></td><td>12</td><td>+1</td><td>+1</td><td><b>CHA</b></td><td>11</td><td>+0</td><td>+0</td></tr>
+			</table>
+			<ul class="unstyled mb">
+				<li><b>Skills</b> Perception +5, Stealth +6</li>
+				<li><b>Immunities</b> Psychic; Charmed, Frightened</li>
+				<li><b>Senses</b> Darkvision 120 ft., Passive Perception 15</li>
+				<li><b>Languages</b> Telepathy 120 ft.</li>
+				<li><b>CR</b> 10 (XP 5,900; PB +4)</li>
+			</ul>
+			<h4 style="margin-top:5px">Traits</h4>
+				<p><b><i>Displacement.</i></b> The mind siphon projects an illusion near itself, so attack rolls against it have disadvantage. This stops while it has the Incapacitated condition.</p>
+				<p><b><i>Magic Resistance.</i></b> The mind siphon has advantage on saves against spells and other magical effects.</p>
+				<p><b><i>Spider Climb.</i></b> The mind siphon can climb difficult surfaces, including along ceilings, without needing to make an ability check.</p>
+			<h4 style="margin-top:5px">Actions</h4>
+				<p><b><i>Multiattack.</i></b> The mind siphon makes two Tentacle Tongue attacks at different targets.</p>
+				<p><b><i>Tentacle Tongue.</i></b> <i>Melee Attack Roll:</i> +8, reach 15 ft. <i>Hit:</i> 26 (5d8 + 4) Psychic damage. If the target is Large or smaller, it has the Grappled condition (escape DC 16) from one of two tongues, and the Stunned condition until the grapple ends.</p>
+				<p><b><i>Consume Head (Recharge 6).</i></b> <i>Constitution Saving Throw:</i> DC 16, one creature Grappled by Tentacle Tongue. <i>Failure:</i> 44 (8d10) Piercing damage. <i>Success:</i> Half damage. <i>Failure or Success:</i> If this reduces the target to 0 Hit Points, the mind siphon kills it and devours its head.</p>
+				<p><b><i>Synaptic Eruption (Recharge 5–6).</i></b> <i>Intelligence Saving Throw:</i> DC 16, each creature within 30 feet of the mind siphon. <i>Failure:</i> 36 (8d8) Psychic damage, and the target has the Stunned condition until the end of the mind siphon’s next turn. <i>Success:</i> Half damage only.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 305</i></p>
+		</description>
+		<setters>
+			<set name="size">Large</set>
+			<set name="type">Aberration</set>
+			<set name="alignment">Neutral Evil</set>
+			<set name="ac">16</set>
+			<set name="initiative">+6</set>
+			<set name="hp">154 (22d10 + 44)</set>
+			<set name="speed">40 ft., Climb 40 ft.</set>
+			<set name="strength">18</set>
+			<set name="dexterity">14</set>
+			<set name="constitution">15</set>
+			<set name="intelligence">19</set>
+			<set name="wisdom">12</set>
+			<set name="charisma">11</set>
+			<set name="saves">Str +8, Dex +6, Con +6, Int +8</set>
+			<set name="skills">Perception +5, Stealth +6</set>
+			<set name="immunities">Psychic; Charmed, Frightened</set>
+			<set name="senses">Darkvision 120 ft., Passive Perception 15</set>
+			<set name="languages">Telepathy 120 ft.</set>
+			<set name="challenge">10</set>
+			<set name="proficiency">4</set>
+		</setters>
+	</element>
+
+	<element name="Plague Carrion" type="Information" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_INFORMATION_PLAGUE_CARRION_STATBLOCK">
+		<description>
+			<h4 style="margin-top:0px" />
+			<p style="margin-bottom:5px"><i>Large Monstrosity, Chaotic Neutral</i></p>
+			<ul class="unstyled mb">
+				<li style="margin-bottom:-1em"><b>AC</b> 16</li>
+				<li style="text-align:right; margin-top:-1em"><b>Initiative</b> +5 (15)</li>
+				<li><b>HP</b> 247 (26d10 + 104)</li>
+				<li><b>Speed</b> 30 ft., Fly 30 ft. (hover)</li>
+			</ul>
+			<table style="text-align:center;margin-top:2px;margin-bottom:10px">
+				<tr style="font-size:8px"><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td></tr>
+				<tr><td><b>STR</b></td><td>14</td><td>+2</td><td>+2</td><td><b>DEX</b></td><td>10</td><td>+0</td><td>+0</td><td><b>CON</b></td><td>19</td><td>+4</td><td>+9</td></tr>
+				<tr><td><b>INT</b></td><td>13</td><td>+1</td><td>+1</td><td><b>WIS</b></td><td>17</td><td>+3</td><td>+8</td><td><b>CHA</b></td><td>5</td><td>−3</td><td>−3</td></tr>
+			</table>
+			<ul class="unstyled mb">
+				<li><b>Skills</b> Perception +8</li>
+				<li><b>Resistances</b> Necrotic</li>
+				<li><b>Immunities</b> Acid, Poison; Poisoned</li>
+				<li><b>Senses</b> Darkvision 60 ft., Passive Perception 18</li>
+				<li><b>Languages</b> All languages known before the curse</li>
+				<li><b>CR</b> 14 (XP 11,500; PB +5)</li>
+			</ul>
+			<h4 style="margin-top:5px">Traits</h4>
+				<p><b><i>Cloud of Blight.</i></b> Each time another creature enters a 20-foot Emanation from the plague carrion or starts its turn there, it has –1 to damage rolls, cumulative, at most once per round. This ends when it finishes a Quick, Short, or Long Rest.</p>
+				<p><b><i>Death Burst.</i></b> The plague carrion explodes when it dies. <i>Constitution Saving Throw:</i> DC 17, each creature in a 10-foot Emanation from it. <i>Failure:</i> 27 (6d8) Poison damage, and the target’s Hit Point maximum decreases by half the damage taken until it finishes a Short or Long Rest. <i>Success:</i> Half damage only.</p>
+			<h4 style="margin-top:5px">Actions</h4>
+				<p><b><i>Multiattack.</i></b> The plague carrion makes one Bite attack and one Plague Touch attack, or two Plague Beam attacks.</p>
+				<p><b><i>Bite.</i></b> <i>Melee Attack Roll:</i> +7, reach 5 ft. <i>Hit:</i> 20 (4d8 + 2) Piercing damage.</p>
+				<p><b><i>Plague Touch.</i></b> <i>Melee Attack Roll:</i> +7, reach 5 ft. <i>Hit:</i> 49 (10d8 + 4) Poison damage. <i>Constitution Saving Throw:</i> DC 17. <i>Failure:</i> The target’s Hit Point maximum decreases by half the damage taken, rounded down.</p>
+				<p><b><i>Plague Beam.</i></b> <i>Ranged Attack Roll:</i> +8, range 60 ft. <i>Hit:</i> 16 (3d8 + 3) Poison damage, and the target has the Poisoned condition until the end of the plague carrion’s next turn.</p>
+				<p><b><i>Spellcasting.</i></b> The plague carrion casts one of these spells with no Material components, using Wisdom (spell save DC 16, +8 to hit with spell attacks):</p>
+				<p style="text-indent: -1em; margin-left: 1em; margin-top: 0px"><b>1/Day Each: </b><i>Contagion, Insect Plague</i></p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 306</i></p>
+		</description>
+		<setters>
+			<set name="size">Large</set>
+			<set name="type">Monstrosity</set>
+			<set name="alignment">Chaotic Neutral</set>
+			<set name="ac">16</set>
+			<set name="initiative">+5</set>
+			<set name="hp">247 (26d10 + 104)</set>
+			<set name="speed">30 ft., Fly 30 ft. (hover)</set>
+			<set name="strength">14</set>
+			<set name="dexterity">10</set>
+			<set name="constitution">19</set>
+			<set name="intelligence">13</set>
+			<set name="wisdom">17</set>
+			<set name="charisma">5</set>
+			<set name="saves">Con +9, Wis +8</set>
+			<set name="skills">Perception +8</set>
+			<set name="resistances">Necrotic</set>
+			<set name="immunities">Acid, Poison; Poisoned</set>
+			<set name="senses">Darkvision 60 ft., Passive Perception 18</set>
+			<set name="languages">All languages known before the curse</set>
+			<set name="challenge">14</set>
+			<set name="proficiency">5</set>
+		</setters>
+	</element>
+
+	<element name="Sightless Agony" type="Information" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_INFORMATION_SIGHTLESS_AGONY_STATBLOCK">
+		<description>
+			<h4 style="margin-top:0px" />
+			<p style="margin-bottom:5px"><i>Medium Monstrosity, Chaotic Neutral</i></p>
+			<ul class="unstyled mb">
+				<li style="margin-bottom:-1em"><b>AC</b> 16</li>
+				<li style="text-align:right; margin-top:-1em"><b>Initiative</b> +6 (16)</li>
+				<li><b>HP</b> 187 (22d8 + 88)</li>
+				<li><b>Speed</b> 30 ft., Fly 40 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:2px;margin-bottom:10px">
+				<tr style="font-size:8px"><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td></tr>
+				<tr><td><b>STR</b></td><td>20</td><td>+5</td><td>+9</td><td><b>DEX</b></td><td>15</td><td>+2</td><td>+2</td><td><b>CON</b></td><td>18</td><td>+4</td><td>+9</td></tr>
+				<tr><td><b>INT</b></td><td>10</td><td>+0</td><td>+0</td><td><b>WIS</b></td><td>10</td><td>+0</td><td>+0</td><td><b>CHA</b></td><td>8</td><td>−1</td><td>−1</td></tr>
+			</table>
+			<ul class="unstyled mb">
+				<li><b>Resistances</b> Bludgeoning, Piercing, Slashing</li>
+				<li><b>Immunities</b> Charmed, Frightened</li>
+				<li><b>Senses</b> Blindsight 60 ft., Passive Perception 10</li>
+				<li><b>Languages</b> All languages known before the curse</li>
+				<li><b>CR</b> 10 (XP 5,900; PB +4)</li>
+			</ul>
+			<h4 style="margin-top:5px">Traits</h4>
+				<p><b><i>Shared Agony.</i></b> When the sightless agony takes damage, each creature within 5 feet of it takes Psychic damage equal to half of it, rounded down.</p>
+				<p><b><i>Stunted Flight.</i></b> When the sightless agony flies, it must land by the end of its turn or have the Prone condition.</p>
+			<h4 style="margin-top:5px">Actions</h4>
+				<p><b><i>Multiattack.</i></b> The sightless agony makes one Bite attack, two Claw attacks, and one Tail attack.</p>
+				<p><b><i>Bite.</i></b> <i>Melee Attack Roll:</i> +9, reach 5 ft. <i>Hit:</i> 12 (2d6 + 5) Piercing damage plus 14 (2d8 + 5) Psychic damage.</p>
+				<p><b><i>Claw.</i></b> <i>Melee Attack Roll:</i> +9, reach 5 ft. <i>Hit:</i> 12 (2d6 + 5) Slashing damage plus 14 (2d8 + 5) Psychic damage. If both Claw attacks hit the same target, it has the Grappled condition (escape DC 17, with disadvantage).</p>
+				<p><b><i>Tail.</i></b> <i>Melee Attack Roll:</i> +9, reach 10 ft. <i>Hit:</i> 14 (2d8 + 5) Piercing damage plus 18 (3d8 + 5) Psychic damage, and the target must succeed on a DC 17 Strength saving throw or have the Prone condition.</p>
+			<h4 style="margin-top:5px">Reactions</h4>
+				<p><b><i>Wave of Agony (1/Day).</i></b> <i>Trigger:</i> The sightless agony becomes Bloodied. <i>Response—Constitution Saving Throw:</i> DC 17, each creature in a 20-foot Emanation from the sightless agony. <i>Failure:</i> 45 (10d8) Psychic damage. <i>Success:</i> Half damage.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 307</i></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">Monstrosity</set>
+			<set name="alignment">Chaotic Neutral</set>
+			<set name="ac">16</set>
+			<set name="initiative">+6</set>
+			<set name="hp">187 (22d8 + 88)</set>
+			<set name="speed">30 ft., Fly 40 ft.</set>
+			<set name="strength">20</set>
+			<set name="dexterity">15</set>
+			<set name="constitution">18</set>
+			<set name="intelligence">10</set>
+			<set name="wisdom">10</set>
+			<set name="charisma">8</set>
+			<set name="saves">Str +9, Con +9</set>
+			<set name="resistances">Bludgeoning, Piercing, Slashing</set>
+			<set name="immunities">Charmed, Frightened</set>
+			<set name="senses">Blindsight 60 ft., Passive Perception 10</set>
+			<set name="languages">All languages known before the curse</set>
+			<set name="challenge">10</set>
+			<set name="proficiency">4</set>
+		</setters>
+	</element>
+
+	<element name="Thaumaturge Archmage" type="Information" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_INFORMATION_THAUMATURGE_ARCHMAGE_STATBLOCK">
+		<description>
+			<h4 style="margin-top:0px" />
+			<p style="margin-bottom:5px"><i>Medium or Small Humanoid, Neutral</i></p>
+			<ul class="unstyled mb">
+				<li style="margin-bottom:-1em"><b>AC</b> 17</li>
+				<li style="text-align:right; margin-top:-1em"><b>Initiative</b> +14 (24)</li>
+				<li><b>HP</b> 187 (22d8 + 88)</li>
+				<li><b>Speed</b> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:2px;margin-bottom:10px">
+				<tr style="font-size:8px"><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td></tr>
+				<tr><td><b>STR</b></td><td>10</td><td>+0</td><td>+0</td><td><b>DEX</b></td><td>18</td><td>+4</td><td>+4</td><td><b>CON</b></td><td>18</td><td>+4</td><td>+4</td></tr>
+				<tr><td><b>INT</b></td><td>21</td><td>+5</td><td>+10</td><td><b>WIS</b></td><td>18</td><td>+4</td><td>+9</td><td><b>CHA</b></td><td>18</td><td>+4</td><td>+9</td></tr>
+			</table>
+			<ul class="unstyled mb">
+				<li><b>Skills</b> Arcana +15, History +15, Insight +9, Perception +9</li>
+				<li><b>Gear</b> Orb</li>
+				<li><b>Senses</b> Truesight 120 ft., Passive Perception 19</li>
+				<li><b>Languages</b> One regional language plus five other languages</li>
+				<li><b>CR</b> 15 (XP 13,000; PB +5)</li>
+			</ul>
+			<h4 style="margin-top:5px">Traits</h4>
+				<p><b><i>Collaborative Rift Control.</i></b> Archmages that can create Arcane Rifts can affect each other’s. Each one beyond the first raises the maximum rift level by 2, up to 15.</p>
+				<p><b><i>Legendary Resistance (3/Day).</i></b> If the archmage fails a saving throw, it can choose to succeed instead.</p>
+				<p><b><i>Magic Resistance.</i></b> The archmage has advantage on saves against spells and other magical effects.</p>
+				<p><b><i>Personalized Arcane Burst.</i></b> The archmage has one pair of damage types: Acid and Poison, Bludgeoning and Necrotic, or Cold and Fire. Its Arcane Burst can deal either instead of Force.</p>
+			<h4 style="margin-top:5px">Actions</h4>
+				<p><b><i>Multiattack.</i></b> The archmage makes four Arcane Burst attacks, or two and uses Spellcasting.</p>
+				<p><b><i>Arcane Burst.</i></b> <i>Melee or Ranged Attack Roll:</i> +10, reach 5 ft. or range 150 ft. <i>Hit:</i> 27 (4d10 + 5) Force damage, and the target is pushed back 10 feet.</p>
+				<p><b><i>Spellcasting.</i></b> The archmage casts one of these spells, using Intelligence (spell save DC 18):</p>
+				<p style="text-indent: -1em; margin-left: 1em; margin-top: 0px; margin-bottom:-15px"><b>At Will: </b><i>Detect Thoughts, Disguise Self, Mage Armor (included in AC)</i></p>
+				<p style="text-indent: -1em; margin-left: 1em; margin-bottom:-15px"><b>2/Day Each: </b><i>Dimension Door, Fireball, Fly, Freezing Sphere, Greater Invisibility, Hypnotic Pattern</i></p>
+				<p style="text-indent: -1em; margin-left: 1em"><b>1/Day Each: </b><i>Chain Lightning (level 9 version), Disintegrate, Mind Blank (cast before combat), Scrying, True Seeing (cast before combat)</i></p>
+			<h4 style="margin-top:5px">Bonus Actions</h4>
+				<p><b><i>Misty Step.</i></b> The archmage casts <i>Misty Step</i>.</p>
+			<h4 style="margin-top:5px">Reactions</h4>
+				<p><b><i>Arcane Contingency.</i></b> <i>Trigger:</i> The archmage is reduced to 40 Hit Points or fewer. <i>Response:</i> The archmage casts <i>Dimension Door</i> without spending a use.</p>
+				<p><b><i>Arcane Countermeasure.</i></b> <i>Trigger:</i> A spell targets the archmage or its area includes the archmage. <i>Response:</i> The archmage casts <i>Shield</i> or <i>Counterspell</i>, or casts <i>Dispel Magic</i> on the spell as it takes effect.</p>
+			<h4 style="margin-top:5px">Legendary Actions</h4>
+				<p class="flavor" style="margin-bottom: 5px">Legendary Action Uses: 3. Immediately after another creature’s turn, the archmage can expend a use to take one of the following actions. The archmage regains all expended uses at the start of each of its turns.</p>
+				<p><b><i>Cast a Spell (Costs 2 Uses).</i></b> The archmage uses Spellcasting.</p>
+				<p><b><i>Create Arcane Rift (Costs 2 Uses).</i></b> A level 5 Arcane Rift appears in an unoccupied space the archmage can see within 120 feet. It is a hovering Large magical object with AC 17, 10 Hit Points per rift level, Resistance to damage from spells, and Immunity to all conditions. Within 30 feet, moving away from it is Difficult Terrain. <i>Dispel Magic</i> works on it as a spell of its level, and <i>Disintegrate</i> destroys it.</p>
+				<p><b><i>Infuse Arcane Rift.</i></b> One Arcane Rift the archmage can see within 120 feet gains 2 levels, up to 9.</p>
+				<p><b><i>Ignite Arcane Rift.</i></b> One Arcane Rift the archmage can see within 120 feet swells and explodes. <i>Dexterity Saving Throw:</i> DC 18, each creature within 30 feet of it. <i>Failure:</i> 7 (2d6) Force damage per rift level. <i>Success:</i> Half damage.</p>
+				<p><b><i>Arcane Rift Summoning.</i></b> The archmage consumes one Arcane Rift it can see within 120 feet to cast <i>Summon Dragon</i> with no Somatic or Material components, at the rift’s level. The creature can be an Aberration, Beast, Elemental, Fiend, or Monstrosity instead.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 215</i></p>
+		</description>
+		<setters>
+			<set name="size">Medium or Small</set>
+			<set name="type">Humanoid</set>
+			<set name="alignment">Neutral</set>
+			<set name="ac">17</set>
+			<set name="initiative">+14</set>
+			<set name="hp">187 (22d8 + 88)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">10</set>
+			<set name="dexterity">18</set>
+			<set name="constitution">18</set>
+			<set name="intelligence">21</set>
+			<set name="wisdom">18</set>
+			<set name="charisma">18</set>
+			<set name="saves">Int +10, Wis +9, Cha +9</set>
+			<set name="skills">Arcana +15, History +15, Insight +9, Perception +9</set>
+			<set name="gear">Orb</set>
+			<set name="senses">Truesight 120 ft., Passive Perception 19</set>
+			<set name="languages">One regional language plus five other languages</set>
+			<set name="challenge">15</set>
+			<set name="proficiency">5</set>
+		</setters>
+	</element>
+
+	<element name="Thaumaturge Initiated" type="Information" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_INFORMATION_THAUMATURGE_INITIATED_STATBLOCK">
+		<description>
+			<h4 style="margin-top:0px" />
+			<p style="margin-bottom:5px"><i>Medium or Small Humanoid, Neutral</i></p>
+			<ul class="unstyled mb">
+				<li style="margin-bottom:-1em"><b>AC</b> 15</li>
+				<li style="text-align:right; margin-top:-1em"><b>Initiative</b> +2 (12)</li>
+				<li><b>HP</b> 81 (18d8)</li>
+				<li><b>Speed</b> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:2px;margin-bottom:10px">
+				<tr style="font-size:8px"><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td></tr>
+				<tr><td><b>STR</b></td><td>9</td><td>−1</td><td>−1</td><td><b>DEX</b></td><td>14</td><td>+2</td><td>+2</td><td><b>CON</b></td><td>11</td><td>+0</td><td>+0</td></tr>
+				<tr><td><b>INT</b></td><td>18</td><td>+4</td><td>+7</td><td><b>WIS</b></td><td>12</td><td>+1</td><td>+4</td><td><b>CHA</b></td><td>10</td><td>+0</td><td>+0</td></tr>
+			</table>
+			<ul class="unstyled mb">
+				<li><b>Skills</b> Arcana +7, Deception +3, Perception +4, Stealth +5</li>
+				<li><b>Gear</b> Quarterstaff</li>
+				<li><b>Senses</b> Darkvision 150 ft., Passive Perception 14</li>
+				<li><b>Languages</b> One regional language plus three other languages</li>
+				<li><b>CR</b> 6 (XP 2,300; PB +3)</li>
+			</ul>
+			<h4 style="margin-top:5px">Traits</h4>
+				<p><b><i>Disguise Other.</i></b> When the initiated casts <i>Disguise Self</i>, it can also affect up to three creatures it can see within 60 feet, hostile ones included, with the same or different disguises. This lasts 1 minute or until the initiated dismisses it.</p>
+				<p><b><i>Personalized Arcane Burst.</i></b> The initiated has one pair of damage types: Acid and Poison, Bludgeoning and Necrotic, or Cold and Fire. Its Arcane Burst can deal either instead of Force.</p>
+			<h4 style="margin-top:5px">Actions</h4>
+				<p><b><i>Multiattack.</i></b> The initiated makes three Arcane Burst attacks.</p>
+				<p><b><i>Arcane Burst.</i></b> <i>Melee or Ranged Attack Roll:</i> +7, reach 5 ft. or range 120 ft. <i>Hit:</i> 17 (3d8 + 4) Force damage.</p>
+				<p><b><i>Spellcasting.</i></b> The initiated casts one of these spells, using Intelligence (spell save DC 15):</p>
+				<p style="text-indent: -1em; margin-left: 1em; margin-top: 0px; margin-bottom:-15px"><b>At Will: </b><i>Darkvision (included in Senses), Disguise Self, Mage Armor (included in AC)</i></p>
+				<p style="text-indent: -1em; margin-left: 1em; margin-bottom:-15px"><b>2/Day Each: </b><i>Dispel Magic, Lightning Bolt</i></p>
+				<p style="text-indent: -1em; margin-left: 1em"><b>1/Day Each: </b><i>Greater Invisibility, Hypnotic Pattern</i></p>
+			<h4 style="margin-top:5px">Bonus Actions</h4>
+				<p><b><i>Malignant Transposition (3/Day).</i></b> Clouds fill a 5-foot-radius Sphere in the initiated’s space and up to three more it can see within 60 feet until the start of the initiated’s next turn or until a strong wind. They are Heavily Obscured to everyone else. The initiated can then target one creature in a cloud, which must succeed on a DC 15 Charisma saving throw or swap places with it. Or the initiated can teleport to an unoccupied space in another cloud.</p>
+			<h4 style="margin-top:5px">Reactions</h4>
+				<p><b><i>Arcane Reflection (3/Day).</i></b> The initiated casts <i>Shield</i> in response to its trigger. If a spell or magical attack then misses, the initiated can end <i>Shield</i> at once to have the attack target another creature in range of its source.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 214</i></p>
+		</description>
+		<setters>
+			<set name="size">Medium or Small</set>
+			<set name="type">Humanoid</set>
+			<set name="alignment">Neutral</set>
+			<set name="ac">15</set>
+			<set name="initiative">+2</set>
+			<set name="hp">81 (18d8)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">9</set>
+			<set name="dexterity">14</set>
+			<set name="constitution">11</set>
+			<set name="intelligence">18</set>
+			<set name="wisdom">12</set>
+			<set name="charisma">10</set>
+			<set name="saves">Int +7, Wis +4</set>
+			<set name="skills">Arcana +7, Deception +3, Perception +4, Stealth +5</set>
+			<set name="gear">Quarterstaff</set>
+			<set name="senses">Darkvision 150 ft., Passive Perception 14</set>
+			<set name="languages">One regional language plus three other languages</set>
+			<set name="challenge">6</set>
+			<set name="proficiency">3</set>
+		</setters>
+	</element>
+
+	<element name="Verminous Abomination" type="Information" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_INFORMATION_VERMINOUS_ABOMINATION_STATBLOCK">
+		<description>
+			<h4 style="margin-top:0px" />
+			<p style="margin-bottom:5px"><i>Large Monstrosity, Chaotic Neutral</i></p>
+			<ul class="unstyled mb">
+				<li style="margin-bottom:-1em"><b>AC</b> 14</li>
+				<li style="text-align:right; margin-top:-1em"><b>Initiative</b> +1 (11)</li>
+				<li><b>HP</b> 120 (16d10 + 32)</li>
+				<li><b>Speed</b> 40 ft., Burrow 40 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:2px;margin-bottom:10px">
+				<tr style="font-size:8px"><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td></tr>
+				<tr><td><b>STR</b></td><td>16</td><td>+3</td><td>+6</td><td><b>DEX</b></td><td>13</td><td>+1</td><td>+1</td><td><b>CON</b></td><td>14</td><td>+2</td><td>+5</td></tr>
+				<tr><td><b>INT</b></td><td>13</td><td>+1</td><td>+1</td><td><b>WIS</b></td><td>14</td><td>+2</td><td>+2</td><td><b>CHA</b></td><td>8</td><td>−1</td><td>−1</td></tr>
+			</table>
+			<ul class="unstyled mb">
+				<li><b>Skills</b> Perception +5, Stealth +7</li>
+				<li><b>Senses</b> Darkvision 120 ft., Passive Perception 15</li>
+				<li><b>Languages</b> All languages known before the curse</li>
+				<li><b>CR</b> 5 (XP 1,800; PB +3)</li>
+			</ul>
+			<h4 style="margin-top:5px">Traits</h4>
+				<p><b><i>Tunneler.</i></b> The abomination burrows through solid rock at half speed, leaving a tunnel 10 feet wide and high.</p>
+			<h4 style="margin-top:5px">Actions</h4>
+				<p><b><i>Multiattack.</i></b> The abomination makes one Bite attack and one Claws attack.</p>
+				<p><b><i>Bite.</i></b> <i>Melee Attack Roll:</i> +6, reach 5 ft. <i>Hit:</i> 12 (2d8 + 3) Piercing damage, and the target makes a DC 15 Constitution saving throw. <i>Failure:</i> 13 (3d8) Poison damage, and it has the Poisoned condition for 1 minute. <i>Success:</i> Half damage only.</p>
+				<p><b><i>Claws.</i></b> <i>Melee Attack Roll:</i> +6, reach 5 ft. <i>Hit:</i> 10 (2d6 + 3) Slashing damage.</p>
+				<p><b><i>Birth Ratlings (Recharge 5–6).</i></b> The abomination spawns 1d4 + 2 Swarms of Rats within 5 feet of it. They can move and act at once, and then share its Initiative.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 308</i></p>
+		</description>
+		<setters>
+			<set name="size">Large</set>
+			<set name="type">Monstrosity</set>
+			<set name="alignment">Chaotic Neutral</set>
+			<set name="ac">14</set>
+			<set name="initiative">+1</set>
+			<set name="hp">120 (16d10 + 32)</set>
+			<set name="speed">40 ft., Burrow 40 ft.</set>
+			<set name="strength">16</set>
+			<set name="dexterity">13</set>
+			<set name="constitution">14</set>
+			<set name="intelligence">13</set>
+			<set name="wisdom">14</set>
+			<set name="charisma">8</set>
+			<set name="saves">Str +6, Con +5</set>
+			<set name="skills">Perception +5, Stealth +7</set>
+			<set name="senses">Darkvision 120 ft., Passive Perception 15</set>
+			<set name="languages">All languages known before the curse</set>
+			<set name="challenge">5</set>
+			<set name="proficiency">3</set>
+		</setters>
+	</element>
+
+	<element name="Watchers High Priest" type="Information" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_INFORMATION_WATCHERS_HIGH_PRIEST_STATBLOCK">
+		<description>
+			<h4 style="margin-top:0px" />
+			<p style="margin-bottom:5px"><i>Medium Humanoid, Lawful Neutral</i></p>
+			<ul class="unstyled mb">
+				<li style="margin-bottom:-1em"><b>AC</b> 17</li>
+				<li style="text-align:right; margin-top:-1em"><b>Initiative</b> +5 (15)</li>
+				<li><b>HP</b> 180 (24d8 + 72)</li>
+				<li><b>Speed</b> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:2px;margin-bottom:10px">
+				<tr style="font-size:8px"><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td></tr>
+				<tr><td><b>STR</b></td><td>10</td><td>+0</td><td>+0</td><td><b>DEX</b></td><td>12</td><td>+1</td><td>+1</td><td><b>CON</b></td><td>16</td><td>+3</td><td>+3</td></tr>
+				<tr><td><b>INT</b></td><td>13</td><td>+1</td><td>+1</td><td><b>WIS</b></td><td>20</td><td>+5</td><td>+9</td><td><b>CHA</b></td><td>18</td><td>+4</td><td>+8</td></tr>
+			</table>
+			<ul class="unstyled mb">
+				<li><b>Skills</b> Arcana +5, Deception +8, Insight +9, Intimidation +8, Perception +9, Persuasion +8, Religion +5</li>
+				<li><b>Resistances</b> Necrotic, Radiant</li>
+				<li><b>Senses</b> Passive Perception 19</li>
+				<li><b>Languages</b> One regional language plus two other languages</li>
+				<li><b>CR</b> 11 (XP 7,200; PB +4)</li>
+			</ul>
+			<h4 style="margin-top:5px">Traits</h4>
+				<p><b><i>Enraging Sacrifice.</i></b> When the priest dies, each ally within 40 feet that can see it gains 20 Temporary Hit Points and has +4 to attack and damage rolls for 1 hour.</p>
+				<p><b><i>Zealous Aura.</i></b> In a 40-foot Emanation from the priest, allies have advantage on Initiative and deal an extra 3d6 Radiant damage with attacks that hit. This stops while the priest has the Incapacitated condition.</p>
+			<h4 style="margin-top:5px">Actions</h4>
+				<p><b><i>Multiattack.</i></b> The priest makes three Sharp Rebuke attacks.</p>
+				<p><b><i>Sharp Rebuke.</i></b> <i>Melee or Ranged Attack Roll:</i> +10, reach 5 ft. or range 60 ft. <i>Hit:</i> 18 (3d8 + 5) Radiant damage, and one of the priest’s allies within 20 feet of the target can take a Reaction to regain 9 (1d8 + 5) Hit Points and make a melee attack.</p>
+				<p><b><i>Call Soldiers of the Faith.</i></b> The priest summons celestials that look like and use the statistics of 1d4 + 1 Warrior Veterans or 1d3 Lions. They act right after the priest, obey it, and last 1 minute or until slain.</p>
+				<p><b><i>Spellcasting.</i></b> The priest casts one of these spells, using Wisdom (spell save DC 17):</p>
+				<p style="text-indent: -1em; margin-left: 1em; margin-top: 0px; margin-bottom:-15px"><b>At Will: </b><i>Guidance, Light, Prestidigitation</i></p>
+				<p style="text-indent: -1em; margin-left: 1em"><b>1/Day Each: </b><i>Aura of Life, Bless, Calm Emotions, Divination, Flame Strike, Healing Word (level 4 version), Heroism, Hold Person, Suggestion</i></p>
+			<h4 style="margin-top:5px">Bonus Actions</h4>
+				<p><b><i>Inspiring Monologue (3/Day).</i></b> Any number of the priest’s allies within 60 feet that can hear it have Immunity to the Charmed, Exhaustion, and Frightened conditions and don’t provoke Opportunity Attacks until the end of the priest’s next turn.</p>
+			<h4 style="margin-top:5px">Reactions</h4>
+				<p><b><i>To Me!.</i></b> <i>Trigger:</i> The priest is attacked or targeted by a spell. <i>Response:</i> The priest swaps places with a Small or Medium ally within 5 feet. The ally gains 10 Temporary Hit Points and becomes the target.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 221</i></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">Humanoid</set>
+			<set name="alignment">Lawful Neutral</set>
+			<set name="ac">17</set>
+			<set name="initiative">+5</set>
+			<set name="hp">180 (24d8 + 72)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">10</set>
+			<set name="dexterity">12</set>
+			<set name="constitution">16</set>
+			<set name="intelligence">13</set>
+			<set name="wisdom">20</set>
+			<set name="charisma">18</set>
+			<set name="saves">Wis +9, Cha +8</set>
+			<set name="skills">Arcana +5, Deception +8, Insight +9, Intimidation +8, Perception +9, Persuasion +8, Religion +5</set>
+			<set name="resistances">Necrotic, Radiant</set>
+			<set name="senses">Passive Perception 19</set>
+			<set name="languages">One regional language plus two other languages</set>
+			<set name="challenge">11</set>
+			<set name="proficiency">4</set>
+		</setters>
+	</element>
+
+	<element name="Watchful Priest" type="Information" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_INFORMATION_WATCHFUL_PRIEST_STATBLOCK">
+		<description>
+			<h4 style="margin-top:0px" />
+			<p style="margin-bottom:5px"><i>Medium Humanoid, Lawful Neutral</i></p>
+			<ul class="unstyled mb">
+				<li style="margin-bottom:-1em"><b>AC</b> 14</li>
+				<li style="text-align:right; margin-top:-1em"><b>Initiative</b> +2 (12)</li>
+				<li><b>HP</b> 60 (11d8 + 11)</li>
+				<li><b>Speed</b> 30 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:2px;margin-bottom:10px">
+				<tr style="font-size:8px"><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td></tr>
+				<tr><td><b>STR</b></td><td>8</td><td>−1</td><td>−1</td><td><b>DEX</b></td><td>10</td><td>+0</td><td>+0</td><td><b>CON</b></td><td>13</td><td>+1</td><td>+1</td></tr>
+				<tr><td><b>INT</b></td><td>13</td><td>+1</td><td>+1</td><td><b>WIS</b></td><td>17</td><td>+3</td><td>+5</td><td><b>CHA</b></td><td>16</td><td>+3</td><td>+5</td></tr>
+			</table>
+			<ul class="unstyled mb">
+				<li><b>Skills</b> Deception +5, Insight +5, Intimidation +5, Perception +5, Persuasion +5, Religion +3</li>
+				<li><b>Senses</b> Passive Perception 15</li>
+				<li><b>Languages</b> One regional language plus one other language</li>
+				<li><b>CR</b> 3 (XP 700; PB +2)</li>
+			</ul>
+			<h4 style="margin-top:5px">Traits</h4>
+				<p><b><i>Enraging Sacrifice.</i></b> When the priest dies, each ally within 20 feet that can see it gains 10 Temporary Hit Points and has +2 to attack and damage rolls for 1 minute.</p>
+				<p><b><i>Zealous Aura.</i></b> In a 20-foot Emanation from the priest, allies have advantage on Initiative and deal an extra 1d4 Radiant damage with attacks that hit. This stops while the priest has the Incapacitated condition.</p>
+			<h4 style="margin-top:5px">Actions</h4>
+				<p><b><i>Multiattack.</i></b> The priest makes two Castigating Word attacks.</p>
+				<p><b><i>Castigating Word.</i></b> <i>Melee or Ranged Attack Roll:</i> +5, reach 5 ft. or range 60 ft. <i>Hit:</i> 7 (2d6) Radiant damage, and one of the priest’s allies within 20 feet of the target can take a Reaction to make a melee attack.</p>
+				<p><b><i>Spellcasting.</i></b> The priest casts one of these spells, using Wisdom (spell save DC 13):</p>
+				<p style="text-indent: -1em; margin-left: 1em; margin-top: 0px; margin-bottom:-15px"><b>At Will: </b><i>Light, Prestidigitation</i></p>
+				<p style="text-indent: -1em; margin-left: 1em"><b>1/Day Each: </b><i>Bless, Calm Emotions, Charm Person, Healing Word, Heroism</i></p>
+			<h4 style="margin-top:5px">Bonus Actions</h4>
+				<p><b><i>Righteous Morale (1/Day).</i></b> Up to three other creatures the priest can see within 20 feet regain 4 (1d8) Hit Points and have Immunity to the Charmed and Frightened conditions until the start of the priest’s next turn.</p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 221</i></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">Humanoid</set>
+			<set name="alignment">Lawful Neutral</set>
+			<set name="ac">14</set>
+			<set name="initiative">+2</set>
+			<set name="hp">60 (11d8 + 11)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">8</set>
+			<set name="dexterity">10</set>
+			<set name="constitution">13</set>
+			<set name="intelligence">13</set>
+			<set name="wisdom">17</set>
+			<set name="charisma">16</set>
+			<set name="saves">Wis +5, Cha +5</set>
+			<set name="skills">Deception +5, Insight +5, Intimidation +5, Perception +5, Persuasion +5, Religion +3</set>
+			<set name="senses">Passive Perception 15</set>
+			<set name="languages">One regional language plus one other language</set>
+			<set name="challenge">3</set>
+			<set name="proficiency">2</set>
+		</setters>
+	</element>
+
+	<element name="Weeping Willow" type="Information" source="Grim Hollow: The Campaign Guide (2025)" id="ID_GHCG25_INFORMATION_WEEPING_WILLOW_STATBLOCK">
+		<description>
+			<h4 style="margin-top:0px" />
+			<p style="margin-bottom:5px"><i>Large Plant, Neutral Evil</i></p>
+			<ul class="unstyled mb">
+				<li style="margin-bottom:-1em"><b>AC</b> 18</li>
+				<li style="text-align:right; margin-top:-1em"><b>Initiative</b> +5 (15)</li>
+				<li><b>HP</b> 228 (24d10 + 96)</li>
+				<li><b>Speed</b> 10 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:2px;margin-bottom:10px">
+				<tr style="font-size:8px"><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td></tr>
+				<tr><td><b>STR</b></td><td>17</td><td>+3</td><td>+3</td><td><b>DEX</b></td><td>10</td><td>+0</td><td>+0</td><td><b>CON</b></td><td>19</td><td>+4</td><td>+9</td></tr>
+				<tr><td><b>INT</b></td><td>13</td><td>+1</td><td>+1</td><td><b>WIS</b></td><td>15</td><td>+2</td><td>+7</td><td><b>CHA</b></td><td>21</td><td>+5</td><td>+10</td></tr>
+			</table>
+			<ul class="unstyled mb">
+				<li><b>Skills</b> Deception +15, Persuasion +15</li>
+				<li><b>Resistances</b> Bludgeoning, Piercing, Slashing</li>
+				<li><b>Immunities</b> Charmed, Grappled, Prone</li>
+				<li><b>Senses</b> Darkvision 120 ft., Passive Perception 12</li>
+				<li><b>Languages</b> Telepathy 120 ft.</li>
+				<li><b>CR</b> 14 (XP 11,500; PB +5)</li>
+			</ul>
+			<h4 style="margin-top:5px">Traits</h4>
+				<p><b><i>Alluring Cry.</i></b> A creature that starts its turn in a 120-foot Emanation from the willow must succeed on a DC 18 Charisma saving throw or have the Charmed condition for 1 hour. On a success, it is immune to this willow’s cry for 24 hours. While Charmed, it also has the Incapacitated condition, and must use its movement to approach by the most direct route, stopping within 5 feet. It doesn’t avoid Opportunity Attacks, but repeats the save before entering something plainly harmful.</p>
+				<p><b><i>Deep Rooted.</i></b> The willow is immune to effects that would move it.</p>
+				<p><b><i>Magic Resistance.</i></b> The willow has advantage on saves against spells and other magical effects.</p>
+			<h4 style="margin-top:5px">Actions</h4>
+				<p><b><i>Multiattack.</i></b> The willow makes two Slam attacks.</p>
+				<p><b><i>Slam.</i></b> <i>Melee Attack Roll:</i> +8, reach 10 ft. <i>Hit:</i> 25 (4d10 + 3) Bludgeoning damage.</p>
+				<p><b><i>Lignify.</i></b> <i>Constitution Saving Throw:</i> DC 17, one creature within 5 feet. <i>First Failure:</i> The target has the Restrained condition and repeats the save at the end of its next turn, ending the effect on a success. <i>Second Failure:</i> It has the Petrified condition instead, as a tree, until <i>Greater Restoration</i> or similar magic.</p>
+				<p><b><i>Spellcasting.</i></b> The willow casts one of these spells with no components, using Charisma (spell save DC 18):</p>
+				<p style="text-indent: -1em; margin-left: 1em; margin-top: 0px; margin-bottom:-15px"><b>At Will: </b><i>Detect Thoughts, Major Image</i></p>
+				<p style="text-indent: -1em; margin-left: 1em"><b>2/Day: </b><i>Dominate Monster</i></p>
+			<p><i>Source: Grim Hollow: The Campaign Guide (2025), p. 309</i></p>
+		</description>
+		<setters>
+			<set name="size">Large</set>
+			<set name="type">Plant</set>
+			<set name="alignment">Neutral Evil</set>
+			<set name="ac">18</set>
+			<set name="initiative">+5</set>
+			<set name="hp">228 (24d10 + 96)</set>
+			<set name="speed">10 ft.</set>
+			<set name="strength">17</set>
+			<set name="dexterity">10</set>
+			<set name="constitution">19</set>
+			<set name="intelligence">13</set>
+			<set name="wisdom">15</set>
+			<set name="charisma">21</set>
+			<set name="saves">Con +9, Wis +7, Cha +10</set>
+			<set name="skills">Deception +15, Persuasion +15</set>
+			<set name="resistances">Bludgeoning, Piercing, Slashing</set>
+			<set name="immunities">Charmed, Grappled, Prone</set>
+			<set name="senses">Darkvision 120 ft., Passive Perception 12</set>
+			<set name="languages">Telepathy 120 ft.</set>
+			<set name="challenge">14</set>
+			<set name="proficiency">5</set>
+		</setters>
+	</element>
+</elements>

@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Inquisition Domain</name>
+		<description>Personal-use Aurora content for Grim Hollow: The Player’s Guide (2024 Rules). Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Inquisition Domain" type="Archetype" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_CLERIC_INQUISITION_DOMAIN">
+		<supports>Cleric Subclass</supports>
+		<description>
+			<p class="flavor">No one expects it. You rather enjoy that.</p>
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_CLERIC_INQUISITION_DOMAIN_INQUISITION_DOMAIN_SPELLS" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_CLERIC_INQUISITION_DOMAIN_WITCH_HUNTERS_STRIKE" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_CLERIC_INQUISITION_DOMAIN_SPELL_SHIELD" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_CLERIC_INQUISITION_DOMAIN_REBUKE_INVOKER" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_CLERIC_INQUISITION_DOMAIN_SUPERNAL_SAFEGUARD" />
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 68</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_CLERIC_INQUISITION_DOMAIN_INQUISITION_DOMAIN_SPELLS" level="3" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_CLERIC_INQUISITION_DOMAIN_WITCH_HUNTERS_STRIKE" level="3" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_CLERIC_INQUISITION_DOMAIN_SPELL_SHIELD" level="3" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_CLERIC_INQUISITION_DOMAIN_REBUKE_INVOKER" level="6" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_CLERIC_INQUISITION_DOMAIN_SUPERNAL_SAFEGUARD" level="17" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Inquisition Domain Spells" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_CLERIC_INQUISITION_DOMAIN_INQUISITION_DOMAIN_SPELLS">
+		<description>
+			<p>You always have these spells prepared from the level shown.</p>
+			<table><thead><tr><td>Cleric Level</td><td>Spells</td></tr></thead><tr><td>3</td><td><i>See Invisibility, Silence</i></td></tr><tr><td>5</td><td><i>Dispel Magic, Remove Curse</i></td></tr><tr><td>7</td><td><i>Arcane Eye, Locate Creature</i></td></tr><tr><td>9</td><td><i>Creation, Hallow</i></td></tr></table>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 68</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_SEE_INVISIBILITY" /><div element="ID_WOTC_PHB24_SPELL_SILENCE" /><div element="ID_WOTC_PHB24_SPELL_DISPEL_MAGIC" /><div element="ID_WOTC_PHB24_SPELL_REMOVE_CURSE" /><div element="ID_WOTC_PHB24_SPELL_ARCANE_EYE" /><div element="ID_WOTC_PHB24_SPELL_LOCATE_CREATURE" /><div element="ID_WOTC_PHB24_SPELL_CREATION" /><div element="ID_WOTC_PHB24_SPELL_HALLOW" /></div>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SEE_INVISIBILITY" level="3" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SILENCE" level="3" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_DISPEL_MAGIC" level="5" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_REMOVE_CURSE" level="5" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_ARCANE_EYE" level="7" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_LOCATE_CREATURE" level="7" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_CREATION" level="9" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_HALLOW" level="9" spellcasting="Cleric" prepared="true" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Witch Hunter’s Strike" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_CLERIC_INQUISITION_DOMAIN_WITCH_HUNTERS_STRIKE">
+		<description>
+			<p>When you hit with a weapon or Unarmed Strike, you can deal an extra 1d8 Force damage, or 2d8 if the target is concentrating on a spell. From Cleric level 14, this is 2d8 or 3d8. If this makes the target lose Concentration, you gain Temporary Hit Points equal to the extra damage. You can use this a number of times equal to your Wisdom modifier (minimum of once) per Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 68</i></p>
+		</description>
+		<sheet alt="Witch Hunter’s Strike" usage="{{witch hunter:uses}}/Long Rest">
+			<description level="3">On a hit: +1d8 Force damage (2d8 if the target is concentrating). If it loses Concentration, gain that much Temporary HP. [GHPG24]</description>
+			<description level="14">On a hit: +2d8 Force damage (3d8 if the target is concentrating). If it loses Concentration, gain that much Temporary HP. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<stat name="witch hunter:uses" value="wisdom:modifier" bonus="base" />
+			<stat name="witch hunter:uses" value="1" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Spell Shield" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_CLERIC_INQUISITION_DOMAIN_SPELL_SHIELD">
+		<description>
+			<p>As a Bonus Action, you expend a use of Channel Divinity to shield a creature you can see within 30 feet, or yourself, for 10 minutes. It gains Temporary Hit Points equal to 1d10 plus your Cleric level. While it has them, it has Advantage on saves against spells and Resistance to spell damage.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 68</i></p>
+		</description>
+		<sheet alt="Spell Shield" action="Bonus Action">
+			<description>Channel Divinity: a creature within 30 ft. gains 1d10 + {{level:cleric}} Temporary HP for 10 minutes, with Advantage on saves against spells and Resistance to their damage while they last. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 6: Rebuke Invoker" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_CLERIC_INQUISITION_DOMAIN_REBUKE_INVOKER">
+		<description>
+			<p>When a creature you can see within 60 feet uses a Magic action to cast a spell, you can take a Reaction to force a Constitution save against your spell save DC. It takes 1d8 Force damage plus 1d8 per level of the slot used (cantrips count as level 1), or half as much on a success. You can use this a number of times equal to your Wisdom modifier (minimum of once) per Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 68</i></p>
+		</description>
+		<sheet alt="Rebuke Invoker" action="Reaction" usage="{{rebuke invoker:uses}}/Long Rest">
+			<description>When a creature within 60 ft. casts a spell with a Magic action: Con save, 1d8 + 1d8 per slot level Force damage, half on a success. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<stat name="rebuke invoker:uses" value="wisdom:modifier" bonus="base" />
+			<stat name="rebuke invoker:uses" value="1" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Level 17: Supernal Safeguard" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_CLERIC_INQUISITION_DOMAIN_SUPERNAL_SAFEGUARD">
+		<description>
+			<p>Spell Shield can target up to your Wisdom modifier in creatures (minimum of one).</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 69</i></p>
+		</description>
+		<sheet alt="Supernal Safeguard">
+			<description>Spell Shield targets up to {{wisdom:modifier}} creatures (min 1). [GHPG24]</description>
+		</sheet>
+	</element>
+</elements>

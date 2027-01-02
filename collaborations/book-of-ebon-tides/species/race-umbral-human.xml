@@ -1,0 +1,370 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Umbral Human</name>
+		<description>Personal-use Aurora content for Book of Ebon Tides. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Dark Infusion" type="Racial Trait" source="Book of Ebon Tides" id="ID_BET_RACIAL_TRAIT_UMBRAL_HUMAN_DARK_INFUSION">
+		<description>
+			<p>You have resistance to cold damage.</p>
+			<p><i>Source: Book of Ebon Tides, p. 31</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_COLD" />
+		</rules>
+	</element>
+
+	<element name="Fade Away" type="Racial Trait" source="Book of Ebon Tides" id="ID_BET_RACIAL_TRAIT_UMBRAL_HUMAN_FADE_AWAY">
+		<description>
+			<p>While standing perfectly still, you can use an action to become invisible until you move or take an action. You can do this a number of times per day equal to your proficiency bonus.</p>
+			<p><i>Source: Book of Ebon Tides, p. 31</i></p>
+		</description>
+		<sheet action="Action" usage="{{proficiency}}/Day">
+			<description>While still, become invisible until you move or take an action. [BET]</description>
+		</sheet>
+	</element>
+
+	<element name="Umbral Human" type="Race" source="Book of Ebon Tides" id="ID_BET_RACE_UMBRAL_HUMAN">
+		<description>
+			<p class="flavor">Your family has lived in shadow for generations, and it has changed them.</p>
+			<p class="indent"><b><i>Ability Score Increase.</i></b> +2 to one score and +1 to another.</p>
+			<p class="indent"><b><i>Age.</i></b> You age like an elf.</p>
+			<p class="indent"><b><i>Size.</i></b> Medium.</p>
+			<p class="indent"><b><i>Speed.</i></b> 30 feet.</p>
+			<p class="indent"><b><i>Darkvision.</i></b> 60 feet.</p>
+			<p class="indent"><b><i>Languages.</i></b> Common and Umbral.</p>
+			<p class="indent"><b><i>Subrace.</i></b> Changeling or Gifted.</p>
+			<div element="ID_BET_RACIAL_TRAIT_UMBRAL_HUMAN_DARK_INFUSION" />
+			<div element="ID_BET_RACIAL_TRAIT_UMBRAL_HUMAN_FADE_AWAY" />
+			<p><i>Source: Book of Ebon Tides, p. 30</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Increase +2 (Umbral Human)" supports="Custom Ability Score Increase 2" requirements="!(ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI||ID_INTERNAL_GRANTS_BACKGROUND_ASI)" />
+			<select type="Ability Score Improvement" name="Ability Score Increase +1 (Umbral Human)" supports="Custom Ability Score Increase 1" requirements="!(ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI||ID_INTERNAL_GRANTS_BACKGROUND_ASI)" />
+			<select type="Ability Score Improvement" name="Custom Ability Score Improvement +2 (Umbral Human)" supports="Custom Ability Score Increase 2" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI,!ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<select type="Ability Score Improvement" name="Custom Ability Score Improvement +1 (Umbral Human)" supports="Custom Ability Score Increase 1" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI,!ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<stat name="innate speed" value="30" bonus="base" />
+			<grant type="Size" id="ID_SIZE_MEDIUM" />
+			<grant type="Vision" id="ID_VISION_DARKVISION" />
+			<grant type="Language" id="ID_LANGUAGE_COMMON" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<grant type="Language" id="ID_BET_LANGUAGE_UMBRAL" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<select type="Language" name="Customized Language (Umbral Human)" supports="Custom Race Language" number="2" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<grant type="Racial Trait" id="ID_BET_RACIAL_TRAIT_UMBRAL_HUMAN_DARK_INFUSION" />
+			<grant type="Racial Trait" id="ID_BET_RACIAL_TRAIT_UMBRAL_HUMAN_FADE_AWAY" />
+			<select type="Sub Race" name="Umbral Human Subrace" supports="Umbral Human" />
+		</rules>
+	</element>
+
+	<element name="Cover Story" type="Racial Trait" source="Book of Ebon Tides" id="ID_BET_RACIAL_TRAIT_CHANGELING_UMBRAL_HUMAN_COVER_STORY">
+		<description>
+			<p>You are proficient in Deception or Persuasion.</p>
+			<p><i>Source: Book of Ebon Tides, p. 32</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Proficiency" name="Cover Story" supports="ID_PROFICIENCY_SKILL_DECEPTION|ID_PROFICIENCY_SKILL_PERSUASION" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_PROFICIENCY" />
+			<select type="Proficiency" name="Customized Skill Proficiency (Cover Story)" supports="Skill" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_PROFICIENCY" />
+		</rules>
+	</element>
+
+	<element name="Shadow Glamour" type="Racial Trait" source="Book of Ebon Tides" id="ID_BET_RACIAL_TRAIT_CHANGELING_UMBRAL_HUMAN_SHADOW_GLAMOUR">
+		<description>
+			<p>You can cast <i>disguise self</i> at will, as an action.</p>
+			<p><i>Source: Book of Ebon Tides, p. 32</i></p>
+			<div class="reference"><div element="ID_PHB_SPELL_DISGUISE_SELF" /></div>
+		</description>
+		<sheet action="Action">
+			<description>Cast Disguise Self at will. [BET]</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_PHB_SPELL_DISGUISE_SELF" />
+		</rules>
+	</element>
+
+	<element name="Changeling Umbral Human" type="Sub Race" source="Book of Ebon Tides" id="ID_BET_SUB_RACE_CHANGELING_UMBRAL_HUMAN">
+		<supports>Umbral Human</supports>
+		<description>
+			<p>Generations in the dark have left you pale, ebon, or gray, perhaps with the first hint of horns.</p>
+			<p class="indent"><b><i>Ability Score Increase.</i></b> +1 Charisma.</p>
+			<div element="ID_BET_RACIAL_TRAIT_CHANGELING_UMBRAL_HUMAN_COVER_STORY" />
+			<div element="ID_BET_RACIAL_TRAIT_CHANGELING_UMBRAL_HUMAN_SHADOW_GLAMOUR" />
+			<p><i>Source: Book of Ebon Tides, p. 32</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="charisma" value="1" requirements="!(ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI||ID_INTERNAL_GRANTS_BACKGROUND_ASI)" />
+			<select type="Ability Score Improvement" name="Custom Ability Score Improvement +1 (Changeling Umbral Human)" supports="Custom Ability Score Increase 1" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI,!ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<grant type="Racial Trait" id="ID_BET_RACIAL_TRAIT_CHANGELING_UMBRAL_HUMAN_COVER_STORY" />
+			<grant type="Racial Trait" id="ID_BET_RACIAL_TRAIT_CHANGELING_UMBRAL_HUMAN_SHADOW_GLAMOUR" />
+		</rules>
+	</element>
+
+	<element name="Cursed Infusion" type="Racial Trait" source="Book of Ebon Tides" id="ID_BET_RACIAL_TRAIT_GIFTED_UMBRAL_HUMAN_CURSED_INFUSION">
+		<description>
+			<p>You have resistance to necrotic damage.</p>
+			<p><i>Source: Book of Ebon Tides, p. 32</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_NECROTIC" />
+		</rules>
+	</element>
+
+	<element name="Shadow Gift" type="Racial Trait" source="Book of Ebon Tides" id="ID_BET_RACIAL_TRAIT_GIFTED_UMBRAL_HUMAN_SHADOW_GIFT">
+		<description>
+			<p>You made a bargain with a shadow fey, and both halves of it stuck. Choose one, or agree another with your GM:</p>
+			<ul><li><b><i>Practiced and Hopeless.</i></b> Choose two skills. You are proficient in the first and have advantage on checks with it. You have disadvantage on checks with the second.</li><li><b><i>Unliving.</i></b> You don’t need to eat or breathe, and need only 4 hours for a long rest. You have one level of exhaustion that nothing can remove.</li><li><b><i>Altered Movement.</i></b> Your walking speed is halved, and you gain a fly, swim, or climb speed equal to the halved speed.</li><li><b><i>Uneven Body.</i></b> One ability score increases by 6, to a maximum of 20, and two others decrease by 2.</li><li><b><i>Borrowed Vigor.</i></b> At each dawn, you gain temporary hit points equal to your Constitution score. You can’t spend Hit Dice to heal on short rests.</li></ul>
+			<p><i>Source: Book of Ebon Tides, p. 32</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Racial Trait" name="Shadow Gift" supports="Gifted Shadow Gift" />
+		</rules>
+	</element>
+
+	<element name="Gifted Umbral Human" type="Sub Race" source="Book of Ebon Tides" id="ID_BET_SUB_RACE_GIFTED_UMBRAL_HUMAN">
+		<supports>Umbral Human</supports>
+		<description>
+			<p>You drank too deep of the shadows, or someone made you. Some sign of it always shows, at least to you.</p>
+			<p class="indent"><b><i>Ability Score Increase.</i></b> +1 Wisdom.</p>
+			<div element="ID_BET_RACIAL_TRAIT_GIFTED_UMBRAL_HUMAN_CURSED_INFUSION" />
+			<div element="ID_BET_RACIAL_TRAIT_GIFTED_UMBRAL_HUMAN_SHADOW_GIFT" />
+			<p><i>Source: Book of Ebon Tides, p. 32</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="wisdom" value="1" requirements="!(ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI||ID_INTERNAL_GRANTS_BACKGROUND_ASI)" />
+			<select type="Ability Score Improvement" name="Custom Ability Score Improvement +1 (Gifted Umbral Human)" supports="Custom Ability Score Increase 1" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI,!ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<grant type="Racial Trait" id="ID_BET_RACIAL_TRAIT_GIFTED_UMBRAL_HUMAN_CURSED_INFUSION" />
+			<grant type="Racial Trait" id="ID_BET_RACIAL_TRAIT_GIFTED_UMBRAL_HUMAN_SHADOW_GIFT" />
+		</rules>
+	</element>
+
+	<element name="Practiced and Hopeless" type="Racial Trait" source="Book of Ebon Tides" id="ID_BET_RACIAL_TRAIT_GIFTED_PRACTICED_AND_HOPELESS">
+		<supports>Gifted Shadow Gift</supports>
+		<description>
+			<p>Choose two skills. You are proficient in the first and have advantage on checks with it. You have disadvantage on checks with the second.</p>
+			<p><i>Source: Book of Ebon Tides, p. 32</i></p>
+		</description>
+		<sheet>
+			<description>Advantage on checks with the chosen skill, and disadvantage with a second one. [BET]</description>
+		</sheet>
+		<rules>
+			<select type="Proficiency" name="Shadow Gift (Skill with Advantage)" supports="Skill" />
+		</rules>
+	</element>
+
+	<element name="Unliving" type="Racial Trait" source="Book of Ebon Tides" id="ID_BET_RACIAL_TRAIT_GIFTED_UNLIVING">
+		<supports>Gifted Shadow Gift</supports>
+		<description>
+			<p>You don’t need to eat or breathe, and need only 4 hours for a long rest. You have one level of exhaustion that nothing can remove.</p>
+			<p><i>Source: Book of Ebon Tides, p. 32</i></p>
+		</description>
+		<sheet>
+			<description>You don’t need to eat or breathe. A long rest takes 4 hours. You always have one level of exhaustion. [BET]</description>
+		</sheet>
+	</element>
+
+	<element name="Altered Movement" type="Racial Trait" source="Book of Ebon Tides" id="ID_BET_RACIAL_TRAIT_GIFTED_ALTERED_MOVEMENT">
+		<supports>Gifted Shadow Gift</supports>
+		<description>
+			<p>Your walking speed is halved, and you gain a fly, swim, or climb speed equal to the halved speed.</p>
+			<p><i>Source: Book of Ebon Tides, p. 32</i></p>
+		</description>
+		<rules>
+			<stat name="innate speed" value="-15" />
+			<select type="Racial Trait" name="Altered Movement (Speed)" supports="Gifted Altered Movement" />
+		</rules>
+	</element>
+
+	<element name="Uneven Body" type="Racial Trait" source="Book of Ebon Tides" id="ID_BET_RACIAL_TRAIT_GIFTED_UNEVEN_BODY">
+		<supports>Gifted Shadow Gift</supports>
+		<description>
+			<p>One ability score increases by 6, to a maximum of 20, and two others decrease by 2.</p>
+			<p><i>Source: Book of Ebon Tides, p. 32</i></p>
+		</description>
+		<rules>
+			<select type="Racial Trait" name="Uneven Body (Increase by 6)" supports="Gifted Increase" />
+			<select type="Racial Trait" name="Uneven Body (Decrease by 2)" supports="Gifted Decrease" number="2" />
+		</rules>
+	</element>
+
+	<element name="Borrowed Vigor" type="Racial Trait" source="Book of Ebon Tides" id="ID_BET_RACIAL_TRAIT_GIFTED_BORROWED_VIGOR">
+		<supports>Gifted Shadow Gift</supports>
+		<description>
+			<p>At each dawn, you gain temporary hit points equal to your Constitution score. You can’t spend Hit Dice to heal on short rests.</p>
+			<p><i>Source: Book of Ebon Tides, p. 32</i></p>
+		</description>
+		<sheet>
+			<description>At dawn: {{constitution:score}} temporary HP. You can’t spend Hit Dice to heal. [BET]</description>
+		</sheet>
+	</element>
+
+	<element name="Fly Speed 15 Feet" type="Racial Trait" source="Book of Ebon Tides" id="ID_BET_RACIAL_TRAIT_GIFTED_SPEED_FLY">
+		<supports>Gifted Altered Movement</supports>
+		<description>
+			<p>You have a fly speed of 15 feet.</p>
+			<p><i>Source: Book of Ebon Tides, p. 32</i></p>
+		</description>
+		<rules>
+			<stat name="innate speed:fly" value="15" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Swim Speed 15 Feet" type="Racial Trait" source="Book of Ebon Tides" id="ID_BET_RACIAL_TRAIT_GIFTED_SPEED_SWIM">
+		<supports>Gifted Altered Movement</supports>
+		<description>
+			<p>You have a swim speed of 15 feet.</p>
+			<p><i>Source: Book of Ebon Tides, p. 32</i></p>
+		</description>
+		<rules>
+			<stat name="innate speed:swim" value="15" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Climb Speed 15 Feet" type="Racial Trait" source="Book of Ebon Tides" id="ID_BET_RACIAL_TRAIT_GIFTED_SPEED_CLIMB">
+		<supports>Gifted Altered Movement</supports>
+		<description>
+			<p>You have a climb speed of 15 feet.</p>
+			<p><i>Source: Book of Ebon Tides, p. 32</i></p>
+		</description>
+		<rules>
+			<stat name="innate speed:climb" value="15" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Strength +6" type="Racial Trait" source="Book of Ebon Tides" id="ID_BET_RACIAL_TRAIT_GIFTED_STRENGTH_INCREASE">
+		<supports>Gifted Increase</supports>
+		<description>
+			<p>Your Strength increases by 6, to a maximum of 20.</p>
+			<p><i>Source: Book of Ebon Tides, p. 32</i></p>
+		</description>
+		<rules>
+			<stat name="strength" value="6" />
+		</rules>
+	</element>
+
+	<element name="Strength −2" type="Racial Trait" source="Book of Ebon Tides" id="ID_BET_RACIAL_TRAIT_GIFTED_STRENGTH_DECREASE">
+		<supports>Gifted Decrease</supports>
+		<description>
+			<p>Your Strength decreases by 2.</p>
+			<p><i>Source: Book of Ebon Tides, p. 32</i></p>
+		</description>
+		<rules>
+			<stat name="strength" value="-2" />
+		</rules>
+	</element>
+
+	<element name="Dexterity +6" type="Racial Trait" source="Book of Ebon Tides" id="ID_BET_RACIAL_TRAIT_GIFTED_DEXTERITY_INCREASE">
+		<supports>Gifted Increase</supports>
+		<description>
+			<p>Your Dexterity increases by 6, to a maximum of 20.</p>
+			<p><i>Source: Book of Ebon Tides, p. 32</i></p>
+		</description>
+		<rules>
+			<stat name="dexterity" value="6" />
+		</rules>
+	</element>
+
+	<element name="Dexterity −2" type="Racial Trait" source="Book of Ebon Tides" id="ID_BET_RACIAL_TRAIT_GIFTED_DEXTERITY_DECREASE">
+		<supports>Gifted Decrease</supports>
+		<description>
+			<p>Your Dexterity decreases by 2.</p>
+			<p><i>Source: Book of Ebon Tides, p. 32</i></p>
+		</description>
+		<rules>
+			<stat name="dexterity" value="-2" />
+		</rules>
+	</element>
+
+	<element name="Constitution +6" type="Racial Trait" source="Book of Ebon Tides" id="ID_BET_RACIAL_TRAIT_GIFTED_CONSTITUTION_INCREASE">
+		<supports>Gifted Increase</supports>
+		<description>
+			<p>Your Constitution increases by 6, to a maximum of 20.</p>
+			<p><i>Source: Book of Ebon Tides, p. 32</i></p>
+		</description>
+		<rules>
+			<stat name="constitution" value="6" />
+		</rules>
+	</element>
+
+	<element name="Constitution −2" type="Racial Trait" source="Book of Ebon Tides" id="ID_BET_RACIAL_TRAIT_GIFTED_CONSTITUTION_DECREASE">
+		<supports>Gifted Decrease</supports>
+		<description>
+			<p>Your Constitution decreases by 2.</p>
+			<p><i>Source: Book of Ebon Tides, p. 32</i></p>
+		</description>
+		<rules>
+			<stat name="constitution" value="-2" />
+		</rules>
+	</element>
+
+	<element name="Intelligence +6" type="Racial Trait" source="Book of Ebon Tides" id="ID_BET_RACIAL_TRAIT_GIFTED_INTELLIGENCE_INCREASE">
+		<supports>Gifted Increase</supports>
+		<description>
+			<p>Your Intelligence increases by 6, to a maximum of 20.</p>
+			<p><i>Source: Book of Ebon Tides, p. 32</i></p>
+		</description>
+		<rules>
+			<stat name="intelligence" value="6" />
+		</rules>
+	</element>
+
+	<element name="Intelligence −2" type="Racial Trait" source="Book of Ebon Tides" id="ID_BET_RACIAL_TRAIT_GIFTED_INTELLIGENCE_DECREASE">
+		<supports>Gifted Decrease</supports>
+		<description>
+			<p>Your Intelligence decreases by 2.</p>
+			<p><i>Source: Book of Ebon Tides, p. 32</i></p>
+		</description>
+		<rules>
+			<stat name="intelligence" value="-2" />
+		</rules>
+	</element>
+
+	<element name="Wisdom +6" type="Racial Trait" source="Book of Ebon Tides" id="ID_BET_RACIAL_TRAIT_GIFTED_WISDOM_INCREASE">
+		<supports>Gifted Increase</supports>
+		<description>
+			<p>Your Wisdom increases by 6, to a maximum of 20.</p>
+			<p><i>Source: Book of Ebon Tides, p. 32</i></p>
+		</description>
+		<rules>
+			<stat name="wisdom" value="6" />
+		</rules>
+	</element>
+
+	<element name="Wisdom −2" type="Racial Trait" source="Book of Ebon Tides" id="ID_BET_RACIAL_TRAIT_GIFTED_WISDOM_DECREASE">
+		<supports>Gifted Decrease</supports>
+		<description>
+			<p>Your Wisdom decreases by 2.</p>
+			<p><i>Source: Book of Ebon Tides, p. 32</i></p>
+		</description>
+		<rules>
+			<stat name="wisdom" value="-2" />
+		</rules>
+	</element>
+
+	<element name="Charisma +6" type="Racial Trait" source="Book of Ebon Tides" id="ID_BET_RACIAL_TRAIT_GIFTED_CHARISMA_INCREASE">
+		<supports>Gifted Increase</supports>
+		<description>
+			<p>Your Charisma increases by 6, to a maximum of 20.</p>
+			<p><i>Source: Book of Ebon Tides, p. 32</i></p>
+		</description>
+		<rules>
+			<stat name="charisma" value="6" />
+		</rules>
+	</element>
+
+	<element name="Charisma −2" type="Racial Trait" source="Book of Ebon Tides" id="ID_BET_RACIAL_TRAIT_GIFTED_CHARISMA_DECREASE">
+		<supports>Gifted Decrease</supports>
+		<description>
+			<p>Your Charisma decreases by 2.</p>
+			<p><i>Source: Book of Ebon Tides, p. 32</i></p>
+		</description>
+		<rules>
+			<stat name="charisma" value="-2" />
+		</rules>
+	</element>
+</elements>

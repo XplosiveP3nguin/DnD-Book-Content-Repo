@@ -1,0 +1,3148 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Heritage Traits</name>
+		<description>Personal-use Aurora content for Grim Hollow: The Player’s Guide (2024 Rules). Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Animal Friend" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_ANIMAL_FRIEND">
+		<supports>Grim Hollow Trait, Grim Hollow Roleplaying Trait</supports>
+		<description>
+			<p>You have proficiency in Animal Handling.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 32</i></p>
+		</description>
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_ANIMALHANDLING" />
+			<stat name="heritage:twice" value="proficiency" bonus="base" />
+			<stat name="heritage:twice" value="proficiency" bonus="second" />
+		</rules>
+	</element>
+
+	<element name="Animal Ally (Animal Friend)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_ANIMAL_FRIEND_2">
+		<supports>Grim Hollow Trait, Grim Hollow Roleplaying Trait</supports>
+		<requirements>ID_GHPG24_RACIAL_TRAIT_ANIMAL_FRIEND</requirements>
+		<prerequisite>Animal Friend</prerequisite>
+		<description>
+			<p>Requires Animal Friend.</p>
+			<p class="indent">You can give yourself Advantage on a Animal Handling check. You can do this a number of times equal to twice your Proficiency Bonus per Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 32</i></p>
+		</description>
+		<sheet usage="{{heritage:twice}}/Long Rest">
+			<description>Advantage on a Animal Handling check. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Athlete’s Spirit" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_ATHLETES_SPIRIT">
+		<supports>Grim Hollow Trait, Grim Hollow Roleplaying Trait</supports>
+		<description>
+			<p>You have proficiency in Athletics.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 33</i></p>
+		</description>
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_ATHLETICS" />
+			<stat name="heritage:twice" value="proficiency" bonus="base" />
+			<stat name="heritage:twice" value="proficiency" bonus="second" />
+		</rules>
+	</element>
+
+	<element name="Athlete’s Resolve (Athlete’s Spirit)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_ATHLETES_SPIRIT_2">
+		<supports>Grim Hollow Trait, Grim Hollow Roleplaying Trait</supports>
+		<requirements>ID_GHPG24_RACIAL_TRAIT_ATHLETES_SPIRIT</requirements>
+		<prerequisite>Athlete’s Spirit</prerequisite>
+		<description>
+			<p>Requires Athlete’s Spirit.</p>
+			<p class="indent">You can give yourself Advantage on a Athletics check. You can do this a number of times equal to twice your Proficiency Bonus per Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 33</i></p>
+		</description>
+		<sheet usage="{{heritage:twice}}/Long Rest">
+			<description>Advantage on a Athletics check. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Born Healer" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_BORN_HEALER">
+		<supports>Grim Hollow Trait, Grim Hollow Roleplaying Trait</supports>
+		<description>
+			<p>You have proficiency in Medicine.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 33</i></p>
+		</description>
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_MEDICINE" />
+			<stat name="heritage:twice" value="proficiency" bonus="base" />
+			<stat name="heritage:twice" value="proficiency" bonus="second" />
+		</rules>
+	</element>
+
+	<element name="Combat Doctor (Born Healer)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_BORN_HEALER_2">
+		<supports>Grim Hollow Trait, Grim Hollow Roleplaying Trait</supports>
+		<requirements>ID_GHPG24_RACIAL_TRAIT_BORN_HEALER</requirements>
+		<prerequisite>Born Healer</prerequisite>
+		<description>
+			<p>Requires Born Healer.</p>
+			<p class="indent">You can give yourself Advantage on a Medicine check. You can do this a number of times equal to twice your Proficiency Bonus per Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 33</i></p>
+		</description>
+		<sheet usage="{{heritage:twice}}/Long Rest">
+			<description>Advantage on a Medicine check. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Commanding Insight" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_COMMANDING_INSIGHT">
+		<supports>Grim Hollow Trait, Grim Hollow Roleplaying Trait</supports>
+		<description>
+			<p>You have proficiency in Insight.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 35</i></p>
+		</description>
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_INSIGHT" />
+			<stat name="heritage:twice" value="proficiency" bonus="base" />
+			<stat name="heritage:twice" value="proficiency" bonus="second" />
+		</rules>
+	</element>
+
+	<element name="Exceptional Insight (Commanding Insight)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_COMMANDING_INSIGHT_2">
+		<supports>Grim Hollow Trait, Grim Hollow Roleplaying Trait</supports>
+		<requirements>ID_GHPG24_RACIAL_TRAIT_COMMANDING_INSIGHT</requirements>
+		<prerequisite>Commanding Insight</prerequisite>
+		<description>
+			<p>Requires Commanding Insight.</p>
+			<p class="indent">You can give yourself Advantage on a Insight check. You can do this a number of times equal to twice your Proficiency Bonus per Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 35</i></p>
+		</description>
+		<sheet usage="{{heritage:twice}}/Long Rest">
+			<description>Advantage on a Insight check. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Connection to Nature" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_CONNECTION_TO_NATURE">
+		<supports>Grim Hollow Trait, Grim Hollow Roleplaying Trait</supports>
+		<description>
+			<p>You have proficiency in Nature.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 35</i></p>
+		</description>
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_NATURE" />
+			<stat name="heritage:twice" value="proficiency" bonus="base" />
+			<stat name="heritage:twice" value="proficiency" bonus="second" />
+		</rules>
+	</element>
+
+	<element name="Bond with Nature (Connection to Nature)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_CONNECTION_TO_NATURE_2">
+		<supports>Grim Hollow Trait, Grim Hollow Roleplaying Trait</supports>
+		<requirements>ID_GHPG24_RACIAL_TRAIT_CONNECTION_TO_NATURE</requirements>
+		<prerequisite>Connection to Nature</prerequisite>
+		<description>
+			<p>Requires Connection to Nature.</p>
+			<p class="indent">You can give yourself Advantage on a Nature check. You can do this a number of times equal to twice your Proficiency Bonus per Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 35</i></p>
+		</description>
+		<sheet usage="{{heritage:twice}}/Long Rest">
+			<description>Advantage on a Nature check. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Eager Deceiver" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_EAGER_DECEIVER">
+		<supports>Grim Hollow Trait, Grim Hollow Roleplaying Trait</supports>
+		<description>
+			<p>You have proficiency in Deception.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 36</i></p>
+		</description>
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_DECEPTION" />
+			<stat name="heritage:twice" value="proficiency" bonus="base" />
+			<stat name="heritage:twice" value="proficiency" bonus="second" />
+		</rules>
+	</element>
+
+	<element name="Expert Deceiver (Eager Deceiver)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_EAGER_DECEIVER_2">
+		<supports>Grim Hollow Trait, Grim Hollow Roleplaying Trait</supports>
+		<requirements>ID_GHPG24_RACIAL_TRAIT_EAGER_DECEIVER</requirements>
+		<prerequisite>Eager Deceiver</prerequisite>
+		<description>
+			<p>Requires Eager Deceiver.</p>
+			<p class="indent">You can give yourself Advantage on a Deception check. You can do this a number of times equal to twice your Proficiency Bonus per Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 36</i></p>
+		</description>
+		<sheet usage="{{heritage:twice}}/Long Rest">
+			<description>Advantage on a Deception check. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Embrace the Past" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_EMBRACE_THE_PAST">
+		<supports>Grim Hollow Trait, Grim Hollow Roleplaying Trait</supports>
+		<description>
+			<p>You have proficiency in History.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 36</i></p>
+		</description>
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_HISTORY" />
+			<stat name="heritage:twice" value="proficiency" bonus="base" />
+			<stat name="heritage:twice" value="proficiency" bonus="second" />
+		</rules>
+	</element>
+
+	<element name="Deep Lore (Embrace the Past)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_EMBRACE_THE_PAST_2">
+		<supports>Grim Hollow Trait, Grim Hollow Roleplaying Trait</supports>
+		<requirements>ID_GHPG24_RACIAL_TRAIT_EMBRACE_THE_PAST</requirements>
+		<prerequisite>Embrace the Past</prerequisite>
+		<description>
+			<p>Requires Embrace the Past.</p>
+			<p class="indent">You can give yourself Advantage on a History check. You can do this a number of times equal to twice your Proficiency Bonus per Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 36</i></p>
+		</description>
+		<sheet usage="{{heritage:twice}}/Long Rest">
+			<description>Advantage on a History check. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Firm Influence" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_FIRM_INFLUENCE">
+		<supports>Grim Hollow Trait, Grim Hollow Roleplaying Trait</supports>
+		<description>
+			<p>You have proficiency in Intimidation.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 37</i></p>
+		</description>
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_INTIMIDATION" />
+			<stat name="heritage:twice" value="proficiency" bonus="base" />
+			<stat name="heritage:twice" value="proficiency" bonus="second" />
+		</rules>
+	</element>
+
+	<element name="Terrifying Influence (Firm Influence)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_FIRM_INFLUENCE_2">
+		<supports>Grim Hollow Trait, Grim Hollow Roleplaying Trait</supports>
+		<requirements>ID_GHPG24_RACIAL_TRAIT_FIRM_INFLUENCE</requirements>
+		<prerequisite>Firm Influence</prerequisite>
+		<description>
+			<p>Requires Firm Influence.</p>
+			<p class="indent">You can give yourself Advantage on a Intimidation check. You can do this a number of times equal to twice your Proficiency Bonus per Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 37</i></p>
+		</description>
+		<sheet usage="{{heritage:twice}}/Long Rest">
+			<description>Advantage on a Intimidation check. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Gifted Performer" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_GIFTED_PERFORMER">
+		<supports>Grim Hollow Trait, Grim Hollow Roleplaying Trait</supports>
+		<description>
+			<p>You have proficiency in Performance.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 38</i></p>
+		</description>
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_PERFORMANCE" />
+			<stat name="heritage:twice" value="proficiency" bonus="base" />
+			<stat name="heritage:twice" value="proficiency" bonus="second" />
+		</rules>
+	</element>
+
+	<element name="A Sight to Behold (Gifted Performer)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_GIFTED_PERFORMER_2">
+		<supports>Grim Hollow Trait, Grim Hollow Roleplaying Trait</supports>
+		<requirements>ID_GHPG24_RACIAL_TRAIT_GIFTED_PERFORMER</requirements>
+		<prerequisite>Gifted Performer</prerequisite>
+		<description>
+			<p>Requires Gifted Performer.</p>
+			<p class="indent">You can give yourself Advantage on a Performance check. You can do this a number of times equal to twice your Proficiency Bonus per Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 38</i></p>
+		</description>
+		<sheet usage="{{heritage:twice}}/Long Rest">
+			<description>Advantage on a Performance check. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Inborn Perception" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_INBORN_PERCEPTION">
+		<supports>Grim Hollow Trait, Grim Hollow Roleplaying Trait</supports>
+		<description>
+			<p>You have proficiency in Perception.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 38</i></p>
+		</description>
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_PERCEPTION" />
+			<stat name="heritage:twice" value="proficiency" bonus="base" />
+			<stat name="heritage:twice" value="proficiency" bonus="second" />
+		</rules>
+	</element>
+
+	<element name="Piercing Perception (Inborn Perception)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_INBORN_PERCEPTION_2">
+		<supports>Grim Hollow Trait, Grim Hollow Roleplaying Trait</supports>
+		<requirements>ID_GHPG24_RACIAL_TRAIT_INBORN_PERCEPTION</requirements>
+		<prerequisite>Inborn Perception</prerequisite>
+		<description>
+			<p>Requires Inborn Perception.</p>
+			<p class="indent">You can give yourself Advantage on a Perception check. You can do this a number of times equal to twice your Proficiency Bonus per Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 38</i></p>
+		</description>
+		<sheet usage="{{heritage:twice}}/Long Rest">
+			<description>Advantage on a Perception check. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Instinctive Stealth" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_INSTINCTIVE_STEALTH">
+		<supports>Grim Hollow Trait, Grim Hollow Roleplaying Trait</supports>
+		<description>
+			<p>You have proficiency in Stealth.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 38</i></p>
+		</description>
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_STEALTH" />
+			<stat name="heritage:twice" value="proficiency" bonus="base" />
+			<stat name="heritage:twice" value="proficiency" bonus="second" />
+		</rules>
+	</element>
+
+	<element name="Calculated Disappearance (Instinctive Stealth)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_INSTINCTIVE_STEALTH_2">
+		<supports>Grim Hollow Trait, Grim Hollow Roleplaying Trait</supports>
+		<requirements>ID_GHPG24_RACIAL_TRAIT_INSTINCTIVE_STEALTH</requirements>
+		<prerequisite>Instinctive Stealth</prerequisite>
+		<description>
+			<p>Requires Instinctive Stealth.</p>
+			<p class="indent">You can give yourself Advantage on a Stealth check. You can do this a number of times equal to twice your Proficiency Bonus per Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 38</i></p>
+		</description>
+		<sheet usage="{{heritage:twice}}/Long Rest">
+			<description>Advantage on a Stealth check. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Intuitive Acrobat" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_INTUITIVE_ACROBAT">
+		<supports>Grim Hollow Trait, Grim Hollow Roleplaying Trait</supports>
+		<description>
+			<p>You have proficiency in Acrobatics.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 39</i></p>
+		</description>
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_ACROBATICS" />
+			<stat name="heritage:twice" value="proficiency" bonus="base" />
+			<stat name="heritage:twice" value="proficiency" bonus="second" />
+		</rules>
+	</element>
+
+	<element name="Stunt Expert (Intuitive Acrobat)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_INTUITIVE_ACROBAT_2">
+		<supports>Grim Hollow Trait, Grim Hollow Roleplaying Trait</supports>
+		<requirements>ID_GHPG24_RACIAL_TRAIT_INTUITIVE_ACROBAT</requirements>
+		<prerequisite>Intuitive Acrobat</prerequisite>
+		<description>
+			<p>Requires Intuitive Acrobat.</p>
+			<p class="indent">You can give yourself Advantage on a Acrobatics check. You can do this a number of times equal to twice your Proficiency Bonus per Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 39</i></p>
+		</description>
+		<sheet usage="{{heritage:twice}}/Long Rest">
+			<description>Advantage on a Acrobatics check. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Keen Survivor" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_KEEN_SURVIVOR">
+		<supports>Grim Hollow Trait, Grim Hollow Roleplaying Trait</supports>
+		<description>
+			<p>You have proficiency in Survival.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 39</i></p>
+		</description>
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_SURVIVAL" />
+			<stat name="heritage:twice" value="proficiency" bonus="base" />
+			<stat name="heritage:twice" value="proficiency" bonus="second" />
+		</rules>
+	</element>
+
+	<element name="Determined Survivor (Keen Survivor)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_KEEN_SURVIVOR_2">
+		<supports>Grim Hollow Trait, Grim Hollow Roleplaying Trait</supports>
+		<requirements>ID_GHPG24_RACIAL_TRAIT_KEEN_SURVIVOR</requirements>
+		<prerequisite>Keen Survivor</prerequisite>
+		<description>
+			<p>Requires Keen Survivor.</p>
+			<p class="indent">You can give yourself Advantage on a Survival check. You can do this a number of times equal to twice your Proficiency Bonus per Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 39</i></p>
+		</description>
+		<sheet usage="{{heritage:twice}}/Long Rest">
+			<description>Advantage on a Survival check. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Magical Insight" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_MAGICAL_INSIGHT">
+		<supports>Grim Hollow Trait, Grim Hollow Roleplaying Trait</supports>
+		<description>
+			<p>You have proficiency in Arcana.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 39</i></p>
+		</description>
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_ARCANA" />
+			<stat name="heritage:twice" value="proficiency" bonus="base" />
+			<stat name="heritage:twice" value="proficiency" bonus="second" />
+		</rules>
+	</element>
+
+	<element name="Magical Historian (Magical Insight)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_MAGICAL_INSIGHT_2">
+		<supports>Grim Hollow Trait, Grim Hollow Roleplaying Trait</supports>
+		<requirements>ID_GHPG24_RACIAL_TRAIT_MAGICAL_INSIGHT</requirements>
+		<prerequisite>Magical Insight</prerequisite>
+		<description>
+			<p>Requires Magical Insight.</p>
+			<p class="indent">You can give yourself Advantage on a Arcana check. You can do this a number of times equal to twice your Proficiency Bonus per Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 39</i></p>
+		</description>
+		<sheet usage="{{heritage:twice}}/Long Rest">
+			<description>Advantage on a Arcana check. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Mindful Investigator" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_MINDFUL_INVESTIGATOR">
+		<supports>Grim Hollow Trait, Grim Hollow Roleplaying Trait</supports>
+		<description>
+			<p>You have proficiency in Investigation.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 41</i></p>
+		</description>
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_INVESTIGATION" />
+			<stat name="heritage:twice" value="proficiency" bonus="base" />
+			<stat name="heritage:twice" value="proficiency" bonus="second" />
+		</rules>
+	</element>
+
+	<element name="Thorough Sleuth (Mindful Investigator)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_MINDFUL_INVESTIGATOR_2">
+		<supports>Grim Hollow Trait, Grim Hollow Roleplaying Trait</supports>
+		<requirements>ID_GHPG24_RACIAL_TRAIT_MINDFUL_INVESTIGATOR</requirements>
+		<prerequisite>Mindful Investigator</prerequisite>
+		<description>
+			<p>Requires Mindful Investigator.</p>
+			<p class="indent">You can give yourself Advantage on a Investigation check. You can do this a number of times equal to twice your Proficiency Bonus per Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 41</i></p>
+		</description>
+		<sheet usage="{{heritage:twice}}/Long Rest">
+			<description>Advantage on a Investigation check. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Moved by Faith" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_MOVED_BY_FAITH">
+		<supports>Grim Hollow Trait, Grim Hollow Roleplaying Trait</supports>
+		<description>
+			<p>You have proficiency in Religion.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 41</i></p>
+		</description>
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_RELIGION" />
+			<stat name="heritage:twice" value="proficiency" bonus="base" />
+			<stat name="heritage:twice" value="proficiency" bonus="second" />
+		</rules>
+	</element>
+
+	<element name="Force of Faith (Moved by Faith)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_MOVED_BY_FAITH_2">
+		<supports>Grim Hollow Trait, Grim Hollow Roleplaying Trait</supports>
+		<requirements>ID_GHPG24_RACIAL_TRAIT_MOVED_BY_FAITH</requirements>
+		<prerequisite>Moved by Faith</prerequisite>
+		<description>
+			<p>Requires Moved by Faith.</p>
+			<p class="indent">You can give yourself Advantage on a Religion check. You can do this a number of times equal to twice your Proficiency Bonus per Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 41</i></p>
+		</description>
+		<sheet usage="{{heritage:twice}}/Long Rest">
+			<description>Advantage on a Religion check. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Nimble Moves" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_NIMBLE_MOVES">
+		<supports>Grim Hollow Trait, Grim Hollow Roleplaying Trait</supports>
+		<description>
+			<p>You have proficiency in Sleight of Hand.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 42</i></p>
+		</description>
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_SLEIGHTOFHAND" />
+			<stat name="heritage:twice" value="proficiency" bonus="base" />
+			<stat name="heritage:twice" value="proficiency" bonus="second" />
+		</rules>
+	</element>
+
+	<element name="Exquisite Legerdemain (Nimble Moves)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_NIMBLE_MOVES_2">
+		<supports>Grim Hollow Trait, Grim Hollow Roleplaying Trait</supports>
+		<requirements>ID_GHPG24_RACIAL_TRAIT_NIMBLE_MOVES</requirements>
+		<prerequisite>Nimble Moves</prerequisite>
+		<description>
+			<p>Requires Nimble Moves.</p>
+			<p class="indent">You can give yourself Advantage on a Sleight of Hand check. You can do this a number of times equal to twice your Proficiency Bonus per Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 42</i></p>
+		</description>
+		<sheet usage="{{heritage:twice}}/Long Rest">
+			<description>Advantage on a Sleight of Hand check. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Persuasive Knack" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_PERSUASIVE_KNACK">
+		<supports>Grim Hollow Trait, Grim Hollow Roleplaying Trait</supports>
+		<description>
+			<p>You have proficiency in Persuasion.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 43</i></p>
+		</description>
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_PERSUASION" />
+			<stat name="heritage:twice" value="proficiency" bonus="base" />
+			<stat name="heritage:twice" value="proficiency" bonus="second" />
+		</rules>
+	</element>
+
+	<element name="Tongue of Gold (Persuasive Knack)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_PERSUASIVE_KNACK_2">
+		<supports>Grim Hollow Trait, Grim Hollow Roleplaying Trait</supports>
+		<requirements>ID_GHPG24_RACIAL_TRAIT_PERSUASIVE_KNACK</requirements>
+		<prerequisite>Persuasive Knack</prerequisite>
+		<description>
+			<p>Requires Persuasive Knack.</p>
+			<p class="indent">You can give yourself Advantage on a Persuasion check. You can do this a number of times equal to twice your Proficiency Bonus per Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 43</i></p>
+		</description>
+		<sheet usage="{{heritage:twice}}/Long Rest">
+			<description>Advantage on a Persuasion check. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Amphibious" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_AMPHIBIOUS">
+		<supports>Grim Hollow Trait, Grim Hollow Exploration Trait</supports>
+		<description>
+			<p>You can breathe air and water.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 32</i></p>
+		</description>
+		<sheet>
+			<description>You can breathe air and water. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Water Born (Amphibious)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_AMPHIBIOUS_2">
+		<supports>Grim Hollow Trait, Grim Hollow Exploration Trait</supports>
+		<requirements>ID_GHPG24_RACIAL_TRAIT_AMPHIBIOUS</requirements>
+		<prerequisite>Amphibious</prerequisite>
+		<description>
+			<p>Requires Amphibious.</p>
+			<p class="indent">While submerged, you can have Advantage on an ability check or saving throw. You can do this a number of times equal to your Proficiency Bonus per Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 32</i></p>
+		</description>
+		<sheet usage="{{proficiency}}/Long Rest">
+			<description>While submerged, Advantage on an ability check or save. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Artifice Expertise" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_ARTIFICE_EXPERTISE">
+		<supports>Grim Hollow Trait, Grim Hollow Exploration Trait</supports>
+		<description>
+			<p>You have proficiency with Tinker’s Tools. With them and 10 GP of materials, you can spend 10 minutes making a palm-sized clockwork device:</p>
+			<ul><li><b><i>Smoker.</i></b> Smoke in a 5-foot Cube for 1 minute. Anything inside is Lightly Obscured.</li><li><b><i>Lighter.</i></b> A candle-sized flame that lights flammable objects.</li><li><b><i>Compass.</i></b> Points north, or a direction the GM picks on another plane.</li></ul>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 32</i></p>
+		</description>
+		<sheet>
+			<description>With Tinker’s Tools and 10 GP, make a smoker, lighter or compass in 10 minutes. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_TOOL_PROFICIENCY_TINKERS_TOOLS" />
+		</rules>
+	</element>
+
+	<element name="Expert Gadgeteer (Artifice Expertise)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_ARTIFICE_EXPERTISE_2">
+		<supports>Grim Hollow Trait, Grim Hollow Combat Trait</supports>
+		<requirements>ID_GHPG24_RACIAL_TRAIT_ARTIFICE_EXPERTISE</requirements>
+		<prerequisite>Artifice Expertise</prerequisite>
+		<description>
+			<p>Requires Artifice Expertise.</p>
+			<p class="indent">You make a device in 1 minute. You can also make up to three Distractors per Long Rest. As a Bonus Action, place or toss one into a space within 30 feet. A creature in that space must succeed on a DC 10 Intelligence save, or attacks against it have Advantage until the start of your next turn. A creature can use an action to destroy it.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 32</i></p>
+		</description>
+		<sheet action="Bonus Action" usage="3/Long Rest">
+			<description>Toss a Distractor within 30 ft.: DC 10 Int save, or attacks against the creature there have Advantage until your next turn. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Artificial Form" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_ARTIFICIAL_FORM">
+		<supports>Grim Hollow Trait, Grim Hollow Exploration Trait</supports>
+		<description>
+			<p>You are a Construct, but healing spells work on you and you can spend Hit Dice as normal. You don’t need to eat, drink, sleep, or breathe. You must still be inactive for 8 hours to gain the benefits of a Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 32</i></p>
+		</description>
+		<sheet>
+			<description>You are a Construct that can be healed as normal. You don’t eat, drink, sleep, or breathe. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Self-Repair (Artificial Form)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_ARTIFICIAL_FORM_2">
+		<supports>Grim Hollow Trait, Grim Hollow Exploration Trait</supports>
+		<requirements>ID_GHPG24_RACIAL_TRAIT_ARTIFICIAL_FORM</requirements>
+		<prerequisite>Artificial Form</prerequisite>
+		<description>
+			<p>Requires Artificial Form.</p>
+			<p class="indent">When <i>Mending</i> is cast on you, you can spend a Hit Die to regain that roll plus your Constitution modifier in Hit Points (minimum 1). You can do this a number of times equal to your Proficiency Bonus per Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 32</i></p>
+		</description>
+		<sheet usage="{{proficiency}}/Long Rest">
+			<description>When Mending is cast on you, spend a Hit Die to regain that + {{constitution:modifier}} HP. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Artisanal Focus" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_ARTISANAL_FOCUS">
+		<supports>Grim Hollow Trait, Grim Hollow Roleplaying Trait</supports>
+		<description>
+			<p>You have proficiency with one Artisan’s Tool.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 32</i></p>
+		</description>
+		<rules>
+			<select type="Proficiency" name="Artisanal Focus" supports="Artisan tools" />
+			<stat name="heritage:twice" value="proficiency" bonus="base" />
+			<stat name="heritage:twice" value="proficiency" bonus="second" />
+		</rules>
+	</element>
+
+	<element name="Artisanal Expertise (Artisanal Focus)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_ARTISANAL_FOCUS_2">
+		<supports>Grim Hollow Trait, Grim Hollow Roleplaying Trait</supports>
+		<requirements>ID_GHPG24_RACIAL_TRAIT_ARTISANAL_FOCUS</requirements>
+		<prerequisite>Artisanal Focus</prerequisite>
+		<description>
+			<p>Requires Artisanal Focus. You can take this more than once.</p>
+			<p class="indent">You gain proficiency with another Artisan’s Tool. You can also have Advantage on ability checks with the tools you chose. You can do this a number of times equal to twice your Proficiency Bonus per Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 32</i></p>
+		</description>
+		<sheet usage="{{heritage:twice}}/Long Rest">
+			<description>Advantage on a check with a tool chosen with Artisanal Focus. [GHPG24]</description>
+		</sheet>
+		<setters>
+			<set name="allow duplicate">true</set>
+		</setters>
+		<rules>
+			<select type="Proficiency" name="Artisanal Expertise" supports="Artisan tools" />
+		</rules>
+	</element>
+
+	<element name="Brave" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_BRAVE">
+		<supports>Grim Hollow Trait, Grim Hollow Combat Trait</supports>
+		<description>
+			<p>You have Advantage on saves to avoid being Frightened.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 33</i></p>
+		</description>
+		<sheet>
+			<description>Advantage on saves to avoid being Frightened. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Infectious Bravery (Brave)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_BRAVE_2">
+		<supports>Grim Hollow Trait, Grim Hollow Combat Trait</supports>
+		<requirements>ID_GHPG24_RACIAL_TRAIT_BRAVE</requirements>
+		<prerequisite>Brave</prerequisite>
+		<description>
+			<p>Requires Brave.</p>
+			<p class="indent">As a Reaction, you give an ally who can see or hear you Advantage on a save against being Frightened. You can do this a number of times equal to your Proficiency Bonus per Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 33</i></p>
+		</description>
+		<sheet action="Reaction" usage="{{proficiency}}/Long Rest">
+			<description>Give an ally who can see or hear you Advantage on a save against being Frightened. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Awakened Mind" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_AWAKENED_MIND">
+		<supports>Grim Hollow Trait, Grim Hollow Combat Trait</supports>
+		<description>
+			<p>You automatically succeed on saves against magical effects that would make you Incapacitated, Stunned, or Unconscious. This doesn’t help when you drop to 0 Hit Points.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 33</i></p>
+		</description>
+		<sheet>
+			<description>You automatically succeed on saves against magic that would make you Incapacitated, Stunned, or Unconscious. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Reawakened (Awakened Mind)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_AWAKENED_MIND_2">
+		<supports>Grim Hollow Trait, Grim Hollow Combat Trait</supports>
+		<requirements>ID_GHPG24_RACIAL_TRAIT_AWAKENED_MIND</requirements>
+		<prerequisite>Awakened Mind</prerequisite>
+		<description>
+			<p>Requires Awakened Mind.</p>
+			<p class="indent">You have Advantage on Intelligence, Wisdom, and Charisma saves.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 33</i></p>
+		</description>
+		<sheet>
+			<description>Advantage on Int, Wis, and Cha saves. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Awesome Critical" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_AWESOME_CRITICAL">
+		<supports>Grim Hollow Trait, Grim Hollow Combat Trait</supports>
+		<description>
+			<p>When you score a Critical Hit with a melee weapon or Unarmed Strike, you can roll one of its damage dice one more time and add it to the extra damage.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 33</i></p>
+		</description>
+		<sheet>
+			<description>On a melee weapon or Unarmed Strike Critical Hit, roll one more damage die. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Maximum Critical (Awesome Critical)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_AWESOME_CRITICAL_2">
+		<supports>Grim Hollow Trait, Grim Hollow Combat Trait</supports>
+		<requirements>ID_GHPG24_RACIAL_TRAIT_AWESOME_CRITICAL</requirements>
+		<prerequisite>Awesome Critical</prerequisite>
+		<description>
+			<p>Requires Awesome Critical.</p>
+			<p class="indent">When you use Awesome Critical, you can use the maximum of the weapon’s original damage dice and the extra die instead of rolling them. You can do this a number of times equal to your Proficiency Bonus per Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 33</i></p>
+		</description>
+		<sheet usage="{{proficiency}}/Long Rest">
+			<description>Use the maximum of the original dice and the Awesome Critical die. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Battlefield Control" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_BATTLEFIELD_CONTROL">
+		<supports>Grim Hollow Trait, Grim Hollow Combat Trait</supports>
+		<description>
+			<p>Creatures also provoke Opportunity Attacks from you when they move into your reach.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 33</i></p>
+		</description>
+		<sheet>
+			<description>Creatures also provoke Opportunity Attacks from you when they enter your reach. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Battlefield Dominance (Battlefield Control)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_BATTLEFIELD_CONTROL_2">
+		<supports>Grim Hollow Trait, Grim Hollow Combat Trait</supports>
+		<requirements>ID_GHPG24_RACIAL_TRAIT_BATTLEFIELD_CONTROL</requirements>
+		<prerequisite>Battlefield Control</prerequisite>
+		<description>
+			<p>Requires Battlefield Control.</p>
+			<p class="indent">You can have Advantage on an Opportunity Attack. You can do this a number of times equal to your Proficiency Bonus per Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 33</i></p>
+		</description>
+		<sheet usage="{{proficiency}}/Long Rest">
+			<description>Advantage on an Opportunity Attack. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Breath Weapon" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_BREATH_WEAPON">
+		<supports>Grim Hollow Trait, Grim Hollow Combat Trait</supports>
+		<description>
+			<p>Choose Acid, Cold, Fire, Lightning, Poison, or Thunder, and a 30-foot-long, 5-foot-wide Line or a 15-foot Cone. As a Magic action, you breathe. Each creature in the area makes a Dexterity save (DC 8 + your Constitution modifier + your Proficiency Bonus), taking 1d8 damage of that type on a failure or half as much on a success. The damage increases at character levels 5 (2d8), 11 (3d8), and 17 (4d8). You can do this a number of times equal to your Proficiency Bonus per Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 33</i></p>
+		</description>
+		<sheet action="Action" usage="{{proficiency}}/Long Rest">
+			<description level="1">Your chosen Line or Cone: DC {{breath weapon:dc}} Dex save, 1d8 damage of your chosen type, half on a success. [GHPG24]</description>
+			<description level="5">Your chosen Line or Cone: DC {{breath weapon:dc}} Dex save, 2d8 damage of your chosen type, half on a success. [GHPG24]</description>
+			<description level="11">Your chosen Line or Cone: DC {{breath weapon:dc}} Dex save, 3d8 damage of your chosen type, half on a success. [GHPG24]</description>
+			<description level="17">Your chosen Line or Cone: DC {{breath weapon:dc}} Dex save, 4d8 damage of your chosen type, half on a success. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<select type="List" name="Breath Weapon">
+				<item id="1">Acid, 30-foot Line (5 feet wide)</item>
+				<item id="2">Acid, 15-foot Cone</item>
+				<item id="3">Cold, 30-foot Line (5 feet wide)</item>
+				<item id="4">Cold, 15-foot Cone</item>
+				<item id="5">Fire, 30-foot Line (5 feet wide)</item>
+				<item id="6">Fire, 15-foot Cone</item>
+				<item id="7">Lightning, 30-foot Line (5 feet wide)</item>
+				<item id="8">Lightning, 15-foot Cone</item>
+				<item id="9">Poison, 30-foot Line (5 feet wide)</item>
+				<item id="10">Poison, 15-foot Cone</item>
+				<item id="11">Thunder, 30-foot Line (5 feet wide)</item>
+				<item id="12">Thunder, 15-foot Cone</item>
+			</select>
+			<stat name="breath weapon:dc" value="8" bonus="base" />
+			<stat name="breath weapon:dc" value="proficiency" bonus="proficiency" />
+			<stat name="breath weapon:dc" value="constitution:modifier" bonus="ability" />
+		</rules>
+	</element>
+
+	<element name="Potent Breath (Breath Weapon)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_BREATH_WEAPON_2">
+		<supports>Grim Hollow Trait, Grim Hollow Combat Trait</supports>
+		<requirements>ID_GHPG24_RACIAL_TRAIT_BREATH_WEAPON</requirements>
+		<prerequisite>Breath Weapon</prerequisite>
+		<description>
+			<p>Requires Breath Weapon. You can take this more than once.</p>
+			<p class="indent">You gain another Breath Weapon, with its own type, area, and uses. Once per Long Rest when you use a Breath Weapon, one target of your choice has Disadvantage on the save.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 33</i></p>
+		</description>
+		<sheet usage="{{proficiency}}/Long Rest">
+			<description>An extra Breath Weapon with its own uses. Once per Long Rest, give one target Disadvantage on the save. [GHPG24]</description>
+		</sheet>
+		<setters>
+			<set name="allow duplicate">true</set>
+		</setters>
+		<rules>
+			<select type="List" name="Breath Weapon (Potent Breath)">
+				<item id="1">Acid, 30-foot Line (5 feet wide)</item>
+				<item id="2">Acid, 15-foot Cone</item>
+				<item id="3">Cold, 30-foot Line (5 feet wide)</item>
+				<item id="4">Cold, 15-foot Cone</item>
+				<item id="5">Fire, 30-foot Line (5 feet wide)</item>
+				<item id="6">Fire, 15-foot Cone</item>
+				<item id="7">Lightning, 30-foot Line (5 feet wide)</item>
+				<item id="8">Lightning, 15-foot Cone</item>
+				<item id="9">Poison, 30-foot Line (5 feet wide)</item>
+				<item id="10">Poison, 15-foot Cone</item>
+				<item id="11">Thunder, 30-foot Line (5 feet wide)</item>
+				<item id="12">Thunder, 15-foot Cone</item>
+			</select>
+		</rules>
+	</element>
+
+	<element name="Burst of Speed" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_BURST_OF_SPEED">
+		<supports>Grim Hollow Trait, Grim Hollow Exploration Trait</supports>
+		<description>
+			<p>On your turn, you can increase your Speed by 30 feet until the end of the turn. You can do this a number of times equal to your Proficiency Bonus per Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 33</i></p>
+		</description>
+		<sheet usage="{{proficiency}}/Long Rest">
+			<description>+30 ft. Speed until the end of your turn. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Furious Speed (Burst of Speed)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_BURST_OF_SPEED_2">
+		<supports>Grim Hollow Trait, Grim Hollow Exploration Trait</supports>
+		<requirements>ID_GHPG24_RACIAL_TRAIT_BURST_OF_SPEED</requirements>
+		<prerequisite>Burst of Speed</prerequisite>
+		<description>
+			<p>Requires Burst of Speed.</p>
+			<p class="indent">On a turn when you use Burst of Speed, you don’t provoke Opportunity Attacks.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 33</i></p>
+		</description>
+		<sheet>
+			<description>You don’t provoke Opportunity Attacks on a turn when you use Burst of Speed. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Calculating Listener" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_CALCULATING_LISTENER">
+		<supports>Grim Hollow Trait, Grim Hollow Roleplaying Trait</supports>
+		<description>
+			<p>After talking with a nonhostile creature for at least 1 minute, you can make it attempt a Wisdom save (DC 8 + your Charisma modifier + your Proficiency Bonus). On a failure, it has the Charmed condition for 1 hour, and if the GM agrees, you learn something it knows about the topic. It is never aware of your attempt. You regain this when you finish a Short or Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 34</i></p>
+		</description>
+		<sheet usage="1/Short Rest">
+			<description>After 1 minute of talk, a nonhostile creature makes a DC {{calculating listener:dc}} Wis save or is Charmed for 1 hour. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<stat name="calculating listener:dc" value="8" bonus="base" />
+			<stat name="calculating listener:dc" value="proficiency" bonus="proficiency" />
+			<stat name="calculating listener:dc" value="charisma:modifier" bonus="ability" />
+		</rules>
+	</element>
+
+	<element name="Master Manipulator (Calculating Listener)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_CALCULATING_LISTENER_2">
+		<supports>Grim Hollow Trait, Grim Hollow Roleplaying Trait</supports>
+		<requirements>ID_GHPG24_RACIAL_TRAIT_CALCULATING_LISTENER</requirements>
+		<prerequisite>Calculating Listener</prerequisite>
+		<description>
+			<p>Requires Calculating Listener.</p>
+			<p class="indent">The creature has Disadvantage on the save, and is Charmed for 8 hours.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 34</i></p>
+		</description>
+		<sheet>
+			<description>Calculating Listener: Disadvantage on the save, and Charmed for 8 hours. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Charging Attack" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_CHARGING_ATTACK">
+		<supports>Grim Hollow Trait, Grim Hollow Combat Trait</supports>
+		<description>
+			<p>If you move at least 20 feet straight toward a target and then hit it with a melee weapon or Unarmed Strike on the same turn, you can attack it again with the same weapon as a Bonus Action.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 34</i></p>
+		</description>
+		<sheet action="Bonus Action">
+			<description>After moving 20+ ft. straight toward a target and hitting it in melee, attack it again with the same weapon. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Furious Charge (Charging Attack)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_CHARGING_ATTACK_2">
+		<supports>Grim Hollow Trait, Grim Hollow Combat Trait</supports>
+		<requirements>ID_GHPG24_RACIAL_TRAIT_CHARGING_ATTACK</requirements>
+		<prerequisite>Charging Attack</prerequisite>
+		<description>
+			<p>Requires Charging Attack.</p>
+			<p class="indent">When you use Charging Attack, your attacks after the movement have Advantage until the end of the turn. You can do this a number of times equal to your Proficiency Bonus per Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 34</i></p>
+		</description>
+		<sheet usage="{{proficiency}}/Long Rest">
+			<description>Advantage on your attacks after a Charging Attack movement until the end of the turn. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Centered" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_CENTERED">
+		<supports>Grim Hollow Trait, Grim Hollow Combat Trait</supports>
+		<description>
+			<p>As a Bonus Action, you give yourself Advantage on one attack roll or ability check before the start of your next turn. You can do this a number of times equal to your Proficiency Bonus per Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 34</i></p>
+		</description>
+		<sheet action="Bonus Action" usage="{{proficiency}}/Long Rest">
+			<description>Advantage on one attack roll or ability check before your next turn. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Centered Edge (Centered)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_CENTERED_2">
+		<supports>Grim Hollow Trait, Grim Hollow Combat Trait</supports>
+		<requirements>ID_GHPG24_RACIAL_TRAIT_CENTERED</requirements>
+		<prerequisite>Centered</prerequisite>
+		<description>
+			<p>Requires Centered.</p>
+			<p class="indent">When the roll made with Centered succeeds, a creature you choose within 30 feet has Advantage on its next attack roll or ability check before the start of your next turn.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 34</i></p>
+		</description>
+		<sheet>
+			<description>When a Centered roll succeeds, a creature within 30 ft. has Advantage on its next attack roll or check before your next turn. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Climber" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_CLIMBER">
+		<supports>Grim Hollow Trait, Grim Hollow Exploration Trait</supports>
+		<description>
+			<p>You have a Climb Speed equal to your Speed.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 34</i></p>
+		</description>
+		<rules>
+			<stat name="innate speed:climb" value="innate speed" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Wall Walker (Climber)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_CLIMBER_2">
+		<supports>Grim Hollow Trait, Grim Hollow Exploration Trait</supports>
+		<requirements>ID_GHPG24_RACIAL_TRAIT_CLIMBER</requirements>
+		<prerequisite>Climber</prerequisite>
+		<description>
+			<p>Requires Climber.</p>
+			<p class="indent">You can climb along vertical surfaces and ceilings with your hands free. While climbing, you can take the Dash action as a Bonus Action. You can do this a number of times equal to your Proficiency Bonus per Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 34</i></p>
+		</description>
+		<sheet action="Bonus Action" usage="{{proficiency}}/Long Rest">
+			<description>Dash while climbing. You can climb walls and ceilings with your hands free. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Darkvision" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_DARKVISION">
+		<supports>Grim Hollow Trait, Grim Hollow Exploration Trait</supports>
+		<description>
+			<p>You have Darkvision with a range of 60 feet.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 35</i></p>
+		</description>
+		<rules>
+			<grant type="Vision" id="ID_VISION_DARKVISION" />
+		</rules>
+	</element>
+
+	<element name="Improved Darkvision (Darkvision)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_DARKVISION_2">
+		<supports>Grim Hollow Trait, Grim Hollow Exploration Trait</supports>
+		<requirements>ID_GHPG24_RACIAL_TRAIT_DARKVISION</requirements>
+		<prerequisite>Darkvision</prerequisite>
+		<description>
+			<p>Requires Darkvision.</p>
+			<p class="indent">Your Darkvision’s range is 120 feet.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 35</i></p>
+		</description>
+		<rules>
+			<stat name="darkvision:range" value="120" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Divine Sangromancy" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_DIVINE_SANGROMANCY">
+		<supports>Grim Hollow Trait, Grim Hollow Combat Trait</supports>
+		<description>
+			<p>When an ally within 30 feet regains Hit Points, you can spend a Hit Die and add the roll to the amount.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 35</i></p>
+		</description>
+		<sheet>
+			<description>When an ally within 30 ft. regains HP, spend a Hit Die to add its roll. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Sangromancy Savant (Divine Sangromancy)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_DIVINE_SANGROMANCY_2">
+		<supports>Grim Hollow Trait, Grim Hollow Combat Trait</supports>
+		<requirements>ID_GHPG24_RACIAL_TRAIT_DIVINE_SANGROMANCY</requirements>
+		<prerequisite>Divine Sangromancy</prerequisite>
+		<description>
+			<p>Requires Divine Sangromancy.</p>
+			<p class="indent">When you use Divine Sangromancy, you also regain Hit Points equal to the roll.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 35</i></p>
+		</description>
+		<sheet>
+			<description>Divine Sangromancy also restores that many HP to you. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Crafter’s Eye" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_CRAFTERS_EYE">
+		<supports>Grim Hollow Trait, Grim Hollow Roleplaying Trait</supports>
+		<description>
+			<p>When you make a History check about an object and have proficiency with an Artisan’s Tool used to make it, you count as proficient in History and add double your Proficiency Bonus.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 35</i></p>
+		</description>
+		<sheet>
+			<description>History checks about objects made with your Artisan’s Tools add double your Proficiency Bonus. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Crafter’s Cunning (Crafter’s Eye)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_CRAFTERS_EYE_2">
+		<supports>Grim Hollow Trait, Grim Hollow Roleplaying Trait</supports>
+		<requirements>ID_GHPG24_RACIAL_TRAIT_CRAFTERS_EYE</requirements>
+		<prerequisite>Crafter’s Eye</prerequisite>
+		<description>
+			<p>Requires Crafter’s Eye.</p>
+			<p class="indent">You can have Advantage on a check made with Crafter’s Eye. You can do this a number of times equal to your Proficiency Bonus per Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 35</i></p>
+		</description>
+		<sheet usage="{{proficiency}}/Long Rest">
+			<description>Advantage on a History check with Crafter’s Eye. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Creature Cover" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_CREATURE_COVER">
+		<supports>Grim Hollow Trait, Grim Hollow Combat Trait</supports>
+		<description>
+			<p>You can take the Hide action when a creature larger than you gives you Half Cover.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 35</i></p>
+		</description>
+		<sheet>
+			<description>You can Hide with Half Cover from a creature larger than you. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Subtle Cover (Creature Cover)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_CREATURE_COVER_2">
+		<supports>Grim Hollow Trait, Grim Hollow Combat Trait</supports>
+		<requirements>ID_GHPG24_RACIAL_TRAIT_CREATURE_COVER</requirements>
+		<prerequisite>Creature Cover</prerequisite>
+		<description>
+			<p>Requires Creature Cover.</p>
+			<p class="indent">You can also take the Hide action when a creature of your size gives you Half Cover.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 35</i></p>
+		</description>
+		<sheet>
+			<description>You can also Hide with Half Cover from a creature your size. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Damage Resistance" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_DAMAGE_RESISTANCE">
+		<supports>Grim Hollow Trait, Grim Hollow Combat Trait</supports>
+		<description>
+			<p>You have Resistance to Acid, Cold, Fire, Lightning, Poison, or Thunder damage (your choice).</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 35</i></p>
+		</description>
+		<rules>
+			<select type="Condition" name="Damage Resistance (Heritage)" supports="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_ACID|ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_COLD|ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_FIRE|ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_LIGHTNING|ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_POISON|ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_THUNDER" />
+		</rules>
+	</element>
+
+	<element name="Damage Immunity (Damage Resistance)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_DAMAGE_RESISTANCE_2">
+		<supports>Grim Hollow Trait, Grim Hollow Combat Trait</supports>
+		<requirements>ID_GHPG24_RACIAL_TRAIT_DAMAGE_RESISTANCE</requirements>
+		<prerequisite>Damage Resistance</prerequisite>
+		<description>
+			<p>Requires Damage Resistance.</p>
+			<p class="indent">When you take damage of the type you chose, you can take a Reaction to have Immunity to it until the end of your next turn. You regain this when you finish a Short Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 35</i></p>
+		</description>
+		<sheet action="Reaction" usage="1/Short Rest">
+			<description>When you take damage of your Damage Resistance type, gain Immunity to it until the end of your next turn. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Draining Attack" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_DRAINING_ATTACK">
+		<supports>Grim Hollow Trait, Grim Hollow Combat Trait</supports>
+		<description>
+			<p>If you have the Natural Attack trait, a hit with your Unarmed Strike gives you Temporary Hit Points equal to the damage dealt.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 35</i></p>
+		</description>
+		<sheet>
+			<description>With Natural Attack: Unarmed Strike hits give you Temporary HP equal to the damage. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="To the Dregs (Draining Attack)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_DRAINING_ATTACK_2">
+		<supports>Grim Hollow Trait, Grim Hollow Combat Trait</supports>
+		<requirements>ID_GHPG24_RACIAL_TRAIT_DRAINING_ATTACK</requirements>
+		<prerequisite>Draining Attack</prerequisite>
+		<description>
+			<p>Requires Draining Attack.</p>
+			<p class="indent">When you use Draining Attack, the target’s Hit Point maximum also drops by the damage dealt. You can do this a number of times equal to your Proficiency Bonus per Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 35</i></p>
+		</description>
+		<sheet usage="{{proficiency}}/Long Rest">
+			<description>A Draining Attack also lowers the target’s HP maximum by the damage. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Dreamwalking" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_DREAMWALKING">
+		<supports>Grim Hollow Trait, Grim Hollow Roleplaying Trait</supports>
+		<description>
+			<p>You can have Advantage on an ability check to recall lore or knowledge. You can do this a number of times equal to your Proficiency Bonus per Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 35</i></p>
+		</description>
+		<sheet usage="{{proficiency}}/Long Rest">
+			<description>Advantage on a check to recall lore or knowledge. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Secret Dreams (Dreamwalking)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_DREAMWALKING_2">
+		<supports>Grim Hollow Trait, Grim Hollow Roleplaying Trait</supports>
+		<requirements>ID_GHPG24_RACIAL_TRAIT_DREAMWALKING</requirements>
+		<prerequisite>Dreamwalking</prerequisite>
+		<description>
+			<p>Requires Dreamwalking.</p>
+			<p class="indent">As a Search action, you focus on a creature you can see and make a DC 15 Wisdom (Insight) check. On a success, you learn one of its secrets, chosen by the GM. Creatures without a language give you vague images. You regain this when you finish a Short or Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 35</i></p>
+		</description>
+		<sheet action="Action" usage="1/Short Rest">
+			<description>Search: DC 15 Insight check to learn a secret of a creature you can see. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Driver" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_DRIVER">
+		<supports>Grim Hollow Trait, Grim Hollow Exploration Trait</supports>
+		<description>
+			<p>You have proficiency with Navigator’s Tools and Advantage on ability checks to drive a vehicle.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 36</i></p>
+		</description>
+		<sheet>
+			<description>Advantage on checks to drive a vehicle. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_TOOL_PROFICIENCY_NAVIGATORS_TOOLS" />
+		</rules>
+	</element>
+
+	<element name="Remarkable Driver (Driver)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_DRIVER_2">
+		<supports>Grim Hollow Trait, Grim Hollow Exploration Trait</supports>
+		<requirements>ID_GHPG24_RACIAL_TRAIT_DRIVER</requirements>
+		<prerequisite>Driver</prerequisite>
+		<description>
+			<p>Requires Driver.</p>
+			<p class="indent">Once per round, a check to drive a vehicle that takes an action doesn’t take one from you.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 36</i></p>
+		</description>
+		<sheet>
+			<description>Once per round, a driving check that takes an action doesn’t use yours. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Enemy in Motion" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_ENEMY_IN_MOTION">
+		<supports>Grim Hollow Trait, Grim Hollow Combat Trait</supports>
+		<description>
+			<p>When you attack a creature or make a save against its attack, spell, or ability, you can take a Reaction to have Advantage on the roll if the creature has moved since the end of your last turn. You can do this a number of times equal to your Proficiency Bonus per Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 36</i></p>
+		</description>
+		<sheet action="Reaction" usage="{{proficiency}}/Long Rest">
+			<description>Advantage on your attack against, or save caused by, a creature that moved since your last turn. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Moving Insight (Enemy in Motion)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_ENEMY_IN_MOTION_2">
+		<supports>Grim Hollow Trait, Grim Hollow Combat Trait</supports>
+		<requirements>ID_GHPG24_RACIAL_TRAIT_ENEMY_IN_MOTION</requirements>
+		<prerequisite>Enemy in Motion</prerequisite>
+		<description>
+			<p>Requires Enemy in Motion.</p>
+			<p class="indent">You can also use Enemy in Motion for an ally within 30 feet.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 36</i></p>
+		</description>
+		<sheet>
+			<description>Enemy in Motion also works for an ally within 30 ft. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Environmental Awareness" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_ENVIRONMENTAL_AWARENESS">
+		<supports>Grim Hollow Trait, Grim Hollow Exploration Trait</supports>
+		<description>
+			<p>Choose arctic, coastal, desert, forest, grassland, hill and mountain, swamp, subterranean, or underwater. There, you count as proficient in checks to assess structures or natural features, find food or water, or track, and add double your Proficiency Bonus.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 36</i></p>
+		</description>
+		<sheet>
+			<description>In your chosen environment, checks to assess structures or nature, forage, or track add double your Proficiency Bonus. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<select type="List" name="Environmental Awareness">
+				<item id="1">Arctic</item>
+				<item id="2">Coastal</item>
+				<item id="3">Desert</item>
+				<item id="4">Forest</item>
+				<item id="5">Grassland</item>
+				<item id="6">Hill and mountain</item>
+				<item id="7">Swamp</item>
+				<item id="8">Subterranean</item>
+				<item id="9">Underwater</item>
+			</select>
+		</rules>
+	</element>
+
+	<element name="Adaptive Awareness (Environmental Awareness)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_ENVIRONMENTAL_AWARENESS_2">
+		<supports>Grim Hollow Trait, Grim Hollow Exploration Trait</supports>
+		<requirements>ID_GHPG24_RACIAL_TRAIT_ENVIRONMENTAL_AWARENESS</requirements>
+		<prerequisite>Environmental Awareness</prerequisite>
+		<description>
+			<p>Requires Environmental Awareness. You can take this more than once.</p>
+			<p class="indent">Choose another environment. You can also have Advantage on a check made with Environmental Awareness. You can do this a number of times equal to your Proficiency Bonus per Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 36</i></p>
+		</description>
+		<sheet usage="{{proficiency}}/Long Rest">
+			<description>Advantage on an Environmental Awareness check. [GHPG24]</description>
+		</sheet>
+		<setters>
+			<set name="allow duplicate">true</set>
+		</setters>
+		<rules>
+			<select type="List" name="Adaptive Awareness">
+				<item id="1">Arctic</item>
+				<item id="2">Coastal</item>
+				<item id="3">Desert</item>
+				<item id="4">Forest</item>
+				<item id="5">Grassland</item>
+				<item id="6">Hill and mountain</item>
+				<item id="7">Swamp</item>
+				<item id="8">Subterranean</item>
+				<item id="9">Underwater</item>
+			</select>
+		</rules>
+	</element>
+
+	<element name="Ethereal Fade" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_ETHEREAL_FADE">
+		<supports>Grim Hollow Trait, Grim Hollow Exploration Trait</supports>
+		<description>
+			<p>As a Magic action, you enter the Ethereal Plane for 1 minute, or until you end it as a Bonus Action. You can’t affect the Material Plane or be affected by it, but you see it in gray, and move and hear as normal. You then reappear in the nearest unoccupied space to where you left. You regain this when you finish a Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 36</i></p>
+		</description>
+		<sheet action="Action" usage="1/Long Rest">
+			<description>Enter the Ethereal Plane for 1 minute (Bonus Action to end), then return nearest to where you left. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Ethereal Focus (Ethereal Fade)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_ETHEREAL_FADE_2">
+		<supports>Grim Hollow Trait, Grim Hollow Exploration Trait</supports>
+		<requirements>ID_GHPG24_RACIAL_TRAIT_ETHEREAL_FADE</requirements>
+		<prerequisite>Ethereal Fade</prerequisite>
+		<description>
+			<p>Requires Ethereal Fade.</p>
+			<p class="indent">You have Advantage on Wisdom checks made as part of a Search action.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 36</i></p>
+		</description>
+		<sheet>
+			<description>Advantage on Wisdom checks when you Search. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Even in Sleep" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_EVEN_IN_SLEEP">
+		<supports>Grim Hollow Trait, Grim Hollow Exploration Trait</supports>
+		<description>
+			<p>While asleep, you are aware of your surroundings and can make Perception checks as normal.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 36</i></p>
+		</description>
+		<sheet>
+			<description>You are aware of your surroundings while asleep. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Sleeping Ward (Even in Sleep)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_EVEN_IN_SLEEP_2">
+		<supports>Grim Hollow Trait, Grim Hollow Exploration Trait</supports>
+		<requirements>ID_GHPG24_RACIAL_TRAIT_EVEN_IN_SLEEP</requirements>
+		<prerequisite>Even in Sleep</prerequisite>
+		<description>
+			<p>Requires Even in Sleep.</p>
+			<p class="indent">While asleep, you detect any creature within 30 feet that intends you harm.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 36</i></p>
+		</description>
+		<sheet>
+			<description>While asleep, you sense creatures within 30 ft. that mean you harm. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Fade Away" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_FADE_AWAY">
+		<supports>Grim Hollow Trait, Grim Hollow Exploration Trait</supports>
+		<description>
+			<p>As a Bonus Action, you can take the Hide action without being obscured, behind cover, or out of sight. You are visible again at the start of your next turn unless you have moved somewhere you could normally hide. You can do this a number of times equal to your Proficiency Bonus per Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 36</i></p>
+		</description>
+		<sheet action="Bonus Action" usage="{{proficiency}}/Long Rest">
+			<description>Hide without cover or obscurement. You reappear at the start of your next turn unless you could Hide where you are. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Long Fade (Fade Away)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_FADE_AWAY_2">
+		<supports>Grim Hollow Trait, Grim Hollow Exploration Trait</supports>
+		<requirements>ID_GHPG24_RACIAL_TRAIT_FADE_AWAY</requirements>
+		<prerequisite>Fade Away</prerequisite>
+		<description>
+			<p>Requires Fade Away.</p>
+			<p class="indent">You have Advantage on the check, and reappear at the end of your next turn instead.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 36</i></p>
+		</description>
+		<sheet>
+			<description>Fade Away: Advantage on the check, and it lasts until the end of your next turn. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="First Strike" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_FIRST_STRIKE">
+		<supports>Grim Hollow Trait, Grim Hollow Combat Trait</supports>
+		<description>
+			<p>When you hit a creature that hasn’t taken a turn in the combat yet, the attack deals an extra 2d6 damage. You can do this a number of times equal to your Proficiency Bonus per Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 37</i></p>
+		</description>
+		<sheet usage="{{proficiency}}/Long Rest">
+			<description>+2d6 damage when you hit a creature that hasn’t taken a turn yet. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Strong Strike (First Strike)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_FIRST_STRIKE_2">
+		<supports>Grim Hollow Trait, Grim Hollow Combat Trait</supports>
+		<requirements>ID_GHPG24_RACIAL_TRAIT_FIRST_STRIKE</requirements>
+		<prerequisite>First Strike</prerequisite>
+		<description>
+			<p>Requires First Strike.</p>
+			<p class="indent">You can use the maximum of the First Strike dice instead of rolling. You regain this when you finish a Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 37</i></p>
+		</description>
+		<sheet usage="1/Long Rest">
+			<description>Use the maximum (12) for First Strike. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Fleet of Foot" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_FLEET_OF_FOOT">
+		<supports>Grim Hollow Trait, Grim Hollow Exploration Trait</supports>
+		<description>
+			<p>Your Speed increases by 5 feet.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 37</i></p>
+		</description>
+		<rules>
+			<stat name="innate speed:misc" value="5" />
+		</rules>
+	</element>
+
+	<element name="Shared Fleetness (Fleet of Foot)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_FLEET_OF_FOOT_2">
+		<supports>Grim Hollow Trait, Grim Hollow Exploration Trait</supports>
+		<requirements>ID_GHPG24_RACIAL_TRAIT_FLEET_OF_FOOT</requirements>
+		<prerequisite>Fleet of Foot</prerequisite>
+		<description>
+			<p>Requires Fleet of Foot.</p>
+			<p class="indent">Your Speed increases by another 5 feet. As a Bonus Action, any number of creatures you choose within 30 feet gain 10 feet of Speed for 1 minute. You regain this when you finish a Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 37</i></p>
+		</description>
+		<sheet action="Bonus Action" usage="1/Long Rest">
+			<description>Creatures you choose within 30 ft. gain +10 ft. Speed for 1 minute. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<stat name="innate speed:misc" value="5" />
+		</rules>
+	</element>
+
+	<element name="Focused Mind" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_FOCUSED_MIND">
+		<supports>Grim Hollow Trait, Grim Hollow Combat Trait</supports>
+		<description>
+			<p>You have Advantage on saves against being Charmed.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 37</i></p>
+		</description>
+		<sheet>
+			<description>Advantage on saves against being Charmed. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Immutable Mind (Focused Mind)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_FOCUSED_MIND_2">
+		<supports>Grim Hollow Trait, Grim Hollow Combat Trait</supports>
+		<requirements>ID_GHPG24_RACIAL_TRAIT_FOCUSED_MIND</requirements>
+		<prerequisite>Focused Mind</prerequisite>
+		<description>
+			<p>Requires Focused Mind.</p>
+			<p class="indent">When you fail a save against being Charmed, you can take a Reaction to succeed instead. You regain this when you finish a Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 37</i></p>
+		</description>
+		<sheet action="Reaction" usage="1/Long Rest">
+			<description>Succeed on a failed save against being Charmed. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Focused Reserves" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_FOCUSED_RESERVES">
+		<supports>Grim Hollow Trait, Grim Hollow Combat Trait</supports>
+		<description>
+			<p>When you take damage, you can take a Reaction to roll a number of d6s equal to your Proficiency Bonus and gain that many Temporary Hit Points. You can do this a number of times equal to your Proficiency Bonus per Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 37</i></p>
+		</description>
+		<sheet action="Reaction" usage="{{proficiency}}/Long Rest">
+			<description>When you take damage, gain {{proficiency}}d6 Temporary HP. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Focused Edge (Focused Reserves)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_FOCUSED_RESERVES_2">
+		<supports>Grim Hollow Trait, Grim Hollow Combat Trait</supports>
+		<requirements>ID_GHPG24_RACIAL_TRAIT_FOCUSED_RESERVES</requirements>
+		<prerequisite>Focused Reserves</prerequisite>
+		<description>
+			<p>Requires Focused Reserves.</p>
+			<p class="indent">You can reroll 1s and 2s on Focused Reserves, and must use the new rolls.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 37</i></p>
+		</description>
+		<sheet>
+			<description>Reroll 1s and 2s on Focused Reserves. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Helping Hand" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_HELPING_HAND">
+		<supports>Grim Hollow Trait, Grim Hollow Exploration Trait</supports>
+		<description>
+			<p>You can take the Help action as a Bonus Action to assist an ally’s ability check.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 38</i></p>
+		</description>
+		<sheet action="Bonus Action">
+			<description>Help an ally with an ability check. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Helpful Tactics (Helping Hand)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_HELPING_HAND_2">
+		<supports>Grim Hollow Trait, Grim Hollow Combat Trait</supports>
+		<requirements>ID_GHPG24_RACIAL_TRAIT_HELPING_HAND</requirements>
+		<prerequisite>Helping Hand</prerequisite>
+		<description>
+			<p>Requires Helping Hand.</p>
+			<p class="indent">Helping Hand can also assist an ally’s attack roll. You can do this a number of times equal to your Proficiency Bonus per Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 38</i></p>
+		</description>
+		<sheet action="Bonus Action" usage="{{proficiency}}/Long Rest">
+			<description>Help an ally with an attack roll. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Hold Breath" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_HOLD_BREATH">
+		<supports>Grim Hollow Trait, Grim Hollow Exploration Trait</supports>
+		<description>
+			<p>You can hold your breath for up to 1 hour.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 38</i></p>
+		</description>
+		<sheet>
+			<description>Hold your breath for 1 hour. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Endless Breath (Hold Breath)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_HOLD_BREATH_2">
+		<supports>Grim Hollow Trait, Grim Hollow Exploration Trait</supports>
+		<requirements>ID_GHPG24_RACIAL_TRAIT_HOLD_BREATH</requirements>
+		<prerequisite>Hold Breath</prerequisite>
+		<description>
+			<p>Requires Hold Breath.</p>
+			<p class="indent">You can hold your breath for up to 8 hours.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 38</i></p>
+		</description>
+		<sheet>
+			<description>Hold your breath for 8 hours. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Hunter’s Instinct" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_HUNTERS_INSTINCT">
+		<supports>Grim Hollow Trait, Grim Hollow Combat Trait</supports>
+		<description>
+			<p>When you finish a Long Rest, you gain a number of d8s equal to your Proficiency Bonus. When you attack with a weapon or Unarmed Strike, you can add one to the attack roll, after the d20 but before you know the outcome, or to the damage roll.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 38</i></p>
+		</description>
+		<sheet usage="{{proficiency}}/Long Rest">
+			<description>Add 1d8 to a weapon or Unarmed Strike attack roll (after the d20) or damage roll. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Relentless Instinct (Hunter’s Instinct)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_HUNTERS_INSTINCT_2">
+		<supports>Grim Hollow Trait, Grim Hollow Combat Trait</supports>
+		<requirements>ID_GHPG24_RACIAL_TRAIT_HUNTERS_INSTINCT</requirements>
+		<prerequisite>Hunter’s Instinct</prerequisite>
+		<description>
+			<p>Requires Hunter’s Instinct.</p>
+			<p class="indent">If you add the d8 to an attack roll and still miss, you keep the d8.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 38</i></p>
+		</description>
+		<sheet>
+			<description>You keep a Hunter’s Instinct die if the attack misses. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Impromptu Artisan" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_IMPROMPTU_ARTISAN">
+		<supports>Grim Hollow Trait, Grim Hollow Roleplaying Trait</supports>
+		<description>
+			<p>With Artisan’s Tools you are proficient with, suitable raw materials, and any needed equipment, you can craft one nonmagical item worth 10 GP or less during a Short Rest, such as gear, a weapon, a Shield, or a simple device the GM approves. It can’t be sold unless the GM allows it.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 38</i></p>
+		</description>
+		<sheet>
+			<description>With your Artisan’s Tools and materials, craft a nonmagical item worth 10 GP or less during a Short Rest. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Master Artisan (Impromptu Artisan)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_IMPROMPTU_ARTISAN_2">
+		<supports>Grim Hollow Trait, Grim Hollow Roleplaying Trait</supports>
+		<requirements>ID_GHPG24_RACIAL_TRAIT_IMPROMPTU_ARTISAN</requirements>
+		<prerequisite>Impromptu Artisan</prerequisite>
+		<description>
+			<p>Requires Impromptu Artisan.</p>
+			<p class="indent">You can use Impromptu Artisan during a Long Rest to craft a nonmagical item worth 50 GP or less.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 38</i></p>
+		</description>
+		<sheet>
+			<description>Craft a nonmagical item worth 50 GP or less during a Long Rest. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Improviser" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_IMPROVISER">
+		<supports>Grim Hollow Trait, Grim Hollow Roleplaying Trait</supports>
+		<description>
+			<p>As a Bonus Action, you gain proficiency in a skill or with a tool for 1 hour. You regain this when you finish a Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 38</i></p>
+		</description>
+		<sheet action="Bonus Action" usage="1/Long Rest">
+			<description>Gain proficiency in a skill or with a tool for 1 hour. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Expert Improviser (Improviser)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_IMPROVISER_2">
+		<supports>Grim Hollow Trait, Grim Hollow Roleplaying Trait</supports>
+		<requirements>ID_GHPG24_RACIAL_TRAIT_IMPROVISER</requirements>
+		<prerequisite>Improviser</prerequisite>
+		<description>
+			<p>Requires Improviser.</p>
+			<p class="indent">You can have Advantage on a check with the skill or tool you chose. You can do this a number of times equal to your Proficiency Bonus per Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 38</i></p>
+		</description>
+		<sheet usage="{{proficiency}}/Long Rest">
+			<description>Advantage on a check with your Improviser skill or tool. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Instrumentalist" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_INSTRUMENTALIST">
+		<supports>Grim Hollow Trait, Grim Hollow Roleplaying Trait</supports>
+		<description>
+			<p>You have proficiency with two instruments.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 38</i></p>
+		</description>
+		<rules>
+			<select type="Proficiency" name="Instrumentalist" supports="Musical Instrument" number="2" />
+			<stat name="heritage:twice" value="proficiency" bonus="base" />
+			<stat name="heritage:twice" value="proficiency" bonus="second" />
+		</rules>
+	</element>
+
+	<element name="Virtuoso (Instrumentalist)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_INSTRUMENTALIST_2">
+		<supports>Grim Hollow Trait, Grim Hollow Roleplaying Trait</supports>
+		<requirements>ID_GHPG24_RACIAL_TRAIT_INSTRUMENTALIST</requirements>
+		<prerequisite>Instrumentalist</prerequisite>
+		<description>
+			<p>Requires Instrumentalist. You can take this more than once.</p>
+			<p class="indent">You gain proficiency with two more instruments. You can also have Advantage on a check with any instrument. You can do this a number of times equal to twice your Proficiency Bonus per Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 38</i></p>
+		</description>
+		<sheet usage="{{heritage:twice}}/Long Rest">
+			<description>Advantage on a check with an instrument. [GHPG24]</description>
+		</sheet>
+		<setters>
+			<set name="allow duplicate">true</set>
+		</setters>
+		<rules>
+			<select type="Proficiency" name="Virtuoso" supports="Musical Instrument" number="2" />
+		</rules>
+	</element>
+
+	<element name="Intrinsic Orientation" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_INTRINSIC_ORIENTATION">
+		<supports>Grim Hollow Trait, Grim Hollow Exploration Trait</supports>
+		<description>
+			<p>You always know which way is north, or a direction the GM picks on another plane. You have Advantage on ability checks to avoid getting lost, navigate, or track.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 39</i></p>
+		</description>
+		<sheet>
+			<description>You know which way is north. Advantage on checks to avoid getting lost, navigate, or track. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Expert Orientation (Intrinsic Orientation)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_INTRINSIC_ORIENTATION_2">
+		<supports>Grim Hollow Trait, Grim Hollow Exploration Trait</supports>
+		<requirements>ID_GHPG24_RACIAL_TRAIT_INTRINSIC_ORIENTATION</requirements>
+		<prerequisite>Intrinsic Orientation</prerequisite>
+		<description>
+			<p>Requires Intrinsic Orientation.</p>
+			<p class="indent">When you fail a check to avoid getting lost, navigate, or track, you can succeed instead. You regain this when you finish a Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 39</i></p>
+		</description>
+		<sheet usage="1/Long Rest">
+			<description>Succeed on a failed check to avoid getting lost, navigate, or track. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Inured to the Elements" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_INURED_TO_THE_ELEMENTS">
+		<supports>Grim Hollow Trait, Grim Hollow Exploration Trait</supports>
+		<description>
+			<p>You have Advantage on Constitution saves against extreme cold or heat.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 39</i></p>
+		</description>
+		<sheet>
+			<description>Advantage on Con saves against extreme cold or heat. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Immune to the Elements (Inured to the Elements)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_INURED_TO_THE_ELEMENTS_2">
+		<supports>Grim Hollow Trait, Grim Hollow Exploration Trait</supports>
+		<requirements>ID_GHPG24_RACIAL_TRAIT_INURED_TO_THE_ELEMENTS</requirements>
+		<prerequisite>Inured to the Elements</prerequisite>
+		<description>
+			<p>Requires Inured to the Elements.</p>
+			<p class="indent">You automatically succeed on those saves.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 39</i></p>
+		</description>
+		<sheet>
+			<description>You automatically succeed on Con saves against extreme cold or heat. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Irrepressible Sight" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_IRREPRESSIBLE_SIGHT">
+		<supports>Grim Hollow Trait, Grim Hollow Exploration Trait</supports>
+		<description>
+			<p>You have Advantage on saves against being Blinded.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 39</i></p>
+		</description>
+		<sheet>
+			<description>Advantage on saves against being Blinded. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Resolute Sight (Irrepressible Sight)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_IRREPRESSIBLE_SIGHT_2">
+		<supports>Grim Hollow Trait, Grim Hollow Exploration Trait</supports>
+		<requirements>ID_GHPG24_RACIAL_TRAIT_IRREPRESSIBLE_SIGHT</requirements>
+		<prerequisite>Irrepressible Sight</prerequisite>
+		<description>
+			<p>Requires Irrepressible Sight.</p>
+			<p class="indent">When you fail a save against being Blinded, you can take a Reaction to succeed instead. You regain this when you finish a Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 39</i></p>
+		</description>
+		<sheet action="Reaction" usage="1/Long Rest">
+			<description>Succeed on a failed save against being Blinded. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Larger Target" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_LARGER_TARGET">
+		<supports>Grim Hollow Trait, Grim Hollow Combat Trait</supports>
+		<description>
+			<p>When you hit a creature one size larger than you, you can deal extra damage equal to your Proficiency Bonus. You can do this a number of times equal to twice your Proficiency Bonus per Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 39</i></p>
+		</description>
+		<sheet usage="{{heritage:twice}}/Long Rest">
+			<description>+{{proficiency}} damage when you hit a creature one size larger. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<stat name="heritage:twice" value="proficiency" bonus="base" />
+			<stat name="heritage:twice" value="proficiency" bonus="second" />
+		</rules>
+	</element>
+
+	<element name="Even Larger (Larger Target)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_LARGER_TARGET_2">
+		<supports>Grim Hollow Trait, Grim Hollow Combat Trait</supports>
+		<requirements>ID_GHPG24_RACIAL_TRAIT_LARGER_TARGET</requirements>
+		<prerequisite>Larger Target</prerequisite>
+		<description>
+			<p>Requires Larger Target.</p>
+			<p class="indent">Larger Target works on a creature of any larger size.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 39</i></p>
+		</description>
+		<sheet>
+			<description>Larger Target works on any larger creature. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Light Armor Training" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_LIGHT_ARMOR_TRAINING">
+		<supports>Grim Hollow Trait, Grim Hollow Combat Trait</supports>
+		<description>
+			<p>You have training with Light armor.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 39</i></p>
+		</description>
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_ARMOR_PROFICIENCY_LIGHT_ARMOR" />
+		</rules>
+	</element>
+
+	<element name="Light Armor Expertise (Light Armor Training)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_LIGHT_ARMOR_TRAINING_2">
+		<supports>Grim Hollow Trait, Grim Hollow Combat Trait</supports>
+		<requirements>ID_GHPG24_RACIAL_TRAIT_LIGHT_ARMOR_TRAINING</requirements>
+		<prerequisite>Light Armor Training</prerequisite>
+		<description>
+			<p>Requires Light Armor Training.</p>
+			<p class="indent">Your AC increases by 1 while wearing Light armor.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 39</i></p>
+		</description>
+		<rules>
+			<stat name="ac:misc" value="1" equipped="[armor:light]" />
+		</rules>
+	</element>
+
+	<element name="Lucky" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_LUCKY">
+		<supports>Grim Hollow Trait, Grim Hollow Combat Trait</supports>
+		<description>
+			<p>When you roll a 1 on a D20 Test, you can reroll the die and must use the new roll. You can do this a number of times equal to your Proficiency Bonus per Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 39</i></p>
+		</description>
+		<sheet usage="{{proficiency}}/Long Rest">
+			<description>Reroll a 1 on a D20 Test. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Master of Fortune (Lucky)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_LUCKY_2">
+		<supports>Grim Hollow Trait, Grim Hollow Combat Trait</supports>
+		<requirements>ID_GHPG24_RACIAL_TRAIT_LUCKY</requirements>
+		<prerequisite>Lucky</prerequisite>
+		<description>
+			<p>Requires Lucky.</p>
+			<p class="indent">You have Advantage on the reroll.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 39</i></p>
+		</description>
+		<sheet>
+			<description>Advantage on a Lucky reroll. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Magical Fortification" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_MAGICAL_FORTIFICATION">
+		<supports>Grim Hollow Trait, Grim Hollow Combat Trait</supports>
+		<description>
+			<p>Choose an ability. You have Advantage on saves with it against spells and other magical effects.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 39</i></p>
+		</description>
+		<sheet>
+			<description>Advantage on saves with your chosen ability against spells and magical effects. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<select type="List" name="Magical Fortification">
+				<item id="1">Strength</item>
+				<item id="2">Dexterity</item>
+				<item id="3">Constitution</item>
+				<item id="4">Intelligence</item>
+				<item id="5">Wisdom</item>
+				<item id="6">Charisma</item>
+			</select>
+		</rules>
+	</element>
+
+	<element name="Extended Fortification (Magical Fortification)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_MAGICAL_FORTIFICATION_2">
+		<supports>Grim Hollow Trait, Grim Hollow Combat Trait</supports>
+		<requirements>ID_GHPG24_RACIAL_TRAIT_MAGICAL_FORTIFICATION</requirements>
+		<prerequisite>Magical Fortification</prerequisite>
+		<description>
+			<p>Requires Magical Fortification. You can take this more than once.</p>
+			<p class="indent">Choose another ability. Once per Long Rest, when you fail a save against magic that you aren’t proficient in, you can take a Reaction to reroll it.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 39</i></p>
+		</description>
+		<sheet action="Reaction" usage="1/Long Rest">
+			<description>Reroll a failed save against magic that you aren’t proficient in. [GHPG24]</description>
+		</sheet>
+		<setters>
+			<set name="allow duplicate">true</set>
+		</setters>
+		<rules>
+			<select type="List" name="Extended Fortification">
+				<item id="1">Strength</item>
+				<item id="2">Dexterity</item>
+				<item id="3">Constitution</item>
+				<item id="4">Intelligence</item>
+				<item id="5">Wisdom</item>
+				<item id="6">Charisma</item>
+			</select>
+		</rules>
+	</element>
+
+	<element name="Magical Savvy" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_MAGICAL_SAVVY">
+		<supports>Grim Hollow Trait, Grim Hollow Roleplaying Trait</supports>
+		<description>
+			<p>You learn one cantrip from any spell list. Your spellcasting ability for it is Intelligence (Wizard), Wisdom (Cleric, Druid), or Charisma (Bard, Sorcerer, Warlock). Choose one if it is on several lists.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 40</i></p>
+		</description>
+		<rules>
+			<select type="Racial Trait" name="Magical Savvy List" supports="Grim Hollow Savvy Cantrip" />
+		</rules>
+	</element>
+
+	<element name="Magical Savant (Magical Savvy)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_MAGICAL_SAVVY_2">
+		<supports>Grim Hollow Trait, Grim Hollow Roleplaying Trait</supports>
+		<requirements>ID_GHPG24_RACIAL_TRAIT_MAGICAL_SAVVY</requirements>
+		<prerequisite>Magical Savvy</prerequisite>
+		<description>
+			<p>Requires Magical Savvy. You can take this more than once.</p>
+			<p class="indent">You learn another cantrip, or a level 1 spell from the same list as a cantrip you chose. You can cast the level 1 spell once per Long Rest without a spell slot. If you have levels in that class, you always have it prepared.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 40</i></p>
+		</description>
+		<setters>
+			<set name="allow duplicate">true</set>
+		</setters>
+		<rules>
+			<select type="Racial Trait" name="Magical Savant" supports="Grim Hollow Savvy" />
+		</rules>
+	</element>
+
+	<element name="Wizard Cantrip" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_SAVVY_WIZARD_CANTRIP">
+		<supports>Grim Hollow Savvy Cantrip, Grim Hollow Savvy</supports>
+		<compendium display="false" />
+		<description>
+			<p>One Wizard cantrip. Intelligence is your spellcasting ability for it.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 40</i></p>
+		</description>
+		<setters>
+			<set name="allow duplicate">true</set>
+		</setters>
+		<rules>
+			<select type="Spell" name="Wizard Cantrip (Heritage)" supports="Wizard,0" />
+		</rules>
+	</element>
+
+	<element name="Wizard Level 1 Spell" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_SAVVY_WIZARD_SPELL">
+		<supports>Grim Hollow Savvy</supports>
+		<requirements>ID_GHPG24_RACIAL_TRAIT_SAVVY_WIZARD_CANTRIP</requirements>
+		<compendium display="false" />
+		<description>
+			<p>One level 1 Wizard spell, if you already have a Wizard cantrip from Magical Savvy. Cast it once per Long Rest without a spell slot. Intelligence is your spellcasting ability for it.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 40</i></p>
+		</description>
+		<sheet usage="1/Long Rest">
+			<description>Cast your level 1 Wizard spell from Magical Savant without a slot. [GHPG24]</description>
+		</sheet>
+		<setters>
+			<set name="allow duplicate">true</set>
+		</setters>
+		<rules>
+			<select type="Spell" name="Wizard Spell (Heritage)" supports="Wizard,1" />
+		</rules>
+	</element>
+
+	<element name="Cleric Cantrip" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_SAVVY_CLERIC_CANTRIP">
+		<supports>Grim Hollow Savvy Cantrip, Grim Hollow Savvy</supports>
+		<compendium display="false" />
+		<description>
+			<p>One Cleric cantrip. Wisdom is your spellcasting ability for it.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 40</i></p>
+		</description>
+		<setters>
+			<set name="allow duplicate">true</set>
+		</setters>
+		<rules>
+			<select type="Spell" name="Cleric Cantrip (Heritage)" supports="Cleric,0" />
+		</rules>
+	</element>
+
+	<element name="Cleric Level 1 Spell" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_SAVVY_CLERIC_SPELL">
+		<supports>Grim Hollow Savvy</supports>
+		<requirements>ID_GHPG24_RACIAL_TRAIT_SAVVY_CLERIC_CANTRIP</requirements>
+		<compendium display="false" />
+		<description>
+			<p>One level 1 Cleric spell, if you already have a Cleric cantrip from Magical Savvy. Cast it once per Long Rest without a spell slot. Wisdom is your spellcasting ability for it.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 40</i></p>
+		</description>
+		<sheet usage="1/Long Rest">
+			<description>Cast your level 1 Cleric spell from Magical Savant without a slot. [GHPG24]</description>
+		</sheet>
+		<setters>
+			<set name="allow duplicate">true</set>
+		</setters>
+		<rules>
+			<select type="Spell" name="Cleric Spell (Heritage)" supports="Cleric,1" />
+		</rules>
+	</element>
+
+	<element name="Druid Cantrip" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_SAVVY_DRUID_CANTRIP">
+		<supports>Grim Hollow Savvy Cantrip, Grim Hollow Savvy</supports>
+		<compendium display="false" />
+		<description>
+			<p>One Druid cantrip. Wisdom is your spellcasting ability for it.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 40</i></p>
+		</description>
+		<setters>
+			<set name="allow duplicate">true</set>
+		</setters>
+		<rules>
+			<select type="Spell" name="Druid Cantrip (Heritage)" supports="Druid,0" />
+		</rules>
+	</element>
+
+	<element name="Druid Level 1 Spell" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_SAVVY_DRUID_SPELL">
+		<supports>Grim Hollow Savvy</supports>
+		<requirements>ID_GHPG24_RACIAL_TRAIT_SAVVY_DRUID_CANTRIP</requirements>
+		<compendium display="false" />
+		<description>
+			<p>One level 1 Druid spell, if you already have a Druid cantrip from Magical Savvy. Cast it once per Long Rest without a spell slot. Wisdom is your spellcasting ability for it.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 40</i></p>
+		</description>
+		<sheet usage="1/Long Rest">
+			<description>Cast your level 1 Druid spell from Magical Savant without a slot. [GHPG24]</description>
+		</sheet>
+		<setters>
+			<set name="allow duplicate">true</set>
+		</setters>
+		<rules>
+			<select type="Spell" name="Druid Spell (Heritage)" supports="Druid,1" />
+		</rules>
+	</element>
+
+	<element name="Bard Cantrip" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_SAVVY_BARD_CANTRIP">
+		<supports>Grim Hollow Savvy Cantrip, Grim Hollow Savvy</supports>
+		<compendium display="false" />
+		<description>
+			<p>One Bard cantrip. Charisma is your spellcasting ability for it.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 40</i></p>
+		</description>
+		<setters>
+			<set name="allow duplicate">true</set>
+		</setters>
+		<rules>
+			<select type="Spell" name="Bard Cantrip (Heritage)" supports="Bard,0" />
+		</rules>
+	</element>
+
+	<element name="Bard Level 1 Spell" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_SAVVY_BARD_SPELL">
+		<supports>Grim Hollow Savvy</supports>
+		<requirements>ID_GHPG24_RACIAL_TRAIT_SAVVY_BARD_CANTRIP</requirements>
+		<compendium display="false" />
+		<description>
+			<p>One level 1 Bard spell, if you already have a Bard cantrip from Magical Savvy. Cast it once per Long Rest without a spell slot. Charisma is your spellcasting ability for it.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 40</i></p>
+		</description>
+		<sheet usage="1/Long Rest">
+			<description>Cast your level 1 Bard spell from Magical Savant without a slot. [GHPG24]</description>
+		</sheet>
+		<setters>
+			<set name="allow duplicate">true</set>
+		</setters>
+		<rules>
+			<select type="Spell" name="Bard Spell (Heritage)" supports="Bard,1" />
+		</rules>
+	</element>
+
+	<element name="Sorcerer Cantrip" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_SAVVY_SORCERER_CANTRIP">
+		<supports>Grim Hollow Savvy Cantrip, Grim Hollow Savvy</supports>
+		<compendium display="false" />
+		<description>
+			<p>One Sorcerer cantrip. Charisma is your spellcasting ability for it.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 40</i></p>
+		</description>
+		<setters>
+			<set name="allow duplicate">true</set>
+		</setters>
+		<rules>
+			<select type="Spell" name="Sorcerer Cantrip (Heritage)" supports="Sorcerer,0" />
+		</rules>
+	</element>
+
+	<element name="Sorcerer Level 1 Spell" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_SAVVY_SORCERER_SPELL">
+		<supports>Grim Hollow Savvy</supports>
+		<requirements>ID_GHPG24_RACIAL_TRAIT_SAVVY_SORCERER_CANTRIP</requirements>
+		<compendium display="false" />
+		<description>
+			<p>One level 1 Sorcerer spell, if you already have a Sorcerer cantrip from Magical Savvy. Cast it once per Long Rest without a spell slot. Charisma is your spellcasting ability for it.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 40</i></p>
+		</description>
+		<sheet usage="1/Long Rest">
+			<description>Cast your level 1 Sorcerer spell from Magical Savant without a slot. [GHPG24]</description>
+		</sheet>
+		<setters>
+			<set name="allow duplicate">true</set>
+		</setters>
+		<rules>
+			<select type="Spell" name="Sorcerer Spell (Heritage)" supports="Sorcerer,1" />
+		</rules>
+	</element>
+
+	<element name="Warlock Cantrip" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_SAVVY_WARLOCK_CANTRIP">
+		<supports>Grim Hollow Savvy Cantrip, Grim Hollow Savvy</supports>
+		<compendium display="false" />
+		<description>
+			<p>One Warlock cantrip. Charisma is your spellcasting ability for it.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 40</i></p>
+		</description>
+		<setters>
+			<set name="allow duplicate">true</set>
+		</setters>
+		<rules>
+			<select type="Spell" name="Warlock Cantrip (Heritage)" supports="Warlock,0" />
+		</rules>
+	</element>
+
+	<element name="Warlock Level 1 Spell" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_SAVVY_WARLOCK_SPELL">
+		<supports>Grim Hollow Savvy</supports>
+		<requirements>ID_GHPG24_RACIAL_TRAIT_SAVVY_WARLOCK_CANTRIP</requirements>
+		<compendium display="false" />
+		<description>
+			<p>One level 1 Warlock spell, if you already have a Warlock cantrip from Magical Savvy. Cast it once per Long Rest without a spell slot. Charisma is your spellcasting ability for it.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 40</i></p>
+		</description>
+		<sheet usage="1/Long Rest">
+			<description>Cast your level 1 Warlock spell from Magical Savant without a slot. [GHPG24]</description>
+		</sheet>
+		<setters>
+			<set name="allow duplicate">true</set>
+		</setters>
+		<rules>
+			<select type="Spell" name="Warlock Spell (Heritage)" supports="Warlock,1" />
+		</rules>
+	</element>
+
+	<element name="Masterful Aptitude" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_MASTERFUL_APTITUDE">
+		<supports>Grim Hollow Trait, Grim Hollow Roleplaying Trait</supports>
+		<description>
+			<p>You have Expertise with one skill or tool you are proficient with.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 40</i></p>
+		</description>
+		<rules>
+			<select type="Proficiency" name="Masterful Aptitude" supports="Skill Expertise" />
+		</rules>
+	</element>
+
+	<element name="Focused Mastery (Masterful Aptitude)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_MASTERFUL_APTITUDE_2">
+		<supports>Grim Hollow Trait, Grim Hollow Roleplaying Trait</supports>
+		<requirements>ID_GHPG24_RACIAL_TRAIT_MASTERFUL_APTITUDE</requirements>
+		<prerequisite>Masterful Aptitude</prerequisite>
+		<description>
+			<p>Requires Masterful Aptitude. You can take this more than once.</p>
+			<p class="indent">Choose another skill or tool you are proficient with. You can also have Advantage on a check with your Masterful Aptitude choices. You can do this a number of times equal to your Proficiency Bonus per Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 40</i></p>
+		</description>
+		<sheet usage="{{proficiency}}/Long Rest">
+			<description>Advantage on a check with a Masterful Aptitude skill or tool. [GHPG24]</description>
+		</sheet>
+		<setters>
+			<set name="allow duplicate">true</set>
+		</setters>
+		<rules>
+			<select type="Proficiency" name="Focused Mastery" supports="Skill Expertise" />
+		</rules>
+	</element>
+
+	<element name="Master of Distraction" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_MASTER_OF_DISTRACTION">
+		<supports>Grim Hollow Trait, Grim Hollow Combat Trait</supports>
+		<description>
+			<p>As an Influence action, you put on a tactical display. Until the end of your next turn, attacks have Advantage against enemies within 10 feet of you that could see you. You can do this a number of times equal to your Proficiency Bonus per Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 40</i></p>
+		</description>
+		<sheet action="Action" usage="{{proficiency}}/Long Rest">
+			<description>Influence: until the end of your next turn, attacks against enemies within 10 ft. that saw you have Advantage. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Hindering Distraction (Master of Distraction)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_MASTER_OF_DISTRACTION_2">
+		<supports>Grim Hollow Trait, Grim Hollow Combat Trait</supports>
+		<requirements>ID_GHPG24_RACIAL_TRAIT_MASTER_OF_DISTRACTION</requirements>
+		<prerequisite>Master of Distraction</prerequisite>
+		<description>
+			<p>Requires Master of Distraction.</p>
+			<p class="indent">One affected enemy of your choice also has Disadvantage on attack rolls against your allies until the end of your next turn.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 40</i></p>
+		</description>
+		<sheet>
+			<description>Master of Distraction: one enemy has Disadvantage on attacks against your allies. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Meditative Rest" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_MEDITATIVE_REST">
+		<supports>Grim Hollow Trait, Grim Hollow Exploration Trait</supports>
+		<description>
+			<p>You meditate for 4 hours, dreaming but conscious, and gain the benefit others get from 8 hours of sleep.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 41</i></p>
+		</description>
+		<sheet>
+			<description>Meditate for 4 hours instead of sleeping 8. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Restorative Rest (Meditative Rest)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_MEDITATIVE_REST_2">
+		<supports>Grim Hollow Trait, Grim Hollow Exploration Trait</supports>
+		<requirements>ID_GHPG24_RACIAL_TRAIT_MEDITATIVE_REST</requirements>
+		<prerequisite>Meditative Rest</prerequisite>
+		<description>
+			<p>Requires Meditative Rest.</p>
+			<p class="indent">You need only 2 hours. You also gain a d6 when you finish a Long Rest. Before the next one, you can add it to a D20 Test after you roll but before you know the outcome.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 41</i></p>
+		</description>
+		<sheet usage="1/Long Rest">
+			<description>Add 1d6 to a D20 Test after you roll. You need only 2 hours of meditation. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Medium Armor Training" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_MEDIUM_ARMOR_TRAINING">
+		<supports>Grim Hollow Trait, Grim Hollow Combat Trait</supports>
+		<description>
+			<p>You have training with Medium armor and Shields.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 41</i></p>
+		</description>
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_ARMOR_PROFICIENCY_MEDIUM_ARMOR" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_ARMOR_PROFICIENCY_SHIELDS" />
+		</rules>
+	</element>
+
+	<element name="Heavy Armor Training (Medium Armor Training)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_MEDIUM_ARMOR_TRAINING_2">
+		<supports>Grim Hollow Trait, Grim Hollow Combat Trait</supports>
+		<requirements>ID_GHPG24_RACIAL_TRAIT_MEDIUM_ARMOR_TRAINING</requirements>
+		<prerequisite>Medium Armor Training</prerequisite>
+		<description>
+			<p>Requires Medium Armor Training.</p>
+			<p class="indent">You have training with Heavy armor.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 41</i></p>
+		</description>
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_ARMOR_PROFICIENCY_HEAVY_ARMOR" />
+		</rules>
+	</element>
+
+	<element name="Menacing Roar" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_MENACING_ROAR">
+		<supports>Grim Hollow Trait, Grim Hollow Combat Trait</supports>
+		<description>
+			<p>As a Bonus Action, each creature you choose within 10 feet that can hear you must succeed on a Wisdom save (DC 8 + your Proficiency Bonus + your Constitution modifier) or be Frightened until the end of your next turn. You regain this when you finish a Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 41</i></p>
+		</description>
+		<sheet action="Bonus Action" usage="1/Long Rest">
+			<description>Creatures you choose within 10 ft. that can hear you: DC {{menacing roar:dc}} Wis save or Frightened until the end of your next turn. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<stat name="menacing roar:dc" value="8" bonus="base" />
+			<stat name="menacing roar:dc" value="proficiency" bonus="proficiency" />
+			<stat name="menacing roar:dc" value="constitution:modifier" bonus="ability" />
+		</rules>
+	</element>
+
+	<element name="Incomparable Roar (Menacing Roar)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_MENACING_ROAR_2">
+		<supports>Grim Hollow Trait, Grim Hollow Combat Trait</supports>
+		<requirements>ID_GHPG24_RACIAL_TRAIT_MENACING_ROAR</requirements>
+		<prerequisite>Menacing Roar</prerequisite>
+		<description>
+			<p>Requires Menacing Roar.</p>
+			<p class="indent">One target of your choice has Disadvantage on the save.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 41</i></p>
+		</description>
+		<sheet>
+			<description>Menacing Roar: one target has Disadvantage. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Mighty Shove" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_MIGHTY_SHOVE">
+		<supports>Grim Hollow Trait, Grim Hollow Combat Trait</supports>
+		<description>
+			<p>When you hit a creature up to one size larger than you with a melee attack, you can use a Bonus Action to shove it. It must succeed on a Strength or Dexterity save (DC 8 + your Strength modifier + your Proficiency Bonus) or be pushed up to 10 feet.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 41</i></p>
+		</description>
+		<sheet action="Bonus Action">
+			<description>After a melee hit on a creature up to one size larger: DC {{mighty shove:dc}} Str or Dex save, or it is pushed up to 10 ft. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<stat name="mighty shove:dc" value="8" bonus="base" />
+			<stat name="mighty shove:dc" value="proficiency" bonus="proficiency" />
+			<stat name="mighty shove:dc" value="strength:modifier" bonus="ability" />
+		</rules>
+	</element>
+
+	<element name="Overwhelming Shove (Mighty Shove)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_MIGHTY_SHOVE_2">
+		<supports>Grim Hollow Trait, Grim Hollow Combat Trait</supports>
+		<requirements>ID_GHPG24_RACIAL_TRAIT_MIGHTY_SHOVE</requirements>
+		<prerequisite>Mighty Shove</prerequisite>
+		<description>
+			<p>Requires Mighty Shove.</p>
+			<p class="indent">The target has Disadvantage on the save.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 41</i></p>
+		</description>
+		<sheet>
+			<description>Mighty Shove: the target has Disadvantage. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Natural Attack" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_NATURAL_ATTACK">
+		<supports>Grim Hollow Trait, Grim Hollow Combat Trait</supports>
+		<description>
+			<p>Your Unarmed Strikes deal 1d6 plus your Strength or Dexterity modifier Bludgeoning, Piercing, or Slashing damage, to suit your claws, horns, tail or the like.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 41</i></p>
+		</description>
+		<sheet>
+			<description>Unarmed Strikes deal 1d6 + Str or Dex modifier Bludgeoning, Piercing, or Slashing damage. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Swift Strike (Natural Attack)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_NATURAL_ATTACK_2">
+		<supports>Grim Hollow Trait, Grim Hollow Combat Trait</supports>
+		<requirements>ID_GHPG24_RACIAL_TRAIT_NATURAL_ATTACK</requirements>
+		<prerequisite>Natural Attack</prerequisite>
+		<description>
+			<p>Requires Natural Attack.</p>
+			<p class="indent">You can make an Unarmed Strike as a Bonus Action. You can do this a number of times equal to your Proficiency Bonus per Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 41</i></p>
+		</description>
+		<sheet action="Bonus Action" usage="{{proficiency}}/Long Rest">
+			<description>Make an Unarmed Strike. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Natural Camouflage" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_NATURAL_CAMOUFLAGE">
+		<supports>Grim Hollow Trait, Grim Hollow Exploration Trait</supports>
+		<description>
+			<p>Choose arctic, coastal, desert, forest, grassland, hill and mountain, swamp, subterranean, or underwater. You have Advantage on Stealth checks for the Hide action there.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 41</i></p>
+		</description>
+		<sheet>
+			<description>Advantage on Stealth checks to Hide in your chosen environment. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<select type="List" name="Natural Camouflage">
+				<item id="1">Arctic</item>
+				<item id="2">Coastal</item>
+				<item id="3">Desert</item>
+				<item id="4">Forest</item>
+				<item id="5">Grassland</item>
+				<item id="6">Hill and mountain</item>
+				<item id="7">Swamp</item>
+				<item id="8">Subterranean</item>
+				<item id="9">Underwater</item>
+			</select>
+		</rules>
+	</element>
+
+	<element name="Shared Camouflage (Natural Camouflage)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_NATURAL_CAMOUFLAGE_2">
+		<supports>Grim Hollow Trait, Grim Hollow Exploration Trait</supports>
+		<requirements>ID_GHPG24_RACIAL_TRAIT_NATURAL_CAMOUFLAGE</requirements>
+		<prerequisite>Natural Camouflage</prerequisite>
+		<description>
+			<p>Requires Natural Camouflage. You can take this more than once.</p>
+			<p class="indent">Choose another environment. Once per Long Rest when you Hide in one you chose, you can treat the Stealth check as a 15 instead of rolling.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 41</i></p>
+		</description>
+		<sheet usage="1/Long Rest">
+			<description>Treat a Stealth check to Hide in a chosen environment as 15. [GHPG24]</description>
+		</sheet>
+		<setters>
+			<set name="allow duplicate">true</set>
+		</setters>
+		<rules>
+			<select type="List" name="Shared Camouflage">
+				<item id="1">Arctic</item>
+				<item id="2">Coastal</item>
+				<item id="3">Desert</item>
+				<item id="4">Forest</item>
+				<item id="5">Grassland</item>
+				<item id="6">Hill and mountain</item>
+				<item id="7">Swamp</item>
+				<item id="8">Subterranean</item>
+				<item id="9">Underwater</item>
+			</select>
+		</rules>
+	</element>
+
+	<element name="Natural Movement" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_NATURAL_MOVEMENT">
+		<supports>Grim Hollow Trait, Grim Hollow Exploration Trait</supports>
+		<description>
+			<p>Choose arctic, coastal, desert, forest, grassland, hill and mountain, swamp, subterranean, or underwater. There, nonmagical Difficult Terrain costs you no extra movement, and checks to track you have Disadvantage.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 42</i></p>
+		</description>
+		<sheet>
+			<description>In your chosen environment, ignore nonmagical Difficult Terrain; checks to track you have Disadvantage. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<select type="List" name="Natural Movement">
+				<item id="1">Arctic</item>
+				<item id="2">Coastal</item>
+				<item id="3">Desert</item>
+				<item id="4">Forest</item>
+				<item id="5">Grassland</item>
+				<item id="6">Hill and mountain</item>
+				<item id="7">Swamp</item>
+				<item id="8">Subterranean</item>
+				<item id="9">Underwater</item>
+			</select>
+		</rules>
+	</element>
+
+	<element name="Shared Movement (Natural Movement)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_NATURAL_MOVEMENT_2">
+		<supports>Grim Hollow Trait, Grim Hollow Exploration Trait</supports>
+		<requirements>ID_GHPG24_RACIAL_TRAIT_NATURAL_MOVEMENT</requirements>
+		<prerequisite>Natural Movement</prerequisite>
+		<description>
+			<p>Requires Natural Movement. You can take this more than once.</p>
+			<p class="indent">Choose another environment. While in one you chose, you can use a Bonus Action to give creatures the benefit of Natural Movement for 1 hour while they are within 120 feet and can see you.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 42</i></p>
+		</description>
+		<sheet action="Bonus Action">
+			<description>Share Natural Movement with creatures within 120 ft. for 1 hour. [GHPG24]</description>
+		</sheet>
+		<setters>
+			<set name="allow duplicate">true</set>
+		</setters>
+		<rules>
+			<select type="List" name="Shared Movement">
+				<item id="1">Arctic</item>
+				<item id="2">Coastal</item>
+				<item id="3">Desert</item>
+				<item id="4">Forest</item>
+				<item id="5">Grassland</item>
+				<item id="6">Hill and mountain</item>
+				<item id="7">Swamp</item>
+				<item id="8">Subterranean</item>
+				<item id="9">Underwater</item>
+			</select>
+		</rules>
+	</element>
+
+	<element name="Nature’s Voice" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_NATURES_VOICE">
+		<supports>Grim Hollow Trait, Grim Hollow Roleplaying Trait</supports>
+		<description>
+			<p>With sounds and gestures, you can share simple ideas with Beasts and Plants, and tell, for example, if one is hungry. This gives no control over them or detailed information.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 42</i></p>
+		</description>
+		<sheet>
+			<description>Share simple ideas with Beasts and Plants. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Primal Voice (Nature’s Voice)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_NATURES_VOICE_2">
+		<supports>Grim Hollow Trait, Grim Hollow Roleplaying Trait</supports>
+		<requirements>ID_GHPG24_RACIAL_TRAIT_NATURES_VOICE</requirements>
+		<prerequisite>Nature’s Voice</prerequisite>
+		<description>
+			<p>Requires Nature’s Voice.</p>
+			<p class="indent">You have Advantage on Influence checks with Beasts and Plants.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 42</i></p>
+		</description>
+		<sheet>
+			<description>Advantage on Influence checks with Beasts and Plants. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Out of Phase" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_OUT_OF_PHASE">
+		<supports>Grim Hollow Trait, Grim Hollow Combat Trait</supports>
+		<description>
+			<p>As a Bonus Action, for 1 minute, creatures have Disadvantage on attack rolls against you, and other creatures’ spaces aren’t Difficult Terrain for you. You can do this a number of times equal to your Proficiency Bonus per Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 42</i></p>
+		</description>
+		<sheet action="Bonus Action" usage="{{proficiency}}/Long Rest">
+			<description>For 1 minute, attacks against you have Disadvantage, and creatures’ spaces aren’t Difficult Terrain for you. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Phase Shift (Out of Phase)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_OUT_OF_PHASE_2">
+		<supports>Grim Hollow Trait, Grim Hollow Combat Trait</supports>
+		<requirements>ID_GHPG24_RACIAL_TRAIT_OUT_OF_PHASE</requirements>
+		<prerequisite>Out of Phase</prerequisite>
+		<description>
+			<p>Requires Out of Phase.</p>
+			<p class="indent">Out of Phase can also affect an ally within 10 feet of you.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 42</i></p>
+		</description>
+		<sheet>
+			<description>Extend Out of Phase to an ally within 10 ft. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Pack Hunter" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_PACK_HUNTER">
+		<supports>Grim Hollow Trait, Grim Hollow Combat Trait</supports>
+		<description>
+			<p>When an ally within 10 feet of you is about to make an attack roll or save, you can take a Reaction to give it Advantage. You can do this a number of times equal to your Proficiency Bonus per Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 43</i></p>
+		</description>
+		<sheet action="Reaction" usage="{{proficiency}}/Long Rest">
+			<description>Give an ally within 10 ft. Advantage on an attack roll or save. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Pack Leader (Pack Hunter)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_PACK_HUNTER_2">
+		<supports>Grim Hollow Trait, Grim Hollow Combat Trait</supports>
+		<requirements>ID_GHPG24_RACIAL_TRAIT_PACK_HUNTER</requirements>
+		<prerequisite>Pack Hunter</prerequisite>
+		<description>
+			<p>Requires Pack Hunter.</p>
+			<p class="indent">The range is 30 feet, and you don’t expend the use if the attack or save fails.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 43</i></p>
+		</description>
+		<sheet>
+			<description>Pack Hunter: 30 ft., and the use isn’t spent if the roll fails. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Pack Tactics" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_PACK_TACTICS">
+		<supports>Grim Hollow Trait, Grim Hollow Combat Trait</supports>
+		<description>
+			<p>When you start your turn with an ally that isn’t Incapacitated within 5 feet of a creature you can see, you can take a Reaction to have Advantage on attack rolls against that creature until the end of the turn.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 43</i></p>
+		</description>
+		<sheet action="Reaction">
+			<description>At the start of your turn, if an ally is within 5 ft. of a creature, Advantage on attacks against it this turn. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Pack Instinct (Pack Tactics)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_PACK_TACTICS_2">
+		<supports>Grim Hollow Trait, Grim Hollow Combat Trait</supports>
+		<requirements>ID_GHPG24_RACIAL_TRAIT_PACK_TACTICS</requirements>
+		<prerequisite>Pack Tactics</prerequisite>
+		<description>
+			<p>Requires Pack Tactics.</p>
+			<p class="indent">Pack Tactics takes no action.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 43</i></p>
+		</description>
+		<sheet>
+			<description>Pack Tactics takes no action. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Pass Through" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_PASS_THROUGH">
+		<supports>Grim Hollow Trait, Grim Hollow Exploration Trait</supports>
+		<description>
+			<p>You can move through the space of a creature at least one size larger than you.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 43</i></p>
+		</description>
+		<sheet>
+			<description>Move through the space of a creature at least one size larger. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Nimble Passage (Pass Through)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_PASS_THROUGH_2">
+		<supports>Grim Hollow Trait, Grim Hollow Exploration Trait</supports>
+		<requirements>ID_GHPG24_RACIAL_TRAIT_PASS_THROUGH</requirements>
+		<prerequisite>Pass Through</prerequisite>
+		<description>
+			<p>Requires Pass Through.</p>
+			<p class="indent">Another creature’s space isn’t Difficult Terrain for you.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 43</i></p>
+		</description>
+		<sheet>
+			<description>Creatures’ spaces aren’t Difficult Terrain for you. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Personal Bastion" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_PERSONAL_BASTION">
+		<supports>Grim Hollow Trait, Grim Hollow Combat Trait</supports>
+		<description>
+			<p>As a Magic action, you stand fast:</p>
+			<ul><li>You have +4 AC, and Advantage on Strength and Constitution saves.</li><li>You have Disadvantage on Dexterity saves.</li><li>Your Speed is 0 and can’t increase.</li><li>You lose Concentration, and can’t take actions, or Bonus Actions except to end this.</li></ul>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 43</i></p>
+		</description>
+		<sheet action="Action">
+			<description>+4 AC and Advantage on Str and Con saves, but Disadvantage on Dex saves, Speed 0, no Concentration or actions. Bonus Action to end. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Mobile Bastion (Personal Bastion)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_PERSONAL_BASTION_2">
+		<supports>Grim Hollow Trait, Grim Hollow Combat Trait</supports>
+		<requirements>ID_GHPG24_RACIAL_TRAIT_PERSONAL_BASTION</requirements>
+		<prerequisite>Personal Bastion</prerequisite>
+		<description>
+			<p>Requires Personal Bastion.</p>
+			<p class="indent">In Personal Bastion, you have half your Speed, no Disadvantage on Dexterity saves, and can use Bonus Actions.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 43</i></p>
+		</description>
+		<sheet>
+			<description>Personal Bastion: half Speed, no Disadvantage on Dex saves, and you can use Bonus Actions. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Poison Resilience" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_POISON_RESILIENCE">
+		<supports>Grim Hollow Trait, Grim Hollow Exploration Trait</supports>
+		<description>
+			<p>You have Advantage on saves against being Poisoned.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 43</i></p>
+		</description>
+		<sheet>
+			<description>Advantage on saves against being Poisoned. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Poison Indemnity (Poison Resilience)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_POISON_RESILIENCE_2">
+		<supports>Grim Hollow Trait, Grim Hollow Exploration Trait</supports>
+		<requirements>ID_GHPG24_RACIAL_TRAIT_POISON_RESILIENCE</requirements>
+		<prerequisite>Poison Resilience</prerequisite>
+		<description>
+			<p>Requires Poison Resilience.</p>
+			<p class="indent">When you fail a save against being Poisoned, you can take a Reaction to succeed instead. You regain this when you finish a Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 43</i></p>
+		</description>
+		<sheet action="Reaction" usage="1/Long Rest">
+			<description>Succeed on a failed save against being Poisoned. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Polyglot" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_POLYGLOT">
+		<supports>Grim Hollow Trait, Grim Hollow Roleplaying Trait</supports>
+		<description>
+			<p>You learn two languages.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 43</i></p>
+		</description>
+		<rules>
+			<select type="Language" name="Polyglot" supports="Standard||Exotic||Rare" number="2" />
+			<stat name="heritage:twice" value="proficiency" bonus="base" />
+			<stat name="heritage:twice" value="proficiency" bonus="second" />
+		</rules>
+	</element>
+
+	<element name="Language Expert (Polyglot)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_POLYGLOT_2">
+		<supports>Grim Hollow Trait, Grim Hollow Roleplaying Trait</supports>
+		<requirements>ID_GHPG24_RACIAL_TRAIT_POLYGLOT</requirements>
+		<prerequisite>Polyglot</prerequisite>
+		<description>
+			<p>Requires Polyglot. You can take this more than once.</p>
+			<p class="indent">You learn two more languages. You can also have Advantage on an Influence check using a language from Polyglot. You can do this a number of times equal to twice your Proficiency Bonus per Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 43</i></p>
+		</description>
+		<sheet usage="{{heritage:twice}}/Long Rest">
+			<description>Advantage on an Influence check in a Polyglot language. [GHPG24]</description>
+		</sheet>
+		<setters>
+			<set name="allow duplicate">true</set>
+		</setters>
+		<rules>
+			<select type="Language" name="Language Expert" supports="Standard||Exotic||Rare" number="2" />
+		</rules>
+	</element>
+
+	<element name="Power Nap" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_POWER_NAP">
+		<supports>Grim Hollow Trait, Grim Hollow Exploration Trait</supports>
+		<description>
+			<p>You can sleep for 1 hour during a Short Rest to also remove one level of Exhaustion and regain a Hit Point Die.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 43</i></p>
+		</description>
+		<sheet>
+			<description>Sleep through a Short Rest to remove 1 Exhaustion and regain 1 Hit Die. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Extreme Resilience (Power Nap)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_POWER_NAP_2">
+		<supports>Grim Hollow Trait, Grim Hollow Exploration Trait</supports>
+		<requirements>ID_GHPG24_RACIAL_TRAIT_POWER_NAP</requirements>
+		<prerequisite>Power Nap</prerequisite>
+		<description>
+			<p>Requires Power Nap.</p>
+			<p class="indent">Power Nap can also restore a single use of a resource that returns on a Long Rest, such as one Sorcery Point.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 43</i></p>
+		</description>
+		<sheet>
+			<description>Power Nap also restores one use of a Long Rest resource. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Powerful Build" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_POWERFUL_BUILD">
+		<supports>Grim Hollow Trait, Grim Hollow Exploration Trait</supports>
+		<description>
+			<p>You count as one size larger for carrying capacity and what you can push, drag, or lift. If you are Small, you can use Heavy weapons you are proficient with.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 43</i></p>
+		</description>
+		<sheet>
+			<description>Count as one size larger for carrying, pushing, dragging, and lifting. If Small, you can use Heavy weapons. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Powerful Shove (Powerful Build)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_POWERFUL_BUILD_2">
+		<supports>Grim Hollow Trait, Grim Hollow Combat Trait</supports>
+		<requirements>ID_GHPG24_RACIAL_TRAIT_POWERFUL_BUILD</requirements>
+		<prerequisite>Powerful Build</prerequisite>
+		<description>
+			<p>Requires Powerful Build.</p>
+			<p class="indent">A target you shove with an Unarmed Strike has Disadvantage on the save.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 43</i></p>
+		</description>
+		<sheet>
+			<description>Your shoves: the target has Disadvantage. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Psychic Spirit" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_PSYCHIC_SPIRIT">
+		<supports>Grim Hollow Trait, Grim Hollow Combat Trait</supports>
+		<description>
+			<p>You have Resistance to Psychic damage.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 44</i></p>
+		</description>
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_PSYCHIC" />
+		</rules>
+	</element>
+
+	<element name="Spirit’s Strength (Psychic Spirit)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_PSYCHIC_SPIRIT_2">
+		<supports>Grim Hollow Trait, Grim Hollow Combat Trait</supports>
+		<requirements>ID_GHPG24_RACIAL_TRAIT_PSYCHIC_SPIRIT</requirements>
+		<prerequisite>Psychic Spirit</prerequisite>
+		<description>
+			<p>Requires Psychic Spirit.</p>
+			<p class="indent">When you fail a save against an effect that deals Psychic damage, you can take a Reaction to succeed instead. You regain this when you finish a Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 44</i></p>
+		</description>
+		<sheet action="Reaction" usage="1/Long Rest">
+			<description>Succeed on a failed save against a Psychic damage effect. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Quick Initiative" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_QUICK_INITIATIVE">
+		<supports>Grim Hollow Trait, Grim Hollow Combat Trait</supports>
+		<description>
+			<p>You add your Proficiency Bonus to Initiative rolls.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 44</i></p>
+		</description>
+		<rules>
+			<stat name="initiative:misc" value="proficiency" />
+		</rules>
+	</element>
+
+	<element name="Focused Initiative (Quick Initiative)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_QUICK_INITIATIVE_2">
+		<supports>Grim Hollow Trait, Grim Hollow Combat Trait</supports>
+		<requirements>ID_GHPG24_RACIAL_TRAIT_QUICK_INITIATIVE</requirements>
+		<prerequisite>Quick Initiative</prerequisite>
+		<description>
+			<p>Requires Quick Initiative.</p>
+			<p class="indent">You can treat an Initiative roll of 9 or lower as a 10.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 44</i></p>
+		</description>
+		<sheet>
+			<description>Treat an Initiative roll of 9 or lower as 10. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Quick Slip" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_QUICK_SLIP">
+		<supports>Grim Hollow Trait, Grim Hollow Combat Trait</supports>
+		<description>
+			<p>You can take the Hide action as a Bonus Action. You still need suitable cover.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 44</i></p>
+		</description>
+		<sheet action="Bonus Action">
+			<description>Hide. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Astute Slip (Quick Slip)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_QUICK_SLIP_2">
+		<supports>Grim Hollow Trait, Grim Hollow Combat Trait</supports>
+		<requirements>ID_GHPG24_RACIAL_TRAIT_QUICK_SLIP</requirements>
+		<prerequisite>Quick Slip</prerequisite>
+		<description>
+			<p>Requires Quick Slip.</p>
+			<p class="indent">You have Advantage on the Stealth checks.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 44</i></p>
+		</description>
+		<sheet>
+			<description>Advantage on Stealth checks with Quick Slip. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Reach Attack" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_REACH_ATTACK">
+		<supports>Grim Hollow Trait, Grim Hollow Combat Trait</supports>
+		<description>
+			<p>Your reach increases by 5 feet, except for Opportunity Attacks.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 44</i></p>
+		</description>
+		<sheet>
+			<description>+5 ft. reach, except for Opportunity Attacks. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Opportune Reach (Reach Attack)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_REACH_ATTACK_2">
+		<supports>Grim Hollow Trait, Grim Hollow Combat Trait</supports>
+		<requirements>ID_GHPG24_RACIAL_TRAIT_REACH_ATTACK</requirements>
+		<prerequisite>Reach Attack</prerequisite>
+		<description>
+			<p>Requires Reach Attack.</p>
+			<p class="indent">The extra reach also applies to Opportunity Attacks.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 44</i></p>
+		</description>
+		<sheet>
+			<description>Reach Attack applies to Opportunity Attacks. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Relentless Endurance" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_RELENTLESS_ENDURANCE">
+		<supports>Grim Hollow Trait, Grim Hollow Combat Trait</supports>
+		<description>
+			<p>When you are reduced to 0 Hit Points but not killed outright, you can drop to 1 Hit Point instead. You regain this when you finish a Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 44</i></p>
+		</description>
+		<sheet usage="1/Long Rest">
+			<description>Drop to 1 HP instead of 0. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Unparalleled Endurance (Relentless Endurance)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_RELENTLESS_ENDURANCE_2">
+		<supports>Grim Hollow Trait, Grim Hollow Combat Trait</supports>
+		<requirements>ID_GHPG24_RACIAL_TRAIT_RELENTLESS_ENDURANCE</requirements>
+		<prerequisite>Relentless Endurance</prerequisite>
+		<description>
+			<p>Requires Relentless Endurance.</p>
+			<p class="indent">You drop to 1d6 plus your Proficiency Bonus Hit Points instead. You can also take a Reaction then to spend up to five Hit Dice and regain their total.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 44</i></p>
+		</description>
+		<sheet action="Reaction">
+			<description>Relentless Endurance leaves you at 1d6 + {{proficiency}} HP. Then spend up to five Hit Dice to regain HP. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Resilient Ears" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_RESILIENT_EARS">
+		<supports>Grim Hollow Trait, Grim Hollow Exploration Trait</supports>
+		<description>
+			<p>You have Advantage on saves against being Deafened.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 45</i></p>
+		</description>
+		<sheet>
+			<description>Advantage on saves against being Deafened. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Determined Hearing (Resilient Ears)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_RESILIENT_EARS_2">
+		<supports>Grim Hollow Trait, Grim Hollow Exploration Trait</supports>
+		<requirements>ID_GHPG24_RACIAL_TRAIT_RESILIENT_EARS</requirements>
+		<prerequisite>Resilient Ears</prerequisite>
+		<description>
+			<p>Requires Resilient Ears.</p>
+			<p class="indent">You have Advantage on Perception checks involving hearing. When you fail a save against being Deafened, you can take a Reaction to succeed instead. You regain this when you finish a Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 45</i></p>
+		</description>
+		<sheet action="Reaction" usage="1/Long Rest">
+			<description>Succeed on a failed save against being Deafened. Advantage on Perception checks involving hearing. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Slippery" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_SLIPPERY">
+		<supports>Grim Hollow Trait, Grim Hollow Combat Trait</supports>
+		<description>
+			<p>You have Advantage on Athletics and Acrobatics checks to escape a grapple.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 45</i></p>
+		</description>
+		<sheet>
+			<description>Advantage on checks to escape a grapple. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Supreme Slip (Slippery)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_SLIPPERY_2">
+		<supports>Grim Hollow Trait, Grim Hollow Combat Trait</supports>
+		<requirements>ID_GHPG24_RACIAL_TRAIT_SLIPPERY</requirements>
+		<prerequisite>Slippery</prerequisite>
+		<description>
+			<p>Requires Slippery.</p>
+			<p class="indent">When you fail such a check, you can take a Reaction to succeed instead. You regain this when you finish a Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 45</i></p>
+		</description>
+		<sheet action="Reaction" usage="1/Long Rest">
+			<description>Succeed on a failed check to escape a grapple. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Stalwart Reserves" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_STALWART_RESERVES">
+		<supports>Grim Hollow Trait, Grim Hollow Combat Trait</supports>
+		<description>
+			<p>When you hit a creature with a melee attack, you can take a Reaction to roll a number of d4s equal to your Proficiency Bonus and gain that many Temporary Hit Points. You can do this a number of times equal to your Proficiency Bonus per Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 45</i></p>
+		</description>
+		<sheet action="Reaction" usage="{{proficiency}}/Long Rest">
+			<description>On a melee hit, gain {{proficiency}}d4 Temporary HP. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Stalwart Edge (Stalwart Reserves)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_STALWART_RESERVES_2">
+		<supports>Grim Hollow Trait, Grim Hollow Combat Trait</supports>
+		<requirements>ID_GHPG24_RACIAL_TRAIT_STALWART_RESERVES</requirements>
+		<prerequisite>Stalwart Reserves</prerequisite>
+		<description>
+			<p>Requires Stalwart Reserves.</p>
+			<p class="indent">You can take the maximum instead of rolling.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 45</i></p>
+		</description>
+		<sheet>
+			<description>Take the maximum for Stalwart Reserves. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Ruthless Response" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_RUTHLESS_RESPONSE">
+		<supports>Grim Hollow Trait, Grim Hollow Combat Trait</supports>
+		<description>
+			<p>When a creature within your reach damages you, you can take a Reaction to make a melee weapon attack or Unarmed Strike against it. You can do this a number of times equal to your Proficiency Bonus per Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 45</i></p>
+		</description>
+		<sheet action="Reaction" usage="{{proficiency}}/Long Rest">
+			<description>When a creature in reach damages you, make a melee attack against it. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Focused Ruthlessness (Ruthless Response)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_RUTHLESS_RESPONSE_2">
+		<supports>Grim Hollow Trait, Grim Hollow Combat Trait</supports>
+		<requirements>ID_GHPG24_RACIAL_TRAIT_RUTHLESS_RESPONSE</requirements>
+		<prerequisite>Ruthless Response</prerequisite>
+		<description>
+			<p>Requires Ruthless Response.</p>
+			<p class="indent">You have Advantage on the attack.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 45</i></p>
+		</description>
+		<sheet>
+			<description>Advantage on Ruthless Response attacks. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Shroud of the Wild" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_SHROUD_OF_THE_WILD">
+		<supports>Grim Hollow Trait, Grim Hollow Exploration Trait</supports>
+		<description>
+			<p>You can take the Hide action when only Lightly Obscured by foliage, heavy rain, snow, mist, and the like.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 45</i></p>
+		</description>
+		<sheet>
+			<description>Hide when Lightly Obscured by natural phenomena. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Faultless Shroud (Shroud of the Wild)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_SHROUD_OF_THE_WILD_2">
+		<supports>Grim Hollow Trait, Grim Hollow Exploration Trait</supports>
+		<requirements>ID_GHPG24_RACIAL_TRAIT_SHROUD_OF_THE_WILD</requirements>
+		<prerequisite>Shroud of the Wild</prerequisite>
+		<description>
+			<p>Requires Shroud of the Wild.</p>
+			<p class="indent">You have Advantage on the Stealth checks.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 45</i></p>
+		</description>
+		<sheet>
+			<description>Advantage on Stealth checks with Shroud of the Wild. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Skill Prowess" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_SKILL_PROWESS">
+		<supports>Grim Hollow Trait, Grim Hollow Roleplaying Trait</supports>
+		<description>
+			<p>Before you make a check with a skill you are proficient with, you can add your Proficiency Bonus again. You can do this a number of times equal to your Proficiency Bonus per Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 45</i></p>
+		</description>
+		<sheet usage="{{proficiency}}/Long Rest">
+			<description>Add {{proficiency}} again to a check with a proficient skill. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Skill Mastery (Skill Prowess)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_SKILL_PROWESS_2">
+		<supports>Grim Hollow Trait, Grim Hollow Roleplaying Trait</supports>
+		<requirements>ID_GHPG24_RACIAL_TRAIT_SKILL_PROWESS</requirements>
+		<prerequisite>Skill Prowess</prerequisite>
+		<description>
+			<p>Requires Skill Prowess.</p>
+			<p class="indent">When you fail a check made with Skill Prowess, you can reroll it and must use the new roll.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 45</i></p>
+		</description>
+		<sheet>
+			<description>Reroll a failed Skill Prowess check. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Skirmish Tactics" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_SKIRMISH_TACTICS">
+		<supports>Grim Hollow Trait, Grim Hollow Combat Trait</supports>
+		<description>
+			<p>When you hit a hostile creature with a weapon or Unarmed Strike, its Opportunity Attacks against you have Disadvantage until the end of your turn.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 45</i></p>
+		</description>
+		<sheet>
+			<description>A creature you hit has Disadvantage on Opportunity Attacks against you this turn. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Supreme Skirmisher (Skirmish Tactics)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_SKIRMISH_TACTICS_2">
+		<supports>Grim Hollow Trait, Grim Hollow Combat Trait</supports>
+		<requirements>ID_GHPG24_RACIAL_TRAIT_SKIRMISH_TACTICS</requirements>
+		<prerequisite>Skirmish Tactics</prerequisite>
+		<description>
+			<p>Requires Skirmish Tactics.</p>
+			<p class="indent">When you hit a hostile creature with a weapon or Unarmed Strike, you can take the Disengage action as a Bonus Action until the end of your turn.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 45</i></p>
+		</description>
+		<sheet action="Bonus Action">
+			<description>Disengage on a turn when you hit with a weapon or Unarmed Strike. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Standing Leap" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_STANDING_LEAP">
+		<supports>Grim Hollow Trait, Grim Hollow Exploration Trait</supports>
+		<description>
+			<p>Your Long Jump is up to 20 feet and your High Jump up to 10 feet, with or without a running start. You can’t leap farther than your Speed.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 45</i></p>
+		</description>
+		<sheet>
+			<description>Long Jump 20 ft., High Jump 10 ft., no running start needed. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Incredible Leap (Standing Leap)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_STANDING_LEAP_2">
+		<supports>Grim Hollow Trait, Grim Hollow Exploration Trait</supports>
+		<requirements>ID_GHPG24_RACIAL_TRAIT_STANDING_LEAP</requirements>
+		<prerequisite>Standing Leap</prerequisite>
+		<description>
+			<p>Requires Standing Leap.</p>
+			<p class="indent">Your Long Jump is up to 30 feet and your High Jump up to 15 feet. Once per Long Rest, jumping out of a creature’s reach doesn’t provoke an Opportunity Attack from it.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 45</i></p>
+		</description>
+		<sheet usage="1/Long Rest">
+			<description>Jump out of reach without provoking. Long Jump 30 ft., High Jump 15 ft. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Steady" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_STEADY">
+		<supports>Grim Hollow Trait, Grim Hollow Exploration Trait</supports>
+		<description>
+			<p>You have Advantage on saves against being knocked Prone.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 45</i></p>
+		</description>
+		<sheet>
+			<description>Advantage on saves against being Prone. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Stand Fast (Steady)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_STEADY_2">
+		<supports>Grim Hollow Trait, Grim Hollow Exploration Trait</supports>
+		<requirements>ID_GHPG24_RACIAL_TRAIT_STEADY</requirements>
+		<prerequisite>Steady</prerequisite>
+		<description>
+			<p>Requires Steady.</p>
+			<p class="indent">Standing up takes only 5 feet of movement. When you fail a save against being knocked Prone, you can take a Reaction to succeed instead. You regain this when you finish a Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 45</i></p>
+		</description>
+		<sheet action="Reaction" usage="1/Long Rest">
+			<description>Succeed on a failed save against being Prone. Standing up takes 5 ft. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Supple Squeeze" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_SUPPLE_SQUEEZE">
+		<supports>Grim Hollow Trait, Grim Hollow Exploration Trait</supports>
+		<description>
+			<p>You can squeeze through a space big enough for a creature two sizes smaller than you.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 46</i></p>
+		</description>
+		<sheet>
+			<description>Squeeze through a space for a creature two sizes smaller. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Full-Speed Squeeze (Supple Squeeze)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_SUPPLE_SQUEEZE_2">
+		<supports>Grim Hollow Trait, Grim Hollow Exploration Trait</supports>
+		<requirements>ID_GHPG24_RACIAL_TRAIT_SUPPLE_SQUEEZE</requirements>
+		<prerequisite>Supple Squeeze</prerequisite>
+		<description>
+			<p>Requires Supple Squeeze.</p>
+			<p class="indent">Squeezing costs no extra movement and gives no Disadvantage on attack rolls or Dexterity saves.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 46</i></p>
+		</description>
+		<sheet>
+			<description>Squeezing has no movement cost or Disadvantage. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Swimmer" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_SWIMMER">
+		<supports>Grim Hollow Trait, Grim Hollow Exploration Trait</supports>
+		<description>
+			<p>You have a Swim Speed equal to your Speed.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 46</i></p>
+		</description>
+		<rules>
+			<stat name="innate speed:swim" value="innate speed" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Quickened Swim (Swimmer)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_SWIMMER_2">
+		<supports>Grim Hollow Trait, Grim Hollow Exploration Trait</supports>
+		<requirements>ID_GHPG24_RACIAL_TRAIT_SWIMMER</requirements>
+		<prerequisite>Swimmer</prerequisite>
+		<description>
+			<p>Requires Swimmer.</p>
+			<p class="indent">You can take the Dash action as a Bonus Action while swimming.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 46</i></p>
+		</description>
+		<sheet action="Bonus Action">
+			<description>Dash while swimming. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Tenacious" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_TENACIOUS">
+		<supports>Grim Hollow Trait, Grim Hollow Combat Trait</supports>
+		<description>
+			<p>You have Advantage on Death Saving Throws.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 46</i></p>
+		</description>
+		<sheet>
+			<description>Advantage on Death Saving Throws. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Hard to Kill (Tenacious)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_TENACIOUS_2">
+		<supports>Grim Hollow Trait, Grim Hollow Combat Trait</supports>
+		<requirements>ID_GHPG24_RACIAL_TRAIT_TENACIOUS</requirements>
+		<prerequisite>Tenacious</prerequisite>
+		<description>
+			<p>Requires Tenacious.</p>
+			<p class="indent">When you drop to 0 Hit Points but don’t die outright, you stay conscious and can act freely. You make Death Saving Throws as normal, fail one whenever you take damage, and can’t become Stable while at 0 Hit Points.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 46</i></p>
+		</description>
+		<sheet>
+			<description>At 0 HP, you stay conscious and act. Any damage is a Death Save failure, and you can’t be Stable. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Timely Boon" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_TIMELY_BOON">
+		<supports>Grim Hollow Trait, Grim Hollow Combat Trait</supports>
+		<description>
+			<p>When you fail a save, you can take a Reaction to add a d4 to it. You can do this a number of times equal to your Proficiency Bonus per Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 46</i></p>
+		</description>
+		<sheet action="Reaction" usage="{{proficiency}}/Long Rest">
+			<description>Add 1d4 to a failed save. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Born Lucky (Timely Boon)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_TIMELY_BOON_2">
+		<supports>Grim Hollow Trait, Grim Hollow Combat Trait</supports>
+		<requirements>ID_GHPG24_RACIAL_TRAIT_TIMELY_BOON</requirements>
+		<prerequisite>Timely Boon</prerequisite>
+		<description>
+			<p>Requires Timely Boon.</p>
+			<p class="indent">You roll a d8 instead.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 46</i></p>
+		</description>
+		<sheet>
+			<description>Timely Boon uses a d8. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Tireless" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_TIRELESS">
+		<supports>Grim Hollow Trait, Grim Hollow Exploration Trait</supports>
+		<description>
+			<p>You have Advantage on saves about gaining or removing Exhaustion.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 46</i></p>
+		</description>
+		<sheet>
+			<description>Advantage on saves about Exhaustion. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Vigorous (Tireless)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_TIRELESS_2">
+		<supports>Grim Hollow Trait, Grim Hollow Exploration Trait</supports>
+		<requirements>ID_GHPG24_RACIAL_TRAIT_TIRELESS</requirements>
+		<prerequisite>Tireless</prerequisite>
+		<description>
+			<p>Requires Tireless.</p>
+			<p class="indent">When you fail a save against Exhaustion, you can take a Reaction to succeed instead. You regain this when you finish a Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 46</i></p>
+		</description>
+		<sheet action="Reaction" usage="1/Long Rest">
+			<description>Succeed on a failed save against Exhaustion. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Touch of Life" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_TOUCH_OF_LIFE">
+		<supports>Grim Hollow Trait, Grim Hollow Combat Trait</supports>
+		<description>
+			<p>You have Resistance to Necrotic damage.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 47</i></p>
+		</description>
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_NECROTIC" />
+		</rules>
+	</element>
+
+	<element name="Strength of Life (Touch of Life)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_TOUCH_OF_LIFE_2">
+		<supports>Grim Hollow Trait, Grim Hollow Combat Trait</supports>
+		<requirements>ID_GHPG24_RACIAL_TRAIT_TOUCH_OF_LIFE</requirements>
+		<prerequisite>Touch of Life</prerequisite>
+		<description>
+			<p>Requires Touch of Life.</p>
+			<p class="indent">When you fail a save against an effect that deals Necrotic damage, you can take a Reaction to succeed instead. You regain this when you finish a Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 47</i></p>
+		</description>
+		<sheet action="Reaction" usage="1/Long Rest">
+			<description>Succeed on a failed save against a Necrotic damage effect. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Weapon Aptitude" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_WEAPON_APTITUDE">
+		<supports>Grim Hollow Trait, Grim Hollow Combat Trait</supports>
+		<description>
+			<p>You have proficiency with three weapons.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 47</i></p>
+		</description>
+		<rules>
+			<select type="Proficiency" name="Weapon Aptitude" supports="Weapon" number="3" />
+		</rules>
+	</element>
+
+	<element name="Weapon Specialist (Weapon Aptitude)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_WEAPON_APTITUDE_2">
+		<supports>Grim Hollow Trait, Grim Hollow Combat Trait</supports>
+		<requirements>ID_GHPG24_RACIAL_TRAIT_WEAPON_APTITUDE</requirements>
+		<prerequisite>Weapon Aptitude</prerequisite>
+		<description>
+			<p>Requires Weapon Aptitude. You can take this more than once.</p>
+			<p class="indent">You gain proficiency with three more weapons. Also choose a weapon you are proficient with. You have a +1 bonus to damage rolls with it.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 47</i></p>
+		</description>
+		<sheet>
+			<description>+1 to damage rolls with your Weapon Specialist weapon (not included in attacks). [GHPG24]</description>
+		</sheet>
+		<setters>
+			<set name="allow duplicate">true</set>
+		</setters>
+		<rules>
+			<select type="Proficiency" name="Weapon Specialist" supports="Weapon" number="3" />
+		</rules>
+	</element>
+
+	<element name="Toughness" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_TOUGHNESS">
+		<supports>Grim Hollow Trait, Grim Hollow Combat Trait</supports>
+		<description>
+			<p>Your Hit Point maximum increases by 1, and by 1 more each time you gain a level.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 47</i></p>
+		</description>
+		<rules>
+			<stat name="hp" value="level" />
+		</rules>
+	</element>
+
+	<element name="Extra Tough (Toughness)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_TOUGHNESS_2">
+		<supports>Grim Hollow Trait, Grim Hollow Combat Trait</supports>
+		<requirements>ID_GHPG24_RACIAL_TRAIT_TOUGHNESS</requirements>
+		<prerequisite>Toughness</prerequisite>
+		<description>
+			<p>Requires Toughness.</p>
+			<p class="indent">The increase is 2 per level instead of 1. Once per Long Rest, you have Advantage on a save against an effect that would lower your Hit Point maximum.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 47</i></p>
+		</description>
+		<sheet usage="1/Long Rest">
+			<description>Advantage on a save against an effect that lowers your HP maximum. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<stat name="hp" value="level" />
+		</rules>
+	</element>
+
+	<element name="Unchecked" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_UNCHECKED">
+		<supports>Grim Hollow Trait, Grim Hollow Combat Trait</supports>
+		<description>
+			<p>You have Advantage on saves against being Restrained.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 47</i></p>
+		</description>
+		<sheet>
+			<description>Advantage on saves against being Restrained. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Slip Free (Unchecked)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_UNCHECKED_2">
+		<supports>Grim Hollow Trait, Grim Hollow Combat Trait</supports>
+		<requirements>ID_GHPG24_RACIAL_TRAIT_UNCHECKED</requirements>
+		<prerequisite>Unchecked</prerequisite>
+		<description>
+			<p>Requires Unchecked.</p>
+			<p class="indent">When you fail a save against being Restrained, you can take a Reaction to succeed instead. You regain this when you finish a Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 47</i></p>
+		</description>
+		<sheet action="Reaction" usage="1/Long Rest">
+			<description>Succeed on a failed save against being Restrained. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Well Protected" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_WELL_PROTECTED">
+		<supports>Grim Hollow Trait, Grim Hollow Combat Trait</supports>
+		<description>
+			<p>While you aren’t wearing armor, your AC is 13 plus your Dexterity modifier.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 47</i></p>
+		</description>
+		<rules>
+			<stat name="ac:well protected" value="13" bonus="base" />
+			<stat name="ac:well protected" value="dexterity:modifier" />
+			<stat name="ac:calculation" value="ac:well protected" bonus="calculation" equipped="[armor:none]" alt="Well Protected (Heritage)" />
+		</rules>
+	</element>
+
+	<element name="Protective Cover (Well Protected)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_WELL_PROTECTED_2">
+		<supports>Grim Hollow Trait, Grim Hollow Combat Trait</supports>
+		<requirements>ID_GHPG24_RACIAL_TRAIT_WELL_PROTECTED</requirements>
+		<prerequisite>Well Protected</prerequisite>
+		<description>
+			<p>Requires Well Protected.</p>
+			<p class="indent">When you make a Dexterity save or a ranged attack targets you, you can take a Reaction to have Advantage on the save or give the attack Disadvantage. You can do this a number of times equal to your Proficiency Bonus per Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 47</i></p>
+		</description>
+		<sheet action="Reaction" usage="{{proficiency}}/Long Rest">
+			<description>Advantage on a Dex save, or give a ranged attack against you Disadvantage. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Unnatural Healer" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_UNNATURAL_HEALER">
+		<supports>Grim Hollow Trait, Grim Hollow Roleplaying Trait</supports>
+		<description>
+			<p>During a Long Rest, you reverse Grievous Wounds on yourself and can reattach severed body parts, which heal by the end of it. You can use the same part from another creature of similar anatomy, and can sever your own parts without pain. What unusual parts do is up to the GM, and gives no mechanical advantage other traits don’t cover.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 47</i></p>
+		</description>
+		<sheet>
+			<description>A Long Rest reverses Grievous Wounds, and lets you reattach severed or similar body parts. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Regenerative Healer (Unnatural Healer)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_UNNATURAL_HEALER_2">
+		<supports>Grim Hollow Trait, Grim Hollow Roleplaying Trait</supports>
+		<requirements>ID_GHPG24_RACIAL_TRAIT_UNNATURAL_HEALER</requirements>
+		<prerequisite>Unnatural Healer</prerequisite>
+		<description>
+			<p>Requires Unnatural Healer.</p>
+			<p class="indent">A Long Rest also reverses Permanent Wounds, and can restore a severed body part, as the <i>Regenerate</i> spell.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 47</i></p>
+		</description>
+		<sheet>
+			<description>A Long Rest also reverses Permanent Wounds and regrows body parts. [GHPG24]</description>
+		</sheet>
+	</element>
+</elements>

@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Moon Domain</name>
+		<description>Personal-use Aurora content for Tal’Dorei Campaign Setting Reborn. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Moon Domain" type="Archetype" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_ARCHETYPE_CLERIC_MOON_DOMAIN">
+		<supports>Divine Domain</supports>
+		<description>
+			<p class="flavor">Two moons watch over Exandria: gentle Catha and ill-omened Ruidus. You answer to both.</p>
+			<div element="ID_TCSR_ARCHETYPE_FEATURE_CLERIC_MOON_DOMAIN_MOON_DOMAIN_SPELLS" />
+			<div element="ID_TCSR_ARCHETYPE_FEATURE_CLERIC_MOON_DOMAIN_CLARITY_OF_CATHA" />
+			<div element="ID_TCSR_ARCHETYPE_FEATURE_CLERIC_MOON_DOMAIN_CHANNEL_DIVINITY_BLESSING_OF_THE_FULL_MOON" />
+			<div element="ID_TCSR_ARCHETYPE_FEATURE_CLERIC_MOON_DOMAIN_CHANNEL_DIVINITY_MIND_OF_TWO_MOONS" />
+			<div element="ID_TCSR_ARCHETYPE_FEATURE_CLERIC_MOON_DOMAIN_EMPOWERED_CANTRIPS" />
+			<div element="ID_TCSR_ARCHETYPE_FEATURE_CLERIC_MOON_DOMAIN_ECLIPSE_OF_ILL_OMEN" />
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 169</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_TCSR_ARCHETYPE_FEATURE_CLERIC_MOON_DOMAIN_MOON_DOMAIN_SPELLS" level="1" />
+			<grant type="Archetype Feature" id="ID_TCSR_ARCHETYPE_FEATURE_CLERIC_MOON_DOMAIN_CLARITY_OF_CATHA" level="1" />
+			<grant type="Archetype Feature" id="ID_TCSR_ARCHETYPE_FEATURE_CLERIC_MOON_DOMAIN_CHANNEL_DIVINITY_BLESSING_OF_THE_FULL_MOON" level="2" />
+			<grant type="Archetype Feature" id="ID_TCSR_ARCHETYPE_FEATURE_CLERIC_MOON_DOMAIN_CHANNEL_DIVINITY_MIND_OF_TWO_MOONS" level="6" />
+			<grant type="Archetype Feature" id="ID_TCSR_ARCHETYPE_FEATURE_CLERIC_MOON_DOMAIN_EMPOWERED_CANTRIPS" level="8" />
+			<grant type="Archetype Feature" id="ID_TCSR_ARCHETYPE_FEATURE_CLERIC_MOON_DOMAIN_ECLIPSE_OF_ILL_OMEN" level="17" />
+		</rules>
+	</element>
+
+	<element name="Moon Domain Spells" type="Archetype Feature" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_ARCHETYPE_FEATURE_CLERIC_MOON_DOMAIN_MOON_DOMAIN_SPELLS">
+		<description>
+			<p>You always have these spells prepared.</p>
+			<table><thead><tr><td>Cleric Level</td><td>Spells</td></tr></thead><tr><td>1</td><td><i>Faerie Fire, Silent Image</i></td></tr><tr><td>3</td><td><i>Invisibility, Moonbeam</i></td></tr><tr><td>5</td><td><i>Hypnotic Pattern, Major Image</i></td></tr><tr><td>7</td><td><i>Greater Invisibility, Hallucinatory Terrain</i></td></tr><tr><td>9</td><td><i>Dream, Passwall</i></td></tr></table>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 170</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Spell" id="ID_PHB_SPELL_FAERIE_FIRE" level="1" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_PHB_SPELL_SILENT_IMAGE" level="1" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_PHB_SPELL_INVISIBILITY" level="3" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_PHB_SPELL_MOONBEAM" level="3" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_PHB_SPELL_HYPNOTIC_PATTERN" level="5" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_PHB_SPELL_MAJOR_IMAGE" level="5" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_PHB_SPELL_GREATER_INVISIBILITY" level="7" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_PHB_SPELL_HALLUCINATORY_TERRAIN" level="7" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_PHB_SPELL_DREAM" level="9" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_PHB_SPELL_PASSWALL" level="9" spellcasting="Cleric" prepared="true" />
+		</rules>
+	</element>
+
+	<element name="Clarity of Catha" type="Archetype Feature" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_ARCHETYPE_FEATURE_CLERIC_MOON_DOMAIN_CLARITY_OF_CATHA">
+		<description>
+			<p>When a creature you can see within 30 feet of you makes a Wisdom saving throw, you can use your reaction to give it advantage on the save. You can do so a number of times equal to your proficiency bonus per long rest.</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 170</i></p>
+		</description>
+		<sheet action="Reaction" usage="{{proficiency}}/Long Rest">
+			<description>Give a creature you can see within 30 ft. advantage on a Wisdom save. [TCSR]</description>
+		</sheet>
+	</element>
+
+	<element name="Channel Divinity: Blessing of the Full Moon" type="Archetype Feature" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_ARCHETYPE_FEATURE_CLERIC_MOON_DOMAIN_CHANNEL_DIVINITY_BLESSING_OF_THE_FULL_MOON">
+		<description>
+			<p>As an action, you give a willing creature you can see within 30 feet of you one of these blessings:</p>
+			<ul><li><b><i>Watchful Moon.</i></b> For 1 hour, its speed increases by 10 feet, and it has advantage on Wisdom (Perception or Survival) checks involving smell or to track a creature.</li><li><b><i>Blood-Drenched Moon.</i></b> For 10 minutes, it has advantage on attack rolls against a target within 5 feet of one of its allies that isn’t incapacitated.</li></ul>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 170</i></p>
+		</description>
+		<sheet action="Action">
+			<description>Channel Divinity: a willing creature within 30 ft. gains +10 ft. speed and advantage on smell and tracking checks for 1 hour, or pack tactics for 10 minutes. [TCSR]</description>
+		</sheet>
+	</element>
+
+	<element name="Channel Divinity: Mind of Two Moons" type="Archetype Feature" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_ARCHETYPE_FEATURE_CLERIC_MOON_DOMAIN_CHANNEL_DIVINITY_MIND_OF_TWO_MOONS">
+		<description>
+			<p>You can expend a use of Channel Divinity to cast a second concentration spell while already concentrating on one, if both are Moon Domain spells. You have disadvantage on Constitution saves to maintain concentration on both, and lose both on a failure.</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 170</i></p>
+		</description>
+		<sheet>
+			<description>Channel Divinity: concentrate on two Moon Domain spells at once. Concentration saves have disadvantage, and a failure ends both. [TCSR]</description>
+		</sheet>
+	</element>
+
+	<element name="Empowered Cantrips" type="Archetype Feature" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_ARCHETYPE_FEATURE_CLERIC_MOON_DOMAIN_EMPOWERED_CANTRIPS">
+		<description>
+			<p>Your cleric cantrips deal extra damage equal to your Wisdom modifier (minimum of 1).</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 171</i></p>
+		</description>
+		<sheet>
+			<description>Your cleric cantrips deal an extra {{wisdom:modifier}} damage. [TCSR]</description>
+		</sheet>
+	</element>
+
+	<element name="Eclipse of Ill Omen" type="Archetype Feature" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_ARCHETYPE_FEATURE_CLERIC_MOON_DOMAIN_ECLIPSE_OF_ILL_OMEN">
+		<description>
+			<p>As a bonus action, you call on Ruidus, filling a 60-foot radius around you with reddish dim light for up to 1 minute, while you concentrate (as if on a spell). Creatures there have disadvantage on saving throws, except any you choose when you create it. This concentration counts as a Moon Domain spell for Mind of Two Moons.</p>
+			<p class="indent">Once per turn when you deal radiant damage to creatures in the light, you can curse one of them until the eclipse ends. Its speed is halved, and it can’t regain hit points.</p>
+			<p class="indent">You can’t use this again until you finish a long rest.</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 171</i></p>
+		</description>
+		<sheet action="Bonus Action" usage="1/Long Rest">
+			<description>60-ft. radius of dim light around you for 1 minute (concentration). Creatures there, except those you choose, have disadvantage on saves. Once per turn when you deal radiant damage there, curse a target: half speed, no healing. [TCSR]</description>
+		</sheet>
+	</element>
+</elements>

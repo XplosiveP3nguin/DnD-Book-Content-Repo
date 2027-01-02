@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Magic Items</name>
+		<description>Personal-use Aurora content for Wayfinder’s Guide to Eberron. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Band of Loyalty" type="Magic Item" source="Wayfinder’s Guide to Eberron" id="ID_WGTE_MAGIC_ITEM_BAND_OF_LOYALTY">
+		<description>
+			<p>If you drop to 0 hit points while attuned to this ring, you die at once. Spies wear them so they can’t be taken alive.</p>
+			<p><i>Source: Wayfinder’s Guide to Eberron, p. 115</i></p>
+		</description>
+		<sheet>
+			<description>If you drop to 0 hit points, you die at once. [WGTE]</description>
+		</sheet>
+		<setters>
+			<set name="category">Rings</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">ring</set>
+			<set name="type">Ring</set>
+			<set name="attunement">true</set>
+			<set name="rarity">Common</set>
+		</setters>
+	</element>
+
+	<element name="Bag of Bounty" type="Magic Item" source="Wayfinder’s Guide to Eberron" id="ID_WGTE_MAGIC_ITEM_BAG_OF_BOUNTY">
+		<description>
+			<p>You need the Mark of Hospitality to use this bag. As an action, you cast <i>create food and water</i> from it, up to three times until the next dawn.</p>
+			<p class="indent">The usual bland food needs no check. For better fare, make a Charisma check, adding your proficiency bonus if you are proficient with cook’s utensils. On a failure, the meal is squalid.</p>
+			<table><thead><tr><td>Quality</td><td>DC</td></tr></thead><tr><td>Modest</td><td>10</td></tr><tr><td>Comfortable</td><td>13</td></tr><tr><td>Wealthy</td><td>15</td></tr><tr><td>Aristocratic</td><td>18</td></tr></table>
+			<p><i>Source: Wayfinder’s Guide to Eberron, p. 116</i></p>
+			<div class="reference"><div element="ID_PHB_SPELL_CREATE_FOOD_AND_WATER" /></div>
+		</description>
+		<sheet action="Action" usage="3/Dawn">
+			<description>Cast Create Food and Water. Charisma check for better food: modest DC 10, comfortable 13, wealthy 15, aristocratic 18. Needs the Mark of Hospitality. [WGTE]</description>
+		</sheet>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">misc</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+		</setters>
+	</element>
+
+	<element name="Ring of Shared Suffering" type="Magic Item" source="Wayfinder’s Guide to Eberron" id="ID_WGTE_MAGIC_ITEM_RING_OF_SHARED_SUFFERING">
+		<description>
+			<p>These rings come in pairs. If you have the Mark of Sentinel, you can use a bonus action to link with the creature attuned to the other ring, or to end the link. While linked, it takes half of any damage dealt to it, and you take the rest, at any distance. Removing either ring ends the link. No one can attune to more than one of these rings.</p>
+			<p><i>Source: Wayfinder’s Guide to Eberron, p. 117</i></p>
+		</description>
+		<sheet action="Bonus Action">
+			<description>Link with the wearer of the paired ring, or end the link: you take half of any damage dealt to it. Needs the Mark of Sentinel. [WGTE]</description>
+		</sheet>
+		<setters>
+			<set name="category">Rings</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">ring</set>
+			<set name="type">Ring</set>
+			<set name="attunement">true</set>
+			<set name="rarity">Uncommon</set>
+		</setters>
+	</element>
+
+	<element name="Inquisitive’s Goggles" type="Magic Item" source="Wayfinder’s Guide to Eberron" id="ID_WGTE_MAGIC_ITEM_INQUISITIVES_GOGGLES">
+		<description>
+			<p>You need the Mark of Finding to attune to these goggles.</p>
+			<ul><li>You can add the intuition die from Hunter’s Intuition to your Wisdom (Insight) checks.</li><li>When you examine an object, you can make a Wisdom (Perception) check with a DC of 13 + the number of days since a living creature last touched it. On a success, you learn that creature’s species, and can at once use Imprint Prey on it.</li></ul>
+			<p class="indent"><i>Eberron: Rising from the Last War</i> replaced these with Finder’s Goggles.</p>
+			<p><i>Source: Wayfinder’s Guide to Eberron, p. 116</i></p>
+		</description>
+		<sheet>
+			<description>Add your intuition die to Insight checks. Perception check (DC 13 + days since last touched) to learn what species last touched an object. [WGTE]</description>
+		</sheet>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">head</set>
+			<set name="type">Wondrous Item</set>
+			<set name="attunement" addition="by a creature with the Mark of Finding">true</set>
+			<set name="rarity">Uncommon</set>
+		</setters>
+	</element>
+</elements>

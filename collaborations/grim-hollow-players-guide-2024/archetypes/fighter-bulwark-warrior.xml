@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Bulwark Warrior</name>
+		<description>Personal-use Aurora content for Grim Hollow: The Player’s Guide (2024 Rules). Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Bulwark Warrior" type="Archetype" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FIGHTER_BULWARK_WARRIOR">
+		<supports>Fighter Subclass</supports>
+		<description>
+			<p class="flavor">Hit me. No, really. I insist.</p>
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_FIGHTER_BULWARK_WARRIOR_PROTECTIVE_TAUNT" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_FIGHTER_BULWARK_WARRIOR_WEATHER_THE_STORM" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_FIGHTER_BULWARK_WARRIOR_THREATENING_PRESENCE" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_FIGHTER_BULWARK_WARRIOR_AGGRESSIVE_DEFENSE" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_FIGHTER_BULWARK_WARRIOR_IMPROVED_SECOND_WIND" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_FIGHTER_BULWARK_WARRIOR_HALT_THE_ASSAULT" />
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 74</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_FIGHTER_BULWARK_WARRIOR_PROTECTIVE_TAUNT" level="3" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_FIGHTER_BULWARK_WARRIOR_WEATHER_THE_STORM" level="3" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_FIGHTER_BULWARK_WARRIOR_THREATENING_PRESENCE" level="7" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_FIGHTER_BULWARK_WARRIOR_AGGRESSIVE_DEFENSE" level="10" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_FIGHTER_BULWARK_WARRIOR_IMPROVED_SECOND_WIND" level="15" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_FIGHTER_BULWARK_WARRIOR_HALT_THE_ASSAULT" level="18" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Protective Taunt" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_FIGHTER_BULWARK_WARRIOR_PROTECTIVE_TAUNT">
+		<description>
+			<p>Once per turn when you hit with a melee weapon or Unarmed Strike, you can taunt the creature. Until the start of your next turn, or until you are Incapacitated, it has Disadvantage on attack rolls against anyone but you. A creature can have only one Taunt at a time.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 74</i></p>
+		</description>
+		<sheet alt="Protective Taunt">
+			<description>Once per turn on a melee hit: the target has Disadvantage on attacks against anyone but you until your next turn. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 3: Weather the Storm" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_FIGHTER_BULWARK_WARRIOR_WEATHER_THE_STORM">
+		<description>
+			<p>As a Bonus Action, you toughen up for 1 minute. At the end of each of your turns, you gain Temporary Hit Points equal to your Fighter level plus your Constitution modifier. Once per Short or Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 74</i></p>
+		</description>
+		<sheet alt="Weather the Storm" action="Bonus Action" usage="1/Short Rest">
+			<description>For 1 minute, gain {{weather the storm}} Temporary HP at the end of each of your turns. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<stat name="weather the storm" value="level:fighter" bonus="base" />
+			<stat name="weather the storm" value="constitution:modifier" />
+		</rules>
+	</element>
+
+	<element name="Level 7: Threatening Presence" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_FIGHTER_BULWARK_WARRIOR_THREATENING_PRESENCE">
+		<description>
+			<p>As a Magic action, each creature of your choice in a 30-foot Emanation that can hear you makes a Wisdom save (DC 8 + your Constitution modifier + your Proficiency Bonus). On a failure, it takes 5d6 Psychic damage and has Disadvantage on attack rolls against anyone but you. You also regain Weather the Storm. You can do this twice per Long Rest, or three times from Fighter level 15.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 74</i></p>
+		</description>
+		<sheet alt="Threatening Presence" action="Action" usage="{{threatening presence:uses}}/Long Rest">
+			<description>Creatures within 30 ft. that hear you: DC {{threatening presence:dc}} Wis save or 5d6 Psychic damage and Disadvantage on attacks against others. Restores Weather the Storm. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<stat name="threatening presence:dc" value="8" bonus="base" />
+			<stat name="threatening presence:dc" value="proficiency" bonus="proficiency" />
+			<stat name="threatening presence:dc" value="constitution:modifier" bonus="ability" />
+			<stat name="threatening presence:uses" value="2" bonus="base" />
+			<stat name="threatening presence:uses" value="1" level="15" />
+		</rules>
+	</element>
+
+	<element name="Level 10: Aggressive Defense" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_FIGHTER_BULWARK_WARRIOR_AGGRESSIVE_DEFENSE">
+		<description>
+			<p>Once on each of your turns when you hit with a melee weapon or Unarmed Strike, you can lose Temporary Hit Points, up to half your Fighter level, to deal that much extra damage.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 74</i></p>
+		</description>
+		<sheet alt="Aggressive Defense">
+			<description>Once per turn on a melee hit, lose up to {{level:fighter:half}} Temporary HP to deal that much extra damage. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 15: Improved Second Wind" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_FIGHTER_BULWARK_WARRIOR_IMPROVED_SECOND_WIND">
+		<description>
+			<p>When you regain Hit Points from Second Wind, you also gain Temporary Hit Points equal to the roll’s total.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 74</i></p>
+		</description>
+		<sheet alt="Improved Second Wind">
+			<description>Second Wind also gives Temporary HP equal to the total. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 18: Halt the Assault" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_FIGHTER_BULWARK_WARRIOR_HALT_THE_ASSAULT">
+		<description>
+			<p>When another creature you can see within 5 feet is hit by an attack roll, you can take a Reaction to become the target. You have Resistance to all its damage.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 74</i></p>
+		</description>
+		<sheet alt="Halt the Assault" action="Reaction">
+			<description>When a creature within 5 ft. is hit, take the hit instead, with Resistance to the damage. [GHPG24]</description>
+		</sheet>
+	</element>
+</elements>

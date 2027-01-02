@@ -1,0 +1,1002 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Heritages</name>
+		<description>Personal-use Aurora content for Grim Hollow: The Player’s Guide (2024 Rules). Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Traditional Dragonborn Traits" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_BUILD_DRAGONBORN">
+		<supports>Dragonborn Heritage Build</supports>
+		<compendium display="false" />
+		<description>
+			<ul><li>Breath Weapon</li><li>Damage Resistance (the same type as your Breath Weapon)</li><li>Menacing Roar</li><li>Darkvision</li><li>Natural Movement</li><li>Powerful Build</li><li>Firm Influence</li><li>Moved by Faith</li></ul>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 13</i></p>
+		</description>
+		<rules>
+			<grant type="Racial Trait" id="ID_GHPG24_RACIAL_TRAIT_BREATH_WEAPON" />
+			<grant type="Racial Trait" id="ID_GHPG24_RACIAL_TRAIT_DAMAGE_RESISTANCE" />
+			<grant type="Racial Trait" id="ID_GHPG24_RACIAL_TRAIT_MENACING_ROAR" />
+			<grant type="Racial Trait" id="ID_GHPG24_RACIAL_TRAIT_DARKVISION" />
+			<grant type="Racial Trait" id="ID_GHPG24_RACIAL_TRAIT_NATURAL_MOVEMENT" />
+			<grant type="Racial Trait" id="ID_GHPG24_RACIAL_TRAIT_POWERFUL_BUILD" />
+			<grant type="Racial Trait" id="ID_GHPG24_RACIAL_TRAIT_FIRM_INFLUENCE" />
+			<grant type="Racial Trait" id="ID_GHPG24_RACIAL_TRAIT_MOVED_BY_FAITH" />
+		</rules>
+	</element>
+
+	<element name="Your Own Traits (Dragonborn)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_BUILD_DRAGONBORN_OWN">
+		<supports>Dragonborn Heritage Build</supports>
+		<compendium display="false" />
+		<description>
+			<p>Choose any eight heritage traits, whatever heritage they are listed under. You can take a trait twice for its improved version. The GM can limit this, for example to at least two from each category.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 11</i></p>
+		</description>
+		<rules>
+			<select type="Racial Trait" name="Heritage Trait (Dragonborn)" supports="Grim Hollow Trait" number="8" />
+		</rules>
+	</element>
+
+	<element name="Dragonborn (Grim Hollow)" type="Race" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACE_DRAGONBORN">
+		<description>
+			<p>Scaled, proud and blessed with dragonlike breath.</p>
+			<p class="indent"><b><i>Creature Type.</i></b> Humanoid</p>
+			<p class="indent"><b><i>Size.</i></b> Medium, usually over 6 feet tall.</p>
+			<p class="indent"><b><i>Speed.</i></b> 30 feet.</p>
+			<p class="indent"><b><i>Heritage Traits.</i></b> You have eight heritage traits. Take the traditional ones, or choose your own.</p>
+			<p class="indent"><b><i>Traditional Traits.</i></b> Breath Weapon, Damage Resistance (the same type as your Breath Weapon), Menacing Roar, Darkvision, Natural Movement, Powerful Build, Firm Influence, Moved by Faith.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 13</i></p>
+		</description>
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Improvement Option (Dragonborn)" supports="Custom Ability Score Improvement Option" requirements="!ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<grant type="Size" id="ID_SIZE_MEDIUM" />
+			<stat name="innate speed" value="30" bonus="base" />
+			<grant type="Language" id="ID_LANGUAGE_COMMON" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<select type="Language" name="Language (Dragonborn)" supports="Standard" number="2" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<select type="Language" name="Customized Language (Dragonborn)" supports="Custom Race Language" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" number="3" />
+			<select type="Racial Trait" name="Heritage Traits (Dragonborn)" supports="Dragonborn Heritage Build" />
+		</rules>
+	</element>
+
+	<element name="Traditional Dwarf Traits" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_BUILD_DWARF">
+		<supports>Dwarf Heritage Build</supports>
+		<compendium display="false" />
+		<description>
+			<ul><li>Damage Resistance (Poison)</li><li>Toughness</li><li>Weapon Aptitude</li><li>Darkvision</li><li>Poison Resilience</li><li>Steady</li><li>Artisanal Focus (Brewer’s Supplies, Mason’s Tools, or Smith’s Tools)</li><li>Crafter’s Eye</li></ul>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 14</i></p>
+		</description>
+		<rules>
+			<grant type="Racial Trait" id="ID_GHPG24_RACIAL_TRAIT_DAMAGE_RESISTANCE" />
+			<grant type="Racial Trait" id="ID_GHPG24_RACIAL_TRAIT_TOUGHNESS" />
+			<grant type="Racial Trait" id="ID_GHPG24_RACIAL_TRAIT_WEAPON_APTITUDE" />
+			<grant type="Racial Trait" id="ID_GHPG24_RACIAL_TRAIT_DARKVISION" />
+			<grant type="Racial Trait" id="ID_GHPG24_RACIAL_TRAIT_POISON_RESILIENCE" />
+			<grant type="Racial Trait" id="ID_GHPG24_RACIAL_TRAIT_STEADY" />
+			<grant type="Racial Trait" id="ID_GHPG24_RACIAL_TRAIT_ARTISANAL_FOCUS" />
+			<grant type="Racial Trait" id="ID_GHPG24_RACIAL_TRAIT_CRAFTERS_EYE" />
+		</rules>
+	</element>
+
+	<element name="Your Own Traits (Dwarf)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_BUILD_DWARF_OWN">
+		<supports>Dwarf Heritage Build</supports>
+		<compendium display="false" />
+		<description>
+			<p>Choose any eight heritage traits, whatever heritage they are listed under. You can take a trait twice for its improved version. The GM can limit this, for example to at least two from each category.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 11</i></p>
+		</description>
+		<rules>
+			<select type="Racial Trait" name="Heritage Trait (Dwarf)" supports="Grim Hollow Trait" number="8" />
+		</rules>
+	</element>
+
+	<element name="Slower Pace (Dwarf)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_BUILD_DWARF_SLOW">
+		<supports>Dwarf Slower Pace</supports>
+		<compendium display="false" />
+		<description>
+			<p>Your Speed is reduced by 5 feet, and you gain an extra heritage trait.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 14</i></p>
+		</description>
+		<rules>
+			<stat name="innate speed:misc" value="-5" />
+			<select type="Racial Trait" name="Extra Heritage Trait (Dwarf)" supports="Grim Hollow Trait" />
+		</rules>
+	</element>
+
+	<element name="Dwarf (Grim Hollow)" type="Race" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACE_DWARF">
+		<description>
+			<p>As stubborn and lasting as the mountains they mine.</p>
+			<p class="indent"><b><i>Creature Type.</i></b> Humanoid</p>
+			<p class="indent"><b><i>Size.</i></b> Medium, 4–5 feet tall.</p>
+			<p class="indent"><b><i>Speed.</i></b> 30 feet. Heavy armor doesn’t reduce it. You can reduce it by 5 feet to gain an extra heritage trait.</p>
+			<p class="indent"><b><i>Heritage Traits.</i></b> You have eight heritage traits. Take the traditional ones, or choose your own.</p>
+			<p class="indent"><b><i>Traditional Traits.</i></b> Damage Resistance (Poison), Toughness, Weapon Aptitude, Darkvision, Poison Resilience, Steady, Artisanal Focus (Brewer’s Supplies, Mason’s Tools, or Smith’s Tools), Crafter’s Eye.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 14</i></p>
+		</description>
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Improvement Option (Dwarf)" supports="Custom Ability Score Improvement Option" requirements="!ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<grant type="Size" id="ID_SIZE_MEDIUM" />
+			<stat name="innate speed" value="30" bonus="base" />
+			<grant type="Language" id="ID_LANGUAGE_COMMON" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<select type="Language" name="Language (Dwarf)" supports="Standard" number="2" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<select type="Language" name="Customized Language (Dwarf)" supports="Custom Race Language" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" number="3" />
+			<select type="Racial Trait" name="Heritage Traits (Dwarf)" supports="Dwarf Heritage Build" />
+			<select type="Racial Trait" name="Slower Pace (Dwarf)" supports="Dwarf Slower Pace" optional="true" />
+		</rules>
+	</element>
+
+	<element name="Traditional Elf Traits" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_BUILD_ELF">
+		<supports>Elf Heritage Build</supports>
+		<compendium display="false" />
+		<description>
+			<ul><li>Awakened Mind</li><li>Focused Mind</li><li>Weapon Aptitude</li><li>Darkvision</li><li>Meditative Rest</li><li>Shroud of the Wild</li><li>Inborn Perception</li><li>Magical Savvy</li></ul>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 15</i></p>
+		</description>
+		<rules>
+			<grant type="Racial Trait" id="ID_GHPG24_RACIAL_TRAIT_AWAKENED_MIND" />
+			<grant type="Racial Trait" id="ID_GHPG24_RACIAL_TRAIT_FOCUSED_MIND" />
+			<grant type="Racial Trait" id="ID_GHPG24_RACIAL_TRAIT_WEAPON_APTITUDE" />
+			<grant type="Racial Trait" id="ID_GHPG24_RACIAL_TRAIT_DARKVISION" />
+			<grant type="Racial Trait" id="ID_GHPG24_RACIAL_TRAIT_MEDITATIVE_REST" />
+			<grant type="Racial Trait" id="ID_GHPG24_RACIAL_TRAIT_SHROUD_OF_THE_WILD" />
+			<grant type="Racial Trait" id="ID_GHPG24_RACIAL_TRAIT_INBORN_PERCEPTION" />
+			<grant type="Racial Trait" id="ID_GHPG24_RACIAL_TRAIT_MAGICAL_SAVVY" />
+		</rules>
+	</element>
+
+	<element name="Your Own Traits (Elf)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_BUILD_ELF_OWN">
+		<supports>Elf Heritage Build</supports>
+		<compendium display="false" />
+		<description>
+			<p>Choose any eight heritage traits, whatever heritage they are listed under. You can take a trait twice for its improved version. The GM can limit this, for example to at least two from each category.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 11</i></p>
+		</description>
+		<rules>
+			<select type="Racial Trait" name="Heritage Trait (Elf)" supports="Grim Hollow Trait" number="8" />
+		</rules>
+	</element>
+
+	<element name="Elf (Grim Hollow)" type="Race" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACE_ELF">
+		<description>
+			<p>Graceful folk of the forests, who sing of what they lost.</p>
+			<p class="indent"><b><i>Creature Type.</i></b> Humanoid</p>
+			<p class="indent"><b><i>Size.</i></b> Medium, 5–6 feet tall.</p>
+			<p class="indent"><b><i>Speed.</i></b> 30 feet.</p>
+			<p class="indent"><b><i>Heritage Traits.</i></b> You have eight heritage traits. Take the traditional ones, or choose your own.</p>
+			<p class="indent"><b><i>Traditional Traits.</i></b> Awakened Mind, Focused Mind, Weapon Aptitude, Darkvision, Meditative Rest, Shroud of the Wild, Inborn Perception, Magical Savvy.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 15</i></p>
+		</description>
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Improvement Option (Elf)" supports="Custom Ability Score Improvement Option" requirements="!ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<grant type="Size" id="ID_SIZE_MEDIUM" />
+			<stat name="innate speed" value="30" bonus="base" />
+			<grant type="Language" id="ID_LANGUAGE_COMMON" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<select type="Language" name="Language (Elf)" supports="Standard" number="2" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<select type="Language" name="Customized Language (Elf)" supports="Custom Race Language" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" number="3" />
+			<select type="Racial Trait" name="Heritage Traits (Elf)" supports="Elf Heritage Build" />
+		</rules>
+	</element>
+
+	<element name="Traditional Gnome Traits" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_BUILD_GNOME">
+		<supports>Gnome Heritage Build</supports>
+		<compendium display="false" />
+		<description>
+			<ul><li>Magical Fortification</li><li>Quick Slip</li><li>Artifice Expertise</li><li>Darkvision</li><li>Fade Away</li><li>Magical Savvy</li><li>Masterful Aptitude</li><li>Nature’s Voice</li></ul>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 16</i></p>
+		</description>
+		<rules>
+			<grant type="Racial Trait" id="ID_GHPG24_RACIAL_TRAIT_MAGICAL_FORTIFICATION" />
+			<grant type="Racial Trait" id="ID_GHPG24_RACIAL_TRAIT_QUICK_SLIP" />
+			<grant type="Racial Trait" id="ID_GHPG24_RACIAL_TRAIT_ARTIFICE_EXPERTISE" />
+			<grant type="Racial Trait" id="ID_GHPG24_RACIAL_TRAIT_DARKVISION" />
+			<grant type="Racial Trait" id="ID_GHPG24_RACIAL_TRAIT_FADE_AWAY" />
+			<grant type="Racial Trait" id="ID_GHPG24_RACIAL_TRAIT_MAGICAL_SAVVY" />
+			<grant type="Racial Trait" id="ID_GHPG24_RACIAL_TRAIT_MASTERFUL_APTITUDE" />
+			<grant type="Racial Trait" id="ID_GHPG24_RACIAL_TRAIT_NATURES_VOICE" />
+		</rules>
+	</element>
+
+	<element name="Your Own Traits (Gnome)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_BUILD_GNOME_OWN">
+		<supports>Gnome Heritage Build</supports>
+		<compendium display="false" />
+		<description>
+			<p>Choose any eight heritage traits, whatever heritage they are listed under. You can take a trait twice for its improved version. The GM can limit this, for example to at least two from each category.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 11</i></p>
+		</description>
+		<rules>
+			<select type="Racial Trait" name="Heritage Trait (Gnome)" supports="Grim Hollow Trait" number="8" />
+		</rules>
+	</element>
+
+	<element name="Slower Pace (Gnome)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_BUILD_GNOME_SLOW">
+		<supports>Gnome Slower Pace</supports>
+		<compendium display="false" />
+		<description>
+			<p>Your Speed is reduced by 5 feet, and you gain an extra heritage trait.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 16</i></p>
+		</description>
+		<rules>
+			<stat name="innate speed:misc" value="-5" />
+			<select type="Racial Trait" name="Extra Heritage Trait (Gnome)" supports="Grim Hollow Trait" />
+		</rules>
+	</element>
+
+	<element name="Gnome (Grim Hollow)" type="Race" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACE_GNOME">
+		<description>
+			<p>Inventors for whom an explosion is part of the process.</p>
+			<p class="indent"><b><i>Creature Type.</i></b> Humanoid</p>
+			<p class="indent"><b><i>Size.</i></b> Small, 3–4 feet tall.</p>
+			<p class="indent"><b><i>Speed.</i></b> 30 feet. You can reduce it by 5 feet to gain an extra heritage trait.</p>
+			<p class="indent"><b><i>Heritage Traits.</i></b> You have eight heritage traits. Take the traditional ones, or choose your own.</p>
+			<p class="indent"><b><i>Traditional Traits.</i></b> Magical Fortification, Quick Slip, Artifice Expertise, Darkvision, Fade Away, Magical Savvy, Masterful Aptitude, Nature’s Voice.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 16</i></p>
+		</description>
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Improvement Option (Gnome)" supports="Custom Ability Score Improvement Option" requirements="!ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<grant type="Size" id="ID_SIZE_SMALL" />
+			<stat name="innate speed" value="30" bonus="base" />
+			<grant type="Language" id="ID_LANGUAGE_COMMON" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<select type="Language" name="Language (Gnome)" supports="Standard" number="2" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<select type="Language" name="Customized Language (Gnome)" supports="Custom Race Language" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" number="3" />
+			<select type="Racial Trait" name="Heritage Traits (Gnome)" supports="Gnome Heritage Build" />
+			<select type="Racial Trait" name="Slower Pace (Gnome)" supports="Gnome Slower Pace" optional="true" />
+		</rules>
+	</element>
+
+	<element name="Traditional Halfling Traits" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_BUILD_HALFLING">
+		<supports>Halfling Heritage Build</supports>
+		<compendium display="false" />
+		<description>
+			<ul><li>Brave</li><li>Creature Cover</li><li>Lucky</li><li>Helping Hand</li><li>Pass Through</li><li>Power Nap</li><li>Artisanal Focus (Brewer’s Supplies, Cook’s Utensils, or Potter’s Tools)</li><li>Embrace the Past</li></ul>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 17</i></p>
+		</description>
+		<rules>
+			<grant type="Racial Trait" id="ID_GHPG24_RACIAL_TRAIT_BRAVE" />
+			<grant type="Racial Trait" id="ID_GHPG24_RACIAL_TRAIT_CREATURE_COVER" />
+			<grant type="Racial Trait" id="ID_GHPG24_RACIAL_TRAIT_LUCKY" />
+			<grant type="Racial Trait" id="ID_GHPG24_RACIAL_TRAIT_HELPING_HAND" />
+			<grant type="Racial Trait" id="ID_GHPG24_RACIAL_TRAIT_PASS_THROUGH" />
+			<grant type="Racial Trait" id="ID_GHPG24_RACIAL_TRAIT_POWER_NAP" />
+			<grant type="Racial Trait" id="ID_GHPG24_RACIAL_TRAIT_ARTISANAL_FOCUS" />
+			<grant type="Racial Trait" id="ID_GHPG24_RACIAL_TRAIT_EMBRACE_THE_PAST" />
+		</rules>
+	</element>
+
+	<element name="Your Own Traits (Halfling)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_BUILD_HALFLING_OWN">
+		<supports>Halfling Heritage Build</supports>
+		<compendium display="false" />
+		<description>
+			<p>Choose any eight heritage traits, whatever heritage they are listed under. You can take a trait twice for its improved version. The GM can limit this, for example to at least two from each category.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 11</i></p>
+		</description>
+		<rules>
+			<select type="Racial Trait" name="Heritage Trait (Halfling)" supports="Grim Hollow Trait" number="8" />
+		</rules>
+	</element>
+
+	<element name="Slower Pace (Halfling)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_BUILD_HALFLING_SLOW">
+		<supports>Halfling Slower Pace</supports>
+		<compendium display="false" />
+		<description>
+			<p>Your Speed is reduced by 5 feet, and you gain an extra heritage trait.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 17</i></p>
+		</description>
+		<rules>
+			<stat name="innate speed:misc" value="-5" />
+			<select type="Racial Trait" name="Extra Heritage Trait (Halfling)" supports="Grim Hollow Trait" />
+		</rules>
+	</element>
+
+	<element name="Halfling (Grim Hollow)" type="Race" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACE_HALFLING">
+		<description>
+			<p>Small, sociable and better at surviving than anyone expects.</p>
+			<p class="indent"><b><i>Creature Type.</i></b> Humanoid</p>
+			<p class="indent"><b><i>Size.</i></b> Small, about 3 feet tall.</p>
+			<p class="indent"><b><i>Speed.</i></b> 30 feet. You can reduce it by 5 feet to gain an extra heritage trait.</p>
+			<p class="indent"><b><i>Heritage Traits.</i></b> You have eight heritage traits. Take the traditional ones, or choose your own.</p>
+			<p class="indent"><b><i>Traditional Traits.</i></b> Brave, Creature Cover, Lucky, Helping Hand, Pass Through, Power Nap, Artisanal Focus (Brewer’s Supplies, Cook’s Utensils, or Potter’s Tools), Embrace the Past.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 17</i></p>
+		</description>
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Improvement Option (Halfling)" supports="Custom Ability Score Improvement Option" requirements="!ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<grant type="Size" id="ID_SIZE_SMALL" />
+			<stat name="innate speed" value="30" bonus="base" />
+			<grant type="Language" id="ID_LANGUAGE_COMMON" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<select type="Language" name="Language (Halfling)" supports="Standard" number="2" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<select type="Language" name="Customized Language (Halfling)" supports="Custom Race Language" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" number="3" />
+			<select type="Racial Trait" name="Heritage Traits (Halfling)" supports="Halfling Heritage Build" />
+			<select type="Racial Trait" name="Slower Pace (Halfling)" supports="Halfling Slower Pace" optional="true" />
+		</rules>
+	</element>
+
+	<element name="Traditional Human Traits" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_BUILD_HUMAN">
+		<supports>Human Heritage Build</supports>
+		<compendium display="false" />
+		<description>
+			<ul><li>Awesome Critical</li><li>First Strike</li><li>Weapon Aptitude</li><li>Helping Hand</li><li>Intrinsic Orientation</li><li>Artisanal Focus</li><li>Keen Survivor</li><li>Skill Prowess</li></ul>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 18</i></p>
+		</description>
+		<rules>
+			<grant type="Racial Trait" id="ID_GHPG24_RACIAL_TRAIT_AWESOME_CRITICAL" />
+			<grant type="Racial Trait" id="ID_GHPG24_RACIAL_TRAIT_FIRST_STRIKE" />
+			<grant type="Racial Trait" id="ID_GHPG24_RACIAL_TRAIT_WEAPON_APTITUDE" />
+			<grant type="Racial Trait" id="ID_GHPG24_RACIAL_TRAIT_HELPING_HAND" />
+			<grant type="Racial Trait" id="ID_GHPG24_RACIAL_TRAIT_INTRINSIC_ORIENTATION" />
+			<grant type="Racial Trait" id="ID_GHPG24_RACIAL_TRAIT_ARTISANAL_FOCUS" />
+			<grant type="Racial Trait" id="ID_GHPG24_RACIAL_TRAIT_KEEN_SURVIVOR" />
+			<grant type="Racial Trait" id="ID_GHPG24_RACIAL_TRAIT_SKILL_PROWESS" />
+		</rules>
+	</element>
+
+	<element name="Your Own Traits (Human)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_BUILD_HUMAN_OWN">
+		<supports>Human Heritage Build</supports>
+		<compendium display="false" />
+		<description>
+			<p>Choose any eight heritage traits, whatever heritage they are listed under. You can take a trait twice for its improved version. The GM can limit this, for example to at least two from each category.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 11</i></p>
+		</description>
+		<rules>
+			<select type="Racial Trait" name="Heritage Trait (Human)" supports="Grim Hollow Trait" number="8" />
+		</rules>
+	</element>
+
+	<element name="Human (Grim Hollow)" type="Race" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACE_HUMAN">
+		<description>
+			<p>Ambitious, adaptable and everywhere.</p>
+			<p class="indent"><b><i>Creature Type.</i></b> Humanoid</p>
+			<p class="indent"><b><i>Size.</i></b> Medium, 5–6 feet tall.</p>
+			<p class="indent"><b><i>Speed.</i></b> 30 feet.</p>
+			<p class="indent"><b><i>Heritage Traits.</i></b> You have eight heritage traits. Take the traditional ones, or choose your own.</p>
+			<p class="indent"><b><i>Traditional Traits.</i></b> Awesome Critical, First Strike, Weapon Aptitude, Helping Hand, Intrinsic Orientation, Artisanal Focus, Keen Survivor, Skill Prowess.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 18</i></p>
+		</description>
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Improvement Option (Human)" supports="Custom Ability Score Improvement Option" requirements="!ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<grant type="Size" id="ID_SIZE_MEDIUM" />
+			<stat name="innate speed" value="30" bonus="base" />
+			<grant type="Language" id="ID_LANGUAGE_COMMON" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<select type="Language" name="Language (Human)" supports="Standard" number="2" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<select type="Language" name="Customized Language (Human)" supports="Custom Race Language" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" number="3" />
+			<select type="Racial Trait" name="Heritage Traits (Human)" supports="Human Heritage Build" />
+		</rules>
+	</element>
+
+	<element name="Traditional Dreamer Traits" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_BUILD_DREAMER">
+		<supports>Dreamer Heritage Build</supports>
+		<compendium display="false" />
+		<description>
+			<ul><li>Quick Initiative</li><li>Stalwart Reserves</li><li>Darkvision</li><li>Helping Hand</li><li>Power Nap</li><li>Dreamwalking</li><li>Improviser</li><li>Inborn Perception</li></ul>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 19</i></p>
+		</description>
+		<rules>
+			<grant type="Racial Trait" id="ID_GHPG24_RACIAL_TRAIT_QUICK_INITIATIVE" />
+			<grant type="Racial Trait" id="ID_GHPG24_RACIAL_TRAIT_STALWART_RESERVES" />
+			<grant type="Racial Trait" id="ID_GHPG24_RACIAL_TRAIT_DARKVISION" />
+			<grant type="Racial Trait" id="ID_GHPG24_RACIAL_TRAIT_HELPING_HAND" />
+			<grant type="Racial Trait" id="ID_GHPG24_RACIAL_TRAIT_POWER_NAP" />
+			<grant type="Racial Trait" id="ID_GHPG24_RACIAL_TRAIT_DREAMWALKING" />
+			<grant type="Racial Trait" id="ID_GHPG24_RACIAL_TRAIT_IMPROVISER" />
+			<grant type="Racial Trait" id="ID_GHPG24_RACIAL_TRAIT_INBORN_PERCEPTION" />
+		</rules>
+	</element>
+
+	<element name="Your Own Traits (Dreamer)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_BUILD_DREAMER_OWN">
+		<supports>Dreamer Heritage Build</supports>
+		<compendium display="false" />
+		<description>
+			<p>Choose any eight heritage traits, whatever heritage they are listed under. You can take a trait twice for its improved version. The GM can limit this, for example to at least two from each category.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 11</i></p>
+		</description>
+		<rules>
+			<select type="Racial Trait" name="Heritage Trait (Dreamer)" supports="Grim Hollow Trait" number="8" />
+		</rules>
+	</element>
+
+	<element name="Dreamer (Grim Hollow)" type="Race" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACE_DREAMER">
+		<description>
+			<p>You slept for ages, and the dreams came with you.</p>
+			<p class="indent"><b><i>Creature Type.</i></b> Humanoid</p>
+			<p class="indent"><b><i>Size.</i></b> Medium, 5–6 feet tall.</p>
+			<p class="indent"><b><i>Speed.</i></b> 30 feet.</p>
+			<p class="indent"><b><i>Heritage Traits.</i></b> You have eight heritage traits. Take the traditional ones, or choose your own.</p>
+			<p class="indent"><b><i>Traditional Traits.</i></b> Quick Initiative, Stalwart Reserves, Darkvision, Helping Hand, Power Nap, Dreamwalking, Improviser, Inborn Perception.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 19</i></p>
+		</description>
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Improvement Option (Dreamer)" supports="Custom Ability Score Improvement Option" requirements="!ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<grant type="Size" id="ID_SIZE_MEDIUM" />
+			<stat name="innate speed" value="30" bonus="base" />
+			<grant type="Language" id="ID_LANGUAGE_COMMON" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<select type="Language" name="Language (Dreamer)" supports="Standard" number="2" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<select type="Language" name="Customized Language (Dreamer)" supports="Custom Race Language" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" number="3" />
+			<select type="Racial Trait" name="Heritage Traits (Dreamer)" supports="Dreamer Heritage Build" />
+		</rules>
+	</element>
+
+	<element name="Traditional Grudgel Traits" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_BUILD_GRUDGEL">
+		<supports>Grudgel Heritage Build</supports>
+		<compendium display="false" />
+		<description>
+			<ul><li>Battlefield Control</li><li>Centered</li><li>Darkvision</li><li>Powerful Build</li><li>Tireless</li><li>Artisanal Focus</li><li>Impromptu Artisan</li><li>Magical Savvy</li></ul>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 20</i></p>
+		</description>
+		<rules>
+			<grant type="Racial Trait" id="ID_GHPG24_RACIAL_TRAIT_BATTLEFIELD_CONTROL" />
+			<grant type="Racial Trait" id="ID_GHPG24_RACIAL_TRAIT_CENTERED" />
+			<grant type="Racial Trait" id="ID_GHPG24_RACIAL_TRAIT_DARKVISION" />
+			<grant type="Racial Trait" id="ID_GHPG24_RACIAL_TRAIT_POWERFUL_BUILD" />
+			<grant type="Racial Trait" id="ID_GHPG24_RACIAL_TRAIT_TIRELESS" />
+			<grant type="Racial Trait" id="ID_GHPG24_RACIAL_TRAIT_ARTISANAL_FOCUS" />
+			<grant type="Racial Trait" id="ID_GHPG24_RACIAL_TRAIT_IMPROMPTU_ARTISAN" />
+			<grant type="Racial Trait" id="ID_GHPG24_RACIAL_TRAIT_MAGICAL_SAVVY" />
+		</rules>
+	</element>
+
+	<element name="Your Own Traits (Grudgel)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_BUILD_GRUDGEL_OWN">
+		<supports>Grudgel Heritage Build</supports>
+		<compendium display="false" />
+		<description>
+			<p>Choose any eight heritage traits, whatever heritage they are listed under. You can take a trait twice for its improved version. The GM can limit this, for example to at least two from each category.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 11</i></p>
+		</description>
+		<rules>
+			<select type="Racial Trait" name="Heritage Trait (Grudgel)" supports="Grim Hollow Trait" number="8" />
+		</rules>
+	</element>
+
+	<element name="Grudgel (Grim Hollow)" type="Race" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACE_GRUDGEL">
+		<description>
+			<p>Wanderers and crafters, heirs of the orcs who sailed away.</p>
+			<p class="indent"><b><i>Creature Type.</i></b> Humanoid</p>
+			<p class="indent"><b><i>Size.</i></b> Medium, 6–7 feet tall.</p>
+			<p class="indent"><b><i>Speed.</i></b> 30 feet.</p>
+			<p class="indent"><b><i>Heritage Traits.</i></b> You have eight heritage traits. Take the traditional ones, or choose your own.</p>
+			<p class="indent"><b><i>Traditional Traits.</i></b> Battlefield Control, Centered, Darkvision, Powerful Build, Tireless, Artisanal Focus, Impromptu Artisan, Magical Savvy.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 20</i></p>
+		</description>
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Improvement Option (Grudgel)" supports="Custom Ability Score Improvement Option" requirements="!ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<grant type="Size" id="ID_SIZE_MEDIUM" />
+			<stat name="innate speed" value="30" bonus="base" />
+			<grant type="Language" id="ID_LANGUAGE_COMMON" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<select type="Language" name="Language (Grudgel)" supports="Standard" number="2" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<select type="Language" name="Customized Language (Grudgel)" supports="Custom Race Language" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" number="3" />
+			<select type="Racial Trait" name="Heritage Traits (Grudgel)" supports="Grudgel Heritage Build" />
+		</rules>
+	</element>
+
+	<element name="Traditional Laneshi Traits" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_BUILD_LANESHI">
+		<supports>Laneshi Heritage Build</supports>
+		<compendium display="false" />
+		<description>
+			<ul><li>Awakened Mind</li><li>Psychic Spirit</li><li>Amphibious</li><li>Darkvision</li><li>Swimmer</li><li>Animal Friend</li><li>Magical Savvy (a Necromancy cantrip)</li><li>Nature’s Voice</li></ul>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 21</i></p>
+		</description>
+		<rules>
+			<grant type="Racial Trait" id="ID_GHPG24_RACIAL_TRAIT_AWAKENED_MIND" />
+			<grant type="Racial Trait" id="ID_GHPG24_RACIAL_TRAIT_PSYCHIC_SPIRIT" />
+			<grant type="Racial Trait" id="ID_GHPG24_RACIAL_TRAIT_AMPHIBIOUS" />
+			<grant type="Racial Trait" id="ID_GHPG24_RACIAL_TRAIT_DARKVISION" />
+			<grant type="Racial Trait" id="ID_GHPG24_RACIAL_TRAIT_SWIMMER" />
+			<grant type="Racial Trait" id="ID_GHPG24_RACIAL_TRAIT_ANIMAL_FRIEND" />
+			<grant type="Racial Trait" id="ID_GHPG24_RACIAL_TRAIT_MAGICAL_SAVVY" />
+			<grant type="Racial Trait" id="ID_GHPG24_RACIAL_TRAIT_NATURES_VOICE" />
+		</rules>
+	</element>
+
+	<element name="Your Own Traits (Laneshi)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_BUILD_LANESHI_OWN">
+		<supports>Laneshi Heritage Build</supports>
+		<compendium display="false" />
+		<description>
+			<p>Choose any eight heritage traits, whatever heritage they are listed under. You can take a trait twice for its improved version. The GM can limit this, for example to at least two from each category.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 11</i></p>
+		</description>
+		<rules>
+			<select type="Racial Trait" name="Heritage Trait (Laneshi)" supports="Grim Hollow Trait" number="8" />
+		</rules>
+	</element>
+
+	<element name="Laneshi (Grim Hollow)" type="Race" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACE_LANESHI">
+		<description>
+			<p>Folk from under the sea, at ease with the dead.</p>
+			<p class="indent"><b><i>Creature Type.</i></b> Humanoid</p>
+			<p class="indent"><b><i>Size.</i></b> Medium, 5–6 feet tall.</p>
+			<p class="indent"><b><i>Speed.</i></b> 30 feet. You also have a Swim Speed of 30 feet.</p>
+			<p class="indent"><b><i>Heritage Traits.</i></b> You have eight heritage traits. Take the traditional ones, or choose your own.</p>
+			<p class="indent"><b><i>Traditional Traits.</i></b> Awakened Mind, Psychic Spirit, Amphibious, Darkvision, Swimmer, Animal Friend, Magical Savvy (a Necromancy cantrip), Nature’s Voice.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 21</i></p>
+		</description>
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Improvement Option (Laneshi)" supports="Custom Ability Score Improvement Option" requirements="!ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<grant type="Size" id="ID_SIZE_MEDIUM" />
+			<stat name="innate speed" value="30" bonus="base" />
+			<grant type="Language" id="ID_LANGUAGE_COMMON" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<select type="Language" name="Language (Laneshi)" supports="Standard" number="2" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<select type="Language" name="Customized Language (Laneshi)" supports="Custom Race Language" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" number="3" />
+			<select type="Racial Trait" name="Heritage Traits (Laneshi)" supports="Laneshi Heritage Build" />
+			<stat name="innate speed:swim" value="30" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Traditional Ogresh Traits" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_BUILD_OGRESH">
+		<supports>Ogresh Heritage Build</supports>
+		<compendium display="false" />
+		<description>
+			<ul><li>Enemy in Motion</li><li>Focused Mind</li><li>Environmental Awareness</li><li>Natural Movement</li><li>Powerful Build</li><li>Calculating Listener</li><li>Commanding Insight</li><li>Persuasive Knack</li></ul>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 22</i></p>
+		</description>
+		<rules>
+			<grant type="Racial Trait" id="ID_GHPG24_RACIAL_TRAIT_ENEMY_IN_MOTION" />
+			<grant type="Racial Trait" id="ID_GHPG24_RACIAL_TRAIT_FOCUSED_MIND" />
+			<grant type="Racial Trait" id="ID_GHPG24_RACIAL_TRAIT_ENVIRONMENTAL_AWARENESS" />
+			<grant type="Racial Trait" id="ID_GHPG24_RACIAL_TRAIT_NATURAL_MOVEMENT" />
+			<grant type="Racial Trait" id="ID_GHPG24_RACIAL_TRAIT_POWERFUL_BUILD" />
+			<grant type="Racial Trait" id="ID_GHPG24_RACIAL_TRAIT_CALCULATING_LISTENER" />
+			<grant type="Racial Trait" id="ID_GHPG24_RACIAL_TRAIT_COMMANDING_INSIGHT" />
+			<grant type="Racial Trait" id="ID_GHPG24_RACIAL_TRAIT_PERSUASIVE_KNACK" />
+		</rules>
+	</element>
+
+	<element name="Your Own Traits (Ogresh)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_BUILD_OGRESH_OWN">
+		<supports>Ogresh Heritage Build</supports>
+		<compendium display="false" />
+		<description>
+			<p>Choose any eight heritage traits, whatever heritage they are listed under. You can take a trait twice for its improved version. The GM can limit this, for example to at least two from each category.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 11</i></p>
+		</description>
+		<rules>
+			<select type="Racial Trait" name="Heritage Trait (Ogresh)" supports="Grim Hollow Trait" number="8" />
+		</rules>
+	</element>
+
+	<element name="Ogresh (Grim Hollow)" type="Race" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACE_OGRESH">
+		<description>
+			<p>Gentle, wise and very large.</p>
+			<p class="indent"><b><i>Creature Type.</i></b> Humanoid</p>
+			<p class="indent"><b><i>Size.</i></b> Medium, 6–7 feet tall.</p>
+			<p class="indent"><b><i>Speed.</i></b> 30 feet.</p>
+			<p class="indent"><b><i>Heritage Traits.</i></b> You have eight heritage traits. Take the traditional ones, or choose your own.</p>
+			<p class="indent"><b><i>Traditional Traits.</i></b> Enemy in Motion, Focused Mind, Environmental Awareness, Natural Movement, Powerful Build, Calculating Listener, Commanding Insight, Persuasive Knack.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 22</i></p>
+		</description>
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Improvement Option (Ogresh)" supports="Custom Ability Score Improvement Option" requirements="!ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<grant type="Size" id="ID_SIZE_MEDIUM" />
+			<stat name="innate speed" value="30" bonus="base" />
+			<grant type="Language" id="ID_LANGUAGE_COMMON" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<select type="Language" name="Language (Ogresh)" supports="Standard" number="2" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<select type="Language" name="Customized Language (Ogresh)" supports="Custom Race Language" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" number="3" />
+			<select type="Racial Trait" name="Heritage Traits (Ogresh)" supports="Ogresh Heritage Build" />
+		</rules>
+	</element>
+
+	<element name="Your Own Traits (Accursed)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_BUILD_ACCURSED_OWN">
+		<supports>Accursed Heritage Build</supports>
+		<compendium display="false" />
+		<description>
+			<p>Choose any eight heritage traits, whatever heritage they are listed under. You can take a trait twice for its improved version. The GM can limit this, for example to at least two from each category.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 11</i></p>
+		</description>
+		<rules>
+			<select type="Racial Trait" name="Heritage Trait (Accursed)" supports="Grim Hollow Trait" number="8" />
+		</rules>
+	</element>
+
+	<element name="Slower Pace (Accursed)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_BUILD_ACCURSED_SLOW">
+		<supports>Accursed Slower Pace</supports>
+		<compendium display="false" />
+		<description>
+			<p>Your Speed is reduced by 5 feet, and you gain an extra heritage trait.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 23</i></p>
+		</description>
+		<rules>
+			<stat name="innate speed:misc" value="-5" />
+			<select type="Racial Trait" name="Extra Heritage Trait (Accursed)" supports="Grim Hollow Trait" />
+		</rules>
+	</element>
+
+	<element name="Accursed (Grim Hollow)" type="Race" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACE_ACCURSED">
+		<description>
+			<p>There is no one else like you, whatever you are.</p>
+			<p class="indent"><b><i>Creature Type.</i></b> Humanoid</p>
+			<p class="indent"><b><i>Size.</i></b> Small or Medium, under 3 feet to over 6 feet tall. Choose when you pick this heritage.</p>
+			<p class="indent"><b><i>Speed.</i></b> 30 feet. If you are Small, you can reduce it by 5 feet to gain an extra heritage trait.</p>
+			<p class="indent"><b><i>Heritage Traits.</i></b> You have eight heritage traits of your choice.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 23</i></p>
+		</description>
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Improvement Option (Accursed)" supports="Custom Ability Score Improvement Option" requirements="!ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<select type="Racial Trait" name="Size (Accursed)" supports="ID_INTERNAL_RACIAL_TRAIT_SMALL|ID_INTERNAL_RACIAL_TRAIT_MEDIUM" />
+			<stat name="innate speed" value="30" bonus="base" />
+			<grant type="Language" id="ID_LANGUAGE_COMMON" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<select type="Language" name="Language (Accursed)" supports="Standard" number="2" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<select type="Language" name="Customized Language (Accursed)" supports="Custom Race Language" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" number="3" />
+			<select type="Racial Trait" name="Heritage Traits (Accursed)" supports="Accursed Heritage Build" />
+			<select type="Racial Trait" name="Slower Pace (Accursed)" supports="Accursed Slower Pace" optional="true" />
+		</rules>
+	</element>
+
+	<element name="Traditional Arisen Traits" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_BUILD_ARISEN">
+		<supports>Arisen Heritage Build</supports>
+		<compendium display="false" />
+		<description>
+			<ul><li>Magical Fortification</li><li>Tenacious</li><li>Toughness</li><li>Artificial Form</li><li>Inured to the Elements</li><li>Embrace the Past</li><li>Magical Insight</li><li>Unnatural Healer</li></ul>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 24</i></p>
+		</description>
+		<rules>
+			<grant type="Racial Trait" id="ID_GHPG24_RACIAL_TRAIT_MAGICAL_FORTIFICATION" />
+			<grant type="Racial Trait" id="ID_GHPG24_RACIAL_TRAIT_TENACIOUS" />
+			<grant type="Racial Trait" id="ID_GHPG24_RACIAL_TRAIT_TOUGHNESS" />
+			<grant type="Racial Trait" id="ID_GHPG24_RACIAL_TRAIT_ARTIFICIAL_FORM" />
+			<grant type="Racial Trait" id="ID_GHPG24_RACIAL_TRAIT_INURED_TO_THE_ELEMENTS" />
+			<grant type="Racial Trait" id="ID_GHPG24_RACIAL_TRAIT_EMBRACE_THE_PAST" />
+			<grant type="Racial Trait" id="ID_GHPG24_RACIAL_TRAIT_MAGICAL_INSIGHT" />
+			<grant type="Racial Trait" id="ID_GHPG24_RACIAL_TRAIT_UNNATURAL_HEALER" />
+		</rules>
+	</element>
+
+	<element name="Your Own Traits (Arisen)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_BUILD_ARISEN_OWN">
+		<supports>Arisen Heritage Build</supports>
+		<compendium display="false" />
+		<description>
+			<p>Choose any eight heritage traits, whatever heritage they are listed under. You can take a trait twice for its improved version. The GM can limit this, for example to at least two from each category.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 11</i></p>
+		</description>
+		<rules>
+			<select type="Racial Trait" name="Heritage Trait (Arisen)" supports="Grim Hollow Trait" number="8" />
+		</rules>
+	</element>
+
+	<element name="Slower Pace (Arisen)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_BUILD_ARISEN_SLOW">
+		<supports>Arisen Slower Pace</supports>
+		<compendium display="false" />
+		<description>
+			<p>Your Speed is reduced by 5 feet, and you gain an extra heritage trait.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 24</i></p>
+		</description>
+		<rules>
+			<stat name="innate speed:misc" value="-5" />
+			<select type="Racial Trait" name="Extra Heritage Trait (Arisen)" supports="Grim Hollow Trait" />
+		</rules>
+	</element>
+
+	<element name="Arisen (Grim Hollow)" type="Race" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACE_ARISEN">
+		<description>
+			<p>Someone made you and gave you life. Nobody asked you first.</p>
+			<p class="indent"><b><i>Creature Type.</i></b> Humanoid</p>
+			<p class="indent"><b><i>Size.</i></b> Small or Medium, 2–7 feet tall. Choose when you pick this heritage.</p>
+			<p class="indent"><b><i>Speed.</i></b> 30 feet. If you are Small, you can reduce it by 5 feet to gain an extra heritage trait.</p>
+			<p class="indent"><b><i>Heritage Traits.</i></b> You have eight heritage traits. Take the traditional ones, or choose your own.</p>
+			<p class="indent"><b><i>Traditional Traits.</i></b> Magical Fortification, Tenacious, Toughness, Artificial Form, Inured to the Elements, Embrace the Past, Magical Insight, Unnatural Healer.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 24</i></p>
+		</description>
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Improvement Option (Arisen)" supports="Custom Ability Score Improvement Option" requirements="!ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<select type="Racial Trait" name="Size (Arisen)" supports="ID_INTERNAL_RACIAL_TRAIT_SMALL|ID_INTERNAL_RACIAL_TRAIT_MEDIUM" />
+			<stat name="innate speed" value="30" bonus="base" />
+			<grant type="Language" id="ID_LANGUAGE_COMMON" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<select type="Language" name="Language (Arisen)" supports="Standard" number="2" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<select type="Language" name="Customized Language (Arisen)" supports="Custom Race Language" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" number="3" />
+			<select type="Racial Trait" name="Heritage Traits (Arisen)" supports="Arisen Heritage Build" />
+			<select type="Racial Trait" name="Slower Pace (Arisen)" supports="Arisen Slower Pace" optional="true" />
+		</rules>
+	</element>
+
+	<element name="Traditional Dhampir Traits" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_BUILD_DHAMPIR">
+		<supports>Dhampir Heritage Build</supports>
+		<compendium display="false" />
+		<description>
+			<ul><li>Draining Attack</li><li>Natural Attack (Fangs)</li><li>Well Protected</li><li>Climber</li><li>Darkvision</li><li>Eager Deceiver</li><li>Magical Savvy (Friends)</li><li>Magical Savant (Charm Person)</li></ul>
+			<p class="indent">The named spells are added directly. A level 1 spell can be cast once per Long Rest without a slot. Your spellcasting ability for them is the one for their spell list (your choice if there are several).</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 25</i></p>
+		</description>
+		<rules>
+			<grant type="Racial Trait" id="ID_GHPG24_RACIAL_TRAIT_DRAINING_ATTACK" />
+			<grant type="Racial Trait" id="ID_GHPG24_RACIAL_TRAIT_NATURAL_ATTACK" />
+			<grant type="Racial Trait" id="ID_GHPG24_RACIAL_TRAIT_WELL_PROTECTED" />
+			<grant type="Racial Trait" id="ID_GHPG24_RACIAL_TRAIT_CLIMBER" />
+			<grant type="Racial Trait" id="ID_GHPG24_RACIAL_TRAIT_DARKVISION" />
+			<grant type="Racial Trait" id="ID_GHPG24_RACIAL_TRAIT_EAGER_DECEIVER" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_FRIENDS" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_CHARM_PERSON" />
+		</rules>
+	</element>
+
+	<element name="Your Own Traits (Dhampir)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_BUILD_DHAMPIR_OWN">
+		<supports>Dhampir Heritage Build</supports>
+		<compendium display="false" />
+		<description>
+			<p>Choose any eight heritage traits, whatever heritage they are listed under. You can take a trait twice for its improved version. The GM can limit this, for example to at least two from each category.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 11</i></p>
+		</description>
+		<rules>
+			<select type="Racial Trait" name="Heritage Trait (Dhampir)" supports="Grim Hollow Trait" number="8" />
+		</rules>
+	</element>
+
+	<element name="Slower Pace (Dhampir)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_BUILD_DHAMPIR_SLOW">
+		<supports>Dhampir Slower Pace</supports>
+		<compendium display="false" />
+		<description>
+			<p>Your Speed is reduced by 5 feet, and you gain an extra heritage trait.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 25</i></p>
+		</description>
+		<rules>
+			<stat name="innate speed:misc" value="-5" />
+			<select type="Racial Trait" name="Extra Heritage Trait (Dhampir)" supports="Grim Hollow Trait" />
+		</rules>
+	</element>
+
+	<element name="Dhampir (Grim Hollow)" type="Race" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACE_DHAMPIR">
+		<description>
+			<p>Half a vampire, with most of the hunger.</p>
+			<p class="indent"><b><i>Creature Type.</i></b> Humanoid</p>
+			<p class="indent"><b><i>Size.</i></b> Small or Medium, like the humanoid you were. Choose when you pick this heritage.</p>
+			<p class="indent"><b><i>Speed.</i></b> 30 feet. If you are Small, you can reduce it by 5 feet to gain an extra heritage trait.</p>
+			<p class="indent"><b><i>Heritage Traits.</i></b> You have eight heritage traits. Take the traditional ones, or choose your own.</p>
+			<p class="indent"><b><i>Traditional Traits.</i></b> Draining Attack, Natural Attack (Fangs), Well Protected, Climber, Darkvision, Eager Deceiver, Magical Savvy (Friends), Magical Savant (Charm Person).</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 25</i></p>
+		</description>
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Improvement Option (Dhampir)" supports="Custom Ability Score Improvement Option" requirements="!ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<select type="Racial Trait" name="Size (Dhampir)" supports="ID_INTERNAL_RACIAL_TRAIT_SMALL|ID_INTERNAL_RACIAL_TRAIT_MEDIUM" />
+			<stat name="innate speed" value="30" bonus="base" />
+			<grant type="Language" id="ID_LANGUAGE_COMMON" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<select type="Language" name="Language (Dhampir)" supports="Standard" number="2" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<select type="Language" name="Customized Language (Dhampir)" supports="Custom Race Language" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" number="3" />
+			<select type="Racial Trait" name="Heritage Traits (Dhampir)" supports="Dhampir Heritage Build" />
+			<select type="Racial Trait" name="Slower Pace (Dhampir)" supports="Dhampir Slower Pace" optional="true" />
+		</rules>
+	</element>
+
+	<element name="Traditional Disembodied Traits" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_BUILD_DISEMBODIED">
+		<supports>Disembodied Heritage Build</supports>
+		<compendium display="false" />
+		<description>
+			<ul><li>Magical Fortification</li><li>Master of Distraction</li><li>Out of Phase</li><li>Ethereal Fade</li><li>Inured to the Elements</li><li>Magical Insight</li><li>Magical Savvy (Dancing Lights)</li><li>Magical Savant (Feather Fall)</li></ul>
+			<p class="indent">The named spells are added directly. A level 1 spell can be cast once per Long Rest without a slot. Your spellcasting ability for them is the one for their spell list (your choice if there are several).</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 26</i></p>
+		</description>
+		<rules>
+			<grant type="Racial Trait" id="ID_GHPG24_RACIAL_TRAIT_MAGICAL_FORTIFICATION" />
+			<grant type="Racial Trait" id="ID_GHPG24_RACIAL_TRAIT_MASTER_OF_DISTRACTION" />
+			<grant type="Racial Trait" id="ID_GHPG24_RACIAL_TRAIT_OUT_OF_PHASE" />
+			<grant type="Racial Trait" id="ID_GHPG24_RACIAL_TRAIT_ETHEREAL_FADE" />
+			<grant type="Racial Trait" id="ID_GHPG24_RACIAL_TRAIT_INURED_TO_THE_ELEMENTS" />
+			<grant type="Racial Trait" id="ID_GHPG24_RACIAL_TRAIT_MAGICAL_INSIGHT" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_DANCING_LIGHTS" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_FEATHER_FALL" />
+		</rules>
+	</element>
+
+	<element name="Your Own Traits (Disembodied)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_BUILD_DISEMBODIED_OWN">
+		<supports>Disembodied Heritage Build</supports>
+		<compendium display="false" />
+		<description>
+			<p>Choose any eight heritage traits, whatever heritage they are listed under. You can take a trait twice for its improved version. The GM can limit this, for example to at least two from each category.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 11</i></p>
+		</description>
+		<rules>
+			<select type="Racial Trait" name="Heritage Trait (Disembodied)" supports="Grim Hollow Trait" number="8" />
+		</rules>
+	</element>
+
+	<element name="Slower Pace (Disembodied)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_BUILD_DISEMBODIED_SLOW">
+		<supports>Disembodied Slower Pace</supports>
+		<compendium display="false" />
+		<description>
+			<p>Your Speed is reduced by 5 feet, and you gain an extra heritage trait.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 26</i></p>
+		</description>
+		<rules>
+			<stat name="innate speed:misc" value="-5" />
+			<select type="Racial Trait" name="Extra Heritage Trait (Disembodied)" supports="Grim Hollow Trait" />
+		</rules>
+	</element>
+
+	<element name="Disembodied (Grim Hollow)" type="Race" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACE_DISEMBODIED">
+		<description>
+			<p>A failed ritual left you between two worlds.</p>
+			<p class="indent"><b><i>Creature Type.</i></b> Humanoid</p>
+			<p class="indent"><b><i>Size.</i></b> Small or Medium, translucent and light. Choose when you pick this heritage.</p>
+			<p class="indent"><b><i>Speed.</i></b> 30 feet. If you are Small, you can reduce it by 5 feet to gain an extra heritage trait.</p>
+			<p class="indent"><b><i>Heritage Traits.</i></b> You have eight heritage traits. Take the traditional ones, or choose your own.</p>
+			<p class="indent"><b><i>Traditional Traits.</i></b> Magical Fortification, Master of Distraction, Out of Phase, Ethereal Fade, Inured to the Elements, Magical Insight, Magical Savvy (Dancing Lights), Magical Savant (Feather Fall).</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 26</i></p>
+		</description>
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Improvement Option (Disembodied)" supports="Custom Ability Score Improvement Option" requirements="!ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<select type="Racial Trait" name="Size (Disembodied)" supports="ID_INTERNAL_RACIAL_TRAIT_SMALL|ID_INTERNAL_RACIAL_TRAIT_MEDIUM" />
+			<stat name="innate speed" value="30" bonus="base" />
+			<grant type="Language" id="ID_LANGUAGE_COMMON" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<select type="Language" name="Language (Disembodied)" supports="Standard" number="2" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<select type="Language" name="Customized Language (Disembodied)" supports="Custom Race Language" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" number="3" />
+			<select type="Racial Trait" name="Heritage Traits (Disembodied)" supports="Disembodied Heritage Build" />
+			<select type="Racial Trait" name="Slower Pace (Disembodied)" supports="Disembodied Slower Pace" optional="true" />
+		</rules>
+	</element>
+
+	<element name="Traditional Downcast Traits" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_BUILD_DOWNCAST">
+		<supports>Downcast Heritage Build</supports>
+		<compendium display="false" />
+		<description>
+			<ul><li>Divine Sangromancy</li><li>Touch of Life</li><li>Inured to the Elements</li><li>Meditative Rest</li><li>Tireless</li><li>Magical Savvy (Thaumaturgy)</li><li>Magical Savant (Cleric spells only)</li><li>Moved by Faith</li></ul>
+			<p class="indent">The named spells are added directly. A level 1 spell can be cast once per Long Rest without a slot. Your spellcasting ability for them is the one for their spell list (your choice if there are several).</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 27</i></p>
+		</description>
+		<rules>
+			<grant type="Racial Trait" id="ID_GHPG24_RACIAL_TRAIT_DIVINE_SANGROMANCY" />
+			<grant type="Racial Trait" id="ID_GHPG24_RACIAL_TRAIT_TOUCH_OF_LIFE" />
+			<grant type="Racial Trait" id="ID_GHPG24_RACIAL_TRAIT_INURED_TO_THE_ELEMENTS" />
+			<grant type="Racial Trait" id="ID_GHPG24_RACIAL_TRAIT_MEDITATIVE_REST" />
+			<grant type="Racial Trait" id="ID_GHPG24_RACIAL_TRAIT_TIRELESS" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_THAUMATURGY" />
+			<select type="Spell" name="Magical Savant (Downcast)" supports="Cleric,1" />
+			<grant type="Racial Trait" id="ID_GHPG24_RACIAL_TRAIT_MOVED_BY_FAITH" />
+		</rules>
+	</element>
+
+	<element name="Your Own Traits (Downcast)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_BUILD_DOWNCAST_OWN">
+		<supports>Downcast Heritage Build</supports>
+		<compendium display="false" />
+		<description>
+			<p>Choose any eight heritage traits, whatever heritage they are listed under. You can take a trait twice for its improved version. The GM can limit this, for example to at least two from each category.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 11</i></p>
+		</description>
+		<rules>
+			<select type="Racial Trait" name="Heritage Trait (Downcast)" supports="Grim Hollow Trait" number="8" />
+		</rules>
+	</element>
+
+	<element name="Downcast (Grim Hollow)" type="Race" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACE_DOWNCAST">
+		<description>
+			<p>You were a celestial once. Now you are mortal.</p>
+			<p class="indent"><b><i>Creature Type.</i></b> Humanoid</p>
+			<p class="indent"><b><i>Size.</i></b> Medium, 5–6 feet tall.</p>
+			<p class="indent"><b><i>Speed.</i></b> 30 feet.</p>
+			<p class="indent"><b><i>Heritage Traits.</i></b> You have eight heritage traits. Take the traditional ones, or choose your own.</p>
+			<p class="indent"><b><i>Traditional Traits.</i></b> Divine Sangromancy, Touch of Life, Inured to the Elements, Meditative Rest, Tireless, Magical Savvy (Thaumaturgy), Magical Savant (Cleric spells only), Moved by Faith.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 27</i></p>
+		</description>
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Improvement Option (Downcast)" supports="Custom Ability Score Improvement Option" requirements="!ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<grant type="Size" id="ID_SIZE_MEDIUM" />
+			<stat name="innate speed" value="30" bonus="base" />
+			<grant type="Language" id="ID_LANGUAGE_COMMON" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<select type="Language" name="Language (Downcast)" supports="Standard" number="2" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<select type="Language" name="Customized Language (Downcast)" supports="Custom Race Language" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" number="3" />
+			<select type="Racial Trait" name="Heritage Traits (Downcast)" supports="Downcast Heritage Build" />
+		</rules>
+	</element>
+
+	<element name="Traditional Wechselkind Traits" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_BUILD_WECHSELKIND">
+		<supports>Wechselkind Heritage Build</supports>
+		<compendium display="false" />
+		<description>
+			<ul><li>Creature Cover</li><li>Magical Fortification</li><li>Artificial Form</li><li>Helping Hand</li><li>Pass Through</li><li>Magical Savvy (Minor Illusion)</li><li>Magical Savant (Disguise Self)</li><li>Intuitive Acrobat</li></ul>
+			<p class="indent">The named spells are added directly. A level 1 spell can be cast once per Long Rest without a slot. Your spellcasting ability for them is the one for their spell list (your choice if there are several).</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 28</i></p>
+		</description>
+		<rules>
+			<grant type="Racial Trait" id="ID_GHPG24_RACIAL_TRAIT_CREATURE_COVER" />
+			<grant type="Racial Trait" id="ID_GHPG24_RACIAL_TRAIT_MAGICAL_FORTIFICATION" />
+			<grant type="Racial Trait" id="ID_GHPG24_RACIAL_TRAIT_ARTIFICIAL_FORM" />
+			<grant type="Racial Trait" id="ID_GHPG24_RACIAL_TRAIT_HELPING_HAND" />
+			<grant type="Racial Trait" id="ID_GHPG24_RACIAL_TRAIT_PASS_THROUGH" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_MINOR_ILLUSION" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_DISGUISE_SELF" />
+			<grant type="Racial Trait" id="ID_GHPG24_RACIAL_TRAIT_INTUITIVE_ACROBAT" />
+		</rules>
+	</element>
+
+	<element name="Your Own Traits (Wechselkind)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_BUILD_WECHSELKIND_OWN">
+		<supports>Wechselkind Heritage Build</supports>
+		<compendium display="false" />
+		<description>
+			<p>Choose any eight heritage traits, whatever heritage they are listed under. You can take a trait twice for its improved version. The GM can limit this, for example to at least two from each category.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 11</i></p>
+		</description>
+		<rules>
+			<select type="Racial Trait" name="Heritage Trait (Wechselkind)" supports="Grim Hollow Trait" number="8" />
+		</rules>
+	</element>
+
+	<element name="Slower Pace (Wechselkind)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_BUILD_WECHSELKIND_SLOW">
+		<supports>Wechselkind Slower Pace</supports>
+		<compendium display="false" />
+		<description>
+			<p>Your Speed is reduced by 5 feet, and you gain an extra heritage trait.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 28</i></p>
+		</description>
+		<rules>
+			<stat name="innate speed:misc" value="-5" />
+			<select type="Racial Trait" name="Extra Heritage Trait (Wechselkind)" supports="Grim Hollow Trait" />
+		</rules>
+	</element>
+
+	<element name="Wechselkind (Grim Hollow)" type="Race" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACE_WECHSELKIND">
+		<description>
+			<p>A faerie-made doll, left in place of a stolen child.</p>
+			<p class="indent"><b><i>Creature Type.</i></b> Humanoid</p>
+			<p class="indent"><b><i>Size.</i></b> Small, 2–3 feet tall.</p>
+			<p class="indent"><b><i>Speed.</i></b> 30 feet. You can reduce it by 5 feet to gain an extra heritage trait.</p>
+			<p class="indent"><b><i>Heritage Traits.</i></b> You have eight heritage traits. Take the traditional ones, or choose your own.</p>
+			<p class="indent"><b><i>Traditional Traits.</i></b> Creature Cover, Magical Fortification, Artificial Form, Helping Hand, Pass Through, Magical Savvy (Minor Illusion), Magical Savant (Disguise Self), Intuitive Acrobat.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 28</i></p>
+		</description>
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Improvement Option (Wechselkind)" supports="Custom Ability Score Improvement Option" requirements="!ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<grant type="Size" id="ID_SIZE_SMALL" />
+			<stat name="innate speed" value="30" bonus="base" />
+			<grant type="Language" id="ID_LANGUAGE_COMMON" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<select type="Language" name="Language (Wechselkind)" supports="Standard" number="2" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<select type="Language" name="Customized Language (Wechselkind)" supports="Custom Race Language" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" number="3" />
+			<select type="Racial Trait" name="Heritage Traits (Wechselkind)" supports="Wechselkind Heritage Build" />
+			<select type="Racial Trait" name="Slower Pace (Wechselkind)" supports="Wechselkind Slower Pace" optional="true" />
+		</rules>
+	</element>
+
+	<element name="Traditional Wulven Traits" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_BUILD_WULVEN">
+		<supports>Wulven Heritage Build</supports>
+		<compendium display="false" />
+		<description>
+			<ul><li>Hunter’s Instinct</li><li>Natural Attack (Claws)</li><li>Pack Hunter</li><li>Burst of Speed</li><li>Climber</li><li>Athlete’s Spirit</li><li>Inborn Perception</li><li>Nature’s Voice</li></ul>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 29</i></p>
+		</description>
+		<rules>
+			<grant type="Racial Trait" id="ID_GHPG24_RACIAL_TRAIT_HUNTERS_INSTINCT" />
+			<grant type="Racial Trait" id="ID_GHPG24_RACIAL_TRAIT_NATURAL_ATTACK" />
+			<grant type="Racial Trait" id="ID_GHPG24_RACIAL_TRAIT_PACK_HUNTER" />
+			<grant type="Racial Trait" id="ID_GHPG24_RACIAL_TRAIT_BURST_OF_SPEED" />
+			<grant type="Racial Trait" id="ID_GHPG24_RACIAL_TRAIT_CLIMBER" />
+			<grant type="Racial Trait" id="ID_GHPG24_RACIAL_TRAIT_ATHLETES_SPIRIT" />
+			<grant type="Racial Trait" id="ID_GHPG24_RACIAL_TRAIT_INBORN_PERCEPTION" />
+			<grant type="Racial Trait" id="ID_GHPG24_RACIAL_TRAIT_NATURES_VOICE" />
+		</rules>
+	</element>
+
+	<element name="Your Own Traits (Wulven)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_BUILD_WULVEN_OWN">
+		<supports>Wulven Heritage Build</supports>
+		<compendium display="false" />
+		<description>
+			<p>Choose any eight heritage traits, whatever heritage they are listed under. You can take a trait twice for its improved version. The GM can limit this, for example to at least two from each category.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 11</i></p>
+		</description>
+		<rules>
+			<select type="Racial Trait" name="Heritage Trait (Wulven)" supports="Grim Hollow Trait" number="8" />
+		</rules>
+	</element>
+
+	<element name="Slower Pace (Wulven)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACIAL_TRAIT_BUILD_WULVEN_SLOW">
+		<supports>Wulven Slower Pace</supports>
+		<compendium display="false" />
+		<description>
+			<p>Your Speed is reduced by 5 feet, and you gain an extra heritage trait.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 29</i></p>
+		</description>
+		<rules>
+			<stat name="innate speed:misc" value="-5" />
+			<select type="Racial Trait" name="Extra Heritage Trait (Wulven)" supports="Grim Hollow Trait" />
+		</rules>
+	</element>
+
+	<element name="Wulven (Grim Hollow)" type="Race" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_RACE_WULVEN">
+		<description>
+			<p>The beast in your blood never quite sleeps.</p>
+			<p class="indent"><b><i>Creature Type.</i></b> Humanoid</p>
+			<p class="indent"><b><i>Size.</i></b> Small or Medium, like the folk you come from. Choose when you pick this heritage.</p>
+			<p class="indent"><b><i>Speed.</i></b> 30 feet. If you are Small, you can reduce it by 5 feet to gain an extra heritage trait.</p>
+			<p class="indent"><b><i>Heritage Traits.</i></b> You have eight heritage traits. Take the traditional ones, or choose your own.</p>
+			<p class="indent"><b><i>Traditional Traits.</i></b> Hunter’s Instinct, Natural Attack (Claws), Pack Hunter, Burst of Speed, Climber, Athlete’s Spirit, Inborn Perception, Nature’s Voice.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 29</i></p>
+		</description>
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Improvement Option (Wulven)" supports="Custom Ability Score Improvement Option" requirements="!ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<select type="Racial Trait" name="Size (Wulven)" supports="ID_INTERNAL_RACIAL_TRAIT_SMALL|ID_INTERNAL_RACIAL_TRAIT_MEDIUM" />
+			<stat name="innate speed" value="30" bonus="base" />
+			<grant type="Language" id="ID_LANGUAGE_COMMON" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<select type="Language" name="Language (Wulven)" supports="Standard" number="2" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<select type="Language" name="Customized Language (Wulven)" supports="Custom Race Language" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" number="3" />
+			<select type="Racial Trait" name="Heritage Traits (Wulven)" supports="Wulven Heritage Build" />
+			<select type="Racial Trait" name="Slower Pace (Wulven)" supports="Wulven Slower Pace" optional="true" />
+		</rules>
+	</element>
+</elements>

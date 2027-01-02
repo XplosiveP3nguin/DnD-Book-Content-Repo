@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Carver Guild</name>
+		<description>Personal-use Aurora content for Grim Hollow: The Player’s Guide (2024 Rules). Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Carver Guild" type="Archetype" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_MONSTER_HUNTER_CARVER_GUILD">
+		<supports>Monster Hunter Subclass</supports>
+		<description>
+			<p class="flavor">You walk toward the monster when everyone else is running from it.</p>
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_MONSTER_HUNTER_CARVER_GUILD_EQUIPPED_FOR_BATTLE" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_MONSTER_HUNTER_CARVER_GUILD_CLOSE_QUARTERS" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_MONSTER_HUNTER_CARVER_GUILD_TRUE_GRIT" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_MONSTER_HUNTER_CARVER_GUILD_TERRORIZE_THE_TERRORS" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_MONSTER_HUNTER_CARVER_GUILD_DEADLY_REDIRECT" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_MONSTER_HUNTER_CARVER_GUILD_CONTROLLED_FOOTWORK" />
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 54</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_MONSTER_HUNTER_CARVER_GUILD_EQUIPPED_FOR_BATTLE" level="3" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_MONSTER_HUNTER_CARVER_GUILD_CLOSE_QUARTERS" level="3" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_MONSTER_HUNTER_CARVER_GUILD_TRUE_GRIT" level="7" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_MONSTER_HUNTER_CARVER_GUILD_TERRORIZE_THE_TERRORS" level="10" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_MONSTER_HUNTER_CARVER_GUILD_DEADLY_REDIRECT" level="15" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_MONSTER_HUNTER_CARVER_GUILD_CONTROLLED_FOOTWORK" level="18" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Equipped for Battle" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_MONSTER_HUNTER_CARVER_GUILD_EQUIPPED_FOR_BATTLE">
+		<description>
+			<p>You have training with Heavy armor.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 54</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_ARMOR_PROFICIENCY_HEAVY_ARMOR" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Close Quarters" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_MONSTER_HUNTER_CARVER_GUILD_CLOSE_QUARTERS">
+		<description>
+			<p>When you hit a creature with a Melee weapon, you can take a Reaction to deal an extra 1d6 damage of the weapon’s type. The creature has Disadvantage on its next attack roll before the start of your next turn.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 54</i></p>
+		</description>
+		<sheet alt="Close Quarters" action="Reaction">
+			<description level="3">On a Melee weapon hit: +1d6 damage, and the creature has Disadvantage on its next attack roll before your next turn. [GHPG24]</description>
+			<description level="15">On a Melee weapon hit: +3d6 damage, and the creature has Disadvantage on all attack rolls until the end of your next turn. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 7: True Grit" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_MONSTER_HUNTER_CARVER_GUILD_TRUE_GRIT">
+		<description>
+			<p>You have Advantage on saves to avoid or end being Frightened, and types in your Monster Grimoire can’t frighten you. When you hit with an attack made as a Reaction, you can end the Frightened condition on a creature within 60 feet that can see you, or on yourself.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 54</i></p>
+		</description>
+		<sheet alt="True Grit">
+			<description>Advantage on saves against being Frightened; immune to it from grimoire types. A Reaction attack hit ends Frightened on a creature within 60 ft. that sees you, or you. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 10: Terrorize the Terrors" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_MONSTER_HUNTER_CARVER_GUILD_TERRORIZE_THE_TERRORS">
+		<description>
+			<p>When you hit a creature with an attack made as a Reaction, it must succeed on a Wisdom save (DC 8 + your Intelligence modifier + your Proficiency Bonus) or be Frightened until the end of your next turn.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 54</i></p>
+		</description>
+		<sheet alt="Terrorize the Terrors">
+			<description>A Reaction attack hit: DC {{terrorize the terrors:dc}} Wis save or Frightened until the end of your next turn. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<stat name="terrorize the terrors:dc" value="8" bonus="base" />
+			<stat name="terrorize the terrors:dc" value="proficiency" bonus="proficiency" />
+			<stat name="terrorize the terrors:dc" value="intelligence:modifier" bonus="ability" />
+		</rules>
+	</element>
+
+	<element name="Level 15: Deadly Redirect" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_MONSTER_HUNTER_CARVER_GUILD_DEADLY_REDIRECT">
+		<description>
+			<p>Close Quarters deals an extra 3d6 damage instead, and the target has Disadvantage on all attack rolls until the end of your next turn.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 54</i></p>
+		</description>
+		<sheet display="false" />
+	</element>
+
+	<element name="Level 18: Controlled Footwork" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_MONSTER_HUNTER_CARVER_GUILD_CONTROLLED_FOOTWORK">
+		<description>
+			<p>You can take two Reactions in a round.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 54</i></p>
+		</description>
+		<sheet alt="Controlled Footwork">
+			<description>Take two Reactions per round. [GHPG24]</description>
+		</sheet>
+	</element>
+</elements>

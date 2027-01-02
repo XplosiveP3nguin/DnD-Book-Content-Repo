@@ -1,0 +1,299 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Elf</name>
+		<description>Personal-use Aurora content for Book of Ebon Tides. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Shadow Fey Weapon Training" type="Racial Trait" source="Book of Ebon Tides" id="ID_BET_RACIAL_TRAIT_SHADOW_FEY_SHADOW_FEY_WEAPON_TRAINING">
+		<description>
+			<p>You are proficient with the rapier, shortsword, shortbow, and longbow.</p>
+			<p><i>Source: Book of Ebon Tides, p. 28</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_WEAPON_PROFICIENCY_RAPIER" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_PROFICIENCY" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_WEAPON_PROFICIENCY_SHORTSWORD" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_PROFICIENCY" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_WEAPON_PROFICIENCY_SHORTBOW" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_PROFICIENCY" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_WEAPON_PROFICIENCY_LONGBOW" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_PROFICIENCY" />
+			<select type="Proficiency" name="Weapon or Tool (Shadow Fey)" supports="Weapon||Tool" number="4" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_PROFICIENCY" />
+		</rules>
+	</element>
+
+	<element name="Path of Shadows" type="Racial Trait" source="Book of Ebon Tides" id="ID_BET_RACIAL_TRAIT_SHADOW_FEY_PATH_OF_SHADOWS">
+		<description>
+			<p>In darkness, dim light, or a shadow large enough to cover you, you can cast <i>misty step</i>. You can do this a number of times per day equal to your Charisma modifier (minimum 1), regaining them on a long rest. Charisma is your spellcasting ability.</p>
+			<p><i>Source: Book of Ebon Tides, p. 28</i></p>
+			<div class="reference"><div element="ID_PHB_SPELL_MISTY_STEP" /></div>
+		</description>
+		<sheet action="Bonus Action" usage="{{path of shadows:uses}}/Long Rest">
+			<description>Cast Misty Step while in darkness, dim light, or a shadow that covers you. [BET]</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_PHB_SPELL_MISTY_STEP" />
+			<stat name="path of shadows:uses" value="charisma:modifier" bonus="base" />
+			<stat name="path of shadows:uses" value="1" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Sunlight Sensitivity" type="Racial Trait" source="Book of Ebon Tides" id="ID_BET_RACIAL_TRAIT_SHADOW_FEY_SUNLIGHT_SENSITIVITY">
+		<description>
+			<p>You have disadvantage on attack rolls, and on Perception checks that rely on sight, when you, your target, or what you are trying to see is in bright sunlight.</p>
+			<p><i>Source: Book of Ebon Tides, p. 28</i></p>
+		</description>
+		<sheet>
+			<description>Disadvantage on attack rolls and sight-based Perception checks when you, your target, or what you look at is in bright sunlight. [BET]</description>
+		</sheet>
+	</element>
+
+	<element name="Traveler in Darkness" type="Racial Trait" source="Book of Ebon Tides" id="ID_BET_RACIAL_TRAIT_SHADOW_FEY_TRAVELER_IN_DARKNESS">
+		<description>
+			<p>You have advantage on Arcana checks to learn about a shadow road and how it works.</p>
+			<p><i>Source: Book of Ebon Tides, p. 28</i></p>
+		</description>
+		<sheet>
+			<description>Advantage on Arcana checks about shadow roads. [BET]</description>
+		</sheet>
+	</element>
+
+	<element name="Shadow Fey" type="Sub Race" source="Book of Ebon Tides" id="ID_BET_SUB_RACE_SHADOW_FEY">
+		<supports>Elf</supports>
+		<description>
+			<p class="flavor">Your people traded daylight for power long ago, and spend their long lives on intrigue and novelty.</p>
+			<p class="indent">Builds on the elf race in the <i>Player’s Handbook</i>.</p>
+			<p class="indent"><b><i>Ability Score Increase.</i></b> +1 Charisma.</p>
+			<p class="indent"><b><i>Language.</i></b> Umbral, as well as Elvish.</p>
+			<div element="ID_BET_RACIAL_TRAIT_SHADOW_FEY_SHADOW_FEY_WEAPON_TRAINING" />
+			<div element="ID_BET_RACIAL_TRAIT_SHADOW_FEY_PATH_OF_SHADOWS" />
+			<div element="ID_BET_RACIAL_TRAIT_SHADOW_FEY_SUNLIGHT_SENSITIVITY" />
+			<div element="ID_BET_RACIAL_TRAIT_SHADOW_FEY_TRAVELER_IN_DARKNESS" />
+			<p><i>Source: Book of Ebon Tides, p. 28</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="charisma" value="1" requirements="!(ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI||ID_INTERNAL_GRANTS_BACKGROUND_ASI)" />
+			<select type="Ability Score Improvement" name="Custom Ability Score Improvement +1 (Shadow Fey)" supports="Custom Ability Score Increase 1" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI,!ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<grant type="Language" id="ID_BET_LANGUAGE_UMBRAL" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<select type="Language" name="Customized Language (Shadow Fey)" supports="Custom Race Language" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<grant type="Racial Trait" id="ID_BET_RACIAL_TRAIT_SHADOW_FEY_SHADOW_FEY_WEAPON_TRAINING" />
+			<grant type="Racial Trait" id="ID_BET_RACIAL_TRAIT_SHADOW_FEY_PATH_OF_SHADOWS" />
+			<grant type="Racial Trait" id="ID_BET_RACIAL_TRAIT_SHADOW_FEY_SUNLIGHT_SENSITIVITY" />
+			<grant type="Racial Trait" id="ID_BET_RACIAL_TRAIT_SHADOW_FEY_TRAVELER_IN_DARKNESS" />
+		</rules>
+	</element>
+
+	<element name="Luminous" type="Racial Trait" source="Book of Ebon Tides" id="ID_BET_RACIAL_TRAIT_LUNAR_ELF_LUMINOUS">
+		<description>
+			<p>You shed bright light for 15 feet and dim light for 15 more. At any time (no action), you can change this to 15 feet of dim light only, or turn it off or on. It counts as a spell of a level equal to your proficiency bonus, and dispels darkness from spells of that level or lower that it overlaps.</p>
+			<p><i>Source: Book of Ebon Tides, p. 28</i></p>
+		</description>
+		<sheet>
+			<description>Shed bright light 15 ft. and dim light 15 ft. more, or less at will (no action). Dispels overlapping magical darkness of spell level {{proficiency}} or lower. [BET]</description>
+		</sheet>
+	</element>
+
+	<element name="Moon Child" type="Racial Trait" source="Book of Ebon Tides" id="ID_BET_RACIAL_TRAIT_LUNAR_ELF_MOON_CHILD">
+		<description>
+			<p>In darkness, dim light, or a shadow large enough to cover you, you can cast <i>moonbeam</i>. You can do this a number of times per day equal to your Wisdom modifier (minimum 1), regaining them on a long rest. Wisdom is your spellcasting ability.</p>
+			<p><i>Source: Book of Ebon Tides, p. 28</i></p>
+			<div class="reference"><div element="ID_PHB_SPELL_MOONBEAM" /></div>
+		</description>
+		<sheet action="Action" usage="{{moon child:uses}}/Long Rest">
+			<description>Cast Moonbeam while in darkness, dim light, or a shadow that covers you. [BET]</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_PHB_SPELL_MOONBEAM" />
+			<stat name="moon child:uses" value="wisdom:modifier" bonus="base" />
+			<stat name="moon child:uses" value="1" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Shadow Fey Weapon Training" type="Racial Trait" source="Book of Ebon Tides" id="ID_BET_RACIAL_TRAIT_LUNAR_ELF_SHADOW_FEY_WEAPON_TRAINING">
+		<description>
+			<p>You are proficient with the rapier, shortsword, shortbow, and longbow.</p>
+			<p><i>Source: Book of Ebon Tides, p. 28</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_WEAPON_PROFICIENCY_RAPIER" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_PROFICIENCY" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_WEAPON_PROFICIENCY_SHORTSWORD" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_PROFICIENCY" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_WEAPON_PROFICIENCY_SHORTBOW" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_PROFICIENCY" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_WEAPON_PROFICIENCY_LONGBOW" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_PROFICIENCY" />
+			<select type="Proficiency" name="Weapon or Tool (Lunar Elf)" supports="Weapon||Tool" number="4" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_PROFICIENCY" />
+		</rules>
+	</element>
+
+	<element name="Sunlight Sensitivity" type="Racial Trait" source="Book of Ebon Tides" id="ID_BET_RACIAL_TRAIT_LUNAR_ELF_SUNLIGHT_SENSITIVITY">
+		<description>
+			<p>You have disadvantage on attack rolls, and on Perception checks that rely on sight, when you, your target, or what you are trying to see is in sunlight.</p>
+			<p><i>Source: Book of Ebon Tides, p. 28</i></p>
+		</description>
+		<sheet>
+			<description>Disadvantage on attack rolls and sight-based Perception checks when you, your target, or what you look at is in sunlight. [BET]</description>
+		</sheet>
+	</element>
+
+	<element name="Lunar Elf" type="Sub Race" source="Book of Ebon Tides" id="ID_BET_SUB_RACE_LUNAR_ELF">
+		<supports>Elf</supports>
+		<description>
+			<p class="flavor">Born under full moons, you carry their glow in your skin.</p>
+			<p class="indent">Builds on the elf race in the <i>Player’s Handbook</i>.</p>
+			<p class="indent"><b><i>Ability Score Increase.</i></b> +1 Wisdom.</p>
+			<p class="indent"><b><i>Language.</i></b> Umbral, as well as Elvish.</p>
+			<div element="ID_BET_RACIAL_TRAIT_LUNAR_ELF_LUMINOUS" />
+			<div element="ID_BET_RACIAL_TRAIT_LUNAR_ELF_MOON_CHILD" />
+			<div element="ID_BET_RACIAL_TRAIT_LUNAR_ELF_SHADOW_FEY_WEAPON_TRAINING" />
+			<div element="ID_BET_RACIAL_TRAIT_LUNAR_ELF_SUNLIGHT_SENSITIVITY" />
+			<p><i>Source: Book of Ebon Tides, p. 28</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="wisdom" value="1" requirements="!(ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI||ID_INTERNAL_GRANTS_BACKGROUND_ASI)" />
+			<select type="Ability Score Improvement" name="Custom Ability Score Improvement +1 (Lunar Elf)" supports="Custom Ability Score Increase 1" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI,!ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<grant type="Language" id="ID_BET_LANGUAGE_UMBRAL" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<select type="Language" name="Customized Language (Lunar Elf)" supports="Custom Race Language" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<grant type="Racial Trait" id="ID_BET_RACIAL_TRAIT_LUNAR_ELF_LUMINOUS" />
+			<grant type="Racial Trait" id="ID_BET_RACIAL_TRAIT_LUNAR_ELF_MOON_CHILD" />
+			<grant type="Racial Trait" id="ID_BET_RACIAL_TRAIT_LUNAR_ELF_SHADOW_FEY_WEAPON_TRAINING" />
+			<grant type="Racial Trait" id="ID_BET_RACIAL_TRAIT_LUNAR_ELF_SUNLIGHT_SENSITIVITY" />
+		</rules>
+	</element>
+
+	<element name="Blood Affinity" type="Racial Trait" source="Book of Ebon Tides" id="ID_BET_RACIAL_TRAIT_SABLE_ELF_BLOOD_AFFINITY">
+		<description>
+			<p>Choose a school of magic. You learn a cantrip from it, a 1st-level spell from it at 3rd level, and a 3rd-level spell from it at 5th level. You can cast each of the two spells once per long rest, at its lowest level. Intelligence is your spellcasting ability for them.</p>
+			<p><i>Source: Book of Ebon Tides, p. 29</i></p>
+		</description>
+		<sheet>
+			<description>Intelligence is your spellcasting ability for your Blood Affinity spells. Cast each leveled one once per long rest at its lowest level. [BET]</description>
+		</sheet>
+		<rules>
+			<select type="Racial Trait" name="Blood Affinity (School of Magic)" supports="Sable Elf Blood Affinity" />
+		</rules>
+	</element>
+
+	<element name="Sable Elf" type="Sub Race" source="Book of Ebon Tides" id="ID_BET_SUB_RACE_SABLE_ELF">
+		<supports>Elf</supports>
+		<description>
+			<p class="flavor">One of a dwindling, disgraced few, you hold some of the oldest elven magic.</p>
+			<p class="indent">Builds on the elf race in the <i>Player’s Handbook</i>.</p>
+			<p class="indent"><b><i>Ability Score Increase.</i></b> +2 Intelligence, and your Dexterity decreases by 1.</p>
+			<p class="indent"><b><i>Language.</i></b> Umbral, as well as Elvish.</p>
+			<div element="ID_BET_RACIAL_TRAIT_SABLE_ELF_BLOOD_AFFINITY" />
+			<p><i>Source: Book of Ebon Tides, p. 29</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="intelligence" value="2" requirements="!(ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI||ID_INTERNAL_GRANTS_BACKGROUND_ASI)" />
+			<stat name="dexterity" value="-1" requirements="!(ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI||ID_INTERNAL_GRANTS_BACKGROUND_ASI)" />
+			<select type="Ability Score Improvement" name="Custom Ability Score Improvement +2 (Sable Elf)" supports="Custom Ability Score Increase 2" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI,!ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<grant type="Language" id="ID_BET_LANGUAGE_UMBRAL" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<select type="Language" name="Customized Language (Sable Elf)" supports="Custom Race Language" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<grant type="Racial Trait" id="ID_BET_RACIAL_TRAIT_SABLE_ELF_BLOOD_AFFINITY" />
+		</rules>
+	</element>
+
+	<element name="Blood Affinity: Abjuration" type="Racial Trait" source="Book of Ebon Tides" id="ID_BET_RACIAL_TRAIT_SABLE_ELF_BLOOD_AFFINITY_ABJURATION">
+		<supports>Sable Elf Blood Affinity</supports>
+		<description>
+			<p>Your spells for Blood Affinity come from Abjuration.</p>
+			<p><i>Source: Book of Ebon Tides, p. 29</i></p>
+		</description>
+		<rules>
+			<select type="Spell" name="Blood Affinity Cantrip (Abjuration)" supports="0,Abjuration" />
+			<select type="Spell" name="Blood Affinity 1st-Level Spell (Abjuration)" supports="1,Abjuration" level="3" />
+			<select type="Spell" name="Blood Affinity 3rd-Level Spell (Abjuration)" supports="3,Abjuration" level="5" />
+		</rules>
+	</element>
+
+	<element name="Blood Affinity: Conjuration" type="Racial Trait" source="Book of Ebon Tides" id="ID_BET_RACIAL_TRAIT_SABLE_ELF_BLOOD_AFFINITY_CONJURATION">
+		<supports>Sable Elf Blood Affinity</supports>
+		<description>
+			<p>Your spells for Blood Affinity come from Conjuration.</p>
+			<p><i>Source: Book of Ebon Tides, p. 29</i></p>
+		</description>
+		<rules>
+			<select type="Spell" name="Blood Affinity Cantrip (Conjuration)" supports="0,Conjuration" />
+			<select type="Spell" name="Blood Affinity 1st-Level Spell (Conjuration)" supports="1,Conjuration" level="3" />
+			<select type="Spell" name="Blood Affinity 3rd-Level Spell (Conjuration)" supports="3,Conjuration" level="5" />
+		</rules>
+	</element>
+
+	<element name="Blood Affinity: Divination" type="Racial Trait" source="Book of Ebon Tides" id="ID_BET_RACIAL_TRAIT_SABLE_ELF_BLOOD_AFFINITY_DIVINATION">
+		<supports>Sable Elf Blood Affinity</supports>
+		<description>
+			<p>Your spells for Blood Affinity come from Divination.</p>
+			<p><i>Source: Book of Ebon Tides, p. 29</i></p>
+		</description>
+		<rules>
+			<select type="Spell" name="Blood Affinity Cantrip (Divination)" supports="0,Divination" />
+			<select type="Spell" name="Blood Affinity 1st-Level Spell (Divination)" supports="1,Divination" level="3" />
+			<select type="Spell" name="Blood Affinity 3rd-Level Spell (Divination)" supports="3,Divination" level="5" />
+		</rules>
+	</element>
+
+	<element name="Blood Affinity: Enchantment" type="Racial Trait" source="Book of Ebon Tides" id="ID_BET_RACIAL_TRAIT_SABLE_ELF_BLOOD_AFFINITY_ENCHANTMENT">
+		<supports>Sable Elf Blood Affinity</supports>
+		<description>
+			<p>Your spells for Blood Affinity come from Enchantment.</p>
+			<p><i>Source: Book of Ebon Tides, p. 29</i></p>
+		</description>
+		<rules>
+			<select type="Spell" name="Blood Affinity Cantrip (Enchantment)" supports="0,Enchantment" />
+			<select type="Spell" name="Blood Affinity 1st-Level Spell (Enchantment)" supports="1,Enchantment" level="3" />
+			<select type="Spell" name="Blood Affinity 3rd-Level Spell (Enchantment)" supports="3,Enchantment" level="5" />
+		</rules>
+	</element>
+
+	<element name="Blood Affinity: Evocation" type="Racial Trait" source="Book of Ebon Tides" id="ID_BET_RACIAL_TRAIT_SABLE_ELF_BLOOD_AFFINITY_EVOCATION">
+		<supports>Sable Elf Blood Affinity</supports>
+		<description>
+			<p>Your spells for Blood Affinity come from Evocation.</p>
+			<p><i>Source: Book of Ebon Tides, p. 29</i></p>
+		</description>
+		<rules>
+			<select type="Spell" name="Blood Affinity Cantrip (Evocation)" supports="0,Evocation" />
+			<select type="Spell" name="Blood Affinity 1st-Level Spell (Evocation)" supports="1,Evocation" level="3" />
+			<select type="Spell" name="Blood Affinity 3rd-Level Spell (Evocation)" supports="3,Evocation" level="5" />
+		</rules>
+	</element>
+
+	<element name="Blood Affinity: Illusion" type="Racial Trait" source="Book of Ebon Tides" id="ID_BET_RACIAL_TRAIT_SABLE_ELF_BLOOD_AFFINITY_ILLUSION">
+		<supports>Sable Elf Blood Affinity</supports>
+		<description>
+			<p>Your spells for Blood Affinity come from Illusion.</p>
+			<p><i>Source: Book of Ebon Tides, p. 29</i></p>
+		</description>
+		<rules>
+			<select type="Spell" name="Blood Affinity Cantrip (Illusion)" supports="0,Illusion" />
+			<select type="Spell" name="Blood Affinity 1st-Level Spell (Illusion)" supports="1,Illusion" level="3" />
+			<select type="Spell" name="Blood Affinity 3rd-Level Spell (Illusion)" supports="3,Illusion" level="5" />
+		</rules>
+	</element>
+
+	<element name="Blood Affinity: Necromancy" type="Racial Trait" source="Book of Ebon Tides" id="ID_BET_RACIAL_TRAIT_SABLE_ELF_BLOOD_AFFINITY_NECROMANCY">
+		<supports>Sable Elf Blood Affinity</supports>
+		<description>
+			<p>Your spells for Blood Affinity come from Necromancy.</p>
+			<p><i>Source: Book of Ebon Tides, p. 29</i></p>
+		</description>
+		<rules>
+			<select type="Spell" name="Blood Affinity Cantrip (Necromancy)" supports="0,Necromancy" />
+			<select type="Spell" name="Blood Affinity 1st-Level Spell (Necromancy)" supports="1,Necromancy" level="3" />
+			<select type="Spell" name="Blood Affinity 3rd-Level Spell (Necromancy)" supports="3,Necromancy" level="5" />
+		</rules>
+	</element>
+
+	<element name="Blood Affinity: Transmutation" type="Racial Trait" source="Book of Ebon Tides" id="ID_BET_RACIAL_TRAIT_SABLE_ELF_BLOOD_AFFINITY_TRANSMUTATION">
+		<supports>Sable Elf Blood Affinity</supports>
+		<description>
+			<p>Your spells for Blood Affinity come from Transmutation.</p>
+			<p><i>Source: Book of Ebon Tides, p. 29</i></p>
+		</description>
+		<rules>
+			<select type="Spell" name="Blood Affinity Cantrip (Transmutation)" supports="0,Transmutation" />
+			<select type="Spell" name="Blood Affinity 1st-Level Spell (Transmutation)" supports="1,Transmutation" level="3" />
+			<select type="Spell" name="Blood Affinity 3rd-Level Spell (Transmutation)" supports="3,Transmutation" level="5" />
+		</rules>
+	</element>
+</elements>

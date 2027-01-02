@@ -1,0 +1,364 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Vampire Transformation</name>
+		<description>Personal-use Aurora content for Grim Hollow: The Player’s Guide (2024 Rules). Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Fanged Bite" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_VAMPIRE_FANGED_BITE">
+		<supports>GHPG24 Vampire Granted Boon</supports>
+		<description>
+			<p>As an attack with the Attack action, you can Bite. You are proficient, use Strength or Dexterity, and deal 1d6 plus that modifier Piercing damage. A creature with blood must succeed on a Constitution save (DC 8 plus your Proficiency Bonus plus your Transformation Stage) or take an extra 1d6 Necrotic damage, and you regain as many Hit Points. It isn’t a weapon or Unarmed Strike.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 179</i></p>
+		</description>
+		<sheet>
+			<description>Bite: 1d6 + Str or Dex Piercing damage. A creature with blood makes a DC {{transformation:dc}} Con save or takes 1d6 Necrotic damage, which you regain as HP. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Soman Bloodline" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_VAMPIRE_SOMAN_BLOODLINE">
+		<supports>GHPG24 Vampire Boon, GHPG24 Vampire Boon 1</supports>
+		<description>
+			<ul><li>Your Strength and Dexterity increase by 1, to a maximum of 19.</li><li>Your Bite has Advantage on attack rolls, and its Necrotic damage is 1d8.</li><li>You have a Climb Speed equal to your Speed.</li></ul>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 179</i></p>
+		</description>
+		<sheet>
+			<description>Fanged Bite has Advantage and deals 1d8 Necrotic damage. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<stat name="strength" value="1" />
+			<stat name="dexterity" value="1" />
+			<stat name="innate speed:climb" value="innate speed" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Fzeg Bloodline" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_VAMPIRE_FZEG_BLOODLINE">
+		<supports>GHPG24 Vampire Boon, GHPG24 Vampire Boon 1</supports>
+		<description>
+			<ul><li>Your Strength increases by 2, to a maximum of 20.</li><li>You gain a Claw attack (proficient, Strength) that deals 1d8 plus your Strength modifier Slashing damage. It isn’t a weapon or Unarmed Strike.</li><li>After an Attack action with your Claw, you can Bite as a Bonus Action.</li><li>Your Speed increases by 10 feet.</li></ul>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 179</i></p>
+		</description>
+		<sheet action="Bonus Action">
+			<description>Claw: 1d8 + {{strength:modifier}} Slashing damage. After an Attack action with it, Bite as a Bonus Action. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<stat name="strength" value="2" />
+			<stat name="innate speed:misc" value="10" />
+		</rules>
+	</element>
+
+	<element name="Strigoi Bloodline" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_VAMPIRE_STRIGOI_BLOODLINE">
+		<supports>GHPG24 Vampire Boon, GHPG24 Vampire Boon 1</supports>
+		<description>
+			<ul><li>Your Dexterity increases by 2, to a maximum of 20.</li><li>Your Bite deals 2d4 plus your modifier Piercing damage when it has Advantage.</li><li>You can Hide as a Bonus Action, and anywhere that isn’t in sunlight.</li><li>You gain proficiency in Stealth, or Expertise if you have it.</li></ul>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 179</i></p>
+		</description>
+		<sheet action="Bonus Action">
+			<description>Hide, anywhere not in sunlight. Bite with Advantage deals 2d4 Piercing damage. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<stat name="dexterity" value="2" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_STEALTH" />
+		</rules>
+	</element>
+
+	<element name="The Sanguine Curse (Flaw)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_VAMPIRE_THE_SANGUINE_CURSE_FLAW">
+		<supports>GHPG24 Vampire Flaw</supports>
+		<description>
+			<ul><li>You can’t enter a private residence you don’t own without an occupant’s invitation, good as long as they live there. Uninvited, you have Disadvantage on all D20 Tests inside, and take 1d4 Psychic damage at the start of each of your turns, which Resistance and Immunity don’t help.</li><li>You must feed at least every seven days.</li></ul>
+			<p class="indent">Feeding takes 1 pint of blood from a creature that has it. As an action, you can bite a living creature within 5 feet that is Charmed by you, Incapacitated, Paralyzed, Restrained, or Unconscious, and it gains 1 Exhaustion level. If you don’t feed in time, you go into a frenzy under the GM’s control, attacking the nearest creature you could feed on until you have drained one dead. You then fall unconscious for 4 hours.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 179</i></p>
+		</description>
+		<sheet>
+			<description>Uninvited in a residence: Disadvantage on D20 Tests and 1d4 Psychic damage each turn. Feed every 7 days (4 at Stage 2, 2 at Stage 3, 1 at Stage 4). [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Stage 1" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_VAMPIRE_STAGE_1">
+		<supports>GHPG24 Vampire Stage</supports>
+		<description>
+			<p>Vampire, Stage 1.</p>
+			<div element="ID_GHPG24_TRANSFORMATION_VAMPIRE_FANGED_BITE" />
+			<div element="ID_GHPG24_TRANSFORMATION_VAMPIRE_THE_SANGUINE_CURSE_FLAW" />
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 179</i></p>
+		</description>
+		<rules>
+			<stat name="transformation:dc" value="8" bonus="base" />
+			<stat name="transformation:dc" value="proficiency" />
+			<stat name="transformation:uses" value="proficiency" bonus="base" />
+			<stat name="transformation:stage" value="1" />
+			<stat name="transformation:dc" value="1" />
+			<stat name="transformation:uses" value="1" />
+			<grant type="Racial Trait" id="ID_GHPG24_TRANSFORMATION_VAMPIRE_FANGED_BITE" />
+			<grant type="Racial Trait" id="ID_GHPG24_TRANSFORMATION_VAMPIRE_THE_SANGUINE_CURSE_FLAW" />
+			<select type="Racial Trait" name="Stage 1 Boon (Vampire)" supports="GHPG24 Vampire Boon 1" />
+		</rules>
+	</element>
+
+	<element name="Eyes of the Night" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_VAMPIRE_EYES_OF_THE_NIGHT">
+		<supports>GHPG24 Vampire Boon, GHPG24 Vampire Boon 2</supports>
+		<description>
+			<p>You have Darkvision 60 feet, or 60 feet more.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 180</i></p>
+		</description>
+		<rules>
+			<grant type="Vision" id="ID_VISION_DARKVISION" />
+		</rules>
+	</element>
+
+	<element name="Grave-Touched Soul" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_VAMPIRE_GRAVE_TOUCHED_SOUL">
+		<supports>GHPG24 Vampire Boon, GHPG24 Vampire Boon 2</supports>
+		<description>
+			<p>You have Resistance to Necrotic damage, or Immunity if you already had Resistance.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 180</i></p>
+		</description>
+		<sheet>
+			<description>With Necrotic Resistance from another source, you have Immunity. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_NECROTIC" />
+		</rules>
+	</element>
+
+	<element name="Inhuman Reflexes" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_VAMPIRE_INHUMAN_REFLEXES">
+		<supports>GHPG24 Vampire Boon, GHPG24 Vampire Boon 2</supports>
+		<description>
+			<p>You have Advantage on Dexterity saves.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 180</i></p>
+		</description>
+		<sheet>
+			<description>Advantage on Dexterity saves. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Undead Resilience" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_VAMPIRE_UNDEAD_RESILIENCE">
+		<supports>GHPG24 Vampire Boon, GHPG24 Vampire Boon 2</supports>
+		<description>
+			<p>When damage other than Radiant reduces you to 0 Hit Points, you can drop to 1 instead. Once per Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 180</i></p>
+		</description>
+		<sheet usage="1/Long Rest">
+			<description>Drop to 1 HP instead of 0 (not from Radiant damage). [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Greater Sanguine Curse (Flaw)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_VAMPIRE_GREATER_SANGUINE_CURSE_FLAW">
+		<supports>GHPG24 Vampire Flaw</supports>
+		<description>
+			<p>You have Disadvantage on all D20 Tests in sunlight, and must feed every 4 days.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 180</i></p>
+		</description>
+		<sheet>
+			<description>You have Disadvantage on all D20 Tests in sunlight, and must feed every 4 days. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Stage 2" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_VAMPIRE_STAGE_2">
+		<supports>GHPG24 Vampire Stage</supports>
+		<description>
+			<p>Vampire, Stage 2. You also have everything from the stages before it.</p>
+			<div element="ID_GHPG24_TRANSFORMATION_VAMPIRE_GREATER_SANGUINE_CURSE_FLAW" />
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 180</i></p>
+		</description>
+		<rules>
+			<grant type="Racial Trait" id="ID_GHPG24_TRANSFORMATION_VAMPIRE_STAGE_1" />
+			<stat name="transformation:stage" value="1" />
+			<stat name="transformation:dc" value="1" />
+			<stat name="transformation:uses" value="1" />
+			<grant type="Racial Trait" id="ID_GHPG24_TRANSFORMATION_VAMPIRE_GREATER_SANGUINE_CURSE_FLAW" />
+			<select type="Racial Trait" name="Stage 2 Boon (Vampire)" supports="GHPG24 Vampire Boon 2" number="2" />
+		</rules>
+	</element>
+
+	<element name="Beguiler’s Charm" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_VAMPIRE_BEGUILERS_CHARM">
+		<supports>GHPG24 Vampire Boon, GHPG24 Vampire Boon 3</supports>
+		<description>
+			<p>As a Magic action, a Humanoid or Beast within 30 feet that can see you must succeed on a Charisma save (DC 8 plus your Charisma modifier plus your Proficiency Bonus) or be Charmed for 24 hours, which you can renew with no save. You can have one at a time. This ends if you or an ally damages it.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 180</i></p>
+		</description>
+		<sheet action="Action">
+			<description>A Humanoid or Beast within 30 ft.: DC {{beguiler:dc}} Cha save or Charmed for 24 hours (renewable, one at a time). [GHPG24]</description>
+		</sheet>
+		<rules>
+			<stat name="beguiler:dc" value="8" bonus="base" />
+			<stat name="beguiler:dc" value="proficiency" bonus="proficiency" />
+			<stat name="beguiler:dc" value="charisma:modifier" bonus="ability" />
+		</rules>
+	</element>
+
+	<element name="Improved Fanged Bite" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_VAMPIRE_IMPROVED_FANGED_BITE">
+		<supports>GHPG24 Vampire Boon, GHPG24 Vampire Boon 3</supports>
+		<description>
+			<p>With the Attack action, you can Bite twice. If you don’t Bite with it, you can Bite as a Bonus Action that turn.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 180</i></p>
+		</description>
+		<sheet action="Bonus Action">
+			<description>Bite, if you didn’t Bite with the Attack action. The Attack action can make two Bites. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Mist Form" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_VAMPIRE_MIST_FORM">
+		<supports>GHPG24 Vampire Boon, GHPG24 Vampire Boon 3</supports>
+		<description>
+			<p>You can cast <i>Gaseous Form</i> without a slot or components a number of times equal to your Transformation Stage per Long Rest, as an action, or as a Reaction before you take Bludgeoning, Piercing, or Slashing damage.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 180</i></p>
+		</description>
+		<sheet action="Reaction" usage="{{transformation:stage}}/Long Rest">
+			<description>Cast Gaseous Form without a slot or components, as an action or before taking Bludgeoning, Piercing, or Slashing damage. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_GASEOUS_FORM" />
+		</rules>
+	</element>
+
+	<element name="Sangromancy Specialist" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_VAMPIRE_SANGROMANCY_SPECIALIST">
+		<supports>GHPG24 Vampire Boon, GHPG24 Vampire Boon 3</supports>
+		<description>
+			<p>You need to be able to cast cantrips.</p>
+			<ul><li>You gain 1d12 Sangromancy Dice per Transformation Stage to spend as Hit Dice on Sangromancy spells. They return on a Long Rest.</li><li>When your Bite restores Hit Points, you regain one spent Sangromancy Die.</li><li>When your cantrip deals Necrotic damage, you can spend up to 2 Hit Dice or Sangromancy Dice to add them, after you know whether it worked.</li></ul>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 180</i></p>
+		</description>
+		<sheet usage="{{transformation:stage}}d12/Long Rest">
+			<description>Sangromancy Dice for Sangromancy spells, or up to 2 dice added to a Necrotic cantrip’s damage. Regain one when your Bite heals you. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Supreme Sanguine Curse (Flaw)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_VAMPIRE_SUPREME_SANGUINE_CURSE_FLAW">
+		<supports>GHPG24 Vampire Flaw</supports>
+		<description>
+			<ul><li>If you start your turn in sunlight, you take 1d10 Radiant damage, which Resistance and Immunity don’t help.</li><li>You must feed every 2 days.</li></ul>
+			<p class="indent">You look like a true vampire. You can take on your old appearance, but stress can reveal you: becoming Bloodied, concentrating on a spell, falling Unconscious, entering hallowed ground, taking Radiant damage from sunlight, entering a feeding frenzy, or choosing to. The GM can then call for a Constitution save (DC 13 at Stage 2, 16 at Stage 3, 20 at Stage 4). On a failure, your true form shows. Non-evil creatures that see it turn Hostile unless the GM decides otherwise.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 180</i></p>
+		</description>
+		<sheet>
+			<description>Sunlight deals 1d10 Radiant damage at the start of your turn. Under stress, a Con save (DC 16, or 20 at Stage 4) or your true form shows. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Stage 3" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_VAMPIRE_STAGE_3">
+		<supports>GHPG24 Vampire Stage</supports>
+		<description>
+			<p>Vampire, Stage 3. You also have everything from the stages before it.</p>
+			<div element="ID_GHPG24_TRANSFORMATION_VAMPIRE_SUPREME_SANGUINE_CURSE_FLAW" />
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 180</i></p>
+		</description>
+		<rules>
+			<grant type="Racial Trait" id="ID_GHPG24_TRANSFORMATION_VAMPIRE_STAGE_2" />
+			<stat name="transformation:stage" value="1" />
+			<stat name="transformation:dc" value="1" />
+			<stat name="transformation:uses" value="1" />
+			<grant type="Racial Trait" id="ID_GHPG24_TRANSFORMATION_VAMPIRE_SUPREME_SANGUINE_CURSE_FLAW" />
+			<select type="Racial Trait" name="Stage 3 Boon (Vampire)" supports="GHPG24 Vampire Boon 3" number="2" />
+		</rules>
+	</element>
+
+	<element name="Regeneration" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_VAMPIRE_REGENERATION">
+		<supports>GHPG24 Vampire Granted Boon</supports>
+		<description>
+			<p>You regain 15 Hit Points at the start of your turn if you have at least 1 and fewer than 60, unless you are in sunlight or have taken Radiant damage since the end of your last turn.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 181</i></p>
+		</description>
+		<sheet>
+			<description>Regain 15 HP at the start of your turn while you have 1–59 HP (not in sunlight or after Radiant damage). [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Final Soman Bloodline" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_VAMPIRE_FINAL_SOMAN_BLOODLINE">
+		<supports>GHPG24 Vampire Boon, GHPG24 Vampire Boon 4</supports>
+		<requirements>ID_GHPG24_TRANSFORMATION_VAMPIRE_SOMAN_BLOODLINE</requirements>
+		<description>
+			<p><b><i>Prerequisite.</i></b> Soman Bloodline</p>
+			<ul><li>Your Strength and Dexterity increase by 1, to a maximum of 20.</li><li>Your Bite’s Necrotic damage is 3d8.</li><li>A Humanoid reduced to 0 Hit Points by your Bite or feeding rises as a Vampire Spawn after 24 hours, unless its body is destroyed or treated. You can control two.</li></ul>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 181</i></p>
+		</description>
+		<sheet>
+			<description>Fanged Bite deals 3d8 Necrotic damage. Humanoids it drops to 0 HP rise as Vampire Spawn (control two). [GHPG24]</description>
+		</sheet>
+		<rules>
+			<stat name="strength" value="1" />
+			<stat name="dexterity" value="1" />
+		</rules>
+	</element>
+
+	<element name="Final Fzeg Bloodline" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_VAMPIRE_FINAL_FZEG_BLOODLINE">
+		<supports>GHPG24 Vampire Boon, GHPG24 Vampire Boon 4</supports>
+		<requirements>ID_GHPG24_TRANSFORMATION_VAMPIRE_FZEG_BLOODLINE</requirements>
+		<description>
+			<p><b><i>Prerequisite.</i></b> Fzeg Bloodline</p>
+			<ul><li>Your Strength increases by 2, to a maximum of 20.</li><li>Your Claw deals 3d6 plus your Strength modifier, and you can make three with an Attack action.</li><li>You have Resistance to Bludgeoning, Piercing, and Slashing damage, except from magic and silvered weapons.</li><li>Your Speed increases by 10 feet.</li></ul>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 181</i></p>
+		</description>
+		<sheet>
+			<description>Claw deals 3d6 + {{strength:modifier}}, three per Attack action. Resistance to Bludgeoning, Piercing, and Slashing, except from magic and silvered weapons. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<stat name="strength" value="2" />
+			<stat name="innate speed:misc" value="10" />
+		</rules>
+	</element>
+
+	<element name="Final Strigoi Bloodline" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_VAMPIRE_FINAL_STRIGOI_BLOODLINE">
+		<supports>GHPG24 Vampire Boon, GHPG24 Vampire Boon 4</supports>
+		<requirements>ID_GHPG24_TRANSFORMATION_VAMPIRE_STRIGOI_BLOODLINE</requirements>
+		<description>
+			<p><b><i>Prerequisite.</i></b> Strigoi Bloodline</p>
+			<ul><li>Your Dexterity increases by 2, to a maximum of 20.</li><li>As a Bonus Action once per Short or Long Rest, you summon 2d4 Swarms of Rats, Swarms of Bats, or Wolves. They appear at the start of your next turn within 60 feet and obey you for 1 hour, until you drop to 0 Hit Points, or until you dismiss them.</li><li>You can cast <i>Misty Step</i> without a slot four times per Long Rest, also as a Reaction when a weapon attack targets you.</li></ul>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 181</i></p>
+		</description>
+		<sheet action="Bonus Action" usage="1/Short Rest">
+			<description>Summon 2d4 Swarms of Rats, Swarms of Bats, or Wolves for 1 hour. 4/Long Rest: cast Misty Step without a slot, also as a Reaction to a weapon attack. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<stat name="dexterity" value="2" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_MISTY_STEP" />
+		</rules>
+	</element>
+
+	<element name="Ultimate Sanguine Curse (Flaw)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_VAMPIRE_ULTIMATE_SANGUINE_CURSE_FLAW">
+		<supports>GHPG24 Vampire Flaw</supports>
+		<description>
+			<p>When you are Incapacitated, Stunned, or Unconscious and take a Critical Hit from a Piercing weapon of wood or silver, you must succeed on a DC 20 Constitution save or die and turn to ash. Only <i>True Resurrection</i> or <i>Wish</i> can bring you back. You must feed every day.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 181</i></p>
+		</description>
+		<sheet>
+			<description>When you are Incapacitated, Stunned, or Unconscious and take a Critical Hit from a Piercing weapon of wood or silver, you must succeed on a DC 20 Constitution save or die and turn to ash. Only True Resurrection or Wish can bring you back. You must feed every day. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Stage 4" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_VAMPIRE_STAGE_4">
+		<supports>GHPG24 Vampire Stage</supports>
+		<description>
+			<p>Vampire, Stage 4. You also have everything from the stages before it.</p>
+			<div element="ID_GHPG24_TRANSFORMATION_VAMPIRE_REGENERATION" />
+			<div element="ID_GHPG24_TRANSFORMATION_VAMPIRE_ULTIMATE_SANGUINE_CURSE_FLAW" />
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 181</i></p>
+		</description>
+		<rules>
+			<grant type="Racial Trait" id="ID_GHPG24_TRANSFORMATION_VAMPIRE_STAGE_3" />
+			<stat name="transformation:stage" value="1" />
+			<stat name="transformation:dc" value="1" />
+			<stat name="transformation:uses" value="1" />
+			<grant type="Racial Trait" id="ID_GHPG24_TRANSFORMATION_VAMPIRE_REGENERATION" />
+			<grant type="Racial Trait" id="ID_GHPG24_TRANSFORMATION_VAMPIRE_ULTIMATE_SANGUINE_CURSE_FLAW" />
+			<select type="Racial Trait" name="Stage 4 Boon (Vampire)" supports="GHPG24 Vampire Boon 4" />
+		</rules>
+	</element>
+
+	<element name="Vampire Transformation" type="Item" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ITEM_VAMPIRE_TRANSFORMATION">
+		<description>
+			<p><i>Equip this item to become one, and choose your stage. It stays hidden from the inventory on the character sheet.</i></p>
+			<p class="indent">Your GM decides when a transformation starts and when you reach a new stage, tied to an event in the story. As a guide: Stage 1 at character levels 1–4, Stage 2 at 5–10, Stage 3 at 11–16, and Stage 4 at 17–20.</p>
+			<table><thead><tr><td>Stage</td><td>Boons</td><td>Flaw</td></tr></thead><tr><td>1</td><td>Fanged Bite; choose 1 of Soman Bloodline, Fzeg Bloodline, Strigoi Bloodline</td><td>The Sanguine Curse</td></tr><tr><td>2</td><td>choose 2 of Eyes of the Night, Grave-Touched Soul, Inhuman Reflexes, Undead Resilience</td><td>Greater Sanguine Curse</td></tr><tr><td>3</td><td>choose 2 of Beguiler’s Charm, Improved Fanged Bite, Mist Form, Sangromancy Specialist</td><td>Supreme Sanguine Curse</td></tr><tr><td>4</td><td>Regeneration; choose 1 of Final Soman Bloodline, Final Fzeg Bloodline, Final Strigoi Bloodline</td><td>Ultimate Sanguine Curse</td></tr></table>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 179</i></p>
+		</description>
+		<setters>
+			<set name="keywords">Grim Hollow, transformation, vampire</set>
+			<set name="category">Additional Feature</set>
+			<set name="slot">misc</set>
+			<set name="inventory-hidden">true</set>
+		</setters>
+		<rules>
+			<select type="Racial Trait" name="Transformation Stage (Vampire)" supports="GHPG24 Vampire Stage" />
+		</rules>
+	</element>
+</elements>

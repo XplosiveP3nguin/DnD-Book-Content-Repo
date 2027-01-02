@@ -1,0 +1,279 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Fey Transformation</name>
+		<description>Personal-use Aurora content for Grim Hollow: The Player’s Guide (2024 Rules). Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Fey Form" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_FEY_FEY_FORM">
+		<supports>GHPG24 Fey Granted Boon</supports>
+		<description>
+			<p>You are also Fey. After each Long Rest, choose Acid, Cold, Fire, Lightning, Psychic, or Thunder. You have Resistance to it until you finish a Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 139</i></p>
+		</description>
+		<sheet>
+			<description>After each Long Rest, choose Resistance to Acid, Cold, Fire, Lightning, Psychic, or Thunder. You are also Fey. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Servant of the Spring Court" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_FEY_SERVANT_OF_THE_SPRING_COURT">
+		<supports>GHPG24 Fey Boon, GHPG24 Fey Boon 1</supports>
+		<description>
+			<p>As a Bonus Action, you teleport up to 30 feet to a space you can see. One creature of your choice within 5 feet of where you left or arrived takes 1d6 Thunder damage. You can do this a number of times equal to your Proficiency Bonus per Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 139</i></p>
+		</description>
+		<sheet action="Bonus Action" usage="{{proficiency}}/Long Rest">
+			<description>Teleport up to 30 ft. One creature within 5 ft. of either end takes 1d6 Thunder damage. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Servant of the Summer Court" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_FEY_SERVANT_OF_THE_SUMMER_COURT">
+		<supports>GHPG24 Fey Boon, GHPG24 Fey Boon 1</supports>
+		<description>
+			<p>As a Bonus Action, you teleport up to 30 feet to a space you can see. One creature of your choice within 5 feet of where you left or arrived takes 1d6 Fire damage. You can do this a number of times equal to your Proficiency Bonus per Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 139</i></p>
+		</description>
+		<sheet action="Bonus Action" usage="{{proficiency}}/Long Rest">
+			<description>Teleport up to 30 ft. One creature within 5 ft. of either end takes 1d6 Fire damage. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Servant of the Autumn Court" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_FEY_SERVANT_OF_THE_AUTUMN_COURT">
+		<supports>GHPG24 Fey Boon, GHPG24 Fey Boon 1</supports>
+		<description>
+			<p>As a Bonus Action, you teleport up to 30 feet to a space you can see. One creature of your choice within 5 feet of where you left or arrived takes 1d6 Poison damage. You can do this a number of times equal to your Proficiency Bonus per Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 139</i></p>
+		</description>
+		<sheet action="Bonus Action" usage="{{proficiency}}/Long Rest">
+			<description>Teleport up to 30 ft. One creature within 5 ft. of either end takes 1d6 Poison damage. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Servant of the Winter Court" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_FEY_SERVANT_OF_THE_WINTER_COURT">
+		<supports>GHPG24 Fey Boon, GHPG24 Fey Boon 1</supports>
+		<description>
+			<p>As a Bonus Action, you teleport up to 30 feet to a space you can see. One creature of your choice within 5 feet of where you left or arrived takes 1d6 Cold damage. You can do this a number of times equal to your Proficiency Bonus per Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 139</i></p>
+		</description>
+		<sheet action="Bonus Action" usage="{{proficiency}}/Long Rest">
+			<description>Teleport up to 30 ft. One creature within 5 ft. of either end takes 1d6 Cold damage. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Planar Binding (Flaw)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_FEY_PLANAR_BINDING_FLAW">
+		<supports>GHPG24 Fey Flaw</supports>
+		<description>
+			<p>After each Short or Long Rest, you have Disadvantage on your first save against an enemy’s spell.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 139</i></p>
+		</description>
+		<sheet>
+			<description>After each Short or Long Rest, you have Disadvantage on your first save against an enemy’s spell. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Stage 1" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_FEY_STAGE_1">
+		<supports>GHPG24 Fey Stage</supports>
+		<description>
+			<p>Fey, Stage 1.</p>
+			<div element="ID_GHPG24_TRANSFORMATION_FEY_FEY_FORM" />
+			<div element="ID_GHPG24_TRANSFORMATION_FEY_PLANAR_BINDING_FLAW" />
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 139</i></p>
+		</description>
+		<rules>
+			<stat name="transformation:dc" value="8" bonus="base" />
+			<stat name="transformation:dc" value="proficiency" />
+			<stat name="transformation:uses" value="proficiency" bonus="base" />
+			<stat name="transformation:stage" value="1" />
+			<stat name="transformation:dc" value="1" />
+			<stat name="transformation:uses" value="1" />
+			<grant type="Racial Trait" id="ID_GHPG24_TRANSFORMATION_FEY_FEY_FORM" />
+			<grant type="Racial Trait" id="ID_GHPG24_TRANSFORMATION_FEY_PLANAR_BINDING_FLAW" />
+			<select type="Racial Trait" name="Stage 1 Boon (Fey)" supports="GHPG24 Fey Boon 1" />
+		</rules>
+	</element>
+
+	<element name="Two-Faced" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_FEY_TWO_FACED">
+		<supports>GHPG24 Fey Boon, GHPG24 Fey Boon 2</supports>
+		<description>
+			<p>As a Magic action, your face changes. Creatures within 30 feet that can see you must succeed on a Charisma save (DC 8 plus your Charisma modifier plus your Transformation Stage) or be affected for 1 minute by your court. You can do this a number of times equal to your Proficiency Bonus per Long Rest.</p>
+			<ul><li><b><i>Spring.</i></b> Stunned, with a Constitution save at the end of each of its turns. Ends early if you or an ally harm it.</li><li><b><i>Summer.</i></b> Charmed. Ends early if you or an ally harm it.</li><li><b><i>Autumn.</i></b> Poisoned, with a Constitution save at the end of each of its turns.</li><li><b><i>Winter.</i></b> Frightened of you, until it ends its turn out of your line of sight.</li></ul>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 140</i></p>
+		</description>
+		<sheet action="Action" usage="{{proficiency}}/Long Rest">
+			<description>Creatures within 30 ft. that see you: DC 8 + {{charisma:modifier}} + {{transformation:stage}} Cha save or Stunned (Spring), Charmed (Summer), Poisoned (Autumn), or Frightened (Winter) for 1 minute. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Magic Tricks" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_FEY_MAGIC_TRICKS">
+		<supports>GHPG24 Fey Boon, GHPG24 Fey Boon 2</supports>
+		<description>
+			<p>You can cast one cantrip, one level 1 spell, and one level 2 spell by your court, each once per Long Rest without a slot or components. The save DC is 8 plus your Proficiency Bonus plus your Transformation Stage.</p>
+			<ul><li><b><i>Spring.</i></b> <i>Poison Spray</i>, <i>Fog Cloud</i>, and <i>Misty Step</i></li><li><b><i>Summer.</i></b> <i>Fire Bolt</i>, <i>Burning Hands</i>, and <i>Flame Blade</i></li><li><b><i>Autumn.</i></b> <i>Shillelagh</i>, <i>Thunderwave</i>, and <i>Ray of Enfeeblement</i></li><li><b><i>Winter.</i></b> <i>Ray of Frost</i>, <i>Ice Knife</i>, and <i>Darkness</i></li></ul>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 140</i></p>
+		</description>
+		<sheet usage="1/Long Rest">
+			<description>Cast your court’s cantrip, level 1, and level 2 spell once each without a slot or components. DC {{transformation:dc}}. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Queen’s Command (Flaw)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_FEY_QUEENS_COMMAND_FLAW">
+		<supports>GHPG24 Fey Flaw</supports>
+		<description>
+			<p>Twice a year, you owe your Fey Queen a treasure or other tribute, set by your GM. If it falls short, you have Disadvantage on all D20 Tests until you put it right. After a week, she brings you to her court, where you stay 100 years or until you strike a bargain.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 140</i></p>
+		</description>
+		<sheet>
+			<description>Twice a year, you owe your Fey Queen a treasure or other tribute, set by your GM. If it falls short, you have Disadvantage on all D20 Tests until you put it right. After a week, she brings you to her court, where you stay 100 years or until you strike a bargain. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Stage 2" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_FEY_STAGE_2">
+		<supports>GHPG24 Fey Stage</supports>
+		<description>
+			<p>Fey, Stage 2. You also have everything from the stages before it.</p>
+			<div element="ID_GHPG24_TRANSFORMATION_FEY_QUEENS_COMMAND_FLAW" />
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 140</i></p>
+		</description>
+		<rules>
+			<grant type="Racial Trait" id="ID_GHPG24_TRANSFORMATION_FEY_STAGE_1" />
+			<stat name="transformation:stage" value="1" />
+			<stat name="transformation:dc" value="1" />
+			<stat name="transformation:uses" value="1" />
+			<grant type="Racial Trait" id="ID_GHPG24_TRANSFORMATION_FEY_QUEENS_COMMAND_FLAW" />
+			<select type="Racial Trait" name="Stage 2 Boon (Fey)" supports="GHPG24 Fey Boon 2" />
+		</rules>
+	</element>
+
+	<element name="Illusionary Cloak" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_FEY_ILLUSIONARY_CLOAK">
+		<supports>GHPG24 Fey Boon, GHPG24 Fey Boon 3</supports>
+		<description>
+			<p>As a Magic action, you look like another creature of your general size and humanoid shape for up to 1 hour. A Bonus Action, death, or falling Unconscious ends it. A Study action and a DC 20 Intelligence (Investigation) check sees through it.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 140</i></p>
+		</description>
+		<sheet action="Action">
+			<description>Look like another humanoid of your size for up to 1 hour. DC 20 Investigation sees through it. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Tooth and Claw" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_FEY_TOOTH_AND_CLAW">
+		<supports>GHPG24 Fey Boon, GHPG24 Fey Boon 3</supports>
+		<description>
+			<p>As a Bonus Action, you grow natural weapons for 1 minute. You can do this a number of times equal to your Proficiency Bonus plus your Transformation Stage per Long Rest.</p>
+			<ul><li>You gain a Claw, Bite, or Gore attack usable in place of any weapon attack. You are proficient, use Strength or Dexterity, and deal 1d6 plus that modifier Slashing damage. It isn’t an Unarmed Strike.</li><li>After an Attack action that didn’t use it, you can attack with it as a Bonus Action.</li><li>Once per round when you hit with it, you can deal an extra 2d6 Psychic damage. The target must succeed on a Constitution save (DC 8 plus your Proficiency Bonus plus your Transformation Stage) or be Stunned until the end of its next turn.</li></ul>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 140</i></p>
+		</description>
+		<sheet action="Bonus Action" usage="{{transformation:uses}}/Long Rest">
+			<description>For 1 minute, a natural attack deals 1d6 + Str or Dex Slashing damage. Once per round: +2d6 Psychic damage and DC {{transformation:dc}} Con save or Stunned. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Dreams and Nightmares" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_FEY_DREAMS_AND_NIGHTMARES">
+		<supports>GHPG24 Fey Boon, GHPG24 Fey Boon 3</supports>
+		<description>
+			<p>As a Bonus Action, a Humanoid you can see within 30 feet must succeed on a Wisdom save (DC 8 plus your Proficiency Bonus plus your Transformation Stage) or be Paralyzed for 1 minute. It repeats the save (the book says Constitution) at the end of each of its turns and each time it takes damage. You can concentrate on this to give those saves Disadvantage. You can do this a number of times equal to your Proficiency Bonus per Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 140</i></p>
+		</description>
+		<sheet action="Bonus Action" usage="{{proficiency}}/Long Rest">
+			<description>A Humanoid within 30 ft.: DC {{transformation:dc}} Wis save or Paralyzed for 1 minute, repeating the save each turn and when damaged. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Weakened Constitution (Flaw)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_FEY_WEAKENED_CONSTITUTION_FLAW">
+		<supports>GHPG24 Fey Flaw</supports>
+		<description>
+			<p>The first time you become Bloodied after rolling Initiative, you must succeed on a DC 20 Constitution save or gain 1 Exhaustion level. As a Magic action, you can expend Hit Dice equal to your Transformation Stage to remove one level gained this way.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 140</i></p>
+		</description>
+		<sheet>
+			<description>The first time you become Bloodied after rolling Initiative, you must succeed on a DC 20 Constitution save or gain 1 Exhaustion level. As a Magic action, you can expend Hit Dice equal to your Transformation Stage to remove one level gained this way. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Stage 3" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_FEY_STAGE_3">
+		<supports>GHPG24 Fey Stage</supports>
+		<description>
+			<p>Fey, Stage 3. You also have everything from the stages before it.</p>
+			<div element="ID_GHPG24_TRANSFORMATION_FEY_WEAKENED_CONSTITUTION_FLAW" />
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 140</i></p>
+		</description>
+		<rules>
+			<grant type="Racial Trait" id="ID_GHPG24_TRANSFORMATION_FEY_STAGE_2" />
+			<stat name="transformation:stage" value="1" />
+			<stat name="transformation:dc" value="1" />
+			<stat name="transformation:uses" value="1" />
+			<grant type="Racial Trait" id="ID_GHPG24_TRANSFORMATION_FEY_WEAKENED_CONSTITUTION_FLAW" />
+			<select type="Racial Trait" name="Stage 3 Boon (Fey)" supports="GHPG24 Fey Boon 3" />
+		</rules>
+	</element>
+
+	<element name="Greater Magic Tricks" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_FEY_GREATER_MAGIC_TRICKS">
+		<supports>GHPG24 Fey Boon, GHPG24 Fey Boon 4</supports>
+		<requirements>ID_GHPG24_TRANSFORMATION_FEY_MAGIC_TRICKS</requirements>
+		<description>
+			<p><b><i>Prerequisite.</i></b> Magic Tricks</p>
+			<p class="indent">You can cast a level 3, a level 4, and a level 5 spell by your court, each once per Long Rest without a slot or components. The save DC is 8 plus your Proficiency Bonus plus your Transformation Stage.</p>
+			<ul><li><b><i>Spring.</i></b> <i>Stinking Cloud</i>, <i>Vitriolic Sphere</i>, and <i>Cloudkill</i></li><li><b><i>Summer.</i></b> <i>Fireball</i>, <i>Fire Shield</i>, and <i>Dream</i></li><li><b><i>Autumn.</i></b> <i>Lightning Bolt</i>, <i>Blight</i>, and <i>Hold Monster</i></li><li><b><i>Winter.</i></b> <i>Vampiric Touch</i>, <i>Ice Storm</i>, and <i>Cone of Cold</i></li></ul>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 141</i></p>
+		</description>
+		<sheet usage="1/Long Rest">
+			<description>Cast your court’s level 3, 4, and 5 spells once each without a slot or components. DC {{transformation:dc}}. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Twilight Glamour" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_FEY_TWILIGHT_GLAMOUR">
+		<supports>GHPG24 Fey Boon, GHPG24 Fey Boon 4</supports>
+		<description>
+			<p>As a Magic action, you are Invisible for 1 hour or until you end it as a Bonus Action. If you make an attack roll, deal damage, or cast a spell that forces a save, 1 minute remains. Twice per Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 141</i></p>
+		</description>
+		<sheet action="Action" usage="2/Long Rest">
+			<description>Invisible for 1 hour, or 1 minute after you attack, deal damage, or force a save. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Seasonally Affected (Flaw)" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_FEY_SEASONALLY_AFFECTED_FLAW">
+		<supports>GHPG24 Fey Flaw</supports>
+		<description>
+			<p>You have Disadvantage on Death Saving Throws, and Vulnerability to a type by your court, which Resistance and Immunity can’t help: Necrotic (Spring), Cold (Summer), Radiant (Autumn), or Fire (Winter).</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 141</i></p>
+		</description>
+		<sheet>
+			<description>You have Disadvantage on Death Saving Throws, and Vulnerability to a type by your court, which Resistance and Immunity can’t help: Necrotic (Spring), Cold (Summer), Radiant (Autumn), or Fire (Winter). [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Stage 4" type="Racial Trait" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_TRANSFORMATION_FEY_STAGE_4">
+		<supports>GHPG24 Fey Stage</supports>
+		<description>
+			<p>Fey, Stage 4. You also have everything from the stages before it.</p>
+			<div element="ID_GHPG24_TRANSFORMATION_FEY_SEASONALLY_AFFECTED_FLAW" />
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 141</i></p>
+		</description>
+		<rules>
+			<grant type="Racial Trait" id="ID_GHPG24_TRANSFORMATION_FEY_STAGE_3" />
+			<stat name="transformation:stage" value="1" />
+			<stat name="transformation:dc" value="1" />
+			<stat name="transformation:uses" value="1" />
+			<grant type="Racial Trait" id="ID_GHPG24_TRANSFORMATION_FEY_SEASONALLY_AFFECTED_FLAW" />
+			<select type="Racial Trait" name="Stage 4 Boon (Fey)" supports="GHPG24 Fey Boon 4" />
+		</rules>
+	</element>
+
+	<element name="Fey Transformation" type="Item" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ITEM_FEY_TRANSFORMATION">
+		<description>
+			<p><i>Equip this item to become one, and choose your stage. It stays hidden from the inventory on the character sheet.</i></p>
+			<p class="indent">Your GM decides when a transformation starts and when you reach a new stage, tied to an event in the story. As a guide: Stage 1 at character levels 1–4, Stage 2 at 5–10, Stage 3 at 11–16, and Stage 4 at 17–20.</p>
+			<table><thead><tr><td>Stage</td><td>Boons</td><td>Flaw</td></tr></thead><tr><td>1</td><td>Fey Form; choose 1 of Servant of the Spring Court, Servant of the Summer Court, Servant of the Autumn Court, Servant of the Winter Court</td><td>Planar Binding</td></tr><tr><td>2</td><td>choose 1 of Two-Faced, Magic Tricks</td><td>Queen’s Command</td></tr><tr><td>3</td><td>choose 1 of Illusionary Cloak, Tooth and Claw, Dreams and Nightmares</td><td>Weakened Constitution</td></tr><tr><td>4</td><td>choose 1 of Greater Magic Tricks, Twilight Glamour</td><td>Seasonally Affected</td></tr></table>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 139</i></p>
+		</description>
+		<setters>
+			<set name="keywords">Grim Hollow, transformation, fey</set>
+			<set name="category">Additional Feature</set>
+			<set name="slot">misc</set>
+			<set name="inventory-hidden">true</set>
+		</setters>
+		<rules>
+			<select type="Racial Trait" name="Transformation Stage (Fey)" supports="GHPG24 Fey Stage" />
+		</rules>
+	</element>
+</elements>

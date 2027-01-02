@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Spiritfarer Erina</name>
+		<description>Personal-use Aurora content for Book of Ebon Tides. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Digger" type="Racial Trait" source="Book of Ebon Tides" id="ID_BET_RACIAL_TRAIT_SPIRITFARER_ERINA_DIGGER">
+		<description>
+			<p>You have a burrow speed of 20 feet through earth and sand, but not mud, ice, or rock.</p>
+			<p><i>Source: Book of Ebon Tides, p. 36</i></p>
+		</description>
+		<sheet>
+			<description>Burrow speed 20 ft., through earth and sand only. [BET]</description>
+		</sheet>
+		<rules>
+			<stat name="innate speed:burrow" value="20" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Quills" type="Racial Trait" source="Book of Ebon Tides" id="ID_BET_RACIAL_TRAIT_SPIRITFARER_ERINA_QUILLS">
+		<description>
+			<p>When you hit a target within 5 feet with a melee attack, it takes an extra 1d6 piercing damage.</p>
+			<p><i>Source: Book of Ebon Tides, p. 36</i></p>
+		</description>
+		<sheet>
+			<description>Melee hits against a target within 5 ft. deal +1d6 piercing damage. [BET]</description>
+		</sheet>
+	</element>
+
+	<element name="Sharp Instincts" type="Racial Trait" source="Book of Ebon Tides" id="ID_BET_RACIAL_TRAIT_SPIRITFARER_ERINA_SHARP_INSTINCTS">
+		<description>
+			<p>You can’t be surprised unless something other than nonmagical sleep incapacitates you.</p>
+			<p><i>Source: Book of Ebon Tides, p. 36</i></p>
+		</description>
+		<sheet>
+			<description>You can’t be surprised unless incapacitated by something other than nonmagical sleep. [BET]</description>
+		</sheet>
+	</element>
+
+	<element name="Spirit Tongue" type="Racial Trait" source="Book of Ebon Tides" id="ID_BET_RACIAL_TRAIT_SPIRITFARER_ERINA_SPIRIT_TONGUE">
+		<description>
+			<p>You know <i>message</i>. At 3rd level, you can cast <i>charm person</i>, but only on undead, and at 5th level <i>enthrall</i>, each once per long rest. Wisdom is your spellcasting ability for them.</p>
+			<p><i>Source: Book of Ebon Tides, p. 36</i></p>
+			<div class="reference"><div element="ID_PHB_SPELL_MESSAGE" /><div element="ID_PHB_SPELL_CHARM_PERSON" /><div element="ID_PHB_SPELL_ENTHRALL" /></div>
+		</description>
+		<sheet>
+			<description level="1">Wisdom is your spellcasting ability for Message. [BET]</description>
+			<description level="3">Cast Charm Person (undead only) once per long rest. Wisdom is your spellcasting ability. [BET]</description>
+			<description level="5">Cast Charm Person (undead only) and Enthrall, each once per long rest. Wisdom is your spellcasting ability. [BET]</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_PHB_SPELL_MESSAGE" />
+			<grant type="Spell" id="ID_PHB_SPELL_CHARM_PERSON" level="3" />
+			<grant type="Spell" id="ID_PHB_SPELL_ENTHRALL" level="5" />
+		</rules>
+	</element>
+
+	<element name="Spiritfarer Erina" type="Race" source="Book of Ebon Tides" id="ID_BET_RACE_SPIRITFARER_ERINA">
+		<description>
+			<p class="flavor">You are a bristling little explorer whose tunnels have a habit of coming up on other planes.</p>
+			<p class="indent"><b><i>Ability Score Increase.</i></b> +2 Wisdom, and +1 Dexterity or Charisma.</p>
+			<p class="indent"><b><i>Age.</i></b> Mature at about 15, living up to 60 years.</p>
+			<p class="indent"><b><i>Size.</i></b> About 3 feet tall. You are Small.</p>
+			<p class="indent"><b><i>Speed.</i></b> 25 feet.</p>
+			<p class="indent"><b><i>Darkvision.</i></b> 60 feet.</p>
+			<p class="indent"><b><i>Languages.</i></b> Erina and Umbral, and either Common, Elvish, or Sylvan.</p>
+			<div element="ID_BET_RACIAL_TRAIT_SPIRITFARER_ERINA_DIGGER" />
+			<div element="ID_BET_RACIAL_TRAIT_SPIRITFARER_ERINA_QUILLS" />
+			<div element="ID_BET_RACIAL_TRAIT_SPIRITFARER_ERINA_SHARP_INSTINCTS" />
+			<div element="ID_BET_RACIAL_TRAIT_SPIRITFARER_ERINA_SPIRIT_TONGUE" />
+			<p><i>Source: Book of Ebon Tides, p. 35</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="wisdom" value="2" requirements="!(ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI||ID_INTERNAL_GRANTS_BACKGROUND_ASI)" />
+			<select type="Ability Score Improvement" name="Custom Ability Score Improvement +2 (Spiritfarer Erina)" supports="Custom Ability Score Increase 2" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI,!ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<stat name="innate speed" value="25" bonus="base" />
+			<grant type="Size" id="ID_SIZE_SMALL" />
+			<grant type="Vision" id="ID_VISION_DARKVISION" />
+			<select type="Ability Score Improvement" name="Ability Score Increase (Spiritfarer Erina)" supports="ID_INTERNAL_ASI_DEXTERITY|ID_INTERNAL_ASI_CHARISMA" />
+			<grant type="Language" id="ID_BET_LANGUAGE_ERINA" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<grant type="Language" id="ID_BET_LANGUAGE_UMBRAL" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<select type="Language" name="Language (Spiritfarer Erina)" supports="ID_LANGUAGE_COMMON|ID_LANGUAGE_ELVISH|ID_LANGUAGE_SYLVAN" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<select type="Language" name="Customized Language (Spiritfarer Erina)" supports="Custom Race Language" number="3" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<grant type="Racial Trait" id="ID_BET_RACIAL_TRAIT_SPIRITFARER_ERINA_DIGGER" />
+			<grant type="Racial Trait" id="ID_BET_RACIAL_TRAIT_SPIRITFARER_ERINA_QUILLS" />
+			<grant type="Racial Trait" id="ID_BET_RACIAL_TRAIT_SPIRITFARER_ERINA_SHARP_INSTINCTS" />
+			<grant type="Racial Trait" id="ID_BET_RACIAL_TRAIT_SPIRITFARER_ERINA_SPIRIT_TONGUE" />
+		</rules>
+	</element>
+</elements>

@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Spells</name>
+		<description>Personal-use Aurora content for Tal’Dorei Campaign Setting Reborn. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Freedom of the Waves" type="Spell" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_SPELL_FREEDOM_OF_THE_WAVES">
+		<supports>Druid, Ranger, Sorcerer, Spell Saving Throw</supports>
+		<description>
+			<p>Seawater crashes down in a cylinder within range, 10 feet tall with a 15-foot radius. Each creature there must succeed on a Strength save or take 2d8 bludgeoning damage and fall prone. You can choose a number of creatures equal to your spellcasting modifier (minimum 1) that succeed automatically.</p>
+			<p class="indent">If you are in the area, you can teleport to an unoccupied space you can see there as part of casting the spell.</p>
+			<p class="indent">Oath of the Open Sea paladins gain this spell from their oath. Druids, rangers, and sorcerers can learn it if the GM allows.</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 176</i></p>
+		</description>
+		<setters>
+			<set name="keywords"></set>
+			<set name="level">3</set>
+			<set name="school">Conjuration</set>
+			<set name="time">1 action</set>
+			<set name="duration">Instantaneous</set>
+			<set name="range">120 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a strand of wet hair</set>
+			<set name="isConcentration">false</set>
+			<set name="isRitual">false</set>
+		</setters>
+	</element>
+
+	<element name="Freedom of the Winds" type="Spell" source="Tal’Dorei Campaign Setting Reborn" id="ID_TCSR_SPELL_FREEDOM_OF_THE_WINDS">
+		<supports>Druid, Ranger, Sorcerer</supports>
+		<description>
+			<p>You gain a flying speed of 60 feet, and advantage on checks to avoid being grappled and on saves against being restrained or paralyzed.</p>
+			<p class="indent">When a spell or attack targets you, you can use your reaction to teleport up to 60 feet to an unoccupied space you can see. If that takes you out of range, you are unaffected. The spell then ends.</p>
+			<p class="indent">Oath of the Open Sea paladins gain this spell from their oath. Druids, rangers, and sorcerers can learn it if the GM allows.</p>
+			<p><i>Source: Tal’Dorei Campaign Setting Reborn, p. 176</i></p>
+		</description>
+		<setters>
+			<set name="keywords"></set>
+			<set name="level">5</set>
+			<set name="school">Abjuration</set>
+			<set name="time">1 action</set>
+			<set name="duration">Concentration, up to 10 minutes</set>
+			<set name="range">Self</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a scrap of sailcloth</set>
+			<set name="isConcentration">true</set>
+			<set name="isRitual">false</set>
+		</setters>
+	</element>
+</elements>

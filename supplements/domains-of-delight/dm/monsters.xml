@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Monsters</name>
+		<description>Stat blocks from Domains of Delight.</description>
+		<update version="0.0.1">
+			<file name="monsters.xml" url="https://raw.githubusercontent.com/XplosiveP3nguin/DnD-Build-Content-Repo/master/supplements/domains-of-delight/dm/monsters.xml" />
+		</update>
+	</info>
+
+	<element name="Yarnspinner" type="Information" source="Domains of Delight" id="ID_WOTC_DOD_INFORMATION_YARNSPINNER_STATBLOCK">
+		<description>
+			<p style="margin-bottom:-5px"><em>Huge fey (archfey), lawful good</em></p>
+			<h4 style="margin-top:5px" />
+			<ul class="unstyled">
+				<li><strong>Armor Class</strong> 16 (natural armor)</li>
+				<li><strong>Hit Points</strong> 138 (12d12 + 60)</li>
+				<li><strong>Speed</strong> 40 ft., climb 40 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
+				<thead><tr><td>STR</td><td>DEX</td><td>CON</td><td>INT</td><td>WIS</td><td>CHA</td></tr></thead>
+				<tr><td>24 (+7)</td><td>16 (+3)</td><td>21 (+5)</td><td>18 (+4)</td><td>21 (+5)</td><td>19 (+4)</td></tr>
+			</table>
+			<ul class="unstyled">
+				<li><strong>Saving Throws</strong> Con +9, Wis +9, Cha +8</li>
+				<li><strong>Skills</strong> Perception +13, Stealth +7</li>
+				<li><strong>Condition Immunities</strong> charmed, frightened</li>
+				<li><strong>Senses</strong> truesight 120 ft., passive Perception 23</li>
+				<li><strong>Languages</strong> Common, Druidic, Sylvan</li>
+				<li style="margin-bottom:-1em"><strong>Challenge</strong> 10 (5,900 XP)</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Proficiency Bonus (PB)</strong> +4</li>
+			</ul>
+			<h4 style="margin-top:5px; margin-bottom:10px" />
+			<ul class="unstyled">
+				<li><strong><em>Fey Rebirth.</em></strong> If Yarnspinner dies in his Domain of Delight, he revives with all his hit points 1d4 days later in a safe place in that domain.</li>
+				<li><strong><em>Legendary Resistance (3/Day).</em></strong> If Yarnspinner fails a saving throw, it can choose to succeed instead.</li>
+				<li><strong><em>Spider Climb.</em></strong> Yarnspinner can climb difficult surfaces, including upside down on ceilings, without needing to make an ability check.</li>
+				<li><strong><em>Web Walker.</em></strong> Yarnspinner ignores movement restrictions caused by webbing.</li>
+				<li><strong><em>Web Weaver (3/Day).</em></strong> Yarnspinner can spend 1 minute making one of these from webbing:</li>
+				<li style="margin-left:1em"><strong>Wall.</strong> An opaque wall 3 inches thick, made of up to three 10-foot-square sections, each anchored on at least two sides. Each section has AC 12, 20 hit points, vulnerability to fire damage, and immunity to bludgeoning, poison, and psychic damage.</li>
+				<li style="margin-left:1em"><strong>Hut.</strong> A hut that fits in a 10-foot cube, with a closable door and a bed for a Tiny, Small, or Medium creature.</li>
+				<li style="margin-left:1em"><strong>Message.</strong> Up to 25 characters, hanging in the air.</li>
+			</ul>
+			<h4 style="margin-top:10px">Actions</h4>
+			<ul class="unstyled">
+				<li><strong><em>Multiattack.</em></strong> Yarnspinner makes two Bite attacks and uses Spellcasting or Web once.</li>
+				<li><strong><em>Bite.</em></strong> <em>Melee Weapon Attack:</em> +11 to hit, reach 10 ft., one target. <em>Hit:</em> 17 (3d6 + 7) piercing damage plus 11 (2d10) poison damage.</li>
+				<li><strong><em>Spellcasting.</em></strong> Yarnspinner casts one of the following spells, requiring no material components and using Wisdom as the spellcasting ability (spell save DC 17):</li>
+				<li style="margin-left:1em">At will: <em>faerie fire, speak with animals</em></li>
+				<li style="margin-left:1em">2/day each: <em>animal friendship, create food and water, revivify</em></li>
+				<li style="margin-left:1em">1/day each: <em>awaken (as an action), pass without trace</em></li>
+				<li><strong><em>Web.</em></strong> One creature Yarnspinner can see within 120 feet of him must succeed on a DC 17 Strength saving throw or be restrained for 1 hour. The target repeats the save at the end of each of its turns, ending the effect on a success.</li>
+			</ul>
+			<p><em>Source: Domains of Delight, p. 22</em></p>
+		</description>
+		<setters>
+			<set name="size">Huge</set>
+			<set name="type">fey (archfey)</set>
+			<set name="alignment">lawful good</set>
+			<set name="ac">16 (natural armor)</set>
+			<set name="hp">138 (12d12 + 60)</set>
+			<set name="speed">40 ft., climb 40 ft.</set>
+			<set name="strength">24</set>
+			<set name="dexterity">16</set>
+			<set name="constitution">21</set>
+			<set name="intelligence">18</set>
+			<set name="wisdom">21</set>
+			<set name="charisma">19</set>
+			<set name="saves">Con +9, Wis +9, Cha +8</set>
+			<set name="skills">Perception +13, Stealth +7</set>
+			<set name="conditionImmunities">charmed, frightened</set>
+			<set name="senses">truesight 120 ft., passive Perception 23</set>
+			<set name="languages">Common, Druidic, Sylvan</set>
+			<set name="challenge">10</set>
+			<set name="proficiency">4</set>
+		</setters>
+	</element>
+</elements>

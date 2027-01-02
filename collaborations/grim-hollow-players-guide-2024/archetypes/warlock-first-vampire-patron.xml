@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>First Vampire Patron</name>
+		<description>Personal-use Aurora content for Grim Hollow: The Player’s Guide (2024 Rules). Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="First Vampire Patron" type="Archetype" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_WARLOCK_FIRST_VAMPIRE_PATRON">
+		<supports>Warlock Subclass</supports>
+		<description>
+			<p class="flavor">The pay is terrible, but you’ll be in the job forever.</p>
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_WARLOCK_FIRST_VAMPIRE_PATRON_DRAIN_LIFE" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_WARLOCK_FIRST_VAMPIRE_PATRON_NOCTURNAL_PREDATOR" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_WARLOCK_FIRST_VAMPIRE_PATRON_FIRST_VAMPIRE_SPELLS" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_WARLOCK_FIRST_VAMPIRE_PATRON_CREATURE_OF_THE_NIGHT" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_WARLOCK_FIRST_VAMPIRE_PATRON_ELDRITCH_APPETITE" />
+			<div element="ID_GHPG24_ARCHETYPE_FEATURE_WARLOCK_FIRST_VAMPIRE_PATRON_ETERNAL_NIGHT" />
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 99</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_WARLOCK_FIRST_VAMPIRE_PATRON_DRAIN_LIFE" level="3" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_WARLOCK_FIRST_VAMPIRE_PATRON_NOCTURNAL_PREDATOR" level="3" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_WARLOCK_FIRST_VAMPIRE_PATRON_FIRST_VAMPIRE_SPELLS" level="3" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_WARLOCK_FIRST_VAMPIRE_PATRON_CREATURE_OF_THE_NIGHT" level="6" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_WARLOCK_FIRST_VAMPIRE_PATRON_ELDRITCH_APPETITE" level="10" />
+			<grant type="Archetype Feature" id="ID_GHPG24_ARCHETYPE_FEATURE_WARLOCK_FIRST_VAMPIRE_PATRON_ETERNAL_NIGHT" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Drain Life" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_WARLOCK_FIRST_VAMPIRE_PATRON_DRAIN_LIFE">
+		<description>
+			<p>After you take the Attack or Magic action, you can make an Unarmed Strike as a Bonus Action. It deals Necrotic damage equal to 1d6 plus your Charisma modifier. On a hit, you can expend a Pact Magic slot to deal an extra 1d8 Necrotic damage plus 1d8 per slot level, and regain Hit Points equal to the damage dealt.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 99</i></p>
+		</description>
+		<sheet alt="Drain Life" action="Bonus Action">
+			<description>After the Attack or Magic action, an Unarmed Strike deals 1d6 + {{charisma:modifier}} Necrotic. Expend a Pact slot: +1d8 and +1d8 per slot level, and regain that much HP. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 3: Nocturnal Predator" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_WARLOCK_FIRST_VAMPIRE_PATRON_NOCTURNAL_PREDATOR">
+		<description>
+			<p>You have Darkvision 60 feet, or 60 feet more if you already have it.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 99</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Vision" id="ID_VISION_DARKVISION" />
+		</rules>
+	</element>
+
+	<element name="Level 3: First Vampire Spells" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_WARLOCK_FIRST_VAMPIRE_PATRON_FIRST_VAMPIRE_SPELLS">
+		<description>
+			<p>You always have these spells prepared from the level shown. (<i>Conjure Animals</i> makes bats, rats, or wolves only.)</p>
+			<table><thead><tr><td>Warlock Level</td><td>Spells</td></tr></thead><tr><td>3</td><td><i>Bane, Command, False Life, Fog Cloud</i></td></tr><tr><td>5</td><td><i>Conjure Animals, Gaseous Form</i></td></tr><tr><td>7</td><td><i>Dominate Person, Seeming</i></td></tr><tr><td>9</td><td><i>Little Death, Telekinesis</i></td></tr></table>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 100</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_BANE" /><div element="ID_WOTC_PHB24_SPELL_COMMAND" /><div element="ID_WOTC_PHB24_SPELL_FALSE_LIFE" /><div element="ID_WOTC_PHB24_SPELL_FOG_CLOUD" /><div element="ID_WOTC_PHB24_SPELL_CONJURE_ANIMALS" /><div element="ID_WOTC_PHB24_SPELL_GASEOUS_FORM" /><div element="ID_WOTC_PHB24_SPELL_DOMINATE_PERSON" /><div element="ID_WOTC_PHB24_SPELL_SEEMING" /><div element="ID_GHPG24_SPELL_LITTLE_DEATH" /><div element="ID_WOTC_PHB24_SPELL_TELEKINESIS" /></div>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_BANE" level="3" spellcasting="Warlock" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_COMMAND" level="3" spellcasting="Warlock" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_FALSE_LIFE" level="3" spellcasting="Warlock" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_FOG_CLOUD" level="3" spellcasting="Warlock" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_CONJURE_ANIMALS" level="5" spellcasting="Warlock" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_GASEOUS_FORM" level="5" spellcasting="Warlock" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_DOMINATE_PERSON" level="7" spellcasting="Warlock" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SEEMING" level="7" spellcasting="Warlock" prepared="true" />
+			<grant type="Spell" id="ID_GHPG24_SPELL_LITTLE_DEATH" level="9" spellcasting="Warlock" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_TELEKINESIS" level="9" spellcasting="Warlock" prepared="true" />
+		</rules>
+	</element>
+
+	<element name="Level 6: Creature of the Night" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_WARLOCK_FIRST_VAMPIRE_PATRON_CREATURE_OF_THE_NIGHT">
+		<description>
+			<p>You always have <i>Polymorph</i> prepared. You can cast it on yourself without a spell slot or Material components to become a Bat, Rat, or Wolf. You use the Beast’s statistics but keep your creature type, Hit Points, Hit Dice, Intelligence, Wisdom, Charisma, class features, languages, feats, and proficiencies, using the better modifier where you share one. You can do this a number of times equal to your Charisma modifier (minimum of once) per Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 100</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_POLYMORPH" /></div>
+		</description>
+		<sheet alt="Creature of the Night" usage="{{creature of the night:uses}}/Long Rest">
+			<description>Cast Polymorph on yourself without a slot to become a Bat, Rat, or Wolf, keeping your mind, HP, and features. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_POLYMORPH" spellcasting="Warlock" prepared="true" />
+			<stat name="creature of the night:uses" value="charisma:modifier" bonus="base" />
+			<stat name="creature of the night:uses" value="1" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Level 10: Eldritch Appetite" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_WARLOCK_FIRST_VAMPIRE_PATRON_ELDRITCH_APPETITE">
+		<description>
+			<p>When you reduce an enemy to 0 Hit Points with Drain Life, you can take a Reaction to regain a Pact Magic slot. Once per Long Rest.</p>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 100</i></p>
+		</description>
+		<sheet alt="Eldritch Appetite" action="Reaction" usage="1/Long Rest">
+			<description>When Drain Life drops an enemy to 0 HP, regain a Pact Magic slot. [GHPG24]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: Eternal Night" type="Archetype Feature" source="Grim Hollow: The Player’s Guide (2024 Rules)" id="ID_GHPG24_ARCHETYPE_FEATURE_WARLOCK_FIRST_VAMPIRE_PATRON_ETERNAL_NIGHT">
+		<description>
+			<p>You no longer age and have Resistance to Necrotic damage. As a Bonus Action, you gain these benefits for 1 minute, once per Long Rest:</p>
+			<ul><li>At the start of each of your turns, you regain 1d6 Hit Points if you have at least 1 and aren’t in direct sunlight or running water. Radiant damage stops this on your next turn.</li><li>Drain Life can deal an extra 1d8 Necrotic damage without a spell slot.</li></ul>
+			<p><i>Source: Grim Hollow: The Player’s Guide (2024 Rules), p. 100</i></p>
+		</description>
+		<sheet alt="Eternal Night" action="Bonus Action" usage="1/Long Rest">
+			<description>For 1 minute, regain 1d6 HP each turn (not in sunlight or running water, or after Radiant damage), and Drain Life deals +1d8. [GHPG24]</description>
+		</sheet>
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_NECROTIC" />
+		</rules>
+	</element>
+</elements>
